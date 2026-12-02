@@ -108,6 +108,15 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
   assert.match(await card(page, 'RIN32').locator('.prompt-box').innerText(), /underside of a steel beam/);
 
   await selectSection(page, 'semireal', /SERA \(반실사/);
+  await page.locator('#filter-pills').getByRole('button', { name: '전신', exact: true }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 61);
+  for (const [id, framing] of [
+    ['N01', /at her eye height and faces her squarely, with a level lens.*frames run horizontally.*below both heels/],
+    ['C14', /looks gently up from one side.*underside of the nearest concrete beam.*beneath both boots/],
+    ['N17', /level at her seated eye height.*bench's front edge and the floor beneath both heels/]
+  ]) {
+    assert.match(await card(page, id).locator('.prompt-box').innerText(), framing);
+  }
   await page.locator('#filter-pills').getByRole('button', { name: '모바일 배경화면', exact: true }).click();
   assert.equal(await page.locator('#prompt-grid article').count(), 1);
   assert.equal(await card(page, 'N60').count(), 1);
