@@ -2,8 +2,16 @@ const PRECHECKED_IDS = ["L01", "L02", "L03", "L04", "L05", "L10", "L11", "L12", 
 const SERA_DNA_SHORT_REGEX = /an early 20s cool chic adult woman with (?:medium-long straight pale platinum-blonde hair reaching just below her chest to mid-back|shoulder-length to collarbone-length straight pale platinum-blonde hair)[^,]*,\s*airy(?: see-through)? bangs,\s*sharp(?: slender)? jawline,\s*(?:clear |glistening )?dewy(?: glossy| glowing| luminous| pale| sun-[^,]*)* ivory skin,\s*(?:luminous |piercing )?ruby-red fox-like eyes/i;
 
 const LINEART_ACTORS = {
-  ao: { title: "아오 (AO)", summary: "네이비 포니테일 · 차분하게 챙겨주는 육상부" },
-  sion: { title: "시온 (SION)", summary: "실버화이트 단발 · 무뚝뚝하고 가끔 새어 나오는 표정" },
+  ao: {
+    title: "아오 (AO)",
+    summary: "네이비 포니테일 · 차분하고 다정한 패션 모델",
+    tip: "‘모델 촬영’으로 검색하면 런웨이, 룩북, 뷰티 캠페인과 피팅 컷을 찾을 수 있습니다. AO-NEW61과 AO-NEW62는 같은 피팅 구도에서 니트와 베스트를 비교합니다."
+  },
+  sion: {
+    title: "시온 (SION)",
+    summary: "실버화이트 단발 · 무뚝뚝하고 가끔 새어 나오는 표정",
+    tip: "SI-NEW51과 SI-NEW61은 같은 비커 구도에서 셔츠·베스트와 몸에 맞는 리브드 니트를 비교합니다. 같은 시드와 설정에서 상의에 따른 실루엣 차이를 볼 수 있습니다."
+  },
   minty: { title: "민티 (MINTY)", summary: "애쉬민트 트윈 로우번 · 장난을 먼저 거는 타입" }
 };
 

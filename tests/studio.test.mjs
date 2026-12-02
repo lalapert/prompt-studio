@@ -77,7 +77,7 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
   assert.match(await card(page, 'N01').locator('.prompt-box').innerText(), /^NijiSIS, masterpiece, very aesthetic, zidiusArt, .*shoulder-length to collarbone-length/);
 
   for (const [style, title, count] of [
-    ['semireal', /RIN/, 33], ['semireal', /Others/, 38], ['lineart', /아오/, 112], ['lineart', /시온/, 102],
+    ['semireal', /RIN/, 33], ['semireal', /Others/, 38], ['lineart', /아오/, 112], ['lineart', /시온/, 103],
     ['lineart', /민티/, 102], ['lineart', /KIRA/, 12], ['lineart', /Others/, 54]
   ]) {
     await selectSection(page, style, title);
@@ -134,11 +134,11 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
   await page.goto(url);
 
   const works = [
-    ['장송의 프리렌', 'FRIEREN', /hexagonal barrier/, /(?:wildflowers|blossoms)/],
-    ['체인소 맨', 'REZE', /sugar cube/, /(?:flare|spray)/],
-    ['단다단', 'MOMO', /jade psychic glow/, /(?:races|moving shadow)/],
-    ['젠레스 존 제로', 'ELLEN', /Frost blooms along her path/, /(?:tiny shark|condensation)/],
-    ['붕괴: 스타레일', 'FIREFLY', /SAM armor/, /(?:rolled map|dawn)/]
+    ['장송의 프리렌', 'FRIEREN', [/hexagonal barrier/, /wildflowers/], [/broken parapet/, /S-shaped path/]],
+    ['체인소 맨', 'REZE', [/sugar cube/, /(?:flare|spray)/], [/slow, sleepy smile/, /burst of fireworks/]],
+    ['단다단', 'MOMO', [/jade psychic glow/, /(?:races|moving shadow)/], [/pale jade spark/, /pedestrian overpass/]],
+    ['젠레스 존 제로', 'ELLEN', [/Frost blooms along her path/, /(?:tiny shark|condensation)/], [/sliding wave of ice/, /tiny shark in the condensation/]],
+    ['붕괴: 스타레일', 'FIREFLY', [/SAM armor/, /(?:rolled map|dawn)/], [/helm plates/, /stone causeway at dawn/]]
   ];
   const workTitles = works.map(([title]) => title);
   const addedWorks = [
@@ -169,16 +169,25 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
     assert.equal(await page.getByLabel('작품명', { exact: true }).isVisible(), false);
     await page.locator('#add-prompt-modal button').first().click();
 
-    for (const [title, character, firstScene, lastScene] of works) {
+    for (const [title, character, animeScenes, cinematicScenes] of works) {
       await selectSection(page, style, title);
       assert.equal(await page.locator('#active-section-title').innerText(), title);
       const bodies = await page.locator('#prompt-grid article .prompt-box p').allTextContents();
       assert.equal(bodies.length, 10);
       assert.equal(new Set(bodies).size, 10);
       for (const body of bodies) assert.match(body, signature);
+      const [firstScene, lastScene] = style === 'cinematic' ? cinematicScenes : animeScenes;
       for (const [number, scene] of [['01', firstScene], ['10', lastScene]]) {
         const id = `${prefix}${character}${number}`;
         assert.match(await card(page, id).locator('.prompt-box').innerText(), scene);
+      }
+      if (style === 'cinematic' && character === 'FRIEREN') {
+        assert.match(await card(page, 'CINE-FRIEREN05').locator('.prompt-box').innerText(), /mimic snaps halfway shut/);
+        assert.match(await card(page, 'CINE-FRIEREN06').locator('.prompt-box').innerText(), /extreme low close-up looks up/);
+      }
+      if (style === 'cinematic' && character === 'REZE') {
+        assert.match(await card(page, 'CINE-REZE02').locator('.prompt-box').innerText(), /looks back over one shoulder.*clear umbrella/);
+        assert.match(await card(page, 'CINE-REZE05').locator('.prompt-box').innerText(), /empty night pool/);
       }
     }
 
@@ -320,10 +329,18 @@ test('카라선화의 색과 체형, 새 포즈를 확인한다', async t => {
       assert.match(await card(page, 'SI-NEW01').locator('.prompt-box').innerText(), /slender build and a naturally full bust.*fitted white ribbed knit/);
       assert.match(await card(page, 'SI01').locator('.prompt-box').innerText(), /18-year-old high school senior.*a naturally full bust.*cyan glass panes/);
       assert.match(await card(page, 'SI-NEW07').locator('.prompt-box').innerText(), /beaker contains a measured layer of ice-cyan liquid/);
+      const vest = await card(page, 'SI-NEW51').locator('.prompt-box').innerText();
+      const knit = await card(page, 'SI-NEW61').locator('.prompt-box').innerText();
+      assert.equal(vest.replace('a fitted white collared blouse under a neat gray knit vest', 'a fitted white ribbed mock-neck'), knit);
     }
     if (id === 'AO') {
-      assert.match(await card(page, 'AO-NEW01').locator('.prompt-box').innerText(), /athletic hourglass figure with a full bust and a defined waist.*cobalt sports bra with wide straps/);
-      assert.match(await card(page, 'AO23').locator('.prompt-box').innerText(), /full bust.*wide-strap sports bra/);
+      assert.match(await page.locator('#active-section-desc').innerText(), /패션 모델/);
+      for (const body of await cards.locator('.prompt-box').allTextContents()) {
+        assert.match(body, /18-year-old fashion model.*a full bust and a defined waist/);
+        assert.doesNotMatch(body, /\b(?:sprinter|athletic|track athlete|sports bra|running shorts|relay|stadium)\b/i);
+      }
+      assert.match(await card(page, 'AO-NEW01').locator('.prompt-box').innerText(), /runway rehearsal/);
+      assert.match(await card(page, 'AO23').locator('.prompt-box').innerText(), /tailored accessories shoot/);
     }
     await page.locator('#filter-pills').getByRole('button', { name: '신규 50', exact: true }).click();
     assert.equal(await page.locator('#prompt-grid article').count(), 50);
@@ -333,15 +350,14 @@ test('카라선화의 색과 체형, 새 포즈를 확인한다', async t => {
       assert.doesNotMatch(body, /Scene detail:|Composition:|Lighting:|individually shaped cups/);
       if (id === 'SI' || id === 'AO') assert.match(body, /(?:a naturally full bust|a full bust and a defined waist)/);
     }
-    if (id === 'AO') assert.equal(bodies.filter(body => /sports bra/.test(body)).length, 30);
     assert.equal(await card(page, `${id}-NEW50`).count(), 1);
 
     await page.locator('#filter-pills').getByRole('button', { name: '새 포즈 10', exact: true }).click();
     assert.equal(await cards.count(), 10);
     if (id === 'AO') {
-      const bra = await card(page, 'AO-NEW61').locator('.prompt-box').innerText();
-      const top = await card(page, 'AO-NEW62').locator('.prompt-box').innerText();
-      assert.equal(bra.replace('a cobalt sports bra with wide straps', 'a fitted cobalt sleeveless running top'), top);
+      const knit = await card(page, 'AO-NEW61').locator('.prompt-box').innerText();
+      const vest = await card(page, 'AO-NEW62').locator('.prompt-box').innerText();
+      assert.equal(knit.replace('a fitted cobalt ribbed mock-neck', 'a structured cobalt tailored vest with a high neckline'), vest);
     } else if (id === 'SI') {
       assert.match(await card(page, 'SI-NEW52').locator('.prompt-box').innerText(), /ice-cyan glass panel/);
     } else {
