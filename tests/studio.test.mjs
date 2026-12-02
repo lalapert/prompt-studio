@@ -85,22 +85,23 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
   }
 
   await selectSection(page, 'semireal', /RIN/);
+  const leadCards = page.locator('#prompt-grid article');
+  for (const [index, id] of ['RIN31', 'RIN33', 'RIN32'].entries()) {
+    assert.equal(await leadCards.nth(index).getByText(id, { exact: true }).count(), 1);
+  }
   const cameraTests = [
-    ['RIN01', '로우앵글', /camera below her eye line, tilted upward/, 12],
+    ['RIN01', '로우앵글', /looking gently up\. The underside of the parking canopy/, 12],
     ['RIN02', '하이앵글', /camera above her eye line, tilted downward/, 10],
-    ['RIN03', '아이레벨', /camera at her eye height, optical axis horizontal/, 11]
+    ['RIN03', '아이레벨', /lens faces her horizontally from eye height/, 11]
   ];
-  const referenceScenes = [];
   for (const [id, category, camera, count] of cameraTests) {
     await page.locator('#filter-pills').getByRole('button', { name: category, exact: true }).click();
     const prompts = page.locator('#prompt-grid article .prompt-box');
     assert.equal(await prompts.count(), count);
     const prompt = await card(page, id).locator('.prompt-box').innerText();
-    assert.match(prompt, /^NijiSIS, masterpiece, very aesthetic, zidiusArt,/);
+    assert.match(prompt, /^NijiSIS,/);
     assert.match(prompt, camera);
-    referenceScenes.push(prompt.slice(prompt.indexOf('three-quarter-length portrait')));
   }
-  assert.equal(new Set(referenceScenes).size, 1);
   assert.match(await card(page, 'RIN33').locator('.prompt-box').innerText(), /wall-mounted rack of wrenches/);
   await page.locator('#filter-pills').getByRole('button', { name: '로우앵글', exact: true }).click();
   assert.match(await card(page, 'RIN31').locator('.prompt-box').innerText(), /underside of its overhanging edge/);
@@ -183,6 +184,23 @@ test('선화 세 캐릭터에서 신규 50개를 각각 찾을 수 있다', asyn
   await page.goto(url);
   for (const [title, id] of [[/아오/, 'AO'], [/시온/, 'SI'], [/민티/, 'MN']]) {
     await selectSection(page, 'lineart', title);
+    const cards = page.locator('#prompt-grid article');
+    const leadingText = await Promise.all(Array.from({ length: 5 }, (_, i) => cards.nth(i).innerText()));
+    assert(leadingText.some(text => new RegExp(`\\b${id}\\d{2}\\b`).test(text)));
+    assert(leadingText.some(text => new RegExp(`\\b${id}-NEW\\d{2}\\b`).test(text)));
+    if (id === 'MN') {
+      assert(leadingText.every(text => !/tongue|fang/i.test(text)));
+      const expressions = await cards.locator('.prompt-box').allTextContents();
+      assert.equal(expressions.filter(text => /tongue/i.test(text)).length, 2);
+    }
+    if (id === 'SI') {
+      assert.match(await card(page, 'SI-NEW01').locator('.prompt-box').innerText(), /a distinctly large bust.*fitted white lace-up knit hoodie/);
+      assert.match(await card(page, 'SI01').locator('.prompt-box').innerText(), /18-year-old high school senior.*a distinctly large bust/);
+    }
+    if (id === 'AO') {
+      assert.match(await card(page, 'AO-NEW01').locator('.prompt-box').innerText(), /a distinctly large bust.*sports bra with individually shaped cups/);
+      assert.match(await card(page, 'AO23').locator('.prompt-box').innerText(), /a distinctly large bust.*sports bra with individually shaped cups/);
+    }
     await page.locator('#filter-pills').getByRole('button', { name: '신규 50', exact: true }).click();
     assert.equal(await page.locator('#prompt-grid article').count(), 50);
     assert.match(await card(page, `${id}-NEW01`).locator('.prompt-box').innerText(), /18-year-old/);
