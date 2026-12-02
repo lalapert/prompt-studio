@@ -107,6 +107,62 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
   assert.deepEqual(errors, []);
 });
 
+test('새 화풍은 Others에서 열리고 Nova 네거티브를 공통으로 복사하고 저장한다', async t => {
+  const context = await openContext(t);
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  const page = await context.newPage();
+  await page.goto(url);
+
+  for (const [style, ids] of [
+    ['cinematic', ['CINE01', 'CINE02']],
+    ['anime', ['ANIME01', 'ANIME02', 'ANIME03']]
+  ]) {
+    assert.equal(await page.locator(`#nav-${style} button`).count(), 1);
+    await selectSection(page, style, /^Others/);
+    assert.equal(await page.locator('#active-section-title').innerText(), 'Others');
+    assert.equal(await page.locator('#prompt-grid article').count(), ids.length);
+    for (const id of ids) {
+      const prompt = await card(page, id).locator('.prompt-box').innerText();
+      assert.match(prompt, /^masterpiece, /);
+      assert.doesNotMatch(prompt, /NijiSIS|SERA|1girl/);
+    }
+    await page.getByRole('button', { name: /새 프롬프트 직접 추가/ }).click();
+    assert.equal(await page.locator('#np-style').inputValue(), style);
+    assert.deepEqual(await page.locator('#np-target option').evaluateAll(options => options.map(option => option.value)), ['others']);
+    await page.locator('#add-prompt-modal button').first().click();
+  }
+
+  const recipe = await page.locator('#recipe-grid').innerText();
+  assert.match(recipe, /일반_노바\.safetensors/);
+  assert.match(recipe, /무검열_원옵세션\.safetensors/);
+  assert.equal(await page.locator('#recipe-enhance-badge').isVisible(), false);
+
+  const negative = 'worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia';
+  await page.getByRole('button', { name: '네거티브 복사' }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, negative);
+  const firstCard = card(page, 'ANIME01');
+  const positive = await firstCard.locator('.prompt-box').innerText();
+  await firstCard.getByRole('button', { name: '복사', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, positive);
+
+  const [download] = await Promise.all([
+    page.waitForEvent('download'),
+    page.getByRole('button', { name: 'TXT 저장' }).click()
+  ]);
+  const exported = await readFile(await download.path(), 'utf8');
+  assert.ok(exported.includes(`## 네거티브 프롬프트\n${negative}\n`));
+  assert.ok(exported.includes(positive));
+
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.reload();
+  assert.match(await page.locator('#mobile-active-label').innerText(), /애니 일러스트 · Others/);
+  await page.getByRole('button', { name: '메뉴 / 화풍' }).click();
+  await selectSection(page, 'cinematic', /^Others/);
+  assert.equal(await page.locator('#sidebar-backdrop').isVisible(), false);
+  assert.equal(await page.locator('#recipe-negative').isVisible(), false);
+  assert.match(await page.locator('#recipe-grid').innerText(), /공식터보_NVFP4/);
+});
+
 test('선화 세 캐릭터에서 신규 50개를 각각 찾을 수 있다', async t => {
   const context = await openContext(t);
   const page = await context.newPage();

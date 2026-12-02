@@ -612,6 +612,59 @@ const PROMPT_CATALOG = {
       {"id": "LO54", "title": "[글래머 54] 크림슨 · 9:16 모바일 배경화면 흑발 클로즈업", "category": "성숙·글래머 확장 (30)", "shot": "closeup", "ratio": "9:16 (Portrait)", "tags": ["크림슨", "9:16", "배경화면"], "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic crimson-red spiral eyes, eye-level close-up portrait of a captivating mid-20s woman with sleek jet-black hair and luminous crimson spiral eyes, clean negative space above her head, wearing a delicate black choker and off-shoulder satin top under crisp rim lighting, limited pop-art palette with explosive crimson-red accents, crisp sunlight shadows"},
     ],
   },
+  cinematic: {
+    others: [
+      {
+        id: "CINE01",
+        title: "네온 보케 반실사",
+        category: "야경",
+        ratio: "2:3 (832×1248)",
+        tags: ["림라이트", "보케", "입체 명암"],
+        description: "부드럽게 이어지는 입체 명암 위로 청색 림라이트가 윤곽을 잡습니다. 따뜻한 보케와 재질별 반사광이 깊이를 더합니다.",
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime rendering, delicate facial linework, soft-edged volumetric shading, fine strand highlights, distinct fabric and metal reflections, cool cyan rim light, warm background bokeh, shallow depth of field, subtle bloom"
+      },
+      {
+        id: "CINE02",
+        title: "스튜디오 직광 반실사",
+        category: "스튜디오",
+        ratio: "2:3 (832×1248)",
+        tags: ["직광", "천 주름", "투영 그림자"],
+        description: "단일 광원으로 천 주름과 형태를 살립니다. 가는 색선, 채도를 낮춘 색면, 배경에 또렷하게 드리운 그림자가 특징입니다.",
+        body: "masterpiece, very aesthetic, semi-realistic anime illustration, delicate colored contours, softly modeled forms, precise matte fabric folds, muted blue-gray shadows, a single directional studio key light, crisp cast shadows, restrained highlights, dark understated backdrop"
+      }
+    ]
+  },
+  anime: {
+    others: [
+      {
+        id: "ANIME01",
+        title: "역광 셀 채색",
+        category: "역광",
+        ratio: "2:3 (832×1248)",
+        tags: ["셀 채색", "얇은 색선", "림라이트"],
+        description: "가는 색선과 경계가 선명한 셀 명암을 쓰고, 그림자 안쪽만 부드럽게 채색합니다. 강한 역광과 청보라 그림자로 대비를 냅니다.",
+        body: "masterpiece, best quality, very aesthetic, polished anime game key art, fine colored linework, layered cel shading, subtle gradients within shadow shapes, strong directional backlight, cool blue-violet shadows, thin bright rim lighting, soft bloom at the lit edges, crisp specular highlights"
+      },
+      {
+        id: "ANIME02",
+        title: "반사광 셀 채색",
+        category: "반사광",
+        ratio: "2:3 (832×1248)",
+        tags: ["셀 채색", "선명한 색면", "청록 반사광"],
+        description: "선명한 색면을 넓게 쓰고 단단한 하이라이트를 얹습니다. 청록·보라 반사광과 따뜻한 빛이 밝은 애니 키비주얼을 만듭니다.",
+        body: "masterpiece, best quality, very aesthetic, vibrant anime splash art, thin clean contours, broad cel-shaded color planes, bright white specular accents, cyan and violet bounce light, warm fill light, crisp reflected-light patterns, luminous background bokeh"
+      },
+      {
+        id: "ANIME03",
+        title: "창가 확산광 일러스트",
+        category: "확산광",
+        ratio: "2:3 (832×1248)",
+        tags: ["창빛", "가는 색선", "낮은 명암 대비"],
+        description: "가는 색선과 밝은 청회색 그림자를 씁니다. 창에서 퍼지는 빛으로 전체 대비를 낮추고 작은 청록 하이라이트로 포인트를 줍니다.",
+        body: "masterpiece, best quality, very aesthetic, high-key anime illustration, fine tinted linework, pale blue ambient shadows, softly layered color washes, diffuse window daylight, airy atmospheric perspective, subtle cyan reflections, small iridescent highlights"
+      }
+    ]
+  }
 };
 
 const EXCLUDED_LOG = [
