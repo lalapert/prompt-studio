@@ -673,21 +673,185 @@ const WORK_CATALOG = [
     anime: [
       {
         id: "FRIEREN01",
-        title: "프리렌 1 · 눈보라 앞에서 펼치는 결계",
+        title: "프리렌 01 · 눈보라 앞에서 펼치는 결계",
         category: "마법",
         shot: "wide",
         ratio: "3:2 (1248×832)",
-        tags: ["프리렌", "겨울 코트", "붉은 목도리", "결계"],
-        body: "masterpiece, best quality, 1girl, solo, frieren, sousou no frieren. Frieren stands midway across a snowbound stone bridge in a thick cream winter coat and red scarf. Her silver-white twintails and the loose scarf ends stream sideways, revealing her pointed elf ears and red earrings. She grips her staff in her left hand beside her hip and raises her open right palm at shoulder height. A pale blue hexagonal barrier catches the windblown shards ahead of her. Her green eyes stay focused on the edge of the spell. A wide three-quarter view from the bank shows her planted boots, the icy bridge arch and amber lamps glowing behind the barrier."
+        tags: ["프리렌", "결계", "붉은 목도리", "설원"],
+        body: "masterpiece, best quality, 1girl, solo, frieren, sousou no frieren. Frieren has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. On a snowbound stone bridge she grips her low staff with her left hand and raises her right palm into a pale blue hexagonal barrier. Her cream winter coat and red scarf stand out as ice breaks into translucent shapes at the edge of the spell. In a wide three-quarter view from the bank, her boots, the arch of the bridge and the amber lamps all fit. Airy blue-white daylight and sharply drawn turquoise reflections carry across the snow."
       },
       {
         id: "FRIEREN02",
-        title: "프리렌 2 · 마법서에서 튀어나온 종이 새",
-        category: "뜻밖의 장난",
+        title: "프리렌 02 · 마법서에서 튀어나온 종이 새",
+        category: "장난",
         shot: "closeup",
         ratio: "2:3 (832×1248)",
         tags: ["프리렌", "윙크", "마법서", "종이 새"],
-        body: "masterpiece, best quality, 1girl, solo, frieren, sousou no frieren. At an inn table, Frieren steadies the spine of an open grimoire with her left hand and points a finger of her right hand along its margin. A tiny folded paper bird springs out of the page toward the side of the frame. She winks at the viewer as if this were entirely intentional. A close view from the adjacent chair puts both hands and her whole face in view, including her silver-white twintails, pointed ears and red teardrop earrings. Her travel satchel rests on the bench behind the book. Candlelight glows through the paper wings."
+        body: "masterpiece, best quality, 1girl, solo, frieren, sousou no frieren. Frieren has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. At an inn table she steadies an open grimoire with her left palm and points to its margin with the right. A tiny folded paper bird springs out sideways. She gives the viewer a single playful wink, with both hands, the little bird and her face in one close view from the adjacent chair. The lantern glows through the paper wings. Lavender-blue daylight from the window adds an airy tint to the white pages and her hair."
+      },
+      {
+        id: "FRIEREN03",
+        title: "프리렌 03 · 아침 약초 가게의 저울",
+        category: "여행",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["프리렌", "약초", "시장", "정면"],
+        body: "masterpiece, best quality, 1girl, solo, frieren, sousou no frieren. Frieren has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. An outdoor herb stall is opening. She slides a small sprig toward a brass balance with her right hand while her left braces the brown-paper parcel at the near edge of the counter. One pan drops and she raises a doubtful eyebrow. From the other side at eye height, the view runs from hair through waist with both wrists clear. A pale awning diffuses morning sun and the bundles of leaves give her white cloak a mint-green bounce."
+      },
+      {
+        id: "FRIEREN04",
+        title: "프리렌 04 · 물 위에 떠오른 징검돌",
+        category: "마법",
+        shot: "wide",
+        ratio: "3:2 (1248×832)",
+        tags: ["프리렌", "강물", "징검돌", "부감"],
+        body: "masterpiece, best quality, 1girl, solo, frieren, sousou no frieren. Frieren has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. She stands on a broad stepping stone and watches the next flat stone rise from the shallows. Her left hand holds her staff upright away from her body and her right points a short distance over the water. A diagonal view from the bank above shows her full stance and a sequence of ripples opening across the turquoise river. Clear color planes in the water break into white caustic shapes and reflect soft blue light up into her cloak."
+      },
+      {
+        id: "FRIEREN05",
+        title: "프리렌 05 · 미믹 앞에서 한 번 더 고민",
+        category: "탐험",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["프리렌", "보물상자", "유적", "코믹"],
+        body: "masterpiece, best quality, 1girl, solo, frieren, sousou no frieren. Frieren has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. At an open ruin doorway she catches the edge of a small treasure chest lid with her left hand, keeping her staff low at the opposite hip. The chest's latch twitches. She draws her chin back and looks at it with dry suspicion. A side three-quarter crop through the knees includes both arms and the chest beside her. Pale turquoise daylight from the entrance gives the stone clean, simple color shapes, with one rosy reflection from the clasp."
+      },
+      {
+        id: "FRIEREN06",
+        title: "프리렌 06 · 처마 밑 망원경",
+        category: "일상",
+        shot: "closeup",
+        ratio: "2:3 (832×1248)",
+        tags: ["프리렌", "망원경", "비", "옆얼굴"],
+        body: "masterpiece, best quality, 1girl, solo, frieren, sousou no frieren. Frieren has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. Sheltering from rain, she braces a little brass telescope on the sill with her left hand and straightens its sliding section with the right. Her eyes narrow in calm concentration. A close side view at sill height shows her face, both wrists and one long elf ear against luminous rain. Blue glazing on the window casts a soft aqua wash, with warm copper reflections and thin lilac outlines around her hair."
+      },
+      {
+        id: "FRIEREN07",
+        title: "프리렌 07 · 종소리 울린 마을 광장",
+        category: "여행",
+        shot: "full",
+        ratio: "2:3 (832×1248)",
+        tags: ["프리렌", "광장", "시계탑", "아이레벨"],
+        body: "masterpiece, best quality, 1girl, solo, frieren, sousou no frieren. Frieren has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. She crosses a stone square carrying a flat satchel in her left hand and lightly holds the edge of her cloak with her right. At a bell's first ring she tilts her face toward the tower and slows. Keep her head to toe in a crosswise eye-level view from across the square. Pale pink rooftops, a cream-colored clock face and wind-tossed blue ribbons give the clear picture several bright layers."
+      },
+      {
+        id: "FRIEREN08",
+        title: "프리렌 08 · 옥상 별자리 그리기",
+        category: "마법",
+        shot: "wide",
+        ratio: "3:2 (1248×832)",
+        tags: ["프리렌", "별자리", "밤", "와이드"],
+        body: "masterpiece, best quality, 1girl, solo, frieren, sousou no frieren. Frieren has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. With her boots on a roof terrace, she has an open star chart braced on the waist-high railing in her left hand. Her right follows the first of several luminous points as a simple constellation forms in lavender air above her. A wide profile from across the terrace has room to show her full figure and the open night sky. Periwinkle reflections brighten her cloak against a clear blue-violet dusk."
+      },
+      {
+        id: "FRIEREN09",
+        title: "프리렌 09 · 첫눈 벤치의 머그컵",
+        category: "일상",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["프리렌", "첫눈", "정면", "따뜻한 머그컵"],
+        body: "masterpiece, best quality, 1girl, solo, frieren, sousou no frieren. Frieren has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. Sitting on a snowy street bench in a thick cream coat and red scarf, she cradles a steaming mug with one mitten on each side. She lifts her gaze over the rim with a quiet, curious look. Frame her directly across at seated eye height from above her hair to below both knees. Small snowflakes drift over pastel shopfronts and golden windows put soft peach bounce on the edges of the mug."
+      },
+      {
+        id: "FRIEREN10",
+        title: "프리렌 10 · 폐광에 길을 여는 꽃빛",
+        category: "마법",
+        shot: "full",
+        ratio: "2:3 (832×1248)",
+        tags: ["프리렌", "꽃술 마법", "폐광", "전신"],
+        body: "masterpiece, best quality, 1girl, solo, frieren, sousou no frieren. Frieren has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. At a mountain tunnel mouth she plants both boots on the gravel. Her right hand extends an open palm toward pale wildflowers sprouting in a line, while her left keeps the staff at her side. Her eyes soften at the first bloom. A level three-quarter shot from across the path fits her whole silhouette and the curved flowers. Mint and yellow-white reflected light spreads over the rock through crisp cel shadows."
+      }
+    ],
+    cinematic: [
+      {
+        id: "CINE-FRIEREN01",
+        title: "프리렌 01 · 눈보라 앞에서 펼치는 결계",
+        category: "마법",
+        shot: "wide",
+        ratio: "3:2 (1248×832)",
+        tags: ["프리렌", "결계", "붉은 목도리", "설원"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Frieren from Frieren: Beyond Journey's End has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Delicate facial linework, directional light, dimensional shadows and restrained highlights. From the riverbank several meters away, a wide lens just below the bridge deck looks gently up, with the stone arch and both of her boots visible. She stands in a cream winter coat, gripping the staff at her left hip and holding a pale blue hexagonal barrier with her open right palm. Her red scarf streams across a cloud of snow. Amber lamps backlight the flying flakes, with cool shadows along the stone and a narrow rim on her hair."
+      },
+      {
+        id: "CINE-FRIEREN02",
+        title: "프리렌 02 · 마법서에서 튀어나온 종이 새",
+        category: "장난",
+        shot: "closeup",
+        ratio: "2:3 (832×1248)",
+        tags: ["프리렌", "윙크", "마법서", "종이 새"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Frieren from Frieren: Beyond Journey's End has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Delicate facial linework, directional light, dimensional shadows and restrained highlights. A candle burns just beyond an open grimoire at the end of an inn table. Her left hand steadies the spine and her right guides a tiny folded paper bird rising from the margin. She winks toward the viewer. From the adjacent chair at seated eye height, her hands, face and a worn travel satchel on the bench share the crop. Warm rim light outlines her ear and the bird, while blue evening light deepens the shadows on the opposite side."
+      },
+      {
+        id: "CINE-FRIEREN03",
+        title: "프리렌 03 · 아침 약초 가게의 저울",
+        category: "여행",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["프리렌", "약초", "시장", "정면"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Frieren from Frieren: Beyond Journey's End has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Delicate facial linework, directional light, dimensional shadows and restrained highlights. At the far end of the market stall, a gap in the striped canopy puts a slash of sun across her face. She steadies a parcel with her left hand and places a tiny sprig on the nearer pan with her right. The balance tips as she looks down dryly. The shoulder-height shot across the counter includes her face, forearms and the scale. Olive shadows shape the fabric, and brass and glass jars catch pinpoint warm highlights."
+      },
+      {
+        id: "CINE-FRIEREN04",
+        title: "프리렌 04 · 물 위에 떠오른 징검돌",
+        category: "마법",
+        shot: "wide",
+        ratio: "3:2 (1248×832)",
+        tags: ["프리렌", "강물", "징검돌", "부감"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Frieren from Frieren: Beyond Journey's End has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Delicate facial linework, directional light, dimensional shadows and restrained highlights. In a wide diagonal view from the riverbank, her full silhouette is separated from the stepping stones and a burnt-gold stripe of sun. She plants her staff beside her left boot and gestures toward the stone lifting out of the water with her right. Her gaze stays level with the far bank. Wet stone surfaces glint against shaded blue current, and a narrow reflection traces the staff and the seams of her traveling cloak."
+      },
+      {
+        id: "CINE-FRIEREN05",
+        title: "프리렌 05 · 미믹 앞에서 한 번 더 고민",
+        category: "탐험",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["프리렌", "보물상자", "유적", "코믹"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Frieren from Frieren: Beyond Journey's End has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Delicate facial linework, directional light, dimensional shadows and restrained highlights. Viewed sideways from a few steps into the vaulted ruin, she leans just enough to stop a small chest lid with her left palm while the staff stays low in her right. Her expression holds between suspicion and temptation. Keep the chest at mid-thigh, with both shoulders and hands readable. A sliver of amber light cuts along the old metal latch, and cool charcoal shadow recedes through the doorway behind her."
+      },
+      {
+        id: "CINE-FRIEREN06",
+        title: "프리렌 06 · 처마 밑 망원경",
+        category: "일상",
+        shot: "closeup",
+        ratio: "2:3 (832×1248)",
+        tags: ["프리렌", "망원경", "비", "옆얼굴"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Frieren from Frieren: Beyond Journey's End has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Delicate facial linework, directional light, dimensional shadows and restrained highlights. Rain beads on a telescope left under the eaves. Her left hand anchors its brass body while her right adjusts the ring, her eyes fixed on the small seam. Seen close from the open end of the sill, the profile and both wrists share a strip of light from a screened window. Cool shadows deepen under the eaves and individual drops catch warm backlight on the dark metal."
+      },
+      {
+        id: "CINE-FRIEREN07",
+        title: "프리렌 07 · 종소리 울린 마을 광장",
+        category: "여행",
+        shot: "full",
+        ratio: "2:3 (832×1248)",
+        tags: ["프리렌", "광장", "시계탑", "아이레벨"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Frieren from Frieren: Beyond Journey's End has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Delicate facial linework, directional light, dimensional shadows and restrained highlights. The lens stays level at her eye height across the square, looking along the foot of the clock tower. She pauses between steps with a satchel low in her left hand and the hem of her cloak gathered at her right hip. Her face lifts at the bell. Leave paving under both boots. Late sun grazes the clock face and picks out the cloak edge against the cool shade between the buildings."
+      },
+      {
+        id: "CINE-FRIEREN08",
+        title: "프리렌 08 · 옥상 별자리 그리기",
+        category: "마법",
+        shot: "wide",
+        ratio: "3:2 (1248×832)",
+        tags: ["프리렌", "별자리", "밤", "와이드"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Frieren from Frieren: Beyond Journey's End has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Delicate facial linework, directional light, dimensional shadows and restrained highlights. From a few meters across a rooftop observatory, frame her in profile low in the wide image beneath a gap in the clouds. Her left palm holds the chart against the railing and her right follows a fine trail of blue points. A single lamp warms one side of the brass fittings. The rest of the terrace falls into cool depth, with a thin silver rim on her hair against the night."
+      },
+      {
+        id: "CINE-FRIEREN09",
+        title: "프리렌 09 · 첫눈 벤치의 머그컵",
+        category: "일상",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["프리렌", "첫눈", "정면", "따뜻한 머그컵"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Frieren from Frieren: Beyond Journey's End has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Delicate facial linework, directional light, dimensional shadows and restrained highlights. A warm window looks out onto the snowy bench. She sits upright in a heavy cream coat and red scarf, her mittens wrapped separately around the sides of the mug. She looks toward the viewer over the steam. From across the pavement at seated eye height, frame her face, elbows and knees, with the horizontal window trim behind. Warm edge light meets cool mauve shadow in the folds of the wool."
+      },
+      {
+        id: "CINE-FRIEREN10",
+        title: "프리렌 10 · 폐광에 길을 여는 꽃빛",
+        category: "마법",
+        shot: "full",
+        ratio: "2:3 (832×1248)",
+        tags: ["프리렌", "꽃술 마법", "폐광", "전신"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Frieren from Frieren: Beyond Journey's End has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Delicate facial linework, directional light, dimensional shadows and restrained highlights. The viewer is several meters down the path, with the underside of a timber lintel visible above her through the cave mist. She steadies the staff beside her left hip and reaches her right palm toward a growing trail of lit blossoms. Her complete stance and a band of rough gravel show beneath the shadowed beams. Warm flower light brushes her sleeve and gives way to cool depth in the tunnel."
       }
     ]
   },
@@ -696,21 +860,185 @@ const WORK_CATALOG = [
     anime: [
       {
         id: "REZE01",
-        title: "레제 1 · 카페 마감 전 각설탕 하나",
+        title: "레제 01 · 카페 마감 전 각설탕 하나",
         category: "1 or 2?",
         shot: "upper",
         ratio: "2:3 (832×1248)",
-        tags: ["레제", "카페", "앞치마", "각설탕"],
-        body: "masterpiece, best quality, 1girl, solo, reze \\(chainsaw man\\), chainsaw man. Reze has green eyes and dark violet hair tied in a loose low bun. She wears a dark cafe apron over a white blouse and props her chin on her left palm by the window. With her right hand she holds one sugar cube just above a tiny saucer as if weighing an important decision. Her eyes slide toward the viewer and the corner of her mouth curls into a lazy smile. Seen close from the next stool at table height, her face, elbows and saucer are in view. Last sunlight through a striped awning makes long bands across her sleeve and the empty counter."
+        tags: ["레제", "카페", "각설탕", "늦은 오후"],
+        body: "masterpiece, best quality, 1girl, solo, reze \\(chainsaw man\\), chainsaw man. Reze has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a cafe apron over a white blouse, she props her chin on her left palm near the window and holds one sugar cube above a pink saucer with her right hand. She gives a lazy sidelong smile. The view from the next stool keeps both elbows and the cup clear through the waist. A pale striped awning diffuses the sun, with warm peach bounce across the counter and clean lavender shadows on her sleeve."
       },
       {
         id: "REZE02",
-        title: "레제 2 · 빗속에서 터진 섬광",
+        title: "레제 02 · 빗속에서 터진 섬광",
         category: "1 or 2?",
         shot: "full",
         ratio: "2:3 (832×1248)",
-        tags: ["레제", "네온", "투명 우산", "섬광"],
-        body: "masterpiece, best quality, 1girl, solo, reze \\(chainsaw man\\), chainsaw man. Reze makes a long, decisive step through a rain-soaked alley as a bright orange shockwave lights the empty street behind her. In a charcoal raincoat and black boots, she holds a clear umbrella tilted to her left, with her right arm swinging loose by her side. Loose strands escape her dark violet bun. She looks back over the nearer shoulder with a steady green-eyed grin. The camera stands several meters away near a shop doorway at waist height, framing the canopy and both feet. Cyan signs and orange light break into streaks across the puddles."
+        tags: ["레제", "투명 우산", "네온", "섬광"],
+        body: "masterpiece, best quality, 1girl, solo, reze \\(chainsaw man\\), chainsaw man. Reze has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Fine colored linework and clean cel shading with gentle gradients within the color shapes. She makes a long step through an empty rain-soaked alley in a charcoal raincoat and black boots. Her clear umbrella tilts left in her left hand while her right arm swings at her side. She glances back with a steady grin at a bright orange shockwave. A low three-quarter view from across the alley fits both boots and the whole canopy. Violet signs and bright cyan puddles frame the clean orange wave and rose-colored spray."
+      },
+      {
+        id: "REZE03",
+        title: "레제 03 · 자전거를 세운 새벽",
+        category: "일상",
+        shot: "full",
+        ratio: "2:3 (832×1248)",
+        tags: ["레제", "자전거", "식료품", "아침빛"],
+        body: "masterpiece, best quality, 1girl, solo, reze \\(chainsaw man\\), chainsaw man. Reze has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a fitted navy cardigan and straight dark trousers, she slows beside a pastry shop with a bicycle. Her right hand holds the handlebar and her left carries a little paper bag low by her thigh. From the far curb at eye height, both shoes, the bicycle and a loose panel of clear sky all fit. She looks up when the shop opens. Pale straw sunlight reflects from the window into her face and the spokes."
+      },
+      {
+        id: "REZE04",
+        title: "레제 04 · 꽃다발에서 떨어진 한 송이",
+        category: "거리",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["레제", "꽃집", "꽃다발", "흩날리는 꽃잎"],
+        body: "masterpiece, best quality, 1girl, solo, reze \\(chainsaw man\\), chainsaw man. Reze has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Fine colored linework and clean cel shading with gentle gradients within the color shapes. Beside a pale outdoor flower stand, she braces a small bouquet against her left forearm and catches one loose blossom on her right palm. She gives the tilted petals a surprised look, green eyes wide. Frame to mid-thigh from the aisle at the level of the flower buckets. Keep both arms clear against light blue wrapping paper. Pink and cream petals scatter bright points of reflected color on her dark jacket."
+      },
+      {
+        id: "REZE05",
+        title: "레제 05 · 문 닫은 수영장에 남은 빛",
+        category: "휴식",
+        shot: "wide",
+        ratio: "3:2 (1248×832)",
+        tags: ["레제", "실내 수영장", "물 반사", "와이드"],
+        body: "masterpiece, best quality, 1girl, solo, reze \\(chainsaw man\\), chainsaw man. Reze has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Fine colored linework and clean cel shading with gentle gradients within the color shapes. Still in a light zip jacket and joggers, she sits at the far side of an indoor pool with both hands braced on the bench beside her hips. She turns a little toward the water glowing below a row of windows. A wide view from across the pool keeps her shoes and seating visible beside the luminous water. White caustic patches and lilac ceiling reflections move across the clean turquoise tile."
+      },
+      {
+        id: "REZE06",
+        title: "레제 06 · 열차가 지나간 뒤",
+        category: "여행",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["레제", "승강장", "바람", "역광"],
+        body: "masterpiece, best quality, 1girl, solo, reze \\(chainsaw man\\), chainsaw man. Reze has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a dark short coat, she stands behind the station line, holding a small ticket in her right hand and pressing the strap of her bag flat at her left shoulder. Wind from a passing silver train lifts loose strands from her bun. At shoulder height from across the platform, the crop through her knees catches an unreadable glance along the train. The window reflections form clean bands of mint, cream and lilac."
+      },
+      {
+        id: "REZE07",
+        title: "레제 07 · 바람에 밀린 간판 옆으로",
+        category: "움직임",
+        shot: "full",
+        ratio: "2:3 (832×1248)",
+        tags: ["레제", "육교", "한 걸음", "로우앵글"],
+        body: "masterpiece, best quality, 1girl, solo, reze \\(chainsaw man\\), chainsaw man. Reze has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Fine colored linework and clean cel shading with gentle gradients within the color shapes. On a pedestrian bridge, she steps sideways as a light fabric sign whips loose. Her left hand catches the rail, and her right lifts beside her ribs for balance. She wears a fitted olive jacket, dark trousers and ankle boots. The camera is across the bridge at waist height, with the sign flying away from her silhouette and both boots clearly visible. Pale teal light scatters through the fabric against a peach dusk sky."
+      },
+      {
+        id: "REZE08",
+        title: "레제 08 · 공중전화에서 끊긴 말",
+        category: "일상",
+        shot: "closeup",
+        ratio: "2:3 (832×1248)",
+        tags: ["레제", "공중전화", "옆얼굴", "손동작"],
+        body: "masterpiece, best quality, 1girl, solo, reze \\(chainsaw man\\), chainsaw man. Reze has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a white blouse and dark cardigan, she holds a telephone receiver to her right ear with her right hand. Her left palm holds one coin at chest height. Her eyes turn away as though she has lost her place in a sentence. A close three-quarter view through the open side of the booth includes her face and both hands. Light from the frosted glass casts pale cyan and rose bands across the blush of her cheek."
+      },
+      {
+        id: "REZE09",
+        title: "레제 09 · 동전 세탁소의 건조기",
+        category: "일상",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["레제", "세탁소", "따뜻한 조명", "오프센터"],
+        body: "masterpiece, best quality, 1girl, solo, reze \\(chainsaw man\\), chainsaw man. Reze has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a gray ribbed sweater and dark trousers, she stands sideways by a low folding table, smoothing a towel with her right palm while her left catches the far corner. Her gaze flicks toward a finished dryer. From a few steps away, frame her from above the bun through her thighs. Clear mint and lilac circles shine in the appliance windows, with bright clean light reflected onto her face."
+      },
+      {
+        id: "REZE10",
+        title: "레제 10 · 항구 입구에 번진 붉은 빛",
+        category: "야경",
+        shot: "wide",
+        ratio: "3:2 (1248×832)",
+        tags: ["레제", "부둣가", "물보라", "전신"],
+        body: "masterpiece, best quality, 1girl, solo, reze \\(chainsaw man\\), chainsaw man. Reze has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a dark coat with an ivory scarf, she stands with one boot forward on a harbor walkway. A distant flare sends a fan of spray above the far rail. Her right hand catches her loose scarf at the shoulder and her left reaches for the rail beside her. A wide side view shows both boots and the line of water behind them. Saturated coral spray and clean cyan reflections separate the dark silhouette from the colorful harbor."
+      }
+    ],
+    cinematic: [
+      {
+        id: "CINE-REZE01",
+        title: "레제 01 · 카페 마감 전 각설탕 하나",
+        category: "1 or 2?",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["레제", "카페", "각설탕", "늦은 오후"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Delicate facial linework, directional light, dimensional shadows and restrained highlights. She holds one sugar cube above the saucer with her right hand, chin resting on her left palm. The dark apron and white blouse are outlined against the empty cafe window. She glances toward the viewer with a quiet, crooked smile. From across the table, warm bands of late sun fall across her knuckles and the saucer. Blue-gray shadow rolls over her opposite cheek and the reflections in the glass recede behind her."
+      },
+      {
+        id: "CINE-REZE02",
+        title: "레제 02 · 빗속에서 터진 섬광",
+        category: "1 or 2?",
+        shot: "full",
+        ratio: "2:3 (832×1248)",
+        tags: ["레제", "투명 우산", "네온", "섬광"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Delicate facial linework, directional light, dimensional shadows and restrained highlights. From the open side of a shop entrance, a lens several meters back at waist height follows her long stride. She holds a clear umbrella to her left, with her right arm clear of her raincoat, and glances over her nearer shoulder. A bright orange shockwave lights the empty street behind her. Show the canopy to the pavement under both boots. Wet steel catches long orange and cyan streaks in the deeper blue of the rain."
+      },
+      {
+        id: "CINE-REZE03",
+        title: "레제 03 · 자전거를 세운 새벽",
+        category: "일상",
+        shot: "full",
+        ratio: "2:3 (832×1248)",
+        tags: ["레제", "자전거", "식료품", "아침빛"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Delicate facial linework, directional light, dimensional shadows and restrained highlights. Seen from across the street at chest height, she wheels a bicycle beside a bakery in a navy cardigan, her right hand on the handlebar and a paper bag carried low in her left. The whole frame fits from above the curls around her face to the paving below both shoes. She inclines her head toward the first lit window. Warm light skims the wheel rim and paper folds while the facade sits in cool morning shade."
+      },
+      {
+        id: "CINE-REZE04",
+        title: "레제 04 · 꽃다발에서 떨어진 한 송이",
+        category: "거리",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["레제", "꽃집", "꽃다발", "흩날리는 꽃잎"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Delicate facial linework, directional light, dimensional shadows and restrained highlights. From the dim doorway of a flower shop, a shoulder-height three-quarter shot includes her face, both hands and the flower buckets beside her. She holds a wrapped bouquet against her left arm and catches one loose blossom on her right palm. The movement leaves a gap between her hands. Late sun passes through the petals and runs across one edge of her jaw, with petrol-blue shadow under the awning."
+      },
+      {
+        id: "CINE-REZE05",
+        title: "레제 05 · 문 닫은 수영장에 남은 빛",
+        category: "휴식",
+        shot: "wide",
+        ratio: "3:2 (1248×832)",
+        tags: ["레제", "실내 수영장", "물 반사", "와이드"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Delicate facial linework, directional light, dimensional shadows and restrained highlights. An eye-level wide shot across an empty indoor pool shows her on the far bench in a zip jacket and joggers, each palm resting on a separate edge of the seat. Her head turns toward the water. Bright bands from the high windows skim the top of the rail and a thin line of reflected light reaches her jacket. The deep blue areas between the bands and the dark tile make the room feel quiet after closing."
+      },
+      {
+        id: "CINE-REZE06",
+        title: "레제 06 · 열차가 지나간 뒤",
+        category: "여행",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["레제", "승강장", "바람", "역광"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Delicate facial linework, directional light, dimensional shadows and restrained highlights. In a shoulder-height view across the platform, leave her to one side of the frame with the blurred train rushing behind her. Her right hand holds a ticket at waist height and her left steadies a shoulder strap. She looks along the moving train with a still face. Cool strips between the windows break into warm moving reflections along the collar of her coat and the metal rail."
+      },
+      {
+        id: "CINE-REZE07",
+        title: "레제 07 · 바람에 밀린 간판 옆으로",
+        category: "움직임",
+        shot: "full",
+        ratio: "2:3 (832×1248)",
+        tags: ["레제", "육교", "한 걸음", "로우앵글"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Delicate facial linework, directional light, dimensional shadows and restrained highlights. The camera is across the bridge at waist height, with the underside of its steel canopy exposed overhead. She shifts one step sideways and grips the rail with her left hand, keeping her right open by her ribs. A loose fabric sign sweeps past the far side. Both boots and the deck stay in view. Streetlamp backlight edges the sign and her dark trousers, with blue-gray shadow across the railings."
+      },
+      {
+        id: "CINE-REZE08",
+        title: "레제 08 · 공중전화에서 끊긴 말",
+        category: "일상",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["레제", "공중전화", "옆얼굴", "손동작"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Delicate facial linework, directional light, dimensional shadows and restrained highlights. Behind the weathered frame of a public phone booth, she listens to a receiver held in her right hand and turns a coin in her left near her ribs. The camera stands to the side of the open panel at eye height, including both elbows and the phone. Her tired smile fades into a still look. An amber sign reflects in the foreground glass while cool shadow separates her face from the metal enclosure."
+      },
+      {
+        id: "CINE-REZE09",
+        title: "레제 09 · 동전 세탁소의 건조기",
+        category: "일상",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["레제", "세탁소", "따뜻한 조명", "오프센터"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Delicate facial linework, directional light, dimensional shadows and restrained highlights. A row of dryer doors extends deep into the laundromat behind her. She sets a towel on a folding table with her right palm flat and the left hand holding the far edge. Her shoulders turn as she notices one dryer stop. A level three-quarter view from the end of the table shows both arms to the thighs. The light above the folding area warms the textile, leaving the circles of glass in blue shadow."
+      },
+      {
+        id: "CINE-REZE10",
+        title: "레제 10 · 항구 입구에 번진 붉은 빛",
+        category: "야경",
+        shot: "wide",
+        ratio: "3:2 (1248×832)",
+        tags: ["레제", "부둣가", "물보라", "전신"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Delicate facial linework, directional light, dimensional shadows and restrained highlights. From the landward side of the pier, a wide three-quarter composition places her below the underside of a steel roof beam, with both boots on dry planks. Her right hand catches the end of her scarf and her left settles on the rail. A distant red flare outlines the spray behind her, with the nearer dock in heavy blue shadow. She looks out steadily as wind pulls the coat and scarf toward the open water."
       }
     ]
   },
@@ -719,21 +1047,185 @@ const WORK_CATALOG = [
     anime: [
       {
         id: "MOMO01",
-        title: "아야세 모모 1 · 염력에 멈춘 자판기 캔",
+        title: "아야세 모모 01 · 염력에 멈춘 자판기 캔",
         category: "초능력",
         shot: "upper",
         ratio: "2:3 (832×1248)",
-        tags: ["모모", "로우앵글", "핑크 가디건", "자판기", "염력"],
-        body: "masterpiece, best quality, 1girl, solo, ayase momo, dandadan. Momo Ayase steps in front of a rattling vending machine, wearing a loose pink cardigan over her school uniform. Her chestnut bob and red earrings swing toward the machine. She keeps her own drink in her right hand at waist height and holds her left palm toward a row of loose cans suspended in a jade psychic glow. One brow lifts as she grins at the unexpected mess. A few steps back and off to the side, the lens looks gently upward from below her eye line. The underside of the awning stays visible overhead, with room through mid-thigh for both forearms and the arc of cans."
+        tags: ["모모", "자판기", "핑크 가디건", "로우앵글"],
+        body: "masterpiece, best quality, 1girl, solo, ayase momo, dandadan. Momo Ayase has a chestnut bob with side-swept bangs, warm brown eyes and small red earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. After school she steps in front of a vending machine in a loose pink cardigan over her uniform. Her right hand holds her soda at her waist. Her left palm faces a row of loose cans suspended in a jade psychic glow. She grins at the unexpected mess. From a few steps back and slightly below her eye line, the crop through mid-thigh includes both forearms, the cans and the underside of the awning. White display light colors the folds of the cardigan and the pastel paving."
       },
       {
         id: "MOMO02",
-        title: "아야세 모모 2 · 노을 속 횡단보도의 한 박자",
-        category: "거리 스냅",
+        title: "아야세 모모 02 · 노을 속 횡단보도의 한 박자",
+        category: "일상",
         shot: "full",
         ratio: "2:3 (832×1248)",
-        tags: ["모모", "이어폰", "손 인사", "노을", "비스듬한 시점"],
-        body: "masterpiece, best quality, 1girl, solo, ayase momo, dandadan. Momo Ayase crosses a zebra crossing at sunset, her chestnut bob blowing back and her school bag swinging behind her hip. One foot has just met a white stripe as she takes an earbud from her right ear with her right hand. Her left hand lifts in a quick wave toward a friend, her face caught in a bright, unguarded laugh. Seen diagonally from a raised landing on the far corner, the whole stride fits across two crossing stripes with street around it. The loose pink cardigan catches orange backlight while storefront shadows cut diagonally through the scene."
+        tags: ["모모", "이어폰", "손 인사", "비스듬한 시점"],
+        body: "masterpiece, best quality, 1girl, solo, ayase momo, dandadan. Momo Ayase has a chestnut bob with side-swept bangs, warm brown eyes and small red earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. Crossing at sunset in her pink cardigan and school uniform, she takes an earbud from her right ear with her right hand and waves with her left. She laughs as a shoe touches a white stripe. Seen diagonally from a raised landing at the far corner, the whole stride and the school bag swinging at her hip are in view. Bright peach backlight touches her hair and blue-violet crosswalk shadows break into clean bands."
+      },
+      {
+        id: "MOMO03",
+        title: "아야세 모모 03 · 복도에 굴러온 유령 모자",
+        category: "초능력",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["모모", "학교 복도", "염력", "놀람"],
+        body: "masterpiece, best quality, 1girl, solo, ayase momo, dandadan. Momo Ayase has a chestnut bob with side-swept bangs, warm brown eyes and small red earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. On a tiled school corridor she crouches just a little in her cardigan, both shoes planted. A floating sun hat tilts toward her. She puts her right palm toward it, with her left hand gripping the strap at her hip. A level view from down the hall includes her to the knees and catches her incredulous, wide-eyed look. Clean cyan stairwell light meets muted pink classroom light along the floating brim."
+      },
+      {
+        id: "MOMO04",
+        title: "아야세 모모 04 · 도서관에서 날아온 반납 도장",
+        category: "코믹",
+        shot: "closeup",
+        ratio: "2:3 (832×1248)",
+        tags: ["모모", "도서관", "도장", "클로즈업"],
+        body: "masterpiece, best quality, 1girl, solo, ayase momo, dandadan. Momo Ayase has a chestnut bob with side-swept bangs, warm brown eyes and small red earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. She sits at a library desk in a light cardigan, planting both hands flat on the desk as a tiny ink stamp floats between them a few inches above the return slip. Her shoulders rise in a little startle. A close crop from the chair opposite holds her face and both wrists. Soft cream daylight and mint-green shelf labels reflect along violet shadows on the paper."
+      },
+      {
+        id: "MOMO05",
+        title: "아야세 모모 05 · 간판 너머에 보인 원반",
+        category: "기묘한 거리",
+        shot: "wide",
+        ratio: "3:2 (1248×832)",
+        tags: ["모모", "야시장", "원반", "야경"],
+        body: "masterpiece, best quality, 1girl, solo, ayase momo, dandadan. Momo Ayase has a chestnut bob with side-swept bangs, warm brown eyes and small red earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a maroon windbreaker and straight blue jeans she pauses at a night stall, left hand around a paper drink cup and right hand holding a folded receipt near the other hip. She narrows her eyes at a tiny saucer-shaped light far beyond the red awning. A wide cross-street view shows her shoes, the corner of the stall and the clear sky. Magenta and lime sign reflections stay bright and distinct."
+      },
+      {
+        id: "MOMO06",
+        title: "아야세 모모 06 · 전등이 바닥으로 내려온 지하도",
+        category: "초능력",
+        shot: "full",
+        ratio: "2:3 (832×1248)",
+        tags: ["모모", "지하도", "비현실", "대칭"],
+        body: "masterpiece, best quality, 1girl, solo, ayase momo, dandadan. Momo Ayase has a chestnut bob with side-swept bangs, warm brown eyes and small red earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. She stops in the center of an underpass in her uniform and pink cardigan. Translucent rectangles from the ceiling lamps float just above the floor. She cups her palms outward at either side of her waist as she feels the anomaly and frowns. A full-length front view from several paces back fits both shoes between the mint-blue shapes. The bright reflections and clear geometric shadow shapes pull the eye down the passage."
+      },
+      {
+        id: "MOMO07",
+        title: "아야세 모모 07 · 현관의 타코야키를 지켜라",
+        category: "일상",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["모모", "현관", "간식", "웃음"],
+        body: "masterpiece, best quality, 1girl, solo, ayase momo, dandadan. Momo Ayase has a chestnut bob with side-swept bangs, warm brown eyes and small red earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. At the threshold she balances a takoyaki tray in her left palm and steadies a slipping paper lid with her right. In a mint cotton tee and straight denim, she laughs at the near miss. A level view from the garden steps includes both hands and her outfit through mid-thigh. A painted tile wall and warm pink light from the kitchen brighten the clean color shapes."
+      },
+      {
+        id: "MOMO08",
+        title: "아야세 모모 08 · 체육관에 멈춰 선 공",
+        category: "초능력",
+        shot: "wide",
+        ratio: "3:2 (1248×832)",
+        tags: ["모모", "체육관", "공", "와이드"],
+        body: "masterpiece, best quality, 1girl, solo, ayase momo, dandadan. Momo Ayase has a chestnut bob with side-swept bangs, warm brown eyes and small red earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a white school track tee and navy track pants, she takes a wide stance on a painted court. Her left hand points toward a baseball stopped in a clear green halo and her right extends sideways for balance. A side three-quarter view from across the court fits both sneakers, her open stance and the suspended ball at chest height. Pale gold window light and mint reflections make the ball and floor markings pop."
+      },
+      {
+        id: "MOMO09",
+        title: "아야세 모모 09 · 책방 벤치에서 접은 부적",
+        category: "일상",
+        shot: "closeup",
+        ratio: "2:3 (832×1248)",
+        tags: ["모모", "부적", "책방", "무표정"],
+        body: "masterpiece, best quality, 1girl, solo, ayase momo, dandadan. Momo Ayase has a chestnut bob with side-swept bangs, warm brown eyes and small red earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. At a small bookshop table she holds a piece of red paper flat with her left hand, pressing a fold with the right. She makes a stubborn pout at the uneven edge. A close view from a neighboring chair shows her face, jacket cuffs and both hands. Cream shelf light creates a bright wash and the red paper reflects pink into the blue shadows below her fingers."
+      },
+      {
+        id: "MOMO10",
+        title: "아야세 모모 10 · 달아나는 골목의 그림자",
+        category: "움직임",
+        shot: "full",
+        ratio: "2:3 (832×1248)",
+        tags: ["모모", "골목", "달리기", "측면"],
+        body: "masterpiece, best quality, 1girl, solo, ayase momo, dandadan. Momo Ayase has a chestnut bob with side-swept bangs, warm brown eyes and small red earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. She rushes across a residential lane in her pink cardigan and school uniform. Her right hand holds the bag strap at her shoulder and her left swings back clear of her hips. A stripe of shadow races just ahead of her feet, and her startled mouth opens in a laugh. A sideways three-quarter view from across the lane shows the whole stride. Early morning light brings mint-blue bounce into the sharp roof shadows."
+      }
+    ],
+    cinematic: [
+      {
+        id: "CINE-MOMO01",
+        title: "아야세 모모 01 · 염력에 멈춘 자판기 캔",
+        category: "초능력",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["모모", "자판기", "핑크 가디건", "로우앵글"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Momo Ayase from Dandadan has a chestnut bob with side-swept bangs, warm brown eyes and small red earrings. Delicate facial linework, directional light, dimensional shadows and restrained highlights. The camera sits by the open end of the awning several paces away, looking gently up with the underside in view. In her pink cardigan and school uniform she holds a single can at her right hip and raises her left palm toward the cans stopped in a jade psychic glow. Her shoulders and hands fit through mid-thigh and her eyebrows lift in amusement. The hard light of the vending machine edges the metal cylinders and falls across blue shadow down the street."
+      },
+      {
+        id: "CINE-MOMO02",
+        title: "아야세 모모 02 · 노을 속 횡단보도의 한 박자",
+        category: "일상",
+        shot: "full",
+        ratio: "2:3 (832×1248)",
+        tags: ["모모", "이어폰", "손 인사", "비스듬한 시점"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Momo Ayase from Dandadan has a chestnut bob with side-swept bangs, warm brown eyes and small red earrings. Delicate facial linework, directional light, dimensional shadows and restrained highlights. From a broad landing above the opposite curb, a diagonal full-length shot catches her crossing the road. She takes an earbud from her right ear with her right hand and lifts her left in a quick wave. Her school bag swings beside the pink cardigan. Leave space around both shoes. Sharp yellow light travels along one side of her bob, with deep storefront shadow carving an angle across the asphalt."
+      },
+      {
+        id: "CINE-MOMO03",
+        title: "아야세 모모 03 · 복도에 굴러온 유령 모자",
+        category: "초능력",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["모모", "학교 복도", "염력", "놀람"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Momo Ayase from Dandadan has a chestnut bob with side-swept bangs, warm brown eyes and small red earrings. Delicate facial linework, directional light, dimensional shadows and restrained highlights. From several meters down a mostly dark school hall, the lens frames her through the knees. She stands with one knee bent, right palm open toward a hat hovering in the stairwell light and left hand holding her school bag at her hip. Her head pulls back in surprise. The corridor tile shows sharp pool reflections under the hat, and blue shadow extends between spaced fluorescent fixtures."
+      },
+      {
+        id: "CINE-MOMO04",
+        title: "아야세 모모 04 · 도서관에서 날아온 반납 도장",
+        category: "코믹",
+        shot: "closeup",
+        ratio: "2:3 (832×1248)",
+        tags: ["모모", "도서관", "도장", "클로즈업"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Momo Ayase from Dandadan has a chestnut bob with side-swept bangs, warm brown eyes and small red earrings. Delicate facial linework, directional light, dimensional shadows and restrained highlights. At the end of a dim library aisle, a narrow window beam reaches her face and the return slip beneath a floating ink stamp. Seen across the table at seated eye height, she pulls her chin back and spreads both palms on separate sides of the paper. Her gaze follows the stamp. Warm wood and blue shade give the shot depth beyond the shelf edge."
+      },
+      {
+        id: "CINE-MOMO05",
+        title: "아야세 모모 05 · 간판 너머에 보인 원반",
+        category: "기묘한 거리",
+        shot: "full",
+        ratio: "2:3 (832×1248)",
+        tags: ["모모", "야시장", "원반", "야경"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Momo Ayase from Dandadan has a chestnut bob with side-swept bangs, warm brown eyes and small red earrings. Delicate facial linework, directional light, dimensional shadows and restrained highlights. From across the curb, at waist height, the lens looks up under the awning and past her full stance to a tiny saucer-shaped light above the roof. Her left hand holds the paper cup low and her right closes around a receipt by her hip, the windbreaker still. Warm sign light runs along her jaw and the lettering behind her melts into deep blue shadow."
+      },
+      {
+        id: "CINE-MOMO06",
+        title: "아야세 모모 06 · 전등이 바닥으로 내려온 지하도",
+        category: "초능력",
+        shot: "full",
+        ratio: "2:3 (832×1248)",
+        tags: ["모모", "지하도", "비현실", "대칭"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Momo Ayase from Dandadan has a chestnut bob with side-swept bangs, warm brown eyes and small red earrings. Delicate facial linework, directional light, dimensional shadows and restrained highlights. Level with her shoulder from the opposite end of the tunnel, the frame includes the whole stance on pale tile. Two floating reflections hang low while she opens both hands away from her sides at waist height. She watches them carefully. Long blue shadows extend behind her and the hard edges of the light on the floor contrast with softly shaded folds in her pink cardigan."
+      },
+      {
+        id: "CINE-MOMO07",
+        title: "아야세 모모 07 · 현관의 타코야키를 지켜라",
+        category: "일상",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["모모", "현관", "간식", "웃음"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Momo Ayase from Dandadan has a chestnut bob with side-swept bangs, warm brown eyes and small red earrings. Delicate facial linework, directional light, dimensional shadows and restrained highlights. Seen from the garden path at her eye height, she stands in the doorway in a cotton tee and jeans. Her left hand supports a paper tray while her right settles the loose lid. A quick laugh lights her eyes. Both forearms remain in the view to mid-thigh, with warm light spilling past her shoes. Deep blue foliage frames an amber line along the doorway and her hair."
+      },
+      {
+        id: "CINE-MOMO08",
+        title: "아야세 모모 08 · 체육관에 멈춰 선 공",
+        category: "초능력",
+        shot: "wide",
+        ratio: "3:2 (1248×832)",
+        tags: ["모모", "체육관", "공", "와이드"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Momo Ayase from Dandadan has a chestnut bob with side-swept bangs, warm brown eyes and small red earrings. Delicate facial linework, directional light, dimensional shadows and restrained highlights. The opposite court boundary gives the lens room to see her from head to sneakers at waist height, with the underside of the bleachers visible behind her. She holds her open left hand toward a ball caught in a green halo at chest level and keeps the other arm out to balance. Shadows of the roof trusses cut dark bands across the polished floor, and green bounce separates her white track tee from the stands."
+      },
+      {
+        id: "CINE-MOMO09",
+        title: "아야세 모모 09 · 책방 벤치에서 접은 부적",
+        category: "일상",
+        shot: "closeup",
+        ratio: "2:3 (832×1248)",
+        tags: ["모모", "부적", "책방", "무표정"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Momo Ayase from Dandadan has a chestnut bob with side-swept bangs, warm brown eyes and small red earrings. Delicate facial linework, directional light, dimensional shadows and restrained highlights. Near the end of a wooden bench, she presses the edge of a paper charm with her right thumb while her left palm holds the sheet on the table. The uneven crease makes her frown in concentration. A close oblique view catches both hands and her face under a warm reading lamp. Cool light from a small window reaches the far shelf in the background."
+      },
+      {
+        id: "CINE-MOMO10",
+        title: "아야세 모모 10 · 달아나는 골목의 그림자",
+        category: "움직임",
+        shot: "full",
+        ratio: "2:3 (832×1248)",
+        tags: ["모모", "골목", "달리기", "측면"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Momo Ayase from Dandadan has a chestnut bob with side-swept bangs, warm brown eyes and small red earrings. Delicate facial linework, directional light, dimensional shadows and restrained highlights. From across the lane at waist height, she runs sideways through a single band of sun. Her hand holds her bag strap on one side and the opposite arm swings back as she glances down at an odd moving shadow. Show the complete stride and pavement under both shoes, with the underside of a porch canopy above. Deep blue pockets between the houses make the warm light across her face feel sudden."
       }
     ]
   },
@@ -742,21 +1234,185 @@ const WORK_CATALOG = [
     anime: [
       {
         id: "ELLEN01",
-        title: "엘렌 조 1 · 얼어붙는 물 위 전투",
+        title: "엘렌 조 01 · 얼어붙는 물 위 전투",
         category: "얼음 전투",
         shot: "wide",
         ratio: "3:2 (1248×832)",
-        tags: ["엘렌 조", "메이드복", "막대사탕", "상어 꼬리", "얼음"],
-        body: "masterpiece, best quality, 1girl, solo, ellen joe, zenless zone zero. Ellen Joe skids across the shallow water of an empty station atrium in her black-and-white Victoria Housekeeping maid uniform. Her short black bob flashes crimson at the edges and her large shark tail arcs in the opposite direction to the spray. She holds her closed oversized mechanical shears diagonally beside her with both hands spaced on the handle. Frost blooms along her path. A lollipop sits at the corner of her mouth and her red eyes keep their familiar half-lidded stare. A wide lateral view from the dry side of the atrium shows her boots, the full tail and ice catching the cold station lights."
+        tags: ["엘렌 조", "메이드복", "막대사탕", "얼음"],
+        body: "masterpiece, best quality, 1girl, solo, ellen joe, zenless zone zero. Ellen Joe has a short black bob with crimson underlayers, red eyes and a large shark tail. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In her black-and-white Victoria Housekeeping maid uniform, she skids through shallow water in an empty station atrium. Her hands are spaced on the handle of her closed oversized mechanical shears, and a lollipop sits at the corner of her mouth. Frost blooms along her path as her tail arcs away from the spray. A wide lateral view includes both boots and the full tail. Saturated ice-blue and lilac color planes lead across the clean white spray."
       },
       {
         id: "ELLEN02",
-        title: "엘렌 조 2 · 최고점 찍고도 무표정",
+        title: "엘렌 조 02 · 최고점 찍고도 무표정",
         category: "일상",
         shot: "upper",
         ratio: "2:3 (832×1248)",
-        tags: ["엘렌 조", "후드티", "교복 스커트", "스마트폰", "게임"],
-        body: "masterpiece, best quality, 1girl, solo, ellen joe, zenless zone zero. Ellen Joe lounges on her stomach across a rumpled bed in a loose gray hoodie and pleated school skirt. Both elbows rest on the mattress as she holds a phone at chest height with her left hand and taps a game result with her right thumb. Her red eyes narrow with barely visible satisfaction, while her shark tail nudges a mint cushion off the far corner. Camera at pillow height from the open side, with her face and both hands clear. Cool screen light reaches the crimson underside of her black bob, against the amber light of a bedside lamp."
+        tags: ["엘렌 조", "후드티", "교복 스커트", "스마트폰"],
+        body: "masterpiece, best quality, 1girl, solo, ellen joe, zenless zone zero. Ellen Joe has a short black bob with crimson underlayers, red eyes and a large shark tail. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a gray hoodie and pleated school skirt, she lounges on her stomach across a rumpled bed. Her elbows rest on the mattress while her left hand holds a phone and her right thumb taps the game result. Her red eyes narrow a little as her tail nudges a cushion off the far side. From pillow height, show her face and both hands. Soft blue screen light and pale lavender bedding cast pastel color onto the folds of the hoodie."
+      },
+      {
+        id: "ELLEN03",
+        title: "엘렌 조 03 · 오락실 표정은 진지하게",
+        category: "코믹",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["엘렌 조", "오락실", "집게", "보상"],
+        body: "masterpiece, best quality, 1girl, solo, ellen joe, zenless zone zero. Ellen Joe has a short black bob with crimson underlayers, red eyes and a large shark tail. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a cobalt hoodie and dark cargo trousers, she presses one button on a claw machine with her right hand and keeps her left on the joystick. She stares half-lidded at a toy shark inside. The pane sits to one side and her tail curves along the aisle. From a side angle through the knees, pink cabinet light and bright aqua reflections add small clear highlights along her bangs and both control knobs."
+      },
+      {
+        id: "ELLEN04",
+        title: "엘렌 조 04 · 미끄러진 찻잔 받치기",
+        category: "일상",
+        shot: "closeup",
+        ratio: "2:3 (832×1248)",
+        tags: ["엘렌 조", "메이드복", "찻잔", "표정"],
+        body: "masterpiece, best quality, 1girl, solo, ellen joe, zenless zone zero. Ellen Joe has a short black bob with crimson underlayers, red eyes and a large shark tail. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In her maid uniform she stands at a kitchen counter. Her right hand steadies a sliding cup and her left catches the saucer below it. The brief surprise in her red eyes is visible above the edge of the cup. A close view from the end of the counter makes room for both wrists. Cream window light and pale cinnamon reflections define the porcelain and black uniform with clean edged shadows."
+      },
+      {
+        id: "ELLEN05",
+        title: "엘렌 조 05 · 얼음 계단 두 칸 내려오기",
+        category: "얼음 전투",
+        shot: "full",
+        ratio: "2:3 (832×1248)",
+        tags: ["엘렌 조", "계단", "공중", "로우앵글"],
+        body: "masterpiece, best quality, 1girl, solo, ellen joe, zenless zone zero. Ellen Joe has a short black bob with crimson underlayers, red eyes and a large shark tail. Fine colored linework and clean cel shading with gentle gradients within the color shapes. She makes a short jump down two frozen steps in her maid uniform and black boots. Her left hand holds her folded shears alongside her thigh and her right opens outward for balance. Her tail follows the curve of the steps behind her. View from several strides away at knee height, with the landing below both feet. Icy cyan highlights slice through clear lavender shadows, and a small curl of frost marks the leap."
+      },
+      {
+        id: "ELLEN06",
+        title: "엘렌 조 06 · 새벽 수조의 물결",
+        category: "근무 중",
+        shot: "wide",
+        ratio: "3:2 (1248×832)",
+        tags: ["엘렌 조", "대형 수조", "메이드복", "와이드"],
+        body: "masterpiece, best quality, 1girl, solo, ellen joe, zenless zone zero. Ellen Joe has a short black bob with crimson underlayers, red eyes and a large shark tail. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In her maid uniform she pauses on the dry path beside a floor-to-ceiling aquarium. She holds a folded cleaning cloth by her right thigh and rests her left palm on the top of a low rail. Her red eyes follow the passing fish. A wide level view includes her boots and tail silhouette, with large, bright turquoise caustic shapes gathered on the pale floor."
+      },
+      {
+        id: "ELLEN07",
+        title: "엘렌 조 07 · 전철 창에 비친 스티커",
+        category: "통학길",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["엘렌 조", "전철", "이어폰 케이스", "앉은 눈높이"],
+        body: "masterpiece, best quality, 1girl, solo, ellen joe, zenless zone zero. Ellen Joe has a short black bob with crimson underlayers, red eyes and a large shark tail. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a short gray jacket and school skirt, she sits on a train seat holding a headphone case open on her left palm while her right hand peels a star sticker from the lid. Her tail rests along the far edge of the seat. A seated eye-level view from across the aisle includes her knees, case and the passing white station signs. Clear sky-blue reflections run along her hands."
+      },
+      {
+        id: "ELLEN08",
+        title: "엘렌 조 08 · 편의점 냉동고 앞 마지막 아이스바",
+        category: "일상",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["엘렌 조", "아이스바", "편의점", "시선"],
+        body: "masterpiece, best quality, 1girl, solo, ellen joe, zenless zone zero. Ellen Joe has a short black bob with crimson underlayers, red eyes and a large shark tail. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a charcoal hoodie, she leans an inch toward the open freezer, right hand holding the handle and left lifting the last ice pop by the packet. She gives it a satisfied sideways glance. Keep her head through mid-thigh and tail curve visible from a few steps along the aisle. Cool white bounce from the freezer colors her cuffs in crisp cyan, with coral tags across the shelves."
+      },
+      {
+        id: "ELLEN09",
+        title: "엘렌 조 09 · 옥상에서 날아간 휴지",
+        category: "휴식",
+        shot: "full",
+        ratio: "2:3 (832×1248)",
+        tags: ["엘렌 조", "옥상", "바람", "전신"],
+        body: "masterpiece, best quality, 1girl, solo, ellen joe, zenless zone zero. Ellen Joe has a short black bob with crimson underlayers, red eyes and a large shark tail. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a light track jacket, dark tapered trousers and sneakers, she stops sideways on a rooftop. A napkin lifts from the bench. Her right hand catches the napkin and her left palm rests on the seat for balance. Her tail turns out behind her boot and she follows the paper with a bored squint. From across the roof at waist height, include both shoes and the bench. Bright blue sky and white edge light color her hair."
+      },
+      {
+        id: "ELLEN10",
+        title: "엘렌 조 10 · 빗속 정류장에 그린 상어",
+        category: "일상",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["엘렌 조", "비", "정류장", "유리"],
+        body: "masterpiece, best quality, 1girl, solo, ellen joe, zenless zone zero. Ellen Joe has a short black bob with crimson underlayers, red eyes and a large shark tail. Fine colored linework and clean cel shading with gentle gradients within the color shapes. Wearing a gray rain jacket and dark school skirt, she draws a tiny shark on a misted shelter window with her right fingertip. Her left hand holds a folded umbrella away from her other hip. The tail remains visible beside her, echoing the sketch. From the dry end of the shelter, frame her face and both arms to mid-thigh. A distant mint route display shines through the fine rain in pale violet shadows."
+      }
+    ],
+    cinematic: [
+      {
+        id: "CINE-ELLEN01",
+        title: "엘렌 조 01 · 얼어붙는 물 위 전투",
+        category: "얼음 전투",
+        shot: "wide",
+        ratio: "3:2 (1248×832)",
+        tags: ["엘렌 조", "메이드복", "막대사탕", "얼음"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Ellen Joe from Zenless Zone Zero has a short black bob with crimson underlayers, red eyes and a large shark tail. Delicate facial linework, directional light, dimensional shadows and restrained highlights. The lens is across the atrium at waist height, with both boots and the tail visible through a low cloud of spray. She holds the closed mechanical shears with two spaced hands in her Victoria Housekeeping uniform, half-lidded and keeping the lollipop at the corner of her mouth. Frost blooms along her path. The same overhead light gives the wet floor a narrow highlight and brings the apron and metal blades out of the blue station shadow."
+      },
+      {
+        id: "CINE-ELLEN02",
+        title: "엘렌 조 02 · 최고점 찍고도 무표정",
+        category: "일상",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["엘렌 조", "후드티", "교복 스커트", "스마트폰"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Ellen Joe from Zenless Zone Zero has a short black bob with crimson underlayers, red eyes and a large shark tail. Delicate facial linework, directional light, dimensional shadows and restrained highlights. From the open side of the bed at pillow height, frame her face, arms and the fall of her hoodie across the mattress. She holds a phone in her left hand and taps the result with her right thumb, both elbows supported. Her tail pushes a cushion away behind her. Light from the screen reaches her eyes and crimson underlayers, with warm edge light from a side lamp, cool bedding shadows and a soft fold in the foreground for depth."
+      },
+      {
+        id: "CINE-ELLEN03",
+        title: "엘렌 조 03 · 오락실 표정은 진지하게",
+        category: "코믹",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["엘렌 조", "오락실", "집게", "보상"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Ellen Joe from Zenless Zone Zero has a short black bob with crimson underlayers, red eyes and a large shark tail. Delicate facial linework, directional light, dimensional shadows and restrained highlights. From one machine over, the viewer sees her face and both hands above the control board, with the shark tail following the open side of the aisle. In a blue hoodie and dark trousers, she watches a toy shark with her right index finger on the button and her left on the joystick. Hot-pink light from the glass catches only the edge of the toy and the cuff, leaving a soft cool shadow across her cheek."
+      },
+      {
+        id: "CINE-ELLEN04",
+        title: "엘렌 조 04 · 미끄러진 찻잔 받치기",
+        category: "일상",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["엘렌 조", "메이드복", "찻잔", "표정"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Ellen Joe from Zenless Zone Zero has a short black bob with crimson underlayers, red eyes and a large shark tail. Delicate facial linework, directional light, dimensional shadows and restrained highlights. The camera looks along the kitchen counter at shoulder height. Her fingers settle on a cup with her right hand, and the left keeps the saucer steady. Both forearms are visible just below her chest, with a faint raise of one eyebrow. Cool daylight falls through a high kitchen window and grazes the wet porcelain, while the white apron picks up a soft warm reflection from a brass shelf."
+      },
+      {
+        id: "CINE-ELLEN05",
+        title: "엘렌 조 05 · 얼음 계단 두 칸 내려오기",
+        category: "얼음 전투",
+        shot: "full",
+        ratio: "2:3 (832×1248)",
+        tags: ["엘렌 조", "계단", "공중", "로우앵글"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Ellen Joe from Zenless Zone Zero has a short black bob with crimson underlayers, red eyes and a large shark tail. Delicate facial linework, directional light, dimensional shadows and restrained highlights. From across the lower landing, a moderately low lens shows the underside of the stair rail and both boots in the gap above the next step. Ellen holds the closed shears low in her left hand and opens the other arm for balance, with her tail following behind against the darker wall. Cool strips of light catch the apron and the wet metal. Small ice shards glint in the shadows along her landing path."
+      },
+      {
+        id: "CINE-ELLEN06",
+        title: "엘렌 조 06 · 새벽 수조의 물결",
+        category: "근무 중",
+        shot: "wide",
+        ratio: "3:2 (1248×832)",
+        tags: ["엘렌 조", "대형 수조", "메이드복", "와이드"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Ellen Joe from Zenless Zone Zero has a short black bob with crimson underlayers, red eyes and a large shark tail. Delicate facial linework, directional light, dimensional shadows and restrained highlights. The aquarium's low rail runs horizontally behind her at waist height. A wide side view from the other path includes her full figure and tail. She holds a folded cloth in the right hand and rests the left lightly on the rail as she watches a school of fish pass. Blue light from the water moves across the black fabric and the pale floor in deep overlapping layers."
+      },
+      {
+        id: "CINE-ELLEN07",
+        title: "엘렌 조 07 · 전철 창에 비친 스티커",
+        category: "통학길",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["엘렌 조", "전철", "이어폰 케이스", "앉은 눈높이"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Ellen Joe from Zenless Zone Zero has a short black bob with crimson underlayers, red eyes and a large shark tail. Delicate facial linework, directional light, dimensional shadows and restrained highlights. Seen across the aisle at seated eye height, she balances an open case in her left palm and lifts a crooked sticker from its edge with the right. The collar of her jacket stays loose. Her tail rests against the blue seat beyond the elbow. A passing station light picks out the edge of her black bob and each finger, and the dark glass carries long blurred reflections behind."
+      },
+      {
+        id: "CINE-ELLEN08",
+        title: "엘렌 조 08 · 편의점 냉동고 앞 마지막 아이스바",
+        category: "일상",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["엘렌 조", "아이스바", "편의점", "시선"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Ellen Joe from Zenless Zone Zero has a short black bob with crimson underlayers, red eyes and a large shark tail. Delicate facial linework, directional light, dimensional shadows and restrained highlights. A distant view down the aisle puts the freezer open to her left and the tail resting clear of the cabinet. She keeps her right hand on the door handle and takes one wrapped ice pop in her left at waist height. Her mouth barely moves in satisfaction. The narrow freezer light lifts the face and label out of a dark blue wall, with smooth specular bands across the glass behind her."
+      },
+      {
+        id: "CINE-ELLEN09",
+        title: "엘렌 조 09 · 옥상에서 날아간 휴지",
+        category: "휴식",
+        shot: "full",
+        ratio: "2:3 (832×1248)",
+        tags: ["엘렌 조", "옥상", "바람", "전신"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Ellen Joe from Zenless Zone Zero has a short black bob with crimson underlayers, red eyes and a large shark tail. Delicate facial linework, directional light, dimensional shadows and restrained highlights. The camera stands several steps across the roof at waist height, with the underside of the bench slat visible against both planted shoes. Ellen catches a drifting napkin in her right hand and steadies her left palm on the bench. Her tail forms a separate arc behind her ankles. A streak of warm rooftop light catches fine fabric creases and the lifted paper against cool shade below the parapet."
+      },
+      {
+        id: "CINE-ELLEN10",
+        title: "엘렌 조 10 · 빗속 정류장에 그린 상어",
+        category: "일상",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["엘렌 조", "비", "정류장", "유리"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Ellen Joe from Zenless Zone Zero has a short black bob with crimson underlayers, red eyes and a large shark tail. Delicate facial linework, directional light, dimensional shadows and restrained highlights. The view from the far shelter post holds her to mid-thigh in three-quarter profile. She traces a tiny shark in condensation with her right fingertip and holds a closed umbrella in her left. The real tail curves beside her legs. An arriving bus casts warm headlight reflections across the rain and the edge of the sketch. The figure catches a small, cold side light under the shelter."
       }
     ]
   },
@@ -765,21 +1421,185 @@ const WORK_CATALOG = [
     anime: [
       {
         id: "FIREFLY01",
-        title: "반디 1 · 불꽃 아래 샘으로 변신",
+        title: "반디 01 · 불꽃 아래 샘으로 변신",
         category: "변신",
         shot: "wide",
         ratio: "3:2 (1248×832)",
         tags: ["반디", "불꽃놀이", "난간", "샘 아머"],
-        body: "masterpiece, best quality, 1girl, solo, firefly \\(honkai: star rail\\), honkai: star rail. Firefly stands at a riverside observation deck in her white-and-green outfit and orange neckerchief. Silver hair with pale teal ends whips in the wind behind her dark hairband. Mint-green light draws the first pieces of her SAM armor around her bent left forearm while her right hand extends back toward the viewer at waist height. She meets the viewer's eyes over her nearer shoulder with quiet resolve. A wide three-quarter composition from across the deck leaves room around her figure and the railing. Coral fireworks scatter across the night sky, glowing warm against the green armor light."
+        body: "masterpiece, best quality, 1girl, solo, firefly \\(honkai: star rail\\), honkai: star rail. Firefly has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Fine colored linework and clean cel shading with gentle gradients within the color shapes. She stands by a riverside railing in her white-and-green outfit and orange neckerchief. Mint light draws the first pieces of SAM armor around her bent left forearm. Her open right hand extends toward the viewer at waist height as she looks back over her nearer shoulder. A wide three-quarter view across the deck leaves room around her whole stance and the sky. Coral and gold fireworks outline her silver hair, with green color reflected across the cel shadows."
       },
       {
         id: "FIREFLY02",
-        title: "반디 2 · 케이크 위 딸기 구조",
-        category: "카페",
+        title: "반디 02 · 케이크 위 딸기 구조",
+        category: "일상",
         shot: "upper",
         ratio: "2:3 (832×1248)",
-        tags: ["반디", "케이크", "테이블 눈높이", "수줍은 웃음"],
-        body: "masterpiece, best quality, 1girl, solo, firefly \\(honkai: star rail\\), honkai: star rail. Firefly sits opposite the viewer in a cafe booth, with her pale-teal-tipped silver hair tucked behind a dark hairband. She wears a cream blouse with green trim and a little orange neckerchief. A strawberry rolls off her cake and she catches it on her dessert spoon with her right hand while holding the saucer still with her left. Her blue-violet eyes lift with a shy, surprised laugh at the tiny rescue. Seen from the opposite seat, the frame includes her face and both hands above the table. Colored reflections from a passing streetcar travel across the window behind her."
+        tags: ["반디", "케이크", "카페", "수줍은 웃음"],
+        body: "masterpiece, best quality, 1girl, solo, firefly \\(honkai: star rail\\), honkai: star rail. Firefly has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Fine colored linework and clean cel shading with gentle gradients within the color shapes. At a cafe booth in a cream blouse with green trim, she catches a rolling strawberry in a dessert spoon with her right hand and steadies its saucer with her left. She looks up with a sheepish smile at the tiny rescue. The opposite seat's eye-level view includes her face and both hands on the table. Candied pink and blue window reflections give the white plate and shadows a clear pastel color."
+      },
+      {
+        id: "FIREFLY03",
+        title: "반디 03 · 유리병 밖으로 날아간 반딧불",
+        category: "휴식",
+        shot: "closeup",
+        ratio: "2:3 (832×1248)",
+        tags: ["반디", "반딧불", "유리병", "클로즈업"],
+        body: "masterpiece, best quality, 1girl, solo, firefly \\(honkai: star rail\\), honkai: star rail. Firefly has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Fine colored linework and clean cel shading with gentle gradients within the color shapes. On a roof garden she supports a tiny jar in her left palm at upper-chest height and lifts its lid with her right. One firefly appears just above the opening and her lips part in surprise. A close view from beside a planter includes both wrists, her whole face and the floating light. Peach sunset and pastel-green reflections make the jar, her fingers and the blue tones in her hair distinct."
+      },
+      {
+        id: "FIREFLY04",
+        title: "반디 04 · 중력이 잠깐 멈춘 관측실",
+        category: "무중력",
+        shot: "wide",
+        ratio: "3:2 (1248×832)",
+        tags: ["반디", "우주선", "부유", "와이드"],
+        body: "masterpiece, best quality, 1girl, solo, firefly \\(honkai: star rail\\), honkai: star rail. Firefly has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a teal-lined white flight jacket and straight gray trousers she drifts a little above the floor of an observation room. Her left hand holds a loop on the wall beside her shoulder, and her right catches a floating notebook at waist height. She looks out the porthole with startled delight. A wide side view keeps both boots separated from the floor and the view of the pastel violet planet open beside her."
+      },
+      {
+        id: "FIREFLY05",
+        title: "반디 05 · 전차가 지나가는 대합실",
+        category: "일상",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["반디", "도시 전차", "여행 가방", "창빛"],
+        body: "masterpiece, best quality, 1girl, solo, firefly \\(honkai: star rail\\), honkai: star rail. Firefly has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Fine colored linework and clean cel shading with gentle gradients within the color shapes. She stands by the transit hall window holding a small canvas travel bag low in her right hand and resting her left fingertips against the horizontal rail at her waist. She follows a passing electric streetcar with a calm smile. In a view from the end of the window at shoulder height, her hair through her thighs stays visible. Milky morning light and cobalt window reflections keep the cream and teal outfit clear."
+      },
+      {
+        id: "FIREFLY06",
+        title: "반디 06 · 빈 극장의 무대 조명",
+        category: "조용한 순간",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["반디", "빈 무대", "커튼", "조명"],
+        body: "masterpiece, best quality, 1girl, solo, firefly \\(honkai: star rail\\), honkai: star rail. Firefly has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Fine colored linework and clean cel shading with gentle gradients within the color shapes. She stands just inside an old theater in a fitted teal cardigan and ivory blouse. She holds a program at her left hip and cups her right hand beside her face as a single stage light snaps on. Her eyebrows lift. From several seats away at waist height, the crop through the knees keeps both arms clear. Bright peach and pale violet light separate the stiff folds of the curtain and her silver hair."
+      },
+      {
+        id: "FIREFLY07",
+        title: "반디 07 · 다리 위로 퍼진 초록 방벽",
+        category: "전투",
+        shot: "wide",
+        ratio: "3:2 (1248×832)",
+        tags: ["반디", "초록 방벽", "통로", "전신"],
+        body: "masterpiece, best quality, 1girl, solo, firefly \\(honkai: star rail\\), honkai: star rail. Firefly has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Fine colored linework and clean cel shading with gentle gradients within the color shapes. She plants both boots on an open metal causeway, her left palm pressed against a chest-high energy surface and her right hand hooked around a rail. Mint arcs spread out in a broad fan while bright particles drift away from the path. A wide view from across the empty walkway places her in profile and shows both hands and the whole stance. Light teal bands reflect through the clean silver color fields of her forearm armor."
+      },
+      {
+        id: "FIREFLY08",
+        title: "반디 08 · 유리온실에서 털어낸 물방울",
+        category: "일상",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["반디", "온실", "물방울", "자연광"],
+        body: "masterpiece, best quality, 1girl, solo, firefly \\(honkai: star rail\\), honkai: star rail. Firefly has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Fine colored linework and clean cel shading with gentle gradients within the color shapes. She stands beside a greenhouse aisle in a cream shirt and green trousers. Her left hand holds a small watering can at hip height while her right lightly lifts the edge of a leaf above the bench. A drop rolls away and she smiles at where it lands. The view from a few steps across the aisle fits her to mid-thigh. Soft daylight and green reflected color make the wet leaf and silver-teal hair glow."
+      },
+      {
+        id: "FIREFLY09",
+        title: "반디 09 · 물가에 놓아 보낸 종이등",
+        category: "축제",
+        shot: "full",
+        ratio: "2:3 (832×1248)",
+        tags: ["반디", "종이등", "저녁 축제", "측면"],
+        body: "masterpiece, best quality, 1girl, solo, firefly \\(honkai: star rail\\), honkai: star rail. Firefly has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In her cream-and-green outfit at a low waterside landing, she kneels on one knee and guides a floating paper lantern to the calm shallows, one hand on each side of its base. Her face turns a little when the candle glows through the orange paper. From the side of the landing some distance away, both arms, both boots, and the paper lantern fit in the frame. Soft lilac river reflections balance clear golden light."
+      },
+      {
+        id: "FIREFLY10",
+        title: "반디 10 · 새벽 창에 걸린 첫 풍경",
+        category: "여행",
+        shot: "full",
+        ratio: "2:3 (832×1248)",
+        tags: ["반디", "새벽", "전망차", "아이레벨"],
+        body: "masterpiece, best quality, 1girl, solo, firefly \\(honkai: star rail\\), honkai: star rail. Firefly has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a light green travel coat, she stands in the empty railcar corridor with her left hand on the straight window rail and her right carrying a rolled map beside her leg. She looks at the first pink clouds with a small reflective smile. A level view from the opposite door frames both boots and the bright rectangle of sky beside her. Apricot glow and cool mint window reflections keep the long silhouette clear."
+      }
+    ],
+    cinematic: [
+      {
+        id: "CINE-FIREFLY01",
+        title: "반디 01 · 불꽃 아래 샘으로 변신",
+        category: "변신",
+        shot: "wide",
+        ratio: "3:2 (1248×832)",
+        tags: ["반디", "불꽃놀이", "난간", "샘 아머"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Firefly from Honkai: Star Rail has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Delicate facial linework, directional light, dimensional shadows and restrained highlights. Seen from several paces across the observation deck, her full figure stands against the rail and the span of night sky. SAM armor forms around her left forearm and she extends her right hand back at waist height. The cool armor light grazes the folded sleeve and stone deck, with deeper blue shadow around her lower legs. Warm fireworks outline her windblown hair and orange neckerchief as she looks back with quiet resolve."
+      },
+      {
+        id: "CINE-FIREFLY02",
+        title: "반디 02 · 케이크 위 딸기 구조",
+        category: "일상",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["반디", "케이크", "카페", "수줍은 웃음"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Firefly from Honkai: Star Rail has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Delicate facial linework, directional light, dimensional shadows and restrained highlights. A passing streetcar washes the cafe glass in a warm rectangle. She steadies a saucer with her left hand and catches the strawberry slipping from her cake on her right spoon. She glances toward the opposite seat, amused and a little embarrassed. The frame at seated eye level shows her hands and face above a softly shadowed table. Warm edge light picks out the green trim of her blouse while blue tones shape its folds."
+      },
+      {
+        id: "CINE-FIREFLY03",
+        title: "반디 03 · 유리병 밖으로 날아간 반딧불",
+        category: "휴식",
+        shot: "closeup",
+        ratio: "2:3 (832×1248)",
+        tags: ["반디", "반딧불", "유리병", "클로즈업"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Firefly from Honkai: Star Rail has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Delicate facial linework, directional light, dimensional shadows and restrained highlights. From beside a rooftop planter, a close eye-level view holds her face, both hands and the top of a glass jar. Her left palm supports it and her right lifts the lid as one firefly takes off. A tiny green reflection touches the inside of the glass. Blue shade under the garden canopy softens her features, and warm rim light catches pale hair and the sharp edge of the lid."
+      },
+      {
+        id: "CINE-FIREFLY04",
+        title: "반디 04 · 중력이 잠깐 멈춘 관측실",
+        category: "무중력",
+        shot: "wide",
+        ratio: "3:2 (1248×832)",
+        tags: ["반디", "우주선", "부유", "와이드"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Firefly from Honkai: Star Rail has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Delicate facial linework, directional light, dimensional shadows and restrained highlights. A stable wide view across a ship's dim observation room shows her body suspended above the floor with both boots in open space. She uses her left hand on a wall loop and draws a floating notebook closer with her right. White panels along the far side give her flight jacket soft shade transitions. Cool planetary light reaches her face and brightens the curved edge of the glass."
+      },
+      {
+        id: "CINE-FIREFLY05",
+        title: "반디 05 · 전차가 지나가는 대합실",
+        category: "일상",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["반디", "도시 전차", "여행 가방", "창빛"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Firefly from Honkai: Star Rail has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Delicate facial linework, directional light, dimensional shadows and restrained highlights. From a few paces away at eye height, show her to the thighs beside a row of dark station windows. Her right hand carries a soft travel bag, left hand on the rail. She catches sight of a passing streetcar. Its lights stripe her sleeves as blue daylight fades into the interior. Warmer rims touch the orange scarf and the steps of the near window mullion."
+      },
+      {
+        id: "CINE-FIREFLY06",
+        title: "반디 06 · 빈 극장의 무대 조명",
+        category: "조용한 순간",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["반디", "빈 무대", "커튼", "조명"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Firefly from Honkai: Star Rail has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Delicate facial linework, directional light, dimensional shadows and restrained highlights. From a few rows back, frame her inside the opening of two dark velvet curtains. She holds a paper program beside one thigh and lifts her free hand near her brow as a narrow beam switches on. One warm edge outlines her hair and the paper. Fine dust catches the steep light, with deep blue shadow in the stage behind and a softer band of light across her teal cardigan."
+      },
+      {
+        id: "CINE-FIREFLY07",
+        title: "반디 07 · 다리 위로 퍼진 초록 방벽",
+        category: "전투",
+        shot: "wide",
+        ratio: "3:2 (1248×832)",
+        tags: ["반디", "초록 방벽", "통로", "전신"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Firefly from Honkai: Star Rail has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Delicate facial linework, directional light, dimensional shadows and restrained highlights. From the exposed side of the approach to the bridge, the wide frame sees both boots and the normal rail scale beneath her head. She presses her left armored forearm and palm into a green barrier, her right hand steady on the side rail. Her eyes stay fixed along the empty span. Deep steel-blue shadow holds the bridge structure behind her, with green specular light tracing the armor joints and cold air catching a fine rim."
+      },
+      {
+        id: "CINE-FIREFLY08",
+        title: "반디 08 · 유리온실에서 털어낸 물방울",
+        category: "일상",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["반디", "온실", "물방울", "자연광"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Firefly from Honkai: Star Rail has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Delicate facial linework, directional light, dimensional shadows and restrained highlights. In a side three-quarter view through a greenhouse aisle, the rail keeps the large leaves clear of her hands. She holds a small watering can low in her left hand and lifts one leaf with the right. Her eyes follow a drop in the beam of sun between the panes. Backlight makes the water and stems sparkle, with cool shadows modeling her light shirt and a softly blurred near leaf adding depth."
+      },
+      {
+        id: "CINE-FIREFLY09",
+        title: "반디 09 · 물가에 놓아 보낸 종이등",
+        category: "축제",
+        shot: "full",
+        ratio: "2:3 (832×1248)",
+        tags: ["반디", "종이등", "저녁 축제", "측면"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Firefly from Honkai: Star Rail has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Delicate facial linework, directional light, dimensional shadows and restrained highlights. From several steps down the path at seated eye height, the frame sees her kneeling on the dry lip beside the river. She steadies a candlelit paper lantern by both sides of its base, with the water reaching just below her wrists. Leave space above her hair and room around both boots. Its orange light rolls softly across her face and sleeves, with deep navy water and isolated amber lights beyond."
+      },
+      {
+        id: "CINE-FIREFLY10",
+        title: "반디 10 · 새벽 창에 걸린 첫 풍경",
+        category: "여행",
+        shot: "full",
+        ratio: "2:3 (832×1248)",
+        tags: ["반디", "새벽", "전망차", "아이레벨"],
+        body: "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Firefly from Honkai: Star Rail has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Delicate facial linework, directional light, dimensional shadows and restrained highlights. From across the railcar at her eye height, hold the straight window seam and the whole silhouette in one steady frame. She rests her left palm on the rail and carries a rolled map in her right. Her attention stays on a thin orange dawn line. The backlight warms the edges of her coat and hair against quiet teal shadow in the corridor. A strip of floor is visible below both boots."
       }
     ]
   }

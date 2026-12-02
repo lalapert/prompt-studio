@@ -127,28 +127,27 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
   assert.deepEqual(errors, []);
 });
 
-test('화풍별 작품 메뉴와 원옵세션 전체 프롬프트를 확인한다', async t => {
+test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복사한다', async t => {
   const context = await openContext(t);
   await context.grantPermissions(['clipboard-read', 'clipboard-write']);
   const page = await context.newPage();
   await page.goto(url);
 
   const works = [
-    ['장송의 프리렌', ['FRIEREN01', /hexagonal barrier/], ['FRIEREN02', /folded paper bird/]],
-    ['체인소 맨', ['REZE01', /holds one sugar cube/], ['REZE02', /bright orange shockwave/]],
-    ['단다단', ['MOMO01', /jade psychic glow/], ['MOMO02', /takes an earbud from her right ear/]],
-    ['젠레스 존 제로', ['ELLEN01', /Frost blooms along her path/], ['ELLEN02', /pleated school skirt/]],
-    ['붕괴: 스타레일', ['FIREFLY01', /SAM armor/], ['FIREFLY02', /A strawberry rolls off her cake/]]
+    ['장송의 프리렌', 'FRIEREN', /hexagonal barrier/, /(?:wildflowers|blossoms)/],
+    ['체인소 맨', 'REZE', /sugar cube/, /(?:flare|spray)/],
+    ['단다단', 'MOMO', /jade psychic glow/, /(?:races|moving shadow)/],
+    ['젠레스 존 제로', 'ELLEN', /Frost blooms along her path/, /(?:tiny shark|condensation)/],
+    ['붕괴: 스타레일', 'FIREFLY', /SAM armor/, /(?:rolled map|dawn)/]
   ];
   const workTitles = works.map(([title]) => title);
-  for (const [style, ids] of [
-    ['cinematic', ['CINE01', 'CINE02']],
-    ['anime', ['ANIME01', 'ANIME02', 'ANIME03']]
+  for (const [style, ids, prefix, signature] of [
+    ['cinematic', ['CINE01', 'CINE02'], 'CINE-', /^masterpiece, very aesthetic, cinematic semi-realistic anime illustration\..*directional light, dimensional shadows/],
+    ['anime', ['ANIME01', 'ANIME02', 'ANIME03'], '', /^masterpiece, best quality, 1girl, solo,.*clean cel shading/]
   ]) {
     await selectSection(page, style, /^Others/);
     const picker = page.getByRole('group', { name: '작품', exact: true });
-    assert.deepEqual(await picker.getByRole('button').allTextContents(),
-      style === 'anime' ? ['Others', ...workTitles] : ['Others']);
+    assert.deepEqual(await picker.getByRole('button').allTextContents(), ['Others', ...workTitles]);
     assert.equal(await page.locator('#active-section-title').innerText(), 'Others');
     assert.equal(await page.locator('#prompt-grid article').count(), ids.length);
     for (const id of ids) {
@@ -162,6 +161,24 @@ test('화풍별 작품 메뉴와 원옵세션 전체 프롬프트를 확인한�
     assert.deepEqual(await page.locator('#np-target option').allTextContents(), ['Others', ...workTitles, '+ 새 작품 등록']);
     assert.equal(await page.getByLabel('작품명', { exact: true }).isVisible(), false);
     await page.locator('#add-prompt-modal button').first().click();
+
+    for (const [title, character, firstScene, lastScene] of works) {
+      await selectSection(page, style, title);
+      assert.equal(await page.locator('#active-section-title').innerText(), title);
+      const bodies = await page.locator('#prompt-grid article .prompt-box p').allTextContents();
+      assert.equal(bodies.length, 10);
+      assert.equal(new Set(bodies).size, 10);
+      for (const body of bodies) assert.match(body, signature);
+      for (const [number, scene] of [['01', firstScene], ['10', lastScene]]) {
+        const id = `${prefix}${character}${number}`;
+        assert.match(await card(page, id).locator('.prompt-box').innerText(), scene);
+      }
+    }
+
+    const firstCard = card(page, `${prefix}FIREFLY01`);
+    const body = await firstCard.locator('.prompt-box').innerText();
+    await firstCard.getByRole('button', { name: '복사', exact: true }).click();
+    await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, body);
   }
 
   const recipe = await page.locator('#recipe-grid').innerText();
@@ -169,17 +186,6 @@ test('화풍별 작품 메뉴와 원옵세션 전체 프롬프트를 확인한�
   assert.match(recipe, /무검열_원옵세션\.safetensors/);
   assert.match(recipe, /애니 전용 디테일조절 \(1\.0\)/);
   assert.equal(await page.locator('#recipe-enhance-badge').isVisible(), false);
-
-  for (const [title, ...cards] of works) {
-    await selectSection(page, 'anime', title);
-    assert.equal(await page.locator('#active-section-title').innerText(), title);
-    assert.equal(await page.locator('#prompt-grid article').count(), 2);
-    for (const [id, scene] of cards) {
-      const prompt = await card(page, id).locator('.prompt-box').innerText();
-      assert.match(prompt, /^masterpiece, best quality, 1girl, solo,/);
-      assert.match(prompt, scene);
-    }
-  }
 
   const negative = 'worst quality, low quality, blurry, jpeg artifacts, lowres';
   await page.getByRole('button', { name: '네거티브 복사' }).click();
@@ -194,7 +200,7 @@ test('화풍별 작품 메뉴와 원옵세션 전체 프롬프트를 확인한�
     page.getByRole('button', { name: 'TXT 저장' }).click()
   ]);
   const exported = await readFile(await download.path(), 'utf8');
-  assert.match(exported, /^# 애니 일러스트 - 붕괴: 스타레일 \(2개\)/);
+  assert.match(exported, /^# 애니 일러스트 - 붕괴: 스타레일 \(10개\)/);
   assert.ok(exported.includes(`## 네거티브 프롬프트\n${negative}\n`));
   assert.ok(exported.includes(positive));
 

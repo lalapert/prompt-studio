@@ -88,7 +88,7 @@ const STYLE_RECIPES = {
       { k: "스텝 / CFG / 샘플러", v: "8 steps · CFG 1.0 · euler / simple" },
       { k: "기본 해상도 / 업스케일", v: "832×1248 · 4배 애니샤프 (선택)" }
     ],
-    tip: "SERA LoRA는 끄고 스타일 LoRA는 1.2와 0.8부터 시작하세요. Others의 화풍 문구는 시험할 캐릭터·장면에 붙여 쓸 수 있습니다."
+    tip: "작품 카드는 방향광과 깊은 청회색 그림자, 재질별 반사광을 사용합니다. SERA LoRA를 끄고 본문 전체를 Positive에 붙이세요. 스타일 LoRA는 1.2와 0.8이 시작값입니다."
   },
   anime: {
     label: "애니 일러스트",
@@ -101,7 +101,7 @@ const STYLE_RECIPES = {
       { k: "스텝 / CFG / 샘플러", v: "사용 중인 원옵세션 워크플로 설정 유지" },
       { k: "기본 해상도 / 업스케일", v: "832×1248 · 4배 애니샤프 (선택)" }
     ],
-    tip: "작품 카드의 본문 전체를 Positive에 붙이세요. Others의 화풍 문구는 시험할 캐릭터·장면에 붙여 쓸 수 있습니다.",
+    tip: "작품 카드는 가는 색선, 또렷한 셀 명암, 맑은 반사광을 사용합니다. 본문 전체를 Positive에 붙이세요. Others의 화풍 문구는 시험할 장면에 붙여 쓸 수 있습니다.",
     negative: "worst quality, low quality, blurry, jpeg artifacts, lowres"
   }
 };
