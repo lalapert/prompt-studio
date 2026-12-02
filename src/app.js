@@ -4,6 +4,11 @@ const SERA_DNA_SHORT_REGEX = /an early 20s cool chic adult woman with (?:medium-
 const SECTIONS = {
   semireal: {
     sera: { title: "SERA (반실사 MAIN OC)", summary: "백금발 · 루비 적안 · 은색 십자가 목걸이" },
+    sera_training: {
+      title: "SERA 재학습",
+      summary: "생성 프롬프트와 학습 캡션 초안",
+      tip: "기존 SERA 기준 이미지를 ComfyUI 워크플로에 연결해 생성합니다. 학습 캡션은 최종 이미지의 실제 구도·의상·배경에 맞춰 확인하세요."
+    },
     rin: { title: "RIN (린)", summary: "크림슨 레이어드 컷 · 금안 · 모토 재킷" },
     others: { title: "Others (반실사)", summary: "다른 인물 · SERA LoRA OFF" }
   },
@@ -224,7 +229,7 @@ function renderHeaderAndRecipe() {
   `).join("");
   document.getElementById("recipe-tip").textContent = state.section === "sera"
     ? "기존 카드의 생성 설정입니다. SERA LoRA 재학습 및 비교 설정은 저장소 가이드를 참고하세요."
-    : r.tip;
+    : section?.tip ?? r.tip;
 }
 
 function renderFilters() {
@@ -264,7 +269,7 @@ function getFilteredPrompts() {
     if (onlyUnchecked && state.checked[key]) return false;
 
     if (state.search) {
-      const hay = `${item.id} ${item.title} ${item.category} ${(item.tags||[]).join(" ")} ${buildFullPrompt(item)}`.toLowerCase();
+      const hay = `${item.id} ${item.title} ${item.category} ${(item.tags||[]).join(" ")} ${buildFullPrompt(item)} ${item.caption ?? ""}`.toLowerCase();
       if (!hay.includes(state.search)) return false;
     }
     return true;
@@ -361,12 +366,21 @@ function renderPrompts() {
             </label>
             <div class="flex items-center gap-1.5 shrink-0">
               ${item.isCustom ? `<button onclick="deleteCustomPrompt('${item.id}')" class="rounded-xl bg-white/5 hover:bg-red-600/80 text-slate-400 hover:text-white px-2.5 py-1.5 text-xs">삭제</button>` : ""}
-              <button onclick="copyPrompt('${item.id}')" class="rounded-xl bg-white/10 hover:bg-rose-600 text-white px-3 py-1.5 text-xs font-semibold transition">복사</button>
+              <button onclick="copyPrompt('${item.id}')" class="rounded-xl bg-white/10 hover:bg-rose-600 text-white px-3 py-1.5 text-xs font-semibold transition">${item.caption ? "프롬프트 복사" : "복사"}</button>
             </div>
           </div>
           <div class="prompt-box rounded-xl border border-white/5 bg-surface-950 p-3 max-h-36 overflow-y-auto">
             <p class="font-mono text-[11px] leading-relaxed text-slate-300 select-all">${escapeHtml(fullPrompt)}</p>
           </div>
+          ${item.caption ? `
+            <div class="mt-2 rounded-xl border border-white/5 bg-surface-950 p-3">
+              <div class="mb-1 flex items-center justify-between gap-2">
+                <span class="text-xs font-semibold text-slate-300">학습 캡션 초안</span>
+                <button onclick="copyPrompt('${item.id}', true)" class="rounded-xl bg-white/10 px-2.5 py-1.5 text-xs font-semibold text-white hover:bg-rose-600">캡션 복사</button>
+              </div>
+              <p class="font-mono text-[11px] leading-relaxed text-slate-300 select-all">${escapeHtml(item.caption)}</p>
+            </div>
+          ` : ""}
         </div>
         <div class="mt-2.5 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-400">
           <div class="flex flex-wrap gap-1">${(item.tags||[]).map(t => `<span class="rounded bg-surface-850 px-1.5 py-0.5 text-[10px]">#${escapeHtml(t)}</span>`).join("")}</div>
@@ -377,10 +391,10 @@ function renderPrompts() {
   }).join("");
 }
 
-function copyPrompt(promptId) {
+function copyPrompt(promptId, caption = false) {
   const item = getCurrentPrompts().find(p => p.id === promptId);
   if (!item) return;
-  const text = buildFullPrompt(item);
+  const text = caption ? item.caption : buildFullPrompt(item);
   if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text)
         .then(() => showToast(`[${item.id}] 복사되었습니다!`))
@@ -399,7 +413,11 @@ function copyPrompt(promptId) {
 function exportPrompts() {
   const list = getFilteredPrompts();
   const lines = [`# ${STYLE_RECIPES[state.style].label} - ${state.section} (${list.length}개)`, ""];
-  list.forEach(item => { lines.push(`### [${item.id}] ${item.title} (${item.ratio})`); lines.push(buildFullPrompt(item)); lines.push(""); });
+  for (const item of list) {
+    lines.push(`### [${item.id}] ${item.title} (${item.ratio})`, buildFullPrompt(item));
+    if (item.caption) lines.push("", "학습 캡션 초안", item.caption);
+    lines.push("");
+  }
   const blob = new Blob([lines.join("\n")], { type: "text/plain;charset=utf-8" });
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
