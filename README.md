@@ -27,10 +27,12 @@ npm run preview
 
 검색 블록 아래에서 화풍을 고른 뒤 작품명을 누르면 그 화풍에서 해당 작품의 카드를 볼 수 있습니다. 카드의 **복사** 버튼은 ComfyUI Positive에 넣을 전체 프롬프트를 복사합니다. **Others**는 시험용이나 캐릭터를 알 수 없는 컷을 저장하는 곳이며, 빛과 색감을 비교할 때 쓸 화풍 카드도 있습니다.
 
+프리렌, 레제, 모모, 엘렌 조, 반디의 장면을 화풍마다 10컷씩 제공합니다. 같은 작품에서 카드 번호를 맞추면 같은 상황을 두 화풍의 다른 구도와 조명으로 비교할 수 있습니다.
+
 **새 프롬프트 직접 추가**에서 화풍과 작품을 고릅니다. 처음 등록하는 작품은 **+ 새 작품 등록**을 선택하고 제목을 입력한 뒤 첫 카드를 저장하면 메뉴에 나타납니다. 직접 등록한 작품과 카드는 같은 브라우저 프로필에 저장됩니다. 사이트 기본 카드로 추가할 때는 `src/prompts.js`의 `WORK_CATALOG`에 작품명과 `anime` 또는 `cinematic` 카드 목록을 넣습니다.
 
-- **시네마틱 반실사**의 Krea 2 Turbo 세팅은 네온 보케와 스튜디오 직광에 공통으로 사용합니다. 두 스타일 LoRA는 마스터피스 1.2, 멜랑콜리 0.8부터 비교합니다. [Krea 2 ComfyUI 가이드](https://docs.comfy.org/tutorials/image/krea/krea-2)
-- **애니 일러스트**는 원옵세션(Anima)과 애니 전용 디테일조절 LoRA 1.0을 기준으로 합니다. 작품별 두 컷에는 마법, 초능력, 전투, 변신과 일상 장면이 들어 있습니다. 스텝·CFG·샘플러는 사용 중인 버전의 워크플로 설정을 유지합니다. [원옵세션 모델 정보](https://civitai.com/models/2695493) · [Anima ComfyUI 가이드](https://docs.comfy.org/tutorials/image/anima/anima)
+- **시네마틱 반실사**는 방향광으로 형태를 잡고 깊은 청회색 그림자에 천·금속·유리마다 다른 반사광을 넣습니다. Krea 2 Turbo에서 스타일 LoRA 시작값은 마스터피스 1.2와 멜랑콜리 0.8입니다. [Krea 2 ComfyUI 가이드](https://docs.comfy.org/tutorials/image/krea/krea-2)
+- **애니 일러스트**는 가는 색선과 또렷한 셀 명암에 장면별로 파스텔 창빛, 수면 반사, 선명한 색광을 더합니다. 원옵세션(Anima)과 애니 전용 디테일조절 LoRA 1.0을 기준으로 하고, 스텝·CFG·샘플러는 사용 중인 원옵세션 워크플로 설정을 유지합니다. [원옵세션 모델 정보](https://civitai.com/models/2695493) · [Anima ComfyUI 가이드](https://docs.comfy.org/tutorials/image/anima/anima)
 
 ## 인계 프롬프트 검토
 
