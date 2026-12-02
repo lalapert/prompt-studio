@@ -175,7 +175,9 @@
       <!-- Filters -->
       <section class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div id="filter-pills" class="flex flex-wrap items-center gap-1.5"></div>
-        <div class="flex items-center gap-3 text-xs text-slate-400 shrink-0">
+        <div class="flex flex-wrap items-center gap-3 text-xs text-slate-400 shrink-0">
+          <button id="random-prompt-btn" type="button" hidden onclick="copyRandomPrettylinePrompt()"
+            class="rounded-xl border border-indigo-500/50 bg-indigo-600/25 px-3 py-1.5 font-semibold text-indigo-100 hover:bg-indigo-600/50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-400 disabled:cursor-not-allowed disabled:opacity-40">랜덤 한 컷 복사</button>
           <label class="inline-flex items-center gap-1.5 cursor-pointer select-none">
             <input id="only-unchecked" type="checkbox" onchange="renderPrompts()" class="rounded border-white/20 bg-surface-850 text-rose-500 focus:ring-rose-500" />
             <span>미체크만 보기</span>

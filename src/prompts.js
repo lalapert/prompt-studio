@@ -1,3 +1,5 @@
+const PRETTY_LINEART_STYLE = "masterpiece, very aesthetic, finely inked anime fashion illustration. Fine tapered ink contours, sparse hatching, matte low-saturation colors, a white paper background and faint soft shadows.";
+
 const PROMPT_CATALOG = {
   semireal: {
     sera: [
@@ -675,37 +677,114 @@ const PROMPT_CATALOG = {
     ],
   },
   prettyline: {
-    ao: [
+    random: [
       {
-        id: "PRETTY-AO01",
-        title: "아오 · 접어 둔 재킷과 흰 벤치",
-        category: "화풍 비교",
+        id: "PRETTY01",
+        title: "세이지 가디건과 느슨한 반묶음",
+        category: "일상",
+        shot: "closeup",
+        ratio: "9:16 (Portrait)",
+        tags: ["애쉬브라운", "세이지", "진주 귀걸이"],
+        body: `${PRETTY_LINEART_STYLE} A slender adult woman with gray-green eyes and loosely half-tied ash-brown hair wears a sage cardigan over an ivory crewneck. She turns her face a little toward the light and uses her right fingertips to tuck a strand behind her right ear, revealing a tiny pearl stud. She gives a small, unguarded smile. A shoulder-up view at eye height leaves room around her face and the raised wrist. Diffuse window light adds a soft peach tone to her cheek and a faint gray shadow beneath the hair.`
+      },
+      {
+        id: "PRETTY02",
+        title: "연보라 니트 소매와 작은 편지",
+        category: "패션",
         shot: "upper",
         ratio: "9:16 (Portrait)",
-        tags: ["아오", "흰 배경", "저채도 블루"],
-        body: "masterpiece, very aesthetic, finely inked anime fashion illustration. Thin supple black contours, small hatching marks at fabric folds, soft matte color fields and an open white paper background. Ao is an 18-year-old sprinter with a dark navy high ponytail, cobalt-blue eyes and an athletic hourglass figure with a full bust and a defined waist. In a muted slate-blue jacket over a fitted ivory crewneck and straight gray trousers, she sits sideways on a white bench. Her left hand rests on a folded scarf and her right settles one jacket cuff. A seated eye-level three-quarter view shows both elbows and knees. Broad diffuse daylight leaves a small warm-gray shadow on her cheek and a faint shadow beneath the bench."
-      }
-    ],
-    sion: [
+        tags: ["플래티넘 브레이드", "연보라", "편지"],
+        body: `${PRETTY_LINEART_STYLE} A narrow-framed adult woman with pale mauve eyes and a single loose platinum-blonde braid wears a dusty lilac boat-neck sweater and charcoal trousers. Seated at an ivory table, she opens a small letter flat with her right fingertips and keeps her left wrist on the table near the envelope. Her eyebrows lift a fraction as she reads. A three-quarter view from the adjacent seat keeps her face, both forearms and the edge of the paper in frame. The diffuse light leaves thin warm-gray shadows on the knitted sleeves and a pale lilac line beneath her braid.`
+      },
       {
-        id: "PRETTY-SI01",
-        title: "시온 · 책갈피를 뽑기 직전",
-        category: "화풍 비교",
+        id: "PRETTY03",
+        title: "캔버스백을 들고 옆으로 한 걸음",
+        category: "움직임",
+        shot: "full",
+        ratio: "9:16 (Portrait)",
+        tags: ["적갈색 보브", "올리브", "캔버스백"],
+        body: `${PRETTY_LINEART_STYLE} A lightly built adult woman with a side-parted auburn bob and pale caramel eyes wears a crisp white blouse, an olive-gray pleated midi skirt and dark loafers. She takes one step sideways, looking where she is going with an attentive half-smile. Her left hand carries a small canvas tote low by her hip and her right hand gathers the loose edge of her sleeve. The camera stays level at waist height a few paces away. Both shoes and the white floor under them fit in the frame. A soft shadow under the leading foot anchors the sway of the skirt.`
+      },
+      {
+        id: "PRETTY04",
+        title: "책 위로 시선을 올리는 순간",
+        category: "일상",
         shot: "upper",
         ratio: "9:16 (Portrait)",
-        tags: ["시온", "흰 배경", "가느다란 선"],
-        body: "masterpiece, very aesthetic, finely inked anime fashion illustration. Fluid fine black linework, sparse hatching, matte ivory and charcoal fills and a clean white backdrop. Sion is a short 18-year-old with a slender build and a naturally full bust, a chin-length silver-white bob, pale cyan eyes and small black drop earrings. She wears a fitted white collared blouse beneath a muted gray knit vest. She supports a narrow book at her waist with her left hand and lifts a pale-blue bookmark with the right. A close three-quarter view from eye height shows her face, shoulders and both forearms. Her expression stays quiet. Soft peach skin tones and thin gray shadows keep the fold lines readable."
-      }
-    ],
-    minty: [
+        tags: ["흑발 집게핀", "테라코타", "책"],
+        body: `${PRETTY_LINEART_STYLE} A slender adult woman with soft graphite eyes and long black hair in a loose twist wears an oatmeal vest over a muted terracotta turtleneck. A little tortoiseshell claw clip holds the twist. She sits at the end of a white desk, her left palm resting beside an open paperback and her right index finger marking the line. She glances up with quiet curiosity. From just above her seated eye line, the mild downward view includes her face, both elbows and the open pages. Soft gray shading defines the terracotta ribbing and the edge of the desk.`
+      },
       {
-        id: "PRETTY-MN01",
-        title: "민티 · 선글라스 틈으로 하는 장난",
-        category: "화풍 비교",
+        id: "PRETTY05",
+        title: "연라일락 코트가 따라 도는 전신",
+        category: "패션",
+        shot: "full",
+        ratio: "9:16 (Portrait)",
+        tags: ["샌드블론드", "연라일락", "로우앵글"],
+        body: `${PRETTY_LINEART_STYLE} A lean adult woman with tawny skin, short sandy-blonde curls and gray-blue eyes wears a pale lilac duster over a cream knit and charcoal trousers. She pauses midway through a turn beside a plain ivory bench. Her left fingertips lightly trail over the bench edge and her right hand holds the near lapel as the hem swings. A slight smile breaks through her composed look. The camera sees her from several paces away at bench height and angled gently up. The underside of the bench and space below both shoes make the low viewpoint readable.`
+      },
+      {
+        id: "PRETTY06",
+        title: "주근깨와 반쯤 터진 웃음",
+        category: "일상",
+        shot: "closeup",
+        ratio: "9:16 (Portrait)",
+        tags: ["코퍼 샤기컷", "주근깨", "더스티 블루"],
+        body: `${PRETTY_LINEART_STYLE} A slight adult woman with warm brown skin, freckles over the nose and short copper waves wears a dusty-blue linen shirt. Her light hazel eyes crinkle as she starts laughing at something just off camera. Her left fingertips brush the collar just below her chin. A close crop from the side includes her hair, neckline and lifted wrist. Broad, gentle light picks out the freckles and the matte weave of the linen.`
+      },
+      {
+        id: "PRETTY07",
+        title: "연필을 내려놓고 듣는 얼굴",
+        category: "일상",
         shot: "upper",
         ratio: "9:16 (Portrait)",
-        tags: ["민티", "흰 배경", "저채도 민트"],
-        body: "masterpiece, very aesthetic, finely inked anime fashion illustration. Fine black outlines with tapered ends, matte muted fabric colors, soft warm skin tones and generous white negative space. Minty is an 18-year-old young woman with a slim build, ash-mint twin low buns and green eyes. In a soft sage cardigan over a fitted charcoal top and dark straight trousers, she lifts the right arm of a pair of pale green sunglasses with her right hand. Her left palm stays on the back of a simple white chair. The camera sees her through mid-thigh from a mild side angle, with a mischievous half-smile and both arms clearly separated from her body."
+        tags: ["짙은 갈색 생머리", "파우더 블루", "스케치북"],
+        body: `${PRETTY_LINEART_STYLE} A slender adult woman with long straight espresso-brown hair, sparse bangs and gray-blue eyes wears a pale blue buttoned shirt and stone-colored trousers. She sits sideways on a white stool with a thin sketchbook balanced on her lap. Her left palm steadies the book and her right hand sets a pencil along its edge as her attention shifts toward someone beside her. The view from seated eye height frames her from her hair to her knees, with both hands visible against the paper. Gentle gray fills trace the cuff and the turned cheek.`
+      },
+      {
+        id: "PRETTY08",
+        title: "낮은 계단에서 매듭을 고치는 순간",
+        category: "움직임",
+        shot: "full",
+        ratio: "9:16 (Portrait)",
+        tags: ["체스트넛 번", "베리", "낮은 계단"],
+        body: `${PRETTY_LINEART_STYLE} A small-framed adult woman with chestnut hair in a loose round bun and deep brown eyes wears a cream jacket, muted berry trousers and low gray flats. She pauses on two shallow white steps with one shoe on each tread. Her left fingers steady the knot of a soft gray neck scarf while her right gently pulls the free end to the side. She looks past the steps with a focused, relaxed mouth. A side view from a few paces away frames her bun, both elbows and the tread below the lower shoe. Subtle shadows separate the white edges.`
+      },
+      {
+        id: "PRETTY09",
+        title: "가는 안경테 너머의 옆눈질",
+        category: "패션",
+        shot: "closeup",
+        ratio: "9:16 (Portrait)",
+        tags: ["플럼 로우테일", "둥근 안경", "모브"],
+        body: `${PRETTY_LINEART_STYLE} A slender adult woman with straight dark plum hair in a low tie and warm amber eyes wears fine round bronze glasses and a dusty mauve lapel jacket. She nudges one temple of the glasses with her right fingertips and raises a single eyebrow. An eye-level three-quarter close-up includes the near shoulder, the lifted wrist and clean white space in the direction of her sidelong gaze. A tiny cream catchlight and fine ink around the lids preserve the softness of her face.`
+      },
+      {
+        id: "PRETTY10",
+        title: "접은 우산을 들고 돌아보기",
+        category: "움직임",
+        shot: "full",
+        ratio: "9:16 (Portrait)",
+        tags: ["미드나이트 블루 보브", "아이보리 우비", "우산"],
+        body: `${PRETTY_LINEART_STYLE} A slender adult woman with a short midnight-blue bob and moss-gray eyes wears a hoodless ivory raincoat, straight faded jeans and flat black ankle boots. She pivots on one shoe, looking back with lips just parted. Her right hand carries a closed mustard umbrella at her side while her left settles the coat lapel. A level camera across the walkway sees her whole figure and white floor below both shoes. A faint pale-blue cast shadow and a few tiny droplets along the folded umbrella suggest the end of the rain.`
+      },
+      {
+        id: "PRETTY11",
+        title: "실버 픽시컷과 한쪽 소매의 주름",
+        category: "패션",
+        shot: "upper",
+        ratio: "9:16 (Portrait)",
+        tags: ["실버 픽시컷", "잉크 그레이", "소매"],
+        body: `${PRETTY_LINEART_STYLE} A slender adult woman with a side-swept silver pixie cut and gray-violet eyes wears an ink-gray cardigan over a pale cream mock-neck and straight trousers. Standing in profile beside a thin white chair back, she straightens the left cuff with her right hand and then turns her face slightly toward the viewer. She has a cool, nearly amused expression. In a side view through mid-thigh, the two wrists sit a little forward of her torso and the raised collar frames her jaw. Fine hatching is concentrated in the gathered cuff.`
+      },
+      {
+        id: "PRETTY12",
+        title: "턱을 괴고 엽서를 읽는 오후",
+        category: "일상",
+        shot: "upper",
+        ratio: "9:16 (Portrait)",
+        tags: ["초콜릿 브라운 웨이브", "피치 니트", "엽서"],
+        body: `${PRETTY_LINEART_STYLE} A softly featured adult woman with a slim build, waist-length chocolate-brown waves and muted green eyes wears a pale peach knit and a slate skirt. At a white table she props her cheek against her left knuckles and turns an illustrated postcard with the right. A drowsy little smile appears as she reads. The level view from just beyond the table corner frames her to the waist with both elbows included. A soft shadow beneath the card and faint charcoal lines in the curls give the scene depth.`
       }
     ]
   },

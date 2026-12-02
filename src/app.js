@@ -42,7 +42,9 @@ const SECTIONS = {
     others: { title: "Others (선화)", summary: "원색 팝아트 포인트 · 다른 인물" },
     kira: { title: "KIRA (기존 선화)", summary: "흑발과 실버 이너컬러 · 적안" }
   },
-  prettyline: LINEART_ACTORS,
+  prettyline: {
+    random: { title: "랜덤 캐릭터", summary: "여리여리한 실루엣 · 가는 선과 흰 여백" }
+  },
   cinematic: {
     others: { title: "Others", summary: "시험용 컷과 캐릭터 미확인 컷" }
   },
@@ -145,6 +147,7 @@ const state = {
   lastSections: {},
   filter: "all",
   search: "",
+  lastRandomPromptId: null,
   customModels: [],
   customPrompts: [],
   checked: {}
@@ -196,6 +199,9 @@ function readPrompts() {
   const prompts = readStored(STORAGE_KEYS.prompts);
   if (!Array.isArray(prompts)) return [];
   return prompts.map(prompt => {
+    if (prompt.style === "prettyline" && Object.hasOwn(LINEART_ACTORS, prompt.target)) {
+      return { ...prompt, style: "lineart" };
+    }
     if (prompt.target !== "main") return prompt;
     return { ...prompt, target: prompt.style === "lineart" ? "kira" : "sera" };
   });
@@ -203,7 +209,11 @@ function readPrompts() {
 
 function readChecks() {
   const checked = readStored(STORAGE_KEYS.checked);
-  if (checked && typeof checked === "object" && !Array.isArray(checked)) return checked;
+  if (checked && typeof checked === "object" && !Array.isArray(checked)) {
+    return Object.fromEntries(Object.entries(checked).map(([key, value]) => [
+      key.replace(/^(ao|sion|minty)_prettyline_(?=MY-)/, "$1_lineart_"), value
+    ]));
+  }
   return Object.fromEntries(PRECHECKED_IDS.map(id => [`sera_semireal_${id}`, true]));
 }
 
@@ -300,7 +310,9 @@ function renderNavigation(sections) {
   if (style === "semireal") {
     targets.push(...state.customModels.map(model => [model.id, model.name]));
   }
-  document.getElementById("actor-picker-label").textContent = WORK_STYLES.includes(style) ? "작품" : "배우";
+  const pickerLabel = document.getElementById("actor-picker-label");
+  if (style === "prettyline") pickerLabel.textContent = "목록";
+  else pickerLabel.textContent = WORK_STYLES.includes(style) ? "작품" : "배우";
   renderPicker("style-picker", styles, style, selectStyle);
   renderPicker("actor-picker", targets, section, target => selectSection(style, target));
 }
@@ -442,6 +454,9 @@ function deleteCustomPrompt(id) {
 function renderPrompts() {
   const list = getFilteredPrompts();
   document.getElementById("result-count").textContent = `${list.length}개 표시`;
+  const randomButton = document.getElementById("random-prompt-btn");
+  randomButton.hidden = state.style !== "prettyline";
+  randomButton.disabled = list.length === 0;
   const grid = document.getElementById("prompt-grid");
 
   if (list.length === 0) {
@@ -507,6 +522,17 @@ function copyPrompt(promptId, caption = false) {
   if (!item) return;
   const text = caption ? item.caption : buildFullPrompt(item);
   copyText(text, `[${item.id}] 복사되었습니다!`);
+}
+
+function copyRandomPrettylinePrompt() {
+  if (state.style !== "prettyline") return;
+  const list = getFilteredPrompts();
+  if (list.length === 0) return;
+
+  const candidates = list.length > 1 ? list.filter(item => item.id !== state.lastRandomPromptId) : list;
+  const item = candidates[Math.floor(Math.random() * candidates.length)];
+  state.lastRandomPromptId = item.id;
+  copyPrompt(item.id);
 }
 
 function copyNegativePrompt() {
