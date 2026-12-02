@@ -125,11 +125,11 @@ test('화풍별 작품 메뉴와 원옵세션 전체 프롬프트를 확인한�
   await page.goto(url);
 
   const works = [
-    ['장송의 프리렌', ['FRIEREN01', /steaming ceramic mug/], ['FRIEREN02', /playful wink/]],
-    ['체인소 맨', ['REZE01', /dark cafe apron/], ['REZE02', /clear vinyl umbrella/]],
-    ['단다단', ['MOMO01', /underside of the awning/], ['MOMO02', /slips one earbud out/]],
-    ['젠레스 존 제로', ['ELLEN01', /lollipop/], ['ELLEN02', /pleated school skirt/]],
-    ['붕괴: 스타레일', ['FIREFLY01', /fireworks rim-light/], ['FIREFLY02', /strawberry cake/]]
+    ['장송의 프리렌', ['FRIEREN01', /hexagonal barrier/], ['FRIEREN02', /folded paper bird/]],
+    ['체인소 맨', ['REZE01', /holds one sugar cube/], ['REZE02', /bright orange shockwave/]],
+    ['단다단', ['MOMO01', /jade psychic glow/], ['MOMO02', /takes an earbud from her right ear/]],
+    ['젠레스 존 제로', ['ELLEN01', /Frost blooms along her path/], ['ELLEN02', /pleated school skirt/]],
+    ['붕괴: 스타레일', ['FIREFLY01', /SAM armor/], ['FIREFLY02', /A strawberry rolls off her cake/]]
   ];
   const workTitles = works.map(([title]) => title);
   for (const [style, ids] of [
@@ -262,7 +262,7 @@ test('새 작품에 카드를 저장하면 해당 화풍 메뉴에 생기고 다
   assert.equal(await page.locator('#prompt-grid article').count(), 1);
 });
 
-test('선화 세 캐릭터에서 신규 50개를 각각 찾을 수 있다', async t => {
+test('선화 세 캐릭터의 신규 카드와 체형, 의상, 표정을 확인한다', async t => {
   const context = await openContext(t);
   const page = await context.newPage();
   await page.goto(url);
@@ -276,24 +276,33 @@ test('선화 세 캐릭터에서 신규 50개를 각각 찾을 수 있다', asyn
       assert(leadingText.every(text => !/tongue|fang/i.test(text)));
       const expressions = await cards.locator('.prompt-box').allTextContents();
       assert.equal(expressions.filter(text => /tongue/i.test(text)).length, 2);
+      for (const number of [15, 39]) {
+        assert.match(await card(page, `MN-NEW${number}`).locator('.prompt-box').innerText(), /tip of her tongue/);
+      }
     }
     if (id === 'SI') {
-      assert.match(await card(page, 'SI-NEW01').locator('.prompt-box').innerText(), /a distinctly large bust.*fitted white lace-up knit hoodie/);
+      assert.match(await card(page, 'SI-NEW01').locator('.prompt-box').innerText(), /slender build and a large bust.*fitted white ribbed knit/);
       assert.match(await card(page, 'SI01').locator('.prompt-box').innerText(), /18-year-old high school senior.*a distinctly large bust/);
     }
     if (id === 'AO') {
-      assert.match(await card(page, 'AO-NEW01').locator('.prompt-box').innerText(), /a distinctly large bust.*sports bra with individually shaped cups/);
+      assert.match(await card(page, 'AO-NEW01').locator('.prompt-box').innerText(), /a large bust.*cobalt sports bra with wide straps/);
       assert.match(await card(page, 'AO23').locator('.prompt-box').innerText(), /a distinctly large bust.*sports bra with individually shaped cups/);
     }
     await page.locator('#filter-pills').getByRole('button', { name: '신규 50', exact: true }).click();
     assert.equal(await page.locator('#prompt-grid article').count(), 50);
-    assert.match(await card(page, `${id}-NEW01`).locator('.prompt-box').innerText(), /18-year-old/);
+    const bodies = await cards.locator('.prompt-box').allTextContents();
+    for (const body of bodies) {
+      assert.match(body, /18-year-old/);
+      assert.doesNotMatch(body, /Scene detail:|Composition:|Lighting:|individually shaped cups/);
+      if (id === 'SI' || id === 'AO') assert.match(body, /a large bust/);
+    }
+    if (id === 'AO') assert.equal(bodies.filter(body => /sports bra/.test(body)).length, 30);
     assert.equal(await card(page, `${id}-NEW50`).count(), 1);
   }
   await selectSection(page, 'lineart', /아오/);
   await page.locator('#filter-pills').getByRole('button', { name: '일상 추가 10', exact: true }).click();
   assert.equal(await page.locator('#prompt-grid article').count(), 10);
-  assert.match(await card(page, 'AO-NEW51').locator('.prompt-box').innerText(), /quietly friendly demeanor/);
+  assert.match(await card(page, 'AO-NEW51').locator('.prompt-box').innerText(), /making room for a passenger/);
   assert.equal(await card(page, 'AO-NEW60').count(), 1);
 });
 
