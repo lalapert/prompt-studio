@@ -9,7 +9,11 @@ const SECTIONS = {
       summary: "생성 프롬프트와 학습 캡션 초안",
       tip: "기존 SERA 기준 이미지를 ComfyUI 워크플로에 연결해 생성합니다. 학습 캡션은 최종 이미지의 실제 구도·의상·배경에 맞춰 확인하세요."
     },
-    rin: { title: "RIN (린)", summary: "크림슨 레이어드 컷 · 금안 · 모토 재킷" },
+    rin: {
+      title: "RIN (린)",
+      summary: "크림슨 레이어드 컷 · 금안 · 모토 재킷",
+      tip: "RIN31은 전신 로우앵글, RIN32는 측면 로우앵글, RIN33은 정면 아이레벨 전신의 생성 확인 컷입니다. 기존 NijiSIS 세팅에서 비교할 때 이 카드부터 사용하세요."
+    },
     others: { title: "Others (반실사)", summary: "다른 인물 · SERA LoRA OFF" }
   },
   lineart: {
