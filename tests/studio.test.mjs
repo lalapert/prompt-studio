@@ -67,8 +67,8 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
   assert.match(await card(page, 'N01').locator('.prompt-box').innerText(), /^NijiSIS, masterpiece, very aesthetic, zidiusArt, .*shoulder-length to collarbone-length/);
 
   for (const [style, title, count] of [
-    ['semireal', /RIN/, 33], ['semireal', /Others/, 38], ['lineart', /아오/, 42], ['lineart', /시온/, 42],
-    ['lineart', /민티/, 42], ['lineart', /KIRA/, 12], ['lineart', /Others/, 54]
+    ['semireal', /RIN/, 33], ['semireal', /Others/, 38], ['lineart', /아오/, 92], ['lineart', /시온/, 92],
+    ['lineart', /민티/, 92], ['lineart', /KIRA/, 12], ['lineart', /Others/, 54]
   ]) {
     await selectSection(page, style, title);
     assert.equal(await page.locator('#prompt-grid article').count(), count);
@@ -105,6 +105,19 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
   assert.equal(await page.locator('#prompt-grid article').count(), 1);
   assert.equal(await card(page, 'N01').count(), 1);
   assert.deepEqual(errors, []);
+});
+
+test('선화 세 캐릭터에서 신규 50개를 각각 찾을 수 있다', async t => {
+  const context = await openContext(t);
+  const page = await context.newPage();
+  await page.goto(url);
+  for (const [title, id] of [[/아오/, 'AO'], [/시온/, 'SI'], [/민티/, 'MN']]) {
+    await selectSection(page, 'lineart', title);
+    await page.locator('#filter-pills').getByRole('button', { name: '신규 50', exact: true }).click();
+    assert.equal(await page.locator('#prompt-grid article').count(), 50);
+    assert.match(await card(page, `${id}-NEW01`).locator('.prompt-box').innerText(), /18-year-old/);
+    assert.equal(await card(page, `${id}-NEW50`).count(), 1);
+  }
 });
 
 test('이전 저장 포맷의 프롬프트와 체크를 기존 탭에서 복구한다', async t => {
@@ -191,5 +204,5 @@ test('두 탭에서 카드와 체크를 저장하고 새로고침해도 각 변�
   await page.reload();
   assert.match(await page.locator('#active-section-title').innerText(), /민티/);
   assert.equal(await added.getByRole('checkbox').isChecked(), true);
-  assert.equal(await page.locator('#prompt-grid article').count(), 43);
+  assert.equal(await page.locator('#prompt-grid article').count(), 93);
 });
