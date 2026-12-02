@@ -1,9 +1,34 @@
-import { copyFileSync, mkdirSync, rmSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
+import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { extname } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const output = new URL('../dist/', import.meta.url);
+const root = new URL('../', import.meta.url);
+const output = new URL('dist/', root);
+const tailwind = fileURLToPath(import.meta.resolve('tailwindcss/lib/cli.js'));
+const css = execFileSync(process.execPath, [tailwind, '-i', './src/styles.css', '--minify'], {
+  cwd: root,
+  stdio: ['ignore', 'pipe', 'inherit']
+});
+
+let html = readFileSync(new URL('index.html', root), 'utf8');
+const assets = [
+  ['styles.css', css],
+  ['prompts.js', readFileSync(new URL('src/prompts.js', root))],
+  ['app.js', readFileSync(new URL('src/app.js', root))]
+];
+
 rmSync(output, { recursive: true, force: true });
 mkdirSync(output);
 
-for (const source of ['index.html', 'src/app.js', 'src/prompts.js']) {
-  copyFileSync(new URL(`../${source}`, import.meta.url), new URL(source.split('/').at(-1), output));
+for (const [name, content] of assets) {
+  const extension = extname(name);
+  const hash = createHash('sha256').update(content).digest('hex').slice(0, 12);
+  const filename = `${name.slice(0, -extension.length)}.${hash}${extension}`;
+  const reference = `"./${name}"`;
+  if (!html.includes(reference)) throw new Error(`Missing asset reference for ${name}`);
+  html = html.replace(reference, `"./${filename}"`);
+  writeFileSync(new URL(filename, output), content);
 }
+writeFileSync(new URL('index.html', output), html);

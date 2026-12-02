@@ -23,12 +23,12 @@
       </div>
     </div>
     <button onclick="toggleMobileSidebar()" class="rounded-xl border border-white/10 bg-surface-850 px-3 py-1.5 text-xs font-semibold text-white">
-      메뉴 / 화풍
+      메뉴
     </button>
   </header>
 
   <div class="flex min-h-screen">
-    <!-- Left Sidebar: 반실사 vs 선화 + Character/Others Navigation -->
+    <!-- Sidebar Actions -->
     <aside id="sidebar" class="fixed inset-y-0 left-0 z-50 w-72 -translate-x-full lg:translate-x-0 lg:sticky lg:top-0 lg:h-screen shrink-0 border-r border-white/10 bg-surface-950 flex flex-col justify-between transition-transform duration-200 overflow-y-auto">
       <div class="p-4 space-y-6">
         <!-- Brand -->
@@ -43,38 +43,6 @@
             </div>
           </div>
           <button onclick="toggleMobileSidebar()" class="lg:hidden text-slate-400 hover:text-white text-lg">&times;</button>
-        </div>
-
-        <!-- Section 1: 반실사 (NijiSIS) -->
-        <div class="space-y-1.5">
-          <div class="flex items-center justify-between px-2">
-            <span class="text-[11px] font-bold uppercase tracking-wider text-rose-400">반실사 (NijiSIS)</span>
-            <span class="rounded bg-rose-500/15 px-1.5 py-0.5 text-[10px] font-semibold text-rose-300">LoRA 1.0</span>
-          </div>
-          <div id="nav-semireal" class="space-y-1">
-            <!-- Rendered by JS -->
-          </div>
-        </div>
-
-        <!-- Section 2: 선화 (모치즈키화풍) -->
-        <div class="space-y-1.5">
-          <div class="flex items-center justify-between px-2">
-            <span class="text-[11px] font-bold uppercase tracking-wider text-indigo-400">선화 (모치즈키화풍)</span>
-            <span class="rounded bg-indigo-500/15 px-1.5 py-0.5 text-[10px] font-semibold text-indigo-300">원색 팝</span>
-          </div>
-          <div id="nav-lineart" class="space-y-1">
-            <!-- Rendered by JS -->
-          </div>
-        </div>
-
-        <div class="space-y-1.5">
-          <h2 class="px-2 text-[11px] font-bold tracking-wider text-indigo-400">시네마틱 반실사</h2>
-          <div id="nav-cinematic" class="space-y-1"></div>
-        </div>
-
-        <div class="space-y-1.5">
-          <h2 class="px-2 text-[11px] font-bold tracking-wider text-indigo-400">애니 일러스트</h2>
-          <div id="nav-anime" class="space-y-1"></div>
         </div>
 
         <!-- Quick Actions -->
@@ -111,7 +79,7 @@
     <main class="flex-1 min-w-0 px-4 sm:px-6 lg:px-8 py-5 space-y-5 max-w-6xl mx-auto">
 
       <!-- Header Banner + Search -->
-      <section class="flex flex-col md:flex-row md:items-center justify-between gap-3 rounded-2xl border border-white/10 bg-surface-900/80 p-4">
+      <section id="studio-search" class="flex flex-col md:flex-row md:items-center justify-between gap-3 rounded-2xl border border-white/10 bg-surface-900/80 p-4">
         <div>
           <div class="flex flex-wrap items-center gap-2 mb-1">
             <span id="active-style-badge" class="rounded-md bg-rose-500/15 border border-rose-500/30 px-2 py-0.5 text-[11px] font-bold text-rose-300">반실사 (NijiSIS)</span>
@@ -130,6 +98,17 @@
           <button id="clear-search-btn" onclick="clearSearch()" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-white text-xs px-1">✕</button>
         </div>
       </section>
+
+      <nav id="section-picker" aria-label="화풍과 배우 선택" class="space-y-2.5 rounded-2xl border border-white/10 bg-surface-900/80 px-4 py-3">
+        <div class="flex flex-col gap-1.5 sm:flex-row sm:gap-3">
+          <span id="style-picker-label" class="w-8 shrink-0 text-xs font-semibold text-slate-400 sm:pt-2.5">화풍</span>
+          <div id="style-picker" role="group" aria-labelledby="style-picker-label" class="flex min-w-0 flex-wrap gap-1.5"></div>
+        </div>
+        <div class="flex flex-col gap-1.5 border-t border-white/5 pt-2.5 sm:flex-row sm:gap-3">
+          <span id="actor-picker-label" class="w-8 shrink-0 text-xs font-semibold text-slate-400 sm:pt-2.5">배우</span>
+          <div id="actor-picker" role="group" aria-labelledby="actor-picker-label" class="flex min-w-0 flex-wrap gap-1.5"></div>
+        </div>
+      </nav>
 
       <!-- Recipe + Progress Row -->
       <section class="grid grid-cols-1 lg:grid-cols-12 gap-4">

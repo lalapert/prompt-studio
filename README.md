@@ -15,6 +15,7 @@ npm run preview
 ```
 
 이미 설치된 Chromium을 테스트에 쓰려면 `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH`에 실행 파일 경로를 지정합니다. 배포 파일은 `dist/`에 생성됩니다. Tailwind 스타일은 빌드에 포함되며 Google Fonts 접속이 제한될 때는 시스템 글꼴을 사용합니다.
+빌드는 스크립트와 스타일 파일 이름에 콘텐츠 해시를 붙여 HTML이 해당 버전의 파일을 불러오게 합니다.
 
 1. 저장소의 **Settings → Pages → Build and deployment → Source**에서 **GitHub Actions**를 선택합니다.
 2. 코드 변경을 PR로 열면 `main` 대상 PR에서 빌드와 Chromium 테스트를 실행합니다.
@@ -24,7 +25,7 @@ npm run preview
 
 ## Others 화풍 프리셋
 
-캐릭터와 장면을 먼저 입력하고, 원하는 카드의 화풍 문구를 ComfyUI Positive 프롬프트 뒤에 붙입니다.
+검색 블록 아래에서 화풍과 배우를 선택합니다. 캐릭터와 장면을 먼저 입력하고, 원하는 카드의 화풍 문구를 ComfyUI Positive 프롬프트 뒤에 붙입니다.
 
 - **시네마틱 반실사**의 Krea 2 Turbo 세팅은 네온 보케와 스튜디오 직광에 공통으로 사용합니다. 두 스타일 LoRA는 마스터피스 1.2, 멜랑콜리 0.8부터 비교합니다. [Krea 2 ComfyUI 가이드](https://docs.comfy.org/tutorials/image/krea/krea-2)
 - **애니 일러스트**의 Anima 세팅은 역광 셀 채색, 반사광 셀 채색, 창가 확산광에 공통으로 사용합니다. LoRA를 끈 Nova를 기준으로 삼고, 같은 시드에서 확산 모델을 원옵세션으로 교체해 비교할 수 있습니다. **네거티브 복사**로 Nova 워크플로의 공통 문구를 복사합니다. [Anima ComfyUI 가이드](https://docs.comfy.org/tutorials/image/anima/anima)

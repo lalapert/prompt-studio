@@ -102,6 +102,7 @@ const STYLE_RECIPES = {
 const state = {
   style: "semireal",
   section: "sera",
+  lastSections: {},
   filter: "all",
   search: "",
   customModels: [],
@@ -159,12 +160,19 @@ function loadState() {
   if (isBuiltIn || isCustom) {
     state.style = saved.style;
     state.section = saved.section;
+    state.lastSections[saved.style] = saved.section;
   }
+}
+
+function selectStyle(style) {
+  if (style === state.style) return;
+  selectSection(style, state.lastSections[style] ?? Object.keys(SECTIONS[style])[0]);
 }
 
 function selectSection(style, section) {
   state.style = style;
   state.section = section;
+  state.lastSections[style] = section;
   state.filter = "all";
   writeStored(STORAGE_KEYS.navigation, { style, section });
   renderAll();
@@ -210,30 +218,32 @@ function buildFullPrompt(item) {
   return body;
 }
 
-function renderSidebar() {
-  const makeBtn = (style, item) => {
-    const active = state.style === style && state.section === item.id;
-    const activeCls = style === "semireal"
-      ? "bg-rose-600/20 border-rose-500/50 text-white"
-      : "bg-indigo-600/20 border-indigo-500/50 text-white";
-    return `
-      <button onclick="selectSection('${style}', '${item.id}')"
-        class="w-full text-left rounded-xl border px-3 py-2.5 transition ${active ? activeCls : 'border-transparent hover:bg-surface-900 text-slate-300'}">
-        <div class="text-xs font-bold leading-tight">${escapeHtml(item.title)}</div>
-        <div class="text-[10px] text-slate-400 mt-0.5 truncate">${escapeHtml(item.sub)}</div>
-      </button>
-    `;
-  };
+function renderPicker(id, items, selected, onSelect) {
+  const picker = document.getElementById(id);
+  const focusedValue = picker.contains(document.activeElement) ? document.activeElement.value : undefined;
+  const buttons = items.map(([value, label]) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.value = value;
+    button.textContent = label;
+    button.setAttribute("aria-pressed", String(value === selected));
+    button.className = "min-h-9 max-w-full break-words rounded-xl border border-white/10 bg-surface-950 px-3 py-1.5 text-left text-xs font-semibold text-slate-300 transition hover:bg-surface-800 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-400 aria-pressed:border-indigo-500/60 aria-pressed:bg-indigo-600/25 aria-pressed:text-white";
+    button.addEventListener("click", () => onSelect(value));
+    return button;
+  });
+  picker.replaceChildren(...buttons);
+  buttons.find(button => button.value === focusedValue)?.focus();
+}
 
-  for (const [style, sections] of Object.entries(SECTIONS)) {
-    const items = Object.entries(sections).map(([id, section]) => ({
-      id, title: section.title, sub: `${getPrompts(style, id).length}종 · ${section.summary}`
-    }));
-    if (style === "semireal") {
-      items.push(...state.customModels.map(model => ({ id: model.id, title: model.name, sub: model.summary })));
-    }
-    document.getElementById(`nav-${style}`).innerHTML = items.map(item => makeBtn(style, item)).join("");
+function renderNavigation() {
+  const { style, section } = state;
+  const styles = Object.entries(STYLE_RECIPES).map(([id, recipe]) => [id, recipe.label]);
+  const actors = Object.entries(SECTIONS[style]).map(([id, actor]) => [id, actor.title]);
+  if (style === "semireal") {
+    actors.push(...state.customModels.map(model => [model.id, model.name]));
   }
+  renderPicker("style-picker", styles, style, selectStyle);
+  renderPicker("actor-picker", actors, section, actor => selectSection(style, actor));
 }
 
 function renderHeaderAndRecipe() {
@@ -562,7 +572,7 @@ function escapeHtml(str) {
 }
 
 function renderAll() {
-  renderSidebar();
+  renderNavigation();
   renderHeaderAndRecipe();
   renderFilters();
   updateProgress();
