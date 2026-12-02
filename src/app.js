@@ -18,6 +18,12 @@ const SECTIONS = {
     minty: { title: "민티 (MINTY)", summary: "애쉬민트 트윈 로우번 · 장난을 먼저 거는 타입" },
     others: { title: "Others (선화)", summary: "원색 팝아트 포인트 · 다른 인물" },
     kira: { title: "KIRA (기존 선화)", summary: "흑발과 실버 이너컬러 · 적안" }
+  },
+  cinematic: {
+    others: { title: "Others", summary: "빛과 재질에 입체감을 주는 애니 반실사" }
+  },
+  anime: {
+    others: { title: "Others", summary: "가는 색선과 또렷한 색면의 애니 일러스트" }
   }
 };
 
@@ -62,6 +68,34 @@ const STYLE_RECIPES = {
       { k: "해상도 / 업스케일", v: "9:16 (1.0 MP) · 4배 애니샤프" }
     ],
     tip: "아오·시온·민티는 캐릭터별 외형과 포인트 컬러를 사용합니다."
+  },
+  cinematic: {
+    label: "시네마틱 반실사",
+    title: "Krea 2 Turbo · ComfyUI 시작값",
+    items: [
+      { k: "확산 모델", v: "애니반실사(Krea2)_공식터보_NVFP4.safetensors" },
+      { k: "CLIP · krea2", v: "qwen3vl_4b_fp8_scaled.safetensors" },
+      { k: "VAE", v: "애니(Anima)전용_색감보정VAE.safetensors" },
+      { k: "스타일 LoRA · 적용 순서", v: "화질미감강화_마스터피스 1.2–1.5 → 감성색감_멜랑콜리 0.8–1.0" },
+      { k: "스텝 / CFG / 샘플러", v: "8 steps · CFG 1.0 · euler / simple" },
+      { k: "기본 해상도 / 업스케일", v: "832×1248 · 4배 애니샤프 (선택)" }
+    ],
+    tip: "스타일 LoRA는 1.2와 0.8부터 시작하세요. SERA LoRA를 끄고 캐릭터·작품명·장면 뒤에 복사한 화풍 문구를 붙이세요."
+  },
+  anime: {
+    label: "애니 일러스트",
+    title: "Nova · 원옵세션 (Anima) · ComfyUI 시작값",
+    items: [
+      { k: "기본 확산 모델", v: "애니(Anima)_일반_노바.safetensors" },
+      { k: "비교용 확산 모델", v: "애니(Anima)_무검열_원옵세션.safetensors" },
+      { k: "CLIP · stable_diffusion", v: "qwen_3_06b_base.safetensors" },
+      { k: "VAE", v: "애니(Anima)전용_색감보정VAE.safetensors" },
+      { k: "스타일 LoRA", v: "기본 OFF" },
+      { k: "스텝 / CFG / 샘플러", v: "30 steps · CFG 4 · er_sde / simple" },
+      { k: "기본 해상도 / 업스케일", v: "832×1248 · 4배 애니샤프 (선택)" }
+    ],
+    tip: "캐릭터·작품명·장면 뒤에 복사한 화풍 문구를 붙이세요. Nova와 원옵세션은 같은 문구와 시드로 확산 모델만 교체해 비교할 수 있습니다.",
+    negative: "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia"
   }
 };
 
@@ -177,12 +211,6 @@ function buildFullPrompt(item) {
 }
 
 function renderSidebar() {
-  const sectionItems = style => Object.entries(SECTIONS[style]).map(([id, section]) => ({
-    id, title: section.title, sub: `${getPrompts(style, id).length}종 · ${section.summary}`
-  }));
-  const semiItems = [...sectionItems("semireal"), ...state.customModels.map(m => ({ id: m.id, title: m.name, sub: m.summary }))];
-  const lineItems = sectionItems("lineart");
-
   const makeBtn = (style, item) => {
     const active = state.style === style && state.section === item.id;
     const activeCls = style === "semireal"
@@ -197,8 +225,15 @@ function renderSidebar() {
     `;
   };
 
-  document.getElementById("nav-semireal").innerHTML = semiItems.map(it => makeBtn("semireal", it)).join("");
-  document.getElementById("nav-lineart").innerHTML = lineItems.map(it => makeBtn("lineart", it)).join("");
+  for (const [style, sections] of Object.entries(SECTIONS)) {
+    const items = Object.entries(sections).map(([id, section]) => ({
+      id, title: section.title, sub: `${getPrompts(style, id).length}종 · ${section.summary}`
+    }));
+    if (style === "semireal") {
+      items.push(...state.customModels.map(model => ({ id: model.id, title: model.name, sub: model.summary })));
+    }
+    document.getElementById(`nav-${style}`).innerHTML = items.map(item => makeBtn(style, item)).join("");
+  }
 }
 
 function renderHeaderAndRecipe() {
@@ -219,6 +254,9 @@ function renderHeaderAndRecipe() {
   document.getElementById("mobile-active-label").textContent = `${STYLE_RECIPES[state.style].label} · ${title}`;
 
   const r = STYLE_RECIPES[state.style];
+  const enhanceBadge = document.getElementById("recipe-enhance-badge");
+  enhanceBadge.hidden = state.style === "anime";
+  enhanceBadge.textContent = state.style === "cinematic" ? "prompt_enhance: false" : "prompt_enhance: false 필수";
   const dotColor = isSemi ? "bg-rose-500" : "bg-indigo-500";
   document.getElementById("recipe-title").innerHTML = `<span class="h-2 w-2 rounded-full ${dotColor}"></span> ${r.title}`;
   document.getElementById("recipe-grid").innerHTML = r.items.map(it => `
@@ -230,6 +268,8 @@ function renderHeaderAndRecipe() {
   document.getElementById("recipe-tip").textContent = state.section === "sera"
     ? "기존 카드의 생성 설정입니다. SERA LoRA 재학습 및 비교 설정은 저장소 가이드를 참고하세요."
     : section?.tip ?? r.tip;
+  document.getElementById("recipe-negative").hidden = !r.negative;
+  document.getElementById("recipe-negative-text").textContent = r.negative ?? "";
 }
 
 function renderFilters() {
@@ -343,7 +383,7 @@ function renderPrompts() {
     const key = `${state.section}_${state.style}_${item.id}`;
     const isChecked = !!state.checked[key];
     const fullPrompt = buildFullPrompt(item);
-    const shotLabel = SHOT_LABELS[item.shot] ?? SHOT_LABELS.upper;
+    const shotLabel = SHOT_LABELS[item.shot];
 
     return `
       <article class="rounded-2xl border transition-all flex flex-col justify-between p-4 ${isChecked ? 'border-emerald-500/40 bg-emerald-950/15' : 'border-white/10 bg-surface-900/90 hover:border-white/20'}">
@@ -356,7 +396,7 @@ function renderPrompts() {
                 <div class="flex flex-wrap items-center gap-1.5 mb-1">
                   <span class="font-mono text-[11px] font-bold text-slate-400">${escapeHtml(item.id)}</span>
                   ${item.isCustom ? `<span class="rounded bg-fuchsia-500/20 px-1.5 py-0.5 text-[10px] font-bold text-fuchsia-300">직접 추가</span>` : ""}
-                  <span class="rounded-md bg-surface-800 px-1.5 py-0.5 text-[10px] text-slate-300">${shotLabel}</span>
+                  ${shotLabel ? `<span class="rounded-md bg-surface-800 px-1.5 py-0.5 text-[10px] text-slate-300">${shotLabel}</span>` : ""}
                   <span class="rounded-md bg-surface-800 px-1.5 py-0.5 text-[10px] text-slate-400">${escapeHtml(item.ratio)}</span>
                 </div>
                 <h4 class="text-sm font-bold ${isChecked ? 'text-emerald-200 line-through decoration-emerald-500/50' : 'text-white'} leading-snug">
@@ -369,6 +409,7 @@ function renderPrompts() {
               <button onclick="copyPrompt('${item.id}')" class="rounded-xl bg-white/10 hover:bg-rose-600 text-white px-3 py-1.5 text-xs font-semibold transition">${item.caption ? "프롬프트 복사" : "복사"}</button>
             </div>
           </div>
+          ${item.description ? `<p class="mb-2 text-xs leading-relaxed text-slate-400">${escapeHtml(item.description)}</p>` : ""}
           <div class="prompt-box rounded-xl border border-white/5 bg-surface-950 p-3 max-h-36 overflow-y-auto">
             <p class="font-mono text-[11px] leading-relaxed text-slate-300 select-all">${escapeHtml(fullPrompt)}</p>
           </div>
@@ -395,10 +436,19 @@ function copyPrompt(promptId, caption = false) {
   const item = getCurrentPrompts().find(p => p.id === promptId);
   if (!item) return;
   const text = caption ? item.caption : buildFullPrompt(item);
+  copyText(text, `[${item.id}] 복사되었습니다!`);
+}
+
+function copyNegativePrompt() {
+  const { negative } = STYLE_RECIPES[state.style];
+  if (negative) copyText(negative, "네거티브 프롬프트를 복사했습니다.");
+}
+
+function copyText(text, successMessage) {
   if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text)
-        .then(() => showToast(`[${item.id}] 복사되었습니다!`))
-        .catch(() => showToast("클립보드에 복사하지 못했습니다."));
+    navigator.clipboard.writeText(text)
+      .then(() => showToast(successMessage))
+      .catch(() => showToast("클립보드에 복사하지 못했습니다."));
   } else {
     const ta = document.createElement("textarea");
     ta.value = text;
@@ -406,13 +456,15 @@ function copyPrompt(promptId, caption = false) {
     ta.select();
     document.execCommand("copy");
     document.body.removeChild(ta);
-    showToast(`[${item.id}] 복사되었습니다!`);
+    showToast(successMessage);
   }
 }
 
 function exportPrompts() {
   const list = getFilteredPrompts();
-  const lines = [`# ${STYLE_RECIPES[state.style].label} - ${state.section} (${list.length}개)`, ""];
+  const { label, negative } = STYLE_RECIPES[state.style];
+  const lines = [`# ${label} - ${state.section} (${list.length}개)`, ""];
+  if (negative) lines.push("## 네거티브 프롬프트", negative, "");
   for (const item of list) {
     lines.push(`### [${item.id}] ${item.title} (${item.ratio})`, buildFullPrompt(item));
     if (item.caption) lines.push("", "학습 캡션 초안", item.caption);

@@ -1,6 +1,6 @@
 # Prompt Studio
 
-Krea 2·ComfyUI용 반실사와 선화 프롬프트를 찾고 복사하는 정적 웹 앱입니다. 기본 카드 본문과 ID는 `src/prompts.js`에서 관리합니다. 앱 동작은 `src/app.js`에 있습니다.
+Krea 2와 Anima 계열용 프롬프트를 찾고 복사하는 정적 웹 앱입니다. 기본 카드 본문과 ID는 `src/prompts.js`에서 관리합니다. 앱 동작은 `src/app.js`에 있습니다.
 
 ## 개발과 배포
 
@@ -21,6 +21,13 @@ npm run preview
 3. `main`에 병합하면 같은 검증을 거친 뒤 `dist/`를 기존 Pages 주소에 배포합니다.
 
 체크, 직접 추가한 카드, 커스텀 OC는 브라우저의 로컬 저장소에 있습니다. 기존 Pages 주소를 같은 브라우저 프로필에서 다시 열면 이전 데이터를 읽습니다. 내려받은 HTML, 다른 도메인, 다른 프로필은 각자의 저장 공간을 사용합니다.
+
+## Others 화풍 프리셋
+
+캐릭터와 장면을 먼저 입력하고, 원하는 카드의 화풍 문구를 ComfyUI Positive 프롬프트 뒤에 붙입니다.
+
+- **시네마틱 반실사**의 Krea 2 Turbo 세팅은 네온 보케와 스튜디오 직광에 공통으로 사용합니다. 두 스타일 LoRA는 마스터피스 1.2, 멜랑콜리 0.8부터 비교합니다. [Krea 2 ComfyUI 가이드](https://docs.comfy.org/tutorials/image/krea/krea-2)
+- **애니 일러스트**의 Anima 세팅은 역광 셀 채색, 반사광 셀 채색, 창가 확산광에 공통으로 사용합니다. LoRA를 끈 Nova를 기준으로 삼고, 같은 시드에서 확산 모델을 원옵세션으로 교체해 비교할 수 있습니다. **네거티브 복사**로 Nova 워크플로의 공통 문구를 복사합니다. [Anima ComfyUI 가이드](https://docs.comfy.org/tutorials/image/anima/anima)
 
 ## 인계 프롬프트 검토
 
