@@ -1,14 +1,15 @@
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { readFile, readdir } from 'node:fs/promises';
 import { createServer } from 'node:http';
+import { extname } from 'node:path';
 import { after, before, test } from 'node:test';
 import { chromium } from 'playwright';
 
-const files = new Map([
-  ['', ['index.html', 'text/html; charset=utf-8']],
-  ['app.js', ['app.js', 'text/javascript; charset=utf-8']],
-  ['prompts.js', ['prompts.js', 'text/javascript; charset=utf-8']],
-  ['styles.css', ['styles.css', 'text/css; charset=utf-8']]
+const dist = new URL('../dist/', import.meta.url);
+const types = new Map([
+  ['.html', 'text/html; charset=utf-8'],
+  ['.js', 'text/javascript; charset=utf-8'],
+  ['.css', 'text/css; charset=utf-8']
 ]);
 const basePath = '/prompt-studio/';
 let server;
@@ -16,12 +17,14 @@ let browser;
 let url;
 
 before(async () => {
+  const files = new Set(await readdir(dist));
   server = createServer(async (request, response) => {
-    const file = request.url.startsWith(basePath) && files.get(request.url.slice(basePath.length));
-    if (!file) return response.writeHead(404).end();
-    const [name, type] = file;
+    if (!request.url.startsWith(basePath)) return response.writeHead(404).end();
+    const name = request.url.slice(basePath.length) || 'index.html';
+    const type = types.get(extname(name));
+    if (!type || !files.has(name)) return response.writeHead(404).end();
     try {
-      const content = await readFile(new URL(`../dist/${name}`, import.meta.url));
+      const content = await readFile(new URL(name, dist));
       response.writeHead(200, { 'Content-Type': type }).end(content);
     } catch {
       response.writeHead(500).end();
@@ -51,7 +54,8 @@ function card(page, id) {
 }
 
 async function selectSection(page, style, title) {
-  await page.locator(`#nav-${style}`).getByRole('button', { name: title }).click();
+  await page.locator(`#style-picker button[value="${style}"]`).click();
+  await page.getByRole('group', { name: '배우', exact: true }).getByRole('button', { name: title }).click();
 }
 
 test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온다', async t => {
@@ -61,6 +65,12 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
   page.on('pageerror', error => errors.push(error.message));
   const response = await page.goto(url);
   assert.equal(response.status(), 200);
+  const assets = await page.locator('link[rel="stylesheet"][href^="./"], script[src^="./"]').evaluateAll(
+    nodes => nodes.map(node => node.getAttribute('src') ?? node.getAttribute('href'))
+  );
+  assert.deepEqual(assets.map(name => name.replace(/\.[a-f0-9]{12}(?=\.)/, '.hash')), [
+    './styles.hash.css', './prompts.hash.js', './app.hash.js'
+  ]);
   assert.equal(await page.locator('#prompt-grid').evaluate(el => getComputedStyle(el).display), 'grid');
   assert.equal(await page.locator('#add-prompt-modal').isVisible(), false);
   assert.equal(await page.locator('#prompt-grid article').count(), 118);
@@ -117,8 +127,8 @@ test('새 화풍은 Others에서 열리고 Nova 네거티브를 공통으로 복
     ['cinematic', ['CINE01', 'CINE02']],
     ['anime', ['ANIME01', 'ANIME02', 'ANIME03']]
   ]) {
-    assert.equal(await page.locator(`#nav-${style} button`).count(), 1);
     await selectSection(page, style, /^Others/);
+    assert.equal(await page.locator('#actor-picker button').count(), 1);
     assert.equal(await page.locator('#active-section-title').innerText(), 'Others');
     assert.equal(await page.locator('#prompt-grid article').count(), ids.length);
     for (const id of ids) {
@@ -156,11 +166,15 @@ test('새 화풍은 Others에서 열리고 Nova 네거티브를 공통으로 복
   await page.setViewportSize({ width: 390, height: 844 });
   await page.reload();
   assert.match(await page.locator('#mobile-active-label').innerText(), /애니 일러스트 · Others/);
-  await page.getByRole('button', { name: '메뉴 / 화풍' }).click();
+  assert.equal(await page.locator('#section-picker').evaluate(nav => nav.previousElementSibling.id), 'studio-search');
+  await selectSection(page, 'lineart', /^KIRA/);
+  assert.match(await page.locator('#active-section-title').innerText(), /KIRA/);
   await selectSection(page, 'cinematic', /^Others/);
   assert.equal(await page.locator('#sidebar-backdrop').isVisible(), false);
   assert.equal(await page.locator('#recipe-negative').isVisible(), false);
   assert.match(await page.locator('#recipe-grid').innerText(), /공식터보_NVFP4/);
+  await page.locator('#style-picker button[value="lineart"]').click();
+  assert.equal(await page.locator('#actor-picker button[aria-pressed="true"]').innerText(), 'KIRA (기존 선화)');
 });
 
 test('선화 세 캐릭터에서 신규 50개를 각각 찾을 수 있다', async t => {
