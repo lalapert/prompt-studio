@@ -24,12 +24,16 @@ const SECTIONS = {
     kira: { title: "KIRA (기존 선화)", summary: "흑발과 실버 이너컬러 · 적안" }
   },
   cinematic: {
-    others: { title: "Others", summary: "빛과 재질에 입체감을 주는 애니 반실사" }
+    others: { title: "Others", summary: "시험용 컷과 캐릭터 미확인 컷" }
   },
   anime: {
-    others: { title: "Others", summary: "가는 색선과 또렷한 색면의 애니 일러스트" }
+    others: { title: "Others", summary: "시험용 컷과 캐릭터 미확인 컷" }
   }
 };
+
+const WORK_STYLES = ["cinematic", "anime"];
+const NEW_WORK_TARGET = "new-work";
+const WORKS_BY_ID = Object.fromEntries(WORK_CATALOG.map(work => [workId(work.title), work]));
 
 const SHOT_LABELS = {
   closeup: "클로즈업",
@@ -84,22 +88,21 @@ const STYLE_RECIPES = {
       { k: "스텝 / CFG / 샘플러", v: "8 steps · CFG 1.0 · euler / simple" },
       { k: "기본 해상도 / 업스케일", v: "832×1248 · 4배 애니샤프 (선택)" }
     ],
-    tip: "스타일 LoRA는 1.2와 0.8부터 시작하세요. SERA LoRA를 끄고 캐릭터·작품명·장면 뒤에 복사한 화풍 문구를 붙이세요."
+    tip: "SERA LoRA는 끄고 스타일 LoRA는 1.2와 0.8부터 시작하세요. Others의 화풍 문구는 시험할 캐릭터·장면에 붙여 쓸 수 있습니다."
   },
   anime: {
     label: "애니 일러스트",
-    title: "Nova · 원옵세션 (Anima) · ComfyUI 시작값",
+    title: "원옵세션 (Anima) · ComfyUI",
     items: [
-      { k: "기본 확산 모델", v: "애니(Anima)_일반_노바.safetensors" },
-      { k: "비교용 확산 모델", v: "애니(Anima)_무검열_원옵세션.safetensors" },
+      { k: "확산 모델", v: "애니(Anima)_무검열_원옵세션.safetensors" },
       { k: "CLIP · stable_diffusion", v: "qwen_3_06b_base.safetensors" },
       { k: "VAE", v: "애니(Anima)전용_색감보정VAE.safetensors" },
-      { k: "스타일 LoRA", v: "기본 OFF" },
-      { k: "스텝 / CFG / 샘플러", v: "30 steps · CFG 4 · er_sde / simple" },
+      { k: "LoRA", v: "애니 전용 디테일조절 (1.0)" },
+      { k: "스텝 / CFG / 샘플러", v: "사용 중인 원옵세션 워크플로 설정 유지" },
       { k: "기본 해상도 / 업스케일", v: "832×1248 · 4배 애니샤프 (선택)" }
     ],
-    tip: "캐릭터·작품명·장면 뒤에 복사한 화풍 문구를 붙이세요. Nova와 원옵세션은 같은 문구와 시드로 확산 모델만 교체해 비교할 수 있습니다.",
-    negative: "worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia"
+    tip: "작품 카드의 본문 전체를 Positive에 붙이세요. Others의 화풍 문구는 시험할 캐릭터·장면에 붙여 쓸 수 있습니다.",
+    negative: "worst quality, low quality, blurry, jpeg artifacts, lowres"
   }
 };
 
@@ -113,6 +116,25 @@ const state = {
   customPrompts: [],
   checked: {}
 };
+
+function workId(title) {
+  return "work:" + title.normalize("NFC").trim().replace(/\s+/g, " ").toLowerCase();
+}
+
+function getSections(style, includeOtherStyles = false) {
+  if (!WORK_STYLES.includes(style)) return SECTIONS[style];
+
+  const sections = { ...SECTIONS[style] };
+  for (const [id, work] of Object.entries(WORKS_BY_ID)) {
+    if (includeOtherStyles || work[style]?.length) sections[id] = work;
+  }
+  for (const { style: promptStyle, target, workTitle } of state.customPrompts) {
+    if (workTitle && (promptStyle === style || includeOtherStyles)) {
+      sections[target] ??= WORKS_BY_ID[target] ?? { title: workTitle };
+    }
+  }
+  return sections;
+}
 
 function readStored(key) {
   try {
@@ -159,27 +181,21 @@ function loadState() {
 
   const saved = readStored(STORAGE_KEYS.navigation);
   if (!saved || !Object.hasOwn(SECTIONS, saved.style)) return;
-  const isBuiltIn = Object.hasOwn(SECTIONS[saved.style], saved.section);
-  const isCustom = saved.style === "semireal" && state.customModels.some(model => model.id === saved.section);
-  if (isBuiltIn || isCustom) {
-    state.style = saved.style;
-    state.section = saved.section;
-    state.lastSections[saved.style] = saved.section;
-  }
+  state.style = saved.style;
+  state.section = typeof saved.section === "string" ? saved.section : undefined;
 }
 
 function selectStyle(style) {
   if (style === state.style) return;
-  selectSection(style, state.lastSections[style] ?? Object.keys(SECTIONS[style])[0]);
+  selectSection(style, state.lastSections[style]);
 }
 
 function selectSection(style, section) {
   state.style = style;
   state.section = section;
-  state.lastSections[style] = section;
   state.filter = "all";
-  writeStored(STORAGE_KEYS.navigation, { style, section });
   renderAll();
+  writeStored(STORAGE_KEYS.navigation, { style, section: state.section });
   if (window.innerWidth < 1024) toggleMobileSidebar(false);
 }
 
@@ -197,9 +213,10 @@ function toggleMobileSidebar(force) {
 }
 
 function getPrompts(style, section) {
-  const target = Object.hasOwn(SECTIONS[style], section) ? section : "sera";
+  const target = style === "semireal" && !Object.hasOwn(SECTIONS[style], section) ? "sera" : section;
   const userAdded = state.customPrompts.filter(prompt => prompt.style === style && prompt.target === target);
-  return [...userAdded, ...PROMPT_CATALOG[style][target]];
+  const builtIn = WORKS_BY_ID[target]?.[style] ?? PROMPT_CATALOG[style][target] ?? [];
+  return [...userAdded, ...builtIn];
 }
 
 function getCurrentPrompts() {
@@ -239,18 +256,19 @@ function renderPicker(id, items, selected, onSelect) {
   buttons.find(button => button.value === focusedValue)?.focus();
 }
 
-function renderNavigation() {
+function renderNavigation(sections) {
   const { style, section } = state;
   const styles = Object.entries(STYLE_RECIPES).map(([id, recipe]) => [id, recipe.label]);
-  const actors = Object.entries(SECTIONS[style]).map(([id, actor]) => [id, actor.title]);
+  const targets = Object.entries(sections).map(([id, target]) => [id, target.title]);
   if (style === "semireal") {
-    actors.push(...state.customModels.map(model => [model.id, model.name]));
+    targets.push(...state.customModels.map(model => [model.id, model.name]));
   }
+  document.getElementById("actor-picker-label").textContent = WORK_STYLES.includes(style) ? "작품" : "배우";
   renderPicker("style-picker", styles, style, selectStyle);
-  renderPicker("actor-picker", actors, section, actor => selectSection(style, actor));
+  renderPicker("actor-picker", targets, section, target => selectSection(style, target));
 }
 
-function renderHeaderAndRecipe() {
+function renderHeaderAndRecipe(section) {
   const isSemi = state.style === "semireal";
   const badge = document.getElementById("active-style-badge");
   badge.textContent = STYLE_RECIPES[state.style].label;
@@ -258,13 +276,14 @@ function renderHeaderAndRecipe() {
     ? "rounded-md bg-rose-500/15 border border-rose-500/30 px-2 py-0.5 text-[11px] font-bold text-rose-300"
     : "rounded-md bg-indigo-500/15 border border-indigo-500/30 px-2 py-0.5 text-[11px] font-bold text-indigo-300";
 
-  const section = SECTIONS[state.style][state.section];
   const model = state.customModels.find(item => item.id === state.section);
   const title = section?.title ?? `${model?.name ?? "커스텀"} (커스텀 OC)`;
   const desc = section?.summary ?? model?.summary ?? "";
 
   document.getElementById("active-section-title").textContent = title;
-  document.getElementById("active-section-desc").textContent = desc;
+  const description = document.getElementById("active-section-desc");
+  description.textContent = desc;
+  description.hidden = !desc;
   document.getElementById("mobile-active-label").textContent = `${STYLE_RECIPES[state.style].label} · ${title}`;
 
   const r = STYLE_RECIPES[state.style];
@@ -477,7 +496,9 @@ function copyText(text, successMessage) {
 function exportPrompts() {
   const list = getFilteredPrompts();
   const { label, negative } = STYLE_RECIPES[state.style];
-  const lines = [`# ${label} - ${state.section} (${list.length}개)`, ""];
+  const work = state.section.startsWith("work:") ? getSections(state.style)[state.section] : undefined;
+  const section = work?.title ?? state.section;
+  const lines = [`# ${label} - ${section} (${list.length}개)`, ""];
   if (negative) lines.push("## 네거티브 프롬프트", negative, "");
   for (const item of list) {
     lines.push(`### [${item.id}] ${item.title} (${item.ratio})`, buildFullPrompt(item));
@@ -487,7 +508,7 @@ function exportPrompts() {
   const blob = new Blob([lines.join("\n")], { type: "text/plain;charset=utf-8" });
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
-  a.href = url; a.download = `${state.style}_${state.section}_prompts.txt`;
+  a.href = url; a.download = `${state.style}_${section.replace(/[<>:"/\\|?*]/g, "_")}_prompts.txt`;
   document.body.appendChild(a); a.click(); document.body.removeChild(a); URL.revokeObjectURL(url);
   showToast(`${list.length}개 프롬프트를 TXT로 저장했습니다.`);
 }
@@ -495,11 +516,21 @@ function exportPrompts() {
 function updatePromptTargets(style, preferred = undefined) {
   const select = document.getElementById("np-target");
   const previous = preferred ?? select.value;
-  const sections = SECTIONS[style];
+  const sections = getSections(style, true);
   select.replaceChildren(...Object.entries(sections).map(
     ([id, section]) => new Option(section.title, id)
   ));
-  if (Object.hasOwn(sections, previous)) select.value = previous;
+  if (WORK_STYLES.includes(style)) select.add(new Option("+ 새 작품 등록", NEW_WORK_TARGET));
+  if (Array.from(select.options).some(option => option.value === previous)) select.value = previous;
+  updateWorkField();
+}
+
+function updateWorkField() {
+  const isNewWork = document.getElementById("np-target").value === NEW_WORK_TARGET;
+  const input = document.getElementById("np-work-title");
+  document.getElementById("np-work-field").hidden = !isNewWork;
+  input.required = isNewWork;
+  input.disabled = !isNewWork;
 }
 
 function openAddPromptModal() {
@@ -516,15 +547,32 @@ function closeAddPromptModal() {
 function submitNewPrompt(e) {
   e.preventDefault();
   const style = document.getElementById("np-style").value;
-  const target = document.getElementById("np-target").value;
+  let target = document.getElementById("np-target").value;
   const title = document.getElementById("np-title").value.trim();
   const shot = document.getElementById("np-shot").value;
   const ratio = document.getElementById("np-ratio").value.trim() || "9:16 (Portrait)";
   const body = document.getElementById("np-body").value.trim();
   const tags = document.getElementById("np-tags").value.split(",").map(s => s.trim()).filter(Boolean);
-  if (!title || !body || !Object.hasOwn(SECTIONS[style], target)) return;
+  if (!title || !body) return;
+  const sections = getSections(style, true);
+  let workTitle;
+  if (target === NEW_WORK_TARGET) {
+    const input = document.getElementById("np-work-title");
+    const newTitle = input.value.trim().replace(/\s+/g, " ");
+    if (!newTitle) {
+      input.focus();
+      showToast("작품명을 입력해 주세요.");
+      return;
+    }
+    target = workId(newTitle);
+    workTitle = sections[target]?.title ?? newTitle;
+  } else {
+    if (!Object.hasOwn(sections, target)) return;
+    if (target.startsWith("work:")) workTitle = sections[target].title;
+  }
   const id = "MY-" + crypto.randomUUID();
   const prompt = { id, style, target, title, category: "직접 추가", shot, ratio, tags, body, isCustom: true };
+  if (workTitle) prompt.workTitle = workTitle;
   const prompts = [prompt, ...readPrompts()];
   if (!writeStored(STORAGE_KEYS.prompts, prompts)) return;
   state.customPrompts = prompts;
@@ -576,8 +624,16 @@ function escapeHtml(str) {
 }
 
 function renderAll() {
-  renderNavigation();
-  renderHeaderAndRecipe();
+  const { style } = state;
+  const sections = getSections(style);
+  const isCustomModel = style === "semireal" && state.customModels.some(model => model.id === state.section);
+  if (!Object.hasOwn(sections, state.section) && !isCustomModel) {
+    state.section = Object.keys(sections)[0];
+    state.filter = "all";
+  }
+  state.lastSections[style] = state.section;
+  renderNavigation(sections);
+  renderHeaderAndRecipe(sections[state.section]);
   renderFilters();
   updateProgress();
   renderPrompts();

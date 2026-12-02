@@ -55,7 +55,7 @@ function card(page, id) {
 
 async function selectSection(page, style, title) {
   await page.locator(`#style-picker button[value="${style}"]`).click();
-  await page.getByRole('group', { name: '배우', exact: true }).getByRole('button', { name: title }).click();
+  await page.locator('#actor-picker').getByRole('button', { name: title }).click();
 }
 
 test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온다', async t => {
@@ -118,18 +118,28 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
   assert.deepEqual(errors, []);
 });
 
-test('새 화풍은 Others에서 열리고 Nova 네거티브를 공통으로 복사하고 저장한다', async t => {
+test('화풍별 작품 메뉴와 원옵세션 전체 프롬프트를 확인한다', async t => {
   const context = await openContext(t);
   await context.grantPermissions(['clipboard-read', 'clipboard-write']);
   const page = await context.newPage();
   await page.goto(url);
 
+  const works = [
+    ['장송의 프리렌', ['FRIEREN01', /steaming ceramic mug/], ['FRIEREN02', /playful wink/]],
+    ['체인소 맨', ['REZE01', /dark cafe apron/], ['REZE02', /clear vinyl umbrella/]],
+    ['단다단', ['MOMO01', /underside of the awning/], ['MOMO02', /slips one earbud out/]],
+    ['젠레스 존 제로', ['ELLEN01', /lollipop/], ['ELLEN02', /pleated school skirt/]],
+    ['붕괴: 스타레일', ['FIREFLY01', /fireworks rim-light/], ['FIREFLY02', /strawberry cake/]]
+  ];
+  const workTitles = works.map(([title]) => title);
   for (const [style, ids] of [
     ['cinematic', ['CINE01', 'CINE02']],
     ['anime', ['ANIME01', 'ANIME02', 'ANIME03']]
   ]) {
     await selectSection(page, style, /^Others/);
-    assert.equal(await page.locator('#actor-picker button').count(), 1);
+    const picker = page.getByRole('group', { name: '작품', exact: true });
+    assert.deepEqual(await picker.getByRole('button').allTextContents(),
+      style === 'anime' ? ['Others', ...workTitles] : ['Others']);
     assert.equal(await page.locator('#active-section-title').innerText(), 'Others');
     assert.equal(await page.locator('#prompt-grid article').count(), ids.length);
     for (const id of ids) {
@@ -139,19 +149,33 @@ test('새 화풍은 Others에서 열리고 Nova 네거티브를 공통으로 복
     }
     await page.getByRole('button', { name: /새 프롬프트 직접 추가/ }).click();
     assert.equal(await page.locator('#np-style').inputValue(), style);
-    assert.deepEqual(await page.locator('#np-target option').evaluateAll(options => options.map(option => option.value)), ['others']);
+    assert.equal(await page.locator('#np-target').inputValue(), 'others');
+    assert.deepEqual(await page.locator('#np-target option').allTextContents(), ['Others', ...workTitles, '+ 새 작품 등록']);
+    assert.equal(await page.getByLabel('작품명', { exact: true }).isVisible(), false);
     await page.locator('#add-prompt-modal button').first().click();
   }
 
   const recipe = await page.locator('#recipe-grid').innerText();
-  assert.match(recipe, /일반_노바\.safetensors/);
+  assert.doesNotMatch(recipe, /노바|Nova/i);
   assert.match(recipe, /무검열_원옵세션\.safetensors/);
+  assert.match(recipe, /애니 전용 디테일조절 \(1\.0\)/);
   assert.equal(await page.locator('#recipe-enhance-badge').isVisible(), false);
 
-  const negative = 'worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, sepia';
+  for (const [title, ...cards] of works) {
+    await selectSection(page, 'anime', title);
+    assert.equal(await page.locator('#active-section-title').innerText(), title);
+    assert.equal(await page.locator('#prompt-grid article').count(), 2);
+    for (const [id, scene] of cards) {
+      const prompt = await card(page, id).locator('.prompt-box').innerText();
+      assert.match(prompt, /^masterpiece, best quality, 1girl, solo,/);
+      assert.match(prompt, scene);
+    }
+  }
+
+  const negative = 'worst quality, low quality, blurry, jpeg artifacts, lowres';
   await page.getByRole('button', { name: '네거티브 복사' }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, negative);
-  const firstCard = card(page, 'ANIME01');
+  const firstCard = card(page, 'FIREFLY01');
   const positive = await firstCard.locator('.prompt-box').innerText();
   await firstCard.getByRole('button', { name: '복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, positive);
@@ -161,12 +185,13 @@ test('새 화풍은 Others에서 열리고 Nova 네거티브를 공통으로 복
     page.getByRole('button', { name: 'TXT 저장' }).click()
   ]);
   const exported = await readFile(await download.path(), 'utf8');
+  assert.match(exported, /^# 애니 일러스트 - 붕괴: 스타레일 \(2개\)/);
   assert.ok(exported.includes(`## 네거티브 프롬프트\n${negative}\n`));
   assert.ok(exported.includes(positive));
 
   await page.setViewportSize({ width: 390, height: 844 });
   await page.reload();
-  assert.match(await page.locator('#mobile-active-label').innerText(), /애니 일러스트 · Others/);
+  assert.match(await page.locator('#mobile-active-label').innerText(), /애니 일러스트 · 붕괴: 스타레일/);
   assert.equal(await page.locator('#section-picker').evaluate(nav => nav.previousElementSibling.id), 'studio-search');
   await selectSection(page, 'lineart', /^KIRA/);
   assert.match(await page.locator('#active-section-title').innerText(), /KIRA/);
@@ -176,6 +201,65 @@ test('새 화풍은 Others에서 열리고 Nova 네거티브를 공통으로 복
   assert.match(await page.locator('#recipe-grid').innerText(), /공식터보_NVFP4/);
   await page.locator('#style-picker button[value="lineart"]').click();
   assert.equal(await page.locator('#actor-picker button[aria-pressed="true"]').innerText(), 'KIRA (기존 선화)');
+});
+
+test('새 작품에 카드를 저장하면 해당 화풍 메뉴에 생기고 다른 화풍에서 재사용할 수 있다', async t => {
+  const context = await openContext(t);
+  const page = await context.newPage();
+  const second = await context.newPage();
+  const picker = page.getByRole('group', { name: '작품', exact: true });
+  const form = page.locator('#add-prompt-form');
+  const addButton = page.getByRole('button', { name: /새 프롬프트 직접 추가/ });
+  const saveButton = form.getByRole('button', { name: '저장하기' });
+  const title = 'NieR: Automata';
+  await page.goto(url);
+  await second.goto(url);
+  await selectSection(page, 'cinematic', /^Others/);
+  await selectSection(second, 'cinematic', /^Others/);
+  await addButton.click();
+  await page.getByLabel('저장 대상').selectOption({ label: '+ 새 작품 등록' });
+  const workTitle = page.getByLabel('작품명', { exact: true });
+  assert.equal(await workTitle.isVisible(), true);
+  await workTitle.fill('  NieR:  Automata ');
+  await page.locator('#np-title').fill('Cinematic 2B');
+  await page.locator('#np-body').fill('2B in a foggy factory corridor, wide composition');
+  await saveButton.click();
+  const workButton = picker.getByRole('button', { name: title, exact: true });
+  assert.equal(await workButton.getAttribute('aria-pressed'), 'true');
+  await second.getByRole('group', { name: '작품', exact: true }).getByRole('button', { name: title }).click();
+  assert.equal(await second.getByText('Cinematic 2B', { exact: true }).count(), 1);
+
+  await page.reload();
+  assert.equal(await page.locator('#active-section-title').innerText(), title);
+  await page.locator('#style-picker button[value="anime"]').click();
+  assert.equal(await workButton.count(), 0);
+  await addButton.click();
+  await page.getByLabel('저장 대상').selectOption({ label: title });
+  assert.equal(await workTitle.isVisible(), false);
+  await page.locator('#np-title').fill('Anime 2B');
+  await page.locator('#np-body').fill('2B on a rooftop at dawn, cel-shaded anime illustration');
+  await saveButton.click();
+  assert.equal(await workButton.getAttribute('aria-pressed'), 'true');
+  assert.equal(await page.locator('#prompt-grid article').count(), 1);
+  assert.equal(await page.locator('#prompt-grid article h4').innerText(), 'Anime 2B');
+
+  await addButton.click();
+  await page.getByLabel('저장 대상').selectOption({ label: '+ 새 작품 등록' });
+  await workTitle.fill('nier: automata');
+  await page.locator('#np-title').fill('Second anime 2B');
+  await page.locator('#np-body').fill('2B standing under the trees, profile view');
+  await saveButton.click();
+  assert.equal(await workButton.count(), 1);
+  assert.equal(await page.locator('#prompt-grid article').count(), 2);
+  await page.getByRole('button', { name: '삭제', exact: true }).first().click();
+  await page.getByRole('button', { name: '삭제', exact: true }).click();
+  assert.equal(await workButton.count(), 0);
+  assert.equal(await page.locator('#active-section-title').innerText(), 'Others');
+  assert.equal(await page.locator('#prompt-grid article').count(), 3);
+
+  await selectSection(page, 'cinematic', title);
+  assert.equal(await page.getByText('Cinematic 2B', { exact: true }).count(), 1);
+  assert.equal(await page.locator('#prompt-grid article').count(), 1);
 });
 
 test('선화 세 캐릭터에서 신규 50개를 각각 찾을 수 있다', async t => {

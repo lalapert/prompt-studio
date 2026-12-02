@@ -667,6 +667,124 @@ const PROMPT_CATALOG = {
   }
 };
 
+const WORK_CATALOG = [
+  {
+    title: "장송의 프리렌",
+    anime: [
+      {
+        id: "FRIEREN01",
+        title: "프리렌 1 · 눈 오는 거리의 머그컵",
+        category: "겨울 거리",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["프리렌", "정면", "붉은 목도리", "눈"],
+        body: "masterpiece, best quality, 1girl, solo, frieren, sousou no frieren. Frieren has long silver-white twintails, pointed elf ears, green eyes and red teardrop earrings. Bundled in a thick cream winter coat and a red scarf, she sits on a wooden bench on a snowy town street, cupping a steaming ceramic mug in both mittened hands. The viewer is directly across from her at seated eye height, framing her from hair to knees. She lifts her gaze toward the viewer over the rim of the cup. Fine snow drifts past amber storefront windows in the blue winter light."
+      },
+      {
+        id: "FRIEREN02",
+        title: "프리렌 2 · 마법서 너머로 윙크",
+        category: "여행",
+        shot: "closeup",
+        ratio: "2:3 (832×1248)",
+        tags: ["프리렌", "윙크", "마법서", "여행 가방"],
+        body: "masterpiece, best quality, 1girl, solo, frieren, sousou no frieren. A close three-quarter view of Frieren at a small inn table, with silver-white twintails, pointed elf ears, one green eye and red teardrop earrings. She rests one finger on the page of an open grimoire and gives a playful wink over its top edge. Both pages and the edge of her worn leather travel bag on the neighboring seat are visible beside her. Lamplight warms the parchment and the gold trim of her cream cloak, while cool window light outlines her hair."
+      }
+    ]
+  },
+  {
+    title: "체인소 맨",
+    anime: [
+      {
+        id: "REZE01",
+        title: "레제 1 · 오후 햇살이 드는 카페",
+        category: "1 or 2?",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["레제", "카페", "앞치마", "오후 햇살"],
+        body: "masterpiece, best quality, 1girl, solo, reze \\(chainsaw man\\), chainsaw man. Reze has green eyes and dark violet hair tied in a loose low bun, with wisps framing her cheeks. In a dark cafe apron over a white blouse, she sits by the window with her elbow on the sill and her chin in her palm, giving a slow, relaxed smile. A three-quarter view from the neighboring seat at her eye height includes her face, apron and the window latch beside her. Late-afternoon sunlight casts warm bands across her sleeve and catches a few strands of hair."
+      },
+      {
+        id: "REZE02",
+        title: "레제 2 · 네온 골목의 투명 우산",
+        category: "1 or 2?",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["레제", "네온", "우산", "뒤돌아보기"],
+        body: "masterpiece, best quality, 1girl, solo, reze \\(chainsaw man\\), chainsaw man. Reze, with green eyes and dark violet hair in a loose low bun, wears a charcoal raincoat in a narrow neon-lit alley at night. She walks away under a clear vinyl umbrella and turns her head back over her shoulder, pausing with a small knowing smile. Frame her from the umbrella canopy to mid-thigh from several steps behind and to her side. Cyan and magenta light glints on the clear panels, and the wet alley reflects the signs in long streaks behind her."
+      }
+    ]
+  },
+  {
+    title: "단다단",
+    anime: [
+      {
+        id: "MOMO01",
+        title: "아야세 모모 1 · 방과 후 자판기",
+        category: "방과 후",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["모모", "로우앵글", "핑크 가디건", "자판기"],
+        body: "masterpiece, best quality, 1girl, solo, ayase momo, dandadan. Momo Ayase has a chestnut bob, side-swept bangs, warm brown eyes and small red earrings. After school she stands beside a vending machine in a loose pink knit cardigan over her school uniform, holding a cold soda can at chest height and flashing a cheeky grin at the camera. The viewer stands a few steps back and a little to one side, looking gently up from below her eye line, with the underside of the awning visible above the machine. Frame from her hair to mid-thigh. The machine's cool light mixes with warm late-afternoon sun."
+      },
+      {
+        id: "MOMO02",
+        title: "아야세 모모 2 · 노을 속 횡단보도",
+        category: "거리 스냅",
+        shot: "full",
+        ratio: "2:3 (832×1248)",
+        tags: ["모모", "이어폰", "손 인사", "노을"],
+        body: "masterpiece, best quality, 1girl, solo, ayase momo, dandadan. Momo Ayase, with a chestnut bob and small red earrings, walks toward the camera across a zebra crossing at sunset. Her school bag bounces against her hip, and the hem of her loose pink cardigan swings with her stride. She slips one earbud out with one hand and lifts the other in an easy wave when she spots a friend. From just off her path, a nearly level lens at chest height catches her mid-step in a head-to-toe three-quarter view. Warm backlight edges her hair and long crosswalk shadows run diagonally across the frame."
+      }
+    ]
+  },
+  {
+    title: "젠레스 존 제로",
+    anime: [
+      {
+        id: "ELLEN01",
+        title: "엘렌 조 1 · 소파와 막대사탕",
+        category: "메이드복",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["엘렌 조", "메이드복", "막대사탕", "상어 꼬리"],
+        body: "masterpiece, best quality, 1girl, solo, ellen joe, zenless zone zero. Ellen Joe has a short black bob with crimson underlayers, red eyes and a large shark tail curling beside the sofa. Dressed in her black-and-white Victoria Housekeeping maid uniform with a white apron and headpiece, she sinks sideways into a dark velvet sofa, one elbow on the armrest and a lollipop at the corner of her mouth. She gives the viewer a cool half-lidded squint. A medium three-quarter shot from across the coffee table frames her from head to knees. Narrow afternoon light from the blinds catches the white apron folds."
+      },
+      {
+        id: "ELLEN02",
+        title: "엘렌 조 2 · 침대 위 스마트폰",
+        category: "일상",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["엘렌 조", "후드티", "교복 스커트", "스마트폰"],
+        body: "masterpiece, best quality, 1girl, solo, ellen joe, zenless zone zero. Ellen Joe, with short black hair, crimson underlayers and red eyes, wears a loose gray hoodie and a pleated school skirt. She lies on her stomach across a rumpled bed, propped on her elbows as she scrolls on her phone, her shark tail resting along the far edge of the blanket. Seen from the side near pillow height, her face, hands and outfit are in view. Cool screen light brushes her cheeks, while a warm bedside lamp lights the fabric folds and scattered cushions."
+      }
+    ]
+  },
+  {
+    title: "붕괴: 스타레일",
+    anime: [
+      {
+        id: "FIREFLY01",
+        title: "반디 1 · 불꽃놀이 아래 내민 손",
+        category: "불꽃놀이",
+        shot: "wide",
+        ratio: "3:2 (1248×832)",
+        tags: ["반디", "불꽃놀이", "난간", "뒤돌아보기"],
+        body: "masterpiece, best quality, 1girl, solo, firefly \\(honkai: star rail\\), honkai: star rail. Firefly from Honkai: Star Rail has long silver hair with pale teal tips, blue-violet eyes and a dark hairband. In her white-and-green outfit with an orange neckerchief, she leans lightly against a riverside railing, glances back and holds out one open hand toward the viewer. A wide three-quarter composition from a few steps away places her on one side of the frame and leaves the night sky open. Gold and coral fireworks rim-light her windblown hair, and their reflections ripple across the river."
+      },
+      {
+        id: "FIREFLY02",
+        title: "반디 2 · 케이크를 사이에 두고",
+        category: "카페",
+        shot: "upper",
+        ratio: "2:3 (832×1248)",
+        tags: ["반디", "케이크", "마주 보는 시점", "수줍은 미소"],
+        body: "masterpiece, best quality, 1girl, solo, firefly \\(honkai: star rail\\), honkai: star rail. Firefly sits across a small cafe table, her silver hair fading to pale teal under a dark hairband, her blue-violet eyes softly lit. She wears a cream blouse with green trim and a small orange neckerchief. A slice of strawberry cake rests between her and the viewer. She holds a dessert fork near the plate, briefly meets the viewer's eyes and gives a shy smile. Frame her face and the tabletop from the opposite chair at seated eye height. Soft window light warms the cake and glints gently on the glassware."
+      }
+    ]
+  }
+];
+
 const EXCLUDED_LOG = [
   {
     "id": "#02",
