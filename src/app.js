@@ -45,6 +45,9 @@ const SECTIONS = {
     },
     others: { title: "Others (반실사)", summary: "다른 인물 · SERA LoRA OFF" }
   },
+  korean: {
+    others: { title: "Others", summary: "한국인 모델 · 35mm 직광 플래시 & 서울 스트릿 에디토리얼" }
+  },
   lineart: {
     ...LINEART_ACTORS,
     others: { title: "Others (선화)", summary: "원색 팝아트 포인트 · 다른 인물" },
@@ -102,7 +105,20 @@ const STYLE_RECIPES = {
       { k: "샘플러 / 스텝", v: "Steps 8 · CFG 1.0 · euler / simple" },
       { k: "업스케일", v: "4배 애니샤프 → 0.50" }
     ],
-    tip: "RIN, Others, 커스텀 OC는 SERA LoRA를 끈 상태에서 사용합니다."
+    tip: "RIN, Others, 커스텀 OC는 SERA LoRA를 끈 상태에서 사용합니다. 하이앵글 편향을 막기 위해 자동 프리픽스에서 zidiusArt를 제외했습니다."
+  },
+  korean: {
+    label: "한국인",
+    title: "한국인 · Krea 2 35mm 직광 플래시 / 필름 세팅",
+    items: [
+      { k: "베이스 모델", v: "순정 Krea 2 Turbo 또는 다시와.safetensors" },
+      { k: "LoRA 1 (바깥)", v: "화질미감강화_마스터피스 (1.3 ~ 1.5)" },
+      { k: "LoRA 2 (안쪽)", v: "감성색감_멜랑콜리 (1.0)" },
+      { k: "LoRA 3 (안쪽)", v: "스트릿팝애니_니지시스 (1.0)" },
+      { k: "샘플러 / 스텝", v: "Steps 8 · CFG 1.0 · euler / simple" },
+      { k: "해상도 / 업스케일", v: "2:3 (832×1248) · 4배 애니샤프" }
+    ],
+    tip: "SERA LoRA는 반드시 끈 상태에서 사용하세요. 성수·한남·홍대 35mm 직광 플래시와 자연광 필름 20컷이 아이레벨/살짝 로우앵글 기준으로 맞춰져 있습니다."
   },
   lineart: {
     label: "카라선화",
@@ -299,7 +315,7 @@ function buildFullPrompt(item) {
     }
   }
   if (state.style === "semireal" && state.section !== "sena" && !body.startsWith("NijiSIS")) {
-    return `NijiSIS, masterpiece, very aesthetic, zidiusArt, ${body}`;
+    return `NijiSIS, masterpiece, very aesthetic, ${body}`;
   }
   return body;
 }
@@ -336,7 +352,7 @@ function renderNavigation(sections) {
 }
 
 function renderHeaderAndRecipe(section) {
-  const isSemi = state.style === "semireal";
+  const isSemi = state.style === "semireal" || state.style === "korean";
   const recipe = getActiveRecipe();
   const badge = document.getElementById("active-style-badge");
   badge.textContent = recipe.label;

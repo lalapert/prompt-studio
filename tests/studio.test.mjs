@@ -74,10 +74,10 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
   assert.equal(await page.locator('#prompt-grid').evaluate(el => getComputedStyle(el).display), 'grid');
   assert.equal(await page.locator('#add-prompt-modal').isVisible(), false);
   assert.equal(await page.locator('#prompt-grid article').count(), 118);
-  assert.match(await card(page, 'N01').locator('.prompt-box').innerText(), /^NijiSIS, masterpiece, very aesthetic, zidiusArt, .*shoulder-length to collarbone-length/);
+  assert.match(await card(page, 'N01').locator('.prompt-box').innerText(), /^NijiSIS, masterpiece, very aesthetic, .*shoulder-length to collarbone-length/);
 
   for (const [style, title, count] of [
-    ['semireal', /RIN/, 33], ['semireal', /Others/, 44], ['lineart', /아오/, 115], ['lineart', /시온/, 106],
+    ['semireal', /RIN/, 33], ['semireal', /Others/, 38], ['korean', /^Others$/, 20], ['lineart', /아오/, 115], ['lineart', /시온/, 106],
     ['lineart', /민티/, 102], ['lineart', /KIRA/, 12], ['lineart', /Others/, 54]
   ]) {
     await selectSection(page, style, title);
@@ -398,8 +398,8 @@ test('예쁜선화의 랜덤 캐릭터에서 현재 조건의 전체 프롬프�
   ]) {
     await selectSection(page, 'prettyline', tabName);
     const tabBodies = await page.locator('#prompt-grid article .prompt-box p').allTextContents();
-    assert.equal(tabBodies.length, 12);
-    assert.equal(new Set(tabBodies).size, 12);
+    assert.equal(tabBodies.length, 22);
+    assert.equal(new Set(tabBodies).size, 22);
     for (const body of tabBodies) {
       assert.match(body, /clean Japanese anime ink lineart illustration.*solid pure white background/);
       assert.match(body, palettePattern);
