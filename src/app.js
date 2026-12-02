@@ -4,6 +4,7 @@ const SERA_DNA_SHORT_REGEX = /an early 20s cool chic adult woman with (?:medium-
 const SECTIONS = {
   semireal: {
     sera: { title: "SERA (반실사 MAIN OC)", summary: "백금발 · 루비 적안 · 은색 십자가 목걸이" },
+    rin: { title: "RIN (린)", summary: "크림슨 레이어드 컷 · 금안 · 모토 재킷" },
     others: { title: "Others (반실사)", summary: "다른 인물 · SERA LoRA OFF" }
   },
   lineart: {
@@ -42,7 +43,7 @@ const STYLE_RECIPES = {
       { k: "샘플러 / 스텝", v: "Steps 8 · CFG 1.0 · euler / simple" },
       { k: "업스케일", v: "4배 애니샤프 → 0.50" }
     ],
-    tip: "Others와 커스텀 OC는 SERA LoRA를 끈 상태에서 사용합니다."
+    tip: "RIN, Others, 커스텀 OC는 SERA LoRA를 끈 상태에서 사용합니다."
   },
   lineart: {
     label: "선화 (모치즈키화풍)",
