@@ -1,0 +1,171 @@
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { createServer } from 'node:http';
+import { after, before, test } from 'node:test';
+import { chromium } from 'playwright';
+
+const files = new Map([
+  ['', ['index.html', 'text/html; charset=utf-8']],
+  ['app.js', ['app.js', 'text/javascript; charset=utf-8']],
+  ['prompts.js', ['prompts.js', 'text/javascript; charset=utf-8']],
+  ['styles.css', ['styles.css', 'text/css; charset=utf-8']]
+]);
+const basePath = '/prompt-studio/';
+let server;
+let browser;
+let url;
+
+before(async () => {
+  server = createServer(async (request, response) => {
+    const file = request.url.startsWith(basePath) && files.get(request.url.slice(basePath.length));
+    if (!file) return response.writeHead(404).end();
+    const [name, type] = file;
+    try {
+      const content = await readFile(new URL(`../dist/${name}`, import.meta.url));
+      response.writeHead(200, { 'Content-Type': type }).end(content);
+    } catch {
+      response.writeHead(500).end();
+    }
+  });
+  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
+  url = `http://127.0.0.1:${server.address().port}${basePath}`;
+  browser = await chromium.launch({ executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH });
+});
+
+after(async () => {
+  await browser?.close();
+  if (server?.listening) await new Promise(resolve => server.close(resolve));
+});
+
+async function openContext(t) {
+  const context = await browser.newContext({ viewport: { width: 1366, height: 900 } });
+  t.after(() => context.close());
+  await context.route('https://fonts.googleapis.com/**', route => route.abort());
+  return context;
+}
+
+function card(page, id) {
+  return page.locator('#prompt-grid article').filter({
+    has: page.getByText(id, { exact: true })
+  });
+}
+
+async function selectSection(page, style, title) {
+  await page.locator(`#nav-${style}`).getByRole('button', { name: title }).click();
+}
+
+test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온다', async t => {
+  const context = await openContext(t);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  const response = await page.goto(url);
+  assert.equal(response.status(), 200);
+  assert.equal(await page.locator('#prompt-grid').evaluate(el => getComputedStyle(el).display), 'grid');
+  assert.equal(await page.locator('#add-prompt-modal').isVisible(), false);
+  assert.equal(await page.locator('#prompt-grid article').count(), 118);
+  assert.match(await card(page, 'N01').locator('.prompt-box').innerText(), /^NijiSIS, masterpiece, very aesthetic, zidiusArt, .*shoulder-length to collarbone-length/);
+
+  for (const [style, title, count] of [
+    ['semireal', /RIN/, 30], ['semireal', /Others/, 38], ['lineart', /아오/, 42], ['lineart', /시온/, 42],
+    ['lineart', /민티/, 42], ['lineart', /KIRA/, 12], ['lineart', /Others/, 54]
+  ]) {
+    await selectSection(page, style, title);
+    assert.equal(await page.locator('#prompt-grid article').count(), count);
+  }
+
+  await selectSection(page, 'semireal', /RIN/);
+  const cameraTests = [
+    ['RIN01', '로우앵글', /camera below her eye line, tilted upward/],
+    ['RIN02', '하이앵글', /camera above her eye line, tilted downward/],
+    ['RIN03', '아이레벨', /camera at her eye height, optical axis horizontal/]
+  ];
+  const referenceScenes = [];
+  for (const [id, category, camera] of cameraTests) {
+    await page.locator('#filter-pills').getByRole('button', { name: category, exact: true }).click();
+    const prompts = page.locator('#prompt-grid article .prompt-box');
+    assert.equal(await prompts.count(), 10);
+    for (const text of await prompts.allTextContents()) assert.match(text, camera);
+    const prompt = await card(page, id).locator('.prompt-box').innerText();
+    assert.match(prompt, /^NijiSIS, masterpiece, very aesthetic, zidiusArt,/);
+    referenceScenes.push(prompt.slice(prompt.indexOf('three-quarter-length portrait')));
+  }
+  assert.equal(new Set(referenceScenes).size, 1);
+
+  await selectSection(page, 'semireal', /SERA \(반실사/);
+  await page.locator('#filter-pills').getByRole('button', { name: '모바일 배경화면', exact: true }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 1);
+  assert.equal(await card(page, 'N60').count(), 1);
+  await page.locator('#filter-pills').getByRole('button', { name: /전체/ }).click();
+  await page.locator('#search-input').fill('n01');
+  assert.equal(await page.locator('#prompt-grid article').count(), 1);
+  assert.equal(await card(page, 'N01').count(), 1);
+  assert.deepEqual(errors, []);
+});
+
+test('이전 저장 포맷의 프롬프트와 체크를 기존 탭에서 복구한다', async t => {
+  const context = await openContext(t);
+  const page = await context.newPage();
+  await page.addInitScript(() => {
+    if (localStorage.getItem('test_seeded')) return;
+    localStorage.setItem('test_seeded', '1');
+    localStorage.setItem('sera_studio_nav_v3', '{"style":"lineart","section":"kira"}');
+    localStorage.setItem('sera_studio_models_v1', JSON.stringify([
+      { id: 'custom_123', name: 'Saved model', summary: 'Saved summary', dna: 'a woman with auburn hair' }
+    ]));
+    const legacy = { target: 'main', shot: 'upper', ratio: '9:16', tags: [], category: '직접 추가', body: 'Legacy body', isCustom: true };
+    localStorage.setItem('sera_studio_custom_prompts_v3', JSON.stringify([
+      { ...legacy, id: 'MY01', style: 'lineart', title: 'Saved line art' },
+      { ...legacy, id: 'MY02', style: 'semireal', title: 'Saved semireal' }
+    ]));
+    localStorage.setItem('sera_studio_checked_v2', JSON.stringify({
+      kira_lineart_KL01: true, kira_lineart_MY01: true, sera_semireal_N01: true
+    }));
+  });
+
+  await page.goto(url);
+  assert.match(await page.locator('#active-section-title').innerText(), /KIRA/);
+  for (const id of ['KL01', 'MY01']) assert.equal(await card(page, id).getByRole('checkbox').isChecked(), true);
+  assert.equal(await card(page, 'MY01').getByText('Saved line art').count(), 1);
+
+  await selectSection(page, 'semireal', /SERA \(반실사/);
+  assert.equal(await card(page, 'MY02').getByText('Saved semireal').count(), 1);
+  assert.equal(await card(page, 'N01').getByRole('checkbox').isChecked(), true);
+  assert.equal(await card(page, 'L01').getByRole('checkbox').isChecked(), false);
+
+  await selectSection(page, 'semireal', /Saved model/);
+  assert.equal(await card(page, 'MY02').count(), 1);
+  const customBody = await card(page, 'N01').locator('.prompt-box').innerText();
+  assert.match(customBody, /auburn hair/);
+  assert.doesNotMatch(customBody, /platinum-blonde/);
+});
+
+test('두 탭에서 카드와 체크를 저장하고 새로고침해도 각 변경이 남는다', async t => {
+  const context = await openContext(t);
+  const page = await context.newPage();
+  const second = await context.newPage();
+  await page.goto(url);
+  await second.goto(url);
+
+  await card(page, 'N01').getByRole('checkbox').click();
+  await card(second, 'N02').getByRole('checkbox').click();
+  await second.reload();
+  for (const id of ['N01', 'N02']) assert.equal(await card(second, id).getByRole('checkbox').isChecked(), true);
+
+  await page.getByRole('button', { name: /새 프롬프트 직접 추가/ }).click();
+  await page.locator('#np-style').selectOption('lineart');
+  assert.deepEqual(await page.locator('#np-target option').evaluateAll(options => options.map(option => option.value)), [
+    'ao', 'sion', 'minty', 'others', 'kira'
+  ]);
+  await page.locator('#np-target').selectOption('minty');
+  await page.locator('#np-title').fill('New Minty card');
+  await page.locator('#np-body').fill('Ink line art, long shot overlooking a courtyard');
+  await page.locator('#add-prompt-form').getByRole('button', { name: '저장하기' }).click();
+  const added = page.locator('#prompt-grid article').filter({ hasText: 'New Minty card' });
+  assert.equal(await added.count(), 1);
+  await added.getByRole('checkbox').click();
+  await page.reload();
+  assert.match(await page.locator('#active-section-title').innerText(), /민티/);
+  assert.equal(await added.getByRole('checkbox').isChecked(), true);
+  assert.equal(await page.locator('#prompt-grid article').count(), 43);
+});
