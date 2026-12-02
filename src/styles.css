@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+body { background-color: #0a0b0e; color: #f1f5f9; overflow-x: hidden; }
+.prompt-box::-webkit-scrollbar { height: 6px; width: 6px; }
+.prompt-box::-webkit-scrollbar-track { background: #111318; border-radius: 4px; }
+.prompt-box::-webkit-scrollbar-thumb { background: #2d3345; border-radius: 4px; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
