@@ -13,9 +13,9 @@ const SECTIONS = {
     others: { title: "Others (반실사)", summary: "다른 인물 · SERA LoRA OFF" }
   },
   lineart: {
-    ao: { title: "아오 (AO)", summary: "네이비 하이 포니테일 · 코발트블루 소용돌이 눈" },
-    sion: { title: "시온 (SION)", summary: "실버화이트 단발 · 아이스시안 소용돌이 눈" },
-    minty: { title: "민티 (MINTY)", summary: "애쉬민트 트윈 로우번 · 민트그린 소용돌이 눈" },
+    ao: { title: "아오 (AO)", summary: "네이비 포니테일 · 차분하게 챙겨주는 육상부" },
+    sion: { title: "시온 (SION)", summary: "실버화이트 단발 · 무뚝뚝하고 가끔 새어 나오는 표정" },
+    minty: { title: "민티 (MINTY)", summary: "애쉬민트 트윈 로우번 · 장난을 먼저 거는 타입" },
     others: { title: "Others (선화)", summary: "원색 팝아트 포인트 · 다른 인물" },
     kira: { title: "KIRA (기존 선화)", summary: "흑발과 실버 이너컬러 · 적안" }
   }
