@@ -67,7 +67,7 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
   assert.match(await card(page, 'N01').locator('.prompt-box').innerText(), /^NijiSIS, masterpiece, very aesthetic, zidiusArt, .*shoulder-length to collarbone-length/);
 
   for (const [style, title, count] of [
-    ['semireal', /RIN/, 33], ['semireal', /Others/, 38], ['lineart', /아오/, 92], ['lineart', /시온/, 92],
+    ['semireal', /RIN/, 33], ['semireal', /Others/, 38], ['lineart', /아오/, 102], ['lineart', /시온/, 92],
     ['lineart', /민티/, 92], ['lineart', /KIRA/, 12], ['lineart', /Others/, 54]
   ]) {
     await selectSection(page, style, title);
@@ -118,6 +118,11 @@ test('선화 세 캐릭터에서 신규 50개를 각각 찾을 수 있다', asyn
     assert.match(await card(page, `${id}-NEW01`).locator('.prompt-box').innerText(), /18-year-old/);
     assert.equal(await card(page, `${id}-NEW50`).count(), 1);
   }
+  await selectSection(page, 'lineart', /아오/);
+  await page.locator('#filter-pills').getByRole('button', { name: '일상 추가 10', exact: true }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 10);
+  assert.match(await card(page, 'AO-NEW51').locator('.prompt-box').innerText(), /quietly friendly demeanor/);
+  assert.equal(await card(page, 'AO-NEW60').count(), 1);
 });
 
 test('이전 저장 포맷의 프롬프트와 체크를 기존 탭에서 복구한다', async t => {
