@@ -51,7 +51,17 @@ const SECTIONS = {
     kira: { title: "KIRA (기존 선화)", summary: "흑발과 실버 이너컬러 · 적안" }
   },
   prettyline: {
-    random: { title: "랜덤 캐릭터", summary: "여리여리한 실루엣 · 가는 선과 흰 여백" }
+    noa: {
+      title: "노아 (NOA)",
+      summary: "흑발 롱웨이브 · 코발트 블루 · 화이트 3색 선화 모델",
+      tip: "노아 전용 화이트 3색 선화 프롬프트입니다. 마스터피스 0.9 / 멜랑콜리 0.8 / 모치즈키 0.7 · 2:3 (1.0 MP) 세팅에 맞춰져 있습니다."
+    },
+    vera: {
+      title: "베라 (VERA)",
+      summary: "플래티넘 롱직모 · 에메랄드 그린 · 화이트 3색 선화 모델",
+      tip: "베라 전용 화이트 3색 선화 프롬프트입니다. 마스터피스 0.9 / 멜랑콜리 0.8 / 모치즈키 0.7 · 2:3 (1.0 MP) 세팅에 맞춰져 있습니다."
+    },
+    random: { title: "랜덤 캐릭터", summary: "화이트 배경 3색 선화 · 다양한 헤어/포인트 컬러 조합" }
   },
   cinematic: {
     others: { title: "Others", summary: "시험용 컷과 캐릭터 미확인 컷" }
@@ -109,29 +119,29 @@ const STYLE_RECIPES = {
   },
   prettyline: {
     label: "예쁜선화",
-    title: "예쁜선화 · Krea 2 비교 시작값",
+    title: "예쁜선화 · Krea 2 확정 세팅 (노아·베라·랜덤)",
     items: [
-      { k: "UNET / CLIP / VAE", v: "카라선화와 동일" },
+      { k: "UNET / CLIP / VAE", v: "공식터보_NVFP4 + qwen3vl_4b + 애니전용_색감보정VAE" },
       { k: "화질미감강화_마스터피스", v: "0.9" },
-      { k: "감성색감_멜랑콜리", v: "0.6" },
-      { k: "날카로운원색_모치즈키화풍", v: "0.55" },
+      { k: "감성색감_멜랑콜리", v: "0.8" },
+      { k: "날카로운원색_모치즈키화풍", v: "0.7" },
       { k: "스텝 / CFG / 샘플러", v: "8 steps · CFG 1.0 · euler / simple" },
-      { k: "기본 해상도 / 업스케일", v: "9:16 (1.0 MP) · 4배 애니샤프 (선택)" }
+      { k: "기본 해상도 / 업스케일", v: "2:3 (1.0 MP) · 4배 애니샤프" }
     ],
-    tip: "흰 여백, 얇은 검은 선, 저채도 색면을 비교하는 시작값입니다. 선이 더 또렷한 쪽을 비교할 때는 모치즈키화풍만 0.75로 올려 보세요."
+    tip: "순백 배경 + 얇은 잉크 선 + 1개 포인트 컬러(화이트 3색) 확정 세팅입니다. zidiusArt·스파이럴 눈 없이 본문 전체를 Positive에 붙이세요."
   },
   cinematic: {
     label: "시네마틱 반실사",
-    title: "Krea 2 Turbo · ComfyUI 시작값",
+    title: "Krea 2 Turbo · ComfyUI 확정 세팅",
     items: [
-      { k: "확산 모델", v: "애니반실사(Krea2)_공식터보_NVFP4.safetensors" },
+      { k: "확산 모델", v: "애니반실사(Krea2)_무검열터보_다시와.safetensors (또는 공식터보_NVFP4)" },
       { k: "CLIP · krea2", v: "qwen3vl_4b_fp8_scaled.safetensors" },
       { k: "VAE", v: "애니(Anima)전용_색감보정VAE.safetensors" },
-      { k: "스타일 LoRA · 적용 순서", v: "화질미감강화_마스터피스 1.2–1.5 → 감성색감_멜랑콜리 0.8–1.0" },
+      { k: "스타일 LoRA · 적용 순서", v: "화질미감강화_마스터피스 1.30 → 감성색감_멜랑콜리 1.00" },
       { k: "스텝 / CFG / 샘플러", v: "8 steps · CFG 1.0 · euler / simple" },
       { k: "기본 해상도 / 업스케일", v: "832×1248 · 4배 애니샤프 (선택)" }
     ],
-    tip: "작품 카드는 방향광과 깊은 청회색 그림자, 재질별 반사광을 사용합니다. SERA LoRA를 끄고 본문 전체를 Positive에 붙이세요. 스타일 LoRA는 1.2와 0.8이 시작값입니다."
+    tip: "작품 카드는 단일 물리 광원과 동적 구도, 재질별 반사광을 사용합니다. SERA LoRA를 끄고 본문 전체를 Positive에 붙이세요."
   },
   anime: {
     label: "애니 일러스트 (보류)",
