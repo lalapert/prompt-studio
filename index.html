@@ -39,7 +39,7 @@
             </div>
             <div>
               <h1 class="text-base font-bold tracking-tight text-white leading-tight">Prompt Studio</h1>
-              <p class="text-[11px] text-slate-400">Krea 2 · Nova (Anima)</p>
+              <p class="text-[11px] text-slate-400">Krea 2 · 원옵세션 (Anima)</p>
             </div>
           </div>
           <button onclick="toggleMobileSidebar()" class="lg:hidden text-slate-400 hover:text-white text-lg">&times;</button>
@@ -99,7 +99,7 @@
         </div>
       </section>
 
-      <nav id="section-picker" aria-label="화풍과 배우 선택" class="space-y-2.5 rounded-2xl border border-white/10 bg-surface-900/80 px-4 py-3">
+      <nav id="section-picker" aria-label="화풍과 프롬프트 목록 선택" class="space-y-2.5 rounded-2xl border border-white/10 bg-surface-900/80 px-4 py-3">
         <div class="flex flex-col gap-1.5 sm:flex-row sm:gap-3">
           <span id="style-picker-label" class="w-8 shrink-0 text-xs font-semibold text-slate-400 sm:pt-2.5">화풍</span>
           <div id="style-picker" role="group" aria-labelledby="style-picker-label" class="flex min-w-0 flex-wrap gap-1.5"></div>
@@ -191,7 +191,7 @@
 
   <!-- Modal: Add Custom Prompt -->
   <div id="add-prompt-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-sm p-4">
-    <div class="w-full max-w-lg rounded-2xl border border-white/10 bg-surface-900 p-5 shadow-2xl">
+    <div class="w-full max-w-lg max-h-full overflow-y-auto rounded-2xl border border-white/10 bg-surface-900 p-5 shadow-2xl">
       <div class="flex items-center justify-between mb-4">
         <h3 class="text-base font-bold text-white">새 프롬프트 추가</h3>
         <button onclick="closeAddPromptModal()" class="text-slate-400 hover:text-white text-lg leading-none">&times;</button>
@@ -199,7 +199,7 @@
       <form id="add-prompt-form" onsubmit="submitNewPrompt(event)" class="space-y-3 text-sm">
         <div class="grid grid-cols-2 gap-3">
           <div>
-            <label class="block text-xs font-semibold text-slate-300 mb-1">화풍 선택</label>
+            <label for="np-style" class="block text-xs font-semibold text-slate-300 mb-1">화풍 선택</label>
             <select id="np-style" onchange="updatePromptTargets(this.value)" class="w-full rounded-xl border border-white/10 bg-surface-950 px-3 py-2 text-xs text-white">
               <option value="semireal">반실사 (NijiSIS)</option>
               <option value="lineart">선화 (모치즈키화풍)</option>
@@ -208,9 +208,14 @@
             </select>
           </div>
           <div>
-            <label class="block text-xs font-semibold text-slate-300 mb-1">저장 대상</label>
-            <select id="np-target" class="w-full rounded-xl border border-white/10 bg-surface-950 px-3 py-2 text-xs text-white"></select>
+            <label for="np-target" class="block text-xs font-semibold text-slate-300 mb-1">저장 대상</label>
+            <select id="np-target" onchange="updateWorkField()" class="w-full rounded-xl border border-white/10 bg-surface-950 px-3 py-2 text-xs text-white"></select>
           </div>
+        </div>
+        <div id="np-work-field" hidden>
+          <label for="np-work-title" class="block text-xs font-semibold text-slate-300 mb-1">작품명</label>
+          <input id="np-work-title" type="text" disabled
+            class="w-full rounded-xl border border-white/10 bg-surface-950 px-3 py-2 text-xs text-white placeholder-slate-500" />
         </div>
         <div class="grid grid-cols-2 gap-3">
           <div>
