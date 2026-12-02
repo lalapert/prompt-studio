@@ -140,6 +140,26 @@ test('이전 저장 포맷의 프롬프트와 체크를 기존 탭에서 복구�
   assert.doesNotMatch(customBody, /platinum-blonde/);
 });
 
+test('SERA 재학습 50컷의 생성 프롬프트와 캡션을 따로 복사한다', async t => {
+  const context = await openContext(t);
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  const page = await context.newPage();
+  await page.goto(url);
+  await selectSection(page, 'semireal', /SERA 재학습/);
+  const cards = page.locator('#prompt-grid article');
+  assert.equal(await cards.count(), 50);
+  assert.equal(await cards.getByRole('button', { name: '캡션 복사' }).count(), 50);
+  for (const [name, count] of [['클로즈업', 16], ['상반신·무릎', 22], ['전신', 12]]) {
+    await page.locator('#filter-pills').getByRole('button', { name, exact: true }).click();
+    assert.equal(await cards.count(), count);
+  }
+  const lastCard = card(page, 'sera_050');
+  await lastCard.getByRole('button', { name: '프롬프트 복사' }).click();
+  await page.waitForFunction(async () => (await navigator.clipboard.readText()).startsWith('NijiSIS, masterpiece'));
+  await lastCard.getByRole('button', { name: '캡션 복사' }).click();
+  await page.waitForFunction(async () => (await navigator.clipboard.readText()).startsWith('SERA, adult woman'));
+});
+
 test('두 탭에서 카드와 체크를 저장하고 새로고침해도 각 변경이 남는다', async t => {
   const context = await openContext(t);
   const page = await context.newPage();
