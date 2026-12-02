@@ -297,7 +297,7 @@ test('새 작품에 카드를 저장하면 해당 화풍 메뉴에 생기고 다
   assert.equal(await page.locator('#prompt-grid article').count(), 1);
 });
 
-test('카라선화의 색과 체형, 새 포즈와 예쁜선화 설정을 확인한다', async t => {
+test('카라선화의 색과 체형, 새 포즈를 확인한다', async t => {
   const context = await openContext(t);
   const page = await context.newPage();
   await page.goto(url);
@@ -353,14 +353,56 @@ test('카라선화의 색과 체형, 새 포즈와 예쁜선화 설정을 확인
   assert.equal(await page.locator('#prompt-grid article').count(), 10);
   assert.match(await card(page, 'AO-NEW51').locator('.prompt-box').innerText(), /making room for a passenger/);
   assert.equal(await card(page, 'AO-NEW60').count(), 1);
+});
 
-  for (const [title, id] of [[/아오/, 'AO'], [/시온/, 'SI'], [/민티/, 'MN']]) {
-    await selectSection(page, 'prettyline', title);
-    assert.equal(await page.locator('#style-picker button[aria-pressed="true"]').innerText(), '예쁜선화');
-    assert.equal(await page.locator('#prompt-grid article').count(), 1);
-    assert.match(await card(page, `PRETTY-${id}01`).locator('.prompt-box').innerText(), /finely inked anime fashion illustration.*white/);
-    assert.match(await page.locator('#recipe-grid').innerText(), /모치즈키화풍\s*0\.55/);
+test('예쁜선화의 랜덤 캐릭터에서 현재 조건의 전체 프롬프트를 복사한다', async t => {
+  const context = await openContext(t);
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  const page = await context.newPage();
+  await page.addInitScript(() => {
+    localStorage.setItem('sera_studio_nav_v3', '{"style":"prettyline","section":"sion"}');
+  });
+  await page.goto(url);
+  assert.equal(await page.locator('#active-section-title').innerText(), '랜덤 캐릭터');
+  assert.deepEqual(await page.locator('#actor-picker button').allTextContents(), ['랜덤 캐릭터']);
+  assert.match(await page.locator('#recipe-grid').innerText(), /모치즈키화풍\s*0\.55/);
+
+  const cards = page.locator('#prompt-grid article');
+  const bodies = await cards.locator('.prompt-box p').allTextContents();
+  assert.equal(bodies.length, 12);
+  assert.equal(new Set(bodies).size, 12);
+  for (const body of bodies) {
+    assert.match(body, /finely inked anime fashion illustration.*white paper background.*adult woman/);
+    assert.doesNotMatch(body, /\b(?:Ao|Sion|Minty)\b/);
   }
+
+  const random = page.getByRole('button', { name: '랜덤 한 컷 복사' });
+  await page.evaluate(() => { Math.random = () => 0; });
+  await page.locator('#filter-pills').getByRole('button', { name: '전신', exact: true }).click();
+  assert.equal(await cards.count(), 4);
+  for (const id of ['PRETTY03', 'PRETTY05']) {
+    const body = await card(page, id).locator('.prompt-box').innerText();
+    await random.click();
+    await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, body);
+  }
+  await card(page, 'PRETTY03').getByRole('checkbox').check();
+  await page.locator('#only-unchecked').check();
+  assert.equal(await cards.count(), 3);
+  const next = await card(page, 'PRETTY08').locator('.prompt-box').innerText();
+  await random.click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, next);
+
+  await page.locator('#search-input').fill('no-matching-pretty-card');
+  assert.equal(await cards.count(), 0);
+  assert.equal(await random.isDisabled(), true);
+  await page.locator('#clear-search-btn').click();
+  assert.equal(await random.isEnabled(), true);
+
+  await page.getByRole('button', { name: /새 프롬프트 직접 추가/ }).click();
+  assert.deepEqual(await page.locator('#np-target option').allTextContents(), ['랜덤 캐릭터']);
+  await page.locator('#add-prompt-modal button').first().click();
+  await selectSection(page, 'lineart', /시온/);
+  assert.equal(await random.count(), 0);
 });
 
 test('이전 저장 포맷의 프롬프트와 체크를 기존 탭에서 복구한다', async t => {
@@ -376,10 +418,11 @@ test('이전 저장 포맷의 프롬프트와 체크를 기존 탭에서 복구�
     const legacy = { target: 'main', shot: 'upper', ratio: '9:16', tags: [], category: '직접 추가', body: 'Legacy body', isCustom: true };
     localStorage.setItem('sera_studio_custom_prompts_v3', JSON.stringify([
       { ...legacy, id: 'MY01', style: 'lineart', title: 'Saved line art' },
-      { ...legacy, id: 'MY02', style: 'semireal', title: 'Saved semireal' }
+      { ...legacy, id: 'MY02', style: 'semireal', title: 'Saved semireal' },
+      { ...legacy, id: 'MY-PRETTY', style: 'prettyline', target: 'ao', title: 'Saved pretty line art' }
     ]));
     localStorage.setItem('sera_studio_checked_v2', JSON.stringify({
-      kira_lineart_KL01: true, kira_lineart_MY01: true, sera_semireal_N01: true
+      kira_lineart_KL01: true, kira_lineart_MY01: true, sera_semireal_N01: true, 'ao_prettyline_MY-PRETTY': true
     }));
   });
 
@@ -398,6 +441,16 @@ test('이전 저장 포맷의 프롬프트와 체크를 기존 탭에서 복구�
   const customBody = await card(page, 'N01').locator('.prompt-box').innerText();
   assert.match(customBody, /auburn hair/);
   assert.doesNotMatch(customBody, /platinum-blonde/);
+
+  await selectSection(page, 'prettyline', '랜덤 캐릭터');
+  assert.equal(await card(page, 'MY-PRETTY').count(), 0);
+  await selectSection(page, 'lineart', /아오/);
+  const migrated = card(page, 'MY-PRETTY');
+  assert.equal(await migrated.getByText('Saved pretty line art').count(), 1);
+  assert.equal(await migrated.getByRole('checkbox').isChecked(), true);
+  await migrated.getByRole('checkbox').uncheck();
+  await page.reload();
+  assert.equal(await migrated.getByRole('checkbox').isChecked(), false);
 });
 
 test('SERA 재학습 50컷의 생성 프롬프트와 캡션을 따로 복사한다', async t => {
