@@ -1,6 +1,12 @@
 const PRECHECKED_IDS = ["L01", "L02", "L03", "L04", "L05", "L10", "L11", "L12", "M02", "M04", "M05", "M06", "C01", "C03", "C04", "C05", "C06", "C09", "C10", "C13", "C15", "C17", "C20", "C22", "C26", "C27", "C28", "C29", "C32", "C35", "C40", "C47"];
 const SERA_DNA_SHORT_REGEX = /an early 20s cool chic adult woman with (?:medium-long straight pale platinum-blonde hair reaching just below her chest to mid-back|shoulder-length to collarbone-length straight pale platinum-blonde hair)[^,]*,\s*airy(?: see-through)? bangs,\s*sharp(?: slender)? jawline,\s*(?:clear |glistening )?dewy(?: glossy| glowing| luminous| pale| sun-[^,]*)* ivory skin,\s*(?:luminous |piercing )?ruby-red fox-like eyes/i;
 
+const LINEART_ACTORS = {
+  ao: { title: "아오 (AO)", summary: "네이비 포니테일 · 차분하게 챙겨주는 육상부" },
+  sion: { title: "시온 (SION)", summary: "실버화이트 단발 · 무뚝뚝하고 가끔 새어 나오는 표정" },
+  minty: { title: "민티 (MINTY)", summary: "애쉬민트 트윈 로우번 · 장난을 먼저 거는 타입" }
+};
+
 const SECTIONS = {
   semireal: {
     sera: { title: "SERA (반실사 MAIN OC)", summary: "백금발 · 루비 적안 · 은색 십자가 목걸이" },
@@ -14,15 +20,29 @@ const SECTIONS = {
       summary: "크림슨 레이어드 컷 · 금안 · 모토 재킷",
       tip: "RIN31은 전신 로우앵글, RIN32는 측면 로우앵글, RIN33은 정면 아이레벨 전신의 생성 확인 컷입니다. 기존 NijiSIS 세팅에서 비교할 때 이 카드부터 사용하세요."
     },
+    sena: {
+      title: "SENA (세나)",
+      summary: "피치핑크 보브 · 청록 눈 · 금빛 해 모양 핀",
+      recipe: {
+        label: "반실사 (다크니스)",
+        title: "세나 · Krea 2 다크니스",
+        items: [
+          { k: "베이스 모델", v: "Krea 2" },
+          { k: "화풍 LoRA", v: "Krea 2 다크니스 · 생성에 사용한 강도" },
+          { k: "스텝 / CFG / 샘플러", v: "세나 성공 컷의 워크플로 설정" },
+          { k: "해상도", v: "카드별 2:3 또는 3:2" }
+        ],
+        tip: "SENA01은 참고 컷의 레몬 소다와 코스터 장면입니다. 카드 본문 전체를 다크니스 워크플로의 Positive에 붙이세요."
+      }
+    },
     others: { title: "Others (반실사)", summary: "다른 인물 · SERA LoRA OFF" }
   },
   lineart: {
-    ao: { title: "아오 (AO)", summary: "네이비 포니테일 · 차분하게 챙겨주는 육상부" },
-    sion: { title: "시온 (SION)", summary: "실버화이트 단발 · 무뚝뚝하고 가끔 새어 나오는 표정" },
-    minty: { title: "민티 (MINTY)", summary: "애쉬민트 트윈 로우번 · 장난을 먼저 거는 타입" },
+    ...LINEART_ACTORS,
     others: { title: "Others (선화)", summary: "원색 팝아트 포인트 · 다른 인물" },
     kira: { title: "KIRA (기존 선화)", summary: "흑발과 실버 이너컬러 · 적안" }
   },
+  prettyline: LINEART_ACTORS,
   cinematic: {
     others: { title: "Others", summary: "시험용 컷과 캐릭터 미확인 컷" }
   },
@@ -65,8 +85,8 @@ const STYLE_RECIPES = {
     tip: "RIN, Others, 커스텀 OC는 SERA LoRA를 끈 상태에서 사용합니다."
   },
   lineart: {
-    label: "선화 (모치즈키화풍)",
-    title: "Krea 2 선화 (모치즈키화풍) 실전 검증 세팅",
+    label: "카라선화",
+    title: "카라선화 · Krea 2 ComfyUI 세팅",
     items: [
       { k: "UNET / VAE", v: "공식터보_NVFP4 + 애니전용_색감보정VAE" },
       { k: "LoRA 1 (바깥)", v: "화질미감강화_마스터피스 (1.50)" },
@@ -75,7 +95,20 @@ const STYLE_RECIPES = {
       { k: "샘플러 / 스텝", v: "Steps 8 · CFG 1.0 · euler / simple" },
       { k: "해상도 / 업스케일", v: "9:16 (1.0 MP) · 4배 애니샤프" }
     ],
-    tip: "아오·시온·민티는 캐릭터별 외형과 포인트 컬러를 사용합니다."
+    tip: "아오는 코발트, 시온은 시안, 민티는 민트를 배경이나 주요 소품에 씁니다."
+  },
+  prettyline: {
+    label: "예쁜선화",
+    title: "예쁜선화 · Krea 2 비교 시작값",
+    items: [
+      { k: "UNET / CLIP / VAE", v: "카라선화와 동일" },
+      { k: "화질미감강화_마스터피스", v: "0.9" },
+      { k: "감성색감_멜랑콜리", v: "0.6" },
+      { k: "날카로운원색_모치즈키화풍", v: "0.55" },
+      { k: "스텝 / CFG / 샘플러", v: "8 steps · CFG 1.0 · euler / simple" },
+      { k: "기본 해상도 / 업스케일", v: "9:16 (1.0 MP) · 4배 애니샤프 (선택)" }
+    ],
+    tip: "흰 여백, 얇은 검은 선, 저채도 색면을 비교하는 시작값입니다. 선이 더 또렷한 쪽을 비교할 때는 모치즈키화풍만 0.75로 올려 보세요."
   },
   cinematic: {
     label: "시네마틱 반실사",
@@ -91,7 +124,7 @@ const STYLE_RECIPES = {
     tip: "작품 카드는 방향광과 깊은 청회색 그림자, 재질별 반사광을 사용합니다. SERA LoRA를 끄고 본문 전체를 Positive에 붙이세요. 스타일 LoRA는 1.2와 0.8이 시작값입니다."
   },
   anime: {
-    label: "애니 일러스트",
+    label: "애니 일러스트 (보류)",
     title: "원옵세션 (Anima) · ComfyUI",
     items: [
       { k: "확산 모델", v: "애니(Anima)_무검열_원옵세션.safetensors" },
@@ -223,6 +256,10 @@ function getCurrentPrompts() {
   return getPrompts(state.style, state.section);
 }
 
+function getActiveRecipe() {
+  return SECTIONS[state.style][state.section]?.recipe ?? STYLE_RECIPES[state.style];
+}
+
 function buildFullPrompt(item) {
   let body = item.body;
   if (state.style === "semireal" && state.section !== "sera" && state.section !== "others") {
@@ -233,7 +270,7 @@ function buildFullPrompt(item) {
         : `${cm.dna}, ` + body;
     }
   }
-  if (state.style === "semireal" && !body.startsWith("NijiSIS")) {
+  if (state.style === "semireal" && state.section !== "sena" && !body.startsWith("NijiSIS")) {
     return `NijiSIS, masterpiece, very aesthetic, zidiusArt, ${body}`;
   }
   return body;
@@ -270,8 +307,9 @@ function renderNavigation(sections) {
 
 function renderHeaderAndRecipe(section) {
   const isSemi = state.style === "semireal";
+  const recipe = getActiveRecipe();
   const badge = document.getElementById("active-style-badge");
-  badge.textContent = STYLE_RECIPES[state.style].label;
+  badge.textContent = recipe.label;
   badge.className = isSemi
     ? "rounded-md bg-rose-500/15 border border-rose-500/30 px-2 py-0.5 text-[11px] font-bold text-rose-300"
     : "rounded-md bg-indigo-500/15 border border-indigo-500/30 px-2 py-0.5 text-[11px] font-bold text-indigo-300";
@@ -284,15 +322,14 @@ function renderHeaderAndRecipe(section) {
   const description = document.getElementById("active-section-desc");
   description.textContent = desc;
   description.hidden = !desc;
-  document.getElementById("mobile-active-label").textContent = `${STYLE_RECIPES[state.style].label} · ${title}`;
+  document.getElementById("mobile-active-label").textContent = `${recipe.label} · ${title}`;
 
-  const r = STYLE_RECIPES[state.style];
   const enhanceBadge = document.getElementById("recipe-enhance-badge");
-  enhanceBadge.hidden = state.style === "anime";
+  enhanceBadge.hidden = state.style === "anime" || state.section === "sena";
   enhanceBadge.textContent = state.style === "cinematic" ? "prompt_enhance: false" : "prompt_enhance: false 필수";
   const dotColor = isSemi ? "bg-rose-500" : "bg-indigo-500";
-  document.getElementById("recipe-title").innerHTML = `<span class="h-2 w-2 rounded-full ${dotColor}"></span> ${r.title}`;
-  document.getElementById("recipe-grid").innerHTML = r.items.map(it => `
+  document.getElementById("recipe-title").innerHTML = `<span class="h-2 w-2 rounded-full ${dotColor}"></span> ${recipe.title}`;
+  document.getElementById("recipe-grid").innerHTML = recipe.items.map(it => `
     <div class="rounded-xl bg-surface-850 border border-white/5 px-3 py-2">
       <div class="text-[10px] text-slate-400">${it.k}</div>
       <div class="text-xs font-medium text-slate-100 mt-0.5 break-all">${it.v}</div>
@@ -300,9 +337,9 @@ function renderHeaderAndRecipe(section) {
   `).join("");
   document.getElementById("recipe-tip").textContent = state.section === "sera"
     ? "기존 카드의 생성 설정입니다. SERA LoRA 재학습 및 비교 설정은 저장소 가이드를 참고하세요."
-    : section?.tip ?? r.tip;
-  document.getElementById("recipe-negative").hidden = !r.negative;
-  document.getElementById("recipe-negative-text").textContent = r.negative ?? "";
+    : section?.tip ?? recipe.tip;
+  document.getElementById("recipe-negative").hidden = !recipe.negative;
+  document.getElementById("recipe-negative-text").textContent = recipe.negative ?? "";
 }
 
 function renderFilters() {
@@ -473,7 +510,7 @@ function copyPrompt(promptId, caption = false) {
 }
 
 function copyNegativePrompt() {
-  const { negative } = STYLE_RECIPES[state.style];
+  const { negative } = getActiveRecipe();
   if (negative) copyText(negative, "네거티브 프롬프트를 복사했습니다.");
 }
 
@@ -495,7 +532,7 @@ function copyText(text, successMessage) {
 
 function exportPrompts() {
   const list = getFilteredPrompts();
-  const { label, negative } = STYLE_RECIPES[state.style];
+  const { label, negative } = getActiveRecipe();
   const work = state.section.startsWith("work:") ? getSections(state.style)[state.section] : undefined;
   const section = work?.title ?? state.section;
   const lines = [`# ${label} - ${section} (${list.length}개)`, ""];
