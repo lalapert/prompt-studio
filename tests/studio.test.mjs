@@ -67,7 +67,7 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
   assert.match(await card(page, 'N01').locator('.prompt-box').innerText(), /^NijiSIS, masterpiece, very aesthetic, zidiusArt, .*shoulder-length to collarbone-length/);
 
   for (const [style, title, count] of [
-    ['semireal', /RIN/, 30], ['semireal', /Others/, 38], ['lineart', /아오/, 42], ['lineart', /시온/, 42],
+    ['semireal', /RIN/, 33], ['semireal', /Others/, 38], ['lineart', /아오/, 42], ['lineart', /시온/, 42],
     ['lineart', /민티/, 42], ['lineart', /KIRA/, 12], ['lineart', /Others/, 54]
   ]) {
     await selectSection(page, style, title);
@@ -76,21 +76,25 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
 
   await selectSection(page, 'semireal', /RIN/);
   const cameraTests = [
-    ['RIN01', '로우앵글', /camera below her eye line, tilted upward/],
-    ['RIN02', '하이앵글', /camera above her eye line, tilted downward/],
-    ['RIN03', '아이레벨', /camera at her eye height, optical axis horizontal/]
+    ['RIN01', '로우앵글', /camera below her eye line, tilted upward/, 12],
+    ['RIN02', '하이앵글', /camera above her eye line, tilted downward/, 10],
+    ['RIN03', '아이레벨', /camera at her eye height, optical axis horizontal/, 11]
   ];
   const referenceScenes = [];
-  for (const [id, category, camera] of cameraTests) {
+  for (const [id, category, camera, count] of cameraTests) {
     await page.locator('#filter-pills').getByRole('button', { name: category, exact: true }).click();
     const prompts = page.locator('#prompt-grid article .prompt-box');
-    assert.equal(await prompts.count(), 10);
-    for (const text of await prompts.allTextContents()) assert.match(text, camera);
+    assert.equal(await prompts.count(), count);
     const prompt = await card(page, id).locator('.prompt-box').innerText();
     assert.match(prompt, /^NijiSIS, masterpiece, very aesthetic, zidiusArt,/);
+    assert.match(prompt, camera);
     referenceScenes.push(prompt.slice(prompt.indexOf('three-quarter-length portrait')));
   }
   assert.equal(new Set(referenceScenes).size, 1);
+  assert.match(await card(page, 'RIN33').locator('.prompt-box').innerText(), /wall-mounted rack of wrenches/);
+  await page.locator('#filter-pills').getByRole('button', { name: '로우앵글', exact: true }).click();
+  assert.match(await card(page, 'RIN31').locator('.prompt-box').innerText(), /underside of its overhanging edge/);
+  assert.match(await card(page, 'RIN32').locator('.prompt-box').innerText(), /underside of a steel beam/);
 
   await selectSection(page, 'semireal', /SERA \(반실사/);
   await page.locator('#filter-pills').getByRole('button', { name: '모바일 배경화면', exact: true }).click();
