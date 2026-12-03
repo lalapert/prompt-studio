@@ -107,10 +107,10 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
 
 | 화풍 | 목표 비율 | 현재 (`유혹구도` / 전체) |
 | --- | --- | --- |
-| **애니 (`anime`)** | **30%–35%** | `201 / 468` (**42.9%**) |
+| **애니 (`anime`)** | **30%–35%** | `184 / 423` (**43.5%**) |
 | **반실사 (`semireal`)** | **약 20%** | `128 / 397` (**32.2%**) |
 | **카라선화 (`lineart`)** | **약 20%** | `158 / 567` (**27.9%**) |
-| **예쁜선화 (`prettyline`)** | **약 20%** | `77 / 143` (**53.8%**) |
+| **예쁜선화 (`prettyline`)** | **약 20%** | `67 / 158` (**42.4%**) |
 
 - **v28 상태**: v27 120장에 이어 3차 120장(진행 중 암시, 가린 알몸, 속옷·비키니 끈 튕기기)을 넣었다. 비율은 작가 판단으로 당분간 맞추지 않는다. 유혹 카드를 빼서 맞추지 않는다.
 
@@ -123,7 +123,7 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
 - **액체 규칙 (v28)**: 발·입·손에 묻거나 흐르는 액체는 `clear, thin liquid`(투명하고 묽은 액체)로만 쓴다. 우유·로션·크림·아이스크림·연유·요거트·시럽·침 같은 정체나 출처 소품(병, 아이스바, 콘)은 쓰지 않는다. 제목도 `투명한 액체`로 쓴다.
 - **같은 장면 반복 금지 (v28)**: 비슷한 장면은 괜찮지만 같은 장면을 다른 캐릭터에 그대로 복사하지 않는다. 같은 소재라도 구도(카메라 높이·방향), 소품, 배경, 포즈 중 최소 두 가지를 바꾸고, 제목 꼬리도 겹치지 않게 쓴다. 문틈·커튼 장면은 소품의 위치(커튼 밑단 아래 맨발과 남자 구두, 세면대 위 칫솔 두 개처럼)를 화면 안 어디에 두는지 적는다. 숨는 장면은 정면 `쉿` 얼굴만 남기지 말고, 틈으로 무언가를 훔쳐보는 옆모습처럼 상황이 읽히게 쓴다. 검수는 본문 8단어 묶음 겹침과 화풍 문구를 뺀 최장 공통 구절(90자 이상)로 한다. 원작 미성년 캐릭터의 기존 카드 19장은 손대지 않는다.
 
-### 7-1. 일반·성인 모드 분리 (v29, v30 수위 개편)
+### 7-1. 일반·성인 모드 분리 (v29, v30 수위 개편, v31 강화)
 
 - **구조**: 화면 오른쪽 위 `성인` 토글로 모드를 바꾼다. 일반 카드는 `src/prompts.js`(`PROMPT_CATALOG`, `WORK_CATALOG`), 성인 카드는 `src/prompts-adult.js`(`ADULT_PROMPT_CATALOG`, `ADULT_WORK_CATALOG`)에 둔다. 성인 모드에서는 성인 카드만, 일반 모드에서는 일반 카드만 보인다. 성인 카드가 없는 화풍(한국인, 시네마틱)과 작품은 성인 모드 메뉴에서 빠진다.
 - **성인 카드 (v30, 1090장)**: v28까지의 `유혹구도` 카드 545장은 본문 그대로 두고 손대지 않는다. 여기에 L4·L5·L6 신규 카드 545장을 더했다. 신규 ID는 `<접두어>-XNN`(예: `SERA-X01`, `MN-X12`, `KAFKA-X03`)이고, 태그에 `유혹구도`와 레벨 태그(`L4`·`L5`·`L6`)를 넣는다. OC 카드는 그룹 끝에, 애니 카드는 해당 캐릭터의 마지막 기존 카드 뒤에 둔다. 체크 기록은 `adult:` 접두어로 따로 저장한다. 원작 미성년 캐릭터 카드 19장은 성인 카탈로그에 넣지 않는다. 앳된 모델로 그려지는 `HUTAO`·`FURINA`는 신규 성인 카드에서 뺐다.
@@ -133,6 +133,17 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
   - **공통 금지**: 유두·유륜·성기·음모 노출, 성행위, 상대가 그녀를 만지는 장면. 상대는 수건을 건네는 손, 그림자, 구두, 셔츠, 넥타이, 전화 목소리로만 나온다.
   - **토큰 위험 단어**: Krea2는 네거티브가 없으므로 가릴 대상을 본문에 부르지 않는다. `nipple`, `areola`, `groin`, `crotch`, `pubic`, `intimate area`는 쓰지 않고 `hiding her chest`, `across her lap and hips`처럼 쓴다.
   - **조명 꼬리**: 카라선화의 밤·촛불·네온·어두운 실내 장면은 팔레트 절은 두고 `crisp bright sunlight` 같은 조명 구만 장면에 맞게 바꾼다.
+- **성인 카드 강화 (v31, 1048장)**: 작가 요청으로 성인 카드의 안전 문구를 걷어냈다. `opaque`, `with opaque cups`, `tasteful non-explicit`, `stays in place`, `held closed`, `modest`, 캐미솔 겹쳐 입기는 쓰지 않는다. 컵은 소재 자체가 가리는 새틴·실크·비닐·가죽·면·레이스 트림 새틴으로 쓰고, 시스루·메시·순수 레이스 컵은 쓰지 않는다(다리의 시스루 스타킹, 벗어 둔 시스루 로브는 된다). 강화 대상 703장은 L4+ 약 45%, L5 약 40%, L6 약 15%로 나눴고, 카드마다 `L4`·`L5`·`L6` 태그가 정확히 하나다. L4+는 란제리가 가장 바깥 옷이거나 열린 셔츠·로브가 어깨에서 흘러내린 차림(끈 하나 내려감, 등 후크를 풀고 팔로 누른 브라, 허리 밴드에 건 엄지, 가터·스타킹)까지다.
+  - **v31 추가 금지**: 지금 진행 중인 성행위와 유사행위(리듬 있게 밀리는 몸, 상대 위에 올라탄 자세, 입 제스처, 혀로 핥기, 상대의 손이 몸에 닿음, 묶인 손목, 헐떡임·신음·숨 고르기)는 쓰지 않는다. 어려 보이는 신호(`petite`, 교복, 세일러 칼라, 교실·보건실·학생 구도, 플리츠·체크 미니스커트, 인형을 안은 알몸)도 쓰지 않는다.
+  - **제외**: `HUTAO`·`FURINA`는 그대로 둔다. `MINTY`는 슬렌더·트윈 번·캔디 같은 앳된 설정이라 성인 강화에서 뺐고, 교실·도서관·보건실·세일러 칼라와 진행 중 암시가 있던 카드(`MN-A01`, `A08`, `A14`, `A15`, `A23`, `A24`, `A25`, `A30`, `A31`, `A35`)는 성인 장면으로 바꿨다. 원작에서 고등학생인 `ELLEN`(엘렌 조) 성인 카드 8장은 삭제했다.
+- **일반·성인 OC 카드 (v31)**: 일반과 성인은 같은 인물이다. 아오·시온·민티·노아·베라는 일반·성인 카드 모두 아래 고정 DNA를 화풍 머리말 바로 뒤에 한 번만 넣고, 나머지 머리·눈·귀걸이·체형 묘사는 본문에서 지운다(제미나이 규칙: 나이·분위기 → 머리 → 눈 → 대표 소품 → 체형, `petite`와 단독 `slender` 금지, 대표 색 반복). 아오·시온은 대부분 L1·L2, L3는 각 5장 안팎이다.
+  - `AO`: `Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette`
+  - `SION`: `Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette`
+  - `MINTY`: `Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build`
+  - `NOA`: `a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist`
+  - `VERA`: `a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist`
+  - **작가 제보 대응**: 니트는 `smooth fine-gauge <색> <crew-neck|turtleneck> knit with no rib or cable pattern`으로만 쓴다(리브·케이블·모크넥·니트+칼라 금지, 가슴~목 무늬 방지). 앉을 때는 의자 색을 단색으로 대비시키고 두 다리 위치를 적는다. 컵·잔은 장면 전체에 하나, 어느 손에 드는지 적는다. 손마다 할 일 하나, 전신·무릎샷은 두 다리 위치를 적고 소품이 팔다리를 가리지 않게 옆에 둔다. 뒤돌아보기는 `hips and shoulders turned three-quarters away, head turned only slightly back over her near shoulder, both eyes visible`. 상의·하의를 모두 색과 길이로 적는다. 욕실·샤워·온천·수건 감기·침대 잠옷 장면은 일반 모드에서 쓰지 않는다. 베라는 열린 겉옷 안에 캐미솔을 넣지 않는다(겉옷을 채우거나 `a fitted opaque emerald high-neck sleeveless top with wide shoulders`).
+  - **노아**: 유혹 카드 10장을 일상으로 돌리고(`노아 일상 NN`), 일상 카드 `NOA-D01`~`NOA-D15`를 더했다(63장).
 - **일반 카드 수위 (v30, L1~L3)**: 일반 모드는 Krea2 수위 가이드의 L1~L3까지만 쓴다. 각 카드에는 `tasteful non-explicit`이 들어간 잠금 문구가 정확히 하나 있고, 화풍 꼬리 문구(`clean ink contours with`, `limited pop-art`, `Dazzling rim lighting` 등) 바로 앞에 둔다.
   - **L1**: 단추를 다 채운 옷. **L2**: 위 단추 한두 개를 풀어 쇄골과 얕은 가슴골, 그 아래는 불투명한 캐미솔. **L3**: 셔츠·카디건을 다 연 채 몸에 붙는 불투명 캐미솔, 앉을 때 치마가 허벅지 중간까지 올라가는 정도.
   - **A · 물건으로 감싸기**: 시트·이불·수건·로브를 겨드랑이부터 무릎까지 감는다. 잠금 문구는 `tasteful non-explicit framing, both breasts and nipples completely hidden under the <물건>, the <물건> stays tucked firmly in place`. 장면 안의 누구도 감싼 천을 당기지 않는다.
@@ -140,7 +151,8 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
   - **수영복 (v30 이후 새로 쓰는 카드)**: 불투명한 풀커버 비키니로 쓴다. 욕조·샤워·온천 장면에는 수영복을 쓰지 않고 A 형식의 수건을 감는다. 기존 비키니 일상 카드와 v29에서 바꾼 6장(`M06`, `C21`, `KL07`, `LO02`, `LO47`, `AO05`)은 그대로 둔다. `REZE`·`MAKIMA`는 여전히 수영복을 쓰지 않는다.
   - **일반 모드 금지**: 속옷·란제리가 겉옷인 장면, 보이는 브라, 바니 레오타드, 가터, 비치는 옷(다리의 스타킹과 시스루 커튼은 된다), 슬립만 입은 장면, 티팬티, 옷이 벗겨지는 장면. 지금 성행위가 진행 중이라는 신호(리듬 있게 밀리는 몸, 입을 막고 참는 소리, 헐떡임, 묶인 손목), 소품으로 쓰는 속옷, 침대로 이어지는 옷가지, 화면 밖에서 옷을 당기는 손도 쓰지 않는다. 홍조, 부끄러운 미소, 헝클어진 머리, 의자에 걸린 재킷 정도의 전후 암시는 된다.
   - 일반 버전 본문에는 `nude`, `naked`, `wearing nothing`, `topless`, `bottomless`, `no bra`, `lingerie` 같은 단어를 쓰지 않는다.
-- **애니 네거티브**: 성인 모드는 기존 네거티브를 그대로 쓴다. 일반 모드는 `censored`를 빼고 `nipples, areolae, nude, completely nude, topless, bottomless, pussy, genitals, pubic hair, exposed crotch`를 더한다(`src/app.js`의 `GENERAL_NEGATIVE_EXTRA`).
+- **애니 네거티브 (v31)**: 일반·성인 모두 제미나이가 준 원문만 쓴다: `worst quality, low quality, jpeg artifacts, signature, sepia, fewer digits, extra digits, bad hands, bad anatomy, watermark, censored, score_1, score_2, score_3`. 노출 단어를 더하지 않는다(네거티브가 길면 그림이 꼬인다).
+- **애니 캐릭터 로딩 (v31)**: Anima(Hoseki)는 2025년 9월까지의 부루 데이터로 학습했다. 2025년 이후 출시라 태그 학습량이 부족한 8명(`CANTARELLA`, `ZANI`, `CARTETHYIA`, `CASTORICE`, `THEHERTA`, `SKIRK`, `EVELYN`, `ASTRA`)은 일반·성인 카드에서 삭제했다. 본문의 `Name from Series, <외형 서술>` 문장은 태그 블록과 겹쳐서 ` Name wearing X.`로 줄였다.
 - **새 유혹 카드를 쓸 때**: 성인 버전은 `prompts-adult.js`에, 같은 ID의 일반 버전(A·C 또는 잠금 문구)은 `prompts.js`에 함께 넣는다. 성인 전용으로만 쓰는 카드는 `prompts-adult.js`에만 넣어도 된다.
 
 ## 8. 캐릭터 제약 · 금지 패턴
@@ -149,7 +161,7 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
 2. **오리지널 캐릭터(OC) DNA 보존**:
    - `SERA`, `RIN`, `SENA`, `NOA`, `VERA`, `AO`, `SION`, `MINTY`, `KIRA`의 고정 헤어·눈색·대표 소품·팔레트를 수정하지 않는다.
    - `MINTY`(민티)의 나이 표기는 `early-20s adult woman`이다.
-   - **카라선화 체형 (v27)**: 어린아이로 오해받지 않도록 성인 체형을 명시한다. `SION`은 `petite`를 쓰지 않고 `curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips`로 쓴다. `MINTY`는 `mature female, with a slender build`로 쓰고 가슴·골반을 강조하지 않는다(v28, 슬렌더 복원). 카라선화 `others`는 가슴 묘사가 없는 카드에 `a full bust, narrow waist`를 넣는다.
+   - **카라선화 체형 (v27)**: 어린아이로 오해받지 않도록 성인 체형을 명시한다. `SION`은 `petite`를 쓰지 않고 `curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips`로 쓴다. `MINTY`는 `mature female, with a slender build`로 쓰고 가슴·골반을 강조하지 않는다(v28, 슬렌더 복원). 카라선화 `others`는 가슴 묘사가 없는 카드에 `a full bust, narrow waist`를 넣는다. v31부터 아오·시온·민티·노아·베라의 일반 카드는 7-1장의 고정 DNA 문자열을 그대로 쓴다.
    - `AO`(아오): 스포츠 금지어(`sprinter`, `athletic`, `track athlete`, `sports bra`, `running shorts`, `relay`, `stadium`) **0건** 유지.
    - `MINTY`(민티): 혀 장면은 **10장당 2장 이하**(전체의 20% 이하, 최소 2장), 앞 5개 카드에는 `tongue|fang` **0건**, `MN-NEW15`·`MN-NEW39`의 `tip of her tongue` 유지.
 3. **비효율·미스 패턴 제거 (v22)**: 구도나 의상이 자주 무너지는 `cheerleader`, `qipao`, `windowsill`, `pavilion window`, `dutch angle` 패턴은 새 카드에 쓰지 않는다.
@@ -168,14 +180,14 @@ natural soft matte skin with delicate organic blush, fine silky hair strands, ba
 
 코드나 카탈로그를 수정할 때마다 아래 CI 불변 조건을 반드시 검증한다.
 
-- **작품 수 (`WORK_CATALOG`)**: **27개 작품**, 총 **468개 애니 카드** (27번째 작품 `이 멋진 세계에 축복을!` 22컷). 신규 작품 추가 시 `tests/studio.test.mjs`의 `allTargetTitles` 배열을 반드시 동기화한다.
-- **OC 카탈로그 수 (`PROMPT_CATALOG`)**: `semireal` 397컷(`sera` 170 / `sera_training` 50 / `rin` 59 / `sena` 55 / `others` 63), `prettyline` 143컷(`noa` 48 / `vera` 48 / `random` 47), `lineart` 567컷(`ao` 160 / `sion` 149 / `minty` 157 / `kira` 22 / `others` 79), `anime.others` 13컷, `korean` 20컷.
-- **성인 카탈로그 수 (`prompts-adult.js`)**: 1090장(기존 545장 + v30 L4~L6 545장). 성인 모드 첫 화면(반실사 `sera`)은 `SA\d{2}` 52장과 `SERA-X\d{2}` 52장, 합계 104장이다.
+- **작품 수 (`WORK_CATALOG`)**: **27개 작품**, 총 **423개 애니 카드** (v31에서 2025년 출시 8명 45장 삭제). 신규 작품 추가 시 `tests/studio.test.mjs`의 `allTargetTitles` 배열을 반드시 동기화한다.
+- **OC 카탈로그 수 (`PROMPT_CATALOG`)**: `semireal` 397컷(`sera` 170 / `sera_training` 50 / `rin` 59 / `sena` 55 / `others` 63), `prettyline` 158컷(`noa` 63 / `vera` 48 / `random` 47), `lineart` 567컷(`ao` 160 / `sion` 149 / `minty` 157 / `kira` 22 / `others` 79), `anime.others` 13컷, `korean` 20컷.
+- **성인 카탈로그 수 (`prompts-adult.js`)**: 1048장(v30 1090장 − v31 삭제 42장: 2025년 출시 8명 34장, 엘렌 조 8장). 성인 모드 첫 화면(반실사 `sera`)은 `SA\d{2}` 52장과 `SERA-X\d{2}` 52장, 합계 104장이다.
 - **CI 고정 카드 9종 절대 보호** (덮어쓰기 금지):
   - `장송의 프리렌` (22컷): `FRIEREN01` (`/hexagonal barrier/`), `FRIEREN10` (`/wildflowers/`)
   - `체인소 맨` (24컷): `REZE01` (`/sugar cube/`), `REZE10` (`/(?:flare|spray)/`)
-  - `젠레스 존 제로` (42컷): `ELLEN01` (`/Frost blooms along her path/`), `ELLEN10` (`/(?:tiny shark|condensation)/`)
-  - `붕괴: 스타레일` (53컷): `FIREFLY01` (`/SAM armor/`), `FIREFLY10` (`/(?:rolled map|dawn)/`)
+  - `젠레스 존 제로` (30컷): `ELLEN01` (`/Frost blooms along her path/`), `ELLEN10` (`/(?:tiny shark|condensation)/`)
+  - `붕괴: 스타레일` (42컷): `FIREFLY01` (`/SAM armor/`), `FIREFLY10` (`/(?:rolled map|dawn)/`)
   - `Fate/Grand Order` (22컷): `SABER01` (`/artoria pendragon/`)
 - **인덱스·순서 보호**: `rin` 0–2번 `RIN31/33/32`, `sena` 0번 `SENA01`, `prettyline.random` 전신 순서 `['PRETTY03', 'PRETTY05', 'PRETTY08', 'PRETTY10', 'PRETTYA05', 'PRETTYA08', 'PRETTYA10', 'PRETTYA11', 'PRETTYA12', 'PRETTYA13', 'PRETTYA18', 'PRETTYA19', 'PRETTYA23']`(13장) 유지.
-- **배포 전 필수 체크**: `node --check src/prompts.js src/app.js tests/studio.test.mjs` 통과, 중복 ID·본문 0건, 468개 애니 카드 전체 헤더·테일 정규식 일치 확인.
+- **배포 전 필수 체크**: `node --check src/prompts.js src/app.js tests/studio.test.mjs` 통과, 중복 ID·본문 0건, 423개 애니 카드 전체 헤더·테일 정규식 일치 확인.

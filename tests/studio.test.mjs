@@ -179,7 +179,7 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
     await selectSection(page, 'anime', title);
     assert.equal(await page.locator('#active-section-title').innerText(), title);
     const bodies = await page.locator('#prompt-grid article .prompt-box p').allTextContents();
-    const expectedCount = { FRIEREN: 22, REZE: 24, ELLEN: 42, FIREFLY: 53 }[character] ?? 10;
+    const expectedCount = { FRIEREN: 22, REZE: 24, ELLEN: 30, FIREFLY: 42 }[character] ?? 10;
     assert.equal(bodies.length, expectedCount);
     assert.equal(new Set(bodies).size, expectedCount);
     for (const body of bodies) assert.match(body, animeSignature);
@@ -227,7 +227,7 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
   assert.match(recipe, /애니대비강화_카비스_밸런스\.safetensors/);
   assert.equal(await page.locator('#recipe-enhance-badge').isVisible(), false);
 
-  const negative = 'worst quality, low quality, jpeg artifacts, signature, sepia, fewer digits, extra digits, bad hands, bad anatomy, watermark, score_1, score_2, score_3, nipples, areolae, nude, completely nude, topless, bottomless, pussy, genitals, pubic hair, exposed crotch';
+  const negative = 'worst quality, low quality, jpeg artifacts, signature, sepia, fewer digits, extra digits, bad hands, bad anatomy, watermark, censored, score_1, score_2, score_3';
   await page.getByRole('button', { name: '네거티브 복사' }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, negative);
   const positive = await firstCard.locator('.prompt-box').innerText();
@@ -239,7 +239,7 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
     page.getByRole('button', { name: 'TXT 저장' }).click()
   ]);
   const exported = await readFile(await download.path(), 'utf8');
-  assert.match(exported, /^# 애니 일러스트 \(Anima\) - 붕괴: 스타레일 \(53개\)/);
+  assert.match(exported, /^# 애니 일러스트 \(Anima\) - 붕괴: 스타레일 \(42개\)/);
   assert.ok(exported.includes(`## 네거티브 프롬프트\n${negative}\n`));
   assert.ok(exported.includes(positive));
 
@@ -340,17 +340,17 @@ test('카라선화의 색과 체형, 새 포즈를 확인한다', async t => {
     }
     if (id === 'SI') {
       assert.match(await card(page, 'SI-V01').locator('.prompt-box').innerText(), /large heavy bust, narrow waist.*electric-cyan/);
-      assert.match(await card(page, 'SI-NEW01').locator('.prompt-box').innerText(), /curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust.*fitted white ribbed knit/);
-      assert.match(await card(page, 'SI01').locator('.prompt-box').innerText(), /curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust.*cyan glass panes/);
+      assert.match(await card(page, 'SI-NEW01').locator('.prompt-box').innerText(), /Sion, a calm reserved early-20s woman, mature female, .*a large heavy bust, narrow waist, wide hips/);
+      assert.match(await card(page, 'SI01').locator('.prompt-box').innerText(), /a large heavy bust, narrow waist, wide hips.*cyan glass panes/);
       assert.match(await card(page, 'SI-NEW07').locator('.prompt-box').innerText(), /beaker contains a measured layer of ice-cyan liquid/);
       const vest = await card(page, 'SI-NEW51').locator('.prompt-box').innerText();
       const knit = await card(page, 'SI-NEW61').locator('.prompt-box').innerText();
-      assert.equal(vest.replace('a fitted white collared blouse under a neat gray knit vest', 'a fitted white ribbed mock-neck'), knit);
+      assert.equal(vest.replace('a fitted white collared blouse under a neat gray knit vest', 'a smooth fine-gauge white crew-neck knit with no rib or cable pattern'), knit);
     }
     if (id === 'AO') {
       assert.match(await page.locator('#active-section-desc').innerText(), /패션 모델/);
       for (const body of await cards.locator('.prompt-box').allTextContents()) {
-        assert.match(body, /curvy voluptuous early-20s fashion model with a large heavy bust/);
+        assert.equal(body.split('Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette').length, 2);
         assert.doesNotMatch(body, /\b(?:sprinter|athletic|track athlete|sports bra|running shorts|relay|stadium)\b/i);
       }
       assert.match(await card(page, 'AO-NEW01').locator('.prompt-box').innerText(), /runway rehearsal/);
@@ -371,7 +371,7 @@ test('카라선화의 색과 체형, 새 포즈를 확인한다', async t => {
     if (id === 'AO') {
       const knit = await card(page, 'AO-NEW61').locator('.prompt-box').innerText();
       const vest = await card(page, 'AO-NEW62').locator('.prompt-box').innerText();
-      assert.equal(knit.replace('a fitted cobalt ribbed mock-neck', 'a structured cobalt tailored vest with a high neckline'), vest);
+      assert.equal(knit.replace('a smooth fine-gauge cobalt crew-neck knit with no rib or cable pattern', 'a structured cobalt tailored vest with a high neckline'), vest);
     } else if (id === 'SI') {
       assert.match(await card(page, 'SI-NEW52').locator('.prompt-box').innerText(), /ice-cyan glass panel/);
     } else {
@@ -398,7 +398,7 @@ test('예쁜선화의 랜덤 캐릭터에서 현재 조건의 전체 프롬프�
   assert.match(await page.locator('#recipe-grid').innerText(), /모치즈키화풍\s*0\.7/);
 
   for (const [tabName, palettePattern, tabCount] of [
-    ['노아 (NOA)', /cobalt-blue color palette/, 48],
+    ['노아 (NOA)', /cobalt-blue color palette/, 63],
     ['베라 (VERA)', /emerald-green color palette/, 48],
     ['랜덤 캐릭터', /color palette$/, 47]
   ]) {
@@ -604,8 +604,8 @@ test('성인 토글을 켜면 성인 카드만, 끄면 일반 카드만 보이�
   assert.equal(await toggle.getAttribute('aria-checked'), 'true');
   await toggle.click();
   assert.equal(await toggle.getAttribute('aria-checked'), 'false');
-  assert.match(await page.locator('#recipe-negative-text').innerText(), /nipples, areolae/);
-  assert.doesNotMatch(await page.locator('#recipe-negative-text').innerText(), /\bcensored\b/);
+  assert.match(await page.locator('#recipe-negative-text').innerText(), /\bcensored\b/);
+  assert.doesNotMatch(await page.locator('#recipe-negative-text').innerText(), /nipples/);
   assert((await page.locator('#actor-picker button').allInnerTexts()).includes('블루 아카이브'));
 
   await selectSection(page, 'semireal', 'SERA (반실사 MAIN OC)');
