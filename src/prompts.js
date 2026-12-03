@@ -340,7 +340,7 @@ const PROMPT_CATALOG = {
           "반실사",
           "유혹구도"
         ],
-        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, caught in a sudden summer rain beneath a glass awning, wearing a crisp opaque white dress shirt kept dry under the awning with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a black lace-trim camisole, tucked into a black knee-length pencil skirt, wet hair strands on her collarbone, alluring half-lidded gaze and soft parted lips, cool rainy daylight, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, caught in a sudden summer rain beneath a glass awning, wearing a crisp opaque white dress shirt kept dry under the awning with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque black lace-trim camisole, tucked into a black knee-length pencil skirt, wet hair strands on her collarbone, alluring half-lidded gaze and soft parted lips, cool rainy daylight, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
       },
       {
         "id": "N25",
@@ -1613,7 +1613,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "SA17",
-        "title": "세라 유혹 17 · 바 스툴 하이슬릿 새틴 드레스 다리 꼬기 로우앵글",
+        "title": "세라 유혹 17 · 바 스툴 사이드 슬릿 새틴 드레스 다리 꼬기 로우앵글",
         "shot": "full",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -1622,7 +1622,7 @@ const PROMPT_CATALOG = {
           "반실사",
           "유혹구도"
         ],
-        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, from below, bright sunlit luxury lounge, seated on a tall barstool in a sleeveless high-slit crimson satin dress with legs crossed showcasing black thigh-high stockings and strappy heels, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, from below, bright sunlit luxury lounge, seated on a tall barstool in a sleeveless crimson satin dress with a side slit that opens only to mid-thigh as she sits with legs crossed, showing black thigh-high stockings and strappy heels, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
       },
       {
         "id": "M03",
@@ -1796,7 +1796,7 @@ const PROMPT_CATALOG = {
           "반실사",
           "유혹구도"
         ],
-        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, from above, high-angle morning sunlight in a bright minimalist white bedroom, kneeling on crisp white sheets leaning forward toward the camera, wearing a white satin pajama shirt with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a black lace-trim camisole, and matching white satin pajama shorts, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, from above, high-angle morning sunlight in a bright minimalist white bedroom, kneeling on crisp white sheets leaning forward toward the camera, wearing a white satin pajama shirt with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque black lace-trim camisole, and matching white satin pajama shorts, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
       },
       {
         "id": "SA09",
@@ -1809,7 +1809,7 @@ const PROMPT_CATALOG = {
           "반실사",
           "유혹구도"
         ],
-        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, from above, bright airy white studio lighting, wearing a fitted short-sleeved knee-length white nurse dress with the front zipper lowered just enough to show her collarbone and subtle cleavage, zipped closed below the chest over a white lace-trim camisole, nurse cap, stethoscope, and white opaque tights, leaning forward with rosy blush, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, from above, bright airy white studio lighting, wearing a fitted short-sleeved knee-length white nurse dress with the front zipper lowered just enough to show her collarbone and subtle cleavage, zipped closed below the chest over a fitted opaque white lace-trim camisole, nurse cap, stethoscope, and white opaque tights, leaning forward with rosy blush, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
       },
       {
         "id": "C31",
@@ -1953,7 +1953,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "SA20",
-        "title": "세라 유혹 20 · 반쯤 열린 문틈 엿보기 블라우스 차림 숨 고르기",
+        "title": "세라 유혹 20 · 반쯤 열린 문틈 엿보기 블라우스 차림 수줍은 뒤돌아봄",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -1962,11 +1962,11 @@ const PROMPT_CATALOG = {
           "반실사",
           "유혹구도"
         ],
-        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, seen through the narrow gap of a half-open dark wooden door, voyeur peeking angle with the blurred door edge and a brass latch filling the foreground, she leans against the door frame with one palm pressed flat on the wood, her back turned toward the gap in a fitted white blouse with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a black lace-trim camisole, and high-waisted black trousers, head turned back with a heavy blush, sweat-damp strands stuck to her cheek, half-closed teary eyes and parted lips catching her breath, bright sheer white curtains behind her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, seen through the narrow gap of a half-open dark wooden door, candid peeking angle with the blurred door edge and a brass latch filling the foreground, she leans against the door frame with one palm pressed flat on the wood, her back turned toward the gap in a fitted white blouse with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque black lace-trim camisole, and high-waisted black trousers, head turned back with a flustered blush, a few loose strands on her cheek, a shy sidelong glance and softly parted lips, bright sheer white curtains behind her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
       },
       {
         "id": "SA21",
-        "title": "세라 유혹 21 · 선물상자 속 리본 포장 손목 묶음 탑다운",
+        "title": "세라 유혹 21 · 선물상자 속 리본 포장 두 팔 올린 탑다운",
         "shot": "full",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -1975,7 +1975,7 @@ const PROMPT_CATALOG = {
           "반실사",
           "유혹구도"
         ],
-        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, top-down view, she lies on her back inside an open gift box lined with pine branches and shiny gold and red ornaments, both arms raised above her head with her wrists loosely tied together by a big red satin ribbon bow, wearing an oversized cream knit cardigan completely unbuttoned and slipping off one shoulder over a fitted opaque red camisole and soft red velvet lounge shorts, glossy red ribbons wrapped snugly across her chest and hips like gift wrapping, a small gold bell at her throat, knees bent and pressed together, gazing calmly up at the viewer with a faint blush, warm candlelight, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light."
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, top-down view, she lies on her back inside an open gift box lined with pine branches and shiny gold and red ornaments, both arms raised above her head holding the loose ends of a big red satin ribbon bow, wearing an oversized cream knit cardigan completely unbuttoned and slipping off one shoulder over a fitted opaque red camisole and soft red velvet lounge shorts, glossy red ribbons wrapped snugly across her chest and hips like gift wrapping, a small gold bell at her throat, knees bent and pressed together, gazing calmly up at the viewer with a faint blush, warm candlelight, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light."
       },
       {
         "id": "SA22",
@@ -1988,7 +1988,7 @@ const PROMPT_CATALOG = {
           "반실사",
           "유혹구도"
         ],
-        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, high-angle view, sitting on the edge of an unmade bed in morning light wearing an oversized white knit cardigan completely unbuttoned and slipping off one shoulder over a fitted opaque white camisole and high-waisted grey lounge shorts, both thumbs hooked into the waistband of her shorts at her hips, knees pressed together, biting her lower lip with a shy teasing glance up at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, high-angle view, sitting on the edge of an unmade bed in morning light wearing an oversized white knit cardigan completely unbuttoned and slipping off one shoulder over a fitted opaque white camisole and high-waisted grey lounge shorts, both thumbs hooked into the waistband of her shorts at her hips, the waistband staying high and snug at her waist, knees pressed together, biting her lower lip with a shy teasing glance up at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
       },
       {
         "id": "SA23",
@@ -2001,7 +2001,7 @@ const PROMPT_CATALOG = {
           "반실사",
           "유혹구도"
         ],
-        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, at a dim apartment doorway on a rainy night, she stands barefoot wearing an oversized men's white dress shirt with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a black lace-trim camisole, the opaque cotton only lightly rain-dotted at the shoulders, and soft black lounge shorts, one hand holding the door open, wet hair clinging to her neck, inviting half-lidded gaze, rain-streaked window and warm hallway light behind, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, at a dim apartment doorway on a rainy night, she stands barefoot wearing an oversized men's white dress shirt with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque black lace-trim camisole, the opaque cotton only lightly rain-dotted at the shoulders, and soft black lounge shorts, one hand holding the door open, wet hair clinging to her neck, inviting half-lidded gaze, rain-streaked window and warm hallway light behind, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
       },
       {
         "id": "SA24",
@@ -2014,7 +2014,7 @@ const PROMPT_CATALOG = {
           "반실사",
           "유혹구도"
         ],
-        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, close high-angle view as she lies on tangled white sheets just after waking, wearing a white satin pajama shirt with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a white lace-trim camisole, and matching pajama shorts, sweat-damp hair fanned across the pillow, flushed cheeks, hazy half-open eyes and parted lips catching her breath, one hand resting on her chest, soft dawn light, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, close high-angle view as she lies on tangled white sheets just after waking, wearing a white satin pajama shirt with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque white lace-trim camisole, and matching pajama shorts, tousled hair fanned across the pillow, flushed cheeks, sleepy half-open eyes and a soft drowsy smile, one hand resting on her chest, soft dawn light, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
       },
       {
         "id": "SA25",
@@ -2027,7 +2027,7 @@ const PROMPT_CATALOG = {
           "반실사",
           "유혹구도"
         ],
-        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a university lecturer alone in an empty lecture hall after class, leaning back against the chalkboard in a fitted white blouse with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a black lace-trim camisole, black knee-length pencil skirt, thin glasses slipping down her nose, a pointer pressed to her lips, amused teasing look at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a university lecturer alone in an empty lecture hall after class, leaning back against the chalkboard in a fitted white blouse with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque black lace-trim camisole, black knee-length pencil skirt, thin glasses slipping down her nose, a pointer pressed to her lips, amused teasing look at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
       },
       {
         "id": "SA26",
@@ -2053,7 +2053,7 @@ const PROMPT_CATALOG = {
           "반실사",
           "유혹구도"
         ],
-        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, dramatic low POV angle in a dim room, she leans forward over the viewer on a bed in a short-sleeve police cosplay shirt with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a navy lace-trim camisole, a dark navy skirt that falls just above the knee, black opaque tights, black gloves dangling metal handcuffs from one raised hand, confident wicked smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, dramatic low POV angle in a dim room, she leans forward toward the viewer in a short-sleeve police cosplay shirt with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque navy lace-trim camisole, a dark navy skirt that falls just above the knee, black opaque tights, black gloves dangling metal handcuffs from one raised hand, confident wicked smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
       },
       {
         "id": "SA28",
@@ -2066,7 +2066,7 @@ const PROMPT_CATALOG = {
           "반실사",
           "유혹구도"
         ],
-        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, the morning after in a messy hotel bed, she sits up with a thick opaque white bedsheet wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, bare shoulders and back, a man's necktie and her dress lying on the floor, tousled hair and a soft lazy smile toward the viewer, golden window light, tasteful non-explicit framing, both breasts and nipples completely hidden under the bedsheet, the bedsheet stays tucked firmly in place, crisp studio clarity, soft luminous rim light."
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, the morning after in a messy hotel bed, she sits up with a thick opaque white bedsheet wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, bare shoulders and back, a man's necktie draped over the bedside chair, tousled hair and a soft lazy smile toward the viewer, golden window light, tasteful non-explicit framing, both breasts and nipples completely hidden under the bedsheet, the bedsheet stays tucked firmly in place, crisp studio clarity, soft luminous rim light."
       },
       {
         "id": "SA29",
@@ -2092,7 +2092,7 @@ const PROMPT_CATALOG = {
           "반실사",
           "유혹구도"
         ],
-        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, POV close shot, she grabs the viewer's necktie and pulls him toward her face, lips slightly parted inches from the camera, half-lidded eyes, wearing a silk blouse with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a black lace-trim camisole, dim warm lamplight, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, POV close shot, she grabs the viewer's necktie and pulls him toward her face, lips slightly parted inches from the camera, half-lidded eyes, wearing a silk blouse with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque black lace-trim camisole, dim warm lamplight, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
       },
       {
         "id": "SA31",
@@ -2118,11 +2118,11 @@ const PROMPT_CATALOG = {
           "반실사",
           "유혹구도"
         ],
-        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, on a high-rise balcony at dawn, wind pressing a completely unbuttoned oversized white linen shirt hanging wide open over a fitted opaque white camisole and soft white lounge shorts against her body and fluttering its hem, one hand holding the railing and the other sweeping her hair back, her silhouette crisp against the pale sky, dreamy half-lidded gaze, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light."
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, on a high-rise balcony at dawn, wearing a completely unbuttoned oversized white linen shirt hanging wide open over a fitted opaque white camisole and soft white lounge shorts, the wind fluttering the shirt hem behind her, one hand holding the railing and the other sweeping her hair back, her silhouette crisp against the pale sky, dreamy half-lidded gaze, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light."
       },
       {
         "id": "SA33",
-        "title": "세라 유혹 33 · 한밤 침대에서 숨 죽이며 받는 전화",
+        "title": "세라 유혹 33 · 한밤 침대에서 웃음 참으며 받는 전화",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -2132,7 +2132,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, lying in an unmade bed late at night, she answers a phone call while pressing the back of her hand to her mouth to hide a sleepy laugh, a thick opaque white sheet wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, sweat-damp hair stuck to her flushed cheek, eyes darting guiltily to the side as if someone lies right next to her just out of frame, tasteful non-explicit framing, both breasts and nipples completely hidden under the sheet, the sheet stays tucked firmly in place, crisp studio clarity, soft luminous rim light."
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, lying in an unmade bed late at night, she answers a phone call while pressing the back of her hand to her mouth to hide a sleepy laugh, a thick opaque white sheet wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, tousled hair falling across her flushed cheek, eyes darting playfully to the side as if someone lies right next to her just out of frame, tasteful non-explicit framing, both breasts and nipples completely hidden under the sheet, the sheet stays tucked firmly in place, crisp studio clarity, soft luminous rim light."
       },
       {
         "id": "SA34",
@@ -2192,7 +2192,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "SA38",
-        "title": "세라 유혹 38 · 계단 위로 흩어진 옷가지 끝 담요 두르고 앉은",
+        "title": "세라 유혹 38 · 난간에 걸친 재킷 & 담요 두르고 계단 끝에 앉은",
         "shot": "full",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -2202,7 +2202,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a trail of clothes, a jacket, a blouse and a skirt, scattered up a wooden staircase, she sits on the top step with a thick opaque cream throw blanket wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, bare calves showing, looking down at the viewer with a breathless laugh, warm evening light, tasteful non-explicit framing, both breasts and nipples completely hidden under the blanket, the blanket stays tucked firmly in place, crisp studio clarity, soft luminous rim light."
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a jacket draped over the banister of a wooden staircase, she sits on the top step with a thick opaque cream throw blanket wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, bare calves showing, looking down at the viewer with a bright laugh, warm evening light, tasteful non-explicit framing, both breasts and nipples completely hidden under the blanket, the blanket stays tucked firmly in place, crisp studio clarity, soft luminous rim light."
       },
       {
         "id": "SA39",
@@ -2234,7 +2234,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "SA41",
-        "title": "세라 유혹 41 · 영화 보다 담요 끌어올린 소파 바닥에 떨어진 옷",
+        "title": "세라 유혹 41 · 영화 보다 담요 끌어올린 소파 쏟아진 팝콘",
         "shot": "full",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -2244,7 +2244,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, on a sofa during a movie night, a thick opaque grey blanket wrapped snugly around her whole body and pulled all the way up to her chin, flushed cheeks, a sweater and a pair of jeans dropped on the floor beside the couch next to spilled popcorn, innocent wide-eyed look at the viewer as if she has just been caught, blue TV glow, tasteful non-explicit framing, both breasts and nipples completely hidden under the blanket, the blanket stays tucked firmly in place, crisp studio clarity, soft luminous rim light."
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, on a sofa during a movie night, a thick opaque grey blanket wrapped snugly around her whole body and pulled all the way up to her chin, flushed cheeks, a cardigan tossed over the arm of the couch next to spilled popcorn, innocent wide-eyed look at the viewer as if she has just been caught, blue TV glow, tasteful non-explicit framing, both breasts and nipples completely hidden under the blanket, the blanket stays tucked firmly in place, crisp studio clarity, soft luminous rim light."
       },
       {
         "id": "SA42",
@@ -2276,7 +2276,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "SA44",
-        "title": "세라 유혹 44 · 문틀에 손바닥 짚고 상체 숙인 채 뒤돌아보는 젖은 눈",
+        "title": "세라 유혹 44 · 문틀에 손 짚고 기대어 뒤돌아보는 촉촉한 눈빛",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -2286,7 +2286,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, seen past the blurred edge of a half-open door, she leans forward with both palms pressed flat against the door frame, her back in a fitted long-sleeved black knit turtleneck and high-waisted black trousers, fully closed and opaque, head turned back over her shoulder with teary half-closed eyes, flushed cheeks, parted trembling lips and sweat-damp strands clinging to her neck, her body pushed forward against the wood, bright sheer curtains glowing behind her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, seen past the blurred edge of a half-open door, she leans lightly against the door frame with one palm resting on the wood, her back in a fitted long-sleeved black knit turtleneck and high-waisted black trousers, fully closed and opaque, head turned back over her shoulder with glossy half-lidded eyes, flushed cheeks, a shy parted smile and a few loose strands at her neck, bright sheer curtains glowing behind her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
       },
       {
         "id": "SA45",
@@ -2314,11 +2314,11 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, POV from a leather office chair as she leans down over the viewer with one knee on the seat between his legs, winding his necktie around her fingers, tailored blazer open over a silk blouse with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a black lace-trim camisole, knee-length pencil skirt riding up slightly to mid-thigh, glasses lowered, smug teasing smile, night city behind the office window, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, POV from a leather office chair as she leans down over the viewer with one hand braced on the armrest, winding his necktie around her fingers, tailored blazer open over a silk blouse with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque black lace-trim camisole, knee-length pencil skirt, glasses lowered, smug teasing smile, night city behind the office window, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
       },
       {
         "id": "SA47",
-        "title": "세라 유혹 47 · 노천탕 바위에 팔 기대고 흔들리는 물결",
+        "title": "세라 유혹 47 · 노천탕 바위에 팔 기대고 잔잔한 물결 속 뒤돌아봄",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -2328,11 +2328,11 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, at a night open-air hot spring, she leans her forearms on a smooth rock at the edge with the water at her waist and her back to the steam, a thick opaque white bath towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, looking back at the viewer with a dazed flushed face, eyes half closed and lips parted, ripples spreading around her body, damp hair pinned up and coming loose, tasteful non-explicit framing, both breasts and nipples completely hidden under the towel, the towel stays tucked firmly in place, crisp studio clarity, soft luminous rim light."
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, at a night open-air hot spring, she leans her forearms on a smooth rock at the edge with the water at her waist and her back to the steam, a thick opaque white bath towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, looking back at the viewer with a relaxed flushed face and a soft sleepy smile, gentle ripples on the water, damp hair pinned up and coming loose, tasteful non-explicit framing, both breasts and nipples completely hidden under the towel, the towel stays tucked firmly in place, crisp studio clarity, soft luminous rim light."
       },
       {
         "id": "SA48",
-        "title": "세라 유혹 48 · 침대에 엎드려 시트 움켜쥔 채 눈 감고 헐떡임",
+        "title": "세라 유혹 48 · 침대에 엎드려 시트 위 손 얹고 눈 감은 나른한 옆모습",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -2342,7 +2342,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, side view as she lies on her stomach on white sheets with her chest pressed flat into the mattress so her breasts and nipples stay hidden beneath her and her cheek pressed into the pillow, a completely unbuttoned white shirt slipping off one shoulder over a fitted opaque white camisole and soft white lounge shorts, eyes squeezed shut, lips softly parted with a visible puff of breath, heavy blush spreading to her ears, sweat drops on her shoulder and temple, one hand clutching the sheet beside her face, stretched out lazily across the bed, dim blue night light through sheer curtains, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, side view as she lies on her stomach on white sheets with her chest pressed flat into the mattress so her breasts and nipples stay hidden beneath her and her cheek pressed into the pillow, a completely unbuttoned white shirt slipping off one shoulder over a fitted opaque white camisole and soft white lounge shorts, eyes softly closed, a faint content smile, light blush on her cheeks, one hand resting on the sheet beside her face, stretched out lazily across the bed, dim blue night light through sheer curtains, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
       },
       {
         "id": "SA49",
@@ -2370,11 +2370,11 @@ const PROMPT_CATALOG = {
           "속옷",
           "유혹구도"
         ],
-        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, kneeling on white bedsheets in a fitted white ribbed knit tank top fully covering her chest and high-waisted white lounge shorts, leaning toward the viewer as she hooks one finger around the drawstring bow at the front of her waistband, confident teasing grin, bright terrace light behind, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, kneeling on white bedsheets in a fitted white ribbed knit tank top fully covering her chest and high-waisted white lounge shorts, leaning toward the viewer as she hooks one finger around the neatly tied drawstring bow at the front of her waistband, the shorts staying high and snug at her waist, confident teasing grin, bright terrace light behind, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
       },
       {
         "id": "SA51",
-        "title": "세라 유혹 51 · 부엌 조리대 모서리 움켜쥐고 입술 깨문 정면",
+        "title": "세라 유혹 51 · 부엌 조리대에 기대어 입술 깨문 장난스러운 정면",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -2384,7 +2384,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, front view in a sunlit kitchen, she leans forward gripping the edge of the counter with both hands, a cooking apron tied over a pastel pink cardigan completely unbuttoned and slipping off one shoulder over a fitted opaque pastel pink camisole and high-waisted light denim shorts, one apron strap fallen off her shoulder, eyes squeezed shut, biting her lower lip, heavy blush, a mixing bowl and whisk knocked over beside her hands, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light."
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, front view in a sunlit kitchen, she leans on the edge of the counter with both hands, a cooking apron tied over a pastel pink cardigan completely unbuttoned and slipping off one shoulder over a fitted opaque pastel pink camisole and high-waisted light denim shorts, one apron strap fallen off her shoulder, biting her lower lip with a playful embarrassed grin, light blush, a mixing bowl and whisk beside her hands in a dusting of spilled flour, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light."
       },
       {
         "id": "SA52",
@@ -2398,7 +2398,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, dramatic low POV angle from a bed, she leans over the viewer on all fours in a fitted white nurse cosplay dress with the front zipper lowered just enough to show her collarbone and subtle cleavage, zipped closed below the chest over a white lace-trim camisole, a hem that falls just above the knee, nurse cap, white opaque tights, a stethoscope dangling from one hand, grinning down with a flushed wicked smile, a small glowing heart-shaped tattoo on her collarbone, dim pink light, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, dramatic low POV angle, she leans down toward the viewer in a fitted white nurse cosplay dress with the front zipper lowered just enough to show her collarbone and subtle cleavage, zipped closed below the chest over a fitted opaque white lace-trim camisole, a hem that falls just above the knee, nurse cap, white opaque tights, a stethoscope dangling from one hand, grinning down with a flushed wicked smile, a small glowing heart-shaped tattoo on her collarbone, dim pink light, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp studio clarity, soft luminous rim light"
       }
     ],
     "sera_training": [
@@ -3635,7 +3635,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "RINA10",
-        "title": "린 유혹 10 · 무릎 위 마주 앉아 목 감싸는 POV",
+        "title": "린 유혹 10 · 무릎 위 옆으로 앉아 목 감싸는 POV",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -3644,7 +3644,7 @@ const PROMPT_CATALOG = {
           "반실사",
           "유혹구도"
         ],
-        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, POV from below as she sits on the viewer's lap facing him, arms draped around his neck, wearing an oversized cream knit cardigan hanging open and slipping off one shoulder over a fitted opaque black camisole and soft grey lounge shorts, forehead almost touching the camera, flushed cheeks and a soft daring smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Crisp natural light, masterpiece, very aesthetic, zidiusArt"
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, POV from below as she sits sideways on the viewer's lap, arms draped around his neck, wearing an oversized cream knit cardigan hanging open and slipping off one shoulder over a fitted opaque black camisole and soft grey lounge shorts, forehead almost touching the camera, flushed cheeks and a soft daring smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Crisp natural light, masterpiece, very aesthetic, zidiusArt"
       },
       {
         "id": "RINA11",
@@ -3684,11 +3684,11 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, brushing her teeth at the bathroom mirror the morning after in a white satin pajama shirt with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a white lace-trim camisole, and matching pajama shorts, noticing faint fingertip marks and a love bite on her neck in the reflection, toothbrush paused in her mouth, surprised blush, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Crisp natural light, masterpiece, very aesthetic, zidiusArt"
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, brushing her teeth at the bathroom mirror the morning after in a white satin pajama shirt with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque white lace-trim camisole, and matching pajama shorts, noticing a faint love bite on her neck in the reflection, toothbrush paused in her mouth, surprised blush, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Crisp natural light, masterpiece, very aesthetic, zidiusArt"
       },
       {
         "id": "RINA14",
-        "title": "린 유혹 14 · 침대 아래 바닥 시트 감고 숨 고르는 멍한 미소",
+        "title": "린 유혹 14 · 침대 아래 바닥 시트 감고 누운 멍한 미소",
         "shot": "full",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -3698,7 +3698,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, lying on her back on the carpet beside the bed as if she just slid off it, with a thick opaque white sheet wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, one bare leg bent, a pillow fallen next to her, glistening sweat on her collarbone, chest rising as she catches her breath with a forearm over her eyes and a dazed smile, tasteful non-explicit framing, both breasts and nipples completely hidden under the sheet, the sheet stays tucked firmly in place. Crisp natural light, masterpiece, very aesthetic, zidiusArt."
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, lying on her back on the carpet beside the bed as if she just slid off it, with a thick opaque white sheet wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, bare calves crossed at the ankles, a pillow fallen next to her, tousled hair spread on the carpet, a forearm resting over her eyes and a dazed happy smile, tasteful non-explicit framing, both breasts and nipples completely hidden under the sheet, the sheet stays tucked firmly in place. Crisp natural light, masterpiece, very aesthetic, zidiusArt."
       },
       {
         "id": "RINA15",
@@ -3740,7 +3740,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, a dark office after hours lit only by the city skyline, papers and a keyboard knocked onto the floor around the desk, she sits on the edge of the desk with her legs tightly crossed, smoothing her sheer black tights with stylish rips along the knee and calf, glasses askew, wearing a fitted white blouse with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a black lace-trim camisole and neatly tucked into a black pencil skirt riding up slightly to mid-thigh as she sits, catching her breath with a flustered smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Crisp natural light, masterpiece, very aesthetic, zidiusArt"
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, a dark office after hours lit only by the city skyline, papers and a keyboard knocked onto the floor around the desk, she sits on the edge of the desk with her legs tightly crossed, smoothing her sheer black tights, glasses askew, wearing a fitted white blouse with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque black lace-trim camisole and neatly tucked into a black pencil skirt riding up slightly to mid-thigh as she sits, a flustered smile and a light blush, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Crisp natural light, masterpiece, very aesthetic, zidiusArt"
       },
       {
         "id": "RINA18",
@@ -3772,7 +3772,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "RINA20",
-        "title": "린 유혹 20 · 사무실 책상에 뺨 댄 채 안경 비뚤어진 뒤돌아봄",
+        "title": "린 유혹 20 · 야근 사무실 책상에 뺨 댄 채 안경 비뚤어진 졸음",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -3782,7 +3782,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, front view across a cluttered office desk after hours, she is bent forward with her cheek resting on scattered papers and both hands gripping the far edge of the desk, glasses knocked askew, a fitted white blouse with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a black lace-trim camisole, black knee-length pencil skirt, flushed face, unfocused teary eyes and parted lips, the desk lamp and pens rattled out of place, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Crisp natural light, masterpiece, very aesthetic, zidiusArt"
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, front view across a cluttered office desk after hours, she sits slumped at the desk with her cheek resting on her folded arms over scattered papers, dozing after a long overtime shift, glasses slipping askew, a fitted white blouse with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque black lace-trim camisole, black knee-length pencil skirt, a light flush, sleepy half-open eyes and a tired smile at the viewer, the desk lamp glowing beside a tipped-over pen cup, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Crisp natural light, masterpiece, very aesthetic, zidiusArt"
       },
       {
         "id": "RINA21",
@@ -3814,7 +3814,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "RINA23",
-        "title": "린 유혹 23 · 잡아당겨지는 시트 끝 가슴께에 끌어안고 삐죽",
+        "title": "린 유혹 23 · 시트 끝 가슴께에 끌어안고 삐죽 노려봄",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -3824,11 +3824,11 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, sitting up in bed with a thick opaque white sheet wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, someone off-frame tugs at the sheet's loose end and she clutches its edge against her chest with both hands, bare shoulders exposed, pouting with a flushed glare at the viewer, rumpled pillows, tasteful non-explicit framing, both breasts and nipples completely hidden under the sheet, the sheet stays tucked firmly in place. Crisp natural light, masterpiece, very aesthetic, zidiusArt."
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, sitting up in bed with a thick opaque white sheet wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, she hugs the sheet's top edge against her chest with both hands, bare shoulders exposed, pouting with a flushed glare at the viewer, rumpled pillows, tasteful non-explicit framing, both breasts and nipples completely hidden under the sheet, the sheet stays tucked firmly in place. Crisp natural light, masterpiece, very aesthetic, zidiusArt."
       },
       {
         "id": "RINA24",
-        "title": "린 유혹 24 · 야경 통유리에 손바닥과 가슴 밀착 김 서린 숨",
+        "title": "린 유혹 24 · 야경 통유리에 손바닥 대고 김 서린 창가",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -3838,11 +3838,11 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, seen from outside through a floor-to-ceiling night window, she is pressed against the glass with both palms flat beside her face and her chest pressed flat against the pane, wearing a fully buttoned high-neck ivory silk blouse tucked into a tailored black midi skirt, her breath fogging a patch of the glass, eyes half closed, teary and unfocused, lips parted, flushed cheeks, one palm resting flat against the window, glittering city lights reflected over her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Cool night city glow, masterpiece, very aesthetic, zidiusArt"
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, seen from outside through a floor-to-ceiling night window, she leans close to the glass with one palm resting flat on the pane beside her face, wearing a fully buttoned high-neck ivory silk blouse tucked into a tailored black midi skirt, her breath fogging a small patch of the glass, dreamy half-lidded eyes gazing out at the city, a soft flush on her cheeks, glittering city lights reflected over her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Cool night city glow, masterpiece, very aesthetic, zidiusArt"
       },
       {
         "id": "RINA25",
-        "title": "린 유혹 25 · 물속 원피스 수영복 차림 두 손 가슴에 얹고 혀끝",
+        "title": "린 유혹 25 · 물속 비키니 차림 두 손 가슴에 얹고 혀끝",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -3852,7 +3852,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, standing waist-deep in a pool at night wearing an open white linen shirt hanging loose over a fitted opaque high-neck white one-piece swimsuit, both hands resting on the swimsuit over her chest, wet hair clinging to her shoulders and chest, water droplets running down her collarbone, head tilted with half-lidded eyes and the tip of her tongue peeking out, glowing blue water, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Crisp natural light, masterpiece, very aesthetic, zidiusArt."
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, standing waist-deep in a pool at night wearing an opaque full-coverage white bikini, both hands resting over her chest, wet hair clinging to her shoulders and chest, water droplets running down her collarbone, head tilted with half-lidded eyes and the tip of her tongue peeking out, glowing blue water, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Crisp natural light, masterpiece, very aesthetic, zidiusArt."
       },
       {
         "id": "RINA26",
@@ -3900,7 +3900,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "SENAA02",
-        "title": "세나 유혹 02 · 풀사이드 열린 린넨 셔츠 & 원피스 수영복 로우앵글",
+        "title": "세나 유혹 02 · 풀사이드 열린 린넨 셔츠 & 비키니 로우앵글",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -3909,7 +3909,7 @@ const PROMPT_CATALOG = {
           "반실사",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Dramatic low-angle shot from water level at a bright resort pool, leaning on the wet tiled edge wearing an open white linen shirt hanging loose over a fitted opaque high-neck turquoise one-piece swimsuit with denim shorts, sunlit water droplets on her skin and alluring half-lidded eyes, tasteful non-explicit fashion framing, every garment stays fully in place and opaque"
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Dramatic low-angle shot from water level at a bright resort pool, sitting on the wet tiled edge with her feet in the water, wearing an open white linen shirt hanging loose over an opaque full-coverage turquoise bikini with denim shorts, sunlit water droplets on her skin and alluring half-lidded eyes, tasteful non-explicit fashion framing, every garment stays fully in place and opaque"
       },
       {
         "id": "SENA12",
@@ -3941,7 +3941,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "SENAA04",
-        "title": "세나 유혹 04 · 바람에 미니스커트 살랑이는 로우앵글 테라스",
+        "title": "세나 유혹 04 · 바람에 플리츠 스커트 살랑이는 로우앵글 테라스",
         "shot": "full",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -3950,7 +3950,7 @@ const PROMPT_CATALOG = {
           "반실사",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Low-angle shot on a bright breezy white terrace, wearing a cropped off-shoulder knit top and pleated mini skirt swaying just above the knee in a gust of wind with sheer thigh-high stockings, one hand playfully steadying her skirt with rosy blush, tasteful non-explicit fashion framing, every garment stays fully in place and opaque"
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Low-angle shot on a bright breezy white terrace, wearing a cropped off-shoulder knit top and pleated skirt swaying just above the knee in a gust of wind with sheer thigh-high stockings, one hand playfully steadying her skirt with rosy blush, tasteful non-explicit fashion framing, every garment stays fully in place and opaque"
       },
       {
         "id": "SENA04",
@@ -4459,7 +4459,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Side profile from inside a dark wardrobe, she crouches among hanging coats in slim jeans with one eye pressed close to the horizontal slats of the louvered door, secretly watching something in the bedroom beyond, thin stripes of warm lamplight falling across her cheek and a white shirt with the top two buttons undone over a fitted opaque white camisole, one hand clamped over her mouth, wide unblinking eye, deep blush spreading to her ear, a loose sleeve of a hanging coat brushing her shoulder, tasteful non-explicit fashion framing, every garment stays fully in place and opaque"
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Side profile from inside a dark wardrobe, she crouches among hanging coats in slim jeans with one eye pressed close to the horizontal slats of the louvered door, secretly watching the bedroom beyond while hiding in a game of hide-and-seek, thin stripes of warm lamplight falling across her cheek and a white shirt with the top two buttons undone over a fitted opaque white camisole, one hand clamped over her mouth, wide unblinking eye, deep blush spreading to her ear, a loose sleeve of a hanging coat brushing her shoulder, tasteful non-explicit fashion framing, every garment stays fully in place and opaque"
       },
       {
         "id": "SENAA14",
@@ -4473,7 +4473,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Seen from a dark hallway, a bedroom door left slightly open with her silk scarf hanging from the outside doorknob, through the gap she lies tangled in sheets on the bed, a thick opaque white bed sheet wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, flushed and breathless, glancing toward the door with a startled look, tasteful non-explicit framing, both breasts and nipples completely hidden under the sheet, the sheet stays tucked firmly in place, warm lamplight inside."
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Seen from a dark hallway, a bedroom door left slightly open with her silk scarf hanging from the outside doorknob, through the gap she lies tangled in sheets on the bed, a thick opaque white bed sheet wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, flushed with tousled hair, glancing toward the door with a startled look, tasteful non-explicit framing, both breasts and nipples completely hidden under the sheet, the sheet stays tucked firmly in place, warm lamplight inside."
       },
       {
         "id": "SENAA15",
@@ -4533,7 +4533,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "SENAA19",
-        "title": "세나 유혹 19 · 세면대 붙잡고 김 서린 거울 속 자신을 보는 얼굴",
+        "title": "세나 유혹 19 · 세면대 짚고 김 서린 거울 속 자신을 보는 얼굴",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -4543,7 +4543,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Seen in a steamed-up bathroom mirror, she grips the edge of the sink with both hands and leans toward her reflection, flushed face, open mouth, dazed half-lidded eyes, damp messy hair, a thick opaque white bath towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, a hand-wiped clear streak across the fogged mirror, tasteful non-explicit framing, both breasts and nipples completely hidden under the towel, the towel stays tucked firmly in place."
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Seen in a steamed-up bathroom mirror, she rests both hands on the edge of the sink and leans toward her reflection, flushed face, softly parted lips, dreamy half-lidded eyes, damp messy hair, a thick opaque white bath towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, a hand-wiped clear streak across the fogged mirror, tasteful non-explicit framing, both breasts and nipples completely hidden under the towel, the towel stays tucked firmly in place."
       },
       {
         "id": "SENAA20",
@@ -4561,7 +4561,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "SENAA21",
-        "title": "세나 유혹 21 · 누운 채 두 손으로 입 막고 소리 참는 POV",
+        "title": "세나 유혹 21 · 누운 채 두 손으로 입 가리고 웃음 참는 POV",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -4571,7 +4571,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. POV from above, she lies on her back with her hair spread across the pillow, both hands pressed over her mouth to hide a giggle, eyes teary and squeezed half shut, eyebrows knitted, heavy blush, wearing a fitted opaque camisole and soft lounge shorts, her body arched slightly off the sheets, tasteful non-explicit fashion framing, every garment stays fully in place and opaque"
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. POV from above, she lies on her back with her hair spread across the pillow, both hands pressed over her mouth to hide a giggle, eyes crinkled with laughter, heavy blush, wearing a fitted opaque camisole and soft lounge shorts, one knee drawn up playfully, tasteful non-explicit fashion framing, every garment stays fully in place and opaque"
       },
       {
         "id": "SENAA22",
@@ -4617,7 +4617,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "SENAA25",
-        "title": "세나 유혹 25 · 침대 헤드보드 붙잡고 어깨 너머 숨 고르는 시선",
+        "title": "세나 유혹 25 · 침대 헤드보드 짚고 어깨 너머 수줍은 시선",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -4627,7 +4627,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Rear three-quarter view, kneeling on a bed facing the headboard, gripping its top rail with both hands, a completely unbuttoned oversized white shirt hanging wide open and slipping off one shoulder over a fitted opaque peach-pink camisole and soft peach-pink lounge shorts, looking back over her shoulder with a flushed face, half-lidded teary eyes and open mouth catching her breath, tousled hair, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, warm bedside lamp."
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Rear three-quarter view, kneeling on a bed facing the headboard, one hand resting on its top rail, a completely unbuttoned oversized white shirt hanging wide open and slipping off one shoulder over a fitted opaque peach-pink camisole and soft peach-pink lounge shorts, looking back over her shoulder with a flushed face, half-lidded eyes and a shy smile, tousled hair, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, warm bedside lamp."
       }
     ],
     "others": [
@@ -4959,7 +4959,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "SOA06",
-        "title": "반실사 유혹 06 · 튜브 위 떠 있는 린넨 셔츠 & 레드 원피스 수영복 하이앵글",
+        "title": "반실사 유혹 06 · 튜브 위 떠 있는 린넨 셔츠 & 레드 비키니 하이앵글",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -4967,7 +4967,7 @@ const PROMPT_CATALOG = {
           "반실사",
           "유혹구도"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. High angle from a poolside diving board at golden hour, a curvy woman with long crimson hair in a high ponytail floats on her back in a clear inflatable ring, wearing an open white linen shirt over a fitted opaque high-neck vivid red one-piece swimsuit with denim shorts, one arm trailing in the water, sunglasses pushed up into her hair, squinting up at the viewer with a lazy grin, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp natural rim lighting"
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. High angle from a poolside diving board at golden hour, a curvy woman with long crimson hair in a high ponytail floats on her back in a clear inflatable ring, wearing an open white linen shirt over an opaque full-coverage vivid red bikini, one arm trailing in the water, sunglasses pushed up into her hair, squinting up at the viewer with a lazy grin, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp natural rim lighting"
       },
       {
         "id": "SO35",
@@ -5237,7 +5237,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "SOA07",
-        "title": "반실사 유혹 07 · 산타 드레스 리본 묶인 손목 침대 하이앵글",
+        "title": "반실사 유혹 07 · 산타 드레스 선물 리본 쥔 침대 하이앵글",
         "shot": "full",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -5245,7 +5245,7 @@ const PROMPT_CATALOG = {
           "반실사",
           "유혹구도"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long honey-brown waves and hazel eyes, voluminous hourglass figure, high-angle shot looking down as she lies on rumpled white bedsheets in a red velvet off-shoulder Santa minidress with white fur trim riding up slightly to mid-thigh, her legs tightly crossed, a loose red gift ribbon draped playfully across her wrists, Santa hat slipping off, flushed cheeks and a pleading upward glance, wrapped presents and a glowing Christmas tree behind, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp natural rim lighting"
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long honey-brown waves and hazel eyes, voluminous hourglass figure, high-angle shot looking down as she lies on rumpled white bedsheets in a red velvet off-shoulder Santa minidress with white fur trim riding up slightly to mid-thigh, her legs tightly crossed, a loose red gift ribbon held playfully in her hands, Santa hat slipping off, flushed cheeks and a playful upward glance, wrapped presents and a glowing Christmas tree behind, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp natural rim lighting"
       },
       {
         "id": "SOA08",
@@ -5273,7 +5273,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "SOA10",
-        "title": "반실사 유혹 10 · 호텔 스위트 문가 한쪽 어깨 흘러내린 바스로브",
+        "title": "반실사 유혹 10 · 호텔 스위트 문가 샴페인 든 바스로브",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -5281,7 +5281,7 @@ const PROMPT_CATALOG = {
           "반실사",
           "유혹구도"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long dark chestnut hair with a side part and warm amber eyes, voluminous hourglass figure, in a hotel suite doorway at night, a thick opaque white bathrobe wrapped snugly closed over her chest and tied firmly at the waist, slipping off one shoulder, damp hair, holding a champagne glass, city lights behind her, inviting half-lidded smile, tasteful non-explicit framing, both breasts and nipples completely hidden under the bathrobe, the bathrobe stays tucked firmly in place, crisp natural rim lighting."
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long dark chestnut hair with a side part and warm amber eyes, voluminous hourglass figure, in a hotel suite doorway at night, a thick opaque white knee-length bathrobe wrapped snugly closed over her chest and tied firmly at the waist, damp hair, holding a champagne glass, city lights behind her, inviting half-lidded smile, tasteful non-explicit framing, both breasts and nipples completely hidden under the bathrobe, the bathrobe stays tucked firmly in place, crisp natural rim lighting."
       },
       {
         "id": "SOA11",
@@ -5305,7 +5305,7 @@ const PROMPT_CATALOG = {
           "반실사",
           "유혹구도"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long straight silver-lilac hair and violet eyes, voluminous hourglass figure, behind a fogged glass shower door, wearing an open white linen shirt over a fitted opaque high-neck lilac one-piece swimsuit and lilac swim shorts, her silhouette blurred by steam with one palm and her cheek pressed against the glass, only her face and hand in clear focus where the fog is wiped away, wet hair, looking at the viewer with a sly smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp natural rim lighting."
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long straight silver-lilac hair and violet eyes, voluminous hourglass figure, behind a fogged glass shower door, a thick opaque lilac bath towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, her silhouette blurred by steam with one palm and her cheek pressed against the glass, only her face and hand in clear focus where the fog is wiped away, wet hair, looking at the viewer with a sly smile, tasteful non-explicit framing, both breasts and nipples completely hidden under the towel, the towel stays tucked firmly in place, crisp natural rim lighting."
       },
       {
         "id": "SOA13",
@@ -5321,7 +5321,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "SOA14",
-        "title": "반실사 유혹 14 · 혀 내밀고 입가에 손가락 고리 만드는 도발",
+        "title": "반실사 유혹 14 · 혀끝 내밀고 볼 옆 브이 사인 도발",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -5330,7 +5330,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long honey-brown waves and hazel eyes, voluminous hourglass figure, full bust, upper body three-quarter view in a fitted black high-neck ribbed knit top against a plain dark backdrop with warm amber backlight, head tilted, looking at the viewer with half-lidded teasing eyes, tongue out with a glistening trail of clear, thin liquid, one hand raised beside her open mouth with thumb and fingers forming a ring, sly seductive smirk, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp natural rim lighting"
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long honey-brown waves and hazel eyes, voluminous hourglass figure, full bust, upper body three-quarter view in a fitted black high-neck ribbed knit top against a plain dark backdrop with warm amber backlight, head tilted, looking at the viewer with half-lidded teasing eyes, the tip of her tongue poking out playfully, one hand raised beside her cheek in a peace sign, sly seductive smirk, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp natural rim lighting"
       },
       {
         "id": "SOA15",
@@ -5360,7 +5360,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "SOA17",
-        "title": "반실사 유혹 17 · 한낮 풀 튜브 위 햇빛 반사 속 코랄 원피스 수영복",
+        "title": "반실사 유혹 17 · 한낮 풀 튜브 위 햇빛 반사 속 코랄 비키니",
         "shot": "full",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -5369,7 +5369,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long dark chestnut hair with a side part and warm amber eyes, voluminous hourglass figure, full bust, from above, lying on an inflatable float in a sparkling pool under harsh noon sun, dazzling glare reflecting off the water and her glossy wet skin, wearing an open white linen shirt over a fitted opaque high-neck coral one-piece swimsuit with denim shorts, sunglasses pushed up into her hair, lazy smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp natural rim lighting."
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long dark chestnut hair with a side part and warm amber eyes, voluminous hourglass figure, full bust, from above, lying on an inflatable float in a sparkling pool under harsh noon sun, dazzling glare reflecting off the water and her glossy wet skin, wearing an open white linen shirt over an opaque full-coverage coral bikini, sunglasses pushed up into her hair, lazy smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp natural rim lighting."
       },
       {
         "id": "SOA18",
@@ -5399,7 +5399,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "SOA20",
-        "title": "반실사 유혹 20 · 베개 끝 깨물고 시트 움켜쥔 클로즈업",
+        "title": "반실사 유혹 20 · 베개 끝 끌어안고 수줍게 웃는 클로즈업",
         "shot": "closeup",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -5408,11 +5408,11 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long honey-brown waves and hazel eyes, voluminous hourglass figure, full bust, close shot of her face sideways on a pillow, wearing a soft opaque cotton pajama top buttoned to the collarbone, hugging the corner of the pillow to hide a shy smile, one hand white-knuckled on the sheet beside her cheek, teary half-lidded eyes glancing at the viewer, sweat-damp hair stuck across her flushed face, the pillow and her shoulders shaking slightly, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp natural rim lighting"
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long honey-brown waves and hazel eyes, voluminous hourglass figure, full bust, close shot of her face sideways on a pillow, wearing a soft opaque cotton pajama top buttoned to the collarbone, hugging the corner of the pillow to hide a shy smile, one hand resting loosely on the sheet beside her cheek, sleepy half-lidded eyes glancing at the viewer, messy hair across her flushed face, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp natural rim lighting"
       },
       {
         "id": "SOA21",
-        "title": "반실사 유혹 21 · 호텔 침대 옆으로 웅크려 덮개 쥔 채 떨리는 숨",
+        "title": "반실사 유혹 21 · 호텔 침대 옆으로 웅크려 덮개 쥔 채 나른한 한숨",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -5421,7 +5421,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with a sleek jet-black bob and sharp grey eyes, voluminous hourglass figure, full bust, overhead view as she lies curled on her side on a rumpled grey hotel duvet, wearing an oversized champagne knit cardigan slipping off one shoulder over a fitted opaque champagne camisole and soft lounge shorts, eyes half closed with wet lashes, lips parted in a shaky breath, deep blush across her nose and ears, a fine sheen of sweat at her collarbone, fingers tangled in the duvet beside her face, hair fanned across a crumpled hotel pillow, warm amber bedside lamp glow, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp natural rim lighting"
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with a sleek jet-black bob and sharp grey eyes, voluminous hourglass figure, full bust, overhead view as she lies curled on her side on a rumpled grey hotel duvet, wearing an oversized champagne knit cardigan slipping off one shoulder over a fitted opaque champagne camisole and soft lounge shorts, eyes half closed with drowsy lashes, lips parted in a soft contented sigh, deep blush across her nose and ears, fingers tangled in the duvet beside her face, hair fanned across a crumpled hotel pillow, warm amber bedside lamp glow, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp natural rim lighting"
       },
       {
         "id": "SOA22",
@@ -5464,7 +5464,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "SOA25",
-        "title": "반실사 유혹 25 · 거품 욕조에서 일어서며 몸에 붙은 거품",
+        "title": "반실사 유혹 25 · 거품 욕조에서 나오며 몸에 붙은 거품",
         "shot": "full",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -5473,7 +5473,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long straight silver-lilac hair and violet eyes, voluminous hourglass figure, full bust, standing up out of a bubble bath, wearing a fitted opaque high-neck lavender one-piece swimsuit and lavender swim shorts, thick white foam clinging to her body in patches, water streaming down her legs, hair piled up, laughing as she wipes foam from her cheek, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, crisp natural rim lighting."
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long straight silver-lilac hair and violet eyes, voluminous hourglass figure, full bust, stepping out of a bubble bath, a thick opaque white bath towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, thick white foam clinging to her shoulders and arms in patches, water streaming down her legs, hair piled up, laughing as she wipes foam from her cheek, tasteful non-explicit framing, both breasts and nipples completely hidden under the towel, the towel stays tucked firmly in place, crisp natural rim lighting."
       }
     ]
   },
@@ -5600,7 +5600,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "AO-A07",
-        "title": "아오 유혹 07 · 수영장 사다리 오르며 머리 짜는 린넨 셔츠 & 원피스 수영복",
+        "title": "아오 유혹 07 · 수영장 사다리 오르며 머리 짜는 린넨 셔츠 & 비키니",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -5609,7 +5609,7 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, side view as she climbs the steel ladder out of a bright pool, one hand on the rail and the other wringing out her ponytail, an open white linen shirt over a fitted opaque high-neck cobalt one-piece swimsuit with denim shorts, water streaming down her legs onto the hot tiles, glancing back over her shoulder, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, side view as she climbs the steel ladder out of a bright pool, one hand on the rail and the other wringing out her ponytail, an open white linen shirt over an opaque full-coverage cobalt bikini, water streaming down her legs onto the hot tiles, glancing back over her shoulder, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
       },
       {
         "id": "AO12",
@@ -7209,7 +7209,7 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, high-angle shot, kneeling on white bedsheets with her knees together in a fitted black high-neck sleeveless knit dress with a knee-length hem, a tall black rabbit-ear headband, bow tie, wrist cuffs and opaque black tights, hands planted between her knees pushing her chest forward, looking up at the viewer with sleepy half-lidded eyes, backlit sheer curtains, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, high-angle shot, kneeling on white bedsheets with her knees together in a fitted black high-neck sleeveless knit dress with a knee-length hem, a tall black rabbit-ear headband, bow tie, wrist cuffs and opaque black tights, hands planted on the sheets in front of her knees, leaning her chest forward, looking up at the viewer with sleepy half-lidded eyes, backlit sheer curtains, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
       },
       {
         "id": "AO-A21",
@@ -7248,7 +7248,7 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, high side view across a sunny bedroom, she lies on her stomach on a fluffy rug in front of a glowing gaming monitor with her chest pressed flat into the rug so her breasts stay hidden beneath her, a headset around her neck and a handheld console in her hands, her bare legs crossed at the ankles in the air, wearing an oversized hoodie unzipped and hanging open over a fitted opaque white camisole and soft pale blue lounge shorts, turning her head toward the viewer with a smug victorious grin, colorful screen glow mixing with morning light through the blinds, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, high side view across a sunny bedroom, she lies on her stomach on a fluffy rug in front of a glowing gaming monitor with her chest pressed flat into the rug so her breasts and nipples stay hidden beneath her, a headset around her neck and a handheld console in her hands, her bare legs crossed at the ankles in the air, wearing an oversized hoodie unzipped and hanging open over a fitted opaque white camisole and soft pale blue lounge shorts, her hips and buttocks fully covered by the shorts, turning her head toward the viewer with a smug victorious grin, colorful screen glow mixing with morning light through the blinds, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
       },
       {
         "id": "AO-A24",
@@ -7304,7 +7304,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "AO-A28",
-        "title": "아오 유혹 28 · 리본 풀린 밀짚모자 팔로 감싼 당황",
+        "title": "아오 유혹 28 · 리본 풀린 밀짚모자 품에 끌어안은 당황",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -7313,7 +7313,7 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, on bright summer sand, wearing an open white linen shirt over a fitted opaque cobalt high-neck one-piece swimsuit and denim shorts, the long ribbon of her straw hat has come undone in the breeze, both arms crossed tightly over her chest, the loose ribbon dangling, water droplets on flushed skin, wide-eyed flustered expression and a deep blush toward the camera, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, on bright summer sand, wearing an open white linen shirt over an opaque full-coverage cobalt bikini with denim shorts, the long ribbon of her straw hat has come undone in the breeze, both arms hugging the hat tightly to her chest, the loose ribbon dangling, water droplets on flushed skin, wide-eyed flustered expression and a deep blush toward the camera, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
       },
       {
         "id": "AO-A29",
@@ -7326,7 +7326,7 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, low angle on a sunlit hotel suite balcony in the morning, a thick opaque plush navy bathrobe wrapped snugly closed over her chest and tied firmly at the waist, damp ponytail over her other shoulder, a porcelain coffee cup in her right hand with the handle facing the viewer, a room-service tray of croissants on the glass table to her left, sea view behind, lazy teasing smile, tasteful non-explicit framing, both breasts and nipples completely hidden under the bathrobe, the bathrobe stays tucked firmly in place, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, low angle on a sunlit hotel suite balcony in the morning, a thick opaque plush navy knee-length bathrobe wrapped snugly closed over her chest and tied firmly at the waist, damp ponytail over one shoulder, a porcelain coffee cup in her right hand with the handle facing the viewer, a room-service tray of croissants on the glass table to her left, sea view behind, lazy teasing smile, tasteful non-explicit framing, both breasts and nipples completely hidden under the bathrobe, the bathrobe stays tucked firmly in place, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
       },
       {
         "id": "AO-A30",
@@ -7340,7 +7340,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, a cramped office supply closet lit by a single bare bulb, a toppled box of printer paper and a loosened necktie on the floor, she leans against the metal shelves fastening the top button of her fully buttoned white blouse with trembling fingers, one heel off, hair clip half fallen out and her fitted black pencil skirt sitting straight just above the knee, catching her breath with a flustered smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, a cramped office supply closet lit by a single bare bulb, a toppled box of printer paper and a loosened necktie on the floor, she leans against the metal shelves fastening the top button of her otherwise buttoned white blouse with trembling fingers, one heel off, hair clip half fallen out and her fitted black pencil skirt sitting straight just above the knee, with a flustered smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
       },
       {
         "id": "AO-A31",
@@ -7410,7 +7410,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, from the side at water level, sitting on the sunny edge of a white infinity pool with legs dangling in the water, blinding sparkle off the ripples and her wet skin, wearing an open white linen shirt over a fitted opaque cobalt high-neck one-piece swimsuit and denim shorts, clear, thin liquid trickling down the fingers of one raised hand, squinting playful grin, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, from the side at water level, sitting on the sunny edge of a white infinity pool with legs dangling in the water, blinding sparkle off the ripples and her wet skin, wearing an open white linen shirt over an opaque full-coverage cobalt bikini, clear, thin liquid trickling down the fingers of one raised hand, squinting playful grin, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
       },
       {
         "id": "AO-A36",
@@ -7540,7 +7540,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "AO-A45",
-        "title": "아오 유혹 45 · 소파 팔걸이에 엎어져 쿠션 움켜쥔 거친 숨",
+        "title": "아오 유혹 45 · 소파 팔걸이에 기대 쿠션 끌어안은 나른한 한숨",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -7550,7 +7550,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, low angle from the floor as she slumps forward over the arm of a velvet sofa, an oversized denim shirt with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a navy lace-trim camisole, and dark jeans, eyes screwed shut, lips parted in a ragged breath, flushed cheeks burning to her ears, a bead of sweat at her temple, one hand fisting a throw cushion, the sofa cushions shoved out of place, harsh afternoon sun striping through window blinds, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, low angle from the floor as she sits slumped on the rug, leaning sideways against the arm of a velvet sofa, an oversized denim shirt with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a navy lace-trim camisole, and dark jeans, eyes half closed with a long tired sigh, flushed cheeks, one arm hugging a throw cushion, the sofa cushions shoved out of place, harsh afternoon sun striping through window blinds, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
       }
     ],
     "sion": [
@@ -9095,7 +9095,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "SI-A17",
-        "title": "시온 유혹 17 · 피팅룸 커튼 틈 엿보기 라일락 블라우스 숨 고르기",
+        "title": "시온 유혹 17 · 피팅룸 커튼 틈 엿보기 라일락 블라우스 당황한 눈빛",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -9104,11 +9104,11 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, seen through the gap of a half-drawn sheer curtain in a sunlit fitting room, peeking angle with blurred fabric folds and a hanging garment bag in the foreground, she braces one hand on a full-length mirror and the other on her hip, side profile in a completely unbuttoned pale lilac blouse hanging wide open over a fitted opaque lilac lace-trim camisole and high-waisted lilac trousers, glancing toward the gap with a deep blush, damp bangs on her forehead, dazed teary eyes and parted lips catching her breath, racks of dresses behind her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, seen through the gap of a half-drawn sheer curtain in a sunlit fitting room, peeking angle with blurred fabric folds and a hanging garment bag in the foreground, she braces one hand on a full-length mirror and the other on her hip, side profile in a completely unbuttoned pale lilac blouse hanging wide open over a fitted opaque lilac lace-trim camisole and high-waisted lilac trousers, glancing toward the gap with a deep blush, a few loose strands across her forehead, wide flustered eyes and a shy surprised smile, racks of dresses behind her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
       },
       {
         "id": "SI-A18",
-        "title": "시온 유혹 18 · 니트 머리 위로 입는 순간 캐미솔",
+        "title": "시온 유혹 18 · 침대 위 니트를 머리부터 뒤집어쓰는 순간",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -9130,7 +9130,7 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, eye-level front view, she kneels inside a giant open present box beside a white Christmas tree by a sunny window, both wrists loosely bound in front of her with a big cyan satin ribbon bow, wearing a cyan knit cardigan hanging open over a fitted opaque cyan camisole and high-waisted white shorts with wide shiny ribbons crisscrossed snugly over them like gift wrapping, a gift tag dangling from her choker, head tilted with a playful wink and a light blush, bright winter morning sunlight, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, eye-level front view, she kneels inside a giant open present box beside a white Christmas tree by a sunny window, holding a big cyan satin ribbon bow in both hands in front of her, wearing a cyan knit cardigan hanging open over a fitted opaque cyan camisole and high-waisted white shorts with wide shiny ribbons crisscrossed snugly over them like gift wrapping, a gift tag dangling from her choker, head tilted with a playful wink and a light blush, bright winter morning sunlight, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
       },
       {
         "id": "SI-A20",
@@ -9143,7 +9143,7 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, low side angle as she sits up in a tangle of pale grey sheets by a bright window just after waking, an oversized t-shirt slipping off one shoulder over a fitted opaque pale grey camisole and soft white lounge shorts, messy hair stuck to her flushed cheeks, hazy half-open eyes and parted lips catching her breath, one hand pushing hair from her face, bright late-morning sunlight, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, low side angle as she sits up in a tangle of pale grey sheets by a bright window just after waking, an oversized t-shirt slipping off one shoulder over a fitted opaque pale grey camisole and soft white lounge shorts, messy hair stuck to her flushed cheeks, hazy half-open sleepy eyes and a shy drowsy smile, one hand pushing hair from her face, bright late-morning sunlight, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
       },
       {
         "id": "SI-A21",
@@ -9160,7 +9160,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "SI-A22",
-        "title": "시온 유혹 22 · 수영장 안 떠내려간 모자 두 손으로 가슴 감싼 당황",
+        "title": "시온 유혹 22 · 수영장 안 떠내려간 모자 향해 손 뻗는 당황",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -9169,11 +9169,11 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, standing chest-deep in a bright pool, wearing an open white linen shirt over a fitted opaque cyan high-neck one-piece swimsuit, her floppy sun hat drifting away on the water behind her, both hands pressed flat over her chest with shoulders hunched, wet hair clinging to her cheeks, embarrassed pout and a deep blush aimed at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, standing chest-deep in a bright pool, wearing an opaque full-coverage cyan bikini, her floppy sun hat drifting away on the water behind her, both hands reaching out toward the hat with shoulders hunched, wet hair clinging to her cheeks, embarrassed pout and a deep blush aimed at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
       },
       {
         "id": "SI-A23",
-        "title": "시온 유혹 23 · 흩어진 옷가지 사이 러그 위 애프터 씬",
+        "title": "시온 유혹 23 · 흩어진 쿠션 사이 러그 위 애프터 씬",
         "shot": "full",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -9262,7 +9262,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, sprawled on a sun-washed sofa on a lazy morning, she takes a phone call on speaker while biting her knuckle to keep her breathing steady, an oversized button-up shirt completely unbuttoned and slipping off one shoulder over a fitted opaque white camisole and soft cyan lounge shorts, tousled hair falling over her flushed cheek, eyes flicking nervously sideways toward someone just out of frame, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, sprawled on a sun-washed sofa on a lazy morning, she takes a phone call on speaker while playfully nibbling one knuckle, an oversized button-up shirt completely unbuttoned and slipping off one shoulder over a fitted opaque white camisole and soft cyan lounge shorts, tousled hair falling over her flushed cheek, eyes flicking sideways with a shy amused smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
       },
       {
         "id": "SI-A30",
@@ -9304,11 +9304,11 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, a snowy mountain cabin door cracked open a few inches on its chain, she peeks out with a deeply flushed face and tangled hair, a thick opaque patchwork quilt wrapped snugly around her body from her shoulders down to her knees and clutched closed at her chest, a tossed flannel shirt and wool socks on the floorboards behind her, bright winter daylight falling across the porch, tasteful non-explicit framing, both breasts and nipples completely hidden under the quilt, the quilt stays tucked firmly in place, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, a snowy mountain cabin door cracked open a few inches on its chain, she peeks out with a deeply flushed face and tangled hair, a thick opaque patchwork quilt wrapped snugly around her body from her shoulders down to her knees and clutched closed at her chest, a flannel shirt hung over a chair and wool socks drying by the stove behind her, bright winter daylight falling across the porch, tasteful non-explicit framing, both breasts and nipples completely hidden under the quilt, the quilt stays tucked firmly in place, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
       },
       {
         "id": "SI-A33",
-        "title": "시온 유혹 33 · 옥상 수영장 돌풍에 펄럭이는 목욕타월 붙잡기",
+        "title": "시온 유혹 33 · 옥상 수영장 바람에 머리칼 잡는 목욕타월 차림",
         "shot": "full",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -9318,11 +9318,11 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, on a breezy rooftop pool deck, a thick opaque oversized white bath towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, its loose corner flapping sideways in a sudden gust, she pins it to her chest with one forearm and catches the flying corner at her hip with the other hand, seen from a high angle, wide-eyed embarrassed giggle, glittering afternoon light, tasteful non-explicit framing, both breasts and nipples completely hidden under the bath towel, the bath towel stays tucked firmly in place, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, on a breezy rooftop pool deck, a thick opaque oversized white bath towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, the towel staying snug and still in the breeze, she rests one hand on the tuck at her chest and holds back her windblown hair with the other hand, seen from a high angle, wide-eyed embarrassed giggle, glittering afternoon light, tasteful non-explicit framing, both breasts and nipples completely hidden under the bath towel, the bath towel stays tucked firmly in place, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
       },
       {
         "id": "SI-A34",
-        "title": "시온 유혹 34 · 해변 카바나 라운저 수건 감싸고 오일 뒤돌아봄",
+        "title": "시온 유혹 34 · 해변 카바나 라운저 수건 두르고 엎드려 뒤돌아봄",
         "shot": "full",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -9332,7 +9332,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, lying on her stomach on a cushioned lounger in a sunny open-air beach cabana with her chest pressed flat into the cushion so her breasts and nipples stay hidden beneath her, a thick opaque striped beach towel wrapped snugly around her body from her armpits past her hips down to her knees and tucked firmly under both arms like a strapless dress, sunscreen oil shining along her bare shoulders and calves, chin propped on her stacked hands, one foot kicked up lazily, peeking back at the viewer with a relaxed teasing smile, white linen curtains fluttering in the sea breeze, tasteful non-explicit framing, both breasts and nipples completely hidden under the beach towel, the beach towel stays tucked firmly in place, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, lying on her stomach on a cushioned lounger in a sunny open-air beach cabana with her chest pressed flat into the cushion so her breasts and nipples stay hidden beneath her, a thick opaque striped beach towel wrapped snugly around her body from her armpits past her hips down to her knees and tucked firmly under both arms like a strapless dress, a light sunscreen sheen glowing on her bare shoulders and calves, chin propped on her stacked hands, one foot kicked up lazily, peeking back at the viewer with a relaxed teasing smile, white linen curtains fluttering in the sea breeze, tasteful non-explicit framing, both breasts and nipples completely hidden under the beach towel, the beach towel stays tucked firmly in place, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
       },
       {
         "id": "SI-A35",
@@ -9360,7 +9360,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, just rose up from a sunlit clawfoot bathtub overflowing with foam, wearing a fitted opaque cyan high-neck one-piece swimsuit under an unbuttoned white linen shirt hanging open, thick bubbles clinging over them, a loofah clutched to her chest, one knee lifted onto the rim, bright window light glinting on wet skin, startled round eyes and a flustered blush toward the viewer as if caught mid-bath, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, just rose up from a sunlit clawfoot bathtub overflowing with foam, wrapped in a thick opaque white bath towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, thick bubbles clinging to it, a loofah clutched to her chest, one hand resting on the rim, bright window light glinting on wet skin, startled round eyes and a flustered blush toward the viewer as if caught mid-bath, tasteful non-explicit framing, both breasts and nipples completely hidden under the bath towel, the bath towel stays tucked firmly in place, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
       },
       {
         "id": "SI-A37",
@@ -9378,7 +9378,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "SI-A38",
-        "title": "시온 유혹 38 · 다다미 이불 베개 더미에 파묻혀 소리 없는 헐떡임",
+        "title": "시온 유혹 38 · 다다미 이불 베개 더미에 파묻힌 나른한 미소",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -9388,7 +9388,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, front three-quarter view as she sinks forward onto a pile of pillows on a low futon, a slouchy grey hoodie zipped up to mid-chest showing collarbone over a fitted opaque black lace-trim camisole, and grey jogger pants, eyes shut tight, mouth open in a soundless gasp, flush creeping down her neck, sweat glistening at her hairline, both hands clutching the pillow under her chin, the futon shifted askew on the tatami, bright midday light through paper shoji screens, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, front three-quarter view as she sinks forward onto a pile of pillows on a low futon, a slouchy grey hoodie zipped up to mid-chest showing collarbone over a fitted opaque black lace-trim camisole, and grey jogger pants, eyes half-closed with a sleepy content smile, a soft flush on her cheeks, a few loose strands at her hairline, both hands hugging the pillow under her chin, the futon rumpled on the tatami, bright midday light through paper shoji screens, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
       },
       {
         "id": "SI-A39",
@@ -9406,7 +9406,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "SI-A40",
-        "title": "시온 유혹 40 · 햇살 침대 발치 황동 프레임 쥐고 돌아보는 숨",
+        "title": "시온 유혹 40 · 햇살 침대 발치 황동 프레임 짚고 돌아보는 미소",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -9416,11 +9416,11 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, side view at the foot of a sunlit bed, half-kneeling and gripping the curved brass footboard with both hands, a fitted opaque pale pink camisole with both straps in place and soft pale pink lounge shorts, turning her head toward the viewer with a flushed face, dazed teary eyes and parted lips catching her breath, sweat-damp bangs, white curtains billowing, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, side view at the foot of a sunlit bed, sitting on the edge with one hand resting on the curved brass footboard, a fitted opaque pale pink camisole with both straps in place and soft pale pink lounge shorts, turning her head toward the viewer with a soft blush, a shy sleepy smile and tousled bangs, white curtains billowing, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
       },
       {
         "id": "SI-A41",
-        "title": "시온 유혹 41 · 드레스룸 전신거울 짚고 블라우스 깃 여민 숨찬 얼굴",
+        "title": "시온 유혹 41 · 드레스룸 전신거울 짚고 블라우스 깃 여민 상기된 얼굴",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -9430,11 +9430,11 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, close side view in a sunlit walk-in closet, she braces one hand against a full-length mirror and holds the collar of her fully buttoned silk blouse closed at her throat with the other, the blouse neatly tucked into a high-waisted black knee-length skirt, flushed face, lips parted mid-breath, dazed glossy eyes, tousled hair falling over one eye, a thin bracelet slipping down her wrist, empty hangers swaying behind her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, close side view in a sunlit walk-in closet, she rests one hand on a full-length mirror and holds the collar of her fully buttoned silk blouse closed at her throat with the other, the blouse neatly tucked into a high-waisted black knee-length skirt, flushed face, a flustered shy smile, wide glossy eyes, tousled hair falling over one eye, a thin bracelet slipping down her wrist, empty hangers swaying behind her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
       },
       {
         "id": "SI-A42",
-        "title": "시온 유혹 42 · 아침 햇살 소매 깨물고 머리칼 움켜쥔 클로즈업",
+        "title": "시온 유혹 42 · 아침 햇살 소매로 미소 가린 헝클어진 머리 클로즈업",
         "shot": "closeup",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -9444,11 +9444,11 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, extreme close shot from above of her face on soft white sheets, hiding a shy smile behind the sleeve of an oversized sweatshirt, the sweatshirt slipping off one shoulder over a fitted opaque white camisole and soft grey lounge shorts, the other hand fisted in her messy hair, bright morning sun across one teary half-closed eye, flushed cheeks beaded with sweat, eyelashes trembling, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, extreme close shot from above of her face on soft white sheets, hiding a shy smile behind the sleeve of an oversized sweatshirt, the sweatshirt slipping off one shoulder over a fitted opaque white camisole and soft grey lounge shorts, the other hand tangled in her messy hair, bright morning sun across one sleepy half-closed eye, softly flushed cheeks, a lazy content look, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
       },
       {
         "id": "SI-A43",
-        "title": "시온 유혹 43 · 호텔 샤워 유리문에 손바닥과 가슴 밀착 김 서린 숨",
+        "title": "시온 유혹 43 · 호텔 샤워 김 서린 유리문 손바닥으로 닦고 엿보는 타월 차림",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -9458,7 +9458,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, seen from the other side of a steamy hotel shower glass door in a sunlit bathroom, both of her palms and her full bust pressed flat against the glass together, wearing an unbuttoned white shirt hanging open and slipping off one shoulder over a fitted opaque cyan high-neck one-piece swimsuit, her breath fogging the glass, flushed face, hazy teary half-lidded eyes and parted lips, leaning lightly against the door, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, seen from the other side of a steamy hotel shower glass door in a sunlit bathroom, the water turned off after her shower, she wipes a clear circle in the fogged glass with one palm and peeks through it, a thick opaque white bath towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, her breath fogging the glass beside the cleared patch, flushed face and a playful shy smile, tasteful non-explicit framing, both breasts and nipples completely hidden under the bath towel, the bath towel stays tucked firmly in place, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
       }
     ],
     "minty": [
@@ -11009,7 +11009,7 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, the morning after on a sunny apartment balcony, she sits in a wicker chair wrapped in a thick opaque white duvet bundled snugly around her body from her collarbones down to her knees and tucked firmly under both arms, an oversized men's shirt and her skirt slung over the railing beside two coffee mugs, tousled hair and a sleepy contented smile toward the viewer, crisp morning sunshine, tasteful non-explicit framing, both breasts and nipples completely hidden under the duvet, the duvet stays tucked firmly in place, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, the morning after on a sunny apartment balcony, she sits in a wicker chair wrapped in a thick opaque white duvet bundled snugly around her body from her collarbones down to her knees and tucked firmly under both arms, an oversized men's shirt slung over the railing beside two coffee mugs, tousled hair and a sleepy contented smile toward the viewer, crisp morning sunshine, tasteful non-explicit framing, both breasts and nipples completely hidden under the duvet, the duvet stays tucked firmly in place, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
       },
       {
         "id": "MN-A22",
@@ -11039,7 +11039,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "MN-A24",
-        "title": "민티 유혹 24 · 빗속 차창에 손바닥과 가슴 밀착 김 서린 숨",
+        "title": "민티 유혹 24 · 빗속 김 서린 차창에 손가락 하트 그리기",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -11049,7 +11049,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, seen from outside a parked car on a rainy night, she is pressed up against the inside of the fogged rear side window with both palms spread flat on the glass and her chest pressed flat against it too, an oversized hoodie hanging fully unzipped and slipping off one shoulder over a fitted opaque mint camisole and soft grey lounge shorts, her cheek almost touching the glass, her breath fogging a fresh patch, flushed face, hazy teary half-lidded eyes and parted lips, leaning lightly against the window, palm streaks sliding down the condensation, red tail lights glowing in the rain, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, cool rainy night light"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, seen from outside a parked car on a rainy night, she sits inside by the fogged rear side window drawing a little heart in the condensation with one fingertip, an oversized hoodie hanging fully unzipped and slipping off one shoulder over a fitted opaque mint camisole and denim shorts, her cheek almost touching the glass, her breath fogging a fresh patch, a soft flush and a dreamy shy smile, red tail lights glowing in the rain, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, cool rainy night light"
       },
       {
         "id": "MN-A25",
@@ -11063,7 +11063,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, side profile from under a long banquet table, she lies on her stomach on the carpet with her chest pressed flat to the floor, legs together, and lifts the lace hem of the tablecloth a crack with two fingers, one eye peeking out at floor level at something happening across the hall, the other hand pressed over her mouth, a thin strip of chandelier light across her flushed cheek and a fully buttoned white blouse with a loosened ribbon tie and a knee-length pleated skirt, hair ribbon undone, wide stunned eye, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, side profile from under a long banquet table, she lies on her stomach on the carpet with her chest pressed flat to the floor, legs together, and lifts the lace hem of the tablecloth a crack with two fingers, one eye peeking out at floor level at a surprise party being set up across the hall, the other hand pressed over her mouth, a thin strip of chandelier light across her flushed cheek and a fully buttoned white blouse with a loosened ribbon tie and a knee-length pleated skirt, hair ribbon undone, wide stunned eye, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
       },
       {
         "id": "MN-A26",
@@ -11077,7 +11077,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, curled up on a sunny window seat wearing an oversized knit cardigan slipping off one shoulder over a fitted opaque white camisole and soft mint lounge shorts, knees drawn up close, a blinding wash of noon sunlight pouring through the glass and sheer white curtains, the dazzling glare and light bloom completely whiting out her torso and hips, chin resting on her knees, a lazy contented smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, curled up on a sunny window seat wearing an oversized knit cardigan slipping off one shoulder over a fitted opaque white camisole and soft mint lounge shorts, knees drawn up close, a blinding wash of noon sunlight pouring through the glass and sheer white curtains, a soft light bloom haloing her silhouette, chin resting on her knees, a lazy contented smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
       },
       {
         "id": "MN-A27",
@@ -11091,7 +11091,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, relaxing in a bathtub overflowing with thick bubbles and dense steam in a fitted opaque mint high-neck one-piece swimsuit, the foam covering her up to her collarbone with one bare knee breaking the surface, a glass of red wine on the tub edge, damp hair pinned up, flushed cheeks and a lazy inviting look at the viewer, tasteful non-explicit fashion framing, the swimsuit stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, relaxing in a bathtub overflowing with thick bubbles and dense steam, a thick opaque white bath towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, the foam covering her up to her collarbone, her bare toes peeking from the foam at the far end, a glass of red wine on the tub edge, damp hair pinned up, flushed cheeks and a lazy inviting look at the viewer, tasteful non-explicit framing, both breasts and nipples completely hidden under the bath towel, the bath towel stays tucked firmly in place, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
       },
       {
         "id": "MN-A28",
@@ -11203,7 +11203,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, side view along a long library reading table on a sunny afternoon, she slumps forward with her cheek pressed to an open textbook and one hand clutching a toppled stack of books, round glasses slid down her nose, cardigan hanging fully unbuttoned and slipping off one shoulder over a fitted opaque white camisole and a pleated mint knee-length skirt, her legs tightly crossed under the table, flushed face, dazed watery eyes and parted lips, sticky notes and a pencil cup scattered across the table, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, side view along a long library reading table on a sunny afternoon, she slumps forward with her cheek pressed to an open textbook and one hand resting on a stack of books, round glasses slid down her nose, cardigan hanging fully unbuttoned and slipping off one shoulder over a fitted opaque white camisole and a pleated mint knee-length skirt, her legs tightly crossed under the table, softly flushed cheeks, sleepy half-closed eyes and a drowsy smile, sticky notes and a pencil cup scattered across the table, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
       },
       {
         "id": "MN-T01",
@@ -11651,7 +11651,7 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, a university lecturer alone in her sunlit faculty office after hours, sitting on the edge of a cluttered desk with her legs tightly crossed piled with graded papers, a fitted burgundy silk blouse with only the top button undone and buttoned below the collarbone, a hint of an opaque lace-trim camisole edge at the neckline, grey high-waisted pencil skirt, tortoiseshell glasses pushed up into her hair, tapping a red pen against her chin, sly knowing smile at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, a university lecturer alone in her sunlit faculty office after hours, sitting on the edge of a cluttered desk piled with graded papers with her legs tightly crossed, a fitted burgundy silk blouse with only the top button undone and buttoned below the collarbone, a hint of an opaque lace-trim camisole edge at the neckline, grey high-waisted pencil skirt, tortoiseshell glasses pushed up into her hair, tapping a red pen against her chin, sly knowing smile at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
       },
       {
         "id": "KL-A03",
@@ -11677,11 +11677,11 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, behind the frosted glass partition of a sunlit bathroom, wearing an oversized white button-up shirt hanging completely unbuttoned over a fitted opaque crimson camisole and soft black lounge shorts, steam softening her silhouette as she draws a small heart in the fog with one fingertip, her eyes and lips peeking through the cleared heart, damp hair clipped up, giving the viewer a playful wink, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, behind the frosted glass partition of a sunlit bathroom, wearing a thick opaque crimson bath towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, steam softening her silhouette as she draws a small heart in the fog with one fingertip, her eyes and lips peeking through the cleared heart, damp hair clipped up, giving the viewer a playful wink, tasteful non-explicit framing, both breasts and nipples completely hidden under the bath towel, the bath towel stays tucked firmly in place, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
       },
       {
         "id": "KL-A05",
-        "title": "키라 유혹 05 · 로프트 바닥 흩어진 옷가지 끝 셔츠 걸치고 소파 팔걸이",
+        "title": "키라 유혹 05 · 로프트 벗어둔 힐과 재킷 셔츠 걸치고 소파 팔걸이",
         "shot": "full",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -11691,11 +11691,11 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, a trail of clothes, heels, a leather jacket and a silk scarf, strewn across a sunlit loft floor to a sofa, she lounges over the armrest in an oversized white shirt hanging completely unbuttoned and slipping off one shoulder over a fitted opaque crimson camisole and soft black lounge shorts, legs dangling, catching her breath with a flushed grin at the viewer, bright midday sun, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, her heels kicked off by the door and a leather jacket tossed over a chair in a sunlit loft, she lounges over the armrest of a sofa in an oversized white shirt hanging completely unbuttoned and slipping off one shoulder over a fitted opaque crimson camisole and soft black lounge shorts, legs dangling, a flushed playful grin at the viewer, bright midday sun, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
       },
       {
         "id": "KL-A06",
-        "title": "키라 유혹 06 · 햇살 계단 위 흩어진 힐과 스타킹 열린 문가",
+        "title": "키라 유혹 06 · 햇살 계단 아래 벗어둔 힐 열린 문가",
         "shot": "full",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -11705,7 +11705,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, seen from the foot of a sunny staircase, her stiletto heels and stockings strewn up the steps toward a door left ajar, she stands half-hidden in the doorway at the top in a loose men's shirt hanging completely unbuttoned over a fitted opaque black camisole and soft crimson lounge shorts, flushed and breathless with mussed hair, biting her lip with a caught look, bright morning light, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, seen from the foot of a sunny staircase, her stiletto heels kicked off on the bottom step, a door left ajar at the top, she stands half-hidden in the doorway in a loose men's shirt hanging completely unbuttoned over a fitted opaque black camisole and soft crimson lounge shorts, flushed with mussed hair, biting her lip with a caught look, bright morning light, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
       },
       {
         "id": "KL-A07",
@@ -12360,7 +12360,7 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic emerald-green eyes, a curvy glamorous early-20s anime woman with a narrow waist and full bust, low front angle on a grand staircase, wearing a long-sleeved classic maid dress cut to mid-thigh with a ruffled headdress and black stockings, one hand on the banister while the other rests at the side of her skirt, the hem riding up slightly above the knee as she steps down, demure sidelong glance with rosy blush, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive emerald-green accents and crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic emerald-green eyes, a curvy glamorous early-20s anime woman with a narrow waist and full bust, low front angle on a grand staircase, wearing a long-sleeved classic maid dress cut to mid-thigh with a ruffled headdress and black stockings, one hand on the banister while the other rests at the side of her skirt, the hem swaying at mid-thigh as she steps down, demure sidelong glance with rosy blush, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive emerald-green accents and crisp bright sunlight"
       },
       {
         "id": "LO11",
@@ -12613,7 +12613,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "LO-A11",
-        "title": "선화 유혹 11 · 벽난로 퍼 러그 그린 벨벳 드레스 리본 손목",
+        "title": "선화 유혹 11 · 벽난로 퍼 러그 그린 벨벳 드레스 금빛 리본",
         "shot": "full",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -12621,7 +12621,7 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic lime-green eyes, a curvy glamorous early-20s anime woman with long straight platinum hair, narrow waist and full bust, low-angle shot from the floor as she sprawls across a plush white fur rug by a crackling fireplace in a dark green velvet strapless holiday minidress with white fur trim, her legs tightly crossed, wrists looped loosely together with a gold satin ribbon resting on her stomach, reindeer antler headband askew, flushed cheeks and a pleading sideways glance, candy-cane striped stockings, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive lime-green accents and crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic lime-green eyes, a curvy glamorous early-20s anime woman with long straight platinum hair, narrow waist and full bust, low-angle shot from the floor as she sprawls across a plush white fur rug by a crackling fireplace in a dark green velvet strapless holiday minidress with white fur trim, her legs tightly crossed, a gold satin ribbon held loosely in both hands resting on her stomach, reindeer antler headband askew, rosy cheeks and a playful sideways glance, candy-cane striped stockings, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive lime-green accents and crisp bright sunlight"
       },
       {
         "id": "LO-A12",
@@ -12633,7 +12633,7 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic electric-violet eyes, a curvy glamorous early-20s anime woman with long lavender hair in a loose side braid, narrow waist and full bust, low front angle, standing barefoot by a sunlit bathroom vanity wearing a loose button-up shirt hanging completely unbuttoned over a fitted opaque lavender camisole and soft white lounge shorts, one thumb hooked into the waistband of her shorts at her hip while the other hand holds a hairbrush, weight shifted onto one leg, a playful half-smile with a sidelong teasing glance at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-violet accents and crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic electric-violet eyes, a curvy glamorous early-20s anime woman with long lavender hair in a loose side braid, narrow waist and full bust, low front angle, standing barefoot by a sunlit bathroom vanity wearing a loose button-up shirt hanging completely unbuttoned over a fitted opaque lavender camisole and soft white lounge shorts, one thumb hooked into the waistband of her shorts at her hip, the waistband staying high and snug at her waist while the other hand holds a hairbrush, weight shifted onto one leg, a playful half-smile with a sidelong teasing glance at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-violet accents and crisp bright sunlight"
       },
       {
         "id": "LO-A13",
@@ -12738,7 +12738,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "LO-A21",
-        "title": "선화 유혹 21 · 옷장 문틈 거울에 팔 짚고 뒤돌아보는 젖은 눈",
+        "title": "선화 유혹 21 · 옷장 문틈 거울에 기대 뒤돌아보는 수줍은 눈",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -12747,7 +12747,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic neon-magenta eyes, a curvy glamorous early-20s anime woman with long wavy raven-black hair, narrow waist and full bust, seen through the gap of a sliding wardrobe door, she leans forward with both forearms braced against a full-length mirror, in an oversized black knit cardigan slipping off one shoulder over a fitted opaque black camisole and soft black lounge shorts, head turned back over her shoulder with glossy teary eyes, flushed cheeks, trembling parted lips and damp hair stuck to her nape, her breath fogging the glass, harsh afternoon sun slanting across the floorboards, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive neon-magenta accents and crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic neon-magenta eyes, a curvy glamorous early-20s anime woman with long wavy raven-black hair, narrow waist and full bust, seen through the gap of a sliding wardrobe door, she leans one shoulder against a full-length mirror, in an oversized black knit cardigan slipping off one shoulder over a fitted opaque black camisole and soft black lounge shorts, head turned back over her shoulder with a shy flustered glance, rosy cheeks, a soft smile and loose strands of hair at her nape, harsh afternoon sun slanting across the floorboards, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive neon-magenta accents and crisp bright sunlight"
       },
       {
         "id": "LO-A22",
@@ -12773,11 +12773,11 @@ const PROMPT_CATALOG = {
           "속옷",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic lime-green eyes, a curvy glamorous early-20s anime woman with long straight platinum hair, narrow waist and full bust, low angle, standing barefoot on a sunny rooftop beside a laundry line, in an oversized band t-shirt knotted at the side and striped cotton lounge shorts, she pinches the waistband of her shorts at her hip and pulls it out, poised to snap it, cheeky wink and crooked grin, white sheets flapping in the breeze, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive lime-green accents and crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic lime-green eyes, a curvy glamorous early-20s anime woman with long straight platinum hair, narrow waist and full bust, low angle, standing barefoot on a sunny rooftop beside a laundry line, in an oversized band t-shirt knotted at the side and striped cotton lounge shorts, she pinches the waistband of her shorts at her hip and tugs it a finger-width out, poised to snap it, the shorts staying high and snug at her waist, cheeky wink and crooked grin, white sheets flapping in the breeze, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive lime-green accents and crisp bright sunlight"
       },
       {
         "id": "LO-A24",
-        "title": "선화 유혹 24 · 다락방 담요 위 옆으로 누워 손목으로 입 막는 POV",
+        "title": "선화 유혹 24 · 다락방 담요 위 옆으로 누워 손등으로 입 가리고 웃는 POV",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -12786,11 +12786,11 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic electric-violet eyes, a curvy glamorous early-20s anime woman with long lavender hair in a loose side braid, narrow waist and full bust, POV from the side of the bed, she lies curled on her side on a striped picnic blanket in a sunny attic, the back of one wrist pressed against her lips to hide a laugh, eyes watery and screwed shut, brows drawn tight, cheeks flushed crimson, an oversized hoodie hanging fully unzipped and slipping off one shoulder, worn over a fitted opaque lavender camisole and soft violet lounge shorts, her free hand fisting the blanket fringe, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-violet accents and crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic electric-violet eyes, a curvy glamorous early-20s anime woman with long lavender hair in a loose side braid, narrow waist and full bust, POV from the side of the bed, she lies curled on her side on a striped picnic blanket in a sunny attic, the back of one wrist pressed to her lips as she giggles, eyes squeezed into happy crescents, cheeks flushed pink, an oversized hoodie hanging fully unzipped and slipping off one shoulder, worn over a fitted opaque lavender camisole and soft violet lounge shorts, her free hand toying with the blanket fringe, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-violet accents and crisp bright sunlight"
       },
       {
         "id": "LO-A25",
-        "title": "선화 유혹 25 · 세탁실 세탁기 모서리 짚고 입술 깨문 얼굴",
+        "title": "선화 유혹 25 · 세탁실 세탁기 모서리 짚고 멋쩍게 웃는 얼굴",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -12799,7 +12799,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic scarlet-red eyes, a curvy glamorous early-20s anime woman with long black hime-cut hair, narrow waist and full bust, slight high-angle view in a bright laundry room, she leans forward bracing both hands on the edge of a rumbling washing machine, an oversized T-shirt slipping off one shoulder, worn over a fitted opaque black camisole and soft scarlet-red lounge shorts, eyes squeezed shut, lower lip caught between her teeth, deep blush, a laundry basket tipped over and socks scattered beside her hands, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive scarlet-red accents and crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic scarlet-red eyes, a curvy glamorous early-20s anime woman with long black hime-cut hair, narrow waist and full bust, slight high-angle view in a bright laundry room, she leans forward bracing both hands on the edge of a washing machine, an oversized T-shirt slipping off one shoulder, worn over a fitted opaque black camisole and soft scarlet-red lounge shorts, a sheepish embarrassed grin and a deep blush, a laundry basket tipped over and socks scattered beside her hands, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive scarlet-red accents and crisp bright sunlight"
       }
     ]
   },
@@ -13122,7 +13122,7 @@ const PROMPT_CATALOG = {
           "예쁜선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, from above, high-angle upper body portrait turning sideways with her chin on her raised right hand, wearing a pale-blue oxford shirt with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a black lace-trim camisole, glasses hooked in its pocket and a loose black necktie, rosy blush and alluring upward gaze, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, from above, high-angle upper body portrait turning sideways with her chin on her raised right hand, wearing a pale-blue oxford shirt with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over an opaque black lace-trim camisole, glasses hooked in its pocket and a loose black necktie, rosy blush and alluring upward gaze, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA04",
@@ -13193,7 +13193,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "NOAA07",
-        "title": "노아 유혹 07 · 반쯤 열린 드레스룸 문손잡이에 걸린 캐미솔",
+        "title": "노아 유혹 07 · 반쯤 열린 드레스룸 문손잡이에 걸린 블라우스",
         "shot": "full",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -13203,11 +13203,11 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, viewed through a half-open walk-in closet door, her silk camisole slung over the closet handle, she sits on a bench among fallen hangers a thick opaque white robe wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, clutching its edge to her chest, flushed and breathless with tousled hair, eyes darting toward the gap in surprise, a strip of cool moonlight across the floor, tasteful non-explicit framing, both breasts and nipples completely hidden under the robe, the robe stays tucked firmly in place, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, viewed through a half-open walk-in closet door, her silk blouse slung over the closet handle, she sits on a bench among fallen hangers, a thick opaque white robe wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, clutching its edge to her chest, flushed with tousled hair, eyes darting toward the gap in surprise, a strip of cool moonlight across the floor, tasteful non-explicit framing, both breasts and nipples completely hidden under the robe, the robe stays tucked firmly in place, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA08",
-        "title": "노아 유혹 08 · 노을 부두 돌풍에 날리는 줄무늬 타월 끌어안기",
+        "title": "노아 유혹 08 · 노을 부두 돌풍에 모자 날리며 줄무늬 타월 끌어안기",
         "shot": "full",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -13217,7 +13217,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, on a windswept seaside boardwalk pier, a thick opaque striped beach towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, its hem flapping in a gust, she hugs it flat across her chest and thighs while her sun hat tumbles away behind her, low side angle, flustered pout, hazy golden sunset, tasteful non-explicit framing, both breasts and nipples completely hidden under the beach towel, the beach towel stays tucked firmly in place, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, on a windswept seaside boardwalk pier, a thick opaque striped beach towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, she hugs it flat across her chest and thighs while a gust sends her sun hat tumbling away behind her, low side angle, flustered pout, hazy golden sunset, tasteful non-explicit framing, both breasts and nipples completely hidden under the beach towel, the beach towel stays tucked firmly in place, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA09",
@@ -13263,7 +13263,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "NOAA12",
-        "title": "노아 유혹 12 · 네온 빗속 택시 뒷창 두 손과 가슴 밀착",
+        "title": "노아 유혹 12 · 네온 빗속 택시 뒷창 두 손 짚고 내다보기",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -13273,7 +13273,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, seen from outside the rain-streaked rear window of a taxi under pink and blue neon signs, she is pressed up against the fogged glass from inside with both palms flat on it and her chest pressed against the pane, a completely unbuttoned white shirt hanging open over a fitted opaque cobalt-blue high-neck camisole and high-waisted black trousers, cheek near the glass and her breath clouding it, leaning lightly against the window, flushed face, hazy half-lidded teary eyes and parted lips, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, seen from outside the rain-streaked rear window of a taxi under pink and blue neon signs, she leans close to the fogged glass from inside with both palms flat on it, a completely unbuttoned white shirt hanging open over a fitted opaque cobalt-blue high-neck camisole and high-waisted black trousers, cheek near the glass and her breath clouding it, leaning lightly against the window, rosy cheeks, bright curious eyes and a soft smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA13",
@@ -13305,7 +13305,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "NOAA15",
-        "title": "노아 유혹 15 · 호텔 복도 흩어진 옷가지 끝 타월 두르고 문간 기댄",
+        "title": "노아 유혹 15 · 호텔 복도 캐리어 옆 타월 두르고 문간 기댄",
         "shot": "full",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -13315,11 +13315,11 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, a trail of clothes, a trench coat, a dress and one heel, down a hotel hallway to an open door, high-angle view, she leans in the doorway, a thick opaque white bath towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, bare legs crossed at the ankles, hand on her chest, flushed cheeks and a breathless giggle, cool morning light, tasteful non-explicit framing, both breasts and nipples completely hidden under the bath towel, the bath towel stays tucked firmly in place, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, a rolling suitcase with a trench coat draped over it in a hotel hallway beside an open door, high-angle view, she leans in the doorway, a thick opaque white bath towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, bare legs crossed at the ankles, hand on her chest, flushed cheeks and a playful giggle, cool morning light, tasteful non-explicit framing, both breasts and nipples completely hidden under the bath towel, the bath towel stays tucked firmly in place, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA16",
-        "title": "노아 유혹 16 · 요 위 옆으로 누운 흰 시트 감싸 두른 오일 광택",
+        "title": "노아 유혹 16 · 요 위 옆으로 누운 흰 시트 감싸 두른 은은한 윤기",
         "shot": "full",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -13329,11 +13329,11 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, lying on her side on a low futon, a thick opaque white sheet wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, glossy massage oil gleaming along her bare shoulders and arms, propped on one elbow with her back mostly to the viewer, looking over her shoulder with sleepy flushed eyes, sketched oil bottles and a rolled towel beside her, tasteful non-explicit framing, both breasts and nipples completely hidden under the sheet, the sheet stays tucked firmly in place, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, lying on her side on a low futon, a thick opaque white sheet wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, a soft glossy sheen along her bare shoulders and arms, propped on one elbow with her back mostly to the viewer, looking over her shoulder with sleepy flushed eyes, sketched oil bottles and a rolled towel beside her, tasteful non-explicit framing, both breasts and nipples completely hidden under the sheet, the sheet stays tucked firmly in place, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA17",
-        "title": "노아 유혹 17 · 새벽 발코니 난간 붙잡고 뒤돌아보는 젖은 눈",
+        "title": "노아 유혹 17 · 새벽 발코니 난간에 기대 뒤돌아보는 나른한 눈",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -13343,7 +13343,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, low-angle side view on a narrow balcony, she leans over the railing gripping it tightly with both hands, bare shoulders in a loose off-shoulder knit sweater over a fitted opaque black camisole and high-waisted wide-leg trousers, glancing back over her shoulder with watery half-closed eyes, flushed cheeks, trembling lips and wind-tousled strands across her face, her body leaning heavily into the rail, a pale dawn sky behind her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, low-angle side view on a narrow balcony, she leans on the railing with both hands, bare shoulders in a loose off-shoulder knit sweater over a fitted opaque black camisole and high-waisted wide-leg trousers, glancing back over her shoulder with sleepy half-closed eyes, rosy cheeks, a soft smile and wind-tousled strands across her face, a pale dawn sky behind her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA18",
@@ -13375,7 +13375,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "NOAA20",
-        "title": "노아 유혹 20 · 헤드보드 붙잡고 베개에 팔 묻은 새벽 헐떡임",
+        "title": "노아 유혹 20 · 헤드보드 베개에 팔 얹은 새벽 잠결 하품",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -13385,7 +13385,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, over-the-shoulder view as she kneels forward with her forearms sunk into a stack of pillows against the headboard, a pale pink satin pajama top completely unbuttoned and slipping off one shoulder, worn over a fitted opaque white camisole and matching pale pink satin pajama shorts, eyes squeezed shut, mouth open in a trembling gasp, cheeks burning red, damp strands stuck to her neck, one hand gripping the headboard rail, the pillows shoved askew, soft grey dawn light through the window, tasteful non-explicit fashion framing, the pajama top, camisole and shorts stay fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, over-the-shoulder view as she kneels upright on the bed with her forearms resting on a stack of pillows against the headboard, a pale pink satin pajama top completely unbuttoned and slipping off one shoulder, worn over a fitted opaque white camisole and matching pale pink satin pajama shorts, eyes half-closed in a sleepy yawn, rosy cheeks, messy bed-hair strands across her neck, one hand resting on the headboard rail, the pillows rumpled, soft grey dawn light through the window, tasteful non-explicit fashion framing, the pajama top, camisole and shorts stay fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA21",
@@ -13399,7 +13399,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, seen from above, sitting on the rim of a claw-foot tub, wearing a short white terry bathrobe completely untied and hanging open off one shoulder over a fitted opaque white camisole and soft white lounge shorts, tufts of thick white foam clinging to her shoulders and legs, legs tightly crossed with one foot dipped in the water, a rubber duck perched on her knee, long hair wrapped in a towel turban, giggling at the viewer, tasteful non-explicit fashion framing, the bathrobe, camisole and lounge shorts stay fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, seen from above, sitting on the rim of a claw-foot tub, a thick opaque white bath towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, tufts of thick white foam clinging to her shoulders and legs, legs tightly crossed with one foot dipped in the water, a rubber duck perched on her knee, long hair wrapped in a towel turban, giggling at the viewer, tasteful non-explicit framing, both breasts and nipples completely hidden under the bath towel, the bath towel stays tucked firmly in place, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA22",
@@ -13427,7 +13427,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, high-angle view over a glass reception counter at closing time, she leans forward on her elbows with her cheek against a stack of folders and her fingers tangled in a fallen phone cord, thin-rimmed glasses hanging from one ear, silk blouse with only the top button undone at the neck and buttoned below, burning cheeks, hazy half-lidded eyes and trembling lips, business cards and a pen stand knocked over, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, high-angle view over a glass reception counter at closing time, she leans forward on her elbows with her cheek against a stack of folders and her fingers tangled in a fallen phone cord, thin-rimmed glasses hanging from one ear, silk blouse with only the top button undone at the neck and buttoned below, rosy cheeks, sleepy half-lidded eyes and a tired little smile, business cards and a pen stand scattered beside her elbow, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA24",
@@ -13441,7 +13441,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, from a low angle beside a rain-streaked window, she presses her forearm to the cool glass and rests her flushed forehead against it, her breath fogging the pane, lips parted, dazed teary eyes, loose hair clinging to her damp cheek, a completely unbuttoned white silk pajama top hanging open and sliding off one shoulder, worn over a fitted opaque cobalt-blue camisole and matching white silk pajama pants, tasteful non-explicit fashion framing, the pajama top, camisole and pajama pants stay fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, from a low angle beside a rain-streaked window, she presses her forearm to the cool glass and rests her flushed forehead against it, her breath fogging the pane, a faint wistful smile, dreamy faraway eyes, loose hair clinging to her damp cheek, a completely unbuttoned white silk pajama top hanging open and sliding off one shoulder, worn over a fitted opaque cobalt-blue camisole and matching white silk pajama pants, tasteful non-explicit fashion framing, the pajama top, camisole and pajama pants stay fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA25",
@@ -13871,7 +13871,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, low morning angle in a cozy breakfast nook, kneeling on a cushioned bench wearing a completely unbuttoned white linen shirt hanging open and slipping off one shoulder over a fitted opaque emerald-green camisole and high-waisted black shorts under a long black linen bistro apron tied at the back, one bare shoulder and bare legs, a stack of honey-drizzled pancakes on the table, catching a golden drip from a honey dipper on her fingertip with a coy smile at the viewer, tasteful non-explicit fashion framing, the shirt, camisole, shorts and apron stay fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, low morning angle in a cozy breakfast nook, kneeling on a cushioned bench wearing a completely unbuttoned white linen shirt hanging open and slipping off one shoulder over a fitted opaque emerald-green camisole and high-waisted black shorts under a long black linen bistro apron tied at the back, one bare shoulder and bare legs, a stack of honey-drizzled pancakes on the table, holding a honey dipper over the pancakes with a coy smile at the viewer, tasteful non-explicit fashion framing, the shirt, camisole, shorts and apron stay fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA08",
@@ -13885,7 +13885,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, close-up from a low angle on a breezy sunny balcony, wearing a fitted opaque white linen sundress, she licks clear, thin liquid running down the inside of her wrist, a pale streak sliding down to her wrist and a stray drop on her lower lip, eyes lifted to the viewer with a demure sidelong look and a rosy blush, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, close-up from a low angle on a breezy sunny balcony, wearing a fitted opaque white linen sundress, clear, thin liquid running down the inside of her raised wrist, a glistening streak sliding toward her elbow, eyes lifted to the viewer with a demure sidelong look and a rosy blush, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA09",
@@ -13903,7 +13903,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "VERAA10",
-        "title": "베라 유혹 10 · 드레스룸 오토만 발바닥에 쏟아진 바디크림",
+        "title": "베라 유혹 10 · 드레스룸 오토만 발바닥에 쏟아진 투명한 액체",
         "shot": "full",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -13913,7 +13913,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, sitting on a plush ottoman in a dressing room with one long leg extended and her heel resting on a cushion toward the viewer, a glass jar of rich white body cream tipped over so it smears across her sole and ankle, a thick opaque silk robe wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, a fingertip pressed to her lips with a mock-guilty smile, pedicure kit scattered nearby, tasteful non-explicit framing, both breasts and nipples completely hidden under the silk robe, the silk robe stays tucked firmly in place, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, sitting on a plush ottoman in a dressing room with one long leg extended and her heel resting on a cushion toward the viewer, a glass bottle tipped over so clear, thin liquid trickles across her sole and ankle, a thick opaque silk robe wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, a fingertip pressed to her lips with a mock-guilty smile, pedicure kit scattered nearby, tasteful non-explicit framing, both breasts and nipples completely hidden under the silk robe, the silk robe stays tucked firmly in place, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA11",
@@ -14029,7 +14029,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "VERAA19",
-        "title": "베라 유혹 19 · 서재 책상 모서리 움켜쥐고 입술 깨문 얼굴",
+        "title": "베라 유혹 19 · 서재 책상에 기대 모서리 짚고 입술 깨문 얼굴",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -14039,7 +14039,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, low three-quarter view in a home office, she leans over a wooden desk gripping its edge with both hands, a silk blouse completely unbuttoned and slipping off one bare shoulder over a fitted opaque ivory camisole, tucked into a fitted black knee-length pencil skirt, eyes shut tight, biting her lower lip, heavy blush, papers and a fallen pen scattered across the desk, the desk lamp knocked askew, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, low three-quarter view in a home office, she leans back against a wooden desk gripping its edge with both hands, a silk blouse completely unbuttoned and slipping off one bare shoulder over a fitted opaque ivory camisole, tucked into a fitted black knee-length pencil skirt, a flustered sidelong glance, biting her lower lip, rosy blush, papers and a fallen pen scattered across the desk, the desk lamp knocked askew, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA20",
@@ -14085,7 +14085,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "VERAA23",
-        "title": "베라 유혹 23 · 욕실 세면대 짚고 김 서린 거울 속 숨",
+        "title": "베라 유혹 23 · 욕실 세면대 짚고 김 서린 거울 속 눈맞춤",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -14095,7 +14095,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, low rear three-quarter view, standing bent slightly forward with both hands braced on a marble bathroom vanity, a thick opaque silk robe wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, its folded-down collar resting just below her shoulders, meeting the viewer's eyes in the fogged mirror with a flushed face, half-lidded teary eyes and parted lips catching her breath, damp tousled hair, soft vanity bulbs glowing, tasteful non-explicit framing, both breasts and nipples completely hidden under the silk robe, the silk robe stays tucked firmly in place, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, low rear three-quarter view, standing upright with both hands resting on the edge of a marble bathroom vanity, a thick opaque silk robe wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, its folded-down collar resting just below her shoulders, meeting the viewer's eyes in the fogged mirror with rosy cheeks, sleepy half-lidded eyes and a soft smile, damp tousled hair, soft vanity bulbs glowing, tasteful non-explicit framing, both breasts and nipples completely hidden under the silk robe, the silk robe stays tucked firmly in place, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA24",
@@ -14137,7 +14137,7 @@ const PROMPT_CATALOG = {
           "속옷",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, low-angle rear view on a sunlit rocky shore, stepping out of the shallow surf in a white ruffled high-neck one-piece swimsuit with denim shorts, she reaches back to smooth the hem of her denim shorts over her hip, peeking over her shoulder with flustered pink cheeks and a pout, sea foam swirling around her ankles, tasteful non-explicit fashion framing, the swimsuit and shorts stay fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, low-angle rear view on a sunlit rocky shore, stepping out of the shallow surf in an opaque full-coverage white ruffled bikini with denim shorts, she reaches back to smooth the hem of her denim shorts over her hip, peeking over her shoulder with flustered pink cheeks and a pout, sea foam swirling around her ankles, tasteful non-explicit fashion framing, the bikini and shorts stay fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       }
     ],
     "random": [
@@ -14216,7 +14216,7 @@ const PROMPT_CATALOG = {
           "예쁜선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with glossy chestnut bob hair, delicate bangs, and warm rose-pink eyes, over-the-shoulder view at a sunny balcony railing as she peeks back with a giggle, wearing a ruffled tiered sundress and white knee-high socks with ribbon bows, the skirt riding up slightly above the knee in the breeze as both hands press it down, with pink flustered cheeks, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with rose-pink accent shadows, limited monochrome and rose-pink color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with glossy chestnut bob hair, delicate bangs, and warm rose-pink eyes, over-the-shoulder view at a sunny balcony railing as she peeks back with a giggle, wearing a ruffled tiered knee-length sundress and white knee-high socks with ribbon bows, the skirt fluttering at the knee in the breeze as both hands hold it down, with pink flustered cheeks, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with rose-pink accent shadows, limited monochrome and rose-pink color palette"
       },
       {
         "id": "PRETTY18",
@@ -14499,7 +14499,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, close shot from slightly above, she nibbles the tip of her thumb with a glossy lower lip, peering up at the viewer through damp lashes with a heavy flush, an oversized opaque knit sweater with one sleeve slipping off her shoulder over a fitted opaque violet camisole, warm golden afternoon window light, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, close shot from slightly above, she nibbles the tip of her thumb with a glossy lower lip, peering up at the viewer through long lashes with a rosy blush, an oversized opaque knit sweater with one sleeve slipping off her shoulder over a fitted opaque violet camisole, warm golden afternoon window light, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA07",
@@ -14525,7 +14525,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, from a low front angle, stretched out on a hot white sun lounger beside the pool, intense noon sunlight bouncing off chrome rails and her oiled skin, wearing a completely unbuttoned white linen shirt hanging wide open and slipping off one shoulder over a fitted opaque violet high-neck one-piece swimsuit with denim shorts, a wide straw hat tipped over one knee, drowsy satisfied smile, tasteful non-explicit fashion framing, the shirt, swimsuit and shorts stay fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, from a low front angle, stretched out on a hot white sun lounger beside the pool, intense noon sunlight bouncing off chrome rails and her sun-glossed skin, wearing a completely unbuttoned white linen shirt hanging wide open and slipping off one shoulder over a fitted opaque violet high-neck one-piece swimsuit with denim shorts, a wide straw hat tipped over one knee, drowsy satisfied smile, tasteful non-explicit fashion framing, the shirt, swimsuit and shorts stay fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA09",
@@ -14581,7 +14581,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "PRETTYA13",
-        "title": "랜덤 유혹 13 · 소파 아래 러그 담요 감고 숨 고르는 나른한 미소",
+        "title": "랜덤 유혹 13 · 소파 아래 러그 담요 감고 나른한 미소",
         "shot": "full",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -14590,7 +14590,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, slumped against the foot of a sofa on a living room rug, a thick opaque knit throw blanket wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, legs stretched out with one bare foot crossed over the other, a cushion knocked onto the floor, damp hair stuck to her cheek, head tipped back as she catches her breath with half-closed eyes and a dreamy smile, high angle, tasteful non-explicit framing, both breasts and nipples completely hidden under the knit throw blanket, the knit throw blanket stays tucked firmly in place, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, slumped against the foot of a sofa on a living room rug, a thick opaque knit throw blanket wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, legs stretched out with one bare foot crossed over the other, a cushion knocked onto the floor, messy hair across her cheek, head tipped back with half-closed eyes and a dreamy contented smile, high angle, tasteful non-explicit framing, both breasts and nipples completely hidden under the knit throw blanket, the knit throw blanket stays tucked firmly in place, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA14",
@@ -14603,7 +14603,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, curled up on a hotel bed at dawn with the blackout curtain cracked open, she cradles a phone between ear and shoulder, a thick opaque white duvet wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, gripping its edge to her chest with both hands, lips pressed tight against a shaky breath, a loose bathrobe slipping off one shoulder, wide guilty eyes flicking toward the dented pillow beside her as if someone just slipped out of frame, tasteful non-explicit framing, both breasts and nipples completely hidden under the duvet, the duvet stays tucked firmly in place, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, curled up on a hotel bed at dawn with the blackout curtain cracked open, she cradles a phone between ear and shoulder, a thick opaque white duvet wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, gripping its edge to her chest with both hands, lips pressed tight in a hush, wide guilty eyes flicking toward the dented pillow beside her as if someone just slipped out of frame, tasteful non-explicit framing, both breasts and nipples completely hidden under the duvet, the duvet stays tucked firmly in place, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA15",
@@ -14620,7 +14620,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "PRETTYA16",
-        "title": "랜덤 유혹 16 · 호텔 엘리베이터 거울벽 손잡이 붙잡은 숨찬 얼굴",
+        "title": "랜덤 유혹 16 · 호텔 엘리베이터 거울벽 손잡이 붙잡은 상기된 얼굴",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -14642,7 +14642,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, lying on her stomach across the bed with her chest pressed flat into the mattress, wearing a completely unbuttoned oversized white shirt over a fitted opaque white camisole and soft violet lounge shorts, someone off-frame pulls the duvet toward the foot of the bed and she hugs a pillow against her chest, one bare shoulder peeking out, lips pushed out in a sulky pout over her shoulder at the viewer, morning sun on the sheets, tasteful non-explicit fashion framing, the shirt, camisole and lounge shorts stay fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, lying on her stomach across the bed with her chest pressed flat into the mattress, wearing a completely unbuttoned oversized white shirt over a fitted opaque white camisole and soft violet lounge shorts, the duvet kicked down to the foot of the bed as she hugs a pillow against her chest, one bare shoulder peeking out, lips pushed out in a sulky pout over her shoulder at the viewer, morning sun on the sheets, tasteful non-explicit fashion framing, the shirt, camisole and lounge shorts stay fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA18",
@@ -14685,7 +14685,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "PRETTYA21",
-        "title": "랜덤 유혹 21 · 유리 발코니 난간에 손바닥과 가슴 밀착 김 서린 숨",
+        "title": "랜덤 유혹 21 · 유리 발코니 난간에 손바닥 짚고 기댄 김 서린 숨",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -14694,7 +14694,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, seen from the other side of a frameless glass balcony railing panel, she leans into it with both palms and her chest pressed against the glass together, wearing a lilac satin blouse with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque camisole, and high-waisted wide-leg trousers, breath fogging the glass, flushed cheeks, hazy teary half-lidded eyes and parted lips, leaning lightly against the railing, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, seen from the other side of a frameless glass balcony railing panel, she leans toward it with both palms flat on the glass, wearing a lilac satin blouse with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque camisole, and high-waisted wide-leg trousers, breath fogging the glass, flushed cheeks, hazy half-lidded eyes and parted lips, leaning lightly against the railing, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA22",
@@ -14707,7 +14707,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, close shot of her face pressed into the crook of her own elbow on a desk, teeth catching her lower lip hard to keep quiet, fingers clenched around a crumpled sheet of paper by her cheek, glossy teary eyes peeking sideways at the viewer, loose strands clinging to her flushed temple, wearing a fitted opaque knit sweater, a desk lamp glowing beside her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, close shot of her face pressed into the crook of her own elbow on a desk, teeth lightly catching her lower lip in a flustered pout, fingers clenched around a crumpled sheet of paper by her cheek, glossy eyes peeking sideways at the viewer, loose strands clinging to her flushed temple, wearing a fitted opaque knit sweater, a desk lamp glowing beside her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA23",
@@ -14720,7 +14720,7 @@ const PROMPT_CATALOG = {
           "속옷",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, three-quarter back view seated on the edge of a hotel bed, wearing a completely unbuttoned oversized white shirt hanging open and slipping off one shoulder over a fitted opaque white camisole and soft high-waisted lounge shorts, she twists to snap the elastic waistband of her shorts at her hip, catching the viewer's eye in a handheld compact mirror with a sly smile, morning light on rumpled sheets, tasteful non-explicit fashion framing, the shirt, camisole and lounge shorts stay fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, three-quarter back view seated on the edge of a hotel bed, wearing a completely unbuttoned oversized white shirt hanging open and slipping off one shoulder over a fitted opaque white camisole and soft high-waisted lounge shorts, she twists to snap the elastic waistband of her shorts at her hip, the shorts staying high and snug at her waist, catching the viewer's eye in a handheld compact mirror with a sly smile, morning light on rumpled sheets, tasteful non-explicit fashion framing, the shirt, camisole and lounge shorts stay fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA24",
@@ -14737,7 +14737,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "PRETTYA25",
-        "title": "랜덤 유혹 25 · 창가 벤치 쿠션에 기대 소매 깨물며 참는 POV",
+        "title": "랜덤 유혹 25 · 창가 벤치 쿠션에 기대 소매 깨문 수줍은 POV",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -14746,7 +14746,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, tilted POV from below, she sinks back into a pile of fluffy cushions on a window bench, biting down on the cuff of her sweater sleeve to keep quiet, eyes glistening and half closed, brows pinched, deep pink blush, the satin ribbon at her sweater collar loosened while the sweater stays fully closed, her back lifting off the cushions, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, tilted POV from below, she sinks back into a pile of fluffy cushions on a window bench, nibbling the cuff of her sweater sleeve with a shy smile, eyes glistening and half closed, deep pink blush, the satin ribbon at her sweater collar loosened while the sweater stays fully closed, her knees drawn up under a soft throw blanket, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       }
     ]
   },
@@ -15993,7 +15993,7 @@ const WORK_CATALOG = [
       },
       {
         "id": "EVELYN06",
-        "title": "이블린 06 · 인피니티 풀 블랙 원피스 수영복 & 오픈 셔츠 로우앵글",
+        "title": "이블린 06 · 인피니티 풀 블랙 비키니 & 오픈 셔츠 로우앵글",
         "shot": "upper",
         "ratio": "9:16",
         "category": "이블린",
@@ -16002,7 +16002,7 @@ const WORK_CATALOG = [
           "정장",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, evelyn chevalier, zenless zone zero, blonde hair, low ponytail, blue eyes, leather gloves, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, from below, dramatic low-angle shot in bright summer sunlight at an infinity pool, arms up behind her head arching her back, wearing a completely unbuttoned white linen shirt hanging wide open and slipping off her arms over a fitted opaque glossy black high-neck one-piece swimsuit with denim shorts, glistening water droplets running down her collarbone and slender waist, confident half-lidded eyes, tasteful non-explicit fashion framing, the shirt, swimsuit and shorts stay fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, evelyn chevalier, zenless zone zero, blonde hair, low ponytail, blue eyes, leather gloves, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, from below, dramatic low-angle shot in bright summer sunlight at an infinity pool, arms up behind her head arching her back, wearing a completely unbuttoned white linen shirt hanging wide open over an opaque full-coverage glossy black bikini with denim shorts, glistening water droplets running down her collarbone and slender waist, confident half-lidded eyes, tasteful non-explicit fashion framing, the shirt, swimsuit and shorts stay fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       },
       {
         "id": "EVELYN03",
@@ -16331,7 +16331,7 @@ const WORK_CATALOG = [
           "애니이식",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, evelyn chevalier, zenless zone zero, blonde hair, low ponytail, blue eyes, leather gloves, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, from above, warm golden-hour light through tall library windows, high-angle shot as she leans over a wooden reading desk stacked with old books, wearing a pale blue oxford shirt with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a burgundy lace-trim camisole, black knee-length pencil skirt and sheer black stockings, one hand resting on an open book, sly upward glance over thin reading glasses with soft blush, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, evelyn chevalier, zenless zone zero, blonde hair, low ponytail, blue eyes, leather gloves, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, from above, warm golden-hour light through tall library windows, high-angle shot as she leans over a wooden reading desk stacked with old books, wearing a pale blue oxford shirt with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque burgundy lace-trim camisole, black knee-length pencil skirt and sheer black stockings, one hand resting on an open book, sly upward glance over thin reading glasses with soft blush, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       },
       {
         "id": "MIYABI03",
@@ -16389,7 +16389,7 @@ const WORK_CATALOG = [
           "상반신",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ellen joe, zenless zone zero, shark girl, short black hair, red inner hair, red eyes, sharp teeth, shark tail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, bright sunlit modern glass office, perched effortlessly on the edge of a sleek white desk, wearing a fitted crisp white blouse with only the top two buttons undone and buttoned below the chest, and a high-waisted tight knee-length pencil skirt with sheer black tights, her legs tightly crossed, one slender hand gently loosening her collar while leaning forward slightly, captivating composed gaze through long lashes with a soft alluring smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ellen joe, zenless zone zero, shark girl, short black hair, red inner hair, red eyes, sharp teeth, shark tail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, bright sunlit modern glass office, perched effortlessly on the edge of a sleek white desk, wearing a fitted crisp white blouse with only the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque camisole, and a high-waisted tight knee-length pencil skirt with sheer black tights, her legs tightly crossed, one slender hand gently loosening her collar while leaning forward slightly, captivating composed gaze through long lashes with a soft alluring smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       },
       {
         "id": "ELLEN10",
@@ -16463,7 +16463,7 @@ const WORK_CATALOG = [
       },
       {
         "id": "JANEDOE07",
-        "title": "제인 도 07 · 청록 라군 풀에 대자로 떠 있는 반사광 코랄 원피스 수영복",
+        "title": "제인 도 07 · 청록 라군 풀에 대자로 떠 있는 반사광 코랄 비키니",
         "category": "제인 도",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
@@ -16472,11 +16472,11 @@ const WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jane doe \\(zenless zone zero\\), zenless zone zero, rat girl, small dark animal ears, short dark grey bob hair, green eyes, thin dark rat tail, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Full-length side view from the pool deck, floating on her back in a clear turquoise lagoon pool, wearing a completely unbuttoned white linen shirt hanging wide open over a fitted opaque coral high-neck one-piece swimsuit and denim shorts, late-morning sun glints dancing on the surface and across her wet skin, arms spread like a starfish, eyes closed with a carefree smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jane doe \\(zenless zone zero\\), zenless zone zero, rat girl, small dark animal ears, short dark grey bob hair, green eyes, thin dark rat tail, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Full-length side view from the pool deck, floating on her back in a clear turquoise lagoon pool, wearing an opaque full-coverage coral bikini, late-morning sun glints dancing on the surface and across her wet skin, arms spread like a starfish, eyes closed with a carefree smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "EVELYN07",
-        "title": "이블린 07 · 루프탑 선베드 원피스 수영복 끈 고쳐 매는 어깨 너머 시선",
+        "title": "이블린 07 · 루프탑 선베드 비키니 목끈 여미는 어깨 너머 시선",
         "category": "이블린",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
@@ -16485,7 +16485,7 @@ const WORK_CATALOG = [
           "속옷",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, evelyn chevalier, zenless zone zero, blonde hair, low ponytail, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Seated sideways on a sun lounger by a rooftop pool in a black halter one-piece swimsuit with a modest keyhole neckline showing collarbone and subtle cleavage, a gold ring front and a black wrap sarong around her hips, her legs tightly crossed, snugly retying the halter strap at the back of her neck with one hand while dangling sunglasses from the other, over-the-shoulder look with a cool faint smile, late-afternoon skyline glare, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, evelyn chevalier, zenless zone zero, blonde hair, low ponytail, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Seated sideways on a sun lounger by a rooftop pool in an opaque full-coverage black halter bikini with a gold ring front and a black wrap sarong around her hips, her legs tightly crossed, smoothing the snugly tied halter strap at the back of her neck with one hand while dangling sunglasses from the other, over-the-shoulder look with a cool faint smile, late-afternoon skyline glare, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       },
       {
         "id": "JANEDOE08",
@@ -16498,7 +16498,7 @@ const WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jane doe \\(zenless zone zero\\), zenless zone zero, rat girl, small dark animal ears, short dark grey bob hair, green eyes, thin dark rat tail, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. From a low angle beside a dim detective's desk at midnight, she sprawls forward with her cheek against a scattered case file and one hand grasping a green banker's lamp, tinted glasses knocked crooked, collared shirt fully buttoned with a loosened dangling necktie, flushed face, glassy distant eyes and parted lips, evidence photos and a coffee mug knocked aside, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jane doe \\(zenless zone zero\\), zenless zone zero, rat girl, small dark animal ears, short dark grey bob hair, green eyes, thin dark rat tail, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. From a low angle beside a dim detective's desk at midnight, she sprawls forward with her cheek against a scattered case file and one hand resting on the base of a green banker's lamp, tinted glasses knocked crooked, collared shirt fully buttoned with a loosened dangling necktie, flushed face, drowsy half-lidded eyes and a tired faint smile, evidence photos and a coffee mug knocked aside, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       }
     ],
     "cinematic": []
@@ -16700,7 +16700,7 @@ const WORK_CATALOG = [
           "마녀모자",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, the herta \\(honkai: star rail\\), honkai: star rail, long wavy brown hair, violet eyes, oversized purple witch hat, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, low frontal angle on a windy university campus lawn, wearing a cropped lavender blazer and knee-length A-line skirt fluttering just above the knee in a gust, with sheer white stockings, holding her hat on with one hand and a stack of papers with the other, unbothered sly smirk, bright clear noon, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, the herta \\(honkai: star rail\\), honkai: star rail, long wavy brown hair, violet eyes, oversized purple witch hat, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, eye-level frontal angle on a windy university campus lawn, wearing a cropped lavender blazer and knee-length A-line skirt fluttering just above the knee in a gust, with sheer white stockings, holding her hat on with one hand and a stack of papers with the other, unbothered sly smirk, bright clear noon, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       },
       {
         "id": "SPARKLE03",
@@ -16715,7 +16715,7 @@ const WORK_CATALOG = [
           "신규",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, sparkle \\(honkai: star rail\\), honkai: star rail, dark brown hair, twin tails, red eyes, white fox mask on head, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette, from a low side angle, a playful dressing-room daybed piled with masks and ribbons in rosy late-morning light, kneeling upright on the cushions wearing an oversized pale pink striped shirt with rolled sleeves, top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a red lace-trim camisole, with soft white lounge shorts, holding a fox mask beside her face, mischievous grin and a teasing wink at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, sparkle \\(honkai: star rail\\), honkai: star rail, dark brown hair, twin tails, red eyes, white fox mask on head, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette, from a low side angle, a playful dressing-room daybed piled with masks and ribbons in rosy late-morning light, kneeling upright on the cushions wearing an oversized pale pink striped shirt with rolled sleeves, top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque red lace-trim camisole, with soft white lounge shorts, holding a fox mask beside her face, mischievous grin and a teasing wink at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       },
       {
         "id": "THEHERTA01",
@@ -16758,7 +16758,7 @@ const WORK_CATALOG = [
           "클로즈업",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kafka \\(honkai: star rail\\), honkai: star rail, burgundy purple hair, magenta eyes, sunglasses on head, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. bright sunlit pavilion window backdrop, voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves wearing a figure-hugging long-sleeved opaque wine-red qipao with black lace trim, a mandarin collar and thigh-high side slits, standing full-length against a carved lattice pillar with one heel hooked behind her ankle, sheer black seamed stockings, a folded paper fan held to her lips, low three-quarter angle, sly narrowed eyes and a slight smirk, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kafka \\(honkai: star rail\\), honkai: star rail, burgundy purple hair, magenta eyes, sunglasses on head, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. bright sunlit pavilion window backdrop, voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves wearing a figure-hugging long-sleeved opaque wine-red qipao with black lace trim, a mandarin collar and side slits up to mid-thigh, standing full-length against a carved lattice pillar with one heel hooked behind her ankle, sheer black seamed stockings, a folded paper fan held to her lips, low three-quarter angle, sly narrowed eyes and a slight smirk, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       },
       {
         "id": "ACHERON04",
@@ -17104,7 +17104,7 @@ const WORK_CATALOG = [
       },
       {
         "id": "SPARKLE05",
-        "title": "스파클 05 · 석양 루프탑 다이빙보드 끝 물방울 원피스 수영복",
+        "title": "스파클 05 · 석양 루프탑 다이빙보드 끝 물방울 비키니",
         "category": "스파클",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
@@ -17115,7 +17115,7 @@ const WORK_CATALOG = [
           "신규",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, sparkle \\(honkai: star rail\\), honkai: star rail, dark brown hair, twin tails, red eyes, white fox mask on head, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. from below, rosy sunset glow, tilted low-angle view as she stands at the end of a wooden diving board above a rooftop infinity pool, toes curled over the edge, slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette wearing a sleek opaque crimson one-piece swimsuit with a modest scoop neckline showing collarbone and subtle cleavage, with glistening water droplets running down her collarbone, shoulders, and slender arms, wet hair swept over one shoulder as she glances down at the camera with alluring half-lidded eyes, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, sparkle \\(honkai: star rail\\), honkai: star rail, dark brown hair, twin tails, red eyes, white fox mask on head, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. from below, rosy sunset glow, tilted low-angle view as she stands at the end of a wooden diving board above a rooftop infinity pool, toes curled over the edge, slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette wearing a sleek opaque full-coverage crimson bikini, with glistening water droplets running down her collarbone, shoulders, and slender arms, wet hair swept over one shoulder as she glances down at the camera with alluring half-lidded eyes, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       },
       {
         "id": "ACHERON01",
@@ -17168,7 +17168,7 @@ const WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kafka \\(honkai: star rail\\), honkai: star rail, long wavy wine-magenta hair, purple eyes, sunglasses on head, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Side profile in the dark wings backstage, she parts the edge of a heavy velvet theater curtain with two gloved fingers and peeks through the narrow gap with one eye at something on the lit stage, a thin blade of stage light across her eye and cheek, the other gloved hand resting over her smirking lips, faint blush, silk blouse with only the top two buttons undone, sunglasses pushed up into her hair, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kafka \\(honkai: star rail\\), honkai: star rail, long wavy wine-magenta hair, purple eyes, sunglasses on head, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Side profile in the dark wings backstage, she parts the edge of a heavy velvet theater curtain with two gloved fingers and peeks through the narrow gap with one eye at something on the lit stage, a thin blade of stage light across her eye and cheek, the other gloved hand resting over her smirking lips, faint blush, silk blouse with only the top two buttons undone showing collarbone, buttoned below the chest over a fitted opaque camisole, sunglasses pushed up into her hair, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       },
       {
         "id": "ACHERON07",
@@ -17211,7 +17211,7 @@ const WORK_CATALOG = [
       },
       {
         "id": "KAFKA10",
-        "title": "카프카 10 · 노을 바위 해변 밀짚모자 든 쉿",
+        "title": "카프카 10 · 노을 바위 해변 밀짚모자 무릎에 올린 쉿",
         "category": "카프카",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
@@ -17220,11 +17220,11 @@ const WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kafka \\(honkai: star rail\\), honkai: star rail, long wavy wine-magenta hair, purple eyes, sunglasses on head, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. On a rocky cove at golden hour, she perches on a flat rock beside a tide pool wearing a completely unbuttoned white linen shirt hanging wide open over a fitted opaque wine-red high-neck one-piece swimsuit and denim shorts, knees drawn up and a wide floppy straw beach hat held over her chest and lap, bare legs glistening, aviator sunglasses perched on her head, one finger pressed to her smirking lips in a shushing gesture, a sly sidelong look, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kafka \\(honkai: star rail\\), honkai: star rail, long wavy wine-magenta hair, purple eyes, sunglasses on head, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. On a rocky cove at golden hour, she perches on a flat rock beside a tide pool wearing a completely unbuttoned white linen shirt hanging wide open over an opaque full-coverage wine-red bikini and denim shorts, knees drawn up and a wide floppy straw beach hat resting on her knees, bare legs glistening, aviator sunglasses perched on her head, one finger pressed to her smirking lips in a shushing gesture, a sly sidelong look, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "ACHERON08",
-        "title": "아케론 08 · 밤 욕실 대리석 세면대 움켜쥐고 입술 깨문 얼굴",
+        "title": "아케론 08 · 밤 욕실 대리석 세면대에 기대 입술 깨문 수줍은 얼굴",
         "category": "아케론",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
@@ -17233,11 +17233,11 @@ const WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, acheron \\(honkai: star rail\\), honkai: star rail, long dark purple hair, violet eyes, choker, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. From slightly below in a dim bathroom at night, she leans over a marble vanity gripping its edge with both hands, a thick opaque black satin robe wrapped snugly around her body from her armpits down to her knees and belted firmly closed, its collar sliding off one bare shoulder, eyes squeezed shut, biting her lower lip, flushed cheeks, toiletry bottles and a hairbrush knocked over beside her hands, warm sconce light above the mirror, tasteful non-explicit framing, both breasts and nipples completely hidden under the robe, the robe stays tucked firmly in place. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, acheron \\(honkai: star rail\\), honkai: star rail, long dark purple hair, violet eyes, choker, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. From slightly below in a dim bathroom at night, she leans lightly on a marble vanity with both hands resting on its edge, a thick opaque black satin robe wrapped snugly around her body from her armpits down to her knees and belted firmly closed, gazing at her reflection with half-lidded eyes, lightly biting her lower lip with a shy smile, flushed cheeks and damp hair, toiletry bottles and a hairbrush lined up beside her hands, warm sconce light above the mirror, tasteful non-explicit framing, both breasts and nipples completely hidden under the robe, the robe stays tucked firmly in place. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "ROBIN08",
-        "title": "로빈 08 · 달빛 음악실 긴 의자에서 장갑 낀 손으로 입 막는 POV",
+        "title": "로빈 08 · 달빛 음악실 긴 의자에서 장갑 낀 손으로 미소 가리는 POV",
         "category": "로빈",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
@@ -17246,7 +17246,7 @@ const WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, robin \\(honkai: star rail\\), honkai: star rail, long pale lavender hair, small feathered ear wings, teal eyes, halo, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Close POV from beside her, she lies back on a white velvet chaise in a moonlit music room, one gloved hand clamped over her lips and the other crumpling a sheet of music, eyes misty and fluttering, brows furrowed, flushed cheeks, wearing a fully buttoned white high-collared blouse and a long pleated skirt with her legs tightly crossed, her body tensed against the velvet, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, robin \\(honkai: star rail\\), honkai: star rail, long pale lavender hair, small feathered ear wings, teal eyes, halo, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Close POV from beside her, she lies back on a white velvet chaise in a moonlit music room, one gloved hand raised to her lips to hide a shy smile and the other holding a sheet of music, eyes misty and soft, flushed cheeks, wearing a fully buttoned white high-collared blouse and a long pleated skirt with her legs tightly crossed, her body relaxed against the velvet, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       }
     ],
     "cinematic": []
@@ -17512,7 +17512,7 @@ const WORK_CATALOG = [
       },
       {
         "id": "ISHTAR07",
-        "title": "이슈타르 07 · 대리석 테라스 흩어진 장신구 끝 커튼 두르고 누운",
+        "title": "이슈타르 07 · 대리석 테라스 장신구 옆 커튼 두르고 누운",
         "category": "이슈타르",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
@@ -17521,7 +17521,7 @@ const WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ishtar \\(fate\\), fate/grand order, long twin-tailed black hair, crimson red eyes, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. A trail of gold bangles, a crimson cape and silk sashes strewn across a marble terrace, she reclines on a stone bench by a reflecting pool wrapped in a thick opaque crimson velvet curtain drawn snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, bare legs crossed, propped on one elbow, laughing breathlessly up at the viewer, noon sunlight, tasteful non-explicit framing, both breasts and nipples completely hidden under the curtain, the curtain stays tucked firmly in place. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ishtar \\(fate\\), fate/grand order, long twin-tailed black hair, crimson red eyes, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Gold bangles and a folded crimson cape resting on a marble terrace ledge, she reclines on a stone bench by a reflecting pool wrapped in a thick opaque crimson velvet curtain drawn snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, bare legs crossed, propped on one elbow, laughing brightly up at the viewer, noon sunlight, tasteful non-explicit framing, both breasts and nipples completely hidden under the curtain, the curtain stays tucked firmly in place. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "JALTER07",
@@ -17551,7 +17551,7 @@ const WORK_CATALOG = [
       },
       {
         "id": "JALTER08",
-        "title": "잔느 얼터 08 · 수족관 터널 유리에 팔 올리고 가슴 밀착 김 서린 숨",
+        "title": "잔느 얼터 08 · 수족관 터널 유리에 손 짚고 기댄 김 서린 숨",
         "category": "잔느 얼터",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
@@ -17560,7 +17560,7 @@ const WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jeanne d'arc \\(alter\\) \\(fate\\), fate/grand order, short silver-white hair, golden-amber eyes, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Viewed from the water side of a curved aquarium tunnel, a passing manta ray's shadow sliding over her, she leans into the glass with both palms flat above her head and her bust pressed against the pane through a black silk blouse with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a black lace-trim camisole, and black wide-leg trousers, cheek turned sideways on the cool glass, a small circle of fog from her breath, eyes squeezed half shut with a scowling flustered blush, lips parted, rippling blue water light across her skin, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jeanne d'arc \\(alter\\) \\(fate\\), fate/grand order, short silver-white hair, golden-amber eyes, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Viewed from the water side of a curved aquarium tunnel, a passing manta ray's shadow sliding over her, she leans toward the glass with one palm flat on the pane, wearing a black silk blouse with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque black lace-trim camisole, and black wide-leg trousers, cheek turned sideways on the cool glass, a small circle of fog from her breath, narrowed eyes with a scowling flustered blush, lips parted, rippling blue water light across her skin, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       }
     ]
   },
@@ -17775,7 +17775,7 @@ const WORK_CATALOG = [
       },
       {
         "id": "MISATO05",
-        "title": "미사토 05 · 맥주캔과 남자 벨트 남은 부엌 담요 두른 저녁",
+        "title": "미사토 05 · 맥주캔과 남자 손목시계 남은 부엌 담요 두른 저녁",
         "category": "미사토",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
@@ -17784,7 +17784,7 @@ const WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, katsuragi misato, neon genesis evangelion, long purple hair, brown eyes, silver cross necklace, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The lazy evening after a long date in a cramped city apartment kitchen, two beer cans and a man's leather belt left on the counter, she leans against the fridge wrapped in a thick opaque cream wool blanket drawn snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, holding a cold can to her flushed cheek with a knowing smirk, tasteful non-explicit framing, both breasts and nipples completely hidden under the blanket, the blanket stays tucked firmly in place. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, katsuragi misato, neon genesis evangelion, long purple hair, brown eyes, silver cross necklace, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The lazy evening after a long date in a cramped city apartment kitchen, two beer cans and a man's wristwatch left on the counter, she leans against the fridge wrapped in a thick opaque cream wool blanket drawn snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, holding a cold can to her flushed cheek with a knowing smirk, tasteful non-explicit framing, both breasts and nipples completely hidden under the blanket, the blanket stays tucked firmly in place. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "MISATO06",
@@ -17797,7 +17797,7 @@ const WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, katsuragi misato, neon genesis evangelion, long purple hair, brown eyes, silver cross necklace, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Glimpsed from outside a steamy bathroom, the door cracked open with her blouse draped over the towel rail by the door, she stands behind a fogged glass shower screen as a hazy silhouette with a thick opaque white bath towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, flushed and breathless, peering out through a wiped streak with a startled look, soft amber nightlight, tasteful non-explicit framing, both breasts and nipples completely hidden under the towel, the towel stays tucked firmly in place. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, katsuragi misato, neon genesis evangelion, long purple hair, brown eyes, silver cross necklace, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Glimpsed from outside a steamy bathroom, the door cracked open with her blouse draped over the towel rail by the door, she stands behind a fogged glass shower screen as a hazy silhouette with a thick opaque white bath towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, flushed, peering out through a wiped streak with a startled look, soft amber nightlight, tasteful non-explicit framing, both breasts and nipples completely hidden under the towel, the towel stays tucked firmly in place. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "MISATO07",
@@ -17915,7 +17915,7 @@ const WORK_CATALOG = [
           "가시공주",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yor forger, spy x family, long straight black hair, red eyes, gold hairband, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, worm's-eye angle beside a fountain in a breezy city park, wearing a fitted black knit top and flared black knee-length skirt fluttering just above the knee in the wind over sheer black pantyhose, a grocery bag in one hand while the other hurriedly holds down the hem, startled wide eyes and deep embarrassed blush, golden morning light, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yor forger, spy x family, long straight black hair, red eyes, gold hairband, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, eye-level angle beside a fountain in a breezy city park, wearing a fitted black knit top and flared black knee-length skirt fluttering just above the knee in the wind over sheer black pantyhose, a grocery bag in one hand while the other hurriedly holds down the hem, startled wide eyes and deep embarrassed blush, golden morning light, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       },
       {
         "id": "YOR07",
@@ -17945,7 +17945,7 @@ const WORK_CATALOG = [
       },
       {
         "id": "YOR09",
-        "title": "요르 포저 09 · 촛불 아래 반듯이 누워 베개 끝 쥔 가쁜 숨",
+        "title": "요르 포저 09 · 촛불 아래 반듯이 누워 베개 끝에 팔 올린 나른한 얼굴",
         "category": "요르 포저",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
@@ -17954,7 +17954,7 @@ const WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yor forger, spy x family, long straight black hair, red eyes, gold hairband, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Sprawled on her back across a tangled duvet seen from a low side angle, wearing a fully buttoned long-sleeved black silk pajama shirt and long black silk pajama pants, eyes half closed and glossy, lips parted in a shallow trembling breath, crimson blush spreading over her cheeks, sweat beading along her collarbone, one arm flung above her head gripping the pillow edge, the duvet slid half off the bed, flickering candlelight from the nightstand, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yor forger, spy x family, long straight black hair, red eyes, gold hairband, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Sprawled on her back across a tangled duvet seen from a low side angle, wearing a fully buttoned long-sleeved black silk pajama shirt and long black silk pajama pants, eyes half closed and dreamy, lips parted in a soft sleepy sigh, crimson blush spreading over her cheeks, loose hair fanned across the pillow, one arm resting lazily above her head on the pillow edge, the duvet slid half off the bed, flickering candlelight from the nightstand, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       },
       {
         "id": "YOR10",
@@ -18003,7 +18003,7 @@ const WORK_CATALOG = [
           "애니이식",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, raiden shogun, genshin impact, long braided purple hair, violet eyes, mole under eye, obi, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. bright sunlit pavilion window backdrop, voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves wearing a figure-hugging deep violet silk qipao embroidered with silver plum-blossom and lightning motifs and high side slits, kneeling elegantly on a red lacquered floor cushion as she pours tea from a celadon pot, sheer smoky-lavender stockings, seen from a high side angle, calm downcast eyes with a faint serene smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, raiden shogun, genshin impact, long braided purple hair, violet eyes, mole under eye, obi, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. bright sunlit pavilion window backdrop, voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves wearing a figure-hugging deep violet silk qipao embroidered with silver plum-blossom and lightning motifs and side slits up to mid-thigh, kneeling elegantly on a red lacquered floor cushion as she pours tea from a celadon pot, sheer smoky-lavender stockings, seen from a high side angle, calm downcast eyes with a faint serene smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       },
       {
         "id": "FURINA01",
@@ -18363,7 +18363,7 @@ const WORK_CATALOG = [
           "폰타인",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, navia \\(genshin impact\\), genshin impact, long wavy blonde hair, blue eyes, wide feathered hat, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, over-the-shoulder view, sunny French-style bedroom with floral wallpaper and an open balcony door letting in breezy morning light, sitting on the edge of a white brass bed while pinning up her hair with both hands, wearing a pale blue satin blouse with white lace ruffles, top two buttons undone showing collarbone and subtle cleavage and buttoned below the chest, soft white lounge shorts, and an opaque champagne satin robe, white lace curtains billowing, bright cheerful smile at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, navia \\(genshin impact\\), genshin impact, long wavy blonde hair, blue eyes, wide feathered hat, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, over-the-shoulder view, sunny French-style bedroom with floral wallpaper and an open balcony door letting in breezy morning light, sitting on the edge of a white brass bed while pinning up her hair with both hands, wearing a pale blue satin blouse with white lace ruffles, top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque white camisole, soft white lounge shorts, and an opaque champagne satin robe, white lace curtains billowing, bright cheerful smile at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       },
       {
         "id": "FURINA04",
@@ -18689,7 +18689,7 @@ const WORK_CATALOG = [
       },
       {
         "id": "GANYU07",
-        "title": "감우 07 · 다다미 장지문 기대 이불 감고 숨 고르는 수줍은 시선",
+        "title": "감우 07 · 다다미 장지문 기대 이불 감고 수줍은 시선",
         "category": "감우",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
@@ -18698,11 +18698,11 @@ const WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ganyu \\(genshin impact\\), genshin impact, long pale blue hair, curved red-black horns, violet-gold eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Leaning against a paper sliding door on a tatami floor, knees drawn up inside a thick opaque cream futon quilt wrapped snugly around her body from her armpits down to her ankles and tucked firmly under both arms like a strapless dress, a hairpin and a teacup knocked over beside her, a faint sheen on her neck, cheeks flushed as she catches her breath with lips parted and a shy dazed glance at the viewer, soft dawn light, tasteful non-explicit framing, both breasts and nipples completely hidden under the futon quilt, the futon quilt stays tucked firmly in place. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ganyu \\(genshin impact\\), genshin impact, long pale blue hair, curved red-black horns, violet-gold eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Leaning against a paper sliding door on a tatami floor, knees drawn up inside a thick opaque cream futon quilt wrapped snugly around her body from her armpits down to her ankles and tucked firmly under both arms like a strapless dress, a hairpin and a teacup knocked over beside her, loose strands of hair falling across her neck, cheeks flushed with a shy flustered glance at the viewer, soft dawn light, tasteful non-explicit framing, both breasts and nipples completely hidden under the futon quilt, the futon quilt stays tucked firmly in place. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "RAIDEN09",
-        "title": "라이덴 쇼군 09 · 다다미방 장지문 짚고 어깨 흘러내린 기모노 젖은 눈",
+        "title": "라이덴 쇼군 09 · 다다미방 장지문 짚고 어깨 흘러내린 기모노 수줍은 눈빛",
         "category": "라이덴 쇼군",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
@@ -18711,11 +18711,11 @@ const WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, raiden shogun, genshin impact, long braided purple hair, violet eyes, mole under eye, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Seen from slightly above in a dim tatami room, she kneels forward bracing both hands against a paper shoji screen, wearing a violet silk kimono loosened and slipping off one shoulder over a fitted opaque deep violet camisole, its obi still tied firmly at her waist and its long skirt covering her legs down to her ankles, head turned back over her shoulder with glistening teary eyes, flushed cheeks, parted trembling lips and loose strands clinging to her damp neck, the screen trembling under her palms, warm lantern glow behind her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, raiden shogun, genshin impact, long braided purple hair, violet eyes, mole under eye, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Seen from slightly above in a dim tatami room, she kneels beside a paper shoji screen with one hand resting on its frame, wearing a violet silk kimono loosened and slipping off one shoulder over a fitted opaque deep violet camisole, its obi still tied firmly at her waist and its long skirt covering her legs down to her ankles, head turned back over her shoulder with a shy flustered glance, flushed cheeks and loose strands falling across her neck, warm lantern glow behind her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "ARLECCHINO09",
-        "title": "아를레키노 09 · 벨벳 암체어 손등으로 입 막은 클로즈업",
+        "title": "아를레키노 09 · 벨벳 암체어 손등으로 미소 가린 클로즈업",
         "category": "아를레키노",
         "shot": "closeup",
         "ratio": "2:3 (832×1248)",
@@ -18724,7 +18724,7 @@ const WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Close shot from a low side angle, her cheek pressed against the arm of a dark velvet armchair, the back of her hand pressed over her mouth to hide a rare smile, the other hand digging into the upholstery, wearing a black silk blouse fully buttoned up to its high collar, wet lashes and hazy half-lidded eyes cutting toward the viewer, a stray strand caught on her flushed lips, flickering candlelight, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Close shot from a low side angle, her cheek resting against the arm of a dark velvet armchair, the back of her hand pressed over her mouth to hide a rare smile, the other hand resting on the upholstery, wearing a black silk blouse fully buttoned up to its high collar, long lashes and amused half-lidded eyes cutting toward the viewer, a stray strand falling across her cheek, flickering candlelight, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       },
       {
         "id": "NAVIA08",
@@ -20215,7 +20215,7 @@ const WORK_CATALOG = [
       },
       {
         "id": "MOTOKO08",
-        "title": "쿠사나기 모토코 08 · 가죽 소파 등받이 쥐고 네온 빛 숨 고르기",
+        "title": "쿠사나기 모토코 08 · 가죽 소파 등받이 팔 걸치고 네온 빛 뒤돌아보기",
         "category": "쿠사나기 모토코",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
@@ -20224,7 +20224,7 @@ const WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kusanagi motoko, ghost in the shell, short dark indigo bob hair, crimson-violet eyes, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Over-the-shoulder view, sitting sideways on a leather couch with one hand clutching its backrest and the other gripping a cushion, an unzipped black jacket slipping off one shoulder over a fitted opaque dark tank top and black cargo pants, glancing back with a flushed face, half-lidded watery eyes and parted lips catching her breath, sweat-beaded neck, blue neon city glow through the blinds, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kusanagi motoko, ghost in the shell, short dark indigo bob hair, crimson-violet eyes, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Over-the-shoulder view, sitting sideways on a leather couch with one arm draped along its backrest and a cushion hugged in her lap, an unzipped black jacket slipping off one shoulder over a fitted opaque dark tank top and black cargo pants, glancing back with a faint blush, a cool half-lidded gaze and a slight smirk, loose strands falling across her neck, blue neon city glow through the blinds, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       },
       {
         "id": "MOTOKO09",
@@ -20402,7 +20402,7 @@ const WORK_CATALOG = [
           "애니이식",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, faye valentine, short dark violet bob hair, green eyes, yellow headband, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, cool silver moonlight and a single bare bulb in a dim industrial loft, lounging sideways in a cracked vintage leather armchair in a black satin shirt completely unbuttoned and hanging wide open over a fitted opaque black lace-trim camisole, long black satin ribbons tied at her wrists with loose ends trailing over the armrest, a fitted black pencil skirt riding up slightly to mid-thigh as she sits with her legs tightly crossed, slightly low three-quarter angle as she blows a pink bubble-gum bubble, lazy half-lidded gaze, and a confident smirk, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, faye valentine, short dark violet bob hair, green eyes, yellow headband, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, cool silver moonlight and a single bare bulb in a dim industrial loft, lounging sideways in a cracked vintage leather armchair in a black satin shirt completely unbuttoned and hanging wide open over a fitted opaque black lace-trim camisole, a long black satin ribbon bow at her collar with loose ends trailing over the armrest, a fitted black pencil skirt riding up slightly to mid-thigh as she sits with her legs tightly crossed, slightly low three-quarter angle as she blows a pink bubble-gum bubble, lazy half-lidded gaze, and a confident smirk, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       },
       {
         "id": "FAYE06",
@@ -20428,11 +20428,11 @@ const WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, faye valentine, cowboy bebop, short dark violet bob hair, green eyes, yellow headband, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. A taxi's back door swings open at a neon-lit curb to reveal her hastily composing herself, dabbing smeared lipstick with a tissue over her compact mirror, one earring missing, her fitted opaque red satin cocktail dress sitting neatly in place with one thin strap slipped off her shoulder, her legs tightly crossed on the seat, a crumpled men's jacket on the seat beside her, startled flushed glance at the viewer, rain-streaked windows, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, faye valentine, cowboy bebop, short dark violet bob hair, green eyes, yellow headband, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. A taxi's back door swings open at a neon-lit curb to reveal her hastily composing herself, dabbing smeared lipstick with a tissue over her compact mirror, one earring missing, her fitted opaque red satin cocktail dress sitting neatly in place with one thin strap slightly askew on her shoulder, her legs tightly crossed on the seat, a crumpled men's jacket on the seat beside her, startled flushed glance at the viewer, rain-streaked windows, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       },
       {
         "id": "FAYE08",
-        "title": "페이 발렌타인 08 · 우주선 선실 벽에 기대 시트 움켜쥔 숨찬 얼굴",
+        "title": "페이 발렌타인 08 · 우주선 선실 벽에 기대 시트 두른 멋쩍은 미소",
         "category": "페이 발렌타인",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
@@ -20441,7 +20441,7 @@ const WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, faye valentine, cowboy bebop, short dark violet bob hair, green eyes, yellow headband, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Seen from slightly above in a cramped spaceship cabin lit by blinking console lights, she slumps back against the metal bulkhead in a thick opaque crumpled white bedsheet wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, clutching its edge to her chest, flushed face, breathless parted lips, dazed glassy eyes, sweat-damp hair stuck to her forehead, a yellow jacket tossed over a pipe beside her, tasteful non-explicit framing, both breasts and nipples completely hidden under the bedsheet, the bedsheet stays tucked firmly in place. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, faye valentine, cowboy bebop, short dark violet bob hair, green eyes, yellow headband, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Seen from slightly above in a cramped spaceship cabin lit by blinking console lights, she leans back against the metal bulkhead in a thick opaque crumpled white bedsheet wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, holding its tucked edge at her chest, a faint blush, a sheepish lopsided smile, messy hair falling over her forehead, a yellow jacket tossed over a pipe beside her, tasteful non-explicit framing, both breasts and nipples completely hidden under the bedsheet, the bedsheet stays tucked firmly in place. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "FAYE09",
@@ -20454,7 +20454,7 @@ const WORK_CATALOG = [
           "속옷",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, faye valentine, cowboy bebop, short dark violet bob hair, green eyes, yellow headband, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Upper body from a low angle in a smoky casino lounge, she snaps a black suspender strap against her shoulder with a flick of her thumb, wearing a fitted yellow blouse with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a black lace-trim camisole, an unzipped red jacket draped off both arms, a playing card held between two fingers, shooting the viewer a sly wink and a crooked smirk, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, faye valentine, cowboy bebop, short dark violet bob hair, green eyes, yellow headband, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Upper body from a low angle in a smoky casino lounge, she snaps a black suspender strap against her shoulder with a flick of her thumb, wearing a fitted yellow blouse with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque black lace-trim camisole, an unzipped red jacket draped off both arms, a playing card held between two fingers, shooting the viewer a sly wink and a crooked smirk, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       }
     ]
   },
@@ -20968,7 +20968,7 @@ const WORK_CATALOG = [
           "애니이식",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, tifa lockhart, final fantasy vii, long straight black hair, crimson eyes, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, from above, warm amber bar lighting after closing time, high-angle shot as she leans forward across a polished wooden bar counter, wearing a black satin dress shirt with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a crimson lace-trim camisole, a dark leather knee-length skirt and sheer black tights, a cocktail shaker resting by her elbow, teasing upward gaze through long lashes with soft blush and a half smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, tifa lockhart, final fantasy vii, long straight black hair, crimson eyes, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, from above, warm amber bar lighting after closing time, high-angle shot as she leans forward across a polished wooden bar counter, wearing a black satin dress shirt with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque crimson lace-trim camisole, a dark leather knee-length skirt and sheer black tights, a cocktail shaker resting by her elbow, teasing upward gaze through long lashes with soft blush and a half smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       },
       {
         "id": "TIFA03",
@@ -21631,7 +21631,7 @@ const WORK_CATALOG = [
       },
       {
         "id": "YINLIN07",
-        "title": "음림 07 · 바닷가 주차장 SUV 뒷창 두 손 짚고 김 서린 숨",
+        "title": "음림 07 · 바닷가 주차장 SUV 뒷창 김 서린 유리에 하트 그리기",
         "category": "음림",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
@@ -21640,7 +21640,7 @@ const WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yinlin \\(wuthering waves\\), wuthering waves, long wavy crimson red hair, emerald green eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Seen from outside the fogged rear window of an SUV parked at a dark seaside lot, she is pressed against the glass from inside with both palms spread flat, wearing a fitted dark grey blouse with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a black lace-trim camisole, forehead near the glass as her breath fogs it, leaning forward against the window, flushed face, hazy half-lidded teary eyes and parted lips, a lighthouse beam sweeping through the rain, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yinlin \\(wuthering waves\\), wuthering waves, long wavy crimson red hair, emerald green eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Seen from outside the fogged rear window of an SUV parked at a dark seaside lot, she sits inside drawing a small heart on the fogged glass with one fingertip, wearing a fitted dark grey blouse with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque black lace-trim camisole, her chin resting on her other hand, a faint blush and a playful half-lidded smile at the viewer, a lighthouse beam sweeping through the rain, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       },
       {
         "id": "CHANGLI07",
@@ -21653,11 +21653,11 @@ const WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, changli \\(wuthering waves\\), wuthering waves, long ivory-white hair with crimson tips, amber-red eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. A quiet executive elevator stopped between floors, the red emergency light glowing and a briefcase spilled open at her feet, she leans back against the mirrored wall slipping a high heel back on, blazer hanging off one shoulder over a silk blouse buttoned up to the collar and neatly tucked into a fitted black knee-length pencil skirt, hair tousled, catching her breath with a flushed smirk, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, changli \\(wuthering waves\\), wuthering waves, long ivory-white hair with crimson tips, amber-red eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. A quiet executive elevator stopped between floors, the red emergency light glowing and a briefcase spilled open at her feet, she leans back against the mirrored wall slipping a high heel back on, blazer hanging off one shoulder over a silk blouse buttoned up to the collar and neatly tucked into a fitted black knee-length pencil skirt, hair tousled, a faint blush and a knowing smirk, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       },
       {
         "id": "YINLIN08",
-        "title": "음림 08 · 촛불 벨벳 체이스 무릎 꿇고 로브 허리끈 들어올리기",
+        "title": "음림 08 · 촛불 벨벳 체이스 무릎 꿇은 크림슨 실크 로브",
         "category": "음림",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
@@ -21666,11 +21666,11 @@ const WORK_CATALOG = [
           "속옷",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yinlin \\(wuthering waves\\), wuthering waves, long wavy crimson red hair, emerald green eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Kneeling on a velvet chaise by candlelight in a long crimson silk robe tied firmly closed at the waist over matching long silk pajama pants, she slips a thumb under the sash tie at her hip and lifts its loose end, a lace shawl pooled behind her, high-angle full-length view, sly head-tilted smile at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yinlin \\(wuthering waves\\), wuthering waves, long wavy crimson red hair, emerald green eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Kneeling on a velvet chaise by candlelight in a long crimson silk robe tied firmly closed at the waist over matching long silk pajama pants, she rests one hand on the firmly knotted sash at her waist, a lace shawl pooled behind her, high-angle full-length view, sly head-tilted smile at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       },
       {
         "id": "CHANGLI08",
-        "title": "장리 08 · 큰 소용돌이 막대사탕 혀로 핥기",
+        "title": "장리 08 · 큰 소용돌이 막대사탕 든 장난스러운 눈빛",
         "category": "장리",
         "shot": "closeup",
         "ratio": "2:3 (832×1248)",
@@ -21679,7 +21679,7 @@ const WORK_CATALOG = [
           "속옷",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, changli \\(wuthering waves\\), wuthering waves, long ivory-white hair with crimson tips, amber-red eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Close shot, wearing a high-collared crimson silk blouse buttoned to the throat, she licks a large swirl lollipop with her tongue out, glancing up at the viewer with half-lidded eyes, a glossy shine on her lips, bright candy colors, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, changli \\(wuthering waves\\), wuthering waves, long ivory-white hair with crimson tips, amber-red eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Close shot, wearing a high-collared crimson silk blouse buttoned to the throat, she holds a large swirl lollipop beside her cheek, glancing up at the viewer with a playful half-lidded smile, a glossy shine on her lips, bright candy colors, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       },
       {
         "id": "CANTARELLA07",
@@ -21692,7 +21692,7 @@ const WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, cantarella \\(wuthering waves\\), wuthering waves, long wavy lavender-violet hair, serene purple eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Standing by a tall window, someone off-frame tugs at the thick opaque lilac curtain wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, and she pins it to her chest with one hand, bare shoulders and arms exposed in silver moonlight, narrowed eyes and a pouting huff at the viewer, a vase of lilies on the sill, tasteful non-explicit framing, both breasts and nipples completely hidden under the curtain, the curtain stays tucked firmly in place. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, cantarella \\(wuthering waves\\), wuthering waves, long wavy lavender-violet hair, serene purple eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Standing by a tall window in a thick opaque lilac curtain wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, resting one hand on its tucked edge at her chest, bare shoulders and arms exposed in silver moonlight, narrowed eyes and a pouting huff at the viewer, a vase of lilies on the sill, tasteful non-explicit framing, both breasts and nipples completely hidden under the curtain, the curtain stays tucked firmly in place. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ],
     "cinematic": []
@@ -21762,7 +21762,7 @@ const WORK_CATALOG = [
           "신규",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, aqua \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blue hair, half updo, loop hair ornament, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. On a lakeside dock at golden sunset, she crouches behind a big blue beach umbrella tilted toward the viewer so only her bare shoulders, knees and feet peek out around it, wearing an open white linen shirt over a fitted opaque high-neck frilly blue one-piece swimsuit with denim shorts, poking her head out over the top with a bright wink and a thumbs-up, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, aqua \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blue hair, half updo, loop hair ornament, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. On a lakeside dock at golden sunset, she crouches behind a big blue beach umbrella tilted toward the viewer so only her shoulders, knees and bare feet peek out around it, wearing an open white linen shirt over an opaque full-coverage frilly blue bikini with denim shorts, poking her head out over the top with a bright wink and a thumbs-up, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "DARKNESS01",
@@ -21790,7 +21790,7 @@ const WORK_CATALOG = [
       },
       {
         "id": "DARKNESS03",
-        "title": "다크니스 03 · 눈 내리는 창가 소파 틴셀 묶인 손목",
+        "title": "다크니스 03 · 눈 내리는 창가 소파 틴셀 늘어뜨린 산타 드레스",
         "category": "다크니스",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
@@ -21866,7 +21866,7 @@ const WORK_CATALOG = [
       },
       {
         "id": "WIZ04",
-        "title": "위즈 04 · 화장대 앞 보라 레이스 스타킹 벗기",
+        "title": "위즈 04 · 화장대 앞 보라 레이스 스타킹 신기",
         "category": "위즈",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
@@ -21875,7 +21875,7 @@ const WORK_CATALOG = [
           "신규",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, wiz \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long wavy brown hair, hair over one eye, dark brown eyes, voluptuous gentle woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Sitting at a vanity stool in a lamplit bedroom with one foot propped on a dresser drawer, she tugs a lacy dark-purple stocking off her toes, a loose lavender cardigan sliding off one shoulder over a fitted opaque lavender camisole and a long skirt riding up slightly above the knee, smiling shyly at her reflection, warm golden lamplight, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, wiz \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long wavy brown hair, hair over one eye, dark brown eyes, voluptuous gentle woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Sitting at a vanity stool in a lamplit bedroom with one foot propped on a dresser drawer, she smooths a lacy dark-purple stocking up over her calf, a loose lavender cardigan sliding off one shoulder over a fitted opaque lavender camisole and a long skirt riding up slightly above the knee, smiling shyly at her reflection, warm golden lamplight, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       },
       {
         "id": "YUNYUN01",
@@ -21949,7 +21949,7 @@ const WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, wiz \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long wavy brown hair, hair over one eye, dark brown eyes, voluptuous gentle woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Sitting on a fluffy rug before a crackling fireplace with her knees up and both bare soles turned toward the camera, a thick opaque wool blanket wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, clear, thin liquid leaking in drops over her soles and toes, holding the bottle up in a flustered panic with an apologetic smile, warm firelight, tasteful non-explicit framing, both breasts and nipples completely hidden under the wool blanket, the wool blanket stays tucked firmly in place. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, wiz \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long wavy brown hair, hair over one eye, dark brown eyes, voluptuous gentle woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Sitting on a fluffy rug before a crackling fireplace with her knees drawn up together and both bare soles turned toward the camera, a thick opaque wool blanket wrapped snugly around her body from her armpits down to her ankles and tucked firmly under both arms like a strapless dress, clear, thin liquid leaking in drops over her soles and toes, holding the bottle up in a flustered panic with an apologetic smile, warm firelight, tasteful non-explicit framing, both breasts and nipples completely hidden under the wool blanket, the wool blanket stays tucked firmly in place. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "DARKNESS06",
@@ -21962,7 +21962,7 @@ const WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, darkness \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blonde hair, high ponytail, black hair ribbon, blue eyes, voluptuous tall knight woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. On a gusty sailboat deck, the big thick opaque white terrycloth towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, its long loose end flaring out behind her like a sail, she grips the tucked edge at her chest with one hand and holds a coiled rope with the other, low wide angle, flushed yet thrilled grin, bright midday sky, tasteful non-explicit framing, both breasts and nipples completely hidden under the terrycloth towel, the terrycloth towel stays tucked firmly in place. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, darkness \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blonde hair, high ponytail, black hair ribbon, blue eyes, voluptuous tall knight woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. On a gusty sailboat deck, the big thick opaque white terrycloth towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, a separate long beach towel draped over her shoulders flaring out behind her like a sail, she grips the tucked edge at her chest with one hand and holds a coiled rope with the other, low wide angle, flushed yet thrilled grin, bright midday sky, tasteful non-explicit framing, both breasts and nipples completely hidden under the terrycloth towel, the terrycloth towel stays tucked firmly in place. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "AQUA06",
@@ -21992,7 +21992,7 @@ const WORK_CATALOG = [
       },
       {
         "id": "WIZ08",
-        "title": "위즈 08 · 가게 창고 간이침대 손수건으로 입 막는 POV",
+        "title": "위즈 08 · 가게 창고 간이침대 손수건으로 미소 가리는 POV",
         "category": "위즈",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
@@ -22001,7 +22001,7 @@ const WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, wiz \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long wavy brown hair, hair over one eye, dark brown eyes, voluptuous gentle woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Overhead POV, she lies back on a narrow cot in a cluttered shop storeroom among stacked potion crates, pressing a folded handkerchief to her mouth with both hands, eyes teary and tightly shut, brows knitted in distress, warm blush, wearing a long-sleeved lavender pajama shirt with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque camisole, and long pajama pants, her shoulders lifted off the thin mattress, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, wiz \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long wavy brown hair, hair over one eye, dark brown eyes, voluptuous gentle woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Overhead POV, she lies back on a narrow cot in a cluttered shop storeroom among stacked potion crates, holding a folded handkerchief up to her lips with both hands to hide a shy smile, a warm blush, wearing a long-sleeved lavender pajama shirt with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque camisole, and long pajama pants, her hair fanned out over the thin mattress, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
       },
       {
         "id": "DARKNESS07",
