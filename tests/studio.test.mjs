@@ -585,8 +585,8 @@ test('성인 토글을 켜면 성인 카드만, 끄면 일반 카드만 보이�
   await toggle.click();
   assert.equal(await toggle.getAttribute('aria-checked'), 'true');
   const adultIds = await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts();
-  assert.equal(adultIds.length, 52);
-  assert(adultIds.every(id => /^SA\d{2}$/.test(id)));
+  assert.equal(adultIds.length, 104);
+  assert(adultIds.every(id => /^(SA\d{2}|SERA-X\d{2})$/.test(id)));
   assert.deepEqual(
     await page.locator('#style-picker button').evaluateAll(nodes => nodes.map(node => node.value)),
     ['semireal', 'lineart', 'prettyline', 'anime']

@@ -698,6 +698,838 @@ const ADULT_PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, dramatic low POV angle from a bed, she leans over the viewer on all fours in a tight white nurse cosplay dress unzipped low over deep cleavage, nurse cap, white thigh-high stockings with garters, a stethoscope dangling from one hand, grinning down with a flushed wicked smile, a glowing heart-shaped tattoo above her cleavage, dim pink light, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X01",
+        "title": "세라 성인 01 · 정전된 거실 촛불 들고 무릎 꿇은 블랙 새틴 란제리",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "SERA",
+          "반실사",
+          "란제리",
+          "촛불"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, power outage on a stormy night in her living room, high angle, kneeling on a thick cream rug at the center of the frame holding a lit pillar candle in both hands at chest height, wearing a black satin balconette bra with opaque cups, matching high-waist satin briefs and a black garter belt with sheer stockings, the dead TV screen and a tipped-over phone flashlight on the coffee table behind her, flustered startled glance up at the viewer as the flame lights her face from below, deep shadows and warm candlelight on her collarbone, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X02",
+        "title": "세라 성인 02 · 새벽 세 시 호텔 미니바 불빛 앞 쪼그려 앉은 라벤더 새틴",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "SERA",
+          "반실사",
+          "미니바",
+          "한밤"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a dark hotel room at three in the morning, low side angle, crouching on the carpet in front of an open minibar fridge at the right of the frame, its cold white interior light washing over her, wearing a lavender satin bralette with opaque cups and matching tap shorts, a sheer lavender robe sliding down to both elbows, a tiny bottle of sparkling water in one hand and a chocolate bar between her teeth, caught mid-bite with a guilty sleepy half-lidded look over her shoulder at the viewer, the rest of the room in deep blue shadow, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X03",
+        "title": "세라 성인 03 · 파리 호텔 스위트 룸서비스 카트 맞는 아이보리 시스루 로브",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "SERA",
+          "반실사",
+          "룸서비스",
+          "아침"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a sunlit Parisian hotel suite at breakfast time, seen through the open doorway from the corridor, she holds the tall white door open with one hand while a silver room service cart with croissants, a coffee pot and a single rose stands in the foreground, wearing a sheer ivory chiffon robe loosely belted over a white lace plunge bra with opaque lined cups and matching lace briefs, bare feet on herringbone parquet, one knee bent inward, smug amused smile as if she forgot what she was wearing, soft morning window light behind her, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X04",
+        "title": "세라 성인 04 · 부두아르 촬영장 사과상자 위 어깨끈 고쳐 매는 더치 앵글",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "SERA",
+          "반실사",
+          "촬영장",
+          "가터"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a boudoir photo studio with a large octagonal softbox on the left and a grey paper backdrop, Dutch angle, she sits sideways on a wooden apple box with her knees together, wearing a deep burgundy lace longline bra with opaque cups, matching high-cut briefs and burgundy suspender straps to sheer black stockings, adjusting a slipped shoulder strap with two fingers between shots, a camera on a tripod partly visible at the right frame edge, focused serene expression with lowered eyes, soft key light and a crisp edge highlight on her shoulder, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X05",
+        "title": "세라 성인 05 · 카바레 백스테이지 전구 거울 앞 립스틱 바르는 코르셋",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "SERA",
+          "반실사",
+          "백스테이지",
+          "거울"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, backstage dressing room of a cabaret theater before the show, over-the-shoulder shot from behind her left shoulder, she leans toward a vanity mirror framed with round glowing bulbs applying red lipstick with her mouth slightly open, wearing a black satin corset-style bustier with opaque cups, a garter belt and seamed black stockings, a feather boa draped over the chair back and a costume rack of sequined dresses behind her, her reflection showing a daring focused gaze locked on the viewer, warm bulb light on her face, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X06",
+        "title": "세라 성인 06 · 세탁실 돌아가는 세탁기 위 걸터앉은 남자 셔츠 & 민트 브라렛",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "SERA",
+          "반실사",
+          "세탁실",
+          "남자셔츠"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a small apartment laundry room on an overcast afternoon, she sits on top of a rumbling front-load washing machine against the left wall, legs dangling and crossed at the ankles, both palms braced on the machine edge, wearing only an oversized pale blue men's oxford shirt left unbuttoned over a mint-green cotton bralette with opaque cups and matching briefs, the rest of her clothes spinning in the round glass door beside her calf, a plastic laundry basket and detergent bottle on the shelf above, bored pouting face with puffed cheeks, flat grey window light, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X07",
+        "title": "세라 성인 07 · 폐관 후 도서관 사다리 까치발 시스루 블랙 로브",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "SERA",
+          "반실사",
+          "도서관",
+          "사다리"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a grand library after hours, low angle from the floor between towering oak bookshelves, she stands on tiptoe on the third rung of a brass rolling ladder reaching up for a leather-bound book on the top shelf, wearing a sheer black tulle robe open over a black lace bra with opaque lined cups, matching lace briefs and a thin garter belt, the robe hem trailing over the ladder rails, a green banker's lamp glowing on a reading table in the background, glancing down at the viewer with a shy embarrassed scowl as if caught, pale moonlight from a tall arched window, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X08",
+        "title": "세라 성인 08 · 네온 옥상 물탱크에 기댄 봄버 재킷 & 새틴 브라렛",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "SERA",
+          "반실사",
+          "옥상",
+          "네온"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a city rooftop at midnight under buzzing pink and cyan neon signs, from below, she leans back against a rusted water tank with one sneaker propped on it, wearing a glossy black satin bralette with opaque cups and high-waist satin briefs under an oversized olive bomber jacket hanging off both shoulders, a can of soda in her hand, chin tilted up with a cool daring smirk, neon reflections sliding across the satin, wet rooftop puddles reflecting the signs, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X09",
+        "title": "세라 성인 09 · 요트 선실 둥근 창 물빛 일렁이는 화이트 레이스",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "SERA",
+          "반실사",
+          "요트",
+          "물빛"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a teak-paneled yacht cabin in the late morning, wide shot from the cabin hatch steps, she lies on her side on the narrow V-berth propped on one elbow, wearing a white scalloped lace bra with opaque cups and matching lace briefs with a sheer white cover-up shirt open around her, rippling sunlight reflected from the sea through two round portholes dancing across her skin and the curved ceiling, a straw hat and a folded sailing chart on the shelf by her feet, lazy tender smile at the viewer, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X10",
+        "title": "세라 성인 10 · 블라인드 줄무늬 빛 피아노 의자 옆으로 앉은 미드나잇 블루",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "SERA",
+          "반실사",
+          "피아노",
+          "블라인드"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a quiet piano room in the late afternoon, eye-level medium shot, venetian blinds casting bold horizontal stripes of gold light across her body and the open lid of a black grand piano, she sits sideways on the piano bench with her back to the keys and one hand resting behind her on the keyboard, wearing a midnight-blue lace bra with opaque cups, a matching suspender belt and dark stockings, one leg stretched out and the other bent, biting her lower lip with a teasing look as if she just played a wrong note on purpose, sheet music scattered at her feet, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X11",
+        "title": "세라 성인 11 · 야간열차 침대칸 위층 엎드려 내려다보는 샴페인 슬립",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "SERA",
+          "반실사",
+          "침대열차",
+          "야간"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a night train sleeper cabin, low angle looking up from the lower berth, she lies on her stomach on the narrow upper berth with her chin propped on folded arms, peeking over the edge down at the viewer, wearing a sheer champagne slip over a nude-toned lace bra with opaque cups, one slip strap fallen off her shoulder, a small reading lamp glowing beside her and passing station lights streaking orange across the wood paneling, a paperback and a ticket stub tucked under the pillow, sleepy half-lidded smile, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X12",
+        "title": "세라 성인 12 · 온실 미스트에 젖은 셔츠 속 화이트 브라렛 숨찬 웃음",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "SERA",
+          "반실사",
+          "온실",
+          "젖은셔츠"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a glass greenhouse full of ferns and hanging orchids on an overcast day, medium shot from the aisle, the overhead misting system has just soaked her, she stands between two potting benches pushing wet hair back with both hands, a thin white cotton shirt clinging over a white bralette with opaque cups, droplets on her collarbone, a watering can tipped over at her feet, breathless laughing face with eyes squeezed shut, soft diffused green-tinted daylight, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X13",
+        "title": "세라 성인 13 · 드레스룸 거울 앞 롱라인 브라 후크 채우며 돌아서는",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "SERA",
+          "반실사",
+          "드레스룸",
+          "외출준비"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a walk-in closet lined with rows of evening dresses and shoe shelves lit by warm LED strips, eye-level wide shot, caught mid-turn in front of a full-length mirror as she reaches behind her back to fasten the hooks of a black longline lace bra with opaque cups, matching high-waist lace briefs, a red dress and a black dress laid over an ottoman in the foreground still undecided, glancing at the viewer over her turning shoulder with an indecisive pout, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X14",
+        "title": "세라 성인 14 · 프라이빗 상영관 벨벳 리클라이너 웅크린 에메랄드 슬립",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "SERA",
+          "반실사",
+          "상영관",
+          "슬립"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a private home cinema, three-quarter view from the next row, the projector beam cutting through the dark above her, she is curled up sideways in a deep red velvet recliner with her knees tucked under her, wearing an emerald satin slip over an emerald lace bra with opaque cups, a bowl of popcorn balanced on the armrest and a fleece blanket kicked onto the floor, flickering blue screen light washing over her face, surprised wide-eyed gasp at a scene on the screen, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X15",
+        "title": "세라 성인 15 · 포도밭 별장 파란 문틀에 기댄 로제 와인 새틴 슬립",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "SERA",
+          "반실사",
+          "포도밭",
+          "골든아워"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a stone vineyard cottage at golden hour, wide establishing shot, she leans against a weathered blue wooden doorframe with one bare foot crossed over the other, wearing an ivory satin slip dress over an ivory lace bra with opaque cups, one thin strap slipping, a glass of rosé wine in her hand, rows of grapevines and rolling hills glowing behind her, serene content smile with closed eyes tilted toward the sun, warm low backlight rimming her hair, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X16",
+        "title": "세라 성인 16 · 새벽 호숫가 캠핑밴 슬라이딩 도어 체크 셔츠 & 레드 레이스",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "SERA",
+          "반실사",
+          "캠핑밴",
+          "새벽"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a vintage camper van parked on a misty lakeshore at dawn, low angle from the pebbles, she sits in the open sliding side door with her bare feet on the step, wearing an oversized red-and-black flannel shirt open over a red lace bra with opaque cups and matching briefs, thick wool socks bunched at her ankles, both hands wrapped around a steaming enamel mug, a string of fairy lights and a rolled sleeping bag inside the van behind her, sleepy squinting smile, cool blue dawn light and warm lantern glow inside, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X17",
+        "title": "세라 성인 17 · 댄스 연습실 바에 다리 올린 블랙 레이스 테디",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "SERA",
+          "반실사",
+          "연습실",
+          "스트레칭"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, an empty dance studio with a wall-length mirror and a wooden barre, she stretches one leg up along the barre with her body leaning toward it, wearing a black lace teddy with opaque underwired cups, sheer black stockings and a loose knit wrap shrug around her shoulders, the mirror reflecting her stretched silhouette, a portable speaker and a water bottle on the floor, daring sidelong look at the viewer through the mirror, cool overcast light from high windows, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X18",
+        "title": "세라 성인 18 · 촛불 클로우풋 욕조 거품 위로 다리 든 두 번째 와인잔",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "SERA",
+          "반실사",
+          "거품목욕",
+          "촛불"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a candlelit bathroom with a white clawfoot tub, high angle, she reclines nude in a deep bubble bath with thick white foam piled up to her collarbone covering her chest completely and hiding everything below, one bare leg raised out of the bubbles with pointed toes, a glass of red wine in her hand and a second half-empty glass waiting on the tub rim, a man's loosened tie hanging on the towel rack behind, dozens of tea-light candles on the tiled ledge, smug satisfied smile with half-lidded eyes, warm flickering light, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X19",
+        "title": "세라 성인 19 · 삼나무 사우나 노크 소리에 수건 끌어당기는 당황",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "SERA",
+          "반실사",
+          "사우나",
+          "노크"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a dim cedar sauna, wide low-angle shot from the floor near the hot stones, she sits nude on the upper wooden bench with a small white towel held loosely against her front by one hand and draped across her lap, her other forearm pressed across her chest hiding both breasts completely, knees pressed tightly together and angled away, steam billowing from the hissing stones in the foreground, a wooden bucket and ladle beside her, startled flustered face turned toward the little glass door window where a dark silhouette has just knocked, sweat beads on her shoulders, amber sauna light, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X20",
+        "title": "세라 성인 20 · 누드 크로키 수업 모델 다리 꼬고 팔짱 낀 이젤 너머",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "SERA",
+          "반실사",
+          "누드크로키",
+          "이젤"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a university life-drawing studio, camera behind a row of wooden easels with charcoal sketches of her in the foreground, she poses nude on a stool draped with white cloth on a low platform, legs crossed tightly at the thigh hiding her lap, arms folded across her chest hiding both breasts completely, one shoulder lifted, chin raised with a composed serene expression but pink ears, north skylight casting soft cool light across her shoulders, a ticking timer on the floor, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X21",
+        "title": "세라 성인 21 · 암실 붉은 안전등 아래 인화지 줄 너머 가린 몸",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "SERA",
+          "반실사",
+          "암실",
+          "레드라이트"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a photography darkroom bathed in deep red safelight, eye-level medium shot, she stands nude behind a clothesline strung with dripping black-and-white prints, two large wet prints hanging exactly in front of her chest and a deep developing tray on the counter hiding her hips, her front hidden from view, bare shoulders and arms visible as she clips another print with a wooden peg, curious playful smile through the gap between photos, a man's denim shirt tossed over the enlarger, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X22",
+        "title": "세라 성인 22 · 배달 벨 소리에 현관문 뒤 숨어 얼굴만 내민",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "SERA",
+          "반실사",
+          "현관",
+          "배달"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, an apartment entryway at night, shot from the corridor, the front door opened only a hand's width, she hides nude behind the thick door with its edge pressed along her front so her chest and hips stay hidden from view, only her flushed face, one bare shoulder and one bare leg peeking out around the edge, a delivery courier's gloved hand offering a pizza box through the gap, her slip dress and heels abandoned on the floor behind her, mortified tight-lipped smile, warm hallway light against the dark apartment, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X23",
+        "title": "세라 성인 23 · 료칸 다다미 위 흘러내린 유카타 손수건으로 가린 정좌",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "SERA",
+          "반실사",
+          "료칸",
+          "유카타"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a ryokan room at dusk with sliding shoji doors open to a moss garden, three-quarter front view at tatami level, she kneels in seiza beside a low lacquered table, her indigo yukata fallen completely around her hips and pooled over her lap and hips, a folded white hand towel pressed to her chest under her forearm hiding both breasts completely, damp hair pinned up with a hairpin, a pot of green tea and two cups on the table, shy glance away toward the garden with a faint blush, soft lantern light mixing with blue dusk, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X24",
+        "title": "세라 성인 24 · 비 오는 오후 창가 벤치 무릎 끌어안은 졸린 눈",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "SERA",
+          "반실사",
+          "빗소리",
+          "창가"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a rainy afternoon at a deep window seat, three-quarter front view at seat height, raindrops streaming down the glass behind her, she sits nude hugging her knees tightly to her chest, her thighs and folded arms hiding her chest and lap completely, cheek resting on her knees, a knitted throw slipping off her back onto the cushion, a cooling cup of tea and an open sketchbook beside her bare feet, drowsy sleepy eyes on the viewer, cool grey window light with soft blue reflections, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X25",
+        "title": "세라 성인 25 · 심야 영상통화 노트북 앞 러그에 엎드린 윙크",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "SERA",
+          "반실사",
+          "영상통화",
+          "엎드림"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a teasing late-night video call seen from the laptop webcam on the floor, she lies nude on her stomach on a fluffy white rug propped on her forearms, her chest pressed flat against a big cushion hiding it completely, bare shoulders and the curve of her back behind her, ankles crossed in the air, one finger lifted toward the screen as if hovering over the end-call button, teasing wink and lopsided grin, warm fairy lights behind, laptop glow on her face, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X26",
+        "title": "세라 성인 26 · 대리석 세면대 너머 향수 뿌리는 외출 준비 로우앵글",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "SERA",
+          "반실사",
+          "외출준비",
+          "향수"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, getting ready in a marble bathroom, low angle from the countertop so the marble vanity edge and a row of perfume bottles hide everything below her waist, she stands nude spraying perfume behind her ear with one hand, her other forearm pressed across her chest hiding both breasts completely, wet hair combed back, a black cocktail dress hanging on the shower door behind her, half-lidded daring look down at the viewer, soft overhead vanity light, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X27",
+        "title": "세라 성인 27 · 설산 텐트 침낭 두르고 웃는 하얀 입김",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "SERA",
+          "반실사",
+          "눈",
+          "텐트"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a small dome tent pitched on a snowy mountain ridge on a winter night, eye-level view through the unzipped tent flap, she sits nude on a foam mat with her knees drawn up and pressed together, an open down sleeping bag wrapped around her shoulders and clutched together at her chest with one hand, her front hidden completely under the bundled bag and her knees, a steaming thermos cup in her other hand, a headlamp hanging from the tent ceiling, her ski jacket and thermal leggings tossed in a heap by the flap, snowflakes drifting in past the opening, a visible puff of breath, delighted bright laugh, warm headlamp glow inside and cold blue moonlight on the snow, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X28",
+        "title": "세라 성인 28 · 벨벳 안락의자 웅크려 기다리는 샴페인 & 문고리 넥타이",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "SERA",
+          "반실사",
+          "기다림",
+          "샴페인"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, waiting in a dim hotel suite, three-quarter view, she is curled up nude in a deep emerald velvet armchair with her knees drawn up and turned to the side, her crossed arms resting on her knees hiding her chest completely and her drawn-up thighs hiding her lap and hips, a champagne bottle chilling in a silver ice bucket with two flutes on the side table, the door left ajar in the background with a man's silk tie looped over its handle, impatient pouting look at the viewer, warm amber lamplight, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X29",
+        "title": "세라 성인 29 · 파티 귀가 현관 장미 꽃다발로 가린 흘러내린 드레스",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "SERA",
+          "반실사",
+          "귀가",
+          "꽃다발"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a late-night return from a gala in a marble apartment foyer, eye level, her sequined gown pooled around her ankles and stilettos kicked over, she stands nude clutching a huge bouquet of red roses against her front covering her from chest to upper thighs, her free arm laid across the top of the bouquet, bare shoulders and legs visible, tousled hair and slightly smudged mascara, tipsy breathless laugh, a single overhead pendant light and city lights through the glass door, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X30",
+        "title": "세라 성인 30 · 다음 날 아침 호텔 욕조 가장자리 다리 꼬고 양치",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "SERA",
+          "반실사",
+          "다음날아침",
+          "양치"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, the morning after in a hotel bathroom, slightly high angle, she sits nude on the wide edge of an empty white bathtub with a toothbrush held loosely at her lips, legs crossed tightly at the thigh hiding her lap, her free forearm laid across her chest hiding both breasts completely, a man's white dress shirt crumpled on the tiled floor and two toothbrushes in a glass on the sink, sleepy squinting grin, bright cool morning light from a frosted window, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X31",
+        "title": "세라 성인 31 · 허니문 스위트 장미 꽃잎 바닥에 누운 탑다운",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "SERA",
+          "반실사",
+          "장미꽃잎",
+          "허니문"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a honeymoon suite floor scattered thick with red rose petals, top-down view, she lies nude on her back among the petals, one forearm laid across her chest hiding both breasts completely, a thick heap of petals piled across her lap and hips, her thighs pressed together, her other hand tucked behind her head, a discarded white silk dress and a man's bow tie at the corner of the frame, tender dreamy smile up at the camera, soft golden lamp light, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X32",
+        "title": "세라 성인 32 · 한밤 채석장 연못 쇄골까지 잠긴 스키니 딥",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "SERA",
+          "반실사",
+          "스키니딥",
+          "달빛"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, skinny dipping in a quiet flooded stone quarry at midnight, eye level just above the water, she treads water nude with the dark water surface at her collarbone hiding everything below completely, wet hair slicked back, moonlight glittering on the ripples around her, her clothes and a flashlight left on a ledge of the pale cliff behind her, daring challenging grin as if inviting the viewer in, cold silver moonlight, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X33",
+        "title": "세라 성인 33 · 전구 조명 마당 해먹 밀짚모자로 가린 노을",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "SERA",
+          "반실사",
+          "해먹",
+          "밀짚모자"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a backyard garden at dusk under strings of warm bulb lights, high angle from beside the hammock, she lies nude in a woven cotton hammock strung between two trees, a wide straw sun hat laid over her chest hiding her breasts completely, the woven hammock fabric curling up over her hips and lap, one arm dangling over the hammock edge toward an open book on the grass, an iced drink on a tree stump, lazy half-lidded smile, purple dusk sky, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X34",
+        "title": "세라 성인 34 · 텅 빈 공연장 무대 스포트라이트 첼로 뒤 알몸 연주",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "SERA",
+          "반실사",
+          "첼로",
+          "무대"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, an empty concert hall stage under a single overhead spotlight, low wide angle from the front row, rows of red seats fading into darkness, she sits nude on a wooden chair playing a cello, the cello body held between her knees and pressed against her front hiding her chest and lap completely, bare shoulders and arms visible with the bow mid-stroke, a long black gown draped over the empty chair beside her, eyes closed in absorbed serene bliss, dramatic top light and deep shadows, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X35",
+        "title": "세라 성인 35 · 키 큰 해바라기밭 꽃 사이 숨바꼭질 알몸",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "SERA",
+          "반실사",
+          "해바라기",
+          "숨바꼭질"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a towering sunflower field on a hot summer afternoon, slightly low angle, she stands nude between the tall stalks with large sunflower heads and broad leaves directly in front of her chest and hips covering them completely, she parts two stalks beside her face with her hands to peek out, a sundress hanging on a stalk behind her, playful hide-and-seek grin, bright sun and dappled green shadows, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X36",
+        "title": "세라 성인 36 · 펜트하우스 아일랜드 식탁 위스키 두 잔 따르는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "SERA",
+          "반실사",
+          "펜트하우스",
+          "위스키"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a penthouse at night, rear view from the living room sofa, she stands nude at a black marble kitchen island with her back to the camera, pouring whiskey into two crystal tumblers, her front turned toward the island and hidden from view, bare back and bare buttocks outlined in magenta and blue neon spilling in from the skyline windows at the side of the frame, a dropped silk dress at her heels and a man's suit jacket over a barstool, she looks back over her shoulder at the viewer with a cool smug half-smile as if asking whether he wants ice, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X37",
+        "title": "세라 성인 37 · 열대 빌라 돌벽 야외 샤워 물줄기 맞는 등",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "SERA",
+          "반실사",
+          "야외샤워",
+          "열대"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, an outdoor stone-walled shower at a tropical villa at noon, rear three-quarter view, she stands nude under a rainfall shower head with her back to the camera, water streaming down her bare back and bare buttocks, both arms folded in front of her chest and her front turned toward the stone wall, hidden from view, palm fronds casting dappled shadows over her skin, water running over her upturned cheek as she glances back over her shoulder with a refreshed sleepy smile, a towel hung on a teak hook, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X38",
+        "title": "세라 성인 38 · 하맘 대리석 위 엎드려 등에 거품 얹은 돔 빛줄기",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "SERA",
+          "반실사",
+          "하맘",
+          "거품"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a Turkish hammam with a domed ceiling pierced by star-shaped skylights, side-rear high angle, shafts of light cutting through the steam, she lies nude face down on the heated central marble slab, her chest pressed flat against the stone and her front hidden from view, soft white soap foam heaped along her bare back, bare buttocks and bare legs visible, her cheek on her folded arms as she peeks back toward the viewer with a languid blissful half-lidded look, brass bowls beside her, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X39",
+        "title": "세라 성인 39 · 아르데코 파우더룸 거울엔 얼굴만 진주 귀걸이 다는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "SERA",
+          "반실사",
+          "파우더룸",
+          "거울"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, an art deco powder room with a gold-framed round mirror and black-and-white tiles, rear view from behind her, she stands nude at the vanity fastening a pearl drop earring, her front turned away and hidden from view, her bare back and bare buttocks in the foreground, the mirror hung high so it reflects only her face, neck and the top of her shoulders and never her front, her reflected eyes meeting the viewer with a teasing wink, a strand of pearls and a lipstick on the marble counter, warm sconce light, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X40",
+        "title": "세라 성인 40 · 단풍 숲 오두막 데크 나무 욕조 물 온도 재는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "SERA",
+          "반실사",
+          "단풍",
+          "나무욕조"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a forest cabin deck at dusk surrounded by red and orange autumn maples, rear view, she stands nude upright at the rim of a steaming round cedar barrel hot tub with her feet together on the deck, her bare back and bare buttocks to the camera, dipping one hand into the water to test the heat and her other arm folded across her chest out of view, her front hidden from view, looking back over her shoulder with a tender inviting smile, steam drifting and maple leaves floating on the water, warm deck lantern light against the blue dusk, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X41",
+        "title": "세라 성인 41 · 샤토 캐노피 침대 촛대 불빛 엎드려 발 흔드는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "SERA",
+          "반실사",
+          "샤토",
+          "캐노피"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a French château bedroom with a four-poster canopy bed and heavy velvet drapes, low rear angle from the foot of the bed, candelabra light, she lies nude face down across the ivory silk coverlet with her chest pressed into the bed and her front hidden from view, bare back, bare buttocks and long legs stretched toward the camera with thighs pressed together and ankles crossed in the air, propped on her elbows as she turns her head back over her shoulder with a mischievous lip-biting smile, a crumpled ball gown on the parquet floor, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X42",
+        "title": "세라 성인 42 · 새벽 다락방 둥근 창 까치발 기지개 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "SERA",
+          "반실사",
+          "다락방",
+          "기지개"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, an attic bedroom under sloped wooden beams at dawn, rear view, she stands nude on tiptoe at a small round window stretching both arms up against the window frame in a long morning yawn, her front facing the glass and hidden from view, pale pink dawn light outlining her bare back, waist and bare buttocks, tousled hair, glancing back over her shoulder with sleepy squinting eyes, a rumpled quilt on the floor mattress behind her, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X43",
+        "title": "세라 성인 43 · 정글 폭포 웅덩이 물줄기 아래 선 등",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "SERA",
+          "반실사",
+          "폭포",
+          "정글"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a hidden jungle waterfall pool, rear three-quarter view from the rocks behind her, she stands nude knee-deep in clear green water beneath a thin cascading waterfall, water pouring over her shoulders and down her bare back and bare buttocks, both arms crossed over her chest in front of her, her front hidden from view, sun shafts piercing the canopy and mist sparkling, she turns her head back with a wild exhilarated laugh, tropical leaves framing the edges, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X44",
+        "title": "세라 성인 44 · A프레임 산장 장작 난로 앞 양털 러그 무릎 꿇은 등",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "SERA",
+          "반실사",
+          "산장",
+          "장작불"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, an A-frame mountain cabin at night, rear view from the loft stairs, she kneels nude on a white sheepskin rug in front of a glowing cast-iron wood stove, sitting back on her heels with her bare back and bare buttocks lit by orange firelight, her front turned to the fire and hidden from view, a mug hugged to her chest with both hands, looking back over her shoulder with a cozy content smile, snow piled against the triangular window and a stack of firewood beside her, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X45",
+        "title": "세라 성인 45 · 일출 사막 모래언덕 능선에 멈춰 선 실크 스카프 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "SERA",
+          "반실사",
+          "사막",
+          "일출"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, vast desert dunes at sunrise, wide establishing rear shot at eye level from a neighboring dune, she stands nude with her feet together on the sharp ridge of a dune facing away from the camera, a long sheer saffron silk scarf trailing from one hand and fluttering behind her, her bare back and bare buttocks lit by golden backlight with long shadows, her other arm folded across her chest out of view and her front hidden from view, she glances back over her shoulder with a free serene smile, her footprints trailing up the rippled sand behind her, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X46",
+        "title": "세라 성인 46 · 벽돌 로프트 턴테이블 앞 레코드 고르는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "SERA",
+          "반실사",
+          "레코드",
+          "로프트"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a brick loft apartment late at night, rear view from the sofa, she stands nude at a low vinyl record shelf with a turntable on top, flipping through records with one hand and holding a record sleeve against her chest with the other, her front hidden from view, bare back and bare buttocks lit by a warm floor lamp, city lights in the industrial window ahead of her, she looks back over her shoulder with a playful raised eyebrow as if asking what to play, a man's leather jacket tossed over the armchair, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X47",
+        "title": "세라 성인 47 · 그리스 절벽 빌라 하얀 난간 달빛에 기댄 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "SERA",
+          "반실사",
+          "테라스",
+          "달빛"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a whitewashed cliffside villa terrace on a Greek island under a full moon, rear three-quarter view, she leans nude with both forearms folded on the low white parapet, her front pressed against the wall and hidden from view, bare back and bare buttocks glowing in cool silver moonlight, the dark sea and scattered village lights below, she rests her cheek on her arm and looks back at the viewer with a half-lidded dreamy gaze, a sheer white sarong caught on a potted bougainvillea beside her, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X48",
+        "title": "세라 성인 48 · 빈 스파 스위트 마사지 베드 엎드려 핫스톤 얹은 척추",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "SERA",
+          "반실사",
+          "스파",
+          "핫스톤"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, an empty spa suite with dim bamboo walls and floating candles in a stone bowl, side-rear view, she lies nude face down alone on a massage table, her chest pressed flat into the padded table and her front hidden from view, a white towel slid down off her hips onto the floor leaving her bare back and bare buttocks visible, a line of smooth black hot stones placed along her spine, she lifts her head to glance back with a drowsy relaxed smile, an orchid on the side table, soft warm candlelight, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X49",
+        "title": "세라 성인 49 · 헛간 건초 다락 문가 황금빛 들판 보는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "SERA",
+          "반실사",
+          "헛간",
+          "노을"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a rustic barn hayloft at golden hour, rear view from inside the loft, she stands nude in the open hayloft door with one hand on the wooden beam looking out over wheat fields, her front facing outward and hidden from view, bare back and bare buttocks warmly backlit with floating dust motes, a flannel shirt and denim shorts discarded on a hay bale, she turns her head back with a carefree breathless laugh, straw caught in her hair, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X50",
+        "title": "세라 성인 50 · 모로코 리아드 분수 옆 돌 벤치 젖은 머리 짜는 등",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "SERA",
+          "반실사",
+          "리아드",
+          "분수"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a Moroccan riad courtyard with zellige tiles and orange trees under the overhead midday sun, rear view, she sits nude on a low carved stone bench with her back to the camera, twisting her wet platinum hair to one side to wring it out, clear water dripping down her spine, her front turned toward the orange trees and hidden from view, bare back and the curve of her bare buttocks on the sun-warmed stone, a tiled fountain bubbling at the left edge of the frame, she peeks back from under her damp bangs with a sly sideways glance, a brass lantern and a folded kaftan beside her, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X51",
+        "title": "세라 성인 51 · 문틈 너머 파리 아파트 서랍장 앞 하이힐만 신고 머리 올리는",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "SERA",
+          "반실사",
+          "외출준비",
+          "문틈"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a Parisian apartment bedroom seen through a half-open doorway with the blurred door edge in the foreground, rear view, she stands nude except for black stiletto heels at an antique wooden chest of drawers, both hands raised pinning up her hair with a tortoiseshell clip, her front turned toward the chest of drawers and hidden from view, bare back and bare buttocks lit by late afternoon window light, a fitted black dress laid out on the bed, she catches the viewer's eye over her shoulder with a cool unbothered glance, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SERA-X52",
+        "title": "세라 성인 52 · 운하 하우스보트 지붕 별빛 담요 위 엎드린 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "SERA",
+          "반실사",
+          "하우스보트",
+          "별빛"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, the flat roof deck of a canal houseboat at night under a sky full of stars, high angle from the roof hatch, she lies nude face down on a patterned picnic blanket, her chest pressed to the blanket and her front hidden from view, bare back and bare buttocks lit by a small lantern, one knee bent and her foot swaying, she points up at a shooting star while looking back at the viewer with a tender excited smile, bridge lights reflected on the dark water, crisp studio clarity, soft luminous rim light."
       }
     ],
     "rin": [
@@ -1052,6 +1884,396 @@ const ADULT_PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, from above, she lies back on a bed in an open oversized white shirt and a black lace bra with no bottoms, a thick hardcover book resting across her lap as her only cover below the waist, one arm raised behind her head, the other gloved hand resting on the book, sleepy unimpressed gaze, candlelight. Crisp natural light, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RIN-X01",
+        "title": "린 성인 01 · 소나기 귀가 현관 젖은 셔츠 속 크림슨 브라렛",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "RIN",
+          "반실사",
+          "젖은셔츠"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, soaked through after a sudden downpour, she stands in the narrow entryway of her apartment with the front door still open behind her, seen through the doorway from the dim hallway at a low angle, peeling a dripping leather jacket off one shoulder, a rain-soaked white button-up shirt clinging over a deep-crimson lace bralette with opaque lined cups, wet bangs plastered to her forehead, house keys held between her teeth, an embarrassed scowl at the viewer, a dripping umbrella leaning against the shoe rack at the left edge of the frame. Grey overcast window light and a warm hallway lamp, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RIN-X02",
+        "title": "린 성인 02 · 분장실 의자 거꾸로 앉아 립스틱 바르는 가터 벨트",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "RIN",
+          "반실사",
+          "가터"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, backstage in a cramped theater dressing room, seen over her shoulder, she sits backwards on a folding chair with her forearms crossed on its backrest, wearing a black satin balconette bra with opaque cups, high-waisted satin briefs, a black garter belt and sheer seamed stockings, applying crimson lipstick in a bulb-ringed vanity mirror that frames her reflection, makeup brushes and a hairspray can scattered on the counter beneath it, a smug half-smile at her own reflection. Warm vanity bulb light, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RIN-X03",
+        "title": "린 성인 03 · 소파 거꾸로 누워 영상통화 와인빛 새틴 세트",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "RIN",
+          "반실사",
+          "영상통화"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, late at night on a deep-green velvet sofa, she lies upside down with her back on the seat cushion and her legs draped over the backrest, her long crimson hair spilling onto the rug, holding her phone above her face for a teasing video call, POV from the phone screen, wearing a wine-red satin bra and matching panties under an open black silk kimono robe, a bowl of popcorn tipped over on the cushion beside her, a teasing wink and a tongue-in-cheek grin. Blue phone glow and warm string lights, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RIN-X04",
+        "title": "린 성인 04 · 정전된 밤 촛불 들고 쪼그려 앉은 니트 가디건",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "RIN",
+          "반실사",
+          "정전"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, during a sudden power outage in her dark apartment, low angle from the floor, she crouches in front of an open drawer cabinet searching for matches, holding a single lit taper candle in a brass holder at chest height, an oversized grey knit cardigan sliding off both shoulders over a black lace bra and briefs set with opaque cups, bare knees pressed together, surprised wide eyes lit from below as wax drips onto the holder. Single flickering candlelight, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RIN-X05",
+        "title": "린 성인 05 · 노래방 소파 위 마이크 잡은 가터 세트 & 봄버 재킷",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "RIN",
+          "반실사",
+          "노래방"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, in a private karaoke room after a party, wide shot from the doorway, she stands barefoot on the leather sofa belting into a microphone, wearing a black lace bra with opaque cups, matching high-cut briefs, a garter belt with sheer black stockings and a satin bomber jacket tied around her waist, a tambourine in her free hand, glasses and empty cans crowding the low table in the foreground, a daring wink mid-song. Spinning disco-ball sparkles and crimson neon, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RIN-X06",
+        "title": "린 성인 06 · 심야 빨래방 세탁기 위 면 브라렛 다리 꼬기",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "RIN",
+          "반실사",
+          "빨래방"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, in an empty coin laundromat at midnight, wide establishing shot from the glass door, she sits on top of a rumbling washing machine with her legs crossed, wearing only a white cotton bralette and matching boyshorts because everything else is spinning in the drum behind her, her denim jacket draped over her shoulders, sipping a can of coffee with a bored half-lidded look, a basket of tangled clothes on the floor below her dangling foot. Flat fluorescent tube light and a pink neon sign glowing from the street, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RIN-X07",
+        "title": "린 성인 07 · 야간열차 침대칸 버건디 브라 후크 푸는 하이앵글",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "RIN",
+          "반실사",
+          "침대열차"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, inside a narrow night-train sleeper compartment, high angle from the upper bunk, she kneels on the lower berth half-turned away, reaching behind her back to unhook the clasp of a burgundy satin bra while her other forearm keeps the opaque cups pressed in place, matching satin tap shorts, the blue privacy curtain half drawn, a rumpled train blanket and a paperback beside her knees, sleepy heavy-lidded eyes looking up at the viewer. Passing station lights streaking through the window, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RIN-X08",
+        "title": "린 성인 08 · 댄스 연습실 바 위 다리 올린 레이스 바디수트",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "RIN",
+          "반실사",
+          "연습실"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, in a sunlit dance studio after rehearsal, Dutch angle side view, she stretches with one leg raised high along the ballet barre, wearing a black lace bodysuit with opaque cups and a high-cut leg, sheer black stockings clipped to garter straps and a cropped wrap cardigan, the mirror wall behind her, a water bottle and loose ribbons on the floor beneath the barre, a breathless laugh as she pushes damp bangs aside. Late afternoon sun through tall arched windows, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RIN-X09",
+        "title": "린 성인 09 · 눈 오는 발코니 까치발 남자 셔츠 & 머그컵",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "RIN",
+          "반실사",
+          "눈"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, on a snowy apartment balcony at dusk, shot from inside through the glass sliding door, she stands on tiptoe in fluffy wool socks wearing an oversized men's white shirt unbuttoned over a black lace bra and briefs set, a steaming mug cupped in both hands, snowflakes settling in her crimson hair and on the railing, her breath fogging, a tender smile back at the viewer. Blue snowy dusk with warm interior light spilling out, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RIN-X10",
+        "title": "린 성인 10 · 통나무 오두막 벽난로 앞 무릎 끌어안은 아침",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "RIN",
+          "반실사",
+          "가림"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, the morning after in a log cabin, wide shot, she sits nude on a sheepskin rug in front of a stone fireplace hugging her knees to her chest, her arms wrapped around her shins hiding both breasts completely and a red plaid blanket draped across her lap and hips, a man's flannel shirt tossed on the floor beside two empty mugs, her bare back and shoulders glowing, a sleepy contented smile over her knees. Crackling firelight, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RIN-X11",
+        "title": "린 성인 11 · 누드 크로키 모델 벨벳 셰이즈 실크 천",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "RIN",
+          "반실사",
+          "가림"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, modeling for an evening life-drawing class in an art studio, shot over the shoulder of a wooden easel holding a half-finished charcoal sketch, she reclines nude on a crimson velvet chaise, her forearm resting across her chest hiding both breasts completely and a draped ivory silk cloth covering her hips, one knee raised, chin lifted with a serene composed gaze, empty stools and charcoal sticks scattered in the foreground. Soft north window light, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RIN-X12",
+        "title": "린 성인 12 · 새벽 주방 냉장고 문 뒤에 숨어 쉿",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "RIN",
+          "반실사",
+          "가림"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, caught at dawn in the kitchen, wide shot from the kitchen doorway, she hides nude behind the open refrigerator door which covers her body from chest to thighs, only her head, bare shoulders and one bare leg visible around its edge, holding a chilled peach and pressing a finger to her lips to shush the viewer, startled wide eyes, a man's shirt hung over a chair at the right of the frame. Cold refrigerator light and blue dawn through the window, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RIN-X13",
+        "title": "린 성인 13 · 촬영 스튜디오 금빛 반사판 하나로 가린 정면",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "RIN",
+          "반실사",
+          "가림"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, in a professional photo studio on a charcoal-grey seamless backdrop, eye-level straight-on shot, she sits nude on a chrome stool holding a large round gold reflector disc against her front that covers her from collarbone to thighs, bare shoulders and arms wrapped around its rim, a softbox stand and coiled cables on the floor at the left, a daring grin over the top of the reflector. Bright softbox strobe light, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RIN-X14",
+        "title": "린 성인 14 · 사우나 윗단 다리 꼬고 팔로 가린 땀방울",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "RIN",
+          "반실사",
+          "가림"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, inside a cedar-paneled sauna, low angle from the lower bench, she sits nude on the upper bench with one leg crossed over the other, her forearm pressed across her chest hiding both breasts completely, a small white towel held loosely across her lap, thick steam veiling her body, beads of sweat on her collarbone, flushed half-lidded eyes and parted lips as she exhales, a wooden ladle and a bucket of hot stones beside her. Dim amber sauna lamp, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RIN-X15",
+        "title": "린 성인 15 · 호숫가 텐트 침낭 움켜쥐고 삐죽 입술",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "RIN",
+          "반실사",
+          "가림"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, early morning inside a dome tent by a misty lake, shot from outside through the open tent flap, she sits up nude with a red sleeping bag clutched against her chest in both hands hiding both breasts completely, the rest of the bag bunched over her lap and hips, bare shoulders and arms exposed, scattered clothes, a crumpled hoodie and two tin cups beside her, a pouting look at the viewer who just opened the flap. Pale misty dawn light, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RIN-X16",
+        "title": "린 성인 16 · 포도밭 별장 테라스 구리 욕조 와인잔 두 개",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "RIN",
+          "반실사",
+          "가림"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, on the terrace of a vineyard cottage at sunset, high angle, she lies back nude in a copper clawfoot tub filled with thick white foam that covers her chest and hips completely, one bare leg propped on the rim, a glass of red wine in her hand and a second wine glass waiting on the wooden tray beside the tub, rows of grapevines rolling behind her, a teasing wink. Golden hour sun, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RIN-X17",
+        "title": "린 성인 17 · 피아노 뚜껑에 팔 포개 기댄 달빛 넥타이",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "RIN",
+          "반실사",
+          "가림"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, in a piano room at night, three-quarter front low angle, she sits nude on the piano bench leaning forward with her chest pressed against her folded arms on the closed black lid, hiding both breasts completely, her thighs crossed tightly hiding her lap, sheet music scattered on the floor and a loosened black tie hanging from the music stand, biting her lower lip with a shy upward glance. Silver moonlight through a tall window, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RIN-X18",
+        "title": "린 성인 18 · 요트 선실 선장 모자 시트 옆으로 누운 미소",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "RIN",
+          "반실사",
+          "가림"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, in a wood-paneled yacht cabin, shot from the cabin doorway, she lies on her side on a narrow bunk with a white sheet pulled up under her arm covering her chest and hips, the soft curve of side-boob visible, a captain's hat tilted on her head, a man's deck shoes kicked off on the floor, a smug grin at the viewer. Shimmering water reflections dancing through the round porthole, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RIN-X19",
+        "title": "린 성인 19 · 블랙 타일 레인샤워 벽에 팔 짚고 뒤돌아 웃음",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "RIN",
+          "반실사",
+          "뒷모습"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, in a black-tiled rainfall shower, seen from behind, she stands with both forearms pressed flat against the wet wall and her front hidden from view against the tiles, water streaming down her bare back and over her bare buttocks, wet crimson hair clinging to her shoulder blades, looking back over her shoulder with a breathless laugh. Moody overhead spotlight cutting through steam, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RIN-X20",
+        "title": "린 성인 20 · 산장 통창 일출 팔짱 낀 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "RIN",
+          "반실사",
+          "뒷모습"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, at a floor-to-ceiling window of a mountain lodge at sunrise, three-quarter behind view, she stands with her arms folded in front of her chest and her front turned fully toward the glass, her front hidden from view, bare back and bare buttocks lit by the first light, snowy peaks glowing pink outside, a wool blanket fallen at her feet, glancing back over her shoulder with a serene calm look. Pink dawn rim light, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RIN-X21",
+        "title": "린 성인 21 · 다다미 이불 끝 앉아 머리 말리다 들킨 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "RIN",
+          "반실사",
+          "뒷모습"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, in a small Tokyo apartment at night, shot from the doorway, she sits sideways on the edge of a rumpled futon on the tatami floor with her back to the camera and one leg tucked under her, toweling her damp hair with a small hand towel while her other arm is folded across her chest, her front hidden from view toward the wall, bare back and bare buttocks on the crumpled sheet, a band T-shirt and a pair of chunky boots kicked off by the door, glancing back flustered as if just caught. Pink and blue neon signs glowing through the window, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RIN-X22",
+        "title": "린 성인 22 · 다락방 거울에 걸린 드레스 너머 눈빛",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "RIN",
+          "반실사",
+          "뒷모습"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, in a dusty sunlit attic, rear view, she stands before an antique cheval mirror with a crimson evening dress hung over its frame, the dress covering the glass so only her eyes are reflected above it and her front hidden from view, bare back and bare buttocks in the foreground, one hand reaching up for the dress hanger, teasing eyes meeting the viewer in the sliver of mirror. Dust motes drifting in slanted afternoon sunbeams, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RIN-X23",
+        "title": "린 성인 23 · 옥상 난간 발밑에 흘러내린 실크 드레스",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "RIN",
+          "반실사",
+          "뒷모습"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, on a city rooftop at night, back view, she leans her folded forearms on the concrete parapet with her front hidden from view, bare back and bare buttocks, a crimson silk dress pooled around her heels, the neon skyline spread out beyond her, looking back over her shoulder with a teasing wink. Magenta and cyan neon glow, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RIN-X24",
+        "title": "린 성인 24 · 안개 호수 선착장에서 물로 걸어 들어가며",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "RIN",
+          "반실사",
+          "뒷모습"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, at dawn by a wooden dock jutting into a misty lake, back view, she wades in up to her calves mid-stride with her arms crossed in front of her and her front hidden from view, bare back and bare buttocks, a folded towel and her boots left on the dock behind her, looking back over her shoulder with a daring grin. Soft overcast pastel dawn, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RIN-X25",
+        "title": "린 성인 25 · 비 오는 온실 몬스테라 잎 사이 물뿌리개",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "RIN",
+          "반실사",
+          "뒷모습"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, inside a glass greenhouse during a rainstorm, three-quarter behind view, she stands among giant monstera and banana leaves holding a brass watering can, a broad leaf curving in front of her chest and her front hidden from view, bare back and bare buttocks, rain streaming down the glass panes, looking back over her shoulder with a surprised blush. Diffused rainy green light, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RIN-X26",
+        "title": "린 성인 26 · 바닷가 빌라 데크 엎드려 잡지 읽으며 발 까딱",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "RIN",
+          "반실사",
+          "뒷모습"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, late afternoon on the sun-bleached wooden deck of a seaside villa, low angle from the deck boards behind her feet, she lies face down on a crimson beach towel propped on her elbows over a fashion magazine, her chest held low against a folded towel and her front hidden from view, bare back and bare buttocks with faint tan lines, her ankles crossed and kicked up behind her, sunglasses and a sweating glass of iced tea beside her elbow, looking back over her shoulder with a smug smile. Warm low sun and a sea breeze lifting her hair, masterpiece, very aesthetic, zidiusArt."
       }
     ],
     "sena": [
@@ -1393,6 +2615,406 @@ const ADULT_PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Rear three-quarter view, kneeling on a bed facing the headboard, gripping its top rail with both hands, an oversized white shirt slipping off both shoulders, looking back over her shoulder with a flushed face, half-lidded teary eyes and open mouth catching her breath, tousled hair, warm bedside lamp."
+      },
+      {
+        "id": "SENA-X01",
+        "title": "세나 성인 01 · 노래방 네온 미러볼 아래 마이크 쥔 피치 새틴",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "SENA",
+          "반실사",
+          "노래방",
+          "네온"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. A private karaoke room at midnight, low angle from the floor, pink and turquoise neon strips and a spinning mirror ball scattering dots of light, she stands on the vinyl bench belting into a microphone in one hand, wearing a peach satin bralette with opaque cups, matching high-cut briefs and an unbuttoned oversized lemon-yellow shirt sliding off both shoulders, her other hand thrown up in the air, eyes squeezed shut in a breathless laugh, a tambourine and melon soda glasses on the table."
+      },
+      {
+        "id": "SENA-X02",
+        "title": "세나 성인 02 · 해변 탈의 오두막 슬랫 햇살 속 브라 끈 조이기",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "SENA",
+          "반실사",
+          "탈의실",
+          "줄무늬빛"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Inside a wooden beach changing hut at noon, seen through the half-open hut door, thin stripes of sunlight fall through the slatted walls across her skin as she adjusts the strap of a turquoise lace balconette bra with opaque cups, her thumb hooked in the waistband of the matching briefs, a straw tote and a folded sundress on the bench, startled flustered glance at the viewer, sand on her bare feet."
+      },
+      {
+        "id": "SENA-X03",
+        "title": "세나 성인 03 · 욕조 테두리 앉아 레몬색 발톱 칠하는 터콰이즈 새틴",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "SENA",
+          "반실사",
+          "외출준비",
+          "네일"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Getting ready for a date in a pastel tiled bathroom, high angle from above, she sits on the rim of a dry bathtub with one foot propped on the edge, painting her toenails lemon-yellow with pursed lips in concentration, wearing a turquoise satin bra with opaque cups, matching briefs and a sheer peach kimono robe slipping off her shoulders, cotton toe separators on her foot, a towel wrapped around her hair like a turban, polish bottles lined up on the tub ledge."
+      },
+      {
+        "id": "SENA-X04",
+        "title": "세나 성인 04 · 폐점 후 꽃집 작약 양동이 사이 시스루 피치 로브",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "SENA",
+          "반실사",
+          "꽃집",
+          "시스루로브"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. A flower shop after closing, eye-level wide shot through the glass door, buckets of pink peonies and white ranunculus crowding the floor around her, she leans back against the wooden counter on her elbows wearing a sheer peach chiffon robe over a white lace bra with opaque lined cups, matching lace briefs, a lace garter belt and sheer white stockings, a single peony tucked behind her ear beside her gold sunburst clip, tender shy smile with lowered lashes, warm pendant lamps and blue evening light through the shop window."
+      },
+      {
+        "id": "SENA-X05",
+        "title": "세나 성인 05 · 비 오는 영화의 밤 꼬마전구 이불 요새 엎드린 레몬 레이스",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "SENA",
+          "반실사",
+          "이불요새",
+          "꼬마전구"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. A blanket fort strung with fairy lights in her living room on a rainy movie night, low POV from the fort opening, she lies on her stomach on a pile of pillows inside with her chin propped in both hands, wearing a pastel lemon-yellow lace bralette with opaque cups, matching lace briefs and sheer turquoise thigh-high stockings, her ankles crossed in the air behind her, a half-empty bottle of rosé and two glasses by her elbows and a projector casting a romance film onto the sheet above her, smug teasing grin as she pats the pillow beside her for the viewer to crawl in, warm twinkling light."
+      },
+      {
+        "id": "SENA-X06",
+        "title": "세나 성인 06 · 옥상 텃밭 여름비 젖은 레몬 셔츠 속 터콰이즈 브라렛",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "SENA",
+          "반실사",
+          "여름비",
+          "젖은셔츠"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. A rooftop herb garden in a sudden warm summer rain under an overcast silver sky, medium shot from slightly below, she stands between potted palms and herb planters soaked through, an oversized lemon-yellow linen shirt clinging over a turquoise bralette with opaque cups, rain running down her collarbone, both palms raised to catch the drops, head tilted back with an open-mouthed delighted laugh, a forgotten paper umbrella upside down on the deck."
+      },
+      {
+        "id": "SENA-X07",
+        "title": "세나 성인 07 · 재택 화상회의 위는 블레이저 아래는 가터 반전",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "SENA",
+          "반실사",
+          "화상회의",
+          "반전"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. A home office video meeting, side view showing both the laptop screen and her, on the screen she looks perfectly professional in a cream blazer and pearl earrings, while below the desk out of the webcam frame she wears peach lace briefs, a garter belt and sheer stockings with her legs crossed on the chair, the blazer open over a peach lace bra with opaque cups, a coffee mug and notes on the desk, prim polite smile at the screen with a mischievous sideways glance at the viewer, bright midday window light."
+      },
+      {
+        "id": "SENA-X08",
+        "title": "세나 성인 08 · 이삿날 박스 더미 위 남자 셔츠 & 깅엄 레이스",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "SENA",
+          "반실사",
+          "이사",
+          "남자셔츠"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Moving day in an empty new apartment, wide angle from the doorway, sunlight pouring across bare wooden floors, she sits on a stack of taped cardboard boxes with one knee pulled up, wearing an oversized white men's shirt open over a peach-and-white gingham lace bra with opaque cups and matching briefs, a tape gun in one hand and a marker tucked behind her ear, a houseplant and a rolled rug beside her, tired satisfied smile with a smudge of dust on her cheek."
+      },
+      {
+        "id": "SENA-X09",
+        "title": "세나 성인 09 · 파스텔 배스밤 거품 가슴까지 잠긴 욕조 윙크",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "SENA",
+          "반실사",
+          "배스밤",
+          "거품"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. A pastel bathroom at night, high angle, she lies back nude in a tub of pink-and-turquoise foam from a fizzing bath bomb, thick bubbles heaped over her chest covering it completely and the cloudy water hiding everything below, one hand lifting a handful of foam to blow at the viewer, a lit candle and her phone on the tub rim, a second champagne glass on the floor beside a man's wristwatch, playful wink with pursed lips, warm vanity bulbs."
+      },
+      {
+        "id": "SENA-X10",
+        "title": "세나 성인 10 · 창가 벤치 니트 쿠션 끌어안은 다음 날 아침",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "SENA",
+          "반실사",
+          "쿠션",
+          "다음날아침"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. The morning after on a sunny bay-window bench, eye-level side-front view, she sits nude hugging a big cream knit floor cushion to her front, the cushion covering her chest and lap completely, her chin buried in its top, bare shoulders, the curve of her back and her folded legs visible beside it, a man's sweater crumpled on the floor and two coffee cups on the sill, sleepy contented smile with one eye closed, warm morning light."
+      },
+      {
+        "id": "SENA-X11",
+        "title": "세나 성인 11 · 한밤 그랜드 피아노 뒤 한 팔로 가리고 연주",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "SENA",
+          "반실사",
+          "피아노",
+          "촛대"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. A dim music room at midnight lit by a single candelabra on a black grand piano, viewed from the curved side of the piano so its raised lid and body hide everything below her ribs, she sits nude at the keys playing a melody with her right hand while her left forearm is pressed across her chest hiding both breasts completely, bare shoulders and arms glowing, sheet music and a wine glass on the music stand, she glances up at the viewer with a shy pleased smile, deep warm shadows."
+      },
+      {
+        "id": "SENA-X12",
+        "title": "세나 성인 12 · 구름 위 능선 텐트 침낭 끌어올린 흩어진 옷",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "SENA",
+          "반실사",
+          "텐트",
+          "침낭"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Inside a camping tent pitched on a mountain ridge above a sea of clouds at dawn, low POV from the tent door, she sits up nude in an unzipped sleeping bag still wrapped around her hips and legs, pulling its quilted edge up against her chest with both arms so her front is hidden, bare shoulders and back visible, her lace bra and a man's flannel shirt tangled at the tent entrance beside two tin mugs, tousled hair and a sheepish embarrassed scowl at the viewer, soft cool light filtering through the tent fabric."
+      },
+      {
+        "id": "SENA-X13",
+        "title": "세나 성인 13 · 빨래 바구니로 앞 가리고 복도 지나가다 들킨",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "SENA",
+          "반실사",
+          "빨래",
+          "들킴"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Laundry day in a small sunny apartment with every piece of her clothing in the washing machine, she stands nude in the hallway holding a big wicker laundry basket heaped with folded towels against her front, the basket covering her from chest to upper thighs completely, bare shoulders and legs visible, caught mid-tiptoe as she sneaks past, wide surprised eyes, round open mouth and red ears, a laundry drying rack behind her, bright overcast light."
+      },
+      {
+        "id": "SENA-X14",
+        "title": "세나 성인 14 · 식물원 온실 몬스테라 잎으로 가린 장난",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "SENA",
+          "반실사",
+          "식물원",
+          "몬스테라"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. A humid botanical glasshouse, eye-level medium shot through the foliage, she stands nude among giant tropical plants holding a huge monstera leaf flat against her chest with both hands hiding it completely, a cluster of broad elephant-ear leaves in the foreground covering her hips, condensation droplets on her shoulders, mischievous daring grin peeking over the leaf, green-filtered sunlight through the fogged glass roof."
+      },
+      {
+        "id": "SENA-X15",
+        "title": "세나 성인 15 · 호숫가 핀란드 사우나 자작나무 가지로 가린 붉은 볼",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "SENA",
+          "반실사",
+          "사우나",
+          "자작나무"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. A Finnish lakeside sauna with a small window onto the frozen lake, low angle, she sits nude on the upper bench with her knees together and turned aside, a leafy birch whisk held against her chest hiding it completely and a thin linen towel laid across her lap and hips, steam rising off the stones, sweat glistening on her shoulders, flushed cheeks and an embarrassed scowl at the viewer for opening the door, warm amber light and a blue snowy glow through the window."
+      },
+      {
+        "id": "SENA-X16",
+        "title": "세나 성인 16 · 목욕 후 문틈으로 수건 내미는 손 앞 뾰로통",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "SENA",
+          "반실사",
+          "목욕후",
+          "수건"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. After a bath in a white-tiled bathroom, view from beside the door, steam swirling, she stands nude on a bath mat, one forearm pressed across her chest hiding both breasts completely and her other hand holding a small hand towel flat across her lap and hips, wet peach-pink hair dripping, a man's hand reaching through the half-open door to offer her a big fluffy towel, she stares at it with a sulky pout and red cheeks, steam softening the frame."
+      },
+      {
+        "id": "SENA-X17",
+        "title": "세나 성인 17 · 선룸 라탄 러브시트 LP 슬리브로 가린 문고리 넥타이",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "SENA",
+          "반실사",
+          "선룸",
+          "레코드"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. A sunroom with a rattan loveseat on a lazy Sunday, three-quarter view, she sits nude curled sideways with her legs crossed and tucked, holding a vinyl record sleeve against her chest hiding it completely and her crossed thighs hiding her lap and hips, a necktie hanging on the doorknob of the open French door behind her, a record spinning on a turntable and a fruit plate beside her, half-lidded teasing smile over the edge of the sleeve, soft dappled sunlight through hanging plants."
+      },
+      {
+        "id": "SENA-X18",
+        "title": "세나 성인 18 · 한낮 옥상 야외 샤워 샴푸 헹구는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "SENA",
+          "반실사",
+          "옥상샤워",
+          "한낮"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. A sunny rooftop with an outdoor shower beside a turquoise water tank, low rear angle from the deck, she stands nude under the spray with her back to the camera and her front turned toward the tiled wall, hidden from view, both hands raised in her hair rinsing out shampoo, suds and water streaming down her bare back and bare buttocks, a lemon-yellow towel and a straw sun hat hanging on the pipe, glancing back over her shoulder with a cheeky scrunched-nose grin, laundry lines and city rooftops around, harsh noon sun and sparkling droplets."
+      },
+      {
+        "id": "SENA-X19",
+        "title": "세나 성인 19 · 숲속 글램핑 돔 유리벽에 손 짚은 새벽 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "SENA",
+          "반실사",
+          "글램핑",
+          "새벽안개"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. A transparent glamping dome in a pine forest at dawn, rear view from inside, she stands nude with both palms on the curved glass looking out at the misty trees, her front facing the glass and hidden from view, bare back and bare buttocks outlined in soft pale dawn light, a rumpled duvet on the round bed behind her, she turns her head back with a tender sleepy smile, her breath and the cold misting the glass in front of her so it holds no reflection."
+      },
+      {
+        "id": "SENA-X20",
+        "title": "세나 성인 20 · 청록 라군 모래톱으로 걸어 나오는 젖은 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "SENA",
+          "반실사",
+          "라군",
+          "모래톱"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. A turquoise lagoon off a remote island, rear three-quarter view, she wades nude out of knee-deep crystal water toward a white sandbar, water running off her bare back and bare buttocks, her arms crossed over her chest in front of her and her front turned away from the camera, hidden from view, a lemon-yellow sarong waiting on a driftwood branch, she looks back over her shoulder with a breezy daring smile, bright tropical sun and rippling caustic light on the shallow seafloor."
+      },
+      {
+        "id": "SENA-X21",
+        "title": "세나 성인 21 · 오후 호수 나무 부두 끝 엎드려 일광욕하는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "SENA",
+          "반실사",
+          "부두",
+          "일광욕"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. A sun-warmed wooden pier on a quiet lake in late afternoon, high rear angle, she lies nude face down on a striped beach towel at the end of the pier, her chest pressed against the towel and her front hidden from view, bare back and bare buttocks glowing golden, one arm dangling over the edge trailing her fingers in the water, she rests her cheek on her other arm and looks back with a lazy half-lidded smile, sunglasses and a lemonade bottle beside her."
+      },
+      {
+        "id": "SENA-X22",
+        "title": "세나 성인 22 · 석등 밝힌 노천탕 돌계단 올라오는 밤 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "SENA",
+          "반실사",
+          "노천탕",
+          "등불"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. A private open-air hot spring at night lit by stone lanterns, rear view from the bathhouse veranda, she climbs nude out of the steaming water up two wet stone steps, her bare back and bare buttocks glistening, one arm folded across her chest in front and her front hidden from view, a small towel draped over her shoulder, she glances back over her shoulder with a flushed dazed smile, snow on the bamboo fence and rising steam."
+      },
+      {
+        "id": "SENA-X23",
+        "title": "세나 성인 23 · 도쿄 원룸 창틀에 팔 괸 네온 빨래 사이 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "SENA",
+          "반실사",
+          "원룸",
+          "네온"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. A tiny Tokyo studio apartment at night, rear view, she stands nude at the open window between hanging laundry, leaning her forearms on the sill with her front toward the window, hidden from view, bare back and bare buttocks washed in pink and turquoise neon from the street signs, a cup of instant ramen steaming on the sill, looking back over her shoulder with a bored pouting face, trains passing below."
+      },
+      {
+        "id": "SENA-X24",
+        "title": "세나 성인 24 · 북유럽 침실 타일 난로 앞 양털 러그 머리 말리는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "SENA",
+          "반실사",
+          "난로",
+          "젖은머리"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. A bright Nordic bedroom beside a white tiled wood stove in the morning, rear view from the doorway, she kneels nude on a sheepskin rug with her back to the camera, towel-drying her short wet hair with both hands, her front facing the warm stove and hidden from view, bare back and bare buttocks resting on her heels, a hairdryer and a pastel peach robe on the rug beside her, she peeks back over her shoulder with a surprised wide-eyed look as if the door just opened, soft snowy daylight through a frosted window."
+      },
+      {
+        "id": "SENA-X25",
+        "title": "세나 성인 25 · 새벽 지중해 안뜰 레몬나무 까치발 레몬 따는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "SENA",
+          "반실사",
+          "레몬나무",
+          "안뜰"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. A sunlit Mediterranean courtyard at dawn, rear view, she stands nude on tiptoe beneath a lemon tree reaching up to pick a lemon, her front turned toward the tree trunk and leaves, hidden from view, bare back and bare buttocks in soft peach dawn light, a wicker basket of lemons at her feet and a linen robe on a bench, she looks back over her shoulder with a bright cheerful smile, terracotta pots and turquoise shutters."
       }
     ],
     "others": [
@@ -1707,6 +3329,381 @@ const ADULT_PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long straight silver-lilac hair and violet eyes, voluminous hourglass figure, full bust, standing up out of a bubble bath, thick white foam clinging to her body in patches over her chest and hips as her only cover, water streaming down her legs, hair piled up, laughing as she wipes foam from her cheek, crisp natural rim lighting."
+      },
+      {
+        "id": "SO-X01",
+        "title": "반실사 성인 01 · 료칸 다다미 흘러내린 유카타 라일락 레이스",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "반실사",
+          "료칸",
+          "란제리"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long glossy black hair with blunt bangs and garnet-red eyes, voluminous hourglass figure, full bust, kneeling on tatami in a ryokan room, high angle, a loosened indigo yukata slipping off both shoulders and pooling at her elbows over a lilac lace bra with opaque cups and matching briefs, a lacquered tea tray with two cups beside her knee, a paper lantern glowing in the corner, a shy glance away with pink cheeks, warm paper lantern glow, crisp natural rim lighting."
+      },
+      {
+        "id": "SO-X02",
+        "title": "반실사 성인 02 · 폐관 도서관 까치발 책장 카디건 & 가터",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "반실사",
+          "도서관",
+          "가터"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with a platinum pixie cut and ice-blue eyes, voluminous hourglass figure, full bust, in a university library after hours, low angle, she stands on tiptoe on a rolling step stool stretching up to a top shelf, a long unbuttoned oatmeal cardigan over a black lace bra, high-waisted briefs, a garter belt and sheer stockings, a stack of books hugged in her other arm, glancing down over her shoulder with a surprised parted mouth, green banker's lamps glowing on the reading tables, crisp natural rim lighting."
+      },
+      {
+        "id": "SO-X03",
+        "title": "반실사 성인 03 · 신부 대기실 화장대 걸터앉아 가터 클립",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "반실사",
+          "신부",
+          "가터"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with rose-gold long waves and amber eyes, voluminous hourglass figure, full bust, getting ready in a sunlit bridal suite, she sits on the edge of a dressing table with one foot on a chair, clipping a white garter to a sheer ivory stocking, wearing a white lace corset with opaque cups and a long tulle veil pinned in her hair, a bouquet of peonies and a pair of satin heels on the table beside her hip, a tender nervous smile at the viewer, soft morning window light, crisp natural rim lighting."
+      },
+      {
+        "id": "SO-X04",
+        "title": "반실사 성인 04 · 핀업 스튜디오 거대한 전화기 위 체리 새틴",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "반실사",
+          "핀업",
+          "레트로"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with a dark auburn victory-roll updo and grey-green eyes, voluminous hourglass figure, full bust, in a retro pin-up photo studio, eye-level wide shot, she perches on a giant red rotary telephone prop with her legs crossed at the ankle, wearing a cherry-red satin bullet bra, high-waisted satin briefs and seamed stockings with garters, holding the oversized receiver to her ear, a daring wide-eyed grin, a polka-dot backdrop behind her, hard spotlight with colored gels, crisp natural rim lighting."
+      },
+      {
+        "id": "SO-X05",
+        "title": "반실사 성인 05 · 야근 회의실 유리벽 너머 블레이저 & 가터",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "반실사",
+          "오피스",
+          "가터"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with a sleek espresso-brown low ponytail and golden-brown eyes, voluminous hourglass figure, full bust, in a glass-walled conference room after hours, shot from outside through the glass wall, she sits on the edge of the long table with her heels kicked off on the carpet, an open charcoal blazer over a black lace balconette bra with opaque cups, a garter belt and sheer stockings, her laptop open beside her hip, twirling a pen with a smug confident look, the blue night lights of the city behind her, crisp natural rim lighting."
+      },
+      {
+        "id": "SO-X06",
+        "title": "반실사 성인 06 · 새벽 귀가 현관 발목에 흘러내린 시퀸 드레스",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "반실사",
+          "귀가",
+          "란제리"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with wavy chocolate-brown hair, light freckles and hazel-green eyes, voluminous hourglass figure, full bust, coming home late at night, low angle from the hallway, she leans on the doorframe of her apartment entry kicking off one stiletto, her sequined dress unzipped and pooled around her ankles to reveal an emerald satin bra and panty set, a clutch bag dangling from her fingers and her keys still in the lock, a tipsy breathless laugh, harsh motion-sensor entry light, crisp natural rim lighting."
+      },
+      {
+        "id": "SO-X07",
+        "title": "반실사 성인 07 · 화상통화 웹캠 시점 시스루 베이비돌",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "반실사",
+          "영상통화",
+          "시스루"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with a lavender bob and pink eyes, voluminous hourglass figure, full bust, teasing on a late night video call, POV from the laptop webcam, she sits cross-legged on a swivel desk chair in a sheer pastel-blue babydoll over a matching opaque lace bra and panties, leaning toward the screen with her chin on her knuckles, a heart-shaped sticky note stuck to the screen bezel, fairy lights and plushies on the shelf behind her, a teasing wink, cool laptop glow, crisp natural rim lighting."
+      },
+      {
+        "id": "SO-X08",
+        "title": "반실사 성인 08 · 비 오는 창가 안락의자 니트 카디건 낮잠",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "반실사",
+          "비오는날",
+          "란제리"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with a honey-blonde side braid and soft brown eyes, voluminous hourglass figure, full bust, on a rainy afternoon, curled sideways in an oversized armchair by a rain-streaked bay window, a chunky cream knit cardigan slipping off one shoulder over a burgundy lace bralette and matching briefs, bare legs tucked under her, an open novel face-down on her lap and a cup of tea on the windowsill, sleepy half-lidded gaze at the viewer, grey overcast light, crisp natural rim lighting."
+      },
+      {
+        "id": "SO-X09",
+        "title": "반실사 성인 09 · 옥상 빨랫줄 집게 문 바람 부는 남자 셔츠",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "반실사",
+          "옥상",
+          "남자셔츠"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with strawberry-blonde curls and bright blue eyes, voluminous hourglass figure, full bust, on a rooftop laundry line at golden hour, wide low-angle shot, she pins up white bedsheets that billow in the wind around her, wearing a pale-yellow cotton lace bra and briefs set under a man's unbuttoned white shirt flapping open, a wooden clothespin held between her lips, a startled look as a gust lifts the shirt tail, golden hour sun, crisp natural rim lighting."
+      },
+      {
+        "id": "SO-X10",
+        "title": "반실사 성인 10 · 로프트 아침 베개 끌어안고 문고리 넥타이",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "반실사",
+          "가림",
+          "모닝애프터"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long ash-brown hair with curtain bangs and soft grey eyes, voluminous hourglass figure, full bust, the morning after in a sunlit loft apartment, she sits nude on the edge of an unmade bed hugging a large white pillow against her front that covers her from collarbone to thighs, a necktie hanging on the doorknob behind her, a trail of clothes across the floor and a second coffee cup on the nightstand, a half-lidded knowing smirk, pale dawn light, crisp natural rim lighting."
+      },
+      {
+        "id": "SO-X11",
+        "title": "반실사 성인 11 · 의상실 칸막이 뒤 노크에 숨은 알몸",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "반실사",
+          "가림",
+          "들킴"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with teal-dyed wolf-cut hair and gold eyes, voluminous hourglass figure, full bust, interrupted while changing in a theater costume room, she crouches nude behind a folding wooden screen that covers her from chest to knees, only her flushed face, bare shoulders and fingertips peeking over the top, a corset and a feathered gown thrown over the screen, an embarrassed scowl toward a knock at the door, warm costume-rack lamp light, crisp natural rim lighting."
+      },
+      {
+        "id": "SO-X12",
+        "title": "반실사 성인 12 · 정전 촛대 옆 윙백 체어에 웅크린 알몸",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "반실사",
+          "가림",
+          "촛불"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long white-silver hair and ruby eyes, voluminous hourglass figure, full bust, during a candlelit power outage, she curls nude in a wingback velvet armchair with her knees drawn up and crossed, her arms wrapped across her chest hiding both breasts completely, a silver candelabra flickering on the side table and a man's shirt draped over the chair back, a serene calm gaze at the viewer, warm candlelight, crisp natural rim lighting."
+      },
+      {
+        "id": "SO-X13",
+        "title": "반실사 성인 13 · 화실 캔버스 뒤에서 붓 물고 빼꼼",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "반실사",
+          "가림",
+          "화실"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with navy-blue hime-cut hair and silver eyes, voluminous hourglass figure, full bust, in a sunlit painter's studio, she sits nude on a tall stool behind a large blank canvas on an easel that covers her body from shoulders to knees, peeking around its edge with a paint smear on her cheek and a brush held between her teeth, jars of brushes and paint tubes on the floor around the easel legs, a playful teasing look, bright skylight, crisp natural rim lighting."
+      },
+      {
+        "id": "SO-X14",
+        "title": "반실사 성인 14 · 열대 빌라 야외 샤워 내미는 수건",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "반실사",
+          "가림",
+          "타월"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long dark curls, warm brown skin and amber eyes, voluminous hourglass figure, full bust, in the outdoor stone shower of a tropical villa, she stands nude holding a folded white towel loosely against her front that covers her from chest to thighs, a man's hand at the edge of the frame offering a second fresh towel, palm fronds dripping and droplets on her shoulders, a breathless laugh at the viewer, dappled tropical sunlight, crisp natural rim lighting."
+      },
+      {
+        "id": "SO-X15",
+        "title": "반실사 성인 15 · 스키 샬레 창가 퍼 담요와 코코아 두 잔",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "반실사",
+          "가림",
+          "겨울"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with a long platinum-blonde braid and blue-grey eyes, voluminous hourglass figure, full bust, on a ski chalet window seat at night, she sits nude wrapped loosely in a cream faux-fur throw gathered over her chest and lap hiding both breasts and her hips completely, the throw slipping off her bare shoulders to show the curve of side-boob, snowflakes drifting outside the frosted pane, two mugs of cocoa on the sill and ski boots beside a man's sweater on the floor, a drowsy smile, soft blue snowlight and a warm lamp, crisp natural rim lighting."
+      },
+      {
+        "id": "SO-X16",
+        "title": "반실사 성인 16 · 요트 갑판 선베드 밀짚모자로 가린 하이앵글",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "반실사",
+          "가림",
+          "요트"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long dark chestnut hair with a side part and warm amber eyes, voluminous hourglass figure, full bust, high angle on a yacht deck in the Mediterranean, she lies nude on her back on a white sun lounger with a wide straw sun hat resting over her chest hiding both breasts completely a folded white beach towel draped across her lap and hips and her legs crossed tightly at the thighs, sunglasses on, a sweating glass of lemonade on the deck beside her hand, a daring smirk, bright midday sun glinting off the sea, crisp natural rim lighting."
+      },
+      {
+        "id": "SO-X17",
+        "title": "반실사 성인 17 · 침대 열차 담요 끌어올린 창가 달빛 설원",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "반실사",
+          "가림",
+          "침대열차"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with short wavy black hair with red highlights and dark brown eyes, voluminous hourglass figure, full bust, in a vintage night-train sleeper compartment, she sits nude by the window with a scratchy wool train blanket pulled up to her chest and gripped under her arms hiding both breasts completely, her knees drawn up beneath it, a man's coat hanging on the hook and two teacups rattling on the fold-down table, a flustered shy glance away, moonlit snowfields streaming past the window, crisp natural rim lighting."
+      },
+      {
+        "id": "SO-X18",
+        "title": "반실사 성인 18 · 대리석 욕조에서 나와 가운 집는 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "반실사",
+          "뒷모습",
+          "욕실"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long straight silver-lilac hair and violet eyes, voluminous hourglass figure, full bust, stepping out of a deep marble bathtub, rear view, one foot on the bath mat and her front hidden from view toward the wall, water glistening on her bare back and bare buttocks, reaching for a white robe on a brass hook, looking back over her shoulder with a startled blush, soft morning bathroom light, crisp natural rim lighting."
+      },
+      {
+        "id": "SO-X19",
+        "title": "반실사 성인 19 · 비 내리는 야경 창에 이마 댄 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "반실사",
+          "뒷모습",
+          "창가"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with a sleek jet-black bob and sharp grey eyes, voluminous hourglass figure, full bust, at a fogged, rain-streaked apartment window at night, back view, she stands with her arms folded in front of her chest and her front hidden from view, her forehead resting on the cool glass, bare back and bare buttocks, the glass so fogged by her breath and streaming with rain that it shows only blurred city lights, raindrop shadows dappling her skin, glancing back over her shoulder with a wistful smile, blue and pink neon, crisp natural rim lighting."
+      },
+      {
+        "id": "SO-X20",
+        "title": "반실사 성인 20 · 장미 꽃잎 침대 머리 넘기는 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "반실사",
+          "뒷모습",
+          "꽃잎"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long honey-brown waves and hazel eyes, voluminous hourglass figure, full bust, on a bed scattered with red rose petals, rear view, she kneels with her back to the camera and her front hidden from view, sweeping her long hair over one shoulder with both hands, bare back and bare buttocks resting on her heels, an anniversary card and a ribboned gift box on the pillow, glancing back with a tender smile, warm bedside lamp glow, crisp natural rim lighting."
+      },
+      {
+        "id": "SO-X21",
+        "title": "반실사 성인 21 · 눈 내리는 노천탕 들어가기 직전 뒤돌아봄",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "반실사",
+          "뒷모습",
+          "노천탕"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with a loose black bun and deep brown eyes, voluminous hourglass figure, full bust, at a snowy outdoor onsen, three-quarter behind view, she stands on the snow-dusted stone edge about to step in, holding a small white towel against her front with her front hidden from view, bare back and bare buttocks, steam curling off the water and snow settling on her shoulders, looking back over her shoulder with a shy flustered glance, soft grey snowfall light, crisp natural rim lighting."
+      },
+      {
+        "id": "SO-X22",
+        "title": "반실사 성인 22 · 둥근 화장 거울 속 윙크 진주 귀걸이",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "반실사",
+          "뒷모습",
+          "거울"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long ash-blonde hair in loose curls and pale blue eyes, voluminous hourglass figure, full bust, in a vintage dressing room, back view, she stands before a small round vanity mirror hung at face height that reflects only her face, her front hidden from view, bare back and bare buttocks, fastening a pearl earring, a velvet gown on a hanger beside her, meeting the viewer's eyes in the mirror with a teasing wink, warm vanity bulb light, crisp natural rim lighting."
+      },
+      {
+        "id": "SO-X23",
+        "title": "반실사 성인 23 · 정글 폭포 아래 젖은 머리 쓸어 넘기기",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "반실사",
+          "뒷모습",
+          "폭포"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with a messy copper-red shag cut and green eyes, voluminous hourglass figure, full bust, under a jungle waterfall, back view, she stands in the shallows of the plunge pool facing the mossy rock face with her front hidden from view, both hands pushing her wet hair back, cascading water over her bare back and bare buttocks, looking back over her shoulder with a daring grin, shafts of sun through the canopy, crisp natural rim lighting."
+      },
+      {
+        "id": "SO-X24",
+        "title": "반실사 성인 24 · 달빛 해변 파도 속으로 걸어가며 윙크",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "반실사",
+          "뒷모습",
+          "해변"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long pastel-pink hair and sky-blue eyes, voluminous hourglass figure, full bust, skinny-dipping at a moonlit beach, back view, she wades into the waves up to her knees with her arms crossed in front of her and her front hidden from view, bare back and bare buttocks silvered by the moon, a sundress and sandals dropped on the sand behind her, looking back with a teasing wink, silver moonlight on the water, crisp natural rim lighting."
+      },
+      {
+        "id": "SO-X25",
+        "title": "반실사 성인 25 · 삼나무 사우나 윗단 돌에 물 끼얹는 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "반실사",
+          "뒷모습",
+          "사우나"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with silver-blonde hair and sapphire eyes, voluminous hourglass figure, full bust, inside a dim cedar sauna, back view from the doorway, she sits nude on the top wooden bench with her back to the camera and her front hidden from view toward the wall, ladling water onto the hot stones so a cloud of steam billows up, sweat beading on her bare back and the curve of her bare buttocks resting on a folded towel, her hair pinned up in a damp knot, a birch whisk and a wooden bucket beside her, looking back over her shoulder with a flushed breathless laugh, warm amber sauna lamp light, crisp natural rim lighting."
       }
     ]
   },
@@ -2312,6 +4309,681 @@ const ADULT_PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, low angle from the floor as she slumps forward over the arm of a velvet sofa, an oversized denim shirt sliding off one shoulder over a navy satin bralette, eyes screwed shut, lips parted in a ragged breath, flushed cheeks burning to her ears, a bead of sweat at her temple, one hand fisting a throw cushion, the sofa cushions shoved out of place, harsh afternoon sun striping through window blinds, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-X01",
+        "title": "아오 성인 01 · 정전된 거실 무릎 꿇고 성냥 긋는 코발트 레이스 세트",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "아오",
+          "카라선화",
+          "촛불"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, high angle in a living room during a power outage, kneeling on the floorboards in a matching cobalt lace bra and high-waist lace panties with a sheer black chiffon robe slipping off both shoulders, striking a match over a cluster of cobalt glass candle jars lined up in front of her knees, the dark rain-flecked window behind her, startled upward glance with parted lips as the flame catches, warm flickering candlelight on her skin, limited pop-art palette with explosive cobalt-blue accents and soft candlelight shadows"
+      },
+      {
+        "id": "AO-X02",
+        "title": "아오 성인 02 · 심야 화상통화 노트북 덮을 듯 윙크하는 새틴 브라",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "아오",
+          "카라선화",
+          "화상통화"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, POV through a laptop webcam at midnight, she leans in close to the screen from a desk chair, an unbuttoned cream cardigan hanging open over a navy satin balconette bra with opaque cups, one fingertip resting on the top edge of the laptop lid as if about to shut it, teasing wink with a lopsided grin, a cobalt LED strip glowing along the bookshelf behind her, cool blue monitor light on her face, limited pop-art palette with explosive cobalt-blue accents and cool blue monitor-glow shadows"
+      },
+      {
+        "id": "AO-X03",
+        "title": "아오 성인 03 · 패션쇼 백스테이지 케이스 위 가터 클립 채우기",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "아오",
+          "카라선화",
+          "백스테이지"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, wide establishing shot backstage at a fashion show, clothing racks and garment bags crowding both sides of the frame, she sits on a black road case with one heel propped on its edge, clipping a cobalt garter strap onto the lace top of a sheer black stocking, matching cobalt lace bra, panties and garter belt, a stagehand shadow passing the curtain gap behind her, flustered glance toward the curtain, harsh vanity-bulb light from a mirror to her right, limited pop-art palette with explosive cobalt-blue accents and harsh vanity-bulb shadows"
+      },
+      {
+        "id": "AO-X04",
+        "title": "아오 성인 04 · 룸서비스 카트 앞 문틀에 기댄 오간자 로브",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "아오",
+          "카라선화",
+          "호텔"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, seen from the hotel corridor through a half-open door, she leans on the doorframe with one bare foot hooked behind her ankle, a sheer white organza robe untied over a cobalt satin bra and lace panties, a room-service cart with a silver cloche and a single cobalt rose stopped at the threshold, smug half-lidded smile with one eyebrow raised, warm corridor sconces in front and cool room light behind her, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-X05",
+        "title": "아오 성인 05 · 심야 코인세탁소 세탁기 위 무릎 안고 삐죽",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "아오",
+          "카라선화",
+          "세탁소"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, low angle in a coin laundromat at midnight, she sits on top of a washing machine hugging her knees, wearing only a cropped grey hoodie over a cobalt lace bralette and matching cheeky panties, all her other clothes tumbling behind the round window of the dryer beside her, pouting with her chin on her knees, flickering fluorescent tubes overhead and a cobalt neon OPEN sign glowing in the street window, limited pop-art palette with explosive cobalt-blue accents and flickering fluorescent and neon shadows"
+      },
+      {
+        "id": "AO-X06",
+        "title": "아오 성인 06 · 텅 빈 댄스 스튜디오 바에 다리 올린 새틴 브라 & 랩스커트",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "아오",
+          "카라선화",
+          "스튜디오"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, three-quarter side view in an empty dance studio after hours, one heel resting on the wooden barre in a long leg stretch, wearing a cobalt satin bra and lace boyshorts under a sheer black wrap skirt sliding off her raised thigh, ponytail swinging, serene concentrated face with eyes half closed, golden evening light through tall windows striping the floorboards, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-X07",
+        "title": "아오 성인 07 · 온실 난초에 분무하는 젖은 슬립 & 레이스 세트",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "아오",
+          "카라선화",
+          "온실"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, low angle among hanging ferns in a humid glass greenhouse, she mists a white orchid with a cobalt spray bottle, a sheer pale slip dress clinging damp over a white lace bra and panties with opaque cups, fine droplets beading on her collarbone, soft serene smile, overcast diffused light through fogged glass panes, limited pop-art palette with explosive cobalt-blue accents and soft diffused greenhouse shadows"
+      },
+      {
+        "id": "AO-X08",
+        "title": "아오 성인 08 · 침대열차 침실칸 흔들리는 끈 고쳐 매는 하품",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "아오",
+          "카라선화",
+          "침대열차"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, dutch angle inside a train sleeper cabin at night, she sits on the edge of the lower bunk adjusting the shoulder strap of a cobalt lace bra with matching panties, a crumpled sheer kimono robe pooled on the folded blanket beside her, the window behind her streaked with passing station lights, sleepy heavy-lidded eyes mid-yawn, a paper cup of tea rattling on the fold-down table, limited pop-art palette with explosive cobalt-blue accents and passing station-light shadows"
+      },
+      {
+        "id": "AO-X09",
+        "title": "아오 성인 09 · 포토 스튜디오 침대 거꾸로 누워 웃는 가터벨트 세트",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "아오",
+          "카라선화",
+          "화보"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, low angle on a photo studio set, she lies upside down on her back across a white bed with her head and ponytail hanging off the edge toward the camera, wearing a cobalt satin bra, lace panties, garter belt and sheer stockings, one knee bent up, giggling breathlessly, a big cobalt softbox umbrella and a tripod blurred behind, crisp studio flash, limited pop-art palette with explosive cobalt-blue accents and crisp studio-flash shadows"
+      },
+      {
+        "id": "AO-X10",
+        "title": "아오 성인 10 · 폐관 도서관 사다리 위 트렌치코트 속 란제리",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "아오",
+          "카라선화",
+          "도서관"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, low angle at the foot of a rolling ladder in a library after hours, she stands three rungs up reaching for a cobalt-bound book, a long beige trench coat hanging open over a black lace bra, panties and garter stockings, one heel slipping off her foot, daring look down over her shoulder, pale moonlight through tall arched windows and a single green banker's lamp, limited pop-art palette with explosive cobalt-blue accents and pale moonlight shadows"
+      },
+      {
+        "id": "AO-X11",
+        "title": "아오 성인 11 · 캠핑 텐트 랜턴 아래 열린 플란넬 셔츠 & 브라렛",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "아오",
+          "카라선화",
+          "캠핑"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, POV from outside a camping tent as the flap is tugged open, she kneels just inside in a red flannel shirt hanging open over a cobalt lace bralette and matching briefs, a half-zipped sleeping bag around her ankles, startled by the sudden intrusion, flustered wide eyes clutching the flannel collar, a warm lantern hanging from the tent ridge behind her and dusk pine shadows falling across the open flap, limited pop-art palette with explosive cobalt-blue accents and warm lantern-light shadows"
+      },
+      {
+        "id": "AO-X12",
+        "title": "아오 성인 12 · 피아노 벤치 새틴 슬립 돌아보는 다정한 미소",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "아오",
+          "카라선화",
+          "피아노"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, over-the-shoulder view at a grand piano in a music room, she sits on the bench in a cobalt satin slip with a black lace bra strap showing at her shoulder, fingers resting on the keys, twisting to smile tenderly back at the viewer, sheet music scattered on the closed lid, a vase of cobalt hydrangeas, rainy afternoon light through the window, limited pop-art palette with explosive cobalt-blue accents and soft rainy-window shadows"
+      },
+      {
+        "id": "AO-X13",
+        "title": "아오 성인 13 · 늦은 귀가 현관 발치에 떨어진 원피스 & 스타킹",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "아오",
+          "카라선화",
+          "귀가"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, late-night return in a narrow apartment entryway, her cobalt sheath dress unzipped and dropped around her ankles, standing in a black lace bra, panties and sheer stockings with one heel kicked off mid-air, leaning her shoulder on the wall, keys dangling from one finger, tired lopsided smile, a single warm hallway bulb overhead and the cobalt front door still ajar, limited pop-art palette with explosive cobalt-blue accents and dim warm hallway-bulb shadows"
+      },
+      {
+        "id": "AO-X14",
+        "title": "아오 성인 14 · 요트 선실 둥근 창 물빛 아래 옆으로 누운 테디",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "아오",
+          "카라선화",
+          "요트"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, high angle inside a yacht cabin, she lies on her side across a narrow berth in a cobalt lace teddy, head propped on one hand and knees drawn up, round porthole light dancing in rippling reflections across the wood-paneled wall, half-lidded lazy gaze, a coiled rope and a captain's hat at the foot of the berth, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-X15",
+        "title": "아오 성인 15 · 출근 준비 롱라인 브라 후크 채우다 돌아본 눈",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "아오",
+          "카라선화",
+          "출근준비"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, through a bathroom doorway in the morning rush, she is caught mid-turn with both arms twisted behind her back fastening the hooks of a cobalt longline lace bra, a pencil skirt still unzipped on her hips, a lipstick cap clamped between her teeth, surprised raised brows at being caught, bright dawn light from a frosted window, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-X16",
+        "title": "아오 성인 16 · 료칸 새벽 이불 시트 끌어안은 미소 & 사케 잔 두 개",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "아오",
+          "카라선화",
+          "료칸"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, high angle over a futon in a ryokan room at dawn, she sits up wearing nothing, a white futon sheet pulled up with her forearm pressed across her chest hiding both breasts completely and the sheet pooled over her lap, a crumpled cobalt-patterned yukata and a man's obi tossed on the tatami, two empty sake cups on a lacquer tray, sleepy tousled ponytail and a slow content smile, pale shoji light, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-X17",
+        "title": "아오 성인 17 · 거품 욕조 코발트 타일 와인잔 & 풀린 나비넥타이",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "아오",
+          "카라선화",
+          "욕조"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, in a clawfoot bathtub piled with thick white foam rising over her chest and hiding both breasts completely beneath the bubbles, one arm draped along the rim holding a wine glass, a man's wristwatch and an untied black bow tie draped on the tub edge, tea lights flickering against cobalt-blue wall tiles, half-lidded flushed smile, limited pop-art palette with explosive cobalt-blue accents and flickering tea-light shadows"
+      },
+      {
+        "id": "AO-X18",
+        "title": "아오 성인 18 · 아트 스튜디오 크로키 모델 다리 꼬고 팔로 가림",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "아오",
+          "카라선화",
+          "누드모델"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, side view in a sunlit art studio, posing nude for a life-drawing class on a draped wooden stool, legs crossed tightly at the knee hiding her lap and hips and one forearm laid across her chest hiding both breasts completely, her other hand resting on her shoulder, half-finished charcoal sketches on easels in the foreground, a cobalt drapery cloth behind her, calm serene profile, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-X19",
+        "title": "아오 성인 19 · 사우나 증기 속 작은 수건 느슨히 든 숨찬 웃음",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "아오",
+          "카라선화",
+          "사우나"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, low angle in a cedar sauna, sitting on the upper bench in thick swirling steam, a small cobalt towel held loosely against her front from chest to thighs with one hand while her other arm hugs it in place, her knees pressed together, hiding her breasts and lap completely, beads of sweat rolling down her neck, flushed breathless laugh, glowing hot stones and a wooden ladle below, limited pop-art palette with explosive cobalt-blue accents and hazy sauna-glow shadows"
+      },
+      {
+        "id": "AO-X20",
+        "title": "아오 성인 20 · 통나무 오두막 벽난로 앞 무릎 끌어안은 알몸 & 흩어진 옷",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "아오",
+          "카라선화",
+          "오두막"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, wide shot of a log cabin at night, she sits nude on the hearth stones before a roaring fireplace hugging her knees tightly to her chest with her thighs pressed together, her knees and crossed arms hiding her breasts and her closed thighs hiding her lap completely, a trail of scattered clothes from the door to her: snow boots, a cobalt knit sweater, jeans and a man's flannel shirt, firelight rim-lighting her bare back and shoulders, dreamy tender smile, limited pop-art palette with explosive cobalt-blue accents and warm firelight shadows"
+      },
+      {
+        "id": "AO-X21",
+        "title": "아오 성인 21 · 하우스키핑 노크에 베개로 가리고 얼어붙은 표정",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "아오",
+          "카라선화",
+          "호텔"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, dutch angle in a hotel suite as housekeeping knocks, she freezes nude beside the bed clutching a big white pillow against her front, hiding her chest and hips completely, a man's shirt on the carpet and a necktie looped over the outside doorknob visible through the door gap, a cobalt do-not-disturb card fallen on the floor, wide-eyed panicked grimace, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-X22",
+        "title": "아오 성인 22 · 침대에 누워 어젯밤 즉석사진 올려다보며 붉힌 얼굴",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "아오",
+          "카라선화",
+          "즉석사진"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, from directly above, she lies on her back in a rumpled bed late at night with the sheet slipped down to her hips, her free forearm tucked across her chest hiding both breasts completely, a soft underboob curve in shadow, holding an instant photo from last night up over her face with her other hand, biting back a flustered smile as she studies it, a man's leather belt hanging off the cobalt bedside table, soft lamp glow, limited pop-art palette with explosive cobalt-blue accents and soft lamplight shadows"
+      },
+      {
+        "id": "AO-X23",
+        "title": "아오 성인 23 · 김 서린 샤워 유리에 하트 그리며 빼꼼",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "아오",
+          "카라선화",
+          "샤워"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, straight-on view of a glass shower stall so thickly fogged with steam that her nude body is only a soft blurred shape, her front hidden from view by the condensation, one fingertip drawing a heart in the fog at face height to peek through with a playful grin, cobalt mosaic tiles behind, warm overhead light, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-X24",
+        "title": "아오 성인 24 · 루프탑 자쿠지 가장자리 팔베개 네온 야경",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "아오",
+          "카라선화",
+          "자쿠지"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, a rooftop jacuzzi at night above a neon city, she rests her folded arms on the tub edge with her chin on her wrists, her chest pressed against the tiled lip and hidden below the bubbling water, wet bare shoulders, two champagne flutes and a cobalt robe on the deck, the skyline glowing in magenta and cobalt neon, teasing sidelong smile, limited pop-art palette with explosive cobalt-blue accents and glowing neon night shadows"
+      },
+      {
+        "id": "AO-X25",
+        "title": "아오 성인 25 · 생일 다음날 코발트 풍선 다발로 가린 알몸",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "아오",
+          "카라선화",
+          "생일"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, morning after a birthday party in a messy apartment, she stands barefoot hugging a bundle of cobalt helium balloons in front of her nude body, the balloons hiding her chest and hips completely, limp streamers, a toppled cake box and a man's blazer on the couch behind her, sheepish laugh, bright overcast morning light, limited pop-art palette with explosive cobalt-blue accents and soft overcast morning shadows"
+      },
+      {
+        "id": "AO-X26",
+        "title": "아오 성인 26 · 새벽 호숫가 선착장 머리 풀고 무릎 세운 알몸",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "아오",
+          "카라선화",
+          "호숫가"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, dawn at a lakeside wooden dock, she sits nude at the dock's edge with knees drawn up and arms wrapped around them, her ponytail undone and long dark-navy hair falling forward over her chest, her knees and hair hiding her breasts and lap completely, a cobalt towel and her folded clothes beside her, mist over the water, serene sleepy gaze toward the sunrise, limited pop-art palette with explosive cobalt-blue accents and soft misty sunrise shadows"
+      },
+      {
+        "id": "AO-X27",
+        "title": "아오 성인 27 · 코발트 벨벳 안락의자 쿠션 끌어안고 웅크린 알몸",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "아오",
+          "카라선화",
+          "안락의자"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, high angle on a hotel suite armchair, she is curled up nude sideways in a deep cobalt velvet armchair hugging a round cushion to her chest with her legs tucked up beside her, the cushion and her bent legs hiding her chest and lap completely, a man's dress shirt and her lace bra on the carpet, a room-service tray with two coffee cups, embarrassed scowl peeking over the cushion, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-X28",
+        "title": "아오 성인 28 · 목욕 후 매트 위 무릎 세우고 투명한 액체 바르기",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "아오",
+          "카라선화",
+          "목욕후"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, on a bath mat in a steamy bathroom after a bath, seen from the side, she sits nude with one knee drawn up against her chest and the other leg folded flat beneath her, smoothing a few drops of clear, thin liquid onto her raised shin with both hands, her raised thigh pressed to her chest hiding both breasts completely and her folded leg hiding her lap, a cobalt towel twisted around her hair, the tub still steaming behind her, absorbed humming expression with pink cheeks, soft morning light through frosted glass, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-X29",
+        "title": "아오 성인 29 · 포도밭 코티지 창가 흘러내린 시트와 와인잔",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "아오",
+          "카라선화",
+          "코티지"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, three-quarter front view at the window of a vineyard cottage, she stands wrapped loosely in a white bedsheet held up by one hand at her sternum, the sheet slipping off one shoulder to show a side-boob curve while her hand and the gathered sheet keep hiding both breasts completely, a wine glass in her other hand, a second wine glass on the cobalt-painted windowsill, rows of grapevines in golden morning haze outside, half-lidded dreamy smile, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-X30",
+        "title": "아오 성인 30 · 비 오는 오후 창턱에 다리 올리고 누운 빗물 그림자 알몸",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "아오",
+          "카라선화",
+          "비오는날"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, top-down shot of her lying nude on her back on the wooden floor by a rain-streaked window, her legs crossed and propped up on the window ledge, one arm laid across her chest hiding both breasts completely and her crossed thighs hiding her lap, rippling rain-shadow patterns over her skin, a cobalt umbrella dripping by the door, overcast grey light, lazy pout, limited pop-art palette with explosive cobalt-blue accents and soft grey rainy-day shadows"
+      },
+      {
+        "id": "AO-X31",
+        "title": "아오 성인 31 · 눈 오는 노천온천 바위 딛고 들어가는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "아오",
+          "카라선화",
+          "노천온천"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, rear three-quarter view at a snowy outdoor onsen at night, she steps down from a black rock into the steaming water, bare back and bare buttocks visible, her front hidden from view as she turns away, a small cobalt towel balanced on her head, glancing back over her shoulder with a shy smile, snow falling past a glowing stone lantern, limited pop-art palette with explosive cobalt-blue accents and soft lantern-lit night shadows"
+      },
+      {
+        "id": "AO-X32",
+        "title": "아오 성인 32 · 고층 통유리창 야경에 손 짚고 돌아본 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "아오",
+          "카라선화",
+          "야경"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, from behind in a dark high-rise apartment, she stands nude with both palms flat on a floor-to-ceiling window, bare back and bare buttocks visible, her front hidden from view against the glass with no reflection of it, the city at night in cobalt and pink neon far below, her breath fogging the pane, looking back over her shoulder with half-lidded daring eyes, limited pop-art palette with explosive cobalt-blue accents and cool neon city-night shadows"
+      },
+      {
+        "id": "AO-X33",
+        "title": "아오 성인 33 · 코발트 타일 샤워 물줄기 맞으며 돌아본 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "아오",
+          "카라선화",
+          "샤워"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, from behind in a shower lined with cobalt-blue tiles, water streaming down her bare back and bare buttocks, one hand braced on the tiles and the other sweeping her wet ponytail aside, her front hidden from view facing the wall, looking back over her shoulder with a relaxed blissful smile, warm steam and overhead light, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-X34",
+        "title": "아오 성인 34 · 블라인드 햇살 침대 위 꿇어앉아 머리 묶는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "아오",
+          "카라선화",
+          "아침"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, from behind on a rumpled bed in the morning, she kneels nude with her back to the camera, both arms raised to retie her high ponytail with a cobalt scrunchie held in her teeth, bare back and bare buttocks visible, her raised elbows and turned shoulders keeping her front hidden from view, window-blind light striping her skin, peeking back with a sleepy grin, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-X35",
+        "title": "아오 성인 35 · 김 서린 거울 얼굴만 닦아낸 욕실 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "아오",
+          "카라선화",
+          "거울"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, from behind in a steamy bathroom, she stands nude before a fogged vanity mirror wiped clear in only one small patch at face height, the mirror showing nothing but her flushed face, her front hidden from view, bare back and bare buttocks visible, a cobalt toothbrush cup on the sink, mid-yawn with sleepy eyes, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-X36",
+        "title": "아오 성인 36 · 새벽 빈 해변 바다로 걸어 들어가는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "아오",
+          "카라선화",
+          "해변"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, wide establishing shot at dawn on an empty beach, she wades nude into the sea up to her calves, bare back and bare buttocks visible, her front hidden from view facing the horizon, a cobalt sundress dropped on the sand behind her, arms spread to the breeze, glancing back over her shoulder with a breathless laugh, pink-and-gold sunrise, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-X37",
+        "title": "아오 성인 37 · 눈 오는 발코니 담요 앞만 두르고 돌아본 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "아오",
+          "카라선화",
+          "눈"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, from behind on a snowy apartment balcony at night, she stands nude with a thick cobalt fleece blanket clutched around her front only and open at the back, bare back and bare buttocks visible, her front hidden from view, snowflakes catching in her hair, peeking back with a tender smile, warm window glow spilling from behind the camera, limited pop-art palette with explosive cobalt-blue accents and warm window-glow night shadows"
+      },
+      {
+        "id": "AO-X38",
+        "title": "아오 성인 38 · 폭포 옆 바위에 엎드려 돌아본 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "아오",
+          "카라선화",
+          "폭포"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, high angle beside a jungle waterfall, she lies nude on her stomach across a flat sun-warmed rock, bare back and bare buttocks visible, her chest pressed to the rock and her front hidden from view, chin propped on folded arms and feet crossed in the air, turning her head back with a smug look, a cobalt water bottle at the edge of the pool, dappled sunlight through leaves, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-X39",
+        "title": "아오 성인 39 · 욕조 가에 꿇어앉아 물 온도 보는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "아오",
+          "카라선화",
+          "욕실"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, rear three-quarter view in a marble bathroom, she kneels nude at the edge of a deep tub testing the water with her fingertips, bare back and bare buttocks visible, her arm and the tub rim keeping her front hidden from view, cobalt bath salts dissolving in the water, glancing back over her shoulder with a pouting look, warm candlelight, limited pop-art palette with explosive cobalt-blue accents and warm candlelight shadows"
+      },
+      {
+        "id": "AO-X40",
+        "title": "아오 성인 40 · 호텔 캐리어 옆 원피스 앞에 대고 갈아입기 직전 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "아오",
+          "카라선화",
+          "출발준비"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, from behind in a small hotel room beside an open suitcase on the luggage rack, she stands nude holding a cobalt silk dress up against her front by its straps, one heel lifted as she is about to step into it, bare back and bare buttocks visible, her front hidden from view facing the wardrobe, ponytail swinging, looking back over her shoulder with a flustered glare, warm bedside lamp light, limited pop-art palette with explosive cobalt-blue accents and warm bedside-lamp shadows"
+      },
+      {
+        "id": "AO-X41",
+        "title": "아오 성인 41 · 코발트 커튼 앞에 감고 선 새벽 창가 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "아오",
+          "카라선화",
+          "커튼"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, from behind at a tall bedroom window at dawn, she has wrapped a sheer cobalt curtain around her front only, bare back and bare buttocks visible, her front hidden from view, one hand holding the gathered curtain at her chest, looking back with a serene sleepy smile, dawn light pouring through the fabric, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-X42",
+        "title": "아오 성인 42 · 야간 수영장 가장자리에 팔 걸친 물빛 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "아오",
+          "카라선화",
+          "수영장"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, from the water behind her in a pool at night, she stands in the shallows with her forearms folded on the pool edge and the waterline at the top of her thighs, bare back and bare buttocks visible above the water, her front pressed to the pool wall and hidden from view, water streaming down her spine, underwater caustic light from the cobalt-lit pool rippling over her skin, looking back over her shoulder with a dripping teasing grin, limited pop-art palette with explosive cobalt-blue accents and rippling underwater-light shadows"
+      },
+      {
+        "id": "AO-X43",
+        "title": "아오 성인 43 · 해변 별장 야외 샤워 노을 사이 윙크 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "아오",
+          "카라선화",
+          "야외샤워"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, from behind in a wooden-slatted outdoor shower at a beach house, she stands nude under the rainfall head at sunset, bare back and bare buttocks visible, her front hidden from view facing the slats, a cobalt beach towel hung over the slatted door, sand on her ankles, glancing back over her shoulder with a lazy wink, orange sunset glow through the gaps, limited pop-art palette with explosive cobalt-blue accents and warm orange sunset shadows"
+      },
+      {
+        "id": "AO-X44",
+        "title": "아오 성인 44 · 대형 캔버스 앞 붓 든 코발트 물감 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "아오",
+          "카라선화",
+          "아틀리에"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, wide shot in a sunlit art loft, she stands nude on a paint-splattered drop cloth before a huge canvas, bare back and bare buttocks visible, her front hidden from view facing the canvas, a broad brush raised in one hand, streaks of cobalt paint smeared on her own shoulder blades and forearms, glancing back over her shoulder with a proud grin, dust motes in big skylight beams, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-X45",
+        "title": "아오 성인 45 · 침대 끝 등 돌려 앉아 통화하는 뒤태 & 넥타이",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "아오",
+          "카라선화",
+          "통화"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, from behind, she sits nude on the edge of a hotel bed with her back to the camera, bare back and the curve of her bare buttocks on the sheets visible, her front hidden from view facing the window, a phone pressed to her ear as a man's voice talks on the line, a loosened necktie and cufflinks on the pillow, looking back over her shoulder biting her lip, cobalt dusk light through the window, limited pop-art palette with explosive cobalt-blue accents and cool dusk shadows"
       }
     ],
     "sion": [
@@ -2889,6 +5561,651 @@ const ADULT_PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, seen from the other side of a steamy hotel shower glass door in a sunlit bathroom, both of her palms and her full bust pressed flat against the glass together, her cleavage squashed against the pane as a soaked shirt slips off her shoulders, her breath fogging the glass, flushed face, hazy teary half-lidded eyes and parted lips, her body nudged forward against the door, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
+      },
+      {
+        "id": "SI-X01",
+        "title": "시온 성인 01 · 백스테이지 분장실 전구 거울 앞 가터 클립 채우기",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "시온",
+          "카라선화",
+          "가터벨트"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, backstage dressing room of a live music club, eye-level three-quarter view, sitting sideways on a makeup counter ringed with bare vanity bulbs, wearing a black satin balconette bra with opaque cups, matching high-waist briefs, a black garter belt and sheer black stockings, fastening a garter clip on her upper thigh with one hand, an electric-cyan stage jacket hanging from the mirror corner behind her and a setlist taped to the glass, cool smug smirk at her own reflection, limited pop-art palette with explosive electric-cyan accents, warm vanity bulb light with a cyan rim light"
+      },
+      {
+        "id": "SI-X02",
+        "title": "시온 성인 02 · 한밤 노트북 화상통화 후디 어깨 내리고 윙크",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "시온",
+          "카라선화",
+          "화상통화"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, late night in a minimalist studio apartment, POV from behind a laptop camera, sitting cross-legged on a big electric-cyan beanbag in front of a laptop propped on a low stool, an oversized black hoodie unzipped and pushed off both shoulders over an opaque cyan satin bra and matching panties, one finger hooked under a bra strap, teasing wink at the webcam, a takeout noodle cup and a tangle of charging cables on the floor beside her, limited pop-art palette with explosive electric-cyan accents, cool laptop-screen glow in a dark room"
+      },
+      {
+        "id": "SI-X03",
+        "title": "시온 성인 03 · 정전 밤 고층 아파트 촛불 켜는 시스루 가운",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "시온",
+          "카라선화",
+          "정전"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, power outage in a high-rise apartment, low angle from across a coffee table, kneeling on the living-room rug lighting a row of cyan pillar candles with a long match, wearing a sheer black slip robe hanging open over a black lace plunge bra with opaque cups and matching briefs, the dark city skyline in the window behind her, serene half-lidded expression, limited pop-art palette with explosive electric-cyan accents, flickering candlelight"
+      },
+      {
+        "id": "SI-X04",
+        "title": "시온 성인 04 · 호텔 룸서비스 카트 문간 가운 아래 화이트 가터",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "시온",
+          "카라선화",
+          "룸서비스"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, luxury hotel suite doorway, low angle from the corridor carpet, leaning on the doorframe with one bare foot rubbing the other ankle, a white hotel robe slipping off one shoulder over a white satin bra with opaque cups, a white garter belt and white stockings, a room-service cart with a champagne bucket and a single cyan orchid parked at the threshold, a pen still in her fingers from signing the bill, daring raised eyebrow, limited pop-art palette with explosive electric-cyan accents, warm corridor sconce light"
+      },
+      {
+        "id": "SI-X05",
+        "title": "시온 성인 05 · 야근 사무실 책상 모서리 지퍼 내린 펜슬스커트",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "시온",
+          "카라선화",
+          "오피스"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, empty open-plan office after hours, Dutch angle, sitting on the edge of a desk beside a glowing cyan desk lamp, an unbuttoned white dress shirt sliding off one shoulder over a black satin bra with opaque cups, her grey pencil skirt unzipped at the hip and slid low to show the lace top of a black stocking and a garter strap, high heels kicked under the swivel chair, biting her lower lip, limited pop-art palette with explosive electric-cyan accents, cool monitor glow and city lights striped by window blinds"
+      },
+      {
+        "id": "SI-X06",
+        "title": "시온 성인 06 · 해질녘 댄스 연습실 바에 다리 올린 레이스 세트",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "시온",
+          "카라선화",
+          "댄스연습실"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, mirrored dance studio at dusk, wide establishing shot across the wooden floor, one leg stretched up along the ballet barre, wearing a cyan satin bra with opaque cups and high-cut lace briefs under a sheer black wrap skirt tied at her hip, slouchy leg warmers bunched at her ankles, a portable speaker and a water bottle by the wall, breathless laugh as she wobbles, limited pop-art palette with explosive electric-cyan accents, orange dusk light slanting across the floorboards"
+      },
+      {
+        "id": "SI-X07",
+        "title": "시온 성인 07 · 심야 빨래방 세탁기 위 데님 셔츠 메시 브라렛",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "시온",
+          "카라선화",
+          "빨래방"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, coin laundromat late at night, high angle, sitting on top of a humming washing machine swinging her bare legs, an oversized denim shirt hanging open over a black mesh bralette with opaque padded cups and matching briefs, flipping through a crumpled magazine while her clothes spin in the cyan-lit drum beside her, bored pout, limited pop-art palette with explosive electric-cyan accents, flickering fluorescent tube light and a cyan neon OPEN sign"
+      },
+      {
+        "id": "SI-X08",
+        "title": "시온 성인 08 · 침대칸 열차 블라인드 아래 브라 후크 풀기",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "시온",
+          "카라선화",
+          "침대열차"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, night train sleeper cabin, POV from the cabin doorway, sitting on the lower berth with the window blind half raised, reaching behind her back to unhook a navy satin bra with opaque cups, one strap already slipping down her arm, a cyan travel pouch and a paperback on the fold-down table, sleepy shy glance away from the viewer, limited pop-art palette with explosive electric-cyan accents, passing station lights strobing through the window"
+      },
+      {
+        "id": "SI-X09",
+        "title": "시온 성인 09 · 시안 배경지 포토스튜디오 코르셋 뷔스티에",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "시온",
+          "카라선화",
+          "포토스튜디오"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, professional photo studio with an electric-cyan seamless paper backdrop, wide low-angle shot, reclining on a black velvet chaise in a black lace corset bustier with opaque cups, matching briefs, a garter belt and seamed stockings, one leg raised in a pointed heel, a softbox and a tripod cut off at the edge of the frame, daring stare straight into the lens, limited pop-art palette with explosive electric-cyan accents, hard studio strobe with soft rim light"
+      },
+      {
+        "id": "SI-X10",
+        "title": "시온 성인 10 · 요트 선실 포트홀 캡틴 재킷 아래 새틴 란제리",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "시온",
+          "카라선화",
+          "요트선실"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, polished wooden yacht cabin at night, seen past a coiled rope in the foreground, kneeling on the berth beside a round porthole, a white captain's jacket worn open over an opaque white satin bra and lace briefs, a captain's hat tipped on her bob, holding a cyan cocktail in a coupe glass, teasing wink, limited pop-art palette with explosive electric-cyan accents, silver moonlight through the porthole"
+      },
+      {
+        "id": "SI-X11",
+        "title": "시온 성인 11 · 흐린 날 온실 까치발 물뿌리개 시스루 슬립",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "시온",
+          "카라선화",
+          "온실"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, glass greenhouse on an overcast drizzly day, low angle from among potted ferns, standing on tiptoe to water a hanging fern with a cyan watering can, wearing a sheer white slip dress over a pale lace bra with opaque cups and matching briefs, rubber garden boots, droplets on the glass roof above her, tender smile, limited pop-art palette with explosive electric-cyan accents, soft overcast light through misted glass"
+      },
+      {
+        "id": "SI-X12",
+        "title": "시온 성인 12 · 달빛 피아노 룸 벤치 위 새틴 로브와 레이스 탑 스타킹",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "시온",
+          "카라선화",
+          "피아노룸"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, moonlit piano room, over-the-shoulder angle from behind the grand piano lid, sitting sideways on the piano bench, a black satin robe sliding off both shoulders over an opaque black lace bra, legs crossed in sheer stockings with lace tops, a cyan sheet-music folder resting on her knee, half-lidded dreamy gaze, limited pop-art palette with explosive electric-cyan accents, cool moonlight through tall windows"
+      },
+      {
+        "id": "SI-X13",
+        "title": "시온 성인 13 · 호숫가 텐트 랜턴 거는 플란넬 셔츠",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "시온",
+          "카라선화",
+          "캠핑"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, inside a dome tent at a lakeside campsite at night, framed through the open tent flap, kneeling on a cyan sleeping bag, an oversized red flannel shirt unbuttoned over a black triangle bralette with opaque lined cups and matching briefs, wool socks, reaching up to hang a lantern on the ceiling hook, breathless laugh, limited pop-art palette with explosive electric-cyan accents, warm lantern glow"
+      },
+      {
+        "id": "SI-X14",
+        "title": "시온 성인 14 · 네온 욕실 거울 브라 끈 올리는 찡그린 클로즈업",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "시온",
+          "카라선화",
+          "클로즈업"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, extreme close-up of her face and bare shoulder in a small bathroom mirror, sliding a thin cyan satin bra strap back up onto her shoulder with one finger, the lace edge of the opaque cup at the bottom of the frame, a lipstick tube held between two fingers, embarrassed scowl as she notices the viewer in the reflection, limited pop-art palette with explosive electric-cyan accents, pink and cyan neon spilling in from the street window"
+      },
+      {
+        "id": "SI-X15",
+        "title": "시온 성인 15 · 눈 내리는 발코니 무톤 코트 속 버건디 레이스",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "시온",
+          "카라선화",
+          "눈오는밤"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, snow-covered apartment balcony at night, low angle, leaning on the railing with a steaming mug in both hands, a long open shearling coat over a burgundy lace bra with opaque cups, matching briefs and garter-held black stockings, snowflakes caught in her silver hair, cyan string lights wrapped around the railing, flustered blush as her breath fogs, limited pop-art palette with explosive electric-cyan accents, soft snow glow and cyan string lights"
+      },
+      {
+        "id": "SI-X16",
+        "title": "시온 성인 16 · 드로잉 모델 스툴 팔로 가린 누드 포즈",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "시온",
+          "카라선화",
+          "누드모델"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, sunlit art studio with easels in a ring, high angle, posing nude as a life-drawing model on a draped stool, one forearm resting across her chest hiding both breasts completely, legs crossed tightly at the thigh hiding her lap, an electric-cyan silk drape pooled over her lap, a half-finished charcoal sketch of her on the nearest easel in the foreground, serene composed face with a faint blush, limited pop-art palette with explosive electric-cyan accents, cool north-window daylight"
+      },
+      {
+        "id": "SI-X17",
+        "title": "시온 성인 17 · 호텔 아침 시트 움켜쥔 창가 문고리 넥타이",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "시온",
+          "카라선화",
+          "모닝애프터"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, city hotel room the morning after, wide shot from the bed, standing nude at the window wrapped loosely in a white bedsheet held shut at her chest with one fist, the sheet slipping to bare one hip and the side of her waist, her front hidden from view by the sheet, a man's necktie hanging on the doorknob and a dress shirt crumpled on the carpet, two wine glasses on the nightstand, glancing back toward the bed with a sleepy tender smile, a cyan hotel key card on the sill, limited pop-art palette with explosive electric-cyan accents, pale dawn light"
+      },
+      {
+        "id": "SI-X18",
+        "title": "시온 성인 18 · 핀란드식 사우나 무릎 끌어안은 땀방울",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "시온",
+          "카라선화",
+          "사우나"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, cedar-panelled sauna, side view at eye level, sitting nude in profile on the upper bench hugging her knees to her chest, her pressed-together thighs and folded arms hiding her breasts, lap and hips completely, a cyan towel folded beside her with a wooden ladle and bucket, sweat beading on her shoulders, breathless half-lidded look, limited pop-art palette with explosive electric-cyan accents, amber sauna lamp glowing through steam"
+      },
+      {
+        "id": "SI-X19",
+        "title": "시온 성인 19 · 포도밭 코티지 옆으로 누운 와인 두 잔",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "시온",
+          "카라선화",
+          "포도밭"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, rustic vineyard cottage bedroom, eye-level, lying nude on her side on a quilt-covered bed propped on one elbow, her upper arm pressed across her chest hiding both breasts and her top knee bent forward over her lap and hips, side-boob curve showing, two red wine glasses and a half-empty bottle on the windowsill, her sundress hung on the bedpost, a cyan ribbon tied around a bunch of grapes, smug satisfied look, limited pop-art palette with explosive electric-cyan accents, golden late-afternoon light over the vines"
+      },
+      {
+        "id": "SI-X20",
+        "title": "시온 성인 20 · 샤워 중 울리는 휴대폰 팔로 가리고 손 뻗기",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "시온",
+          "카라선화",
+          "샤워부스"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, walk-in rain shower with the water just shut off, Dutch angle, leaning nude out of the shower toward a ringing phone in a cyan case on the sink, her forearm pressed across her chest hiding both breasts completely, the frosted lower panel of the shower screen hiding her hips, dripping bangs, surprised wide eyes, limited pop-art palette with explosive electric-cyan accents, cool bathroom LED light"
+      },
+      {
+        "id": "SI-X21",
+        "title": "시온 성인 21 · 옷장 속 옷뭉치 끌어안고 숨죽인 웃음",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "시온",
+          "카라선화",
+          "숨바꼭질"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, inside a cramped wardrobe among hanging coats, crouching nude while hiding from someone at the bedroom door, an armful of her own clothes bundled against her chest and lap hiding her breasts and hips completely, one hand clamped over her mouth to stifle a giggle, a pair of men's shoes visible on the floor outside the slats, a cyan scarf dangling against her cheek, limited pop-art palette with explosive electric-cyan accents, thin stripes of light through louvered doors"
+      },
+      {
+        "id": "SI-X22",
+        "title": "시온 성인 22 · 새벽 영상통화 이불 끌어올린 삐죽 입술",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "시온",
+          "카라선화",
+          "영상통화"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, sitting up in bed in the small hours, phone held at arm's length for a video call so the shot is her own selfie angle, nude under an electric-cyan duvet pulled up and pinned under her arms covering her chest completely, bare shoulders and collarbones, a sleep mask pushed up into her bob, pouting lips blown toward the screen, limited pop-art palette with explosive electric-cyan accents, phone-screen glow and dim blue pre-dawn light"
+      },
+      {
+        "id": "SI-X23",
+        "title": "시온 성인 23 · 폐관 도서관 사다리 위 큰 화집으로 가린 몸",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "시온",
+          "카라선화",
+          "도서관"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, university library after hours among tall dark stacks, side view at eye level, perched nude on a rolling library ladder, a large open art book held against her chest hiding her breasts completely, her crossed thighs hiding her lap, her dress and stockings dropped in a heap at the foot of the ladder, a cyan exit sign glowing at the end of the aisle, daring smirk over the top of the book, limited pop-art palette with explosive electric-cyan accents, single green-cyan exit-sign glow and a brass desk lamp"
+      },
+      {
+        "id": "SI-X24",
+        "title": "시온 성인 24 · 산장 벽난로 앞 니트 담요 흘러내리는 어깨",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "시온",
+          "카라선화",
+          "벽난로"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, ski chalet living room, low angle from the hearth, kneeling nude on a cyan faux-fur rug in front of a crackling stone fireplace, a chunky knitted blanket held loosely in front of her body from collarbone to knees hiding her breasts, lap and hips completely, slipping off one shoulder to show the side curve of her breast, two mugs of cocoa and a pair of men's ski boots by the hearth, tender sleepy smile, limited pop-art palette with explosive electric-cyan accents, flickering orange firelight"
+      },
+      {
+        "id": "SI-X25",
+        "title": "시온 성인 25 · 스파 마사지실 작은 수건 하나 쥐고 앉은 모습",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "시온",
+          "카라선화",
+          "스파"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, dim spa massage room, three-quarter front view, sitting up nude on the edge of a massage table clutching a small white towel against her chest that hangs down over her lap hiding her breasts and lap completely, aroma oil bottles and a cyan orchid on a shelf, oil sheen on her shoulders, surprised flustered blush as if someone knocked, limited pop-art palette with explosive electric-cyan accents, soft aroma-candle light"
+      },
+      {
+        "id": "SI-X26",
+        "title": "시온 성인 26 · 김 서린 거울 손바닥으로 닦아낸 얼굴",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "시온",
+          "카라선화",
+          "거울"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, steamy bathroom after a bath, over-the-shoulder angle toward a fogged mirror, standing nude and wiping a clear streak across the glass with her palm so only her face shows sharply in it, the rest of the reflection blurred by fog, her other forearm pressed across her chest hiding both breasts completely, her front hidden from view, cyan tiles beading with condensation, shy glance at her own eyes, limited pop-art palette with explosive electric-cyan accents, diffused warm bathroom light through steam"
+      },
+      {
+        "id": "SI-X27",
+        "title": "시온 성인 27 · 폐관 갤러리 조각 받침대 뒤 팔짱 낀 누드",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "시온",
+          "카라선화",
+          "갤러리"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, white-walled art gallery after closing, wide establishing shot, standing nude behind a waist-high white plinth whose abstract sculpture hides her lap and hips completely, arms crossed high over her chest hiding both breasts completely, an electric-cyan neon artwork buzzing on the wall behind her, her heels and dress left on a gallery bench, deadpan expression like she is part of the exhibit, limited pop-art palette with explosive electric-cyan accents, cool track spotlights and cyan neon glow"
+      },
+      {
+        "id": "SI-X28",
+        "title": "시온 성인 28 · 빌라 테라스 해먹 밀짚모자 하나",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "시온",
+          "카라선화",
+          "해먹"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, private villa terrace at sunset, high angle, lying nude in a wide cyan woven hammock with one arm dangling over the side, a large straw sun hat resting over her chest hiding her breasts, her crossed legs hiding her lap and hips, her bikini and a man's linen shirt scattered on the deck below, two empty cocktail glasses on the planks, lazy contented grin, limited pop-art palette with explosive electric-cyan accents, warm sunset glow"
+      },
+      {
+        "id": "SI-X29",
+        "title": "시온 성인 29 · 비 오는 다락 소파에 거꾸로 누워 쿠션 껴안기",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "시온",
+          "카라선화",
+          "비오는날"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, rainy afternoon in a messy loft, upside-down view as she lies nude on her back with her head hanging off the edge of the sofa, a big cyan throw pillow hugged against her chest hiding her breasts, her crossed thighs hiding her lap, oversized cyan headphones around her neck, a paperback splayed open on the floorboards and a cold mug of tea, rain streaming down the skylight, breathless laugh, limited pop-art palette with explosive electric-cyan accents, grey rainy skylight light"
+      },
+      {
+        "id": "SI-X30",
+        "title": "시온 성인 30 · 고층 통유리 야경 손바닥 붙인 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "시온",
+          "카라선화",
+          "야경"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, high-rise hotel room at night, seen from behind, standing nude with her forearms and front pressed against a floor-to-ceiling window hiding her front from view, the glass showing only the blazing city lights and no reflection of her, bare back and bare buttocks lit by the city below, looking back over her shoulder with a daring smirk, an electric-cyan neon billboard glowing across the street, limited pop-art palette with explosive electric-cyan accents, cyan and magenta neon city light"
+      },
+      {
+        "id": "SI-X31",
+        "title": "시온 성인 31 · 료칸 툇마루 이끼 정원 유카타 흘러내린 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "시온",
+          "카라선화",
+          "료칸"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, ryokan engawa veranda facing a moss garden at dusk, three-quarter behind view, kneeling nude on the wooden boards with her cotton yukata slid down to pool around her knees, bare back and bare buttocks resting on her heels, arms folded in front of her chest, her front never visible, looking back over her shoulder with a shy smile, a cyan paper lantern hanging from the eaves, limited pop-art palette with explosive electric-cyan accents, soft dusk light and lantern glow"
+      },
+      {
+        "id": "SI-X32",
+        "title": "시온 성인 32 · 정글 빌라 돌벽 야외 샤워 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "시온",
+          "카라선화",
+          "야외샤워"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, outdoor stone-walled shower in a jungle villa, seen from behind, standing nude facing the wall with one palm on the wet stone, water cascading off her shoulders down her bare back and bare buttocks, her front hidden from view, looking back through wet bangs with a surprised look, a cyan towel hung on a bamboo hook, limited pop-art palette with explosive electric-cyan accents, dappled green afternoon light through palm leaves"
+      },
+      {
+        "id": "SI-X33",
+        "title": "시온 성인 33 · 흐트러진 침대 헤드보드 향해 무릎 선 뒷모습",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "시온",
+          "카라선화",
+          "침대"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, rumpled bed with a man's watch left on the nightstand, three-quarter behind view, kneeling upright on the mattress facing the headboard, nude, arms folded across her chest so her front stays hidden, bare back and the top of her bare buttocks, an electric-cyan sheet twisted around her ankles, looking back over her shoulder with half-lidded eyes, limited pop-art palette with explosive electric-cyan accents, blue-tinted moonlight through the window blinds"
+      },
+      {
+        "id": "SI-X34",
+        "title": "시온 성인 34 · 앤티크 거울 앞 얼굴만 비친 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "시온",
+          "카라선화",
+          "앤티크거울"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, vintage dressing room, seen from behind, standing nude in front of a small oval antique mirror hung at face height with her arms crossed over her chest, bare back and bare buttocks toward the camera, the small mirror framing only her face and bare shoulders, her front never visible in the reflection, a cyan silk robe draped over the mirror frame, teasing wink at the reflection, limited pop-art palette with explosive electric-cyan accents, warm gilded lamplight"
+      },
+      {
+        "id": "SI-X35",
+        "title": "시온 성인 35 · 야간 실내수영장 사다리 꼭대기에 멈춰 선 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "시온",
+          "카라선화",
+          "실내수영장"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, indoor pool at night, seen from behind at eye level from the water, standing nude on the top rung of the steel ladder with her thighs pressed together and both hands on the rails, water streaming down her bare back and bare buttocks, her front turned to the tiled pool wall, looking back over her shoulder with a breathless laugh, cyan pool lights below the surface, limited pop-art palette with explosive electric-cyan accents, rippling underwater caustics"
+      },
+      {
+        "id": "SI-X36",
+        "title": "시온 성인 36 · 새벽 아치창 기지개 켜는 실루엣 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "시온",
+          "카라선화",
+          "새벽창가"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, tall arched window of a loft at dawn, wide shot from behind, standing nude on tiptoe stretching both arms overhead, facing the window so her front is hidden from view, bare back and bare buttocks in soft silhouette, a cyan curtain gathered to one side, glancing back over her shoulder with a sleepy smile, limited pop-art palette with explosive electric-cyan accents, pale pink dawn backlight"
+      },
+      {
+        "id": "SI-X37",
+        "title": "시온 성인 37 · 턴테이블 바늘 올리는 무릎 꿇은 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "시온",
+          "카라선화",
+          "턴테이블"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, record-lined loft with an electric-cyan accent wall, three-quarter behind view, kneeling nude on the floor to drop a needle onto a spinning record, bare back and bare buttocks on her heels, her front turned toward the shelves, scattered album sleeves around her knees, looking back with a bitten-lip grin, limited pop-art palette with explosive electric-cyan accents, warm amber lamp and cyan wall glow"
+      },
+      {
+        "id": "SI-X38",
+        "title": "시온 성인 38 · 숲속 폭포 계류 무릎 깊이 걸어 들어가는 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "시온",
+          "카라선화",
+          "폭포"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, secluded forest stream below a small waterfall, wide establishing shot from the bank, wading knee-deep into the turquoise water, nude, seen from behind with her arms folded in front of her chest, bare back and bare buttocks, her front never visible, looking back over her shoulder with a dare in her eyes, her clothes folded on a mossy rock beside a cyan water bottle, limited pop-art palette with explosive electric-cyan accents, shafts of green-gold forest light"
+      },
+      {
+        "id": "SI-X39",
+        "title": "시온 성인 39 · 하맘 대리석 위 구리 대야 물 끼얹는 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "시온",
+          "카라선화",
+          "하맘"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, private Turkish hammam, seen from behind, sitting nude on the heated marble slab with her bare back and bare buttocks on the slab, her front turned away, pouring water over one shoulder from a copper bowl, looking back over her shoulder with a serene smile, cyan mosaic tiles on the domed walls, limited pop-art palette with explosive electric-cyan accents, light shafts through star-shaped holes in the dome"
+      },
+      {
+        "id": "SI-X40",
+        "title": "시온 성인 40 · 호텔 스위트 이브닝드레스 들고 선 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "시온",
+          "카라선화",
+          "드레스업"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, hotel suite before a gala, seen from behind, standing nude by a garment rack holding an electric-cyan evening gown against her front so her front is hidden from view, bare back and bare buttocks, heels waiting on the carpet, looking back over her shoulder with a flustered pout as if interrupted, limited pop-art palette with explosive electric-cyan accents, warm chandelier light"
+      },
+      {
+        "id": "SI-X41",
+        "title": "시온 성인 41 · 벨벳 셰즈롱 옆으로 누운 오달리스크 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "시온",
+          "카라선화",
+          "오달리스크"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, old-fashioned salon with gilt picture frames, wide shot, lying nude on her side on a velvet chaise facing away from the camera, bare back and the curve of her bare buttocks, her front never visible, a cyan silk fan held lazily in one hand, glancing back over her shoulder with a half-lidded smile, limited pop-art palette with explosive electric-cyan accents, soft rim light from a tall window"
+      },
+      {
+        "id": "SI-X42",
+        "title": "시온 성인 42 · 등대 꼭대기 김 서린 원형 창 무릎 꿇은 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "시온",
+          "카라선화",
+          "등대"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, lamp room at the top of a lighthouse at night, high angle from the stair hatch behind her, kneeling nude on a folded wool blanket on the iron floor with her folded arms resting on the low window ledge, her front hidden from view, the round window misted over with sea spray, bare back and bare buttocks, the sweeping beam cutting across the dark sea, looking back over her shoulder with a surprised breath, a cyan thermos beside her knee, limited pop-art palette with explosive electric-cyan accents, rotating lighthouse beam and moonlight"
+      },
+      {
+        "id": "SI-X43",
+        "title": "시온 성인 43 · 심야 홈바 스툴 통화하며 쉿 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "시온",
+          "카라선화",
+          "홈바"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, home bar at midnight, straight rear view, sitting nude on a leather bar stool with her bare back and the curve of her bare buttocks toward the camera, her front turned to the counter, phone pressed to her ear on a call, glancing back over her shoulder with one finger to her lips, a cyan-lit shelf of frosted bottles in front of her, limited pop-art palette with explosive electric-cyan accents, moody low bar light with cyan backlit shelves"
       }
     ],
     "minty": [
@@ -3358,6 +6675,531 @@ const ADULT_PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, side view along a long library reading table on a sunny afternoon, she slumps forward with her cheek pressed to an open textbook and one hand clutching a toppled stack of books, round glasses slid down her nose, cardigan slipping off one shoulder, flushed face, dazed watery eyes and parted lips, sticky notes and a pencil cup scattered across the table, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+      },
+      {
+        "id": "MN-X01",
+        "title": "민티 성인 01 · 영화의 밤 이불 요새 로제 두 잔 손짓하는 베이비돌",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "민티",
+          "카라선화",
+          "이불요새"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, living-room blanket fort built for a late movie night, eye-level through the fort opening, kneeling inside on a nest of pillows under strings of mint fairy lights, wearing a sheer white babydoll over a mint lace bra with opaque cups and matching panties, a laptop playing a film and two glasses of rosé on a tray beside her knee, a man's hoodie tossed on the pillows, beckoning the viewer in with one crooked finger and a sly half-lidded smile, limited pop-art palette with explosive seafoam-mint accents, twinkling mint fairy lights"
+      },
+      {
+        "id": "MN-X02",
+        "title": "민티 성인 02 · 아파트 공용 세탁실 건조기 위 보이프렌드 맨투맨",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "민티",
+          "카라선화",
+          "세탁실"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, cramped downstairs laundry room of her apartment building, high angle, perched on a rumbling dryer with her bare legs crossed at the knee, an oversized grey boyfriend sweatshirt over a mint gingham bralette with opaque cups and matching cheeky briefs, a mint laundry basket overflowing beside her, the sweatshirt slipping off one shoulder, giving the viewer a slow half-lidded look as she waits, limited pop-art palette with explosive seafoam-mint accents, flat fluorescent light"
+      },
+      {
+        "id": "MN-X03",
+        "title": "민티 성인 03 · 화장대 링라이트 속눈썹 컬링 가터 스타킹",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "민티",
+          "카라선화",
+          "화장대"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, cramped vanity table full of cosmetics, mirror-reflection angle, sitting on a small stool in a pale mint lace bra with opaque cups, matching panties and a white garter belt with sheer white stockings, curling her eyelashes with an eyelash curler, mouth open in concentration, limited pop-art palette with explosive seafoam-mint accents, bright white ring light"
+      },
+      {
+        "id": "MN-X04",
+        "title": "민티 성인 04 · 비 새는 원룸 의자 위 까치발 냄비 받치기",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "민티",
+          "카라선화",
+          "비오는날"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, rainy day in a tiny studio apartment, low angle, standing on tiptoe on a wooden chair to hold a mint saucepan under a ceiling leak, a damp oversized white tee knotted at the waist over a mint lace bralette with opaque cups and lace boyshorts, embarrassed scowl at the drip, limited pop-art palette with explosive seafoam-mint accents, grey rainy window light"
+      },
+      {
+        "id": "MN-X05",
+        "title": "민티 성인 05 · 한밤 영상통화 카디건 키스 날리기",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "민티",
+          "카라선화",
+          "영상통화"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, late night on her bed, phone-screen POV during a video call, sitting cross-legged with an open pastel mint cardigan sliding off her shoulders over a mint satin bralette with opaque cups, one strap slipped down her arm, blowing a kiss at the camera with a teasing wink, limited pop-art palette with explosive seafoam-mint accents, phone-screen glow in a dark room"
+      },
+      {
+        "id": "MN-X06",
+        "title": "민티 성인 06 · 온실 다육이 분무기 멜빵 한쪽 내린 브라렛",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "민티",
+          "카라선화",
+          "온실"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, humid greenhouse in the morning, eye-level among shelves of succulents, crouching to mist the plants with a mint spray bottle, denim overalls with one strap unclipped and hanging down over a mint triangle bralette with opaque cups, a smudge of soil on her knee, tender smile, limited pop-art palette with explosive seafoam-mint accents, soft hazy morning light through fogged glass"
+      },
+      {
+        "id": "MN-X07",
+        "title": "민티 성인 07 · 호숫가 통나무 오두막 다락 끝 다리 늘어뜨린 플란넬",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "민티",
+          "카라선화",
+          "오두막"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, rented log cabin by a lake, low angle from the floorboards, sitting on the edge of the sleeping loft with her bare legs dangling over the ladder, a mint flannel shirt hanging open over a white lace bra and panties trimmed with mint bows, a string of polaroids pinned along the loft rail and a half-empty wine bottle beside her hip, a daring half-lidded grin down at the viewer, limited pop-art palette with explosive seafoam-mint accents, warm lamplight and dusk through the screen door"
+      },
+      {
+        "id": "MN-X08",
+        "title": "민티 성인 08 · 정전 복도 촛불 들고 놀란 눈",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "민티",
+          "카라선화",
+          "정전"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, power outage in a narrow apartment hallway, close low angle from below the candle, carrying a lit candle in a mint enamel holder, a sheer white robe hanging open over a mint lace bra and panties with opaque cups, startled round eyes as if she heard a noise behind her, limited pop-art palette with explosive seafoam-mint accents, flickering candlelight from below"
+      },
+      {
+        "id": "MN-X09",
+        "title": "민티 성인 09 · 노래방 소파 위 마이크 봄버 재킷 란제리",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "민티",
+          "카라선화",
+          "노래방"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, karaoke room, Dutch angle, standing on the vinyl sofa belting into a microphone, an oversized mint bomber jacket over a black lace bra with opaque cups and high-waist lace shorts, a tambourine in her other hand, breathless laughing grin, limited pop-art palette with explosive seafoam-mint accents, mint and pink neon with disco-ball sparkles"
+      },
+      {
+        "id": "MN-X10",
+        "title": "민티 성인 10 · 료칸 목욕 후 장지문 앞 부채질 풀어헤친 유카타",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "민티",
+          "카라선화",
+          "료칸"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, traditional ryokan room at night after the bath, low angle from the tatami, standing by the open shoji to the moonlit garden, fanning her flushed face with a round paper uchiwa, a loose cotton yukata slipped open and hanging off her elbows over a mint lace bra with opaque cups and matching panties, a small mint hand towel around her neck and damp strands escaping her buns, a cold beer bottle sweating on the windowsill, lazy flushed half-lidded smile, limited pop-art palette with explosive seafoam-mint accents, soft paper-lantern light and moonlight"
+      },
+      {
+        "id": "MN-X11",
+        "title": "민티 성인 11 · 늦은 귀가 현관문 기대 브라 후크 푸는 한숨",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "민티",
+          "카라선화",
+          "늦은귀가"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, late night return to her apartment, low angle down the entry hallway, leaning back against the just-closed front door with keys dangling from one finger, her mint dress unzipped and pushed down to her waist over a white lace bra with opaque cups, reaching behind her back to unhook the clasp with a tired relieved sigh, sneakers kicked off on the mat, limited pop-art palette with explosive seafoam-mint accents, single warm entry-hall pendant light"
+      },
+      {
+        "id": "MN-X12",
+        "title": "민티 성인 12 · 쿠션 더미 위 하이앵글 스웨터 깃 젖히고 혀 내밀기",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "민티",
+          "카라선화",
+          "클로즈업"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, extreme close-up from above as she lies on a pile of mint cushions, pulling the wide collar of her knit sweater aside to show a mint lace bra strap and the edge of an opaque cup, sticking her tongue out playfully, star sticker catching the light, limited pop-art palette with explosive seafoam-mint accents, soft overcast window light"
+      },
+      {
+        "id": "MN-X13",
+        "title": "민티 성인 13 · 도자기 공방 물레 앞 진흙 묻은 누드",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "민티",
+          "카라선화",
+          "도예공방"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, small pottery studio, eye-level, sitting nude on a low stool at a spinning potter's wheel, the spinning wheel and her slim bent knees hiding her lap and hips, her forearms held in front of her chest hiding both breasts completely as she shapes a mint-glazed vase, a clay smudge on her cheek beside the star sticker, focused pout, limited pop-art palette with explosive seafoam-mint accents, dusty afternoon light through a workshop window"
+      },
+      {
+        "id": "MN-X14",
+        "title": "민티 성인 14 · 원룸 아침 꼬인 이불 누워 어젯밤 메시지 다시 보기",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "민티",
+          "카라선화",
+          "모닝애프터"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, tiny studio apartment the morning after, high angle from the loft ladder, lying nude on her back across the rumpled bed with her phone held up above her face, the tangled duvet twisted over her hips and thighs and her free forearm resting across her chest hiding both breasts completely, a man's hoodie and her skirt strewn across the floor, a second dented pillow beside her head and a mint scrunchie on the sheet, a sleepy flustered blush and a hidden smile as she rereads last night's messages, limited pop-art palette with explosive seafoam-mint accents, pale morning light"
+      },
+      {
+        "id": "MN-X15",
+        "title": "민티 성인 15 · 김 서린 거울 셀카 휴대폰으로 가린 가슴",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "민티",
+          "카라선화",
+          "거울셀카"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, steamy bathroom, mirror reflection shot, standing nude taking a selfie in the fogged mirror, her phone in a mint case held right over her chest and her other forearm pressed across it hiding both breasts completely, the fog on the lower half of the mirror blurring everything below her ribs, damp loose strands from her buns, biting her lip, limited pop-art palette with explosive seafoam-mint accents, warm diffused light through steam"
+      },
+      {
+        "id": "MN-X16",
+        "title": "민티 성인 16 · 바닷가 절벽 텐트 입구 침낭 망토 두른 새벽",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "민티",
+          "카라선화",
+          "텐트"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, two-person tent pitched on a seaside cliff at dawn, eye-level from outside the open flap, sitting nude cross-legged in the tent doorway with a mint sleeping bag draped around her shoulders like a cape, both fists gathering it closed at her chest hiding both breasts completely and the rest of the bag pooled across her lap and hips, a camp kettle steaming on a tiny stove beside her bare knee and a man's jacket hanging from the tent pole, a sleepy contented smile at the sunrise, limited pop-art palette with explosive seafoam-mint accents, soft pink dawn light"
+      },
+      {
+        "id": "MN-X17",
+        "title": "민티 성인 17 · 헛간 다락 건초 더미 깅엄 담요",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "민티",
+          "카라선화",
+          "헛간"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, sunlit hay loft in a wooden barn, wide establishing shot, lying nude on her side in the hay, a mint gingham picnic blanket draped over her hips and thighs and her arm folded across her chest hiding both breasts completely, a straw hat beside her and a pair of men's work boots at the top of the ladder, daring grin, limited pop-art palette with explosive seafoam-mint accents, dusty golden light through barn slats"
+      },
+      {
+        "id": "MN-X18",
+        "title": "민티 성인 18 · 초인종 소리에 소파 뒤 웅크려 숨기",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "민티",
+          "카라선화",
+          "숨기"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, small living room, high angle over the back of the sofa, crouching nude behind the couch as the doorbell rings, knees drawn tight to her chest and both arms wrapped around them hiding her breasts and hips completely, a delivery box silhouetted through the frosted front door, her mint dress flung over the sofa arm, panicked wide eyes, limited pop-art palette with explosive seafoam-mint accents, bright midday light"
+      },
+      {
+        "id": "MN-X19",
+        "title": "민티 성인 19 · 폴라로이드 셀프타이머 시트 움켜쥐고 뾰로통",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "민티",
+          "카라선화",
+          "폴라로이드"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, bedroom with mint sheets, eye-level from a polaroid camera perched on a stack of books with its self-timer blinking, kneeling nude upright on the bed with a white sheet bunched in front of her from chest to knees held by one fist hiding her breasts and hips completely, bare shoulders and side curve of her slim waist, a pouty sidelong glance at the lens, limited pop-art palette with explosive seafoam-mint accents, warm bedside lamp light"
+      },
+      {
+        "id": "MN-X20",
+        "title": "민티 성인 20 · 언덕 빨랫줄 바람에 펄럭이는 젖은 시트 뒤",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "민티",
+          "카라선화",
+          "빨랫줄"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, breezy grassy hilltop behind a farmhouse, low angle, standing nude behind a clothesline as a wet white bedsheet billows across her front hiding her chest and hips completely, mint clothespins in her fingers, bare arms and legs past the sheet's edges, squinting laugh in the wind, limited pop-art palette with explosive seafoam-mint accents, bright windy afternoon light"
+      },
+      {
+        "id": "MN-X21",
+        "title": "민티 성인 21 · 음악실 첼로 끌어안은 누드 연주",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "민티",
+          "카라선화",
+          "음악실"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, music practice room, three-quarter front view, sitting nude on a chair hugging a cello against her front, the cello body hiding her breasts, lap and hips completely, her slim arms and the bow curving around it, sheet music on a mint music stand, eyes closed in a serene smile, limited pop-art palette with explosive seafoam-mint accents, soft late-afternoon light through tall windows"
+      },
+      {
+        "id": "MN-X22",
+        "title": "민티 성인 22 · 해바라기밭 꽃잎 사이로 가린 몸",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "민티",
+          "카라선화",
+          "해바라기"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, private sunflower field, wide shot, standing nude among tall sunflowers whose large heads and leaves hide her chest and hips completely, her front hidden from view, one hand shading her eyes, a mint sundress hanging from a fence post behind her, carefree tender smile, limited pop-art palette with explosive seafoam-mint accents, warm golden summer light"
+      },
+      {
+        "id": "MN-X23",
+        "title": "민티 성인 23 · 새벽 3시 작업 책상 스케치북 끌어안은 누드",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "민티",
+          "카라선화",
+          "작업실"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, messy illustration desk at three in the morning, side view, sitting cross-legged nude in a swivel chair, a large sketchbook hugged against her chest hiding both breasts completely, her crossed legs and the chair arm hiding her lap and hips, a mint drawing tablet glowing and empty energy drink cans around the monitor, half-lidded sleepy daze, limited pop-art palette with explosive seafoam-mint accents, cold monitor glow"
+      },
+      {
+        "id": "MN-X24",
+        "title": "민티 성인 24 · 생일 아침 민트 풍선 다발 뒤 샴페인 두 잔",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "민티",
+          "카라선화",
+          "생일"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, birthday morning in her bedroom, low angle, standing nude behind a big cluster of mint and white balloons held in front of her body hiding her breasts and hips completely, a glittering birthday tiara pinned on one bun, a bottle of champagne, two flutes and a cupcake with a single lit candle on the dresser beside a man's handwritten card, a surprised delighted laugh, limited pop-art palette with explosive seafoam-mint accents, bright morning light"
+      },
+      {
+        "id": "MN-X25",
+        "title": "민티 성인 25 · 민트 타일 샤워 거품 흘러내리는 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "민티",
+          "카라선화",
+          "샤워"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, small shower with mint subway tiles, seen from behind, standing nude facing the tile wall rinsing shampoo from her loosened buns, suds sliding down her bare back and bare buttocks, her front hidden from view, looking back over her shoulder with one eye squeezed shut against the soap, limited pop-art palette with explosive seafoam-mint accents, bright bathroom light through steam"
+      },
+      {
+        "id": "MN-X26",
+        "title": "민티 성인 26 · 새벽 내리닫이창 까치발 여는 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "민티",
+          "카라선화",
+          "새벽창가"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, seaside guesthouse room at dawn, wide shot from the doorway, standing nude on tiptoe pushing up an old sash window to let in the breeze, facing the window so her front is hidden from view, bare back and bare buttocks, mint curtains fluttering, looking back over her shoulder with a sleepy smile, limited pop-art palette with explosive seafoam-mint accents, pale dawn backlight"
+      },
+      {
+        "id": "MN-X27",
+        "title": "민티 성인 27 · 침대 대각선 엎드려 발 흔드는 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "민티",
+          "카라선화",
+          "침대"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, lying on her stomach diagonally across a mint-sheeted bed, high angle from behind, nude, chest pressed into the mattress hiding her front, bare back and bare buttocks, one knee bent so her foot sways lazily in the air, chin propped on her folded arms, looking back over her shoulder with a slow knowing smile, limited pop-art palette with explosive seafoam-mint accents, colorful TV glow in a dark room"
+      },
+      {
+        "id": "MN-X28",
+        "title": "민티 성인 28 · 등롱 켜진 돌탕 밖으로 올라서는 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "민티",
+          "카라선화",
+          "노천탕"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, bamboo-fenced private stone bath at night, three-quarter behind view, stepping out of the steaming water onto a flat stone, nude, water running down her bare back and bare buttocks, her arms folded in front of her chest so her front stays hidden, a mint towel waiting on the bamboo rail, looking back over her shoulder with a flushed shy smile, limited pop-art palette with explosive seafoam-mint accents, glowing stone lanterns and steam"
+      },
+      {
+        "id": "MN-X29",
+        "title": "민티 성인 29 · 문틈 너머 스툴 위 드라이어 거울 속 혀 내밀기",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "민티",
+          "카라선화",
+          "드라이어"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, bathroom vanity with a small round mint-framed mirror at the height of her face, seen from behind through the half-open bathroom door, sitting nude on a low wooden stool blow-drying her loose hair, bare back and the curve of her bare buttocks on the stool toward the camera, her front turned to the vanity and hidden from view, the small mirror reflecting only her face and the hairdryer, sticking her tongue out at the viewer in the mirror with a playful squint, limited pop-art palette with explosive seafoam-mint accents, warm vanity light"
+      },
+      {
+        "id": "MN-X30",
+        "title": "민티 성인 30 · 화가 로프트 천 덮인 상자 위 앉은 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "민티",
+          "카라선화",
+          "화가로프트"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, painter's loft studio with skylights, three-quarter behind view, sitting nude on a crate draped in mint cloth, bare back and bare buttocks toward the camera, arms folded in front of her, a canvas of her back on an easel to the side, glancing back over her shoulder with a shy smile, limited pop-art palette with explosive seafoam-mint accents, cool skylight daylight"
+      },
+      {
+        "id": "MN-X31",
+        "title": "민티 성인 31 · 물안개 호수 걸어 들어가는 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "민티",
+          "카라선화",
+          "호수"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, misty lake at sunrise, low angle from behind the reeds at the water's edge, wading ankle-deep into the still water, nude, seen from behind with her arms crossed over her chest against the chill, bare back and bare buttocks, her front never visible, looking back over her shoulder with a breathless giggle, a mint towel and folded clothes on the pebbles, limited pop-art palette with explosive seafoam-mint accents, soft pink sunrise mist"
+      },
+      {
+        "id": "MN-X32",
+        "title": "민티 성인 32 · 옷장 앞 무릎 꿇고 원피스 두 벌 고르는 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "민티",
+          "카라선화",
+          "옷장"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, bedroom with an open wardrobe, high angle from behind over the bed, kneeling on the rug before the wardrobe and sitting back on her heels with her back to the camera, holding up a mint dress and a white dress side by side at arm's length, her front hidden from view, bare back and bare buttocks resting on her heels, more dresses heaped on the floor around her, glancing back over her shoulder with a pouting frown as if asking which one, limited pop-art palette with explosive seafoam-mint accents, bright midday light"
+      },
+      {
+        "id": "MN-X33",
+        "title": "민티 성인 33 · 야경 욕조 가장자리 걸터앉은 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "민티",
+          "카라선화",
+          "욕조"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, hotel bathroom with a deep soaking tub by a night window, seen from behind, sitting nude on the tub edge with her legs in the water, bare back and the curve of her bare buttocks on the rim, her front facing the floor-to-ceiling window fogged with bath steam so it shows only blurred city lights, a mint bath bomb fizzing in the water, looking back over her shoulder with a dreamy smile, limited pop-art palette with explosive seafoam-mint accents, city lights and soft candles"
+      },
+      {
+        "id": "MN-X34",
+        "title": "민티 성인 34 · 수건 떨어뜨리며 걸어가는 윙크 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "민티",
+          "카라선화",
+          "수건"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, apartment hallway leading to the bedroom, seen from behind mid-step, nude, a mint bath towel dropped around her ankles, walking away with bare back and bare buttocks to the camera and her arms folded in front, glancing back over her shoulder with a teasing wink, limited pop-art palette with explosive seafoam-mint accents, soft evening lamplight"
+      },
+      {
+        "id": "MN-X35",
+        "title": "민티 성인 35 · 여름비 내리는 정원 비 맞는 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "민티",
+          "카라선화",
+          "여름비"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman, mature female, with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, walled backyard garden in warm summer rain, seen from behind, standing nude on the wet grass with her face tilted up to the rain and her arms folded in front of her chest, bare back and bare buttocks streaked with raindrops, her front never visible, glancing back over her shoulder with a breathless laugh, a mint umbrella abandoned on the lawn, limited pop-art palette with explosive seafoam-mint accents, silvery overcast rain light"
       }
     ],
     "kira": [
@@ -3496,6 +7338,156 @@ const ADULT_PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, seen from slightly above, chest-deep in a sun-dappled forest river wearing nothing, arms crossed over her chest as her only cover, wet hair slicked back, glistening droplets on her shoulders, smooth river stones and ferns around her, a sly wink and a playful smirk, bright midday glints on the ripples, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+      },
+      {
+        "id": "KL-X01",
+        "title": "키라 성인 01 · 패션쇼 백스테이지 크림슨 스툴 가터 클립",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "KIRA",
+          "카라선화",
+          "백스테이지"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, backstage at a daytime fashion show, high angle, she sits on a crimson velvet stool in front of a crimson curtain, fastening a garter clip to a sheer black stocking, wearing a black lace bra with opaque cups, high-waisted briefs and a garter belt under a sheer black chiffon robe slipping off one shoulder, garment racks and a skylight above her, a smug side glance at the viewer, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+      },
+      {
+        "id": "KL-X02",
+        "title": "키라 성인 02 · 호텔 룸서비스 문가 기모노 로브 크림슨 브라렛",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "KIRA",
+          "카라선화",
+          "룸서비스"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, a sunlit hotel suite at noon, seen through the half-open door from the corridor, she leans on the doorframe in a sheer black kimono robe hanging open over a crimson lace bralette with opaque cups and matching briefs, a white-gloved hand at the frame edge holding a silver room service cloche, she signs the bill on a leather folder with a crimson pen, a sly amused smile, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+      },
+      {
+        "id": "KL-X03",
+        "title": "키라 성인 03 · 온실 크림슨 장미 사이 무릎 꿇은 시스루 슬립",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "KIRA",
+          "카라선화",
+          "온실"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, inside a sunny glass greenhouse rose garden, she kneels on a garden kneeling pad among blooming crimson roses, wearing a sheer white slip over a crimson lace bra set with opaque cups, pruning shears in one hand, frowning at a pricked fingertip with a pout, terracotta pots lined along the left edge of the frame, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+      },
+      {
+        "id": "KL-X04",
+        "title": "키라 성인 04 · 설산 롯지 발코니 패딩 속 크림슨 바디수트",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "KIRA",
+          "카라선화",
+          "설산"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, on a ski lodge balcony after fresh snowfall, low angle, she stands in thick wool socks wearing a crimson lace bodysuit with opaque cups under a long white puffer coat hanging open, ski goggles pushed up into her hair, a crimson thermos in her gloved hand, her breath fogging in a breathless laugh, snowy pines glittering behind the railing, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+      },
+      {
+        "id": "KL-X05",
+        "title": "키라 성인 05 · 크림슨 배경지 스튜디오 무릎 감싼 정면 응시",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "KIRA",
+          "카라선화",
+          "가림"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, in a sun-drenched photo studio on a crimson seamless backdrop, eye level, she sits nude on the floor hugging her knees to her chest with her arms wrapped around her shins hiding both breasts completely, her thighs pressed together, a vintage film camera on a tripod at the right edge of the frame, a daring direct stare over her knees, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+      },
+      {
+        "id": "KL-X06",
+        "title": "키라 성인 06 · 호텔 아침 크림슨 실크 시트와 문고리 넥타이",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "KIRA",
+          "카라선화",
+          "가림"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, the morning after in a sunlit hotel bedroom, high angle, she lies on her side wrapped in a crimson silk sheet draped over her hips and pulled across her chest hiding both breasts completely, the curve of side-boob visible, a black tie hanging on the doorknob behind her and two empty champagne flutes on the nightstand, a sleepy satisfied smile, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+      },
+      {
+        "id": "KL-X07",
+        "title": "키라 성인 07 · 아침 주방 아일랜드 뒤 크림슨 머그 들고 들킨",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "KIRA",
+          "카라선화",
+          "가림"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, in a sunny white kitchen at breakfast, she stands nude behind a marble kitchen island that hides her from the waist down, her forearm pressed across her chest hiding both breasts completely, a crimson coffee mug in her other hand, a man's shirt draped over a bar stool, caught with a surprised raised eyebrow, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+      },
+      {
+        "id": "KL-X08",
+        "title": "키라 성인 08 · 비치하우스 야외 샤워 나무 벽 짚은 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "KIRA",
+          "카라선화",
+          "뒷모습"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, at a sunlit outdoor shower on a beach house deck, back view, she stands with both palms on the wooden slats and her front hidden from view against them, water running down her bare back and bare buttocks, a crimson beach towel hanging on the hook, looking back over her shoulder with a smirk, the sea glittering beyond the deck rail, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+      },
+      {
+        "id": "KL-X09",
+        "title": "키라 성인 09 · 정오 창가 까치발로 크림슨 커튼 치는 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "KIRA",
+          "카라선화",
+          "뒷모습"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, in a sunlit bedroom at noon, back view from the rumpled bed, she stands on tiptoe at the open window with both arms raised gripping the billowing crimson curtains to tug them shut, her front facing the window and hidden from view, bare back and bare buttocks, her crumpled black dress and one stiletto on the floorboards behind her, rooftops and a blue sky outside, glancing back over her shoulder with a lazy satisfied smile, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+      },
+      {
+        "id": "KL-X10",
+        "title": "키라 성인 10 · 장미 꽃잎 욕조 서서 어깨에 물 붓는 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "KIRA",
+          "카라선화",
+          "뒷모습"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, in a sunlit white-tiled bathroom, three-quarter behind view, she stands in a clawfoot tub strewn with floating crimson rose petals, pouring water from a small pitcher over one shoulder, her free forearm pressed across her chest, her front hidden from view toward the window, bare back and bare buttocks glistening, looking back with a teasing smirk, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
       }
     ],
     "others": [
@@ -3808,6 +7800,356 @@ const ADULT_PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic scarlet-red eyes, a curvy glamorous early-20s anime woman with long black hime-cut hair, narrow waist and full bust, slight high-angle view in a bright laundry room, she leans forward bracing both hands on the edge of a rumbling washing machine, an oversized T-shirt slipping off one bare shoulder, eyes squeezed shut, lower lip caught between her teeth, deep blush, a laundry basket tipped over and socks scattered beside her hands, limited pop-art palette with explosive scarlet-red accents and crisp bright sunlight"
+      },
+      {
+        "id": "LO-X01",
+        "title": "선화 성인 01 · 스키 로지 성에 낀 창 까치발 니트 가디건 & 레이스",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "카라선화",
+          "스키로지"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan eyes, a curvy glamorous early-20s anime woman with a narrow waist and full bust, standing on tiptoe at a frosted window of a mountain ski lodge, wiping a clear circle in the frost with her sleeve, a chunky white knit cardigan hanging open over an ice-cyan lace bra and matching panties, wool socks pulled up to her knees, a mug of cocoa on the sill, surprised delighted face at the falling snow, cold blue dawn light, limited pop-art palette with explosive ice-cyan accents and crisp bright sunlight"
+      },
+      {
+        "id": "LO-X02",
+        "title": "선화 성인 02 · 카지노 스위트 카드 테이블 걸터앉은 크림슨 가터 세트",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "카라선화",
+          "카지노"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic crimson-red eyes, a curvy glamorous early-20s anime woman with a narrow waist and full bust, high angle in a casino hotel suite at night, she sits on the edge of a green-felt card table with ankles crossed, wearing a crimson satin corset, lace panties, garter belt and sheer black stockings, fanning a hand of playing cards in front of her lips, red neon from the strip outside the window, smug teasing wink, limited pop-art palette with explosive crimson-red accents and hot red neon glow"
+      },
+      {
+        "id": "LO-X03",
+        "title": "선화 성인 03 · 정글 빌라 해먹 위 열린 린넨 셔츠 & 에메랄드 레이스",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "카라선화",
+          "해먹"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic emerald-green eyes, a curvy glamorous early-20s anime woman with a narrow waist and full bust, low angle on a jungle villa veranda, she sways in a rope hammock with one leg dangling, a sheer white linen shirt open over an emerald lace bralette and high-cut briefs, a straw fan resting on her stomach, half-lidded sleepy gaze, monstera leaves and emerald shade around her, humid afternoon light, limited pop-art palette with explosive emerald-green accents and crisp bright sunlight"
+      },
+      {
+        "id": "LO-X04",
+        "title": "선화 성인 04 · 레트로 모텔 네온 블라인드 발톱 칠하는 새틴 캐미",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "카라선화",
+          "모텔"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic golden-yellow eyes, a curvy glamorous early-20s anime woman with a short silver pixie cut, narrow waist and full bust, high angle in a retro motel room at night, she sits on the shag carpet with one knee up painting her toenails gold, a pale golden-yellow satin cami and lace-trimmed tap shorts under a slipping short silk robe, motel neon sign light through window blinds striping her skin, focused little pout, limited pop-art palette with explosive golden-yellow accents and striped motel neon light"
+      },
+      {
+        "id": "LO-X05",
+        "title": "선화 성인 05 · 수상 방갈로 유리 바닥에 옆으로 누운 코랄 브라렛",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "카라선화",
+          "방갈로"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic coral-orange eyes, a curvy glamorous early-20s anime woman with a narrow waist and full bust, overhead view in an overwater bungalow, she lies on her side on a glass floor panel watching fish below, a coral lace bralette with opaque cups and a sheer sarong knotted loosely at her hip, underwater caustic light rippling up over her body, tender curious smile, a coral hibiscus flower beside her hand, limited pop-art palette with explosive coral-orange accents and crisp bright sunlight"
+      },
+      {
+        "id": "LO-X06",
+        "title": "선화 성인 06 · 심야 버스정류장 젖은 셔츠 속 틸 브라렛 & 찌푸린 얼굴",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "카라선화",
+          "버스정류장"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic aqua-teal eyes, a curvy glamorous early-20s anime woman with a long teal wolf-cut, narrow waist and full bust, under a bus-stop shelter in a nighttime downpour, a soaked white button-down shirt plastered over an aqua-teal lace bralette with opaque cups, wet wolf-cut hair dripping, leaning back against the lit timetable panel, embarrassed scowl at the viewer as she tugs the shirt closed, teal neon reflecting in the puddles, limited pop-art palette with explosive aqua-teal accents and wet teal neon night light"
+      },
+      {
+        "id": "LO-X07",
+        "title": "선화 성인 07 · 가면무도회 발코니 가면 내린 바이올렛 코르셋 & 망토",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "카라선화",
+          "가면무도회"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic vivid-violet eyes, a curvy glamorous early-20s anime woman with a narrow waist and full bust, low angle on a palace balcony during a masquerade ball, she lowers a feathered violet mask from her face, a violet lace corset, lace panties, garter belt and sheer stockings under an open floor-length black velvet cape, leaning back on the stone balustrade, daring smile, moonlight and chandelier glow through the ballroom doors, limited pop-art palette with explosive vivid-violet accents and silver moonlight with warm chandelier glow"
+      },
+      {
+        "id": "LO-X08",
+        "title": "선화 성인 08 · 새벽 부엌 팬케이크 뒤집는 오버사이즈 셔츠 & 레이스",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "카라선화",
+          "부엌"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic sunset-orange eyes, a curvy glamorous early-20s anime woman with a choppy copper shag bob, narrow waist and full bust, in a kitchen at dawn, she flips a pancake mid-air from a pan, an oversized white men's shirt worn open over a sunset-orange lace bra and panties, balancing on one bare foot with the other tucked behind her calf, breathless laugh, orange juice and sunset-orange tulips on the counter, soft pink dawn light, limited pop-art palette with explosive sunset-orange accents and crisp bright sunlight"
+      },
+      {
+        "id": "LO-X09",
+        "title": "선화 성인 09 · 장미 거품 욕조 네온 야경 샴페인 두 잔",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "카라선화",
+          "욕조"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic neon-magenta eyes, a curvy glamorous early-20s anime woman with long wavy raven-black hair, narrow waist and full bust, a bathtub heaped with foam and floating rose petals beside a night window over a neon city, she leans back with the foam rising over her chest and hiding both breasts completely, one knee breaking the surface, a champagne flute in her hand and a second flute and a man's cufflink on the tub rim, magenta neon reflections on the tiles, half-lidded satisfied smile, limited pop-art palette with explosive neon-magenta accents and magenta neon night glow"
+      },
+      {
+        "id": "LO-X10",
+        "title": "선화 성인 10 · 글램핑 돔 별빛 아래 침낭 끌어안은 알몸",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "카라선화",
+          "글램핑"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic lime-green eyes, a curvy glamorous early-20s anime woman with long straight platinum hair, narrow waist and full bust, high angle inside a glamping dome at night with stars visible through the clear ceiling, she sits up nude in a lime-green sleeping bag pulled to her chest with both arms crossed over it, hiding her breasts completely, platinum hair over her shoulders, a second empty sleeping bag unzipped beside her and a man's boots by the door, sleepy tender smile, starlight and lantern glow, limited pop-art palette with explosive lime-green accents and soft starlight with lantern glow"
+      },
+      {
+        "id": "LO-X11",
+        "title": "선화 성인 11 · 바이올렛 배경 깃털 부채 두 개로 가린 누드 화보",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "카라선화",
+          "화보"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic electric-violet eyes, a curvy glamorous early-20s anime woman with long lavender hair in a loose side braid, narrow waist and full bust, in a fashion photo studio against an electric-violet backdrop, she poses nude with two huge white ostrich-feather fans, one held across her chest and one lowered over her hips, hiding her breasts and her lap and hips completely, side braid over her shoulder, daring confident gaze into the lens, crisp strobe flash and a rim light, limited pop-art palette with explosive electric-violet accents and crisp studio strobe light"
+      },
+      {
+        "id": "LO-X12",
+        "title": "선화 성인 12 · 촛불 저택 스칼렛 체이스 흑발로 가린 알몸",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "카라선화",
+          "저택"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic scarlet-red eyes, a curvy glamorous early-20s anime woman with long black hime-cut hair, narrow waist and full bust, a candlelit old mansion parlor, she reclines nude on a scarlet velvet chaise longue with her legs crossed tightly at the thigh, her upper thigh hiding her lap and hips, long black hime-cut hair draped forward over her chest and one arm across her breasts hiding them completely, a candelabra and a fallen evening gown on the floor, haughty half-lidded gaze, warm candlelight, limited pop-art palette with explosive scarlet-red accents and soft candlelight shadows"
+      },
+      {
+        "id": "LO-X13",
+        "title": "선화 성인 13 · 아침 침대 쟁반으로 가린 알몸 & 바닥의 넥타이",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "카라선화",
+          "아침"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic golden-yellow eyes, a curvy glamorous early-20s anime woman with a short silver pixie cut, narrow waist and full bust, the morning after, she sits up nude against the headboard holding a breakfast tray in front of her chest that hides her breasts completely, the duvet over her lap, a man's shirt and a tie on the floor, a golden-yellow mug of coffee and toast on the tray, crumbs on her chin and a sheepish grin, bright golden morning light, limited pop-art palette with explosive golden-yellow accents and crisp bright sunlight"
+      },
+      {
+        "id": "LO-X14",
+        "title": "선화 성인 14 · 이글루 호텔 얼음 벽 퍼 담요 느슨히 두른 알몸",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "카라선화",
+          "이글루"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan eyes, a curvy glamorous early-20s anime woman with a narrow waist and full bust, inside an igloo hotel room with glowing ice-cyan walls, she sits on an ice bed covered in white fur throws, a white fur blanket held loosely in front of her from collarbone to knees, a side-boob curve showing at its edge while the fur keeps hiding her breasts, lap and hips completely, shivering breathless laugh, ice-cyan candle lanterns, limited pop-art palette with explosive ice-cyan accents and soft glowing ice-lantern light"
+      },
+      {
+        "id": "LO-X15",
+        "title": "선화 성인 15 · 노을 해변 세워둔 서프보드 뒤에 숨은 알몸",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "카라선화",
+          "서핑"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic coral-orange eyes, a curvy glamorous early-20s anime woman with a narrow waist and full bust, low angle on a sunset beach, she stands nude behind a tall surfboard planted upright in the sand, the board hiding her front completely from chest to thighs, peeking out around its edge with a teasing grin, a coral bikini top dangling from the board's fin, wet sand and gold sunset glare, limited pop-art palette with explosive coral-orange accents and crisp bright sunlight"
+      },
+      {
+        "id": "LO-X16",
+        "title": "선화 성인 16 · 폐점 후 대중목욕탕 초록 산 벽화 앞 팔베개",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "카라선화",
+          "목욕탕"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic emerald-green eyes, a curvy glamorous early-20s anime woman with a narrow waist and full bust, a deserted public bathhouse after closing, she leans her folded arms on the edge of the large bath with her chin on her wrists, submerged to the collarbone in milky white mineral water that hides her chest and body completely below the surface, an emerald mountain mural on the tiles behind, a wooden bucket and a man's wristwatch on the rim, drifting steam, shy glance away with blushing cheeks, limited pop-art palette with explosive emerald-green accents and soft dim steamy light"
+      },
+      {
+        "id": "LO-X17",
+        "title": "선화 성인 17 · 스파 테라스 나무 욕조 계단 머리 짜는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "카라선화",
+          "스파"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic aqua-teal eyes, a curvy glamorous early-20s anime woman with a long teal wolf-cut, narrow waist and full bust, from behind on a teal-lit spa terrace at night, she has just climbed out of a round wooden hot tub and stands on its wooden step with her thighs together, wringing out her hair with both hands, bare back and bare buttocks visible, her front hidden from view, wet wolf-cut strands clinging to her neck, glancing back over her shoulder with a half-lidded smile, teal paper lanterns and rising steam, limited pop-art palette with explosive aqua-teal accents and warm lantern glow through steam"
+      },
+      {
+        "id": "LO-X18",
+        "title": "선화 성인 18 · 붉은 암실 사진 집게 줄 앞에서 돌아본 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "카라선화",
+          "암실"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic crimson-red eyes, a curvy glamorous early-20s anime woman with a narrow waist and full bust, from behind in a darkroom bathed in crimson safelight, she stands nude at the developing tray, bare back and bare buttocks visible, her front hidden from view facing a wall of clipped drying photos, print tongs in one hand, looking back over her shoulder biting her lip teasingly, limited pop-art palette with explosive crimson-red accents and deep crimson safelight glow"
+      },
+      {
+        "id": "LO-X19",
+        "title": "선화 성인 19 · 등대 방 달빛 창가 무릎 꿇고 돌아본 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "카라선화",
+          "등대"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue eyes, a curvy glamorous early-20s anime woman with a narrow waist and full bust, from behind in a lighthouse keeper's room, she kneels nude on a cushioned window bench facing the moonlit sea, bare back and bare buttocks visible, her front hidden from view against the window, the glass fogged with sea mist so it shows no reflection, a cobalt-painted window frame, looking back over her shoulder with a serene smile, the sweeping beam of the lighthouse lamp overhead, limited pop-art palette with explosive cobalt-blue accents and cool moonlight with a sweeping lighthouse beam"
+      },
+      {
+        "id": "LO-X20",
+        "title": "선화 성인 20 · 빈 극장 무대 스포트라이트 커튼 쪽으로 선 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "카라선화",
+          "극장"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic vivid-violet eyes, a curvy glamorous early-20s anime woman with a narrow waist and full bust, from the empty seats of a theater, she stands nude center stage in a single spotlight facing the closed violet velvet curtain, bare back and bare buttocks visible, her front hidden from view, a feather boa trailing from one hand to the boards, looking back over her shoulder with a dramatic smirk, limited pop-art palette with explosive vivid-violet accents and a single hard stage spotlight"
+      },
+      {
+        "id": "LO-X21",
+        "title": "선화 성인 21 · 노을 펜트하우스 인피니티 끝 팔 괸 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "카라선화",
+          "루프탑"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic electric-gold eyes, a curvy glamorous early-20s anime woman with a narrow waist and full bust, from behind on a penthouse rooftop pool at sunset, she stands knee-deep at the infinity edge with folded arms on the glass rim, bare back and bare buttocks visible, her front hidden from view facing the skyline, electric-gold sunset glare on the water, looking back over her shoulder with a lazy smile, limited pop-art palette with explosive electric-gold accents and crisp bright sunlight"
+      },
+      {
+        "id": "LO-X22",
+        "title": "선화 성인 22 · 로프트 나선계단 구두 들고 오르는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "카라선화",
+          "계단"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic sunset-orange eyes, a curvy glamorous early-20s anime woman with a choppy copper shag bob, narrow waist and full bust, from behind at eye level on a loft spiral staircase, she pauses nude on a step with her thighs together and her heels dangling from one hand, bare back and bare buttocks visible, her front hidden from view as she twists only her head back, copper bob swinging, playful wink, sunset-orange evening light through a round window, limited pop-art palette with explosive sunset-orange accents and warm sunset glow"
+      },
+      {
+        "id": "LO-X23",
+        "title": "선화 성인 23 · 새벽 창가 매트 위 기지개 켜며 하품하는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "카라선화",
+          "기지개"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic lime-green eyes, a curvy glamorous early-20s anime woman with long straight platinum hair, narrow waist and full bust, from behind at a big window at dawn, she stretches both arms overhead on a lime-green yoga mat, bare back and bare buttocks visible, her front hidden from view facing the window, platinum hair falling down her spine, looking back with a sleepy yawn, potted plants on the sill and soft dawn light, limited pop-art palette with explosive lime-green accents and crisp bright sunlight"
+      },
+      {
+        "id": "LO-X24",
+        "title": "선화 성인 24 · 네온 하트 아래 레코드 바늘 내리는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "카라선화",
+          "레코드"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic neon-magenta eyes, a curvy glamorous early-20s anime woman with long wavy raven-black hair, narrow waist and full bust, from behind in a dim bedroom lit by a magenta neon heart sign on the wall, she stands nude at a low shelf lowering the needle onto a spinning vinyl record, bare back and bare buttocks visible, her front hidden from view facing the shelf, raven hair swept over one shoulder, looking back with a smoldering half-lidded gaze, a man's jacket draped over a chair, limited pop-art palette with explosive neon-magenta accents and moody magenta neon glow"
+      },
+      {
+        "id": "LO-X25",
+        "title": "선화 성인 25 · 단풍 창 히노키 욕탕 흑발 넘긴 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "카라선화",
+          "히노키"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic scarlet-red eyes, a curvy glamorous early-20s anime woman with long black hime-cut hair, narrow waist and full bust, from behind in a ryokan room's hinoki cypress bath, she kneels nude in the shallow water, bare back and bare buttocks visible at the water line, her front hidden from view, long wet black hair swept over one shoulder, scarlet maple leaves through the open window, looking back over her shoulder with a shy glance, misty autumn light, limited pop-art palette with explosive scarlet-red accents and crisp bright sunlight"
       }
     ]
   },
@@ -4170,6 +8512,422 @@ const ADULT_PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, waist-up three-quarter side view, leaning one elbow on a stack of books to her left, she lays a sideways peace sign across her forehead with a winking tongue-out grin, a loose ribbed cardigan slipping off one shoulder over a white camisole, a pencil tucked behind her right ear, mischievous study-break energy, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOA-X01",
+        "title": "노아 성인 01 · 야간 침대열차 아래칸 무릎 꿇은 시스루 로브",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "NOA",
+          "예쁜선화",
+          "노아",
+          "침대열차"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, on the narrow lower berth of a night sleeper train cabin, kneeling on the rumpled bunk in a cobalt-blue lace bra with opaque lined cups and matching high-waist lace briefs, a sheer black chiffon robe sliding off one shoulder, one hand gripping the luggage rail above her, passing station lights strobing in bars through the half-drawn window blind, high angle from the upper bunk, sleepy half-lidded smile and a stifled yawn, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOA-X02",
+        "title": "노아 성인 02 · 자정 그랜드 피아노 의자 가터벨트 달빛",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "NOA",
+          "예쁜선화",
+          "노아",
+          "피아노룸"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, in a dim piano room at midnight, sitting sideways on the piano bench with one stockinged foot resting on the brass pedal, a black satin balconette bra with opaque cups, high-cut satin briefs and a cobalt-blue garter belt holding sheer black thigh-high stockings, fingertips resting on the keys behind her, low angle from the floor beside the grand piano, cool moonlight from a tall arched window falling across her thighs, smug sidelong glance at the viewer, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOA-X03",
+        "title": "노아 성인 03 · 침대 끝 거꾸로 누워 영상통화 윙크",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "NOA",
+          "예쁜선화",
+          "노아",
+          "영상통화"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, lying upside down on her back with her head hanging off the edge of the bed, long black hair spilling onto the floor, holding her phone above her face for a late night video call, wearing a cobalt-blue satin bralette with opaque cups and a lace-trimmed hem, one knee bent up behind her, POV from the phone screen showing her face upside down, teasing wink with a fingertip resting on her lower lip, cool blue screen glow on her face in a dark bedroom, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOA-X04",
+        "title": "노아 성인 04 · 공연 전 분장실 전구 카운터 가터 클립",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "NOA",
+          "예쁜선화",
+          "노아",
+          "분장실"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, in a backstage theater dressing room before a show, perched on the edge of a cluttered makeup counter ringed with bare bulbs, fastening a garter clip onto a sheer stocking with one foot propped on a folding chair, wearing a white lace corset bodysuit with opaque cups, a cobalt-blue sequined stage gown hanging on the rack behind her, warm vanity bulb glow, eye-level medium-wide shot, biting her lip in concentration, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOA-X05",
+        "title": "노아 성인 05 · 새벽 통나무집 부엌 까치발 플란넬 셔츠",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "NOA",
+          "예쁜선화",
+          "노아",
+          "새벽부엌"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, in a log cabin kitchen at dawn, standing on tiptoe barefoot on the plank floor to reach a cobalt-blue coffee tin on the top shelf, a man's oversized flannel shirt hanging open with rolled sleeves and riding up over a pale lace bra with opaque cups and matching lace briefs, a kettle steaming on the stove, low angle from beside the kitchen table, soft pink dawn light through frosted glass, mid-yawn with sleepy squinting eyes, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOA-X06",
+        "title": "노아 성인 06 · 정전된 원룸 촛불 옆 쪼그려 앉은 실크 로브",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "NOA",
+          "예쁜선화",
+          "노아",
+          "정전"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, during a power outage in a small apartment, crouching on the floor beside a cluster of lit candles on a saucer, holding a matchbox in one hand, a cobalt-blue silk robe fallen open over a black lace bra with opaque cups and matching briefs, warm flickering candlelight from below, Dutch angle, a breathless surprised laugh as a fresh match flares, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOA-X07",
+        "title": "노아 성인 07 · 폐관 후 도서관 이동식 사다리 레이스 가터",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "NOA",
+          "예쁜선화",
+          "노아",
+          "도서관"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, in a university library after hours, sitting on the second step of a rolling wooden ladder between tall stacks, her blouse and pencil skirt folded neatly on the reading table below, wearing an ivory lace bra with opaque cups, lace briefs, a garter belt and nude stockings, one heel dangling from her toes, a cobalt-blue hardcover open in her lap, low angle from the aisle, green banker's lamp glow and dusty moonbeams, daring raised eyebrow with a finger to her lips, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOA-X08",
+        "title": "노아 성인 08 · 요트 선실 둥근 창 햇빛 옆으로 누운 브라렛",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "NOA",
+          "예쁜선화",
+          "노아",
+          "요트선실"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, inside a small yacht cabin, lying on her side on the V-berth propped on one elbow, wearing a cobalt-blue lace bralette with opaque cups and high-cut lace briefs, a navy-striped blanket kicked down to her ankles, a brass porthole above her casting a round spot of sea-reflected light on her hip, overhead shot, serene closed-eye smile as the boat gently rocks, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOA-X09",
+        "title": "노아 성인 09 · 해질녘 무용실 바에 다리 올린 시폰 랩스커트",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "NOA",
+          "예쁜선화",
+          "노아",
+          "무용실"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, in an empty ballet studio at sunset, one leg extended along the wooden barre in a deep stretch, a cobalt-blue lace balconette bra with opaque lined cups and matching briefs under an open sheer chiffon wrap skirt, pointe shoes untied on the floor, the long wall mirror behind her, rim light from the low sun through tall windows, side angle, pouting lips as she reaches for her toes, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOA-X10",
+        "title": "노아 성인 10 · 천창 아틀리에 누드모델 스툴 다리 꼬기",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "NOA",
+          "예쁜선화",
+          "노아",
+          "아틀리에"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, posing for a life-drawing class in a skylit art studio, nude on a draped wooden stool on a low platform, legs crossed tightly at the knee, her left forearm pressed across her chest hiding both breasts completely, her right hand holding a folded cobalt-blue drape across her lap, unfinished charcoal sketches on easels framing the foreground, camera peeking between two easels, cool north skylight, serene composed gaze into the distance, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOA-X11",
+        "title": "노아 성인 11 · 포도밭 오두막 다음 날 아침 흘러내린 시트",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "NOA",
+          "예쁜선화",
+          "노아",
+          "모닝애프터"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, the morning after in a stone vineyard cottage, sitting up nude in a rumpled bed, the white linen sheet slipping down to her waist, both forearms crossed over her chest hiding her breasts completely, two empty wine glasses on the windowsill and a man's shirt crumpled on the floorboards, rows of grapevines through the open window, warm side light, flustered wide eyes and a bashful smile, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOA-X12",
+        "title": "노아 성인 12 · 삼나무 사우나 맨 윗단 무릎 끌어안은 김",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "NOA",
+          "예쁜선화",
+          "노아",
+          "사우나"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, inside a cedar sauna, sitting nude on the top bench with her knees drawn up and hugged tight to her chest hiding her breasts completely, ankles crossed and thighs pressed together so her front is hidden from view, thick drifting steam, a small cobalt-blue towel folded on the bench beside her and a wooden ladle in the bucket, side angle from the doorway, flushed cheeks, damp hair stuck to her neck, sleepy dazed eyes, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOA-X13",
+        "title": "노아 성인 13 · 포토 스튜디오 둥근 반사판으로 가린 장난",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "NOA",
+          "예쁜선화",
+          "노아",
+          "포토스튜디오"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, in a white-cyclorama photo studio, standing nude against the seamless backdrop holding a large round cobalt-blue reflector disc in front of her body, hiding her breasts and hips completely from chest to thighs, peeking over its rim with a teasing grin, bare shoulders and legs visible, softbox rim light outlining her silhouette, low angle from the photographer's tripod, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOA-X14",
+        "title": "노아 성인 14 · 비 오는 밤 텐트 침낭 위 엎드린 랜턴 불빛",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "NOA",
+          "예쁜선화",
+          "노아",
+          "캠핑"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, inside a small camping tent on a rainy night, lying nude on her stomach on an unzipped sleeping bag, her chest pressed flat into a rolled cobalt-blue fleece pillow hiding her breasts completely with only a soft side curve showing, the sleeping bag tucked over her hips, a battery lantern hanging from the tent loop, raindrops pattering on the canvas, a second rolled-up sleeping bag beside her, high angle, chin on her hands and a shy glance up, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOA-X15",
+        "title": "노아 성인 15 · 산장 벽난로 윙체어 팔걸이에 다리 걸친 니트 담요",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "NOA",
+          "예쁜선화",
+          "노아",
+          "산장"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, lounging sideways nude across a deep leather wingback armchair beside a crackling fireplace in a mountain cabin, her legs draped over one armrest, a cobalt-blue knit throw pulled over her hips and lap, one forearm resting across her chest hiding her breasts completely, a glass of mulled wine in her other hand and a second glass on the side table, warm flickering firelight, eye-level, tender half-lidded smile, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOA-X16",
+        "title": "노아 성인 16 · 고층 로프트 네온 창가 벨벳 커튼 감싼 알몸",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "NOA",
+          "예쁜선화",
+          "노아",
+          "네온"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, in a high-rise loft at night, standing nude beside the floor-to-ceiling window, gathering a heavy cobalt-blue velvet curtain in front of her body hiding her from chest to knees completely, one bare shoulder and leg exposed, pink and violet neon signs glowing across the street, a man's necktie looped over the doorknob in the background and a pair of men's dress shoes by the door, slight high angle, daring look over the curtain edge, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOA-X17",
+        "title": "노아 성인 17 · 야간 루프탑 수영장 가장자리 팔 괸 스키니딥",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "NOA",
+          "예쁜선화",
+          "노아",
+          "루프탑"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, skinny-dipping nude in a rooftop pool at night, resting her folded arms on the tiled pool edge with her chest pressed against the pool wall hiding her breasts completely below the waterline, wet black hair slicked back, her cobalt-blue bikini tossed on a lounger behind her, rippling underwater caustics on her shoulders, city skyline bokeh, low angle at water level, smug grin, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOA-X18",
+        "title": "노아 성인 18 · 료칸 병풍 뒤 고개 내민 들킨 얼굴",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "NOA",
+          "예쁜선화",
+          "노아",
+          "료칸"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, in a ryokan room, leaning out from behind a painted folding screen, nude, the screen hiding her from chest to knees completely, only her face, a bare shoulder and one bare leg visible, a cobalt-blue yukata tossed over the top of the screen, a tea tray with two cups on the tatami, the shoji door sliding open on the left as if someone just walked in, surprised parted lips, warm paper-lantern light, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOA-X19",
+        "title": "노아 성인 19 · 코발트 타일 레인샤워 어깨 너머 시선",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "NOA",
+          "예쁜선화",
+          "노아",
+          "샤워"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, rear three-quarter view under a rainfall shower in a cobalt-blue tiled bathroom, bare back and bare buttocks visible with water streaming down her spine, her arms folded across her chest and her front hidden from view, wet black hair swept over one shoulder, looking back over her shoulder with heavy-lidded eyes, rising steam and soft overhead light, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOA-X20",
+        "title": "노아 성인 20 · 스파 마사지 테이블 엎드린 흘러내린 타월",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "NOA",
+          "예쁜선화",
+          "노아",
+          "스파"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, lying face-down on a spa massage table in a dim treatment room, the white towel slid off to the floor, bare back and bare buttocks visible, her chest pressed flat into the table and her front hidden from view, arms folded under her cheek, amber candle bowls and a cobalt-blue glass oil bottle on the side tray, high angle from the foot of the table, sleepy content smile over her shoulder, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOA-X21",
+        "title": "노아 성인 21 · 앤티크 전신거울 뒤태 거울 속 눈맞춤",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "NOA",
+          "예쁜선화",
+          "노아",
+          "거울"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, standing before an antique cheval mirror in a sunlit bedroom, seen from behind, bare back and bare buttocks visible, her arms crossed over her chest, a sheer cobalt scarf draped over the mirror's lower half so the glass shows only her face and the ceiling, her front hidden from view, a cobalt-blue dress laid out on the bed beside her, dappled morning light, coy look at the viewer through the mirror, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOA-X22",
+        "title": "노아 성인 22 · 새벽 호수 선착장 사다리 물안개 웃음",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "NOA",
+          "예쁜선화",
+          "노아",
+          "호수"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, at dawn on a wooden lake dock, climbing down the dock ladder into misty water, seen from behind and above, one hand on the ladder rail and her other forearm across her chest, her front facing the ladder and hidden from view, bare back and bare buttocks visible, a cobalt-blue towel and folded clothes left on the planks, mist curling over the glassy lake, pale pink dawn light, looking back over her shoulder with a breathless laugh at the cold, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOA-X23",
+        "title": "노아 성인 23 · 눈 내린 발코니 핫텁으로 걷는 떨군 가운",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "NOA",
+          "예쁜선화",
+          "노아",
+          "설경"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, on a snowy balcony at night, walking barefoot toward a steaming outdoor hot tub, seen from behind, bare back and bare buttocks visible, her arms hugging herself in front so her front is hidden from view, a white bathrobe dropped in the snow behind her, snowflakes in her black hair, warm light from the cabin's glass door against a cobalt-blue night sky, glancing back over her shoulder with a daring smirk, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOA-X24",
+        "title": "노아 성인 24 · 다락방 천창 별밤 무릎 꿇은 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "NOA",
+          "예쁜선화",
+          "노아",
+          "다락방"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, kneeling on a bed under a slanted attic skylight on a starry night, seen from behind, bare back and bare buttocks resting on her heels, her forearms folded on the skylight frame with her chest pressed against them and her front hidden from view, a cobalt-blue quilt bunched at her knees, moonlight pouring over her shoulders, looking back over her shoulder with a dreamy smile, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOA-X25",
+        "title": "노아 성인 25 · 옥상 빨랫줄 펄럭이는 시트 사이 뒤돌아봄",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "NOA",
+          "예쁜선화",
+          "노아",
+          "옥상"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, on a sunny rooftop between rows of white sheets drying on a laundry line, seen from three-quarter behind, bare back and bare buttocks visible, she holds a billowing sheet pinned against her front so her front is hidden from view, a cobalt-blue clothespin bag hanging on the line, wind lifting her hair, low angle against a bright sky, looking back over her shoulder with a playful pout, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOA-X26",
+        "title": "노아 성인 26 · 캐노피 침대 끝 아치창 역광 등선",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "NOA",
+          "예쁜선화",
+          "노아",
+          "침실"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, sitting on the edge of a canopy bed facing tall arched windows in the morning, seen from directly behind, bare back and the curve of her bare buttocks on the rumpled sheet, hair swept over her left shoulder, arms folded over her chest and her front hidden from view, sheer cobalt-blue bed curtains drifting around her, a man's wristwatch left on the nightstand, soft hazy morning backlight, her head turned in profile as she glances back with a serene faraway smile, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       }
     ],
     "vera": [
@@ -4530,6 +9288,422 @@ const ADULT_PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, low-angle rear view on a sunlit rocky shore, stepping out of the shallow surf in a white ruffled bikini, she reaches back to pull the edge of the bikini bottom down over her hip, peeking over her shoulder with flustered pink cheeks and a pout, sea foam swirling around her ankles, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERA-X01",
+        "title": "베라 성인 01 · 호텔 룸서비스 문틈 고개 내민 시스루 로브",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "VERA",
+          "예쁜선화",
+          "베라",
+          "룸서비스"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, interrupted by hotel room service, she peeks around the edge of the half-open suite door in an emerald satin plunge bra with opaque cups, matching high-waist briefs and a gold-trimmed sheer black robe hanging open, a silver room service cart with a covered plate and a single rose at the threshold, POV from the corridor, teasing raised eyebrow and a sly smile, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERA-X02",
+        "title": "베라 성인 02 · 야근 후 설계 사무실 제도 의자 스타킹 풀기",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "VERA",
+          "예쁜선화",
+          "베라",
+          "오피스"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, in an architect's office after hours, perched on a tall drafting stool, her pencil skirt draped over the drafting table among blueprints, wearing an emerald lace bra with opaque lined cups, matching briefs, a garter belt and sheer black stockings, unhooking a stocking from its garter clip with one finger, city lights through the window blinds striping her skin, eye-level, cool composed half-lidded gaze, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERA-X03",
+        "title": "베라 성인 03 · 문 닫은 레코드 가게 바닥 헤드폰 누운",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "VERA",
+          "예쁜선화",
+          "베라",
+          "레코드숍"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, in a vintage record shop after closing, lying on her back on the worn rug between crates of vinyl, oversized headphones on, one knee raised, wearing a black lace bralette with opaque cups and emerald satin tap shorts, an album sleeve held above her face, high angle looking straight down, warm amber shop lamps, eyes closed with a blissful smile, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERA-X04",
+        "title": "베라 성인 04 · 레몬나무 오랑주리 전지가위 실크 로브",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "VERA",
+          "예쁜선화",
+          "베라",
+          "오랑주리"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, in a glass orangery lined with potted lemon trees, snipping a ripe lemon from a potted tree with small brass pruning shears, a wicker basket of lemons hooked over her forearm, a sheer ivory silk robe sliding off her shoulders over an emerald lace bra with opaque cups and matching briefs, warm misty morning light through the panes, over-the-shoulder angle, humming with a tender sidelong smile, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERA-X05",
+        "title": "베라 성인 05 · 비 오는 오후 프렌치 도어 카디건 기댄 곁눈질",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "VERA",
+          "예쁜선화",
+          "베라",
+          "비오는날"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, on a rainy afternoon, leaning against the frame of open French doors onto a wet garden, an oversized men's cream cardigan slipping off one shoulder over an emerald satin bra with opaque cups and matching briefs, arms folded loosely beneath her bust, a second teacup and a man's wristwatch left on the windowsill beside her, rain bouncing off the stone steps, cool overcast light, side angle, a slow half-lidded glance back toward the viewer with a knowing smile, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERA-X06",
+        "title": "베라 성인 06 · 와인 저장고 오크통 위 다리 꼰 슬립",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "VERA",
+          "예쁜선화",
+          "베라",
+          "와인셀러"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, in a candlelit stone wine cellar, sitting on top of an oak barrel with her legs crossed, a sheer black slip over an emerald lace bra with opaque cups and matching briefs, raising a glass of red wine toward the candle flame, racks of dusty bottles behind her, low angle, smug knowing smile, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERA-X07",
+        "title": "베라 성인 07 · 오락실 포토부스 트렌치코트 플래시 윙크",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "VERA",
+          "예쁜선화",
+          "베라",
+          "포토부스"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, inside a retro arcade photo booth, a beige trench coat thrown open over an emerald lace bra with opaque cups, matching briefs and garter straps, one hand pulling the booth curtain half closed, striking a pose with a teasing wink as the flash fires, framed straight-on from the booth camera, harsh white flash light, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERA-X08",
+        "title": "베라 성인 08 · 한밤 복도 고양이 밥그릇 쪼그려 딸기 문 셔츠",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "VERA",
+          "예쁜선화",
+          "베라",
+          "고양이"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, at midnight, crouching barefoot on the hallway floor of a dark apartment to set down a dish for a sleek black cat that winds around her ankles, a man's oversized white dress shirt hanging open over an emerald satin bralette with opaque cups and lace briefs, a strawberry held between her lips, a single amber night-light glowing at floor level, low angle from the floor, caught with surprised wide eyes, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERA-X09",
+        "title": "베라 성인 09 · 다락 재봉실 드레스폼 옆 롱라인 브라 끈 조정",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "VERA",
+          "예쁜선화",
+          "베라",
+          "재봉실"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, in a cluttered attic sewing room, standing beside a dress form pinned with half-finished emerald satin, adjusting the shoulder strap of her ivory longline bra with opaque cups, matching high-waist briefs, a measuring tape around her neck and a pin cushion on her wrist, dormer window light, three-quarter front view from a low angle, focused little frown, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERA-X10",
+        "title": "베라 성인 10 · 황금빛 창가 도자기 욕조 오렌지 슬라이스",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "VERA",
+          "예쁜선화",
+          "베라",
+          "욕조"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, bathing nude in a deep cream ceramic soaking tub by a tall window at golden hour, cloudy emerald-tinted bath water with floating dried orange slices and rosemary sprigs hiding everything below her collarbones, her knees peeking above the surface and one forearm resting across her chest, emerald glass bottles on the windowsill, warm golden light, high angle, serene closed eyes and a slow smile, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERA-X11",
+        "title": "베라 성인 11 · 다음 날 아침 호텔 침대 베개 끌어안은 크루아상",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "VERA",
+          "예쁜선화",
+          "베라",
+          "모닝애프터"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, the morning after in a hotel suite, sitting cross-legged nude in the middle of the bed, hugging a large pillow tightly to her chest and lap hiding her breasts and hips completely, a breakfast tray with a croissant and two coffee cups beside her, a necktie hanging on the doorknob behind, bright morning light, eye-level, tousled hair and a sleepy satisfied grin, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERA-X12",
+        "title": "베라 성인 12 · 이삿날 빈 집 몬스테라 화분으로 가린 웃음",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "VERA",
+          "예쁜선화",
+          "베라",
+          "이삿날"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, on moving day in an empty new apartment at sunset, sitting nude on a cardboard box, hugging a large potted monstera in front of her so its broad leaves hide her chest and lap completely, her emerald dress folded on another box, taped boxes stacked around, warm orange sunset through bare windows, wide establishing shot, flustered laugh as if the doorbell just rang, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERA-X13",
+        "title": "베라 성인 13 · 대리석 하맘 별빛 돔 아래 옆으로 누운 김",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "VERA",
+          "예쁜선화",
+          "베라",
+          "하맘"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, in a steamy marble hammam, lying nude on her side on the heated central marble slab, propped on one elbow with her cheek in her hand, an emerald striped bath cloth held to her chest with her other hand hiding both breasts completely, her knees drawn up and pressed together hiding her lap and hips, a copper bowl and a folded kese mitt beside her, thick steam and shafts of light from star-shaped openings in the dome, high angle from the gallery above, dreamy half-lidded gaze up at the viewer, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERA-X14",
+        "title": "베라 성인 14 · 열대 베란다 해먹 야자잎 그림자",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "VERA",
+          "예쁜선화",
+          "베라",
+          "해먹"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, lying nude in a rope hammock on a tropical veranda, one knee raised and crossed over the other so her thighs hide her lap and hips, her forearm laid across her chest hiding her breasts completely, palm frond shadows patterning her body, a fallen emerald sarong on the deck boards below, slight high angle, lazy half-asleep smile with sunglasses pushed into her hair, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERA-X15",
+        "title": "베라 성인 15 · 새벽 헛간 다락 건초 위 체크 담요",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "VERA",
+          "예쁜선화",
+          "베라",
+          "헛간"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, in a rustic barn loft at sunrise, sitting up nude in the hay, a plaid wool blanket slipping down her back, one hand holding its edge across her chest hiding her breasts completely and the rest of it bunched over her lap and hips, legs folded to the side, golden dust motes in the beam through the loft door, a man's cowboy hat hanging on a nail, eye-level, embarrassed scowl as her free hand picks straw from her hair, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERA-X16",
+        "title": "베라 성인 16 · 해질녘 절벽 전망대 클래식카 뒷좌석 재킷",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "VERA",
+          "예쁜선화",
+          "베라",
+          "드라이브"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, curled nude on the back seat of a vintage convertible parked at a cliff overlook at dusk, a man's tweed jacket draped over her from chest to thighs hiding her completely, knees tucked up, her emerald heels on the floor mat, the ocean horizon glowing pink behind, viewed from over the front seat, sleepy tender smile, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERA-X17",
+        "title": "베라 성인 17 · 홈시네마 영사기 빛 정글 잎 그림자 알몸",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "VERA",
+          "예쁜선화",
+          "베라",
+          "홈시네마"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, in a dark home cinema, standing nude in the projector beam, the projected image of dense emerald jungle leaves falling across her body turned slightly sideways with one forearm across her chest hiding her breasts completely and a velvet cinema cushion held against her hips with her other hand, dust floating in the beam, low angle from the front row, daring smirk, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERA-X18",
+        "title": "베라 성인 18 · 한낮 절벽 테라스 선베드 밀짚모자 가림",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "VERA",
+          "예쁜선화",
+          "베라",
+          "테라스"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, on a sunny seaside cliff terrace at noon, reclining nude on a white lounge chair with her legs crossed, holding a wide straw sun hat against her chest hiding her breasts completely, an emerald towel draped across her lap and hips, an iced drink on the side table, the sea glittering far below, high angle, teasing look over her sunglasses, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERA-X19",
+        "title": "베라 성인 19 · 정글 폭포 아래 바위 웅덩이 뒤돌아본 미소",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "VERA",
+          "예쁜선화",
+          "베라",
+          "폭포"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, standing under a small jungle waterfall in a hidden rock pool, seen from behind, bare back and bare buttocks visible with water cascading over her shoulders, her arms folded in front and her front hidden from view, emerald ferns and mossy rocks framing her, dappled sunbeams through the canopy, looking back over her shoulder with a radiant smile, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERA-X20",
+        "title": "베라 성인 20 · 산장 히노키 욕조 발끝으로 물 재보는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "VERA",
+          "예쁜선화",
+          "베라",
+          "히노키탕"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, in an indoor hinoki cypress bath at a mountain inn, standing on the wooden step beside the steaming tub with her knees close together, testing the water with her toes, seen from three-quarter behind, bare back and bare buttocks visible, one hand on the rim and the other arm across her chest so her front is hidden from view, an emerald hand towel draped on the edge, paper lantern glow and rising steam, shy glance back with flushed cheeks, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERA-X21",
+        "title": "베라 성인 21 · 에메랄드 실크 시트 무릎 꿇고 목걸이 잠그기",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "VERA",
+          "예쁜선화",
+          "베라",
+          "침실"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, kneeling on a bed with emerald silk sheets, seen from behind, bare back and bare buttocks resting on her heels, both hands behind her neck fastening a fine gold necklace clasp, her front turned away toward the headboard and hidden from view, hair swept over one shoulder, soft late-afternoon window light, looking back over her shoulder with a confident smile, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERA-X22",
+        "title": "베라 성인 22 · 새벽 파리 아파트 덧창 여는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "VERA",
+          "예쁜선화",
+          "베라",
+          "창가"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, at dawn in a Parisian apartment, pushing open tall wooden shutters, seen from behind, bare back and bare buttocks visible, her front facing the street outside and hidden from view, rooftops and chimneys glowing pink beyond, a rumpled bed and her emerald dress on the floor behind her, cool blue room shadows, looking back over her shoulder with a sleepy smile, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERA-X23",
+        "title": "베라 성인 23 · 막 내린 빈 무대 풋라이트 앞 장난스러운 뒤돌아봄",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "VERA",
+          "예쁜선화",
+          "베라",
+          "무대"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, alone on a bare theatre stage after the final curtain, seen from behind from the dark wings, standing at the edge of the boards facing the empty red-velvet auditorium, bare back and bare buttocks visible, one arm across her chest and the other hand raised to shade her eyes, her front hidden from view toward the seats, her emerald gown draped over a prop chaise beside her, a lone ghost light and a row of warm footlights, looking back over her shoulder with a mischievous grin toward the wings, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERA-X24",
+        "title": "베라 성인 24 · 석양 인피니티 풀 가장자리 앉은 등선",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "VERA",
+          "예쁜선화",
+          "베라",
+          "인피니티풀"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, sitting on the stone edge of an infinity pool facing the sunset, seen from directly behind, bare back and bare buttocks on the warm stone, feet dangling in the water, her arms folded across her chest and her front hidden from view, an emerald valley and orange sky beyond the vanishing edge, warm rim light along her shoulders, turning her head to glance back with a calm smile, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERA-X25",
+        "title": "베라 성인 25 · 폐관 미술관 명화 앞 까치발 뒷짐 진 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "VERA",
+          "예쁜선화",
+          "베라",
+          "미술관"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, alone in an art gallery after hours, standing before a huge classical painting, seen from behind, bare back and bare buttocks visible, her emerald gown pooled around her ankles on the parquet, rising on tiptoe with her hands clasped loosely behind her lower back as she leans toward the canvas, her front facing the painting and hidden from view, lit by a single track spotlight with the rest of the hall in shadow, looking back over her shoulder with a daring arched brow, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERA-X26",
+        "title": "베라 성인 26 · 알프스 롯지 유리 지붕 망원경 별빛 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "VERA",
+          "예쁜선화",
+          "베라",
+          "별밤"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, on the glass-roofed observation deck of an alpine lodge at night, standing at a brass telescope, seen from three-quarter behind, bare back and bare buttocks visible, one eye to the eyepiece and her free arm across her chest so her front is hidden from view, an emerald wool blanket at her feet, the Milky Way through the glass, cool starlight rim light, glancing back with a soft smile, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       }
     ],
     "random": [
@@ -4852,6 +10026,381 @@ const ADULT_PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, tilted POV from below, she sinks back into a pile of fluffy cushions on a window bench, biting down on the cuff of her sweater sleeve to keep quiet, eyes glistening and half closed, brows pinched, deep pink blush, the satin ribbon at her collar come undone, her back lifting off the cushions, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+      },
+      {
+        "id": "PRETTY-X01",
+        "title": "랜덤 성인 01 · 심야 빨래방 접이 테이블에 무릎 꿇은 데님 재킷 & 커피 얼룩",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "예쁜선화",
+          "빨래방",
+          "속옷"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with honey-blonde twin braids, short curtain bangs, and warm amber eyes, tiny gold hoop earrings, freckled peach skin, narrow waist and full bust, late at night in an empty 24-hour laundromat, kneeling on the long folding table as she shakes out a warm white sheet, wearing only an amber lace bra with opaque cups and matching briefs under an oversized cropped denim jacket, her latte-stained jeans spinning alone in the dryer window behind her and the empty paper cup on the table, flickering fluorescent tubes, high angle from the change machine, amused half-smile with the sheet draped over one shoulder, clean ink contours with amber accent shadows, limited monochrome and amber color palette"
+      },
+      {
+        "id": "PRETTY-X02",
+        "title": "랜덤 성인 02 · 호텔 미니바 앞 무릎 꿇은 기모노 로브",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "예쁜선화",
+          "호텔",
+          "속옷"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with short ash-grey pixie cut, side-swept bangs, and deep teal eyes, a single silver ear cuff, cool ivory skin, narrow waist and full bust, kneeling on the carpet in front of a hotel minibar at 2am, the little fridge light glowing, a sheer black kimono robe hanging open over a teal satin bra with opaque cups and matching briefs, cradling three tiny liquor bottles in her arms, over-the-shoulder angle, guilty giggle with a finger to her lips, clean ink contours with teal accent shadows, limited monochrome and teal color palette"
+      },
+      {
+        "id": "PRETTY-X03",
+        "title": "랜덤 성인 03 · 베개싸움 다음 날 화장대에서 깃털 떼는 베이비돌",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "예쁜선화",
+          "깃털",
+          "속옷"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long fiery copper-red waves, wispy bangs, and jade-green eyes, jade bead earrings, warm cream skin with light freckles, narrow waist and full bust, the morning after a midnight pillow fight, sitting on a velvet vanity stool picking white down feathers out of her messy copper waves one by one, a sheer jade-green babydoll over a white lace bra with opaque cups and matching briefs, a burst pillow slumped on the unmade bed behind her and stray feathers stuck to her shoulder and thigh, bright morning light, over-the-shoulder view of her on the stool with her face caught in the vanity mirror, sleepy lopsided smile, clean ink contours with jade-green accent shadows, limited monochrome and jade-green color palette"
+      },
+      {
+        "id": "PRETTY-X04",
+        "title": "랜덤 성인 04 · 늦은 귀가 현관 턱 주저앉아 브라 후크 풀기",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "예쁜선화",
+          "귀가",
+          "속옷"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with a navy-blue hime cut, straight blunt bangs, and golden eyes, gold bar earrings, warm beige skin, narrow waist and full bust, returning home late at night, slumped on the step of her apartment entryway with her high heels kicked off on the tiles, reaching behind her back to unhook a black satin bra with opaque cups, her blazer and blouse dropped beside her, black lace briefs and sheer tights, a single dim bulb overhead, high angle from the hallway, exhausted closed eyes and a long sigh, clean ink contours with gold accent shadows, limited monochrome and gold color palette"
+      },
+      {
+        "id": "PRETTY-X05",
+        "title": "랜덤 성인 05 · 새벽 3시 타자기 책상 한쪽 무릎 세운 슬립",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "예쁜선화",
+          "작업실",
+          "속옷"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long pastel-pink straight hair, see-through bangs, and mint-green eyes, tiny pearl drop earrings, fair porcelain skin, narrow waist and full bust, at a vintage writer's desk at 3am, sitting sideways on the chair with one knee pulled up, typing on a cream typewriter, a sheer mint-green slip over a white lace bra with opaque cups and matching briefs, crumpled pages on the floor, a desk lamp the only light, side angle from the bookcase, chewing the end of a pencil with a frustrated pout, clean ink contours with mint-green accent shadows, limited monochrome and mint-green color palette"
+      },
+      {
+        "id": "PRETTY-X06",
+        "title": "랜덤 성인 06 · 등대 꼭대기 렌즈실 놋쇠 난간 바람에 날린 슬립",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "예쁜선화",
+          "등대",
+          "속옷"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with a dark espresso-brown wolf cut, choppy bangs, and hazel eyes, black stud earrings, warm olive skin, narrow waist and full bust, inside the glass lantern room at the top of a lighthouse at dusk, leaning back against the brass railing with the great lens behind her, a windblown sheer olive-green slip over a black lace bra with opaque cups and matching briefs, the sea and wheeling gulls below, the rotating beam sweeping past, low angle, smug windswept grin, clean ink contours with olive-green accent shadows, limited monochrome and olive-green color palette"
+      },
+      {
+        "id": "PRETTY-X07",
+        "title": "랜덤 성인 07 · 붉은 안전등 암실 인화지 거는 실험 가운",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "예쁜선화",
+          "암실",
+          "속옷"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with inky blue-black side-parted long hair, a long side fringe, and scarlet eyes, small ruby stud earrings, pale ivory skin, narrow waist and full bust, in a photography darkroom under the glow of a red safelight, hanging a wet print on a line with wooden clips, an open white lab coat over a scarlet lace bra with opaque cups and matching briefs, trays of developer on the bench, eye-level from behind the drying line, half-turned with a focused squint softening into a half-smile, clean ink contours with scarlet accent shadows, limited monochrome and scarlet color palette"
+      },
+      {
+        "id": "PRETTY-X08",
+        "title": "랜덤 성인 08 · 노래방 소파 위 마이크 든 오버핏 블레이저",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "예쁜선화",
+          "노래방",
+          "속옷"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with a short black bob with a blunt fringe, and vivid magenta eyes, geometric silver earrings, warm golden-tan skin, narrow waist and full bust, in a private karaoke room, standing on the vinyl sofa with a microphone, an unbuttoned oversized blazer over a magenta lace bra with opaque cups, matching briefs, a garter belt and sheer stockings, disco lights and the glowing lyric screen, low Dutch angle, mid-song belting with one eye closed and a daring grin, clean ink contours with magenta accent shadows, limited monochrome and magenta color palette"
+      },
+      {
+        "id": "PRETTY-X09",
+        "title": "랜덤 성인 09 · 창턱에 무릎 꿇고 꼬마전구 거는 니트 스웨터",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "예쁜선화",
+          "꼬마전구",
+          "속옷"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with strawberry-blonde loose curls, fluffy bangs, and cornflower-blue eyes, daisy stud earrings, freckled fair skin, narrow waist and full bust, kneeling on a deep windowsill in a small studio apartment, stretching up to hang a string of fairy lights along the curtain rod, an oversized cornflower-blue knit sweater slipping off one shoulder and riding up over white lace briefs, the matching white lace bra with opaque cups showing at the slipped neckline, paper star decorations scattered on the floor, warm twinkling glow, low angle from the floor, biting her lip in concentration, clean ink contours with cornflower-blue accent shadows, limited monochrome and cornflower-blue color palette"
+      },
+      {
+        "id": "PRETTY-X10",
+        "title": "랜덤 성인 10 · 바다 향해 열린 캠핑카 뒷문 아침 이불",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "예쁜선화",
+          "캠핑카",
+          "가린누드"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with sandy-blonde messy shoulder-length layers, tousled bangs, and turquoise eyes, tiny shell earrings, sun-kissed golden skin, narrow waist and full bust, waking up the morning after in a camper van with the back doors flung open onto a beach, sitting nude in the tangled bedding, a striped quilt pulled up and clutched in both fists against her chest hiding her breasts completely and bunched thickly over her lap and hips, bare shoulders and one bare leg out to the side, two tin mugs and a man's hoodie on the floor, ocean sunrise glow, viewed from outside the open doors, sleepy squint and a tousled grin, clean ink contours with turquoise accent shadows, limited monochrome and turquoise color palette"
+      },
+      {
+        "id": "PRETTY-X11",
+        "title": "랜덤 성인 11 · 베란다 문틈 커튼 뒤 수건 낚아채는 알몸",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "예쁜선화",
+          "숨기",
+          "가린누드"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with coral-orange wavy hair, curtain bangs, and light silver-grey eyes, coral bead earrings, deep brown skin, narrow waist and full bust, hiding from a neighbor across the way, peeking out the sliding balcony door nude to snatch a towel from the drying rack, her body hidden behind a thick coral linen curtain bunched in front of her from chest to knees, one bare arm reaching out to the rack, a potted basil on the balcony, bright noon light, through-the-doorway angle from inside, panicked wide eyes and an embarrassed scowl, clean ink contours with coral accent shadows, limited monochrome and coral color palette"
+      },
+      {
+        "id": "PRETTY-X12",
+        "title": "랜덤 성인 12 · 물감 튄 로프트 큰 캔버스로 가린 붓 문 화가",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "예쁜선화",
+          "화실",
+          "가린누드"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with deep indigo long hair in a braided crown, soft face-framing strands, and indigo-violet eyes, small brass earrings, warm tan skin, narrow waist and full bust, in her own paint-splattered loft studio, standing nude holding a large blank canvas in front of her body hiding her from chest to thighs completely, a paintbrush clenched sideways in her teeth, indigo paint smudges on her shoulders and shins, jars of brushes on a stool, high north windows, eye-level, playful raised eyebrow, clean ink contours with indigo accent shadows, limited monochrome and indigo color palette"
+      },
+      {
+        "id": "PRETTY-X13",
+        "title": "랜덤 성인 13 · 리아드 중정 장미잎 띄운 플런지 풀",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "예쁜선화",
+          "리아드",
+          "가린누드"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with caramel-brown curly hair piled in a high bun, short curly bangs, and honey-gold eyes, hammered gold earrings, rich brown skin, narrow waist and full bust, in a tiled riad courtyard plunge pool, sitting nude on the submerged step with the water up to her ribs and a thick layer of floating rose petals hiding everything beneath the surface, both forearms folded on the pool edge with her chest pressed against them hiding her breasts completely, carved arches and hanging brass lanterns, marigold mosaic tiles, high angle from the gallery above, serene sunlit smile, clean ink contours with marigold accent shadows, limited monochrome and marigold color palette"
+      },
+      {
+        "id": "PRETTY-X14",
+        "title": "랜덤 성인 14 · 눈 오는 밤 코타츠 이불 속 귤껍질",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "예쁜선화",
+          "코타츠",
+          "가린누드"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long dark auburn hair in a loose side braid, wispy bangs, and forest-green eyes, small wooden stud earrings, fair skin with rosy cheeks, narrow waist and full bust, on a snowy winter night in a tatami room, tucked nude under a kotatsu quilt pulled up to her chest, her forearms crossed on the tabletop with her chest hidden beneath the quilt edge, bare shoulders, a basket of mandarins and scattered peels, steaming green tea, her knit sweater and leggings tossed on a floor cushion, snow falling outside the window, eye-level, cheek squished on her arms with a sleepy pout, clean ink contours with forest-green accent shadows, limited monochrome and forest-green color palette"
+      },
+      {
+        "id": "PRETTY-X15",
+        "title": "랜덤 성인 15 · 게이밍 의자에 웅크려 무릎 세운 게임 승리 미소",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "예쁜선화",
+          "게임",
+          "가린누드"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with aqua-cyan shoulder-length straight hair with dark roots, blunt bangs, and pale lilac eyes, small black hoop earrings, cream skin, narrow waist and full bust, gaming late into the night, curled nude sideways in a big padded gaming chair with her knees drawn up tight and pressed together hiding her chest completely, her thighs closed and bare feet tucked on the seat hiding her lap, a headset around her neck and a controller gripped in both hands resting on her knees, empty snack bags around her and a glowing monitor casting aqua-cyan light, Dutch angle from the side, smug victorious smirk, clean ink contours with aqua-cyan accent shadows, limited monochrome and aqua-cyan color palette"
+      },
+      {
+        "id": "PRETTY-X16",
+        "title": "랜덤 성인 16 · 생일 아침 침대 트레이 케이크 촛불 끄는 맨몸",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "예쁜선화",
+          "생일",
+          "가린누드"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with a cream-blonde short wavy bob, side-parted bangs, and lilac eyes, tiny star earrings, light beige skin, narrow waist and full bust, on her birthday morning, sitting up nude against the headboard of a rumpled bed, a breakfast-in-bed tray with a small cake and one lit candle standing over her lap and hips with the sheet bunched beneath it, her forearm pressed across her chest hiding both breasts completely, a lilac ribbon tied loosely in her hair, a handwritten card and a man's loosened tie on the pillow beside her, high angle from the foot of the bed, leaning in to blow out the candle with a delighted crinkle-eyed smile, clean ink contours with lilac accent shadows, limited monochrome and lilac color palette"
+      },
+      {
+        "id": "PRETTY-X17",
+        "title": "랜덤 성인 17 · 해질녘 음악실 첼로에 가린 연주",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "예쁜선화",
+          "음악실",
+          "가린누드"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long silver-pink wavy hair, soft bangs, and rose-gold eyes, rose-gold drop earrings, pale porcelain skin, narrow waist and full bust, in a wood-paneled music room at dusk, seated nude on a chair playing a cello held between her knees, the body of the instrument hiding her chest and lap completely, bare shoulders, arms and calves visible, the bow drawn across the strings, sheet music on a stand, warm lamp glow, front view slightly off-center, eyes closed with a serene absorbed look, clean ink contours with rose-gold accent shadows, limited monochrome and rose-gold color palette"
+      },
+      {
+        "id": "PRETTY-X18",
+        "title": "랜덤 성인 18 · 보름달 밤바다 바위에 앉아 머리 짜는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "예쁜선화",
+          "밤바다",
+          "뒤태"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long bubblegum-pink hair in loose low buns, airy bangs, and cerulean eyes, pearl stud earrings, warm tan skin, narrow waist and full bust, on a flat rock at the waterline of the night sea under a full moon, she sits nude with her back to the camera, knees drawn up in front of her and both hands wringing out her long wet hair over one shoulder, bare back and the curve of her bare buttocks on the rock visible, her front hidden from view facing the sea, waves foaming around the rock, a cerulean towel and a glowing paper lantern on the sand behind her, a silver moonlight path on the water, peeking back over her shoulder with a dreamy hum, clean ink contours with cerulean accent shadows, limited monochrome and cerulean color palette"
+      },
+      {
+        "id": "PRETTY-X19",
+        "title": "랜덤 성인 19 · 햇살 복도 벽 액자 거는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "예쁜선화",
+          "복도",
+          "뒤태"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with dark chocolate-brown very long straight hair, blunt bangs, and sage-green eyes, thin gold earrings, light olive skin, narrow waist and full bust, standing barefoot in a sunlit hallway hanging a framed sage-green botanical print on a nail, seen from behind, bare back and bare buttocks visible, her front facing the wall and hidden from view, a small hammer in one hand, more frames leaned against the wall, soft afternoon light, glancing back over her shoulder to ask if it is straight, clean ink contours with sage-green accent shadows, limited monochrome and sage-green color palette"
+      },
+      {
+        "id": "PRETTY-X20",
+        "title": "랜덤 성인 20 · 어두운 거실 미러볼 아래 혼자 춤추는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "예쁜선화",
+          "미러볼",
+          "뒤태"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with champagne-blonde glamorous waves, side-swept bangs, and dusty-rose eyes, rhinestone earrings, ivory skin, narrow waist and full bust, dancing alone in a dark living room under a slowly spinning mirror ball, swaying her hips with her back to the camera, seen from directly behind, bare back and bare buttocks visible, arms crossed over her chest and her front hidden from view, flecks of light sweeping over her skin, a record player and a single glass of champagne on the shelf, low angle, carefree laughing eyes over her shoulder, clean ink contours with dusty-rose accent shadows, limited monochrome and dusty-rose color palette"
+      },
+      {
+        "id": "PRETTY-X21",
+        "title": "랜덤 성인 21 · 비 오는 창 향해 옆으로 누운 바디필로우",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "예쁜선화",
+          "침대",
+          "뒤태"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with wavy plum-purple shoulder-length hair, fluffy bangs, and pale green eyes, small hoop earrings, deep umber skin, narrow waist and full bust, lying on her side in bed facing away toward a rain-streaked window, hugging a long body pillow against her front so her front is hidden from view, seen from behind, bare back and bare buttocks visible above the rumpled plum duvet at her thighs, grey overcast light, a man's wristwatch on the nightstand, peeking back over her shoulder with a sleepy shy glance, clean ink contours with plum accent shadows, limited monochrome and plum color palette"
+      },
+      {
+        "id": "PRETTY-X22",
+        "title": "랜덤 성인 22 · 횃불 동굴 온천 돌계단 내려가는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "예쁜선화",
+          "동굴온천",
+          "뒤태"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long sleek silver hair in a high ponytail, straight bangs, and cherry-red eyes, red tassel earrings, fair skin, narrow waist and full bust, descending stone steps into a torch-lit cave hot spring, seen from behind, bare back and bare buttocks visible above the steaming water, her arms folded across her chest and her front hidden from view, a folded cherry-red towel on a rock, flickering torchlight on wet stone walls, high angle from the top of the steps behind her, looking back over her shoulder with a daring smile, clean ink contours with cherry-red accent shadows, limited monochrome and cherry-red color palette"
+      },
+      {
+        "id": "PRETTY-X23",
+        "title": "랜덤 성인 23 · 불꽃놀이 호텔 창 실루엣 흘러내린 유카타",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "예쁜선화",
+          "불꽃놀이",
+          "뒤태"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long golden-brown wavy hair, airy bangs, and warm brown eyes, a tangerine flower hairpin, golden tan skin, narrow waist and full bust, watching summer fireworks from a dark hotel room window, standing with her back to the viewer, bare back and bare buttocks silhouetted by bursts of tangerine light, her forearms resting on the window frame and her front turned toward the glass and hidden from view, the glass showing only fireworks with no reflection of her, a yukata slipped down to the floor at her feet, looking back over her shoulder with wonder-wide eyes, clean ink contours with tangerine accent shadows, limited monochrome and tangerine color palette"
+      },
+      {
+        "id": "PRETTY-X24",
+        "title": "랜덤 성인 24 · 운하 하우스보트 갑판 엎드린 한낮 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "예쁜선화",
+          "하우스보트",
+          "뒤태"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long black and white split-dye hair, blunt bangs, and grey eyes, mustard-yellow enamel earrings, light tan skin, narrow waist and full bust, lying face-down on the sun-warmed wooden deck of a houseboat moored on a quiet canal, seen from behind and above, bare back and bare buttocks visible, chest pressed flat on a striped mustard-yellow towel and her front hidden from view, chin propped on her stacked hands, a paperback and a straw hat beside her, willow shadows on the water, high angle, looking back over her shoulder with a lazy squint, clean ink contours with mustard-yellow accent shadows, limited monochrome and mustard-yellow color palette"
+      },
+      {
+        "id": "PRETTY-X25",
+        "title": "랜덤 성인 25 · 노을 들판 클로우풋 욕조에서 막 나온 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "예쁜선화",
+          "들판",
+          "뒤태"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with chestnut-brown long half-up hair tied with a ribbon, soft bangs, and peach-brown eyes, small pearl earrings, warm fair skin, narrow waist and full bust, just stepped out of a clawfoot tub standing in a tall-grass meadow at sunset, seen from directly behind, bare back and bare buttocks visible, both feet on a wooden pallet beside the tub, a towel bunched against her front so her front is hidden from view, wildflowers and fireflies around her, warm peach backlight, looking back over her shoulder with a dreamy smile, clean ink contours with peach accent shadows, limited monochrome and peach color palette"
       }
     ]
   }
@@ -4902,6 +10451,51 @@ const ADULT_WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ubel \\(sousou no frieren\\), sousou no frieren, dark green hair, side ponytail, green eyes, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette, bright luminous pure white studio circular spotlight with crisp drop shadow lighting, reclining gracefully on soft white linen in a stylish anime bandage-wrapped fashion cosplay outfit with crisp white ribbon wraps accentuating her curvy silhouette, slender waist, and collarbone, high-angle selfie perspective reaching one arm toward the camera with rosy flushed cheeks, alluring half-lidded eyes, and a soft captivating smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "UBEL-X01",
+        "title": "위벨 성인 01 · 야간 침대칸 위층에서 내려다본 블랙 새틴 가터",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "위벨",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "위벨",
+          "침대칸",
+          "기차"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ubel \\(sousou no frieren\\), sousou no frieren, dark green hair, side ponytail, green eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette, high angle looking down from the upper berth of a night train sleeper cabin, she sits on the narrow lower berth with one stockinged foot propped on the opposite bunk, wearing a black satin balconette bra with opaque cups, matching high-cut briefs, a garter belt and sheer black thigh-high stockings, unclipping one garter strap with two fingers, her folded mage cloak and boots stowed under the window, snowy station lights streaking past the dark glass in cold blue bands, smug toothy grin up at the viewer with narrowed green eyes. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "UBEL-X02",
+        "title": "위벨 성인 02 · 정전된 석탑 방 촛불 안락의자 무릎 끌어안은 맨몸",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "위벨",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "위벨",
+          "촛불",
+          "정전"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ubel \\(sousou no frieren\\), sousou no frieren, dark green hair, side ponytail, green eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette, eye-level three-quarter side view in a stone tower bedroom during a power outage, a single candle guttering on the armrest of a worn green velvet armchair, she is curled up in the chair wearing nothing, knees and ankles pressed together and hugged tightly to her chest and both forearms wrapped around her shins hiding her breasts and lap completely, her black dress and striped stockings tossed in a heap on the floorboards, a second wine glass waiting on the side table, warm flickering candle glow on her bare shoulders and calves, daring amused half-lidded stare and a slow crooked smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "UBEL-X03",
+        "title": "위벨 성인 03 · 삼나무 사우나 국자로 돌에 물 붓는 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "위벨",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "위벨",
+          "사우나",
+          "증기"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ubel \\(sousou no frieren\\), sousou no frieren, dark green hair, side ponytail, green eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette, three-quarter rear view inside a dim cedar sauna, she stands facing the hot stone stove wearing nothing, ladling water onto the stones with a long wooden ladle so a burst of steam rolls up, her bare back, narrow waist and bare buttocks glistening with sweat, her front hidden from view as she faces the stove and the wall, a folded towel left on the upper bench behind her, side ponytail damp and loose, looking back over her shoulder with a sharp sideways grin, amber heater glow and drifting steam. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ]
   },
@@ -4933,6 +10527,21 @@ const ADULT_WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, power \\(chainsaw man\\), chainsaw man, strawberry blonde hair, red horns, sharp teeth, yellow cross eyes, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, low side angle at a windy railway crossing, wearing an oversized red hoodie and short plaid miniskirt flipped up by a passing train's gust showing the frilled hem of black safety shorts and striped knee socks, both hands slapping her skirt down while yelling with an indignant grin, orange late-afternoon sun. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "POWER-X01",
+        "title": "파워 성인 01 · 어질러진 방 전신 거울 앞 빨간 레이스 세트 자랑",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "파워",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "파워",
+          "거울",
+          "자취방"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, power \\(chainsaw man\\), chainsaw man, strawberry blonde hair, red horns, sharp teeth, yellow cross eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, mirror reflection shot in a cluttered apartment bedroom, she stands in front of a full-length mirror propped against a wall plastered with torn horror-movie posters and blood-red graffiti, wearing a brand-new scarlet lace bra with opaque cups, matching frilly panties and a red garter belt with black thigh-high stockings, the shop tag still hanging from her hip, both fists planted on her hips and chest puffed out, a pile of snack wrappers and a sleepy cat on the laundry heap behind her, bright afternoon window light, triumphant sharp-toothed grin at her own reflection. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "REZE05",
@@ -5036,6 +10645,81 @@ const ADULT_WORK_CATALOG = [
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, reze \\(chainsaw man\\), chainsaw man, dark purple hair, low bun, green eyes, black choker, pin ring, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette, low angle from the pillow, cozy attic bedroom under a slanted skylight in soft blue early-dawn light, lying on her stomach propped on her elbows across a lilac quilt, wearing a lavender mesh lace bralette with a sheer cropped cardigan sliding off one shoulder, chin resting on her folded hands, a small white flower tucked behind her ear, sleepy playful smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
+        "id": "REZE-X01",
+        "title": "레제 성인 01 · 새벽 두 시 캡슐호텔 블라인드 틈 후디 & 블랙 레이스",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "카페",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "레제",
+          "캡슐호텔",
+          "심야"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, reze \\(chainsaw man\\), chainsaw man, dark purple hair, low bun, green eyes, black choker, pin ring, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette, eye-level wide shot through the half-raised blind of a capsule hotel pod at 2 a.m., she sits cross-legged on the thin mattress inside, wearing a black lace bra with opaque cups and matching lace panties under an oversized grey zip hoodie hanging open off both shoulders, her phone charging on the tiny shelf and a convenience-store soda can in one hand, the little wall screen flickering beside her head, cool blue strip lights along the curved pod ceiling and a row of identical pods glowing down the corridor, playful wink and a tongue-in-cheek grin. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "REZE-X02",
+        "title": "레제 성인 02 · 불꽃축제 옥상 풀어헤친 유카타 속 핑크 새틴",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "카페",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "레제",
+          "불꽃축제",
+          "유카타"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, reze \\(chainsaw man\\), chainsaw man, dark purple hair, low bun, green eyes, black choker, pin ring, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette, low angle on a deserted apartment rooftop during a summer fireworks festival, she perches on the edge of a rusty ventilation unit, a navy floral yukata untied and slipping off both shoulders over a dusty pink satin bra set with opaque cups and lace-trimmed panties, the obi sash trailing on the concrete beside her geta sandals, a plastic cup of lemon chuhai in one hand, fireworks bursting in the sky behind her and tinting her skin with red and gold flashes, startled flustered face with lips parted as if someone just came up the stairs. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "REZE-X03",
+        "title": "레제 성인 03 · 새벽 부엌 조리대 위 무릎 끌어안은 맨몸",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "카페",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "레제",
+          "부엌",
+          "새벽"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, reze \\(chainsaw man\\), chainsaw man, dark purple hair, low bun, green eyes, black choker, pin ring, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette, high side angle in a small kitchen at dawn, she sits on the countertop beside the stove wearing nothing, both knees pulled up together and her arms wrapped around her shins so her thighs and forearms hide her breasts and lap completely, a frying pan of eggs sizzling on the burner at her elbow, a man's white shirt crumpled on the tile floor below her dangling toes, pale blue dawn light through a steamed window, sleepy soft smile with her cheek resting on her knee. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "REZE-X04",
+        "title": "레제 성인 04 · 영상통화 노트북 화면 속 엎드려 베개로 가린 윙크",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "카페",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "레제",
+          "영상통화",
+          "침대"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, reze \\(chainsaw man\\), chainsaw man, dark purple hair, low bun, green eyes, black choker, pin ring, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette, POV through a laptop video-call screen with a tiny self-view window in the corner, she lies on her stomach across a rumpled bed facing the camera wearing nothing, her chest pressed down into a fat pillow hugged under her arms hiding her breasts completely, a thin sheet draped over her lower back and hips, bare feet kicked up behind her, a warm bedside lamp and a string of fairy lights behind her, teasing wink and one finger raised to the screen as if tapping it. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "REZE-X05",
+        "title": "레제 성인 05 · 폐장 후 실내 수영장 스타트대 위 머리 푸는 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "카페",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "레제",
+          "수영장",
+          "심야"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, reze \\(chainsaw man\\), chainsaw man, dark purple hair, low bun, green eyes, black choker, pin ring, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette, rear view at night in an empty indoor public pool after closing, she stands barefoot on a starting block at the deep end wearing nothing, her front hidden from view as she faces the dark water, both hands raised to pull the pin from her bun and let her hair fall, bare back, narrow waist and bare buttocks, her clothes folded on a bench at the frame edge and wet footprints on the tiles, glancing back over her shoulder with a mischievous half smile, the still water below showing only rippling cyan light from the underwater lamps. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
         "id": "MAKIMA05",
         "title": "마키마 05 · 양팔 들어올린 S라인 블랙 컷아웃 바디수트 화이트 스튜디오",
         "category": "마키마",
@@ -5049,6 +10733,66 @@ const ADULT_WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, makima \\(chainsaw man\\), chainsaw man, red hair, braided ponytail, yellow ringed eyes, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, arms up, arched back, wearing a figure-hugging black cutout satin bodysuit with sheer mesh neckline and silver trim, both arms raised gracefully behind her head arching her torso toward the viewer, sultry half-lidded eyes with rosy blush and softly parted lips, bright pure white studio circular spotlight with crisp drop shadow backdrop with clean soft lighting. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MAKIMA-X01",
+        "title": "마키마 성인 01 · 야간 사무실 책상 끝 블랙 새틴 가터 블라인드 그림자",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "마키마",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "마키마",
+          "사무실",
+          "야경"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, makima \\(chainsaw man\\), chainsaw man, red hair, braided ponytail, yellow ringed eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, low angle in a dark corner office after hours, she sits on the edge of a broad walnut desk with one leg crossed over the other, wearing a black satin bra with opaque cups, matching briefs, a garter belt and sheer black thigh-high stockings, her white dress shirt and black tie folded neatly on the leather chair beside her, a single file folder under her palm, cold city light slicing through venetian blinds in stripes across her body, calm unreadable gaze down at the viewer and a faint closed-lip smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MAKIMA-X02",
+        "title": "마키마 성인 02 · 아틀리에 단상 셰이즈 롱에 비스듬히 누운 누드 모델",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "마키마",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "마키마",
+          "아틀리에",
+          "모델"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, makima \\(chainsaw man\\), chainsaw man, red hair, braided ponytail, yellow ringed eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, seen over the top edge of a large half-painted oil canvas in a sunlit art academy studio, she poses as the model reclining on her side on a dark velvet chaise longue set on a draped wooden dais, wearing nothing, propped on one elbow with her braid falling over her shoulder, her upper forearm laid across her chest hiding both breasts completely, a length of cream linen draped over her hips and thighs, knees stacked together, brushes standing in a jar and a palette smeared with red paint on a stool in the foreground, soft north-window daylight, serene steady stare straight at the viewer as if she is the one studying the painter. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MAKIMA-X03",
+        "title": "마키마 성인 03 · 호텔 룸서비스 트레이와 커피잔 두 개",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "마키마",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "마키마",
+          "호텔",
+          "아침"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, makima \\(chainsaw man\\), chainsaw man, red hair, braided ponytail, yellow ringed eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, high angle over a hotel bed at late morning, she sits up against the headboard wearing nothing with the white duvet pulled up and tucked tightly under her arms covering her chest completely, a room-service breakfast tray balanced across her lap with croissants and two coffee cups, a man's black necktie hung on the doorknob of the half-open door in the background, sunlight through sheer curtains, knowing tender smile as she lifts a cup toward the viewer. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MAKIMA-X04",
+        "title": "마키마 성인 04 · 고층 창가 빗줄기 유리에 기댄 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "마키마",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "마키마",
+          "야경",
+          "비"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, makima \\(chainsaw man\\), chainsaw man, red hair, braided ponytail, yellow ringed eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, rear view from inside a dark high-rise apartment at night, she stands at a rain-streaked floor-to-ceiling window wearing nothing, both forearms folded against the glass in front of her and her forehead resting on them, her front hidden from view and the black glass showing only blurred city lights and no reflection, her braid falling down the center of her bare back toward her bare buttocks, the room lit only by red and gold city glow, looking back over her shoulder with half-lidded ringed eyes. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ]
   },
@@ -5275,6 +11019,66 @@ const ADULT_WORK_CATALOG = [
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ellen joe, zenless zone zero, shark girl, short black hair, red inner hair, red eyes, sharp teeth, shark tail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, bright sunlit modern glass office, perched effortlessly on the edge of a sleek white desk, wearing a fitted crisp white blouse with top buttons undone and a high-waisted tight pencil skirt with sheer black tights, one slender hand gently loosening her collar while leaning forward slightly, captivating composed gaze through long lashes with a soft alluring smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
+        "id": "ELLEN-X01",
+        "title": "엘렌 조 성인 01 · 침대에서 거꾸로 늘어져 게임기 든 블랙 레이스 & 메이드 헤드밴드",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "사복",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "엘렌 조",
+          "게임",
+          "침대"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ellen joe, zenless zone zero, shark girl, short black hair, red inner hair, red eyes, sharp teeth, shark tail, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, upside-down close view as she lies on her back with her head and shoulders hanging off the edge of the bed, short hair falling toward the floor, wearing a black lace bra with opaque cups, matching panties, black thigh-high stockings and her white frilled maid headband, holding a handheld game console above her face with both hands, her shark tail draped lazily over the mattress, cushions and candy wrappers scattered on the rug, blue screen glow under her chin, bored pouting lips and sleepy half-lidded red eyes rolled toward the viewer. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ELLEN-X02",
+        "title": "엘렌 조 성인 02 · 크리스마스 전구에 엉킨 레드 새틴 세트",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "사복",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "엘렌 조",
+          "크리스마스",
+          "전구"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ellen joe, zenless zone zero, shark girl, short black hair, red inner hair, red eyes, sharp teeth, shark tail, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, eye-level medium shot in a dim living room beside a half-decorated pine tree, she sits on the rug tangled in a long string of warm fairy lights looped around her arms and thighs, wearing a red satin bra set with opaque cups and white fur trim, sheer red thigh-high stockings, a Santa hat slipping off one ear, her shark tail wrapped in tinsel, open ornament boxes around her knees, twinkling bokeh, irritated embarrassed scowl with sharp teeth showing. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ELLEN-X03",
+        "title": "엘렌 조 성인 03 · 거품 욕조 림에 꼬리 걸친 나른한 아이스커피",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "사복",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "엘렌 조",
+          "거품목욕",
+          "욕실"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ellen joe, zenless zone zero, shark girl, short black hair, red inner hair, red eyes, sharp teeth, shark tail, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, high angle over a white clawfoot tub heaped with thick foam, she sinks in the bath wearing nothing, mounds of bubbles piled up to her collarbone hiding her chest completely and her knees poking out of the foam, her shark tail flopped over the tub rim dripping, a can of iced coffee sweating on the rim beside a phone propped on the soap dish, soft overcast window light, bored sultry half-lidded eyes and a lazy smirk showing her sharp teeth. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ELLEN-X04",
+        "title": "엘렌 조 성인 04 · 야간 실내 수영장 가장자리 기지개 켜는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "사복",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "엘렌 조",
+          "실내수영장",
+          "야간"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ellen joe, zenless zone zero, shark girl, short black hair, red inner hair, red eyes, sharp teeth, shark tail, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, low rear view from directly behind at the edge of an empty indoor pool at night, she stands at the tiled lip wearing nothing, arms raised in a long lazy stretch with her elbows bent behind her head, her front hidden from view as she faces the water, rippling underwater caustics in blue and white playing across her bare back, bare buttocks and the base of her shark tail, wet footprints behind her, looking back over her shoulder with a toothy yawn. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
         "id": "BURNICE06",
         "title": "버니스 06 · 화이트 린넨 위 넘어지며 올려다보는 장난스러운 스커트 앵글",
         "shot": "full",
@@ -5286,6 +11090,51 @@ const ADULT_WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, burnice white, zenless zone zero, blonde hair, twin tails, red eyes, choker, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, from above, bright sunlit indoor studio floor, caught mid-stumble sitting back gracefully on crisp white floor cushions with legs folded slightly to one side, wearing an oversized unbuttoned white shirt over a lace camisole, short pleated miniskirt, and sheer thigh-high stockings, looking up at the camera with flustered rosy cheeks and captivating eyes. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "BURNICE-X01",
+        "title": "버니스 성인 01 · 깃털 날리는 베개싸움 체리 레드 레이스 세트",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "버니스",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "버니스",
+          "베개싸움",
+          "침실"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, burnice white, zenless zone zero, blonde hair, twin tails, red eyes, choker, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, dutch angle mid-action in a cozy bedroom, she stands on the mattress mid-swing with a pillow raised over her head, white feathers bursting in the air, wearing a cherry-red lace bra with opaque cups, matching panties and a garter belt with white thigh-high stockings, twin tails flying, a bowl of popcorn tipped over on the duvet, warm string lights, breathless laughing open mouth. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "BURNICE-X02",
+        "title": "버니스 성인 02 · 빈백에 앉아 대형 쿠션 끌어안은 맨몸",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "버니스",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "버니스",
+          "쿠션",
+          "햇살"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, burnice white, zenless zone zero, blonde hair, twin tails, red eyes, choker, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, high angle in a messy sunlit bedroom, she sinks into an orange beanbag wearing nothing, hugging an oversized flame-orange floor cushion to her front so its plump body hides her chest and lap completely, her bare legs crossed around its sides, her clothes and a man's leather jacket in a trail from the door, an open bottle of rosé and two glasses on the floor, warm afternoon sun, cheeky half-lidded grin peeking over the cushion. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "BURNICE-X03",
+        "title": "버니스 성인 03 · 바 창고 맨 위 선반 발끝 세운 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "버니스",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "버니스",
+          "바",
+          "창고"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, burnice white, zenless zone zero, blonde hair, twin tails, red eyes, choker, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, low rear view in a cramped bar stockroom after closing, she stands on tiptoe reaching for a bottle on the top shelf wearing nothing, her front hidden from view against the shelves of bottles and crates, a single bare bulb swinging overhead, warm amber light across her bare back, narrow waist and bare buttocks, her bartender vest and skirt dropped on a crate behind her, glancing back over her shoulder with a flustered grin. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "ASTRA05",
@@ -5301,6 +11150,36 @@ const ADULT_WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, astra yao, zenless zone zero, long black hair, teal eyes, pearl earrings, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. from above, bright airy sunlit infirmary studio backdrop, voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves wearing a pale pink double-breasted nurse cosplay dress with a white apron and a tiny folded nurse cap, sitting on the edge of a white hospital bed beside a half-drawn privacy curtain, a clipboard hugged to her chest with one arm, the other hand twirling a pen near her lips, glancing up at the camera with a playful knowing smile and soft blush. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ASTRA-X01",
+        "title": "아스트라 야오 성인 01 · 녹음 부스 하이스툴 팔로 가린 헤드폰 맨몸",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "아스트라 야오",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "아스트라야오",
+          "녹음실",
+          "야간"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, astra yao, zenless zone zero, long black hair, teal eyes, pearl earrings, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, eye-level view through the glass of a recording studio vocal booth at night, she sits on a tall stool wearing nothing, studio headphones around her neck, her right forearm pressed across her chest hiding both breasts completely and her knees pressed together behind a sheet-music stand that covers her lap, a microphone with a pop filter near her lips, warm red ON AIR light, long hair spilling over one shoulder, shy glance away while biting her lower lip. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ASTRA-X02",
+        "title": "아스트라 야오 성인 02 · 텅 빈 객석 향한 핀조명 아래 무대 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "아스트라 야오",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "아스트라야오",
+          "무대",
+          "핀조명"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, astra yao, zenless zone zero, long black hair, teal eyes, pearl earrings, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, wide rear view from backstage, she stands center stage of an empty opera house under a single white spotlight wearing nothing, facing the dark rows of empty red velvet seats so her front is hidden from view, arms spread wide as if taking a bow to no one, her long black hair falling down her bare back to her bare buttocks, her pearl earrings catching the light, her gown pooled on the boards at her feet, looking back over her shoulder with a serene tender smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "JANEDOE07",
@@ -5329,6 +11208,81 @@ const ADULT_WORK_CATALOG = [
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, evelyn chevalier, zenless zone zero, blonde hair, low ponytail, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Seated sideways on a sun lounger by a rooftop pool in a black bandeau bikini with a gold ring front, slowly drawing the back tie of her top loose with one hand while dangling sunglasses from the other, over-the-shoulder look with a cool faint smile, late-afternoon skyline glare. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
+        "id": "EVELYN-X01",
+        "title": "이블린 성인 01 · 리무진 뒷좌석 열린 블레이저 아래 블랙 새틴",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "이블린",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "이블린",
+          "리무진",
+          "네온"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, evelyn chevalier, zenless zone zero, blonde hair, low ponytail, blue eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, low angle across the back seat of a dark limousine at night, she sits with legs crossed on the leather bench, wearing a black satin bra set with opaque cups, a garter belt and black stockings under a tailored charcoal blazer hanging open off her shoulders, a champagne flute in her gloved hand, the privacy partition raised, pink and blue neon from passing streets streaking across the tinted window, cool composed gaze with a barely-there smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "EVELYN-X02",
+        "title": "이블린 성인 02 · 요트 선실 둥근 창 발끝 세운 아이보리 새틴 & 시스루 로브",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "이블린",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "이블린",
+          "요트",
+          "아침"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, evelyn chevalier, zenless zone zero, blonde hair, low ponytail, blue eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, side angle inside a polished teak yacht cabin in early morning, she stands on tiptoe on the berth to look out through a round brass porthole, wearing an ivory satin bra set with opaque cups and a sheer white robe slipping down to her elbows, the rumpled navy bedspread under her feet, bright sea light glittering through the porthole onto her face, serene contented expression with eyes narrowed against the glare. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "EVELYN-X03",
+        "title": "이블린 성인 03 · 야근 사무실 책상 끝 장갑만 낀 채 서류철로 가린 맨몸",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "이블린",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "이블린",
+          "사무실",
+          "야경"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, evelyn chevalier, zenless zone zero, blonde hair, low ponytail, blue eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, low angle from the visitor's chair in a dim executive office after hours, she sits nude on the edge of a dark walnut desk wearing nothing but her black leather gloves, her legs crossed tightly at the knee hiding her lap, a stack of manila folders hugged against her chest with one forearm hiding her breasts completely, her black suit and white shirt folded over the leather chair behind her and a man's cufflinks on the desk blotter, the night city glittering through the floor-to-ceiling window at her back, cool composed gaze with one eyebrow raised. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "EVELYN-X04",
+        "title": "이블린 성인 04 · 헝클어진 침대 무릎 꿇고 머리 묶는 뒷모습",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "이블린",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "이블린",
+          "침실",
+          "새벽"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, evelyn chevalier, zenless zone zero, blonde hair, low ponytail, blue eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, rear view at the foot of a rumpled hotel bed at dawn, she kneels upright on the mattress wearing nothing, both arms raised to gather her blonde hair into a low ponytail, her front hidden from view as she faces the headboard, soft dawn light across her bare back and bare buttocks, a man's silk tie hanging from the bedpost and her black leather gloves on the pillow, glancing back over her shoulder with a quiet embarrassed scowl. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "EVELYN-X05",
+        "title": "이블린 성인 05 · 석양 절벽 바위 끝 다이빙 직전 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "이블린",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "이블린",
+          "절벽",
+          "석양"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, evelyn chevalier, zenless zone zero, blonde hair, low ponytail, blue eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, wide high rear view from the cliff path behind her at sunset, she stands at the edge of a flat rock ledge above a secluded turquoise cove wearing nothing, arms folded in front of her chest, her front hidden from view as she faces the open sea, her bare back and bare buttocks lit by a warm golden rim light, her black suit, gloves and boots left folded on the rock behind her, gulls wheeling over the glittering water, glancing back over her shoulder with a daring grin before the dive. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
         "id": "JANEDOE08",
         "title": "제인 도 08 · 한밤 탐정 책상 사건 파일에 엎드린 비뚤어진 안경",
         "category": "제인 도",
@@ -5340,6 +11294,96 @@ const ADULT_WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jane doe \\(zenless zone zero\\), zenless zone zero, rat girl, small dark animal ears, short dark grey bob hair, green eyes, thin dark rat tail, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. From a low angle beside a dim detective's desk at midnight, she sprawls forward with her cheek against a scattered case file and one hand grasping a green banker's lamp, tinted glasses knocked crooked, collared shirt tugged loose with a dangling necktie, flushed face, glassy distant eyes and parted lips, evidence photos and a coffee mug knocked aside. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "JANEDOE-X01",
+        "title": "제인 도 성인 01 · 호텔 옷장 루버 틈 숨은 블랙 레이스 쉿",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "제인 도",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "제인 도",
+          "숨기",
+          "호텔"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jane doe \\(zenless zone zero\\), zenless zone zero, rat girl, small dark animal ears, short dark grey bob hair, green eyes, thin dark rat tail, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, POV peering through the slats of a louvered hotel wardrobe door, she crouches inside among hanging coats, hiding from someone in the room, wearing a black lace bra with opaque cups, matching panties, a garter belt and sheer black stockings, one index finger pressed to her smirking lips, her rat tail curled around her ankle, a pair of high heels clutched to her side, thin horizontal stripes of warm lamplight across her face and body, sly glittering eyes. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "JANEDOE-X02",
+        "title": "제인 도 성인 02 · 네온 모텔 세면대 걸터앉아 립스틱 바르는 회색 새틴",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "제인 도",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "제인 도",
+          "모텔",
+          "네온"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jane doe \\(zenless zone zero\\), zenless zone zero, rat girl, small dark animal ears, short dark grey bob hair, green eyes, thin dark rat tail, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, close three-quarter view in a cramped motel bathroom, she sits on the edge of the sink counter with one knee drawn up, wearing a charcoal grey satin bra set with opaque cups under a sheer black kimono robe falling off her shoulders, leaning toward the mirror to apply dark red lipstick, cracked tile walls and a buzzing pink-and-teal neon sign outside the frosted window, makeup scattered around the faucet, cool sidelong smirk at the viewer. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "JANEDOE-X03",
+        "title": "제인 도 성인 03 · 사진 스튜디오 반사판으로 가린 장난스러운 미소",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "제인 도",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "제인 도",
+          "촬영",
+          "스튜디오"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jane doe \\(zenless zone zero\\), zenless zone zero, rat girl, small dark animal ears, short dark grey bob hair, green eyes, thin dark rat tail, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, wide eye-level shot in a white cyclorama photo studio, she perches on a tall wooden stool wearing nothing, legs crossed tightly at the knee, holding a large round silver reflector disc in front of her torso that hides her breasts and hips completely, softboxes and a tripod at the frame edges, a discarded fishnet bodysuit hanging on a light stand, bright clean strobe light, playful lopsided grin and one raised eyebrow. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "JANEDOE-X04",
+        "title": "제인 도 성인 04 · 텐트 안 랜턴 불빛 침낭에서 고개 내민",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "제인 도",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "제인 도",
+          "캠핑",
+          "텐트"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jane doe \\(zenless zone zero\\), zenless zone zero, rat girl, small dark animal ears, short dark grey bob hair, green eyes, thin dark rat tail, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, low angle inside a small dome tent at night, she lies on her side wearing nothing, zipped into a red sleeping bag pulled up to her collarbone hiding her chest completely, one bare shoulder and arm out on top, a camping lantern hanging from the tent ridge casting warm light, rain tapping on the nylon, a second empty sleeping pad and a man's flannel shirt folded beside her, her small ears twitching, shy glance away with a faint smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "JANEDOE-X05",
+        "title": "제인 도 성인 05 · 눈 내리는 노천탕 바위에 웅크려 물 온도 재는 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "제인 도",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "제인 도",
+          "온천",
+          "눈"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jane doe \\(zenless zone zero\\), zenless zone zero, rat girl, small dark animal ears, short dark grey bob hair, green eyes, thin dark rat tail, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, high rear angle from the bathhouse veranda at an outdoor onsen at night in falling snow, she crouches on the flat stones at the water's edge wearing nothing, balancing on the balls of her feet as she dips one hand to test the steaming water, her knees together and her front tucked away and hidden from view, snowflakes settling on her bare back, narrow waist and the round curve of her bare buttocks, her thin rat tail flicking snow off the rocks, a lacquered tray with a sake flask resting on the stones beside her, stone lanterns glowing through the steam, looking back over her shoulder with a sly sidelong smirk. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "JANEDOE-X06",
+        "title": "제인 도 성인 06 · 김 서린 거울 눈가만 닦아낸 뒤태",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "제인 도",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "제인 도",
+          "거울",
+          "욕실"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jane doe \\(zenless zone zero\\), zenless zone zero, rat girl, small dark animal ears, short dark grey bob hair, green eyes, thin dark rat tail, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, over-the-shoulder rear view in a steamy loft bathroom, she stands at the vanity wearing nothing, wiping a small clear patch in the fogged mirror with her palm, the mirror revealing only her eyes while the rest of the glass stays completely fogged so her front is hidden from view, droplets running down her bare back and bare buttocks, her damp bob clinging to her neck, warm vanity bulbs, smug half-lidded eyes meeting the viewer through the wiped patch. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ]
   },
@@ -5448,6 +11492,51 @@ const ADULT_WORK_CATALOG = [
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, the herta \\(honkai: star rail\\), honkai: star rail, long wavy brown hair, violet eyes, oversized purple witch hat, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, cluttered evening research lab lit by glowing monitors, leaning back in a swivel chair with one heel propped on the desk, wearing a lilac silk blouse with a loosened bow tie and a fitted black pencil skirt, a lab coat sliding off her shoulders, one finger hooked in her collar as she peers over thin glasses with a smug amused smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
+        "id": "THEHERTA-X01",
+        "title": "더 헤르타 성인 01 · 인형 공방 작업대 위 바이올렛 레이스 & 마녀 모자",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "더 헤르타",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "더헤르타",
+          "공방",
+          "인형"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, the herta \\(honkai: star rail\\), honkai: star rail, long wavy brown hair, violet eyes, oversized purple witch hat, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, high angle in a cluttered puppet workshop at night, she sits cross-legged on the workbench among porcelain puppet masks and spools of thread, wearing a violet lace bra set with opaque cups, a garter belt and sheer black stockings, a sheer purple robe falling off her shoulders, her witch hat tilted, threading a needle over a violet velvet puppet cloak spread across her knees, warm desk lamp glow, smug amused smirk at the viewer. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "THEHERTA-X02",
+        "title": "더 헤르타 성인 02 · 천문대 망원경 앞 별자리 담요 두른 맨몸",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "더 헤르타",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "더헤르타",
+          "천문대",
+          "별"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, the herta \\(honkai: star rail\\), honkai: star rail, long wavy brown hair, violet eyes, oversized purple witch hat, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, low angle inside a domed observatory with the roof slit open to the stars, she sits on a stool at the eyepiece of a brass telescope wearing nothing, a navy star-chart blanket draped over her shoulders and held closed at her chest with one hand hiding her breasts completely, her lap and crossed legs hidden behind the brass telescope mount, her witch hat on the floor, starlight and a dim red work lamp, daring sidelong look with one eye still squinted from the eyepiece. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "THEHERTA-X03",
+        "title": "더 헤르타 성인 03 · 유리 온실 연못 달빛 마녀 모자 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "더 헤르타",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "더헤르타",
+          "연못",
+          "달빛"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, the herta \\(honkai: star rail\\), honkai: star rail, long wavy brown hair, violet eyes, oversized purple witch hat, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, three-quarter rear view in a glass-roofed atrium at night, she wades ankle-deep through a shallow indoor lily pond, her steps rippling the water so it shows no reflection of her wearing nothing but her oversized witch hat, arms folded in front of her chest, her front hidden from view as she walks away, silver moonlight through the glass roof on her bare back and bare buttocks, potted palms around the pond, glancing back over her shoulder with a smug half-lidded smirk. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
         "id": "KAFKA06",
         "title": "카프카 06 · 호텔 스위트 헤드보드 와인 실크 슬립 & 기모노 로브",
         "shot": "upper",
@@ -5549,6 +11638,66 @@ const ADULT_WORK_CATALOG = [
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, sparkle \\(honkai: star rail\\), honkai: star rail, dark brown hair, twin tails, red eyes, white fox mask on head, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. from below, rosy sunset glow, tilted low-angle view as she stands at the end of a wooden diving board above a rooftop infinity pool, toes curled over the edge, slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette wearing a sleek strappy resort bikini with glistening water droplets running down her collarbone, bust, and slender waist, wet hair swept over one shoulder as she glances down at the camera with alluring half-lidded eyes. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
+        "id": "SPARKLE-X01",
+        "title": "스파클 성인 01 · 폐장 후 회전목마 위 레드 새틴 & 시스루 로브",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "스파클",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "스파클",
+          "놀이공원",
+          "야간"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, sparkle \\(honkai: star rail\\), honkai: star rail, dark brown hair, twin tails, red eyes, white fox mask on head, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette, low angle at a closed fairground at night, she sits sideways on a painted carousel horse with one arm around its golden pole, wearing a red satin bra set with opaque cups, a black garter belt and sheer stockings, a sheer red robe trailing off the saddle, the carousel bulbs still glowing warm against the dark sky, fox mask pushed up on her head, teasing wink and a tongue-out grin. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "SPARKLE-X02",
+        "title": "스파클 성인 02 · 소품 창고 트렁크 위 대형 여우 가면으로 가린 맨몸",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "스파클",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "스파클",
+          "여우가면",
+          "소품실"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, sparkle \\(honkai: star rail\\), honkai: star rail, dark brown hair, twin tails, red eyes, white fox mask on head, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette, eye-level view in a theater prop room, she sits on a battered steamer trunk wearing nothing, legs crossed tightly, holding an oversized white fox mask against her chest that hides her breasts completely, her other hand pressing a red silk scarf over her lap, racks of costumes and a mannequin behind her, a single hanging bulb, mischievous smirk with one eye peeking over the mask's ear. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "SPARKLE-X03",
+        "title": "스파클 성인 03 · 호텔 침대 엎드려 발장구 치는 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "스파클",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "스파클",
+          "호텔",
+          "파티"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, sparkle \\(honkai: star rail\\), honkai: star rail, dark brown hair, twin tails, red eyes, white fox mask on head, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette, high side-rear view from beside a hotel bed, she lies on her stomach on white sheets wearing nothing, her chest pressed into the mattress and her front hidden from view, propped on her elbows scrolling a phone, bare back and bare buttocks in bright late-morning light, thighs pressed together with her bare feet kicking up behind her, confetti and a spent party popper on the pillow, looking back over her shoulder with a sly grin. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "SPARKLE-X04",
+        "title": "스파클 성인 04 · 눈 내리는 다락 창문 김 서린 유리 낙서 뒤태",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "스파클",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "스파클",
+          "눈",
+          "다락"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, sparkle \\(honkai: star rail\\), honkai: star rail, dark brown hair, twin tails, red eyes, white fox mask on head, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette, rear view in a dim attic at night, she kneels on a window seat facing a frosted round window wearing nothing, her front hidden from view against the glass, drawing a little fox face in the fog with one fingertip while snow falls outside, cold blue moonlight on her bare back and bare buttocks resting on her heels, her twin tails falling over her shoulders, looking back with a playful pout. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
         "id": "ACHERON06",
         "title": "아케론 06 · 달빛 발코니 벨벳 드레스 단추 채워달라는 뒤태",
         "category": "아케론",
@@ -5640,6 +11789,126 @@ const ADULT_WORK_CATALOG = [
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kafka \\(honkai: star rail\\), honkai: star rail, long wavy wine-magenta hair, purple eyes, sunglasses on head, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. On a rocky cove at golden hour, she perches on a flat rock beside a tide pool with nothing on at all, knees drawn up and a wide floppy straw beach hat held over her chest and lap, bare shoulders, back and legs glistening, aviator sunglasses perched on her head, one finger pressed to her smirking lips in a shushing gesture, a sly sidelong look. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
+        "id": "KAFKA-X01",
+        "title": "카프카 성인 01 · 벽난로 가죽 안락의자 바이올린 무릎 위 블랙 레이스 가터",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "카프카",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "카프카",
+          "벽난로",
+          "바이올린"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kafka \\(honkai: star rail\\), honkai: star rail, long wavy wine-magenta hair, purple eyes, sunglasses on head, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, low three-quarter angle in a dark manor library, she lounges in a cracked leather armchair beside a roaring fireplace, wearing a black lace bra with opaque cups, matching briefs, a garter belt, sheer black stockings and long sheer black gloves, a violin resting across her lap with the bow in her other hand, firelight flickering orange over her skin, sunglasses pushed into her hair, slow confident smile and heavy-lidded gaze. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "KAFKA-X02",
+        "title": "카프카 성인 02 · 드레스룸 전신 거울 와인 새틴 뷔스티에 후크 채우기",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "카프카",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "카프카",
+          "드레스룸",
+          "거울"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kafka \\(honkai: star rail\\), honkai: star rail, long wavy wine-magenta hair, purple eyes, sunglasses on head, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, mirror reflection in a walk-in closet lined with coats and shoe shelves, she stands before a tall mirror reaching behind her back to fasten the hooks of a wine-red satin bustier with opaque cups, matching briefs and a garter belt with seamed stockings, a black evening dress waiting on a hanger beside her, cool overhead track lights, catching the viewer's eye in the mirror with an amused raised brow. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "KAFKA-X03",
+        "title": "카프카 성인 03 · 흑대리석 욕조 장미 꽃잎 통화하는 미소",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "카프카",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "카프카",
+          "통화",
+          "욕조"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kafka \\(honkai: star rail\\), honkai: star rail, long wavy wine-magenta hair, purple eyes, sunglasses on head, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, high angle over a black marble bathtub in a penthouse bathroom at night, she reclines in the water wearing nothing, a thick layer of floating red rose petals and foam covering her chest and hips completely, one knee raised above the surface, a phone pressed to her ear with a man's voice on the line, a glass of red wine on the tub edge, candles along the rim, amused whispering smile and half-lidded eyes. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "KAFKA-X04",
+        "title": "카프카 성인 04 · 서재 러그 체스판 옆 재킷 덮고 누워 킹 쓰러뜨리기",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "카프카",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "카프카",
+          "체스",
+          "서재"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kafka \\(honkai: star rail\\), honkai: star rail, long wavy wine-magenta hair, purple eyes, sunglasses on head, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, high overhead angle in a dim study, she lies on her side wearing nothing on a deep red Persian rug beside a chessboard set on the floor, propped on one elbow, her long wavy hair spilling over her chest and her free forearm folded across it hiding both breasts completely, a man's suit jacket draped across her hips and thighs, toppling the white king with one fingertip of her propped hand, captured pieces scattered around her and an empty cushion on the far side of the board, a brass floor lamp casting low-key light, daring smirk up at the viewer. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "KAFKA-X05",
+        "title": "카프카 성인 05 · 개인 상영관 프로젝터 빛 벨벳 담요 두른",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "카프카",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "카프카",
+          "영화관",
+          "프로젝터"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kafka \\(honkai: star rail\\), honkai: star rail, long wavy wine-magenta hair, purple eyes, sunglasses on head, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, low angle in a private screening room, she curls sideways in a red velvet front-row seat wearing nothing, a black velvet throw wrapped around her and clutched at her chest covering her breasts and hips completely, bare shoulders and legs tucked up, the projector beam flickering overhead through drifting dust, a popcorn tub and two ticket stubs on the armrest, flickering silver screen light on her face, lazy teasing smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "KAFKA-X06",
+        "title": "카프카 성인 06 · 네온 유리블록 샤워부스 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "카프카",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "카프카",
+          "네온",
+          "샤워"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kafka \\(honkai: star rail\\), honkai: star rail, long wavy wine-magenta hair, purple eyes, sunglasses on head, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, three-quarter rear view in a loft bathroom, she stands under a rain shower behind a low glass-block wall wearing nothing, both palms flat on the tiled wall in front of her, her front hidden from view against the wall, magenta and violet neon from the window strip glowing across her wet bare back and bare buttocks, steam rising, looking back over her shoulder with wet hair plastered to her cheek and a slow smirk. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "KAFKA-X07",
+        "title": "카프카 성인 07 · 해질녘 베란다 해먹 엎드린 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "카프카",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "카프카",
+          "해먹",
+          "노을"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kafka \\(honkai: star rail\\), honkai: star rail, long wavy wine-magenta hair, purple eyes, sunglasses on head, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, high rear angle on a tropical villa veranda at dusk, she lies on her stomach in a woven hammock wearing nothing, her chest pressed into the netting and her front hidden from view, one arm dangling to trail her fingers over the wooden deck, sunset orange light across her bare back and bare buttocks, a straw hat and sunglasses on a side table, looking back over her shoulder with a lazy contented smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "KAFKA-X08",
+        "title": "카프카 성인 08 · 하이힐 손에 든 나선 계단 오르는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "카프카",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "카프카",
+          "계단",
+          "심야"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kafka \\(honkai: star rail\\), honkai: star rail, long wavy wine-magenta hair, purple eyes, sunglasses on head, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, low rear view from the bottom of a wrought-iron spiral staircase at midnight, she climbs the steps wearing nothing, her black stilettos dangling from two fingers of one hand, her front hidden from view as she walks away and up, warm wall sconces lighting her bare back, narrow waist and bare buttocks, a trail of silk dress and stockings on the lower steps, pausing to look back over her shoulder with a beckoning smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
         "id": "ACHERON08",
         "title": "아케론 08 · 밤 욕실 대리석 세면대 움켜쥐고 입술 깨문 얼굴",
         "category": "아케론",
@@ -5653,6 +11922,51 @@ const ADULT_WORK_CATALOG = [
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, acheron \\(honkai: star rail\\), honkai: star rail, long dark purple hair, violet eyes, choker, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. From slightly below in a dim bathroom at night, she leans over a marble vanity gripping its edge with both hands, a loose black satin robe sliding off one bare shoulder, eyes squeezed shut, biting her lower lip, flushed cheeks, toiletry bottles and a hairbrush knocked over beside her hands, warm sconce light above the mirror. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
+        "id": "ACHERON-X01",
+        "title": "아케론 성인 01 · 비 오는 툇마루 종이우산 블랙 시스루 슬립",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "아케론",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "아케론",
+          "비",
+          "툇마루"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, acheron \\(honkai: star rail\\), honkai: star rail, long dark purple hair, violet eyes, choker, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. low side angle on the wooden engawa of an old house in steady rain, she stands at the edge holding a red paper umbrella over her shoulder, wearing a black lace bra set with opaque cups under a sheer black chiffon slip, bare feet on the wet boards, red maple leaves floating in the garden puddles, cool grey overcast light, quiet melancholy gaze back at the viewer. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ACHERON-X02",
+        "title": "아케론 성인 02 · 폐신사 달빛 긴 머리와 칼집으로 가린",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "아케론",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "아케론",
+          "달빛",
+          "신사"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, acheron \\(honkai: star rail\\), honkai: star rail, long dark purple hair, violet eyes, choker, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. eye-level view in a moonlit ruined shrine hall, she kneels on worn floorboards wearing nothing, her very long dark purple hair draped forward over both shoulders covering her breasts completely, a lacquered sword sheath laid across her thighs hiding her lap, a folded black coat beside her, silver moonlight through broken lattice, red spider lilies in a cracked vase, calm serene half-lidded gaze. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ACHERON-X03",
+        "title": "아케론 성인 03 · 새벽 폭포 웅덩이 바위 위 무릎 안은 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "아케론",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "아케론",
+          "폭포",
+          "새벽"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, acheron \\(honkai: star rail\\), honkai: star rail, long dark purple hair, violet eyes, choker, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. high rear angle from the cliff above a forest waterfall pool at dawn, she sits on a flat wet boulder at the pool's edge wearing nothing, her knees drawn up and her arms wrapped around them, her front hidden from view as she faces the falling water, cold mist beading on her bare back and the curve of her bare buttocks on the stone, her long wet hair swept over one shoulder, her sheathed sword laid across the rocks beside her, pale dawn rays slanting through the spray, tilting her face up and back toward the viewer with a faint serene smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
         "id": "ROBIN08",
         "title": "로빈 08 · 달빛 음악실 긴 의자에서 장갑 낀 손으로 입 막는 POV",
         "category": "로빈",
@@ -5664,6 +11978,81 @@ const ADULT_WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, robin \\(honkai: star rail\\), honkai: star rail, long pale lavender hair, small feathered ear wings, teal eyes, halo, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Close POV from beside her, she lies back on a white velvet chaise in a moonlit music room, one gloved hand clamped over her lips and the other crumpling a sheet of music, eyes misty and fluttering, brows furrowed, flushed cheeks, a lace shoulder strap slipped loose, her body tensed against the velvet. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ROBIN-X01",
+        "title": "로빈 성인 01 · 비 오는 창가 벤치 편지 읽는 화이트 레이스 & 시스루 가디건",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "로빈",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "로빈",
+          "비",
+          "창가"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, robin \\(honkai: star rail\\), honkai: star rail, long pale lavender hair, small feathered ear wings, teal eyes, halo, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette, close side view on a cushioned bay-window seat on a rainy afternoon, she sits hugging one knee, wearing a white lace bra set with opaque cups and a sheer lilac knit cardigan slipping off one shoulder, reading a handwritten letter, rivulets of rain on the glass casting soft moving shadows on her skin, a teacup and an open envelope on the sill, gentle wistful smile with downcast eyes. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ROBIN-X02",
+        "title": "로빈 성인 02 · 무용 연습실 바에 다리 올린 라벤더 새틴 스트레칭",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "로빈",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "로빈",
+          "연습실",
+          "노을"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, robin \\(honkai: star rail\\), honkai: star rail, long pale lavender hair, small feathered ear wings, teal eyes, halo, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette, low wide angle in an empty ballet studio at dusk, she stretches with one leg extended along the wooden barre, wearing a lavender satin bra set with opaque cups, a sheer chiffon wrap skirt and pale tights, leaning forward over her raised leg, pointe shoes tossed under the barre, long windows glowing orange, the wall mirror behind showing her from the side, breathless laugh as she catches the viewer's eye. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ROBIN-X03",
+        "title": "로빈 성인 03 · 포도밭 코티지 창가 퀼트 두른 아침",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "로빈",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "로빈",
+          "코티지",
+          "아침"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, robin \\(honkai: star rail\\), honkai: star rail, long pale lavender hair, small feathered ear wings, teal eyes, halo, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette, eye-level view in a stone vineyard cottage in the morning, she sits on the deep windowsill wearing nothing, a patchwork quilt wrapped loosely around her and held closed at her chest with one hand, covering her breasts and lap completely, bare shoulders and bare legs, two wine glasses and a cork on the sill beside her, rows of grapevines in soft mist outside, sleepy tender smile with her head tilted against the frame. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ROBIN-X04",
+        "title": "로빈 성인 04 · 분장실 깃털 부채로 가린 수줍은 미소",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "로빈",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "로빈",
+          "분장실",
+          "깃털"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, robin \\(honkai: star rail\\), honkai: star rail, long pale lavender hair, small feathered ear wings, teal eyes, halo, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette, slightly high angle in a backstage dressing room after a concert, she sits cross-legged on a round velvet pouf wearing nothing, holding a large white ostrich-feather fan open in front of her chest that hides her breasts and lap completely, her stage gown hanging on a rack behind her among bouquets, bulb-lit mirrors glowing, flushed shy smile peeking over the feathers. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ROBIN-X05",
+        "title": "로빈 성인 05 · 새벽 호텔 커튼 젖히는 역광 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "로빈",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "로빈",
+          "호텔",
+          "새벽"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, robin \\(honkai: star rail\\), honkai: star rail, long pale lavender hair, small feathered ear wings, teal eyes, halo, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette, rear view from inside a hotel suite at dawn, she stands at the tall window pulling the heavy curtains open with both arms spread, wearing nothing, her front hidden from view by the gathered curtain fabric and the bright window, soft golden backlight rimming her bare back, narrow waist and bare buttocks, her halo glowing faintly, a breakfast cart and two cups by the bed behind her, looking back over her shoulder with a soft surprised smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ]
   },
@@ -5826,6 +12215,96 @@ const ADULT_WORK_CATALOG = [
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ishtar \\(fate\\), fate/grand order, long twin-tailed black hair, crimson red eyes, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Front three-quarter view at a water park splash pool, climbing out at the foot of a slide in a glossy crimson and gold bikini with tie sides, she tugs a slipping hip tie straight with both hands, frowning at the viewer with an indignant pout and a deep blush, water spraying around her. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
+        "id": "ISHTAR-X01",
+        "title": "이슈타르 성인 01 · 보물 창고 금화 더미 위 레드 레이스 가터",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "이슈타르",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "이슈타르",
+          "보물",
+          "횃불"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ishtar \\(fate\\), fate/grand order, long twin-tailed black hair, crimson red eyes, mature female, adult woman, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, high angle in a torch-lit treasure vault, she lounges on a mound of gold coins between open jewel chests, wearing a red lace bra with opaque cups and gold filigree trim, matching briefs, a jeweled garter belt and sheer black stockings, letting coins spill through her fingers, a golden crown tipped on her head, warm firelight glinting everywhere, greedy delighted smug grin. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ISHTAR-X02",
+        "title": "이슈타르 성인 02 · 전용기 가죽 좌석 화이트 새틴 & 금테 로브",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "이슈타르",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "이슈타르",
+          "전용기",
+          "햇살"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ishtar \\(fate\\), fate/grand order, long twin-tailed black hair, crimson red eyes, mature female, adult woman, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, side angle in a private jet cabin above the clouds, she reclines in a cream leather seat with her bare feet up on the opposite cushion, wearing a white satin bra set with opaque cups under a sheer gold-trimmed robe, oversized sunglasses pushed into her hair, one bra strap slipped off her shoulder, a glossy magazine sliding off her lap, bright sunlight through the oval window, peering over the rim of a champagne flute with a haughty bored pout as if the viewer has kept her waiting. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ISHTAR-X03",
+        "title": "이슈타르 성인 03 · 새벽 옥상 크림슨 시트 움켜쥔 비뚤어진 왕관",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "이슈타르",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "이슈타르",
+          "새벽",
+          "옥상"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ishtar \\(fate\\), fate/grand order, long twin-tailed black hair, crimson red eyes, mature female, adult woman, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, low angle on a city rooftop at dawn after a party, she sits on a lounge daybed wearing nothing, a crimson silk bedsheet clutched to her chest with both hands hiding her breasts completely and pooled over her lap, a tilted golden crown on her head, an empty champagne bottle and two glasses on the gravel, streamers caught on the railing, pink sunrise, embarrassed scowl with a deep blush. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ISHTAR-X04",
+        "title": "이슈타르 성인 04 · 장미금빛 거품 대리석 욕탕 왕관 쓴 채 윙크",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "이슈타르",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "이슈타르",
+          "목욕",
+          "궁전"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ishtar \\(fate\\), fate/grand order, long twin-tailed black hair, crimson red eyes, mature female, adult woman, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, eye-level view at the edge of a sunken marble bath in a palatial bathhouse, she leans her chest against the inner wall of the bath with her folded arms resting on the rim wearing nothing, rose-gold foam piled high around her shoulders hiding her breasts completely, still wearing her crown, gold jugs and lotus flowers along the rim, shafts of afternoon light between columns, teasing wink. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ISHTAR-X05",
+        "title": "이슈타르 성인 05 · 지구라트 테라스 석양 베일 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "이슈타르",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "이슈타르",
+          "석양",
+          "고대도시"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ishtar \\(fate\\), fate/grand order, long twin-tailed black hair, crimson red eyes, mature female, adult woman, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, wide low rear view on the top terrace of a sandstone ziggurat at sunset, she stands at the edge overlooking a sprawling ancient city wearing nothing but gold armlets, arms folded in front of her chest, her front hidden from view, a sheer crimson veil flowing from one wrist in the wind, warm orange light on her bare back and bare buttocks, twin tails whipping, looking back over her shoulder with a proud smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ISHTAR-X06",
+        "title": "이슈타르 성인 06 · 사막 오아시스 달빛 양탄자 위 엎드린 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "이슈타르",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "이슈타르",
+          "오아시스",
+          "보름달"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ishtar \\(fate\\), fate/grand order, long twin-tailed black hair, crimson red eyes, mature female, adult woman, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, high rear angle from among the palm fronds at a desert oasis under a full moon, she lies nude face down on a woven rug spread beside the spring, propped on her elbows over an open star chart, her chest pressed to the rug and her front hidden from view, thighs together and ankles crossed in the air, silver moonlight glistening on water drops across her bare back and bare buttocks, her crown and gold jewelry piled beside a small brass oil lamp, glancing back over her shoulder with a daring laugh. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
         "id": "JALTER08",
         "title": "잔느 얼터 08 · 수족관 터널 유리에 팔 올리고 가슴 밀착 김 서린 숨",
         "category": "잔느 얼터",
@@ -5837,6 +12316,96 @@ const ADULT_WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jeanne d'arc \\(alter\\) \\(fate\\), fate/grand order, short silver-white hair, golden-amber eyes, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Viewed from the water side of a curved aquarium tunnel, a passing manta ray's shadow sliding over her, she leans into the glass with both palms flat above her head and her bust pressed against the pane through a slipping black silk slip, cheek turned sideways on the cool glass, a small circle of fog from her breath, eyes squeezed half shut with a scowling flustered blush, lips parted, rippling blue water light across her skin. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "JALTER-X01",
+        "title": "잔느 얼터 성인 01 · 새벽 세 시 현관문에 기대 하이힐 든 블랙 레이스",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "잔느 얼터",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "잔느 얼터",
+          "귀가",
+          "현관"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jeanne d'arc \\(alter\\) \\(fate\\), fate/grand order, short silver-white hair, golden-amber eyes, mature female, adult woman, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, low angle from the floor of a dark apartment entryway at 3 a.m., she slumps back against the closed front door having stepped out of her black dress, which lies crumpled on the tiles, wearing a black lace bra with opaque cups, matching panties, a garter belt and sheer black stockings, one stockinged foot raised flat against the door behind her, her heels dangling from two fingers, her phone lighting up with missed calls on the shoe cabinet, a thin line of hallway light leaking under the door, tired irritated scowl and faint flush. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "JALTER-X02",
+        "title": "잔느 얼터 성인 02 · 차고 바이크 시트 가죽 재킷 & 레드 레이스",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "잔느 얼터",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "잔느 얼터",
+          "바이크",
+          "차고"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jeanne d'arc \\(alter\\) \\(fate\\), fate/grand order, short silver-white hair, golden-amber eyes, mature female, adult woman, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, low angle in a dim garage lit by a single caged work light, she sits sideways on the seat of a black motorcycle, wearing a crimson lace bra with opaque cups and matching panties under an open black leather jacket, sheer black thigh-high stockings and combat boots, a helmet hooked on the handlebar, oil cans and tools on the pegboard wall, cool daring smirk. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "JALTER-X03",
+        "title": "잔느 얼터 성인 03 · 합주실 앰프 위 일렉기타로 가린 맨몸",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "잔느 얼터",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "잔느 얼터",
+          "기타",
+          "합주실"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jeanne d'arc \\(alter\\) \\(fate\\), fate/grand order, short silver-white hair, golden-amber eyes, mature female, adult woman, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, low angle in a cramped rehearsal room plastered with gig posters, she sits on a stack of amplifiers wearing nothing, a black electric guitar standing upright between her thighs so its body hides her lap and hips completely, her forearm hooked over its neck and pressed across her chest hiding both breasts completely, cables coiled on the floor and her clothes on a drum stool, red stage light, smug sidelong smirk with a guitar pick between her teeth. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "JALTER-X04",
+        "title": "잔느 얼터 성인 04 · 폐성 계단 검은 깃발 두른 맨몸",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "잔느 얼터",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "잔느 얼터",
+          "깃발",
+          "폐허"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jeanne d'arc \\(alter\\) \\(fate\\), fate/grand order, short silver-white hair, golden-amber eyes, mature female, adult woman, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, wide low angle on the crumbling stone staircase of a ruined castle at dusk, she sits on a step wearing nothing, a tattered black banner wrapped loosely around her and held closed at her chest with one hand hiding her breasts and hips completely, the banner pole leaning against her shoulder, embers drifting in violet dusk, defiant embarrassed glare. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "JALTER-X05",
+        "title": "잔느 얼터 성인 05 · 영업 끝난 대중목욕탕 나무 바가지 끼얹는 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "잔느 얼터",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "잔느 얼터",
+          "목욕탕",
+          "증기"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jeanne d'arc \\(alter\\) \\(fate\\), fate/grand order, short silver-white hair, golden-amber eyes, mature female, adult woman, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, three-quarter rear view in an old tiled public bathhouse after closing with a Mt. Fuji mural on the wall, she sits on a small wooden stool wearing nothing, pouring a wooden bucket of water over her shoulder, her front hidden from view as she faces the wall taps, water splashing down her bare back and bare buttocks, steam rising, looking back over her shoulder with a startled glare. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "JALTER-X06",
+        "title": "잔느 얼터 성인 06 · 한낮 빌라 플런지 풀 계단 내려서는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "잔느 얼터",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "잔느 얼터",
+          "빌라",
+          "한낮"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jeanne d'arc \\(alter\\) \\(fate\\), fate/grand order, short silver-white hair, golden-amber eyes, mature female, adult woman, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, high rear angle beside a private villa plunge pool at noon, she stands on the top step of the pool wearing nothing, one foot dipping into the turquoise water, arms folded in front of her chest and her front hidden from view as she faces the pool, harsh bright sun on her bare back and bare buttocks, sunglasses and an iced coffee on the tile behind her, glancing back over her shoulder with an annoyed scowl. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ]
   },
@@ -5946,6 +12515,126 @@ const ADULT_WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, katsuragi misato, neon genesis evangelion, long purple hair, brown eyes, silver cross necklace, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Upper body, she flashes a peace sign beside one eye, winks and sticks her tongue out playfully, a loose off-shoulder top slipping down, bright cheeky energy. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MISATO-X01",
+        "title": "미사토 성인 01 · 새벽 다림질판 앞 블랙 레이스 하품",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "미사토",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "미사토",
+          "다림질",
+          "새벽"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, katsuragi misato, neon genesis evangelion, long purple hair, brown eyes, silver cross necklace, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. eye-level view in a small apartment living room at dawn, she stands at an ironing board pressing her uniform jacket, wearing a black lace bra with opaque cups and matching panties, bare feet on the tatami, a steaming iron in one hand and a can of coffee on the board, yawning widely with one eye shut, messy hair, pale morning light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MISATO-X02",
+        "title": "미사토 성인 02 · 지하주차장 스포츠카 보닛 위 붉은 재킷 & 블랙 레이스",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "미사토",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "미사토",
+          "스포츠카",
+          "주차장"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, katsuragi misato, neon genesis evangelion, long purple hair, brown eyes, silver cross necklace, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. low angle in an underground parking garage at night, she sits on the hood of her blue sports car with one heel on the bumper, wearing a black lace bra set with opaque cups, a garter belt and black stockings under her open red jacket, car keys twirling on one finger, sodium lights casting orange pools, cocky grin. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MISATO-X03",
+        "title": "미사토 성인 03 · 코타츠 귤 바구니 버건디 새틴 슬립 엎드린",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "미사토",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "미사토",
+          "코타츠",
+          "겨울"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, katsuragi misato, neon genesis evangelion, long purple hair, brown eyes, silver cross necklace, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. high angle in a winter apartment at night, she lies on her stomach half under a kotatsu, wearing a burgundy satin slip with opaque lined lace cups, a basket of mandarin oranges and three empty beer cans on the tabletop, peeling an orange, TV glow on her face, snow falling outside the window, relaxed drowsy smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MISATO-X04",
+        "title": "미사토 성인 04 · 소파 쿠션 끌어안은 숙취 아침",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "미사토",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "미사토",
+          "숙취",
+          "소파"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, katsuragi misato, neon genesis evangelion, long purple hair, brown eyes, silver cross necklace, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. eye-level view on a sagging couch on a bright hungover morning, she sits wearing nothing, hugging a big square cushion to her chest that hides her breasts and lap completely, bare legs tucked up, crushed beer cans and a penguin plush on the coffee table, her clothes scattered across the floor, bleary squinting eyes and a sheepish laugh. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MISATO-X05",
+        "title": "미사토 성인 05 · 정전된 한여름 밤 선풍기 앞 젖은 수건",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "미사토",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "미사토",
+          "한여름",
+          "정전"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, katsuragi misato, neon genesis evangelion, long purple hair, brown eyes, silver cross necklace, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. low angle on a tatami floor during a summer-night power outage, she sits cross-legged in front of a dead electric fan wearing nothing, a damp white hand towel draped loosely over her chest hiding her breasts completely and a paper uchiwa fan laid over her lap, fanning herself with a second one, a mosquito coil smoking beside a candle, moonlight and cicadas, flushed sweaty exasperated pout. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MISATO-X06",
+        "title": "미사토 성인 06 · 비 오는 아침 옷장 문에 걸린 남자 셔츠 시트 끌어올린",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "미사토",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "미사토",
+          "아침",
+          "비"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, katsuragi misato, neon genesis evangelion, long purple hair, brown eyes, silver cross necklace, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. over-the-shoulder view from the bedroom doorway on a grey rainy morning, she sits up in bed wearing nothing, the sheet pulled up and clutched under her arms covering her chest completely, a man's wrinkled dress shirt hanging on the closet door, a second dented pillow beside her, rain on the window, sheepish embarrassed laugh with a hand behind her head. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MISATO-X07",
+        "title": "미사토 성인 07 · 한밤 냉장고 불빛 맥주 꺼내는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "미사토",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "미사토",
+          "냉장고",
+          "심야"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, katsuragi misato, neon genesis evangelion, long purple hair, brown eyes, silver cross necklace, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. rear view in a dark kitchen at midnight, she stands in front of the open fridge wearing nothing, reaching for a can of beer, her front hidden from view as she faces the bright fridge, cold white light outlining her bare back, narrow waist and bare buttocks, her purple hair tousled, looking back over her shoulder with a guilty grin. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MISATO-X08",
+        "title": "미사토 성인 08 · 새벽 베란다 빨래 너는 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "미사토",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "미사토",
+          "베란다",
+          "새벽"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, katsuragi misato, neon genesis evangelion, long purple hair, brown eyes, silver cross necklace, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. low rear view on a small apartment veranda at dawn, she stands on tiptoe pinning a shirt to the laundry pole wearing nothing, her front hidden from view behind a curtain of hanging bedsheets, pale pink sunrise behind the city, warm rim light on her bare back and bare buttocks, a laundry basket at her feet, looking back over her shoulder with a lazy smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ]
   },
@@ -6061,6 +12750,126 @@ const ADULT_WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yor forger, spy x family, long straight black hair, red eyes, gold hairband, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Stepping out of a wooden barrel bath in a snowy cabin, thick white suds clinging over her chest and hips as her only cover, one hand on the barrel rim, long hair wet and loose, smiling shyly as she brushes suds off her shoulder. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "YOR-X01",
+        "title": "요르 포저 성인 01 · 타원 거울 앞 화이트 브라이덜 란제리 & 베일",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "요르 포저",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "요르 포저",
+          "브라이덜",
+          "거울"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yor forger, spy x family, long straight black hair, red eyes, gold hairband, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, mirror reflection in a sunlit dressing room, she stands in front of an oval standing mirror wearing a white lace bridal lingerie set with opaque cups, a white garter belt, sheer white stockings and a long tulle veil pinned in her hair, a bouquet of white roses on the chair, soft morning light, shy blushing glance at herself with both hands clasped at her chest. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "YOR-X02",
+        "title": "요르 포저 성인 02 · 램프 아래 드레스 수선하는 블랙 레이스 슬립",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "요르 포저",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "요르 포저",
+          "바느질",
+          "램프"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yor forger, spy x family, long straight black hair, red eyes, gold hairband, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, close side view at a small table late at night, she sits on a wooden chair mending a torn black dress across her lap with needle and thread, wearing a black satin slip with lace-trimmed opaque cups, one strap slipping off her shoulder, a sewing tin and spools beside a brass lamp, warm lamplight, concentrated face biting her lip. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "YOR-X03",
+        "title": "요르 포저 성인 03 · 선물 상자 리본 묶는 레드 새틴 & 시스루 로브",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "요르 포저",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "요르 포저",
+          "선물",
+          "겨울"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yor forger, spy x family, long straight black hair, red eyes, gold hairband, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, high angle on a living-room rug beside a frosted window with a pine garland, she kneels tying a big red ribbon on a gift box, wearing a red satin bra set with opaque cups and a sheer red robe, wrapping paper and scissors scattered around her knees, warm evening glow, flustered surprised face as if caught. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "YOR-X04",
+        "title": "요르 포저 성인 04 · 료칸 화장대 긴 머리 앞으로 넘겨 가린 빗질",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "요르 포저",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "요르 포저",
+          "료칸",
+          "빗질"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yor forger, spy x family, long straight black hair, red eyes, gold hairband, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, eye-level view in a ryokan room after a bath at night, she sits in seiza at a low lacquered vanity wearing nothing, her long black hair combed forward over both shoulders covering her breasts completely, a folded yukata laid across her lap, brushing her hair with a wooden comb, paper lantern glow, steam drifting from the private bath door, serene tender smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "YOR-X05",
+        "title": "요르 포저 성인 05 · 비 오는 오후 레이스 커튼에 감긴",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "요르 포저",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "요르 포저",
+          "비",
+          "커튼"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yor forger, spy x family, long straight black hair, red eyes, gold hairband, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, low angle by a tall rain-streaked window in an old apartment, she stands wrapped in a long white lace curtain wearing nothing, the fabric pulled around her front and held at her chest hiding her breasts and hips completely, bare shoulders and one bare leg, a man's coat dripping on the hook by the door, grey afternoon light, startled embarrassed glance. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "YOR-X06",
+        "title": "요르 포저 성인 06 · 반딧불 개울 발목 물 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "요르 포저",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "요르 포저",
+          "반딧불",
+          "개울"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yor forger, spy x family, long straight black hair, red eyes, gold hairband, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, wide rear view at a forest stream on a summer night, she wades ankle-deep through the shallows wearing nothing, arms folded in front of her chest, her front hidden from view as she walks away, hundreds of fireflies glowing around her, their soft green light on her bare back and bare buttocks, long hair swaying at her waist, looking back over her shoulder with a shy smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "YOR-X07",
+        "title": "요르 포저 성인 07 · 욕조 가장자리 등 돌려 앉은 발끝",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "요르 포저",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "요르 포저",
+          "욕실",
+          "촛불"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yor forger, spy x family, long straight black hair, red eyes, gold hairband, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, rear view in a white tiled bathroom at evening, she sits on the edge of a clawfoot tub with her back to the camera wearing nothing, dipping her toes into the water, her front hidden from view as she faces the tub, her bare back and the upper curve of her bare buttocks on the rim, a lit candle and a glass of red wine on the tub edge, looking back over her shoulder with a bashful smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "YOR-X08",
+        "title": "요르 포저 성인 08 · 아침 문틀 잡고 기지개 켜는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "요르 포저",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "요르 포저",
+          "아침",
+          "햇살"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yor forger, spy x family, long straight black hair, red eyes, gold hairband, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, rear view from the hallway, she stands in a sunlit bedroom doorway wearing nothing, both hands gripping the top of the doorframe in a long morning stretch, her front hidden from view as she faces the bright bedroom, morning sun rimming her bare back and bare buttocks, a rumpled bed visible beyond, looking back over her shoulder with a sleepy smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ]
   },
@@ -6362,6 +13171,34 @@ const ADULT_WORK_CATALOG = [
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, mualani \\(genshin impact\\), genshin impact, tanned skin, short white-blue hair, teal eyes, Natlan beach outfit, flower hair ornament, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, eye-level view, airy beach bungalow bed with a rattan headboard and turquoise sea glinting through open shutters in early sunlight, sitting cross-legged on the sheets wearing an oversized sky-blue linen shirt hanging open over a coral lace bralette, sipping a coconut drink through a straw, sun-kissed bright smile at the viewer. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
+        "id": "MUALANI-X01",
+        "title": "무알라니 성인 01 · 해변 텐트 아침 침낭 위 틸 레이스 끈 묶기",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "무알라니",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "무알라니",
+          "텐트"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, mualani \\(genshin impact\\), genshin impact, tanned skin, short white-blue hair, teal eyes, flower hair ornament, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Early morning in a beach camping tent with the flap rolled open to the sea, low POV from outside the tent, she kneels on a striped sleeping bag tying the back strings of a teal lace bralette with opaque cups, matching high-cut panties, a red hibiscus tucked behind her ear, a bar of surf wax and a dented thermos beside her knee, sleepy yawning grin, soft turquoise dawn light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MUALANI-X02",
+        "title": "무알라니 성인 02 · 일출 바다 서프보드에 걸터앉은 탄 라인 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "무알라니",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "무알라니",
+          "서핑"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, mualani \\(genshin impact\\), genshin impact, tanned skin, short white-blue hair, teal eyes, flower hair ornament, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rear view from behind at sea level, she sits nude astride her surfboard on calm turquoise water at sunrise, both hands resting on the board in front of her, her front hidden from view, bare back with crisp tan lines and the curve of her bare buttocks on the wet board, short white-blue hair dripping, glancing back over her shoulder with a playful wink, golden sunrise glare and gentle swells. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
         "id": "GANYU06",
         "title": "감우 06 · 서류 더미 책상에 기대 조는 오프숄더 니트",
         "category": "감우",
@@ -6466,6 +13303,111 @@ const ADULT_WORK_CATALOG = [
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, raiden shogun, genshin impact, long braided purple hair, violet eyes, mole under eye, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Seen from slightly above in a dim tatami room, she kneels forward bracing both hands against a paper shoji screen, bare shoulders and back with a violet silk kimono slipped down to her elbows, head turned back over her shoulder with glistening teary eyes, flushed cheeks, parted trembling lips and loose strands clinging to her damp neck, the screen trembling under her palms, warm lantern glow behind her. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
+        "id": "RAIDEN-X01",
+        "title": "라이덴 쇼군 성인 01 · 창틀에 앉아 당고 든 바이올렛 레이스 & 시스루 하오리",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "라이덴 쇼군",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "라이덴 쇼군",
+          "당고",
+          "노을"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, raiden shogun, genshin impact, long braided purple hair, violet eyes, mole under eye, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, eye-level view on a wide wooden windowsill in a modern apartment at sunset, she sits with knees drawn up, wearing a violet lace bra set with opaque cups and a sheer lavender haori draped over her shoulders, a skewer of tricolor dango held at her parted lips, the city skyline and power lines behind her, an open sweets box and a man's wristwatch beside her bare feet, half-lidded content gaze at the viewer. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "RAIDEN-X02",
+        "title": "라이덴 쇼군 성인 02 · 해질녘 도장 목검 무릎 위 블랙 새틴 가터",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "라이덴 쇼군",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "라이덴 쇼군",
+          "도장",
+          "목검"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, raiden shogun, genshin impact, long braided purple hair, violet eyes, mole under eye, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, high side angle in an empty dojo at dusk, she kneels in seiza on the polished floorboards with a wooden practice sword across her thighs, wearing a black satin bra set with opaque cups, a garter belt and sheer violet stockings, a purple haori slipping off her shoulders, orange light through the paper windows, stern composed stare. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "RAIDEN-X03",
+        "title": "라이덴 쇼군 성인 03 · 뇌우 치는 밤 창가 팔짱으로 가린 맨몸",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "라이덴 쇼군",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "라이덴 쇼군",
+          "번개",
+          "뇌우"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, raiden shogun, genshin impact, long braided purple hair, violet eyes, mole under eye, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, dramatic low angle by a large window during a night thunderstorm, she sits on the edge of the bed wearing nothing, arms folded tightly across her chest hiding both breasts completely and her legs crossed under a white sheet over her lap, a lightning flash outside throwing violet light across the room, calm unafraid half-lidded gaze. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "RAIDEN-X04",
+        "title": "라이덴 쇼군 성인 04 · 후톤 위 흘러내린 이불 잠든 얼굴",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "라이덴 쇼군",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "라이덴 쇼군",
+          "후톤",
+          "아침"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, raiden shogun, genshin impact, long braided purple hair, violet eyes, mole under eye, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, high angle over a futon in the early morning, she sleeps on her side wearing nothing, the quilted comforter slipped down to her waist but her arm curled across her chest hiding her breasts completely and her knees drawn up, her braid unraveled across the pillow, a second pillow beside her and a man's yukata folded at the foot, soft pale shoji light, peaceful sleepy face with lips slightly parted. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "RAIDEN-X05",
+        "title": "라이덴 쇼군 성인 05 · 꽃꽂이 큰 화병 뒤 맨몸",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "라이덴 쇼군",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "라이덴 쇼군",
+          "꽃꽂이",
+          "다다미"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, raiden shogun, genshin impact, long braided purple hair, violet eyes, mole under eye, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, eye-level wide view in a tatami room, she kneels behind a low table holding a tall ceramic vase of branching plum blossoms and irises, wearing nothing, the wide vase and the arrangement hiding her chest and the table edge hiding her lap completely, bare shoulders and arms as she trims a stem with shears, soft overcast daylight, focused serene face. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "RAIDEN-X06",
+        "title": "라이덴 쇼군 성인 06 · 눈 내린 정원 장지문 여는 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "라이덴 쇼군",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "라이덴 쇼군",
+          "눈",
+          "정원"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, raiden shogun, genshin impact, long braided purple hair, violet eyes, mole under eye, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, rear view from inside a tatami room, she stands sliding open the shoji doors onto a snowy garden at dawn wearing nothing, her front hidden from view as she faces the bright white garden, cold blue light on her bare back and bare buttocks, her braid hanging down her spine, a stone lantern capped in snow outside, looking back over her shoulder with a quiet smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "RAIDEN-X07",
+        "title": "라이덴 쇼군 성인 07 · 비단 덮인 거울 앞 무릎 꿇은 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "라이덴 쇼군",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "라이덴 쇼군",
+          "거울",
+          "촛불"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, raiden shogun, genshin impact, long braided purple hair, violet eyes, mole under eye, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, three-quarter rear view in a dim chamber, she kneels sitting back on her heels before a tall lacquer-framed mirror completely draped with violet silk so no reflection is visible, wearing nothing, her front hidden from view as she faces the covered mirror, candlelight on her bare back and bare buttocks, one hand resting on the lacquer frame, looking back over her shoulder with a stern half-lidded glance. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
         "id": "ARLECCHINO09",
         "title": "아를레키노 09 · 벨벳 암체어 손등으로 입 막은 클로즈업",
         "category": "아를레키노",
@@ -6477,6 +13419,146 @@ const ADULT_WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Close shot from a low side angle, her cheek pressed against the arm of a dark velvet armchair, the back of her hand pressed over her mouth to muffle her voice, the other hand digging into the upholstery, wet lashes and hazy half-lidded eyes cutting toward the viewer, a stray strand caught on her flushed lips, flickering candlelight. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ARLECCHINO-X01",
+        "title": "아를레키노 성인 01 · 오페라 전 블랙 래커 화장대 루비 귀걸이 & 코르셋",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "아를레키노",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "아를레키노",
+          "화장대"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Over-the-shoulder view before a midnight opera, she sits at a black lacquer vanity fastening a ruby earring, wearing a black silk corset bralette with opaque cups, a garter belt with red satin straps and sheer black stockings, the mirror showing only her face, a high-collared opera coat draped over the chair back and crimson roses in a vase at the left, cold calculating half-smile, warm vanity bulbs against blue moonlight from the window. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ARLECCHINO-X02",
+        "title": "아를레키노 성인 02 · 폐관 후 서재 윙백 체어에 다리 걸친 블랙 실크 로브",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "아를레키노",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "아를레키노",
+          "서재"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Library after hours in the House of the Hearth, high angle from the mezzanine railing, she lounges sideways across a tufted oxblood leather wingback chair by a dying fireplace with her bare legs draped over one armrest, wearing a long black silk robe hanging open over a deep red lace bra with opaque cups and matching high-cut briefs, a ledger open on her stomach and a pen tapping her lower lip, a glass of red wine on the rug beside a stack of books, one eyebrow raised with a dry amused glance up at the viewer, low ember glow and a candelabra on the side table. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ARLECCHINO-X03",
+        "title": "아를레키노 성인 03 · 새벽 펜싱장 벤치 재킷 벗고 브라렛 끈 풀기",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "아를레키노",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "아를레키노",
+          "펜싱장"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. An empty fencing hall at dawn, low angle from the wooden floor, she sits on a bench with her white fencing jacket unzipped and slipped off her shoulders, unhooking the side strap of a black satin bralette with opaque cups, high-waisted black fencing breeches, a rapier laid across her knees and her mesh mask on the bench beside her, a sheen of sweat on her collarbone, slightly breathless with a rare satisfied smirk, pale dawn light slanting through high windows. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ARLECCHINO-X04",
+        "title": "아를레키노 성인 04 · 밤 온실 붉은 꽃무릇 사이 시폰 슬립 & 전지가위",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "아를레키노",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "아를레키노",
+          "온실"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. High angle through hanging vines inside a glass greenhouse of crimson spider lilies at night, she stands among the flower beds in a sheer black chiffon slip over a red lace bra and panty set with opaque cups, a pair of pruning shears in one gloved hand and a cut lily in the other, a brass lantern hanging from the iron frame above her, cold serene expression, silver moonlight through fogged glass. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ARLECCHINO-X05",
+        "title": "아를레키노 성인 05 · 삼나무 사우나 상단 벤치 옆으로 누운 붉은 열기",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "아를레키노",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "아를레키노",
+          "사우나"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Inside a dark cedar sauna, high angle from near the ceiling, she lies nude on her side along the upper bench propped on one elbow, her upper forearm pressed across her chest hiding both breasts completely, a folded black towel laid across her hips and lap, knees bent and stacked together, thick steam curling around her, sweat beading on her collarbone and the curve of her waist, a bundle of leafy birch twigs and a small sand hourglass on the bench by her feet, half-lidded unbothered stare up at the viewer with flushed cheeks, ember-red glow from the heater stones. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ARLECCHINO-X06",
+        "title": "아를레키노 성인 06 · 벽난로 앞 체스판 퀸 옮기는 다리 옆으로 모은 알몸",
+        "shot": "full",
+        "ratio": "3:2 (1248×832)",
+        "category": "아를레키노",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "아를레키노",
+          "체스"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Late night by the fireplace over an unfinished chess game, low eye-level camera across the board, she sits nude on a dark rug with her legs folded to one side and pressed together, her folded thighs hiding her lap, and one forearm across her chest hiding both breasts completely, the other hand sliding the black queen forward, a tailored suit jacket and a man's white shirt tossed on the floor beside the board, two wine glasses near the pieces, smug cold smile, orange firelight. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ARLECCHINO-X07",
+        "title": "아를레키노 성인 07 · 눈 내리는 발코니 맨몸에 걸친 모피 코트",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "아를레키노",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "아를레키노",
+          "설경"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dutch angle on a snowy manor balcony at night, she stands mid-turn wrapped loosely in a black fur-trimmed coat thrown on over nothing, one fist holding the coat shut at her chest hiding both breasts completely, its heavy front panels overlapping across her hips and thighs down to her knees, bare legs and bare feet in the fresh snow, a steaming cup of black coffee in her other hand, breath fogging, dry teasing smirk, cold moonlight with warm window glow behind her. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ARLECCHINO-X08",
+        "title": "아를레키노 성인 08 · 김 서린 호텔 거울 눈만 닦아낸 뒤태",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "아를레키노",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "아를레키노",
+          "거울"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Three-quarter rear view in a dim hotel bathroom, she stands nude before a mirror completely fogged with steam, wiping one small clear patch that shows only her eyes, her front hidden from view by the fog and her raised arm, bare back and bare buttocks toward the camera, high ponytail undone and swept over one shoulder, a red lipstick tube on the marble counter, looking back over her shoulder with icy half-lidded eyes, warm amber sconce light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ARLECCHINO-X09",
+        "title": "아를레키노 성인 09 · 달빛 검은 호수 허벅지까지 걸어 들어가는 뒷모습",
+        "shot": "full",
+        "ratio": "3:2 (1248×832)",
+        "category": "아를레키노",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "아를레키노",
+          "호수"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Wide rear view from the shore of a still black lake under a full moon, she wades in nude up to mid-thigh with her arms folded in front of her chest, her front hidden from view, bare back and bare buttocks silvered by moonlight, her tailcoat and boots left on a flat rock in the foreground, red reflections of a distant bonfire on the water, glancing back over her shoulder with a cool inviting stare. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ARLECCHINO-X10",
+        "title": "아를레키노 성인 10 · 흑색 새틴 침대 헤드보드에 한 손 얹고 무릎 꿇은 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "아를레키노",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "아를레키노",
+          "침대"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Overhead three-quarter rear view, she kneels on black satin sheets facing a low carved headboard with one hand resting lightly on its top rail, her front hidden from view, bare back slightly arched and bare buttocks resting on her heels, her other hand sweeping her ponytail forward over one shoulder, a tall shadow stretching across the sheets from the open doorway, looking back over her shoulder with a daring narrow-eyed smirk, red candle glow. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "NAVIA08",
@@ -6492,6 +13574,132 @@ const ADULT_WORK_CATALOG = [
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, navia \\(genshin impact\\), genshin impact, long wavy blonde hair, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. low POV from the back seat of a luxury car as she leans in through the open door toward the viewer, straightening his necktie with gloved fingers, wide-brimmed hat tilted low, open trench coat over a corset-cut satin blouse, pearl earrings, playful commanding smile, golden streetlamp glow on a rain-speckled window. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
+        "id": "NAVIA-X01",
+        "title": "나비아 성인 01 · 부티크 피팅룸 원형 단상 아이보리 가터벨트",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "나비아",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "나비아",
+          "피팅룸"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, navia \\(genshin impact\\), genshin impact, long wavy blonde hair, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Late afternoon in a mirrored Fontaine boutique dressing room, she stands on tiptoe atop a small round velvet pedestal, fastening the clasp of a pearl-white garter belt over white silk stockings, wearing a matching ivory lace balconette bra with opaque cups and lace panties, a rack of ballgowns crowding the left edge of the frame, a tipped-over shopping bag spilling tissue paper at the foot of the pedestal and a measuring tape draped around her neck, low-angle shot from the carpet, daring confident grin at the viewer, warm honey spotlights from the ceiling. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "NAVIA-X02",
+        "title": "나비아 성인 02 · 비 오는 사무실 책상 끝 남자 셔츠 & 네이비 새틴",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "나비아",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "나비아",
+          "비오는날"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, navia \\(genshin impact\\), genshin impact, long wavy blonde hair, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rainy afternoon in her Spina di Rosula office, she sits on the corner of a heavy oak desk with bare legs crossed, wearing an oversized white men's dress shirt hanging unbuttoned over a navy satin bra and panty set with gold lace trim and opaque cups, her wide feathered hat hung on a brass coat stand behind her and a closed frilled parasol dripping in an umbrella stand by the door, a plate of pastel macarons resting on a stack of ledgers beside her hip, Dutch angle, pouting with one puffed cheek while twirling a fountain pen, soft grey overcast light through rain-streaked tall windows. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "NAVIA-X03",
+        "title": "나비아 성인 03 · 폐관 도서관 사다리 위 블랙 베이비돌 윙크",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "나비아",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "나비아",
+          "도서관"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, navia \\(genshin impact\\), genshin impact, long wavy blonde hair, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Late at night in a closed Fontaine library, low angle from the floor, she stands on tiptoe near the top of a rolling brass ladder, one hand gripping a rail and the other sliding a leather ledger onto the highest shelf, wearing a sheer black lace babydoll over a matching black bra with opaque cups, matching lace panties and a thin ribbon choker, her heels left at the foot of the ladder, a teasing wink down at the viewer with pursed lips, a green-shaded reading lamp glowing below and moonlight through a tall arched window rimming her hair. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "NAVIA-X04",
+        "title": "나비아 성인 04 · 호텔 스위트 아침 흘러내린 시트 & 의자에 걸린 연미복",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "나비아",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "나비아",
+          "모닝애프터"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, navia \\(genshin impact\\), genshin impact, long wavy blonde hair, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Morning after in a grand Fontaine hotel suite, high angle from the foot of a rumpled bed, she sits up wearing nothing, the white sheet slipping down and caught in the crook of her elbow, her forearm pressed across her chest hiding both breasts completely and the bunched sheet piled over her lap hiding her hips, a man's tailcoat thrown over the armchair in the background, a toppled champagne bucket on the carpet and two flutes on the nightstand, sleepy tousled hair, shy glance away with a guilty little smile, pale gold dawn light through gauze curtains. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "NAVIA-X05",
+        "title": "나비아 성인 05 · 조각 공방 누드 모델 대좌 위 옆으로 앉은 포즈",
+        "shot": "full",
+        "ratio": "3:2 (1248×832)",
+        "category": "나비아",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "나비아",
+          "아틀리에"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, navia \\(genshin impact\\), genshin impact, long wavy blonde hair, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Wide establishing shot of a dusty Fontaine sculpture workshop, she poses nude for an unseen sculptor, sitting sideways on a draped wooden plinth with her knees pressed together and turned away from the camera hiding her lap and hips completely, one arm resting across her chest hiding both breasts completely, her other hand braced on the plinth, long blonde waves cascading over her shoulder, a half-carved marble bust of her own face on a stand in the left foreground, chisels and white marble dust on the floor and her folded sundress on a stool, serene composed smile with a faint blush, hazy shafts of skylight through the dust. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "NAVIA-X06",
+        "title": "나비아 성인 06 · 정전된 폭풍 밤 촛불 욕조 거품 & 마카롱 쟁반",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "나비아",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "나비아",
+          "촛불"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, navia \\(genshin impact\\), genshin impact, long wavy blonde hair, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Power outage on a stormy night, high angle from beside a clawfoot tub brimming with thick foam, she lies back with the dense bubbles hiding her chest and everything below completely, one bare leg raised out of the foam with toes pointed, soap suds on her shoulders, a row of candles along the tub rim and a wooden bath tray balancing a plate of macarons, breathless laugh with eyes squeezed shut, warm flickering candlelight and a white lightning flash in the window. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "NAVIA-X07",
+        "title": "나비아 성인 07 · 달밤 바다 동굴 바위 위 젖은 머리 짜는 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "나비아",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "나비아",
+          "바다동굴"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, navia \\(genshin impact\\), genshin impact, long wavy blonde hair, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rear view at night in a secluded sea cove, she kneels nude on a flat moonlit rock at the waterline, twisting her long wet blonde hair over one shoulder with one hand to wring out the seawater, her other arm folded across her chest and her front hidden from view toward the sea, bare back and bare buttocks resting on her heels and beaded with droplets, her wide feathered hat and a folded towel on the rock behind her, waves foaming around the rock, looking back over her shoulder with a sleepy tender smile, silver moonlight on the water and a warm lantern glowing in the cave mouth behind. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "NAVIA-X08",
+        "title": "나비아 성인 08 · 장미 담장 야외 샤워 젖은 머리 넘기며 뒤돌아봄",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "나비아",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "나비아",
+          "야외샤워"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, navia \\(genshin impact\\), genshin impact, long wavy blonde hair, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Three-quarter rear view in a rose-walled garden shower under a copper rain head, she stands nude facing the ivy-covered stone wall, one hand sweeping her long wet hair over her shoulder and her other arm folded across her chest, her front hidden from view, water streaming down her bare back and bare buttocks, a fluffy towel and her gold-trimmed dress hanging on an iron hook at the right edge, glancing back over her shoulder with a daring laugh, dappled midday sunlight and sparkling droplets. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "NAVIA-X09",
+        "title": "나비아 성인 09 · 폐점 후 향수 공방 귀 뒤에 향수 찍는 뒷모습",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "나비아",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "나비아",
+          "향수공방"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, navia \\(genshin impact\\), genshin impact, long wavy blonde hair, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Night in a Fontaine perfumery after closing, viewed from the doorway behind her, she stands nude at a workbench crowded with amber glass vials, dabbing perfume behind one ear with a fingertip while her other arm is folded across her chest, her front hidden from view toward the shelves, bare back and the curve of her bare buttocks, her gown hung on a brass hook and a single red rose beside a glass pipette, glancing back over her shoulder with a surprised blush, warm candlelight refracting through the rows of bottles. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
         "id": "GANYU08",
         "title": "감우 08 · 알몸으로 목욕탕 벤치 종이우산 가린 옆모습",
         "category": "감우",
@@ -6503,6 +13711,48 @@ const ADULT_WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ganyu \\(genshin impact\\), genshin impact, long pale blue hair, curved red-black horns, violet-gold eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Seated sideways on a wooden bathhouse bench wearing nothing, a large round paper parasol tilted across her front from chest to knees, bare shoulders, back and legs visible from a low side angle, peeking around the parasol rim with a bashful smile, misty evening lantern light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "GANYU-X01",
+        "title": "감우 성인 01 · 새벽 부엌 까치발로 선반 닿는 연청 실크 로브",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "감우",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "감우",
+          "새벽부엌"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ganyu \\(genshin impact\\), genshin impact, long pale blue hair, curved red-black horns, violet-gold eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Kitchen at dawn in a Liyue courtyard house, low angle from behind the counter, she stands on tiptoe reaching for a jar on a high shelf, wearing a sheer pale-blue silk robe slipping off one shoulder over a white lace bra with opaque cups and matching panties, a kettle steaming on the stove behind her, a basket of Qingxin flowers on the counter, flustered surprised glance back at the viewer, soft blue dawn window light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "GANYU-X02",
+        "title": "감우 성인 02 · 옷장 틈에 숨어 이불 안고 쉿 손가락",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "감우",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "감우",
+          "숨기"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ganyu \\(genshin impact\\), genshin impact, long pale blue hair, curved red-black horns, violet-gold eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. View through the narrow gap of a half-open wooden wardrobe, she hides nude among hanging qipao dresses, knees drawn up and a folded quilt hugged against her front hiding her chest and hips completely, one horn snagged on a hanger, a finger pressed to her lips, wide alarmed eyes, a pair of men's boots visible by the bed outside, a narrow slit of lamplight across her face. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "GANYU-X03",
+        "title": "감우 성인 03 · 이슬비 연못 정자 끝 다리 담근 뒷모습",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "감우",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "감우",
+          "이슬비"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ganyu \\(genshin impact\\), genshin impact, long pale blue hair, curved red-black horns, violet-gold eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Three-quarter rear view on the wooden deck of a lakeside pavilion in a soft drizzle, she sits nude on the edge with her legs in the misty water, arms wrapped around herself in front, her front hidden from view, long pale blue hair parted to one side baring her back, bare back and the curve of her bare buttocks resting on a folded white robe, a paper umbrella left open beside her, looking back over her shoulder with a serene shy smile, grey-blue overcast light over lotus pads. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ]
   },
@@ -6556,6 +13806,51 @@ const ADULT_WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, zero two \\(darling in the franxx\\), darling in the franxx, long pink hair, red horns, white headband, teal-green eyes, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. from below, harsh noon glare, low-angle view as she stands on the stern deck of a white yacht gripping its rail, sea spray drifting behind her, voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves wearing a sleek strappy resort bikini with glistening water droplets running down her collarbone, bust, and slender waist, wet hair swept over one shoulder as she glances down at the camera with alluring half-lidded eyes. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ZEROTWO-X01",
+        "title": "제로투 성인 01 · 밤 댄스 스튜디오 바닥 스트레칭 레드 가터",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "제로투",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "제로투",
+          "댄스스튜디오",
+          "애니이식"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, zero two \\(darling in the franxx\\), darling in the franxx, long pink hair, red horns, white headband, teal-green eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. In a mirrored dance studio at night, high-angle view, she sits on the wooden floor in a wide-legged seated stretch leaning forward on her palms, wearing a red lace bra with opaque cups, matching red lace panties, a garter belt and white thigh-high stockings, her pilot jacket tossed over the ballet barre behind her, the mirror reflecting only her back, teasing wink with a fang-baring grin, pink neon light strips along the ceiling. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ZEROTWO-X02",
+        "title": "제로투 성인 02 · 파일럿 라커룸 갈아입다 들킨 슈트 뭉치",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "제로투",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "제로투",
+          "라커룸",
+          "애니이식"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, zero two \\(darling in the franxx\\), darling in the franxx, long pink hair, red horns, white headband, teal-green eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dutch angle through a half-open locker room door, caught mid-change, she stands nude clutching her red pilot bodysuit bundled against her front, hiding both breasts and her hips completely, bare shoulders and long bare legs, her locker door open with a candy wrapper stuck to the metal bench, smug unbothered grin with one fang showing, cold white overhead light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ZEROTWO-X03",
+        "title": "제로투 성인 03 · 붉은 일출 원형 창에 팔 기댄 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "제로투",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "제로투",
+          "일출",
+          "애니이식"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, zero two \\(darling in the franxx\\), darling in the franxx, long pink hair, red horns, white headband, teal-green eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rear view in a dim plantation dormitory, she stands nude at a huge round window watching a red sunrise over the wasteland, both forearms pressed to the glass, her front hidden from view, bare back and bare buttocks outlined in crimson light, long pink hair falling down her spine, glancing back over her shoulder while biting her lip playfully, dust motes drifting in the beam. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ]
   },
@@ -6609,6 +13904,34 @@ const ADULT_WORK_CATALOG = [
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kochou shinobu, kimetsu no yaiba, black hair with purple tips, butterfly hair ornament, violet eyes, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. bright blue summer sky and sunlit stadium backdrop, voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves wearing a cropped purple-and-white long-sleeve cheer top with a butterfly emblem and a pleated skirt with white over-knee socks, sitting sideways on the front-row bench retying a sneaker lace with a pom-pom resting in her lap, viewed from a gentle high angle, soft closed-eye smile toward the camera. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
+        "id": "SHINOBU-X01",
+        "title": "코쵸우 시노부 성인 01 · 폐점 후 약재실 서랍장 앞 라일락 하오리",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "코쵸우 시노부",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "코쵸우 시노부",
+          "약재실"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kochou shinobu, kimetsu no yaiba, black hair with purple tips, butterfly hair ornament, violet eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Her apothecary after hours, from below, she stands on a wooden step stool before a wall of tiny medicine drawers, wearing a sheer lilac haori hanging open over a black lace bra and panties with opaque cups and lilac garter straps on sheer stockings, a mortar and pestle on the counter and wisteria sprigs in a glass jar, sly narrowed smile glancing down at the viewer, warm oil-lamp light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "SHINOBU-X02",
+        "title": "코쵸우 시노부 성인 02 · 등나무 아래 하오리 안고 나비 내려앉은 어깨",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "코쵸우 시노부",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "코쵸우 시노부",
+          "등나무"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kochou shinobu, kimetsu no yaiba, black hair with purple tips, butterfly hair ornament, violet eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Low angle at night beneath a hanging wisteria canopy, she kneels nude in a carpet of fallen purple petals with her hair loosened, hugging a large folded butterfly-patterned haori to her front, hiding both breasts and her hips completely, glowing butterflies landing on her bare shoulders, serene closed-eye smile, moonlight filtered through violet blossoms. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
         "id": "MITSURI05",
         "title": "칸로지 미츠리 05 · 파스텔 핑크 바니 쿠션 위 당근 인형",
         "category": "칸로지 미츠리",
@@ -6636,6 +13959,48 @@ const ADULT_WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kanroji mitsuri, kimetsu no yaiba, braided pink hair with green tips, bright green eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dutch-angle POV from a hospital cot, she kneels at its side and peers down at the viewer in a short white nurse dress with pink cuffs and a lace apron, a heart-printed nurse cap, a stethoscope looped around her neck with the chestpiece cupped in both hands, giggling down with bright flushed cheeks, warm sunset glow through the blinds. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MITSURI-X01",
+        "title": "칸로지 미츠리 성인 01 · 밤 화과자 부엌 밀가루 테이블 위 핑크 로브",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "칸로지 미츠리",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "칸로지 미츠리",
+          "화과자"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kanroji mitsuri, kimetsu no yaiba, braided pink hair with green tips, bright green eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Late night in a pink-lit sweets kitchen, high angle, she sits on the edge of a flour-dusted wooden table in a sheer pink kimono-style robe hanging open over a soft green lace bra with opaque cups and pink panties, a tray of freshly made sakura mochi beside her hip, holding one mochi up toward the viewer with both hands, flustered beaming smile, warm paper lantern light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MITSURI-X02",
+        "title": "칸로지 미츠리 성인 02 · 포토 스튜디오 하트 풍선으로 가린 수줍은 시선",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "칸로지 미츠리",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "칸로지 미츠리",
+          "포토스튜디오"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kanroji mitsuri, kimetsu no yaiba, braided pink hair with green tips, bright green eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. In a bright photo studio with a pink paper backdrop, straight-on eye-level framing, she sits nude on a white wooden box holding a huge heart-shaped pink balloon against her front that hides her chest and hips completely, braids draped over her shoulders, knees pressed together, a camera on a tripod and a softbox at the right edge, shy glance away with burning cheeks, clean bright studio light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MITSURI-X03",
+        "title": "칸로지 미츠리 성인 03 · 료칸 원형 창 눈 내리는 밤 무릎 꿇은 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "칸로지 미츠리",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "칸로지 미츠리",
+          "료칸"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kanroji mitsuri, kimetsu no yaiba, braided pink hair with green tips, bright green eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rear view in a quiet ryokan room, she kneels nude on a futon facing an open round window full of falling snow, arms folded in front of her, her front hidden from view, bare back and bare buttocks resting on her heels, long pink-and-green braids hanging down her spine, her yukata folded neatly beside her, glancing back over her shoulder with a tender smile, cool moonlit snow light with warm glow from a charcoal brazier. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ]
   },
@@ -6725,6 +14090,90 @@ const ADULT_WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kusanagi motoko, ghost in the shell, short dark indigo bob hair, crimson-violet eyes, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Submerged to the ribs in a neon-lit rooftop infinity pool with a rainy city skyline behind her, wearing nothing, one arm folded across her chest as her only cover, the other hand pushing wet hair back from her face, rain droplets streaking her shoulders, cool confident half-lidded gaze with a faint smirk, pink and cyan neon reflections rippling on the water. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MOTOKO-X01",
+        "title": "쿠사나기 모토코 성인 01 · 새벽 은신처 철제 테이블 숄더 홀스터 & 블랙 새틴",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "쿠사나기 모토코",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "쿠사나기 모토코",
+          "은신처"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kusanagi motoko, ghost in the shell, short dark indigo bob hair, crimson-violet eyes, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Low angle in a bare concrete safehouse at dawn, she stands by a steel table checking an empty magazine, wearing a black satin bra with opaque cups, matching high-cut briefs and a leather shoulder holster strapped over them, her tactical jacket hanging on a wall hook, rain streaking the window blinds and casting stripes across her skin, calm focused sidelong glance at the viewer. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MOTOKO-X02",
+        "title": "쿠사나기 모토코 성인 02 · 의체 정비실 목덜미 케이블 오버헤드",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "쿠사나기 모토코",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "쿠사나기 모토코",
+          "정비실"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kusanagi motoko, ghost in the shell, short dark indigo bob hair, crimson-violet eyes, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Overhead shot in a cyber-maintenance clinic, she reclines in a padded maintenance chair with thin data cables plugged into the ports at the back of her neck, wearing a charcoal lace bralette with opaque cups and matching panties under a white lab coat hanging open, one leg crossed over the other, bored half-lidded gaze up at the camera, cool cyan monitor glow. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MOTOKO-X03",
+        "title": "쿠사나기 모토코 성인 03 · 야간 다이빙 후 보트 갑판 벗어둔 잠수복",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "쿠사나기 모토코",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "쿠사나기 모토코",
+          "다이빙"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kusanagi motoko, ghost in the shell, short dark indigo bob hair, crimson-violet eyes, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. On the deck of a small boat after a night dive, eye-level from the stern, she sits on an overturned crate wearing nothing, her peeled-off wetsuit dropped at her feet, a large towel draped over her lap and hips and her forearm across her chest hiding both breasts completely, wet hair slicked back, harbor lights glittering on black water, serene unreadable half-smile, cold sodium deck lamp. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MOTOKO-X04",
+        "title": "쿠사나기 모토코 성인 04 · 룸서비스 카트 앞 이불 겨드랑이에 끼운 아침",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "쿠사나기 모토코",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "쿠사나기 모토코",
+          "룸서비스"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kusanagi motoko, ghost in the shell, short dark indigo bob hair, crimson-violet eyes, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. High angle in a hotel room at morning, a room-service cart rolled up to the bed, she sits cross-legged in bed with the white duvet pulled up and pinned under her arms hiding both breasts and her lap completely, a soft side-boob curve at the edge, eating a strawberry from a silver tray, a man's wristwatch left on the nightstand, deadpan face with a slight smile, hazy city morning light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MOTOKO-X05",
+        "title": "쿠사나기 모토코 성인 05 · 네온 비치는 유리 샤워부스 벽에 팔 댄 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "쿠사나기 모토코",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "쿠사나기 모토코",
+          "샤워"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kusanagi motoko, ghost in the shell, short dark indigo bob hair, crimson-violet eyes, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Three-quarter rear view inside a glass shower stall at night, she stands nude with both forearms pressed to the tiled wall, her front hidden from view, hot water running over her bare back and bare buttocks, faint seam lines of her cyborg shoulders catching the light, her tactical jacket hung on the steamed glass door at the left edge, looking back over her shoulder with a cool sidelong stare, pink and teal neon reflections. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MOTOKO-X06",
+        "title": "쿠사나기 모토코 성인 06 · 새벽 옥상 난간 광학 미채 풀리는 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "쿠사나기 모토코",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "쿠사나기 모토코",
+          "옥상"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kusanagi motoko, ghost in the shell, short dark indigo bob hair, crimson-violet eyes, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Rear view on a high-rise rooftop ledge at dawn, she stands nude with the shimmer of thermoptic camouflage just fading from her shoulders down, arms folded in front, her front hidden from view, bare back and bare buttocks emerging into the cold light, a skyline of towers and drifting fog below, glancing back over her shoulder with a confident half-smile, pale blue dawn with a warm horizon rim light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ]
   },
@@ -6830,6 +14279,104 @@ const ADULT_WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, faye valentine, cowboy bebop, short dark violet bob hair, green eyes, yellow headband, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Upper body from a low angle in a smoky casino lounge, she snaps her black bra strap against her shoulder with a flick of her thumb, an unzipped red jacket draped off both arms, a playing card held between two fingers, shooting the viewer a sly wink and a crooked smirk. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "FAYE-X01",
+        "title": "페이 발렌타인 성인 01 · 폐점 후 당구장 큐대 겨누는 블랙 레이스",
+        "shot": "full",
+        "ratio": "3:2 (1248×832)",
+        "category": "페이 발렌타인",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "페이 발렌타인",
+          "당구장"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, faye valentine, cowboy bebop, short dark violet bob hair, green eyes, yellow headband, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Pool hall after closing, low angle from the end of the table, she leans over the green felt lining up a shot with a cue stick, wearing a black lace bra with opaque cups, matching panties and a garter belt with black stockings, her yellow jacket tossed over a bar stool behind her, a blue chalk cube and a stack of bills on the table rail, narrowed confident eyes and a crooked smirk, a low green-shaded lamp over the table. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "FAYE-X02",
+        "title": "페이 발렌타인 성인 02 · 격납고 레드테일 콕핏 위 레드 새틴 가터",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "페이 발렌타인",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "페이 발렌타인",
+          "격납고"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, faye valentine, cowboy bebop, short dark violet bob hair, green eyes, yellow headband, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. In the dim hangar of the Bebop, from slightly below, she perches on the edge of her red fighter ship's open cockpit with one boot on the canopy rail, wearing a red satin bra with opaque cups, matching red satin panties and a garter belt with black stockings, a flight jacket slung over the canopy frame and a wrench in her hand, lazy smug grin, flickering orange work lamps. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "FAYE-X03",
+        "title": "페이 발렌타인 성인 03 · 싸구려 모텔 침대 지폐 펼친 퍼플 베이비돌",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "페이 발렌타인",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "페이 발렌타인",
+          "모텔"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, faye valentine, cowboy bebop, short dark violet bob hair, green eyes, yellow headband, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Cheap motel room at night, high angle, she lies on her stomach across the bed spreading out a bounty payout of banknotes, wearing a sheer black babydoll over a purple lace bra with opaque cups and matching panties, a phone receiver cradled against her shoulder as a voice talks on the line, bare feet kicked up behind her, smug triumphant grin, red neon vacancy sign light through the blinds. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "FAYE-X04",
+        "title": "페이 발렌타인 성인 04 · 비밥호 욕조 거품 속 당첨 복권",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "페이 발렌타인",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "페이 발렌타인",
+          "욕조"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, faye valentine, cowboy bebop, short dark violet bob hair, green eyes, yellow headband, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Low angle from beside a cracked porcelain tub aboard the Bebop, she lies back nude in thick foam that hides her chest and everything below completely, one bare foot propped on the rusty faucet, holding a winning lottery ticket up to the bare bulb with both hands, a towel hung on a pipe, breathless laugh with eyes squeezed shut, buzzing yellow bulb light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "FAYE-X05",
+        "title": "페이 발렌타인 성인 05 · 비밥호 갑판 선베드 밀짚모자로 가린 낮잠",
+        "shot": "full",
+        "ratio": "3:2 (1248×832)",
+        "category": "페이 발렌타인",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "페이 발렌타인",
+          "선베드"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, faye valentine, cowboy bebop, short dark violet bob hair, green eyes, yellow headband, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. High angle on the sun-baked deck of the Bebop, she lies on a folding deck chair wearing nothing, a wide straw hat resting on her chest hiding both breasts completely, her crossed legs and a folded towel hiding her lap and hips, sunglasses pushed into her hair, a sweating can of beer on the deck beside her, half-lidded sleepy smirk, harsh noon sun on the metal hull. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "FAYE-X06",
+        "title": "페이 발렌타인 성인 06 · 블라인드 틈으로 밖을 엿보는 네온 줄무늬 뒤태",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "페이 발렌타인",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "페이 발렌타인",
+          "블라인드"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, faye valentine, cowboy bebop, short dark violet bob hair, green eyes, yellow headband, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Rear view in a cheap apartment at night, she stands nude at a rain-streaked window holding two blind slats apart with her fingers to peek outside, her other arm across her front, her front hidden from view, bare back and bare buttocks striped with pink neon through the blinds, glancing back over her shoulder with a wary smirk. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "FAYE-X07",
+        "title": "페이 발렌타인 성인 07 · 사막 모텔 야간 수영장 가장자리 무릎 안은 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "페이 발렌타인",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "페이 발렌타인",
+          "사막모텔"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, faye valentine, cowboy bebop, short dark violet bob hair, green eyes, yellow headband, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Three-quarter rear view at a desert motel pool at night, she sits nude on the tiled edge leaning forward hugging her knees, her front hidden from view, bare back and bare buttocks on the edge, her heels and a crumpled dress beside her, the pool glowing aqua under a sky full of stars, looking back over her shoulder with a breathless laugh. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ]
   },
@@ -6867,6 +14414,36 @@ const ADULT_WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, surtr \\(arknights\\), arknights, long crimson-red hair, small dark curved horns, violet eyes, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, dutch-angle medium shot against a fiery orange sunset, leaning back on a weathered lifeguard tower railing, wearing a black high-neck bikini under an unbuttoned sheer crimson beach shirt and black cutoff shorts, a cold soda can in one hand, skin glistening after a swim, wind-swept hair and a cool half-lidded smirk. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "SURTR-X01",
+        "title": "수르트 성인 01 · 용암 동굴 온천 검 꽂아둔 바위 위 머리칼",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "수르트",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "수르트",
+          "동굴온천",
+          "애니이식"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, surtr \\(arknights\\), arknights, long crimson-red hair, small dark curved horns, violet eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. In a dark volcanic cave hot spring lit by glowing lava cracks, low angle, she sits on a black rock wearing nothing, her long crimson hair draped forward over her chest hiding both breasts completely and her black coat folded across her lap and hips over her crossed legs, her greatsword planted in the rock beside her, steam rising around her ankles, bored half-lidded gaze at the viewer, orange magma glow from below. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "SURTR-X02",
+        "title": "수르트 성인 02 · 밤 해변 모닥불 앞 불빛 두른 뒷모습",
+        "shot": "full",
+        "ratio": "3:2 (1248×832)",
+        "category": "수르트",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "수르트",
+          "모닥불",
+          "애니이식"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, surtr \\(arknights\\), arknights, long crimson-red hair, small dark curved horns, violet eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Wide three-quarter rear view on a night beach, she stands nude before a roaring bonfire with her arms folded in front, her front hidden from view, bare back and bare buttocks outlined in firelight, long crimson hair swaying in the hot updraft, her clothes tossed over a driftwood log in the foreground, glancing back over her shoulder with a cool challenging smirk, sparks drifting into a starry sky. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ]
   },
@@ -6956,6 +14533,90 @@ const ADULT_WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, tifa lockhart, final fantasy vii, long straight black hair, crimson eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Just climbed out onto the stone edge of a rocky outdoor hot spring at night, thick steam curling around her legs, a wooden bath bucket hugged against her chest and one hand pressing a folded washcloth over her hips, wet hair stuck to her shoulders, snowflakes under paper lanterns, wide alarmed eyes and a deep blush as if someone stumbled in. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "TIFA-X01",
+        "title": "티파 록하트 성인 01 · 폐관 체육관 링 가장자리 붕대 푸는 블랙 레이스",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "티파 록하트",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "티파 록하트",
+          "체육관"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, tifa lockhart, final fantasy vii, long straight black hair, crimson eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Empty boxing gym after hours, low angle, she sits on the ring apron unwinding her hand wraps, wearing a black lace bralette with opaque cups and matching panties, a white towel around her neck, a flush across her cheeks after training, breathless laugh, a single hanging lamp over the ring and dusty light through high windows. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "TIFA-X02",
+        "title": "티파 록하트 성인 02 · 바 2층 다락방 전신거울 앞 와인빛 가터 스타킹",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티파 록하트",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "티파 록하트",
+          "다락방"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, tifa lockhart, final fantasy vii, long straight black hair, crimson eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Her small upstairs room above the bar on a bright morning, she sits on the floor in front of a full-length mirror propped against the wall, rolling a sheer black stocking up one raised leg, wearing a wine-red satin bra with opaque cups, matching panties and a garter belt, her leather gloves tossed on the bed, focused look turning into a shy glance at the viewer, morning light through a lace curtain. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "TIFA-X03",
+        "title": "티파 록하트 성인 03 · 좁은 세탁실 돌아가는 세탁기에 기대 무릎 끌어안은 맨몸",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티파 록하트",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "티파 록하트",
+          "세탁실"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, tifa lockhart, final fantasy vii, long straight black hair, crimson eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. In the cramped laundry room behind the bar with every piece of her clothing in the wash, she sits nude on the tiled floor with her back against the rumbling washing machine, knees drawn up tight and hugged to her chest hiding both breasts completely, her thighs pressed together and ankles crossed hiding her lap, an empty wicker laundry basket tipped beside her and a man's shirt hanging on the line above her, high angle from the doorway, embarrassed scowl up at the viewer, flickering fluorescent tube light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "TIFA-X04",
+        "title": "티파 록하트 성인 04 · 샤워 직후 복도 인터폰 누르는 작은 수건",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "티파 록하트",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "티파 록하트",
+          "샤워직후"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, tifa lockhart, final fantasy vii, long straight black hair, crimson eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Fresh out of the shower in a narrow hallway, she holds a small white towel loosely against her front hiding her chest and hips, wet hair dripping onto her bare shoulders, one finger pressing the intercom button by the door as a voice crackles through, surprised wide eyes and a nervous laugh, warm hallway bulb with steam drifting from the bathroom door. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "TIFA-X05",
+        "title": "티파 록하트 성인 05 · 산장 벽난로 앞 담요 펼쳐 몸 녹이는 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티파 록하트",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "티파 록하트",
+          "산장"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, tifa lockhart, final fantasy vii, long straight black hair, crimson eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rear view in a mountain cabin, she stands nude before a crackling stone fireplace holding a wool blanket spread open in front of her to the fire, her front hidden from view, bare back and bare buttocks lit by firelight, long black hair down to her waist, snow on the window behind, looking back over her shoulder with a warm tender smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "TIFA-X06",
+        "title": "티파 록하트 성인 06 · 햇살 침대 엎드려 편지 읽는 발 차올린 뒤태",
+        "shot": "full",
+        "ratio": "3:2 (1248×832)",
+        "category": "티파 록하트",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "티파 록하트",
+          "편지"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, tifa lockhart, final fantasy vii, long straight black hair, crimson eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. High-angle rear view on a sunlit bed, she lies on her stomach reading a handwritten letter, her chest pressed into the mattress and her front hidden from view, bare back and bare buttocks in warm light, bare feet kicked up and crossed, a pillow under her chest, glancing back over her shoulder with a sleepy smile, lace curtain shadows rippling across the white sheets. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ]
   },
@@ -7096,6 +14757,36 @@ const ADULT_WORK_CATALOG = [
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, zani \\(wuthering waves\\), wuthering waves, silver-white hair, small dark curved horns, amber-red eyes, loosened red necktie, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. bright crisp fashion studio backdrop with clean soft drop shadow, voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves wearing a glossy low-backed black bunny girl leotard with tall bunny ears, crisp white collar, red bow tie, wrist cuffs, and sheer black pantyhose, in an over-the-shoulder rear view straightening one bunny ear in a tall standing mirror under cool white key light, composed glance back and faint blush. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
+        "id": "ZANI-X01",
+        "title": "젠니 성인 01 · 야근 사무실 의자 컵라면 & 풀린 넥타이",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "젠니",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "젠니",
+          "야근",
+          "애니이식"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, zani \\(wuthering waves\\), wuthering waves, silver-white hair, small dark curved horns, amber-red eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Late overtime in an empty bank office, eye-level, she sits cross-legged in a swivel chair wearing an open white dress shirt over a black lace bra with opaque cups and matching panties with garter straps on sheer stockings, her loosened red necktie hanging around her bare neck, an instant noodle cup steaming on the desk beside a stack of reports, exhausted pout, cold monitor light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ZANI-X02",
+        "title": "젠니 성인 02 · 체력단련실 라커 벤치 수건 & 권투 글러브",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "젠니",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "젠니",
+          "라커룸",
+          "애니이식"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, zani \\(wuthering waves\\), wuthering waves, silver-white hair, small dark curved horns, amber-red eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. After a late shower in the empty office gym locker room, eye-level from the end of the locker row, she sits nude on a wooden bench with a white towel draped loosely from her chest down over her lap, hiding both breasts and her lap completely, her boxing gloves hung on the open locker door, wet silver hair dripping onto her bare shoulders, her loosened red necktie and blouse tossed on the bench beside her, startled half-lidded glance toward the door as footsteps echo in the corridor, warm overhead light and drifting steam. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
         "id": "YINLIN04",
         "title": "음림 04 · 칸막이에 기댄 민소매 간호사 구급상자 곁눈질",
         "category": "음림",
@@ -7154,6 +14845,48 @@ const ADULT_WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, camellya \\(wuthering waves\\), wuthering waves, long wavy white hair with crimson tips, ruby red eyes, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. from below, warm late-afternoon light, low-angle view as she steps up onto a weathered wooden pier from a dark lake, one hand on a mooring post, voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves wearing a sleek strappy resort bikini with glistening water droplets running down her collarbone, bust, and slender waist, wet hair swept over one shoulder as she glances down at the camera with alluring half-lidded eyes. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CAMELLYA-X01",
+        "title": "카멜리아 성인 01 · 비 오는 저녁 벨벳 카우치 가터에 동백 꽂는 크림슨 레이스",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "카멜리아",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "카멜리아",
+          "동백"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, camellya \\(wuthering waves\\), wuthering waves, long wavy white hair with crimson tips, ruby red eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Low angle from the floor on a rainy evening, she lounges along a black velvet chaise longue with one stockinged leg hooked over its high backrest, long white-and-crimson hair spilling over the armrest, wearing a crimson lace bra with opaque cups, matching crimson lace panties, a black garter belt and black stockings, tucking a single red camellia into her garter strap by its stem, loose petals scattered across the floorboards, sly toothy grin with half-lidded ruby eyes, rain sliding down the window behind and a low red lamp glowing at the right edge. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CAMELLYA-X02",
+        "title": "카멜리아 성인 02 · 동백꽃 가득 띄운 검은 욕조",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "카멜리아",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "카멜리아",
+          "욕조"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, camellya \\(wuthering waves\\), wuthering waves, long wavy white hair with crimson tips, ruby red eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. High angle over a black stone tub filled to the brim with floating red camellia blossoms, she lies back nude with the dense layer of blossoms hiding her chest and everything below completely, one bare leg draped lazily over the rim with a petal stuck to her ankle, arms stretched along the tub edge, smoldering half-lidded gaze up at the viewer with a playful bite of her lower lip, tall black candles on the floor around the tub and drifting steam. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CAMELLYA-X03",
+        "title": "카멜리아 성인 03 · 천둥 치는 고딕 창가 번개빛 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "카멜리아",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "카멜리아",
+          "폭풍"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, camellya \\(wuthering waves\\), wuthering waves, long wavy white hair with crimson tips, ruby red eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rear view in a dark gothic chamber during a thunderstorm, she stands nude at a tall pointed-arch window with her arms folded on the stone sill in front of her, her front hidden from view, bare back and bare buttocks lit white by a lightning flash, long white hair with crimson tips flowing down her spine, a crimson velvet gown puddled on the floor at the left edge, looking back over her shoulder with a dangerous delighted smile, cold blue storm light between flashes. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "YINLIN03",
@@ -7249,6 +14982,90 @@ const ADULT_WORK_CATALOG = [
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yinlin \\(wuthering waves\\), wuthering waves, long wavy crimson red hair, emerald green eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Kneeling on a velvet chaise by candlelight in a crimson lace bra and string panties, she slips a thumb under the thin side tie of her panties and lifts it off her hip, a silk robe pooled behind her, high-angle full-length view, sly head-tilted smile at the viewer. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
+        "id": "YINLIN-X01",
+        "title": "음림 성인 01 · 새벽 인형 공방 작업대 줄 매는 실크 로브",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "음림",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "음림",
+          "인형공방"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yinlin \\(wuthering waves\\), wuthering waves, long wavy crimson red hair, emerald green eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Puppet workshop before dawn, over-the-shoulder view, she sits at a cluttered workbench restringing a wooden marionette that dangles from a hook in front of her, wearing a black silk robe slipping open over a red lace bra with opaque cups and matching panties, a brass magnifier lamp clamped to the bench edge and spools of red thread scattered by her elbow, focused sly smile as she glances back at the viewer, warm lamp glow against blue pre-dawn windows. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "YINLIN-X02",
+        "title": "음림 성인 02 · 관람차 곤돌라 트렌치코트 속 레드 레이스",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "음림",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "음림",
+          "관람차"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yinlin \\(wuthering waves\\), wuthering waves, long wavy crimson red hair, emerald green eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Inside a Ferris wheel gondola at the top of its turn at night, low angle from the opposite bench, she sits with her legs crossed in a beige trench coat hanging open over a red lace bra with opaque cups, matching lace briefs, a garter belt and sheer black stockings, a playing card held between two fingers at her lips, teasing wink, glittering city lights spread below the curved glass and a pink neon rim along the frame. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "YINLIN-X03",
+        "title": "음림 성인 03 · 공연 후 분장실 마리오네트 인형 끌어안은",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "음림",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "음림",
+          "분장실"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yinlin \\(wuthering waves\\), wuthering waves, long wavy crimson red hair, emerald green eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Theater dressing room after the show, eye-level, she sits nude on a round velvet stool hugging a large lifelike marionette doll against her front, the doll hiding both breasts and her hips completely, her stage costume flung over a folding screen behind her, a bulb-lined vanity glowing behind her, tired satisfied smirk with smudged eyeliner, warm vanity bulb light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "YINLIN-X04",
+        "title": "음림 성인 04 · 포도밭 오두막 짚더미 위 포도 바구니",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "음림",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "음림",
+          "포도밭"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yinlin \\(wuthering waves\\), wuthering waves, long wavy crimson red hair, emerald green eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. In a vineyard cottage at harvest dusk, high angle, she lies nude on her side on a pile of golden straw, a wicker basket of dark grapes set in front of her hips hiding her lap and her forearm pressed across her chest hiding both breasts completely, a wine glass resting on an oak barrel nearby and a second glass tipped in the straw, lazy half-lidded smile, honeyed dusk light through the open barn door. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "YINLIN-X05",
+        "title": "음림 성인 05 · 빈 극장 무대 스포트라이트 객석 향한 뒷모습",
+        "shot": "full",
+        "ratio": "3:2 (1248×832)",
+        "category": "음림",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "음림",
+          "극장"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yinlin \\(wuthering waves\\), wuthering waves, long wavy crimson red hair, emerald green eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Wide rear view from backstage behind a half-drawn red curtain, she stands nude at center stage under a single white spotlight facing rows of empty velvet seats, her arms folded in front, her front hidden from view, bare back and bare buttocks lit by the spotlight, long wavy crimson hair down her back, a puppet cross-bar lying at her feet, looking back over her shoulder with a sly smile, dust motes in the beam. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "YINLIN-X06",
+        "title": "음림 성인 06 · 파티 끝난 새벽 옥상 난간 흩어진 트럼프 카드 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "음림",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "음림",
+          "옥상"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yinlin \\(wuthering waves\\), wuthering waves, long wavy crimson red hair, emerald green eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rear view on a rooftop deck at dawn after a party, she stands nude with her arms folded on the railing in front of her, her front hidden from view, bare back and bare buttocks in cool morning air, playing cards scattered across the deck around her bare feet, a pair of red heels on the ledge and burnt-out paper lanterns sagging overhead, looking back over her shoulder with a sleepy lopsided grin, pastel dawn sky over the city. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
         "id": "CHANGLI08",
         "title": "장리 08 · 큰 소용돌이 막대사탕 혀로 핥기",
         "category": "장리",
@@ -7262,6 +15079,90 @@ const ADULT_WORK_CATALOG = [
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, changli \\(wuthering waves\\), wuthering waves, long ivory-white hair with crimson tips, amber-red eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Close shot, she licks a large swirl lollipop with her tongue out, glancing up at the viewer with half-lidded eyes, a glossy shine on her lips, bright candy colors. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
+        "id": "CHANGLI-X01",
+        "title": "장리 성인 01 · 등불 아래 바둑판 백돌 놓는 크림슨 로브",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "장리",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "장리",
+          "바둑"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, changli \\(wuthering waves\\), wuthering waves, long ivory-white hair with crimson tips, amber-red eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. High angle at a low wooden go board by lantern light, she kneels in a sheer crimson silk robe hanging open over a black lace bra with opaque cups and matching panties, placing a white stone with two fingers, a steaming teacup beside the bowl of stones, smug knowing smile up at the viewer, warm red lantern glow. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CHANGLI-X02",
+        "title": "장리 성인 02 · 야근 집무실 문틀 기댄 크림슨 브라렛 & 서류철",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "장리",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "장리",
+          "야근"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, changli \\(wuthering waves\\), wuthering waves, long ivory-white hair with crimson tips, amber-red eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Office after hours in a glass-walled council suite, she leans on the doorframe in an unbuttoned white silk blouse over a crimson lace bralette with opaque cups, a black garter belt with sheer stockings, no skirt, a leather folder tucked under her arm, teasing wink, city neon behind her through the windows. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CHANGLI-X03",
+        "title": "장리 성인 03 · 달밤 정자 화선지 위 먹 봉황과 붉은 비단 띠",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "장리",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "장리",
+          "서예"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, changli \\(wuthering waves\\), wuthering waves, long ivory-white hair with crimson tips, amber-red eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. In a lantern-lit open pavilion at night, low angle from the floor, she sits nude on an enormous sheet of rice paper spread across the boards with her legs folded to one side, a freshly painted giant ink phoenix sweeping around her, her long ivory-and-crimson hair falling forward over her chest and one forearm across it hiding both breasts completely, a crimson silk sash pooled across her lap and hips, a large wolf-hair brush still wet with ink in her other hand and black ink smudged along her wrist, smug satisfied half-lidded smile, silver moonlight and a single red paper lantern. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CHANGLI-X04",
+        "title": "장리 성인 04 · 침대 기대 무릎 안은 아침 흩어진 셔츠",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "장리",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "장리",
+          "모닝애프터"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, changli \\(wuthering waves\\), wuthering waves, long ivory-white hair with crimson tips, amber-red eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Morning after, low angle from the floor, she sits on the rug leaning back against the side of the bed, nude and hugging her knees tightly to her chest, hiding both breasts and her lap completely, her ankles crossed and tucked close, a man's white shirt and a jade hairpin scattered on the floor and two empty wine cups beside her, tired satisfied smile, pale grey dawn light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CHANGLI-X05",
+        "title": "장리 성인 05 · 운해 절벽 노천탕 가장자리 뒤태",
+        "shot": "full",
+        "ratio": "3:2 (1248×832)",
+        "category": "장리",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "장리",
+          "노천탕"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, changli \\(wuthering waves\\), wuthering waves, long ivory-white hair with crimson tips, amber-red eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rear view at a cliffside open-air bath at dusk above a sea of clouds, she sits nude on the stone edge with her legs in the water, arms resting on her knees in front, her front hidden from view, bare back and bare buttocks on the warm stone, long ivory-and-crimson hair pinned up, looking back over her shoulder with a serene smile, violet dusk sky. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CHANGLI-X06",
+        "title": "장리 성인 06 · 봉황 병풍에 로브 거는 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "장리",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "장리",
+          "병풍"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, changli \\(wuthering waves\\), wuthering waves, long ivory-white hair with crimson tips, amber-red eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rear view in her bedchamber, she stands nude before a painted phoenix folding screen, draping her crimson robe over its top edge with one raised hand, facing the screen, her front hidden from view, bare back and bare buttocks in lamplight, glancing back over her shoulder with a poised knowing smile, warm lantern light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
         "id": "CANTARELLA07",
         "title": "칸타렐라 07 · 달빛 창가 커튼 휘감고 삐죽",
         "category": "칸타렐라",
@@ -7273,6 +15174,76 @@ const ADULT_WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, cantarella \\(wuthering waves\\), wuthering waves, long wavy lavender-violet hair, serene purple eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Standing by a tall window wearing nothing, someone off-frame tugs at the sheer curtain wrapped around her and she pins it to her chest with one hand, bare shoulders and arms exposed in silver moonlight, narrowed eyes and a pouting huff at the viewer, a vase of lilies on the sill. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CANTARELLA-X01",
+        "title": "칸타렐라 성인 01 · 조향실 보랏빛 네글리제 & 시험관",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "칸타렐라",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "칸타렐라",
+          "조향실"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, cantarella \\(wuthering waves\\), wuthering waves, long wavy lavender-violet hair, serene purple eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. In a dark perfumery laboratory lined with glass vials, she leans over a workbench pouring a violet tincture between two test tubes over a blue burner flame, wearing a sheer violet negligee over a lavender lace bra with opaque cups, a jellyfish-shaped perfume bottle by her elbow, over-the-shoulder camera, serene focused half-smile, cool blue flame light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CANTARELLA-X02",
+        "title": "칸타렐라 성인 02 · 달밤 그랜드 피아노 뚜껑 위 다리 꼰 라일락 가터",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "칸타렐라",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "칸타렐라",
+          "피아노"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, cantarella \\(wuthering waves\\), wuthering waves, long wavy lavender-violet hair, serene purple eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. In a moonlit piano room, low angle from the keyboard, she sits on the closed lid of a black grand piano with her legs crossed, wearing a lilac satin bralette with opaque cups, a garter belt and pale violet stockings, a sheet of music held loosely in one hand, dreamy half-lidded gaze, silver moonlight from a tall window. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CANTARELLA-X03",
+        "title": "칸타렐라 성인 03 · 해파리 유리등 떠다니는 유백색 욕조",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "칸타렐라",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "칸타렐라",
+          "욕조"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, cantarella \\(wuthering waves\\), wuthering waves, long wavy lavender-violet hair, serene purple eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. In a dark marble bath lit by floating jellyfish-shaped glass lanterns, she sits nude in milky lavender water up to her ribs, her long wavy hair floating forward over her chest hiding both breasts completely, the cloudy water hiding everything below, eye-level from the water surface, languid serene smile, rippling underwater caustics on the walls. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CANTARELLA-X04",
+        "title": "칸타렐라 성인 04 · 폐관 후 수족관 터널 유리에 손 댄 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "칸타렐라",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "칸타렐라",
+          "수족관"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, cantarella \\(wuthering waves\\), wuthering waves, long wavy lavender-violet hair, serene purple eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rear view in an empty aquarium tunnel after hours, she stands nude with both palms flat on the glass, her front pressed to the dark tinted glass and hidden from view, the glass showing only the deep blue water beyond, a giant glowing jellyfish drifting just beyond the glass, blue caustic light rippling over her bare back and bare buttocks, long lavender hair down her spine, looking back over her shoulder with a serene dreamy smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CANTARELLA-X05",
+        "title": "칸타렐라 성인 05 · 보랏빛 거즈 캐노피 침대 머리 넘기는 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "칸타렐라",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "칸타렐라",
+          "캐노피"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, cantarella \\(wuthering waves\\), wuthering waves, long wavy lavender-violet hair, serene purple eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Three-quarter rear view on a canopy bed draped in violet gauze, she sits on the edge with her back to the camera gathering her long lavender hair over one shoulder, her front hidden from view, bare back and bare buttocks on the silk sheet, a glass bowl of tiny jellyfish on the nightstand, glancing back with a slow mysterious smile, soft lilac lamplight through the gauze. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ]
   },
@@ -7462,6 +15433,90 @@ const ADULT_WORK_CATALOG = [
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, wiz \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long wavy brown hair, hair over one eye, dark brown eyes, voluptuous gentle woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Overhead POV, she lies back on a narrow cot in a cluttered shop storeroom among stacked potion crates, pressing a folded handkerchief to her mouth with both hands, eyes teary and tightly shut, brows knitted in distress, warm blush, the strap of her nightgown slipping down, her shoulders lifted off the thin mattress. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
+        "id": "WIZ-X01",
+        "title": "위즈 성인 01 · 폐점 후 마도구점 카운터 라일락 슈미즈 & 동전 한 닢",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "위즈",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "위즈",
+          "마도구점"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, wiz \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long wavy brown hair, hair over one eye, dark brown eyes, voluptuous gentle woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Her magic item shop after closing, eye-level from across the room, she sits on the wooden counter in a sheer lilac chemise over a black lace bra with opaque cups and matching panties, sorting a pile of cheap unsold scrolls, a single copper coin in her open palm, shelves of dusty potions behind her, tired gentle smile, warm candlelight. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "WIZ-X02",
+        "title": "위즈 성인 02 · 새벽 약초 온실 물뿌리개 & 남자 셔츠",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "위즈",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "위즈",
+          "온실"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, wiz \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long wavy brown hair, hair over one eye, dark brown eyes, voluptuous gentle woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. In a glass herb greenhouse at dawn, high angle, she kneels among clay planters in an oversized man's shirt hanging open over a lavender lace bra with opaque cups and matching panties, holding a tin watering can, dew on the leaves around her, sleepy soft smile, misty pink dawn light through the glass. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "WIZ-X03",
+        "title": "위즈 성인 03 · 여관 아침 쟁반 앞 베개로 가린 늦잠",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "위즈",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "위즈",
+          "늦잠"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, wiz \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long wavy brown hair, hair over one eye, dark brown eyes, voluptuous gentle woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Overslept at a country inn, POV from the doorway, a breakfast tray of bread and tea set on the quilt, she sits up nude in bed hugging a big pillow to her front, hiding both breasts and her lap completely, hair over one eye and sleep-tousled, embarrassed smile, late morning sun through shutters. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "WIZ-X04",
+        "title": "위즈 성인 04 · 옥상 빨랫줄 돌풍에 시트 움켜쥔",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "위즈",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "위즈",
+          "빨랫줄"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, wiz \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long wavy brown hair, hair over one eye, dark brown eyes, voluptuous gentle woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. On a sunny rooftop among drying laundry, a sudden gust has snatched away her bath towel, and she stands nude clutching a white bedsheet torn from the line against her front, hiding her chest and hips completely, its tail billowing behind her, clothespins scattered at her feet, flustered panic with wide eyes, bright midday sky. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "WIZ-X05",
+        "title": "위즈 성인 05 · 도깨비불 떠다니는 숲속 연못 뒷모습",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "위즈",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "위즈",
+          "연못"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, wiz \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long wavy brown hair, hair over one eye, dark brown eyes, voluptuous gentle woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rear view at a forest pond at night, she stands nude knee-deep in rippling black water that shows no reflection of her surrounded by floating pale-blue wisps, arms folded in front, her front hidden from view, bare back and bare buttocks lit by the wisps' glow, long wavy brown hair down her back, looking back over her shoulder with a gentle smile, silver moonlight through the trees. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "WIZ-X06",
+        "title": "위즈 성인 06 · 통나무 욕조 테에 팔 괸 김 오르는 뒷모습",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "위즈",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "위즈",
+          "욕조"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, wiz \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long wavy brown hair, hair over one eye, dark brown eyes, voluptuous gentle woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rear view in a small wooden bathhouse, she stands on a low wooden step beside a tall barrel bath with her thighs together, one forearm resting on the rim as she trails her other hand through the hot water, her front pressed toward the tub, her front hidden from view, bare back and bare buttocks, steam rising around her, a folded towel on a stool, looking back over her shoulder with a shy smile, warm lamplight. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
         "id": "DARKNESS07",
         "title": "다크니스 07 · 로즈 배경 선 채 손 깍지 뒤돌아보는 네이비 면 세트",
         "category": "다크니스",
@@ -7475,6 +15530,76 @@ const ADULT_WORK_CATALOG = [
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, darkness \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blonde hair, high ponytail, black hair ribbon, blue eyes, voluptuous tall knight woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Full body low-angle rear view on a plain dusty-rose background, standing with her weight on one leg, wide hips and thick thighs, wearing a navy cotton bralette and a matching cotton thong with a pink logo waistband, hands clasped behind her head, peeking back over her shoulder with a flustered eager blush, a loose ponytail swaying down her back. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
+        "id": "DARKNESS-X01",
+        "title": "다크니스 성인 01 · 대장간 갑옷 치수 재는 블랙 레이스 & 건틀릿",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "다크니스",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "다크니스",
+          "대장간"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, darkness \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blonde hair, high ponytail, black hair ribbon, blue eyes, voluptuous tall knight woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. In a smoky blacksmith's forge, low angle, she stands on a wooden crate for an armor fitting wearing a black lace bra with opaque cups and matching panties, a single steel pauldron and one gauntlet strapped on, a measuring cord looped around her waist, an anvil and a glowing hearth behind her, eager flushed face with sparkling eyes, orange forge light and drifting embers. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "DARKNESS-X02",
+        "title": "다크니스 성인 02 · 폭포 수련 차가운 물줄기 맞는 황홀한 얼굴",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "다크니스",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "다크니스",
+          "폭포수련"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, darkness \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blonde hair, high ponytail, black hair ribbon, blue eyes, voluptuous tall knight woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Under a cold mountain waterfall for training, wide low-angle shot from the pool, she stands nude on a flat rock with her forearm pressed across her chest hiding both breasts completely and her other hand spread flat across her lap, a thick veil of white spray hiding her hips and thighs, her ponytail plastered down her shoulder, ecstatic flushed face with eyes shut, misty blue morning light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "DARKNESS-X03",
+        "title": "다크니스 성인 03 · 폭풍우 오두막 곰가죽 러그 담요 덮고 꿇어앉은 맨몸",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "다크니스",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "다크니스",
+          "오두막"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, darkness \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blonde hair, high ponytail, black hair ribbon, blue eyes, voluptuous tall knight woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. In a log cabin during a storm, eye-level from the hearth, she kneels nude on a bearskin rug sitting back on her heels, a coarse wool blanket draped across her lap and thighs, one forearm pressed across her chest hiding both breasts completely while her other hand holds a skewer of sausage over the flames, her armor pieces and padded undershirt drying on a rack by the fire, rain hammering the shutters, flinching at a thunderclap with an excited blush, crackling firelight. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "DARKNESS-X04",
+        "title": "다크니스 성인 04 · 전투 후 강가 무릎 꿇고 젖은 머리 짜는 뒷모습",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "다크니스",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "다크니스",
+          "강가"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, darkness \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blonde hair, high ponytail, black hair ribbon, blue eyes, voluptuous tall knight woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rear view from slightly above at a riverside after a battle, she kneels nude at the water's edge sitting upright on her heels, wringing out her long wet blonde hair over one shoulder, her front hidden from view as she faces the river, the rippling current showing no reflection, bare back and bare buttocks, her dented armor stacked on the grassy bank at the left and her sword planted beside it, glancing back over her shoulder with a flustered blush, late afternoon sun glinting on the water. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "DARKNESS-X05",
+        "title": "다크니스 성인 05 · 눈 내리는 성 발코니 벗어둔 갑옷 옆 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "다크니스",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "다크니스",
+          "설경"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, darkness \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blonde hair, high ponytail, black hair ribbon, blue eyes, voluptuous tall knight woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rear view on a castle balcony in falling snow at night, she stands nude beside her removed armor piled against the balustrade, arms folded in front, her front hidden from view, bare back and bare buttocks dusted with snowflakes, black hair ribbon fluttering, looking back over her shoulder with a shivering thrilled grin, cold blue night light with warm torchlight from the doorway. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
         "id": "AQUA07",
         "title": "아쿠아 07 · 황혼 창가 벤치 잠옷 셔츠 밴드 튕기기 직전",
         "category": "아쿠아",
@@ -7486,6 +15611,76 @@ const ADULT_WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, aqua \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blue hair, half updo, loop hair ornament, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Low angle, perched on a cushioned window seat at twilight, in a loose sky-blue sleep shirt and frilled cotton panties, stretching the waistband out with both thumbs as if about to let it snap, puffed-cheek pout and smug sideways glance at the viewer, soft blue twilight glow. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "AQUA-X01",
+        "title": "아쿠아 성인 01 · 길드 주점 테이블 위 술 취해 뻗은 하늘색 레이스",
+        "shot": "full",
+        "ratio": "3:2 (1248×832)",
+        "category": "아쿠아",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "아쿠아",
+          "주점"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, aqua \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blue hair, half updo, loop hair ornament, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Late night at an emptied guild tavern, high angle, she sprawls on her back across a long wooden table after far too much drink, wearing a light blue lace bra with opaque cups and frilly matching panties, her goddess robe tossed over a chair at the left, hugging an empty ale mug to her chest, one bare foot dangling off the table edge, tipsy flushed grin with eyes half closed, warm hanging oil lamps. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "AQUA-X02",
+        "title": "아쿠아 성인 02 · 새벽 부엌 아이스박스 앞 쪼그려 앉은 몰래 푸딩",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "아쿠아",
+        "tags": [
+          "유혹구도",
+          "L4",
+          "아쿠아",
+          "새벽부엌"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, aqua \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blue hair, half updo, loop hair ornament, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Kitchen at dawn, low angle from the floor, she crouches in front of an open icebox in a sheer white slip over pale blue lace lingerie with opaque cups, a spoon in her mouth and a stolen pudding cup in her hand, a paper label on the lid, startled wide eyes as if caught, cold blue icebox glow against grey dawn windows. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "AQUA-X03",
+        "title": "아쿠아 성인 03 · 성스러운 샘 바위 위 머리칼로 가린 여신 포즈",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "아쿠아",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "아쿠아",
+          "성수"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, aqua \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blue hair, half updo, loop hair ornament, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. In a glowing sacred forest spring, low angle from the water, she sits nude on a mossy rock with her long blue hair draped forward over her chest hiding both breasts completely and her crossed thighs hiding her lap and hips, one finger raised in a smug divine pose, a toppled wooden ladle and a bottle of holy water on the rock beside her, rainbow mist from a small cascade behind, bright sunbeams through the leaves. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "AQUA-X04",
+        "title": "아쿠아 성인 04 · 욕실 문 뒤에서 빼꼼 내민 알몸 울상",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "아쿠아",
+        "tags": [
+          "유혹구도",
+          "L5",
+          "아쿠아",
+          "욕실"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, aqua \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blue hair, half updo, loop hair ornament, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Through a hallway, she peeks out from behind a half-open bathroom door, the door hiding her front completely, only her bare shoulder, one bare leg and her face visible around the edge, wet hair dripping, an empty shampoo bottle in her hand, teary pout as if someone took her towel, steam drifting out, warm hallway light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "AQUA-X05",
+        "title": "아쿠아 성인 05 · 달밤 광장 분수대에 들어선 뒷모습",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "아쿠아",
+        "tags": [
+          "유혹구도",
+          "L6",
+          "아쿠아",
+          "분수"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, aqua \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blue hair, half updo, loop hair ornament, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rear view in a moonlit town square, she stands nude ankle-deep in a stone fountain basin, hugging herself in front, her front hidden from view, bare back and bare buttocks glistening with spray, her dress hanging from a stone fish statue, looking back over her shoulder with a mischievous grin, cool moonlight and warm lantern glow from the surrounding houses. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ]
   }

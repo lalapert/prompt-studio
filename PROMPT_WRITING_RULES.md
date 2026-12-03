@@ -123,15 +123,23 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
 - **액체 규칙 (v28)**: 발·입·손에 묻거나 흐르는 액체는 `clear, thin liquid`(투명하고 묽은 액체)로만 쓴다. 우유·로션·크림·아이스크림·연유·요거트·시럽·침 같은 정체나 출처 소품(병, 아이스바, 콘)은 쓰지 않는다. 제목도 `투명한 액체`로 쓴다.
 - **같은 장면 반복 금지 (v28)**: 비슷한 장면은 괜찮지만 같은 장면을 다른 캐릭터에 그대로 복사하지 않는다. 같은 소재라도 구도(카메라 높이·방향), 소품, 배경, 포즈 중 최소 두 가지를 바꾸고, 제목 꼬리도 겹치지 않게 쓴다. 문틈·커튼 장면은 소품의 위치(커튼 밑단 아래 맨발과 남자 구두, 세면대 위 칫솔 두 개처럼)를 화면 안 어디에 두는지 적는다. 숨는 장면은 정면 `쉿` 얼굴만 남기지 말고, 틈으로 무언가를 훔쳐보는 옆모습처럼 상황이 읽히게 쓴다. 검수는 본문 8단어 묶음 겹침과 화풍 문구를 뺀 최장 공통 구절(90자 이상)로 한다. 원작 미성년 캐릭터의 기존 카드 19장은 손대지 않는다.
 
-### 7-1. 일반·성인 모드 분리 (v29)
+### 7-1. 일반·성인 모드 분리 (v29, v30 수위 개편)
 
 - **구조**: 화면 오른쪽 위 `성인` 토글로 모드를 바꾼다. 일반 카드는 `src/prompts.js`(`PROMPT_CATALOG`, `WORK_CATALOG`), 성인 카드는 `src/prompts-adult.js`(`ADULT_PROMPT_CATALOG`, `ADULT_WORK_CATALOG`)에 둔다. 성인 모드에서는 성인 카드만, 일반 모드에서는 일반 카드만 보인다. 성인 카드가 없는 화풍(한국인, 시네마틱)과 작품은 성인 모드 메뉴에서 빠진다.
-- **성인 카드**: v28까지의 `유혹구도` 카드 545장을 본문 그대로 복사했다. ID는 일반 카드와 같고, 체크 기록은 `adult:` 접두어로 따로 저장한다. 원작 미성년 캐릭터 카드 19장은 성인 카탈로그에 넣지 않는다.
-- **일반 카드의 가림**: 같은 545장의 일반 버전은 아래처럼 바꿨다(A 63장, C 90장, 잠금 문구만 392장). Krea2 화풍은 네거티브가 없으므로 본문으로만 가린다. 잠금 문구는 화풍 꼬리 문구(`clean ink contours with`, `limited pop-art`, `Dazzling rim lighting` 등) 바로 앞에 넣는다. A·C·잠금 문구는 가림용 고정 문구라 중복 장면 검수에서 제외한다.
-  - **A · 물건으로 감싸기**: 시트·이불·수건·커튼 같은 불투명한 물건을 겨드랑이부터 무릎까지 감아 양팔 아래로 단단히 고정한다. 끝에 `tasteful non-explicit gravure framing, her chest and hips fully covered by the <물건>`.
-  - **C · 튜브톱 + 불투명 팬티**: `fitted strapless bandeau tube top and high-waisted opaque briefs`. 열린 셔츠·후드·앞치마는 그 위에 남긴다. 끝에 `tasteful non-explicit gravure framing, the tube top and briefs stay fully in place`.
-  - **옷을 입은 카드**(란제리, 비키니, 바디수트, 드레스 등): 본문 끝에 `tasteful non-explicit gravure framing, her outfit stays fully in place with opaque fabric over her chest and hips`만 붙인다.
-  - 일반 버전 본문에는 `nude`, `naked`, `wearing nothing`, `topless`, `bottomless`, `no bra` 같은 단어를 쓰지 않는다.
+- **성인 카드 (v30, 1090장)**: v28까지의 `유혹구도` 카드 545장은 본문 그대로 두고 손대지 않는다. 여기에 L4·L5·L6 신규 카드 545장을 더했다. 신규 ID는 `<접두어>-XNN`(예: `SERA-X01`, `MN-X12`, `KAFKA-X03`)이고, 태그에 `유혹구도`와 레벨 태그(`L4`·`L5`·`L6`)를 넣는다. OC 카드는 그룹 끝에, 애니 카드는 해당 캐릭터의 마지막 기존 카드 뒤에 둔다. 체크 기록은 `adult:` 접두어로 따로 저장한다. 원작 미성년 캐릭터 카드 19장은 성인 카탈로그에 넣지 않는다. 앳된 모델로 그려지는 `HUTAO`·`FURINA`는 신규 성인 카드에서 뺐다.
+  - **L4 · 란제리가 겉옷**: 컵이 불투명한 란제리·속옷이 가장 바깥 옷이다. 그 위에 시스루 로브나 슬립을 걸치는 것은 된다.
+  - **L5 · 가린 알몸**: 시트·수건·팔·머리카락·물건으로 가슴 양쪽과 골반 앞을 가린다. 자세와 카메라를 함께 따져 실제로 가려지는지 확인한다(한 팔로 가슴을 가리면서 다리를 벌리고 정면으로 앉는 식은 안 된다). 밑가슴·옆가슴 곡선은 된다.
+  - **L6 · 뒷모습 알몸**: 맨등과 엉덩이가 보이고 앞모습은 보이지 않는다. 3/4 각도, 거울, 유리, 물 반사, 돌아보는 동작으로 앞이 드러나면 안 된다. 거울이 화면에 있으면 얼굴·어깨만 비치거나 김이 서려 있어야 한다.
+  - **공통 금지**: 유두·유륜·성기·음모 노출, 성행위, 상대가 그녀를 만지는 장면. 상대는 수건을 건네는 손, 그림자, 구두, 셔츠, 넥타이, 전화 목소리로만 나온다.
+  - **토큰 위험 단어**: Krea2는 네거티브가 없으므로 가릴 대상을 본문에 부르지 않는다. `nipple`, `areola`, `groin`, `crotch`, `pubic`, `intimate area`는 쓰지 않고 `hiding her chest`, `across her lap and hips`처럼 쓴다.
+  - **조명 꼬리**: 카라선화의 밤·촛불·네온·어두운 실내 장면은 팔레트 절은 두고 `crisp bright sunlight` 같은 조명 구만 장면에 맞게 바꾼다.
+- **일반 카드 수위 (v30, L1~L3)**: 일반 모드는 Krea2 수위 가이드의 L1~L3까지만 쓴다. 각 카드에는 `tasteful non-explicit`이 들어간 잠금 문구가 정확히 하나 있고, 화풍 꼬리 문구(`clean ink contours with`, `limited pop-art`, `Dazzling rim lighting` 등) 바로 앞에 둔다.
+  - **L1**: 단추를 다 채운 옷. **L2**: 위 단추 한두 개를 풀어 쇄골과 얕은 가슴골, 그 아래는 불투명한 캐미솔. **L3**: 셔츠·카디건을 다 연 채 몸에 붙는 불투명 캐미솔, 앉을 때 치마가 허벅지 중간까지 올라가는 정도.
+  - **A · 물건으로 감싸기**: 시트·이불·수건·로브를 겨드랑이부터 무릎까지 감는다. 잠금 문구는 `tasteful non-explicit framing, both breasts and nipples completely hidden under the <물건>, the <물건> stays tucked firmly in place`. 장면 안의 누구도 감싼 천을 당기지 않는다.
+  - **엎드린 자세**: 가슴을 바닥에 붙여 가슴과 유두가 가려지게 쓰고, 골반과 엉덩이는 천으로 덮는다. 일반 모드에서 엉덩이는 늘 가린다.
+  - **수영복 (v30 이후 새로 쓰는 카드)**: 불투명한 풀커버 비키니로 쓴다. 욕조·샤워·온천 장면에는 수영복을 쓰지 않고 A 형식의 수건을 감는다. 기존 비키니 일상 카드와 v29에서 바꾼 6장(`M06`, `C21`, `KL07`, `LO02`, `LO47`, `AO05`)은 그대로 둔다. `REZE`·`MAKIMA`는 여전히 수영복을 쓰지 않는다.
+  - **일반 모드 금지**: 속옷·란제리가 겉옷인 장면, 보이는 브라, 바니 레오타드, 가터, 비치는 옷(다리의 스타킹과 시스루 커튼은 된다), 슬립만 입은 장면, 티팬티, 옷이 벗겨지는 장면. 지금 성행위가 진행 중이라는 신호(리듬 있게 밀리는 몸, 입을 막고 참는 소리, 헐떡임, 묶인 손목), 소품으로 쓰는 속옷, 침대로 이어지는 옷가지, 화면 밖에서 옷을 당기는 손도 쓰지 않는다. 홍조, 부끄러운 미소, 헝클어진 머리, 의자에 걸린 재킷 정도의 전후 암시는 된다.
+  - 일반 버전 본문에는 `nude`, `naked`, `wearing nothing`, `topless`, `bottomless`, `no bra`, `lingerie` 같은 단어를 쓰지 않는다.
 - **애니 네거티브**: 성인 모드는 기존 네거티브를 그대로 쓴다. 일반 모드는 `censored`를 빼고 `nipples, areolae, nude, completely nude, topless, bottomless, pussy, genitals, pubic hair, exposed crotch`를 더한다(`src/app.js`의 `GENERAL_NEGATIVE_EXTRA`).
 - **새 유혹 카드를 쓸 때**: 성인 버전은 `prompts-adult.js`에, 같은 ID의 일반 버전(A·C 또는 잠금 문구)은 `prompts.js`에 함께 넣는다. 성인 전용으로만 쓰는 카드는 `prompts-adult.js`에만 넣어도 된다.
 
@@ -162,6 +170,7 @@ natural soft matte skin with delicate organic blush, fine silky hair strands, ba
 
 - **작품 수 (`WORK_CATALOG`)**: **27개 작품**, 총 **468개 애니 카드** (27번째 작품 `이 멋진 세계에 축복을!` 22컷). 신규 작품 추가 시 `tests/studio.test.mjs`의 `allTargetTitles` 배열을 반드시 동기화한다.
 - **OC 카탈로그 수 (`PROMPT_CATALOG`)**: `semireal` 397컷(`sera` 170 / `sera_training` 50 / `rin` 59 / `sena` 55 / `others` 63), `prettyline` 143컷(`noa` 48 / `vera` 48 / `random` 47), `lineart` 567컷(`ao` 160 / `sion` 149 / `minty` 157 / `kira` 22 / `others` 79), `anime.others` 13컷, `korean` 20컷.
+- **성인 카탈로그 수 (`prompts-adult.js`)**: 1090장(기존 545장 + v30 L4~L6 545장). 성인 모드 첫 화면(반실사 `sera`)은 `SA\d{2}` 52장과 `SERA-X\d{2}` 52장, 합계 104장이다.
 - **CI 고정 카드 9종 절대 보호** (덮어쓰기 금지):
   - `장송의 프리렌` (22컷): `FRIEREN01` (`/hexagonal barrier/`), `FRIEREN10` (`/wildflowers/`)
   - `체인소 맨` (24컷): `REZE01` (`/sugar cube/`), `REZE10` (`/(?:flare|spray)/`)
