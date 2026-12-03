@@ -107,17 +107,21 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
 
 | 화풍 | 목표 비율 | 현재 (`유혹구도` / 전체) |
 | --- | --- | --- |
-| **애니 (`anime`)** | **30%–35%** | `171 / 438` (**39.0%**) |
-| **반실사 (`semireal`)** | **약 20%** | `98 / 367` (**26.7%**) |
-| **카라선화 (`lineart`)** | **약 20%** | `128 / 517` (**24.8%**) |
-| **예쁜선화 (`prettyline`)** | **약 20%** | `47 / 113` (**41.6%**) |
+| **애니 (`anime`)** | **30%–35%** | `201 / 468` (**42.9%**) |
+| **반실사 (`semireal`)** | **약 20%** | `128 / 397` (**32.2%**) |
+| **카라선화 (`lineart`)** | **약 20%** | `158 / 567` (**27.9%**) |
+| **예쁜선화 (`prettyline`)** | **약 20%** | `77 / 143` (**53.8%**) |
 
-- **v27 상태**: 암시 장면 120장(화풍별 30장)을 넣어 네 화풍 모두 목표 비율을 넘었다. 비율은 일상 장면을 추가해서 다시 맞춘다. 유혹 카드를 빼서 맞추지 않는다.
+- **v28 상태**: v27 120장에 이어 3차 120장(진행 중 암시, 가린 알몸, 속옷·비키니 끈 튕기기)을 넣었다. 비율은 작가 판단으로 당분간 맞추지 않는다. 유혹 카드를 빼서 맞추지 않는다.
 
 - **수위**: 성기 노출은 어떤 캐릭터에도 쓰지 않는다. 전후 상황을 암시하는 연출은 쓴다. 예를 들어 흩어진 옷가지, 다음 날 아침의 시트, 남자 셔츠 한 장, 숨 고르는 얼굴, 끈을 푸는 손, POV 구도가 여기에 해당한다.
 - **대상**: 유혹 카드는 원작에서 성인인 캐릭터와 성인 OC(`SERA`, `RIN`, `SENA`, `NOA`, `VERA`, `AO`, `SION`, `MINTY`, `KIRA`)에만 만든다. 원작에서 미성년자인 캐릭터(예: 아스카, 레이, 융융, 블루 아카이브 학생, 키타가와 마린)는 노출 없는 일반 장면만 쓴다.
 - **v26 추가 장면 라이브러리**: 소파 엎드린 로우 백뷰, 문틈 엿보기, 선물상자 리본, 산타 드레스 손목 리본, 비키니 끈 풀기, 팬티 허리끈에 엄지 걸기, 브라 후크 풀기, 비 오는 밤 남자 셔츠, 러그 위 애프터 씬, 막 깨어난 상기된 얼굴, 악마 코스프레, 강사 블라우스, 수영장 가장자리·상의 분실, 서프보드 가리기, 수족관 유리, 경찰 코스프레 POV, 바니슈트 침대, 스타킹 벗기, 맥주와 흘러내린 티셔츠, 책상에 기댄 니트, 탑다운 엎드림, 호텔 시트·바스로브, 피팅룸 셀카, 니트 벗기, 드레스 지퍼, 넥타이 POV, 무릎 위 POV, 침대 POV, 샤워 유리 실루엣, 노천탕 수건, 가터 고정, 네 발로 다가오기, 고양이 란제리, 발코니 시스루 슬립, 앞치마 뒤태.
-- **v27 암시 장면 라이브러리 (`암시` 태그)**: 한 것 같은데 안 했다고 우길 수 있는 장면, 문이나 커튼으로 가려 안을 모르는 장면, 빛·김·꽃다발·타월로 우연히 가린 알몸, 정체가 모호한 흰 액체가 흐르는 맨발(우유·로션·아이스크림, 정액이라고 쓰지 않는다), 혀를 내밀고 입가에 손가락 고리를 만드는 제스처. 장면 목록: 체인 걸린 호텔 문틈, 숨 죽인 전화, 김 서린 차창, 장지문 실루엣, 옷장 틈, 엘리베이터 립스틱 수습, 야근 사무실 스타킹, 아침 호텔 복도, 후드티와 목 자국, 침대 아래 바닥, 마사지 베드 수건, 앞치마 조리대, 블라인드 빛줄기, 거품 욕조, 긴 머리 가림(긴 머리 캐릭터만), 돌풍 비치타월, 꽃다발, 역광 창가 실루엣, 샤워 커튼, 풀 튜브 햇빛 반사, 시트 걸친 독서, 우유병 맨발, 로션 발바닥, 아이스크림 발등, 손가락 고리, 우유 아이스바(민티 제외), 검지 깨물기, 와인잔 두 개, 문고리에 걸린 브라, 소파 담요와 떨어진 옷, 피팅룸 신발 두 켤레, 거울 앞 어깨 자국, 계단 옷가지.
+- **v27 암시 장면 라이브러리 (`암시` 태그)**: 한 것 같은데 안 했다고 우길 수 있는 장면, 문이나 커튼으로 가려 안을 모르는 장면, 빛·김·꽃다발·타월로 우연히 가린 알몸, 투명하고 묽은 액체가 흐르는 맨발(아래 액체 규칙), 혀를 내밀고 입가에 손가락 고리를 만드는 제스처. 장면 목록: 체인 걸린 호텔 문틈, 숨 죽인 전화, 김 서린 차창(손바닥과 가슴을 함께 유리에 밀착), 장지문 실루엣, 옷장 틈으로 훔쳐보는 옆모습, 엘리베이터 립스틱 수습, 야근 사무실 스타킹, 아침 호텔 복도, 후드티와 목 자국, 침대 아래 바닥, 마사지 베드 수건, 앞치마 조리대, 블라인드 빛줄기, 거품 욕조, 긴 머리 가림(긴 머리 캐릭터만), 돌풍 비치타월, 꽃다발, 역광 창가 실루엣, 샤워 커튼, 풀 튜브 햇빛 반사, 시트 걸친 독서, 젖은 타일 맨발, 발바닥에 흐르는 액체, 발등에 흐르는 액체, 손가락 고리, 손가락 타고 흐르는 액체(민티 제외), 검지 깨물기, 와인잔 두 개, 문고리에 걸린 브라, 소파 담요와 떨어진 옷, 피팅룸 커튼 밑 맨발과 마주 선 남자 구두, 거울 앞 어깨 자국, 계단 옷가지.
+
+- **v28 3차 장면 라이브러리**: 침대 엎드려 시트 움켜쥠, 문틀 짚고 뒤돌아봄, 통유리에 손바닥과 가슴 밀착, 베개 끝 깨물기, 사무실 책상에 뺨, 조리대 모서리, 헤드보드 붙잡기, 두 손으로 입 막기, 세면대 거울, 노천탕 바위, 간호사 POV, 넥타이 POV, 물속 손 가리개, 서프보드 알몸, 무릎 위 책, 베개 끌어안기, 샤워 후 팔 가리기, 시트 당기기, 거품 욕조, 면 브라렛 뒤태, 비키니 옆끈 당기기, 비키니 상의 끈 들기, 팬티 밴드 튕기기, 브라 끈 튕기기, 거울 앞 티팬티 끈, 수영복 밑단 끌어내리기, 팬티 옆끈 올리기.
+- **액체 규칙 (v28)**: 발·입·손에 묻거나 흐르는 액체는 `clear, thin liquid`(투명하고 묽은 액체)로만 쓴다. 우유·로션·크림·아이스크림·연유·요거트·시럽·침 같은 정체나 출처 소품(병, 아이스바, 콘)은 쓰지 않는다. 제목도 `투명한 액체`로 쓴다.
+- **같은 장면 반복 금지 (v28)**: 비슷한 장면은 괜찮지만 같은 장면을 다른 캐릭터에 그대로 복사하지 않는다. 같은 소재라도 구도(카메라 높이·방향), 소품, 배경, 포즈 중 최소 두 가지를 바꾸고, 제목 꼬리도 겹치지 않게 쓴다. 문틈·커튼 장면은 소품의 위치(커튼 밑단 아래 맨발과 남자 구두, 세면대 위 칫솔 두 개처럼)를 화면 안 어디에 두는지 적는다. 숨는 장면은 정면 `쉿` 얼굴만 남기지 말고, 틈으로 무언가를 훔쳐보는 옆모습처럼 상황이 읽히게 쓴다. 검수는 본문 8단어 묶음 겹침과 화풍 문구를 뺀 최장 공통 구절(90자 이상)로 한다. 원작 미성년 캐릭터의 기존 카드 19장은 손대지 않는다.
 
 ## 8. 캐릭터 제약 · 금지 패턴
 
@@ -125,9 +129,9 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
 2. **오리지널 캐릭터(OC) DNA 보존**:
    - `SERA`, `RIN`, `SENA`, `NOA`, `VERA`, `AO`, `SION`, `MINTY`, `KIRA`의 고정 헤어·눈색·대표 소품·팔레트를 수정하지 않는다.
    - `MINTY`(민티)의 나이 표기는 `early-20s adult woman`이다.
-   - **카라선화 체형 (v27)**: 어린아이로 오해받지 않도록 성인 체형을 명시한다. `SION`은 `petite`를 쓰지 않고 `curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips`로 쓴다. `MINTY`는 `mature female, with a slender curvy build(frame), full bust and narrow waist`로 쓴다. 카라선화 `others`는 가슴 묘사가 없는 카드에 `a full bust, narrow waist`를 넣는다.
+   - **카라선화 체형 (v27)**: 어린아이로 오해받지 않도록 성인 체형을 명시한다. `SION`은 `petite`를 쓰지 않고 `curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips`로 쓴다. `MINTY`는 `mature female, with a slender build`로 쓰고 가슴·골반을 강조하지 않는다(v28, 슬렌더 복원). 카라선화 `others`는 가슴 묘사가 없는 카드에 `a full bust, narrow waist`를 넣는다.
    - `AO`(아오): 스포츠 금지어(`sprinter`, `athletic`, `track athlete`, `sports bra`, `running shorts`, `relay`, `stadium`) **0건** 유지.
-   - `MINTY`(민티): `tongue` 태그 전체 **정확히 2건** 유지, 앞 5개 카드에는 `tongue|fang` **0건** 유지.
+   - `MINTY`(민티): 혀 장면은 **10장당 2장 이하**(전체의 20% 이하, 최소 2장), 앞 5개 카드에는 `tongue|fang` **0건**, `MN-NEW15`·`MN-NEW39`의 `tip of her tongue` 유지.
 3. **비효율·미스 패턴 제거 (v22)**: 구도나 의상이 자주 무너지는 `cheerleader`, `qipao`, `windowsill`, `pavilion window`, `dutch angle` 패턴은 새 카드에 쓰지 않는다.
 4. **제목과 본문 일치**: 카드 본문을 바꿀 때는 제목·태그가 같은 장면을 가리키는지 확인한다. 여러 카드의 본문을 일괄 치환하지 않는다.
 
@@ -144,13 +148,13 @@ natural soft matte skin with delicate organic blush, fine silky hair strands, ba
 
 코드나 카탈로그를 수정할 때마다 아래 CI 불변 조건을 반드시 검증한다.
 
-- **작품 수 (`WORK_CATALOG`)**: **27개 작품**, 총 **438개 애니 카드** (27번째 작품 `이 멋진 세계에 축복을!` 22컷). 신규 작품 추가 시 `tests/studio.test.mjs`의 `allTargetTitles` 배열을 반드시 동기화한다.
-- **OC 카탈로그 수 (`PROMPT_CATALOG`)**: `semireal` 367컷(`sera` 160 / `sera_training` 50 / `rin` 52 / `sena` 48 / `others` 57), `prettyline` 113컷(`noa` 38 / `vera` 38 / `random` 37), `lineart` 517컷(`ao` 152 / `sion` 141 / `minty` 131 / `kira` 19 / `others` 74), `anime.others` 13컷, `korean` 20컷.
+- **작품 수 (`WORK_CATALOG`)**: **27개 작품**, 총 **468개 애니 카드** (27번째 작품 `이 멋진 세계에 축복을!` 22컷). 신규 작품 추가 시 `tests/studio.test.mjs`의 `allTargetTitles` 배열을 반드시 동기화한다.
+- **OC 카탈로그 수 (`PROMPT_CATALOG`)**: `semireal` 397컷(`sera` 170 / `sera_training` 50 / `rin` 59 / `sena` 55 / `others` 63), `prettyline` 143컷(`noa` 48 / `vera` 48 / `random` 47), `lineart` 567컷(`ao` 160 / `sion` 149 / `minty` 157 / `kira` 22 / `others` 79), `anime.others` 13컷, `korean` 20컷.
 - **CI 고정 카드 9종 절대 보호** (덮어쓰기 금지):
   - `장송의 프리렌` (22컷): `FRIEREN01` (`/hexagonal barrier/`), `FRIEREN10` (`/wildflowers/`)
   - `체인소 맨` (24컷): `REZE01` (`/sugar cube/`), `REZE10` (`/(?:flare|spray)/`)
-  - `젠레스 존 제로` (40컷): `ELLEN01` (`/Frost blooms along her path/`), `ELLEN10` (`/(?:tiny shark|condensation)/`)
-  - `붕괴: 스타레일` (49컷): `FIREFLY01` (`/SAM armor/`), `FIREFLY10` (`/(?:rolled map|dawn)/`)
-  - `Fate/Grand Order` (20컷): `SABER01` (`/artoria pendragon/`)
-- **인덱스·순서 보호**: `rin` 0–2번 `RIN31/33/32`, `sena` 0번 `SENA01`, `prettyline.random` 전신 순서 `['PRETTY03', 'PRETTY05', 'PRETTY08', 'PRETTY10', 'PRETTYA05', 'PRETTYA08', 'PRETTYA10', 'PRETTYA11', 'PRETTYA12', 'PRETTYA13']` 유지.
-- **배포 전 필수 체크**: `node --check src/prompts.js src/app.js tests/studio.test.mjs` 통과, 중복 ID·본문 0건, 438개 애니 카드 전체 헤더·테일 정규식 일치 확인.
+  - `젠레스 존 제로` (42컷): `ELLEN01` (`/Frost blooms along her path/`), `ELLEN10` (`/(?:tiny shark|condensation)/`)
+  - `붕괴: 스타레일` (53컷): `FIREFLY01` (`/SAM armor/`), `FIREFLY10` (`/(?:rolled map|dawn)/`)
+  - `Fate/Grand Order` (22컷): `SABER01` (`/artoria pendragon/`)
+- **인덱스·순서 보호**: `rin` 0–2번 `RIN31/33/32`, `sena` 0번 `SENA01`, `prettyline.random` 전신 순서 `['PRETTY03', 'PRETTY05', 'PRETTY08', 'PRETTY10', 'PRETTYA05', 'PRETTYA08', 'PRETTYA10', 'PRETTYA11', 'PRETTYA12', 'PRETTYA13', 'PRETTYA18', 'PRETTYA19', 'PRETTYA23']`(13장) 유지.
+- **배포 전 필수 체크**: `node --check src/prompts.js src/app.js tests/studio.test.mjs` 통과, 중복 ID·본문 0건, 468개 애니 카드 전체 헤더·테일 정규식 일치 확인.
