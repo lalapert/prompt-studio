@@ -69,7 +69,7 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
     nodes => nodes.map(node => node.getAttribute('src') ?? node.getAttribute('href'))
   );
   assert.deepEqual(assets.map(name => name.replace(/\.[a-f0-9]{12}(?=\.)/, '.hash')), [
-    './styles.hash.css', './prompts.hash.js', './app.hash.js'
+    './styles.hash.css', './prompts.hash.js', './prompts-adult.hash.js', './app.hash.js'
   ]);
   assert.equal(await page.locator('#prompt-grid').evaluate(el => getComputedStyle(el).display), 'grid');
   assert.equal(await page.locator('#add-prompt-modal').isVisible(), false);
@@ -570,4 +570,50 @@ test('두 탭에서 카드와 체크를 저장하고 새로고침해도 각 변�
   assert.match(await page.locator('#active-section-title').innerText(), /민티/);
   assert.equal(await added.getByRole('checkbox').isChecked(), true);
   assert.equal(await page.locator('#prompt-grid article').count(), 158);
+});
+
+test('성인 토글을 켜면 성인 카드만, 끄면 일반 카드만 보이고 설정이 남는다', async t => {
+  const context = await openContext(t);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+  const toggle = page.locator('#adult-toggle');
+  assert.equal(await toggle.getAttribute('aria-checked'), 'false');
+  assert.equal(await page.locator('#prompt-grid article').count(), 170);
+
+  await toggle.click();
+  assert.equal(await toggle.getAttribute('aria-checked'), 'true');
+  const adultIds = await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts();
+  assert.equal(adultIds.length, 52);
+  assert(adultIds.every(id => /^SA\d{2}$/.test(id)));
+  assert.deepEqual(
+    await page.locator('#style-picker button').evaluateAll(nodes => nodes.map(node => node.value)),
+    ['semireal', 'lineart', 'prettyline', 'anime']
+  );
+  const adultBody = await card(page, 'SA45').locator('.prompt-box').innerText();
+
+  await page.locator('#prompt-grid article').first().locator('input[type="checkbox"]').check();
+  await page.locator('#style-picker button[value="anime"]').click();
+  assert.match(await page.locator('#recipe-negative-text').innerText(), /\bcensored\b/);
+  assert.doesNotMatch(await page.locator('#recipe-negative-text').innerText(), /nipples/);
+  const works = await page.locator('#actor-picker button').allInnerTexts();
+  assert(!works.includes('블루 아카이브'));
+
+  await page.reload();
+  assert.equal(await toggle.getAttribute('aria-checked'), 'true');
+  await toggle.click();
+  assert.equal(await toggle.getAttribute('aria-checked'), 'false');
+  assert.match(await page.locator('#recipe-negative-text').innerText(), /nipples, areolae/);
+  assert.doesNotMatch(await page.locator('#recipe-negative-text').innerText(), /\bcensored\b/);
+  assert((await page.locator('#actor-picker button').allInnerTexts()).includes('블루 아카이브'));
+
+  await selectSection(page, 'semireal', 'SERA (반실사 MAIN OC)');
+  assert.equal(await page.locator('#prompt-grid article').count(), 170);
+  assert.equal(await page.locator('#collected-count').innerText(), '0');
+  const generalBody = await card(page, 'SA45').locator('.prompt-box').innerText();
+  assert.notEqual(generalBody, adultBody);
+  assert.match(generalBody, /tasteful non-explicit gravure framing/);
+  assert.doesNotMatch(generalBody, /\b(nude|naked|wearing nothing)\b/i);
+  assert.deepEqual(errors, []);
 });

@@ -123,6 +123,18 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
 - **액체 규칙 (v28)**: 발·입·손에 묻거나 흐르는 액체는 `clear, thin liquid`(투명하고 묽은 액체)로만 쓴다. 우유·로션·크림·아이스크림·연유·요거트·시럽·침 같은 정체나 출처 소품(병, 아이스바, 콘)은 쓰지 않는다. 제목도 `투명한 액체`로 쓴다.
 - **같은 장면 반복 금지 (v28)**: 비슷한 장면은 괜찮지만 같은 장면을 다른 캐릭터에 그대로 복사하지 않는다. 같은 소재라도 구도(카메라 높이·방향), 소품, 배경, 포즈 중 최소 두 가지를 바꾸고, 제목 꼬리도 겹치지 않게 쓴다. 문틈·커튼 장면은 소품의 위치(커튼 밑단 아래 맨발과 남자 구두, 세면대 위 칫솔 두 개처럼)를 화면 안 어디에 두는지 적는다. 숨는 장면은 정면 `쉿` 얼굴만 남기지 말고, 틈으로 무언가를 훔쳐보는 옆모습처럼 상황이 읽히게 쓴다. 검수는 본문 8단어 묶음 겹침과 화풍 문구를 뺀 최장 공통 구절(90자 이상)로 한다. 원작 미성년 캐릭터의 기존 카드 19장은 손대지 않는다.
 
+### 7-1. 일반·성인 모드 분리 (v29)
+
+- **구조**: 화면 오른쪽 위 `성인` 토글로 모드를 바꾼다. 일반 카드는 `src/prompts.js`(`PROMPT_CATALOG`, `WORK_CATALOG`), 성인 카드는 `src/prompts-adult.js`(`ADULT_PROMPT_CATALOG`, `ADULT_WORK_CATALOG`)에 둔다. 성인 모드에서는 성인 카드만, 일반 모드에서는 일반 카드만 보인다. 성인 카드가 없는 화풍(한국인, 시네마틱)과 작품은 성인 모드 메뉴에서 빠진다.
+- **성인 카드**: v28까지의 `유혹구도` 카드 545장을 본문 그대로 복사했다. ID는 일반 카드와 같고, 체크 기록은 `adult:` 접두어로 따로 저장한다. 원작 미성년 캐릭터 카드 19장은 성인 카탈로그에 넣지 않는다.
+- **일반 카드의 가림**: 같은 545장의 일반 버전은 아래처럼 바꿨다. Krea2 화풍은 네거티브가 없으므로 본문으로만 가린다.
+  - **A · 물건으로 감싸기**: 시트·이불·수건·커튼 같은 불투명한 물건을 겨드랑이부터 무릎까지 감아 양팔 아래로 단단히 고정한다. 끝에 `tasteful non-explicit gravure framing, her chest and hips fully covered by the <물건>`.
+  - **C · 튜브톱 + 불투명 팬티**: `fitted strapless bandeau tube top and high-waisted opaque briefs`. 열린 셔츠·후드·앞치마는 그 위에 남긴다. 끝에 `tasteful non-explicit gravure framing, the tube top and briefs stay fully in place`.
+  - **옷을 입은 카드**(란제리, 비키니, 바디수트, 드레스 등): 본문 끝에 `tasteful non-explicit gravure framing, her outfit stays fully in place with opaque fabric over her chest and hips`만 붙인다.
+  - 일반 버전 본문에는 `nude`, `naked`, `wearing nothing`, `topless`, `bottomless`, `no bra` 같은 단어를 쓰지 않는다.
+- **애니 네거티브**: 성인 모드는 기존 네거티브를 그대로 쓴다. 일반 모드는 `censored`를 빼고 `nipples, areolae, nude, completely nude, topless, bottomless, pussy, genitals, pubic hair, exposed crotch`를 더한다(`src/app.js`의 `GENERAL_NEGATIVE_EXTRA`).
+- **새 유혹 카드를 쓸 때**: 성인 버전은 `prompts-adult.js`에, 같은 ID의 일반 버전(A·C 또는 잠금 문구)은 `prompts.js`에 함께 넣는다. 성인 전용으로만 쓰는 카드는 `prompts-adult.js`에만 넣어도 된다.
+
 ## 8. 캐릭터 제약 · 금지 패턴
 
 1. **수영복 금지 캐릭터**: `REZE`(레제)와 `MAKIMA`(마키마)에는 수영복(swimsuit, bikini 등)을 쓰지 않는다.

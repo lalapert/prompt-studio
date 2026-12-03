@@ -77,6 +77,8 @@ const SECTIONS = {
 const WORK_STYLES = ["cinematic", "anime"];
 const NEW_WORK_TARGET = "new-work";
 const WORKS_BY_ID = Object.fromEntries(WORK_CATALOG.map(work => [workId(work.title), work]));
+const ADULT_WORKS_BY_ID = Object.fromEntries(ADULT_WORK_CATALOG.map(work => [workId(work.title), work]));
+const GENERAL_NEGATIVE_EXTRA = "nipples, areolae, nude, completely nude, topless, bottomless, pussy, genitals, pubic hair, exposed crotch";
 
 const SHOT_LABELS = {
   closeup: "클로즈업",
@@ -90,7 +92,8 @@ const STORAGE_KEYS = {
   navigation: "sera_studio_nav_v3",
   models: "sera_studio_models_v1",
   prompts: "sera_studio_custom_prompts_v3",
-  checked: "sera_studio_checked_v2"
+  checked: "sera_studio_checked_v2",
+  adult: "sera_studio_adult_v1"
 };
 
 const STYLE_RECIPES = {
@@ -178,6 +181,7 @@ const STYLE_RECIPES = {
 const state = {
   style: "semireal",
   section: "sera",
+  adult: false,
   lastSections: {},
   filter: "all",
   search: "",
@@ -191,14 +195,25 @@ function workId(title) {
   return "work:" + title.normalize("NFC").trim().replace(/\s+/g, " ").toLowerCase();
 }
 
-function getSections(style, includeOtherStyles = false) {
-  if (!WORK_STYLES.includes(style)) return SECTIONS[style];
+function hasCustomPrompts(style, target, adult = state.adult) {
+  return state.customPrompts.some(prompt => prompt.style === style && prompt.target === target && !!prompt.adult === adult);
+}
 
-  const sections = { ...SECTIONS[style] };
-  for (const [id, work] of Object.entries(WORKS_BY_ID)) {
+function getSections(style, includeOtherStyles = false) {
+  const adultOnly = state.adult && !includeOtherStyles;
+  const base = adultOnly
+    ? Object.fromEntries(Object.entries(SECTIONS[style]).filter(([id]) =>
+      ADULT_PROMPT_CATALOG[style]?.[id]?.length || hasCustomPrompts(style, id)))
+    : SECTIONS[style];
+  if (!WORK_STYLES.includes(style)) return base;
+
+  const sections = { ...base };
+  const works = adultOnly ? ADULT_WORKS_BY_ID : WORKS_BY_ID;
+  for (const [id, work] of Object.entries(works)) {
     if (includeOtherStyles || work[style]?.length) sections[id] = work;
   }
-  for (const { style: promptStyle, target, workTitle } of state.customPrompts) {
+  for (const { style: promptStyle, target, workTitle, adult } of state.customPrompts) {
+    if (adultOnly && !adult) continue;
     if (workTitle && (promptStyle === style || includeOtherStyles)) {
       sections[target] ??= WORKS_BY_ID[target] ?? { title: workTitle };
     }
@@ -255,6 +270,7 @@ function loadState() {
   state.customModels = readModels();
   state.customPrompts = readPrompts();
   state.checked = readChecks();
+  state.adult = readStored(STORAGE_KEYS.adult) === true;
 
   const saved = readStored(STORAGE_KEYS.navigation);
   if (!saved || !Object.hasOwn(SECTIONS, saved.style)) return;
@@ -291,8 +307,11 @@ function toggleMobileSidebar(force) {
 
 function getPrompts(style, section) {
   const target = style === "semireal" && !Object.hasOwn(SECTIONS[style], section) ? "sera" : section;
-  const userAdded = state.customPrompts.filter(prompt => prompt.style === style && prompt.target === target);
-  const builtIn = WORKS_BY_ID[target]?.[style] ?? PROMPT_CATALOG[style][target] ?? [];
+  const userAdded = state.customPrompts.filter(prompt =>
+    prompt.style === style && prompt.target === target && !!prompt.adult === state.adult);
+  const builtIn = state.adult
+    ? ADULT_WORKS_BY_ID[target]?.[style] ?? ADULT_PROMPT_CATALOG[style]?.[target] ?? []
+    : WORKS_BY_ID[target]?.[style] ?? PROMPT_CATALOG[style][target] ?? [];
   return [...userAdded, ...builtIn];
 }
 
@@ -301,7 +320,34 @@ function getCurrentPrompts() {
 }
 
 function getActiveRecipe() {
-  return SECTIONS[state.style][state.section]?.recipe ?? STYLE_RECIPES[state.style];
+  const recipe = SECTIONS[state.style][state.section]?.recipe ?? STYLE_RECIPES[state.style];
+  if (state.adult || !recipe.negative) return recipe;
+  const negative = recipe.negative.replace(/,\s*censored\b/, "");
+  return { ...recipe, negative: `${negative}, ${GENERAL_NEGATIVE_EXTRA}` };
+}
+
+function checkKey(promptId) {
+  return `${state.adult ? "adult:" : ""}${state.section}_${state.style}_${promptId}`;
+}
+
+function setAdultMode(adult) {
+  if (adult === state.adult) return;
+  state.adult = adult;
+  state.filter = "all";
+  writeStored(STORAGE_KEYS.adult, adult);
+  renderAll();
+  showToast(adult ? "성인 프롬프트만 표시합니다." : "일반 프롬프트만 표시합니다.");
+}
+
+function renderAdultToggle() {
+  for (const button of document.querySelectorAll("[data-adult-toggle]")) {
+    button.setAttribute("aria-checked", String(state.adult));
+    button.querySelector("[data-adult-label]").textContent = state.adult ? "성인 ON" : "성인 OFF";
+  }
+}
+
+function getVisibleStyles() {
+  return Object.keys(STYLE_RECIPES).filter(style => !state.adult || Object.keys(getSections(style)).length);
 }
 
 function buildFullPrompt(item) {
@@ -409,7 +455,7 @@ function renderPicker(id, items, selected, onSelect) {
 
 function renderNavigation(sections) {
   const { style, section } = state;
-  const styles = Object.entries(STYLE_RECIPES).map(([id, recipe]) => [id, recipe.label]);
+  const styles = getVisibleStyles().map(id => [id, STYLE_RECIPES[id].label]);
   const targets = Object.entries(sections).map(([id, target]) => [id, target.title]);
   if (style === "semireal") {
     targets.push(...state.customModels.map(model => [model.id, model.name]));
@@ -491,7 +537,7 @@ function getFilteredPrompts() {
     if (Object.hasOwn(SHOT_LABELS, state.filter) && item.shot !== state.filter) return false;
     if (state.filter.startsWith("cat:") && item.category !== state.filter.slice(4)) return false;
 
-    const key = `${state.section}_${state.style}_${item.id}`;
+    const key = checkKey(item.id);
     if (onlyUnchecked && state.checked[key]) return false;
 
     if (state.search) {
@@ -507,7 +553,7 @@ function updateProgress() {
   let total = 0, closeup = 0, upper = 0, full = 0;
   const goal = list.length || 1;
   list.forEach(item => {
-    const key = `${state.section}_${state.style}_${item.id}`;
+    const key = checkKey(item.id);
     if (state.checked[key]) {
       total++;
       if (item.shot === "closeup") closeup++;
@@ -527,7 +573,7 @@ function updateProgress() {
 
 function toggleCheck(promptId) {
   const checked = readChecks();
-  const key = `${state.section}_${state.style}_${promptId}`;
+  const key = checkKey(promptId);
   if (checked[key]) delete checked[key];
   else checked[key] = true;
   if (writeStored(STORAGE_KEYS.checked, checked)) state.checked = checked;
@@ -537,7 +583,7 @@ function toggleCheck(promptId) {
 
 function resetProgress() {
   const checked = readChecks();
-  const prefix = `${state.section}_${state.style}_`;
+  const prefix = checkKey("");
   Object.keys(checked).forEach(key => { if (key.startsWith(prefix)) delete checked[key]; });
   if (!writeStored(STORAGE_KEYS.checked, checked)) return;
   state.checked = checked;
@@ -569,7 +615,7 @@ function renderPrompts() {
   }
 
   grid.innerHTML = list.map(item => {
-    const key = `${state.section}_${state.style}_${item.id}`;
+    const key = checkKey(item.id);
     const isChecked = !!state.checked[key];
     const fullPrompt = buildFullPrompt(item);
     const shotLabel = SHOT_LABELS[item.shot];
@@ -699,7 +745,7 @@ function exportPrompts() {
   const blob = new Blob([lines.join("\n")], { type: "text/plain;charset=utf-8" });
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
-  a.href = url; a.download = `${state.style}_${section.replace(/[<>:"/\\|?*]/g, "_")}_prompts.txt`;
+  a.href = url; a.download = `${state.adult ? "adult_" : ""}${state.style}_${section.replace(/[<>:"/\\|?*]/g, "_")}_prompts.txt`;
   document.body.appendChild(a); a.click(); document.body.removeChild(a); URL.revokeObjectURL(url);
   showToast(`${list.length}개 프롬프트를 TXT로 저장했습니다.`);
 }
@@ -764,6 +810,7 @@ function submitNewPrompt(e) {
   const id = "MY-" + crypto.randomUUID();
   const prompt = { id, style, target, title, category: "직접 추가", shot, ratio, tags, body, isCustom: true };
   if (workTitle) prompt.workTitle = workTitle;
+  if (state.adult) prompt.adult = true;
   const prompts = [prompt, ...readPrompts()];
   if (!writeStored(STORAGE_KEYS.prompts, prompts)) return;
   state.customPrompts = prompts;
@@ -815,6 +862,12 @@ function escapeHtml(str) {
 }
 
 function renderAll() {
+  const visibleStyles = getVisibleStyles();
+  if (!visibleStyles.includes(state.style)) {
+    state.style = visibleStyles[0];
+    state.section = state.lastSections[state.style];
+    state.filter = "all";
+  }
   const { style } = state;
   const sections = getSections(style);
   const isCustomModel = style === "semireal" && state.customModels.some(model => model.id === state.section);
@@ -823,6 +876,7 @@ function renderAll() {
     state.filter = "all";
   }
   state.lastSections[style] = state.section;
+  renderAdultToggle();
   renderNavigation(sections);
   renderHeaderAndRecipe(sections[state.section]);
   renderFilters();
@@ -838,6 +892,10 @@ window.addEventListener("storage", event => {
     state.checked = readChecks();
     updateProgress();
     renderPrompts();
+  } else if (event.key === STORAGE_KEYS.adult) {
+    state.adult = readStored(STORAGE_KEYS.adult) === true;
+    state.filter = "all";
+    renderAll();
   } else if (event.key === STORAGE_KEYS.prompts || event.key === STORAGE_KEYS.models) {
     state.customPrompts = readPrompts();
     state.customModels = readModels();
