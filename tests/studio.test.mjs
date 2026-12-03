@@ -136,29 +136,47 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
   const works = [
     ['장송의 프리렌', 'FRIEREN', [/hexagonal barrier/, /wildflowers/], [/broken parapet/, /S-shaped path/]],
     ['체인소 맨', 'REZE', [/sugar cube/, /(?:flare|spray)/], [/slow, sleepy smile/, /burst of fireworks/]],
-    ['단다단', 'MOMO', [/jade psychic glow/, /(?:races|moving shadow)/], [/pale jade spark/, /pedestrian overpass/]],
     ['젠레스 존 제로', 'ELLEN', [/Frost blooms along her path/, /(?:tiny shark|condensation)/], [/sliding wave of ice/, /tiny shark in the condensation/]],
     ['붕괴: 스타레일', 'FIREFLY', [/SAM armor/, /(?:rolled map|dawn)/], [/helm plates/, /stone causeway at dawn/]]
   ];
   const workTitles = works.map(([title]) => title);
   const addedWorks = [
-    ['Fate/Grand Order', 20, ['세이버', 10, 'CINE-ALTRIA01', /Excalibur/], ['잔느 얼터', 10, 'CINE-JEANNE01', /Avenger armor/]],
-    ['승리의 여신: 니케', 20, ['라피', 10, 'CINE-RAPI01', /Outpost service door/], ['아니스', 10, 'CINE-ANIS01', /last soda/]],
+    ['Fate/Grand Order', 25, ['세이버', 10, 'CINE-ALTRIA01', /Excalibur/], ['잔느 얼터', 10, 'CINE-JEANNE01', /Avenger armor/], ['이슈타르', 5, 'CINE-ISHTAR01', /Maanna/]],
     ['신세기 에반게리온', 20, ['레이', 10, 'CINE-REI01', /Unit-00/], ['아스카', 10, 'CINE-ASUKA01', /Unit-02/]],
     ['스파이 패밀리', 5, ['요르 포저', 5, 'CINE-YOR01', /Thorn Princess/]],
-    ['니어: 오토마타', 5, ['2B', 5, 'CINE-2B01', /Virtuous Contract/]],
-    ['원신', 5, ['라이덴 쇼군', 5, 'CINE-RAIDEN01', /Engulfing Lightning/]],
-    ['달링 인 더 프랑키스', 5, ['제로투', 5, 'CINE-ZEROTWO01', /sakura trees/]]
+    ['원신', 10, ['라이덴 쇼군', 5, 'CINE-RAIDEN01', /Engulfing Lightning/], ['푸리나', 5, 'CINE-FURINA01', /Opera Epiclese/]],
+    ['달링 인 더 프랑키스', 5, ['제로투', 5, 'CINE-ZEROTWO01', /sakura trees/]],
+    ['귀멸의 칼날', 10, ['코쵸우 시노부', 5, 'CINE-SHINOBU01', /wisteria/], ['칸로지 미츠리', 5, 'CINE-MITSURI01', /nichirin/]],
+    ['바이올렛 에버가든', 5, ['바이올렛 에버가든', 5, 'CINE-VIOLET01', /parasol/]],
+    ['최애의 아이', 5, ['호시노 아이', 5, 'CINE-AI01', /star highlights/]],
+    ['진격의 거인', 5, ['미카사 아커만', 5, 'CINE-MIKASA01', /ODM/]],
+    ['공각기동대', 5, ['쿠사나기 모토코', 5, 'CINE-MOTOKO01', /megacity/]],
+    ['약사의 혼잣말', 5, ['마오마오', 5, 'CINE-MAOMAO01', /emerald elixir/]],
+    ['카우보이 비밥', 5, ['페이 발렌타인', 5, 'CINE-FAYE01', /jazz-noir/]],
+    ['주술회전', 10, ['젠인 마키', 5, 'CINE-MAKI01', /Split Soul Katana/], ['쿠기사키 노바라', 5, 'CINE-NOBARA01', /Shibuya/]],
+    ['명일방주', 10, ['텍사스', 5, 'CINE-TEXAS01', /Siracusan/], ['수르트', 5, 'CINE-SURTR01', /Laevateinn/]],
+    ['소드 아트 온라인', 5, ['아스나', 5, 'CINE-SAO_ASUNA01', /Lambent Light/]],
+    ['페르소나 5', 5, ['니지마 마코토', 5, 'CINE-MAKOTO01', /Johanna/]],
+    ['파이널 판타지 VII', 5, ['티파 록하트', 5, 'CINE-TIFA01', /Midgar/]]
   ];
-  const addedTitles = addedWorks.map(([title]) => title);
+  const addedAnimeTitles = ['원신', '최애의 아이', '블루 아카이브', '봇치 더 록!', '그 비스크 돌은 사랑을 한다', '리코리스 리코일'];
+  const animeOnlyTitles = ['블루 아카이브', '봇치 더 록!', '그 비스크 돌은 사랑을 한다', '리코리스 리코일'];
+  const addedCineTitles = addedWorks.map(([title]) => title);
+  const allTargetTitles = [
+    ...workTitles,
+    'Fate/Grand Order', '신세기 에반게리온', '스파이 패밀리', '원신', '달링 인 더 프랑키스',
+    '귀멸의 칼날', '바이올렛 에버가든', '최애의 아이', '진격의 거인',
+    ...animeOnlyTitles,
+    '공각기동대', '약사의 혼잣말', '카우보이 비밥', '주술회전', '명일방주', '소드 아트 온라인', '페르소나 5', '파이널 판타지 VII'
+  ];
   for (const [style, ids, prefix, signature] of [
     ['cinematic', ['CINE01', 'CINE02'], 'CINE-', /^masterpiece, very aesthetic, cinematic semi-realistic anime illustration\..*directional light, dimensional shadows/],
-    ['anime', ['ANIME01', 'ANIME02', 'ANIME03'], '', /^masterpiece, best quality, 1girl, solo,.*clean cel shading/]
+    ['anime', ['ANIME01', 'ANIME02', 'ANIME03', 'ANIME04', 'ANIME05', 'ANIME06', 'ANIME07', 'ANIME08', 'ANIME09', 'ANIME10', 'ANIME11', 'ANIME12', 'ANIME13'], '', /^masterpiece, best quality, 1girl, solo,.*clean cel shading/]
   ]) {
     await selectSection(page, style, /^Others/);
     const picker = page.getByRole('group', { name: '작품', exact: true });
     assert.deepEqual(await picker.getByRole('button').allTextContents(),
-      style === 'cinematic' ? ['Others', ...workTitles, ...addedTitles] : ['Others', ...workTitles]);
+      style === 'cinematic' ? ['Others', ...workTitles, ...addedCineTitles] : ['Others', ...workTitles, ...addedAnimeTitles]);
     assert.equal(await page.locator('#active-section-title').innerText(), 'Others');
     assert.equal(await page.locator('#prompt-grid article').count(), ids.length);
     for (const id of ids) {
@@ -169,7 +187,7 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
     await page.getByRole('button', { name: /새 프롬프트 직접 추가/ }).click();
     assert.equal(await page.locator('#np-style').inputValue(), style);
     assert.equal(await page.locator('#np-target').inputValue(), 'others');
-    assert.deepEqual(await page.locator('#np-target option').allTextContents(), ['Others', ...workTitles, ...addedTitles, '+ 새 작품 등록']);
+    assert.deepEqual(await page.locator('#np-target option').allTextContents(), ['Others', ...allTargetTitles, '+ 새 작품 등록']);
     assert.equal(await page.getByLabel('작품명', { exact: true }).isVisible(), false);
     await page.locator('#add-prompt-modal button').first().click();
 
@@ -178,7 +196,7 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
       assert.equal(await page.locator('#active-section-title').innerText(), title);
       const bodies = await page.locator('#prompt-grid article .prompt-box p').allTextContents();
       const expectedCount = style === 'cinematic'
-        ? ({ FRIEREN: 11, REZE: 16, ELLEN: 11 }[character] ?? 10)
+        ? ({ FRIEREN: 16, REZE: 21, ELLEN: 16, FIREFLY: 15 }[character] ?? 10)
         : 10;
       assert.equal(bodies.length, expectedCount);
       assert.equal(new Set(bodies).size, expectedCount);
@@ -219,11 +237,11 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
 
   const recipe = await page.locator('#recipe-grid').innerText();
   assert.doesNotMatch(recipe, /노바|Nova/i);
-  assert.match(recipe, /무검열_원옵세션\.safetensors/);
-  assert.match(recipe, /애니 전용 디테일조절 \(1\.0\)/);
+  assert.match(recipe, /애니\(Anima\)_보석광택_호세키\.safetensors/);
+  assert.match(recipe, /애니대비강화_카비스_밸런스\.safetensors/);
   assert.equal(await page.locator('#recipe-enhance-badge').isVisible(), false);
 
-  const negative = 'worst quality, low quality, blurry, jpeg artifacts, lowres';
+  const negative = 'worst quality, low quality, jpeg artifacts, signature, sepia, fewer digits, extra digits, bad hands, bad anatomy, watermark, censored, score_1, score_2, score_3';
   await page.getByRole('button', { name: '네거티브 복사' }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, negative);
   const firstCard = card(page, 'FIREFLY01');
@@ -236,7 +254,7 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
     page.getByRole('button', { name: 'TXT 저장' }).click()
   ]);
   const exported = await readFile(await download.path(), 'utf8');
-  assert.match(exported, /^# 애니 일러스트 \(보류\) - 붕괴: 스타레일 \(10개\)/);
+  assert.match(exported, /^# 애니 일러스트 \(Anima\) - 붕괴: 스타레일 \(10개\)/);
   assert.ok(exported.includes(`## 네거티브 프롬프트\n${negative}\n`));
   assert.ok(exported.includes(positive));
 

@@ -160,18 +160,18 @@ const STYLE_RECIPES = {
     tip: "작품 카드는 단일 물리 광원과 동적 구도, 재질별 반사광을 사용합니다. SERA LoRA를 끄고 본문 전체를 Positive에 붙이세요."
   },
   anime: {
-    label: "애니 일러스트 (보류)",
-    title: "원옵세션 (Anima) · ComfyUI",
+    label: "애니 일러스트 (Anima)",
+    title: "Hoseki - LustrousMix [Anima v1.0] · ComfyUI 확정 세팅",
     items: [
-      { k: "확산 모델", v: "애니(Anima)_무검열_원옵세션.safetensors" },
+      { k: "확산 모델", v: "애니(Anima)_보석광택_호세키.safetensors" },
       { k: "CLIP · stable_diffusion", v: "qwen_3_06b_base.safetensors" },
       { k: "VAE", v: "애니(Anima)전용_색감보정VAE.safetensors" },
-      { k: "LoRA", v: "애니 전용 디테일조절 (1.0)" },
-      { k: "스텝 / CFG / 샘플러", v: "사용 중인 원옵세션 워크플로 설정 유지" },
-      { k: "기본 해상도 / 업스케일", v: "832×1248 · 4배 애니샤프 (선택)" }
+      { k: "추천 LoRA", v: "애니대비강화_카비스_밸런스.safetensors (0.65~0.80) · 애니스크린캡_화풍_v5.safetensors (0.5 · 선택)" },
+      { k: "스텝 / CFG / 샘플러", v: "24 steps · CFG 4.5 · ER SDE 또는 Euler a" },
+      { k: "기본 해상도 / 업스케일", v: "832×1248 · 4배 애니샤프 + ADetailer 권장" }
     ],
-    tip: "작품 카드는 가는 색선, 또렷한 셀 명암, 맑은 반사광을 사용합니다. 본문 전체를 Positive에 붙이세요. Others의 화풍 문구는 시험할 장면에 붙여 쓸 수 있습니다.",
-    negative: "worst quality, low quality, blurry, jpeg artifacts, lowres"
+    tip: "한난 대비(강한 백색 역광 + 차가운 청보라 그림자)와 Cabyss LoRA(0.65~0.8)를 조합하면 투명한 글로우 색감이 살아납니다. 본문 전체를 Positive에 붙이세요.",
+    negative: "worst quality, low quality, jpeg artifacts, signature, sepia, fewer digits, extra digits, bad hands, bad anatomy, watermark, censored, score_1, score_2, score_3"
   }
 };
 
