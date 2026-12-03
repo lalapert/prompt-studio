@@ -32,4 +32,5 @@
 - **뭉개짐 · 플라스틱 광택 방지 원칙**:
   - Turbo(8스텝)에서 `SERA` LoRA와 `마스터피스`/`멜랑콜리`를 동시에 높게 걸지 말 것(총 LoRA 가중치 합이 과도하면 눈 밑 붉은 번짐·피부 플라스틱 광택·선 얼룩 발생).
   - `SERA` LoRA를 켠 상태에서는 프롬프트에서 `NijiSIS` 및 긴 외형 묘사(`glossy ivory skin`, `ruby eyes` 등)를 제거하고 짧게 입력할 것.
+  - **현재 운용 (v31)**: `SERA_krea2_v1`은 학습이 잘못돼 쓰지 않는다. 앱의 세라 카드는 모두 LoRA 없이 쓰는 카드다(트리거 없음, NijiSIS·긴 외형 블록 유지). LoRA용 짧은 카드로 바꾸지 말 것. 다시 학습하면 그때 LoRA용 카드를 따로 만든다.
   - 애니 프롬프트를 Krea2 반실사로 변환할 때는 `luminous skin`, `translucent skin`, `glossy`, `Dazzling rim lighting` 태그를 제거하고 매트 피부 앵커(`natural soft matte skin ... no plastic sheen, no oily skin.`)를 적용할 것.
