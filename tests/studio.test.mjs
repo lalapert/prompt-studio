@@ -171,7 +171,7 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
   ];
   for (const [style, ids, prefix, signature] of [
     ['cinematic', ['CINE01', 'CINE02'], 'CINE-', /^masterpiece, very aesthetic, cinematic semi-realistic anime illustration\..*directional light, dimensional shadows/],
-    ['anime', ['ANIME01', 'ANIME02', 'ANIME03', 'ANIME04', 'ANIME05', 'ANIME06', 'ANIME07', 'ANIME08', 'ANIME09', 'ANIME10', 'ANIME11', 'ANIME12', 'ANIME13'], '', /^masterpiece, best quality, 1girl, solo,.*clean cel shading/]
+    ['anime', ['ANIME01', 'ANIME02', 'ANIME03', 'ANIME04', 'ANIME05', 'ANIME06', 'ANIME07', 'ANIME08', 'ANIME09', 'ANIME10', 'ANIME11', 'ANIME12', 'ANIME13'], '', /^masterpiece, best quality, 1girl, solo,.*soft painterly anime shading/]
   ]) {
     await selectSection(page, style, /^Others/);
     const picker = page.getByRole('group', { name: '작품', exact: true });

@@ -166,11 +166,11 @@ const STYLE_RECIPES = {
       { k: "확산 모델", v: "애니(Anima)_보석광택_호세키.safetensors" },
       { k: "CLIP · stable_diffusion", v: "qwen_3_06b_base.safetensors" },
       { k: "VAE", v: "애니(Anima)전용_색감보정VAE.safetensors" },
-      { k: "추천 LoRA", v: "애니대비강화_카비스_밸런스.safetensors (0.65~0.80) · 애니스크린캡_화풍_v5.safetensors (0.5 · 선택)" },
+      { k: "추천 LoRA", v: "기본 OFF 권장(호세키 단독) · 강한 대비 필요 시만 애니대비강화_카비스_밸런스.safetensors (0.25~0.35)" },
       { k: "스텝 / CFG / 샘플러", v: "24 steps · CFG 4.5 · ER SDE 또는 Euler a" },
       { k: "기본 해상도 / 업스케일", v: "832×1248 · 4배 애니샤프 + ADetailer 권장" }
     ],
-    tip: "한난 대비(강한 백색 역광 + 차가운 청보라 그림자)와 Cabyss LoRA(0.65~0.8)를 조합하면 투명한 글로우 색감이 살아납니다. 본문 전체를 Positive에 붙이세요.",
+    tip: "호세키 단독(카비스 OFF) + 부드러운 반무테 글로우 공식(soft painterly anime shading, dreamy bloom)으로 가장 투명하고 화사한 색감이 나옵니다. 본문 전체를 Positive에 붙이세요.",
     negative: "worst quality, low quality, jpeg artifacts, signature, sepia, fewer digits, extra digits, bad hands, bad anatomy, watermark, censored, score_1, score_2, score_3"
   }
 };

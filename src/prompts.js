@@ -811,143 +811,143 @@ const WORK_CATALOG = [
     "anime": [
       {
         "id": "FRIEREN01",
-        "title": "프리렌 01 · 눈보라 앞에서 펼치는 결계",
+        "title": "프리렌 01 · 노을빛 성벽 위 육각 마법 방어막",
         "category": "마법",
-        "shot": "wide",
-        "ratio": "3:2 (1248×832)",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
         "tags": [
           "프리렌",
-          "결계",
-          "붉은 목도리",
-          "설원"
+          "마법",
+          "방어막",
+          "전신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, frieren, sousou no frieren. Frieren has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. On a snowbound stone bridge she grips her low staff with her left hand and raises her right palm into a pale blue hexagonal barrier. Her cream winter coat and red scarf stand out as ice breaks into translucent shapes at the edge of the spell. In a wide three-quarter view from the bank, her boots, the arch of the bridge and the amber lamps all fit. Airy blue-white daylight and sharply drawn turquoise reflections carry across the snow."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Frieren from Sousou no Frieren, petite elven mage with long silver-white twin-tails, long pointed elf ears with red-gem drop earrings, calm translucent pale-green eyes, wearing her white and gold-trimmed high-collar mage coat with a dark striped scarf. Slight low-angle full-body shot atop a sunlit stone castle parapet as she raises her red-gemmed wooden staff. A dazzling translucent hexagonal barrier of golden-cyan runes blooms across the glowing twilight sky while wind sweeps her silver twin-tails. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "FRIEREN02",
-        "title": "프리렌 02 · 마법서에서 튀어나온 종이 새",
-        "category": "장난",
-        "shot": "closeup",
+        "title": "프리렌 02 · 푸른 달꽃밭 속 신비로운 마법 시전",
+        "category": "마법",
+        "shot": "wide",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "프리렌",
-          "윙크",
-          "마법서",
-          "종이 새"
+          "꽃밭",
+          "달빛",
+          "와이드"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, frieren, sousou no frieren. Frieren has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. At an inn table she steadies an open grimoire with her left palm and points to its margin with the right. A tiny folded paper bird springs out sideways. She gives the viewer a single playful wink, with both hands, the little bird and her face in one close view from the adjacent chair. The lantern glows through the paper wings. Lavender-blue daylight from the window adds an airy tint to the white pages and her hair."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Frieren from Sousou no Frieren, petite elven mage with long silver-white twin-tails, long pointed elf ears with red-gem drop earrings, calm translucent pale-green eyes, wearing her white and gold-trimmed high-collar mage coat with a dark striped scarf. Dreamy widescreen shot standing amid an endless moonlit meadow of glowing blue wildflowers. Luminous azure mana petals swirl upward around her staff and silver hair under a starry pastel indigo sky. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "FRIEREN03",
-        "title": "프리렌 03 · 아침 약초 가게의 저울",
-        "category": "여행",
-        "shot": "upper",
+        "title": "프리렌 03 · 햇살 서고 창가 고대 마도서 클로즈업",
+        "category": "마법서",
+        "shot": "closeup",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "프리렌",
-          "약초",
-          "시장",
-          "정면"
+          "마도서",
+          "햇살",
+          "클로즈업"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, frieren, sousou no frieren. Frieren has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. An outdoor herb stall is opening. She slides a small sprig toward a brass balance with her right hand while her left braces the brown-paper parcel at the near edge of the counter. One pan drops and she raises a doubtful eyebrow. From the other side at eye height, the view runs from hair through waist with both wrists clear. A pale awning diffuses morning sun and the bundles of leaves give her white cloak a mint-green bounce."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Frieren from Sousou no Frieren, petite elven mage with long silver-white twin-tails, long pointed elf ears with red-gem drop earrings, calm translucent pale-green eyes, wearing her white and gold-trimmed high-collar mage coat with a dark striped scarf. Airy high-key close-up beside tall sunlit library windows, leaning over an open leather grimoire with a faint fascinated smile. Overexposed golden sunbeams catch her red earrings and delicate eyelashes. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "FRIEREN04",
-        "title": "프리렌 04 · 물 위에 떠오른 징검돌",
-        "category": "마법",
-        "shot": "wide",
-        "ratio": "3:2 (1248×832)",
-        "tags": [
-          "프리렌",
-          "강물",
-          "징검돌",
-          "부감"
-        ],
-        "body": "masterpiece, best quality, 1girl, solo, frieren, sousou no frieren. Frieren has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. She stands on a broad stepping stone and watches the next flat stone rise from the shallows. Her left hand holds her staff upright away from her body and her right points a short distance over the water. A diagonal view from the bank above shows her full stance and a sequence of ripples opening across the turquoise river. Clear color planes in the water break into white caustic shapes and reflect soft blue light up into her cloak."
-      },
-      {
-        "id": "FRIEREN05",
-        "title": "프리렌 05 · 미믹 앞에서 한 번 더 고민",
-        "category": "탐험",
+        "title": "프리렌 04 · 벚꽃 흩날리는 석조 다리 위 뒤돌아봄",
+        "category": "일상",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "프리렌",
-          "보물상자",
-          "유적",
-          "코믹"
+          "벚꽃",
+          "다리",
+          "상반신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, frieren, sousou no frieren. Frieren has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. At an open ruin doorway she catches the edge of a small treasure chest lid with her left hand, keeping her staff low at the opposite hip. The chest's latch twitches. She draws her chin back and looks at it with dry suspicion. A side three-quarter crop through the knees includes both arms and the chest beside her. Pale turquoise daylight from the entrance gives the stone clean, simple color shapes, with one rosy reflection from the clasp."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Frieren from Sousou no Frieren, petite elven mage with long silver-white twin-tails, long pointed elf ears with red-gem drop earrings, calm translucent pale-green eyes, wearing her white and gold-trimmed high-collar mage coat with a dark striped scarf. Radiant golden-hour medium portrait pausing on a sunlit stone village bridge, glancing back over her shoulder with a gentle nostalgic smile as pink petals drift across her silver hair. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
+      },
+      {
+        "id": "FRIEREN05",
+        "title": "프리렌 05 · 별빛 호수 위 공중 부양 졸트라크",
+        "category": "마법",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "프리렌",
+          "졸트라크",
+          "호수",
+          "전신"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Frieren from Sousou no Frieren, petite elven mage with long silver-white twin-tails, long pointed elf ears with red-gem drop earrings, calm translucent pale-green eyes, wearing her white and gold-trimmed high-collar mage coat with a dark striped scarf. Slight low-angle full-body shot floating serenely above a mirrored starlit lake, pointing her staff forward as brilliant pale-gold and cyan Zoltraak mana rings illuminate the night mist. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "FRIEREN06",
-        "title": "프리렌 06 · 처마 밑 망원경",
+        "title": "프리렌 06 · 아침 햇살 창가 머그컵과 졸린 눈빛",
         "category": "일상",
         "shot": "closeup",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "프리렌",
-          "망원경",
-          "비",
-          "옆얼굴"
+          "창가",
+          "아침햇살",
+          "클로즈업"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, frieren, sousou no frieren. Frieren has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. Sheltering from rain, she braces a little brass telescope on the sill with her left hand and straightens its sliding section with the right. Her eyes narrow in calm concentration. A close side view at sill height shows her face, both wrists and one long elf ear against luminous rain. Blue glazing on the window casts a soft aqua wash, with warm copper reflections and thin lilac outlines around her hair."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Frieren from Sousou no Frieren, petite elven mage with long silver-white twin-tails, long pointed elf ears with red-gem drop earrings, calm translucent pale-green eyes, wearing a soft white nightgown. Cozy high-key close-up inside a bright sunlit inn room, holding a warm ceramic mug near her cheek with sleepy, half-lidded pale green eyes. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "FRIEREN07",
-        "title": "프리렌 07 · 종소리 울린 마을 광장",
-        "category": "여행",
-        "shot": "full",
+        "title": "프리렌 07 · 황금빛 억새밭 언덕의 여행 가방",
+        "category": "추억",
+        "shot": "wide",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "프리렌",
-          "광장",
-          "시계탑",
-          "아이레벨"
+          "억새밭",
+          "노을",
+          "와이드"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, frieren, sousou no frieren. Frieren has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. She crosses a stone square carrying a flat satchel in her left hand and lightly holds the edge of her cloak with her right. At a bell's first ring she tilts her face toward the tower and slows. Keep her head to toe in a crosswise eye-level view from across the square. Pale pink rooftops, a cream-colored clock face and wind-tossed blue ribbons give the clear picture several bright layers."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Frieren from Sousou no Frieren, petite elven mage with long silver-white twin-tails, long pointed elf ears with red-gem drop earrings, calm translucent pale-green eyes, wearing her white and gold-trimmed high-collar mage coat with a dark striped scarf. Sweeping widescreen shot on an autumn hillside of swaying golden pampas grass with her vintage leather suitcase beside her, warm sunset rim light haloing her flowing twin-tails. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "FRIEREN08",
-        "title": "프리렌 08 · 옥상 별자리 그리기",
-        "category": "마법",
-        "shot": "wide",
-        "ratio": "3:2 (1248×832)",
-        "tags": [
-          "프리렌",
-          "별자리",
-          "밤",
-          "와이드"
-        ],
-        "body": "masterpiece, best quality, 1girl, solo, frieren, sousou no frieren. Frieren has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. With her boots on a roof terrace, she has an open star chart braced on the waist-high railing in her left hand. Her right follows the first of several luminous points as a simple constellation forms in lavender air above her. A wide profile from across the terrace has room to show her full figure and the open night sky. Periwinkle reflections brighten her cloak against a clear blue-violet dusk."
-      },
-      {
-        "id": "FRIEREN09",
-        "title": "프리렌 09 · 첫눈 벤치의 머그컵",
-        "category": "일상",
+        "title": "프리렌 08 · 눈 내리는 밤거리 붉은 목도리와 등불",
+        "category": "겨울",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "프리렌",
-          "첫눈",
-          "정면",
-          "따뜻한 머그컵"
+          "겨울",
+          "눈",
+          "등불"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, frieren, sousou no frieren. Frieren has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. Sitting on a snowy street bench in a thick cream coat and red scarf, she cradles a steaming mug with one mitten on each side. She lifts her gaze over the rim with a quiet, curious look. Frame her directly across at seated eye height from above her hair to below both knees. Small snowflakes drift over pastel shopfronts and golden windows put soft peach bounce on the edges of the mug."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Frieren from Sousou no Frieren, petite elven mage with long silver-white twin-tails, long pointed elf ears with red-gem drop earrings, calm translucent pale-green eyes, wearing her white and gold-trimmed high-collar mage coat with a dark striped scarf. Luminous winter medium portrait wrapped in a thick crimson knit scarf holding a glowing brass lantern on a snowy cobblestone bridge, soft falling snowflakes catching warm honey light. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
-        "id": "FRIEREN10",
-        "title": "프리렌 10 · 폐광에 길을 여는 꽃빛",
-        "category": "마법",
-        "shot": "full",
+        "id": "FRIEREN09",
+        "title": "프리렌 09 · 유리창 너머 비 오는 마차 안의 옆모습",
+        "category": "감성",
+        "shot": "closeup",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "프리렌",
-          "꽃술 마법",
-          "폐광",
-          "전신"
+          "비",
+          "마차",
+          "클로즈업"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, frieren, sousou no frieren. Frieren has silver-white twintails, long pointed elf ears, green eyes and red teardrop earrings. Fine colored linework and clean cel shading with gentle gradients within the color shapes. At a mountain tunnel mouth she plants both boots on the gravel. Her right hand extends an open palm toward pale wildflowers sprouting in a line, while her left keeps the staff at her side. Her eyes soften at the first bloom. A level three-quarter shot from across the path fits her whole silhouette and the curved flowers. Mint and yellow-white reflected light spreads over the rock through crisp cel shadows."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Frieren from Sousou no Frieren, petite elven mage with long silver-white twin-tails, long pointed elf ears with red-gem drop earrings, calm translucent pale-green eyes, wearing her white and gold-trimmed high-collar mage coat with a dark striped scarf. Poetic luminous close-up beside a rain-streaked wooden carriage window at blue twilight, resting her chin lightly on one palm as silver raindrops shimmer across the glass. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
+      },
+      {
+        "id": "FRIEREN10",
+        "title": "프리렌 10 · 아침 안개 낀 꽃언덕의 환한 미소",
+        "category": "마법",
+        "shot": "wide",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "프리렌",
+          "꽃밭",
+          "아침햇살",
+          "와이드"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Frieren from Sousou no Frieren, petite elven mage with long silver-white twin-tails, long pointed elf ears with red-gem drop earrings, calm translucent pale-green eyes, wearing her white and gold-trimmed high-collar mage coat with a dark striped scarf. Radiant panoramic shot along a sunlit mountain ridge bursting with pastel blue and white wildflowers, golden morning god-rays bathing her silver hair and serene upward gaze. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       }
     ],
     "cinematic": [
@@ -1182,143 +1182,143 @@ const WORK_CATALOG = [
     "anime": [
       {
         "id": "REZE01",
-        "title": "레제 01 · 카페 마감 전 각설탕 하나",
-        "category": "1 or 2?",
-        "shot": "upper",
+        "title": "레제 01 · 햇살 카페 카운터 각설탕과 나른한 미소",
+        "category": "카페",
+        "shot": "closeup",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "레제",
           "카페",
           "각설탕",
-          "늦은 오후"
+          "클로즈업"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, reze \\(chainsaw man\\), chainsaw man. Reze has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a cafe apron over a white blouse, she props her chin on her left palm near the window and holds one sugar cube above a pink saucer with her right hand. She gives a lazy sidelong smile. The view from the next stool keeps both elbows and the cup clear through the waist. A pale striped awning diffuses the sun, with warm peach bounce across the counter and clean lavender shadows on her sleeve."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Reze from Chainsaw Man, slender alluring early-20s woman with messy dark-purple hair tied in a loose low bun with wispy bangs, luminous emerald-green eyes, with a black choker with a small thin silver metal pull-ring at her throat. Wearing her sleeveless white collared blouse and dark bow tie inside a sunlit vintage cafe. Intimate close-up leaning on the polished counter beside a porcelain cup and sugar cube, giving a slow, sleepy, playful smile in warm golden window bloom. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "REZE02",
-        "title": "레제 02 · 빗속에서 터진 섬광",
-        "category": "1 or 2?",
-        "shot": "full",
+        "title": "레제 02 · 비 오는 밤 네온 골목 투명 우산 뒤돌아봄",
+        "category": "비",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "레제",
-          "투명 우산",
-          "네온",
-          "섬광"
+          "우산",
+          "비",
+          "네온"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, reze \\(chainsaw man\\), chainsaw man. Reze has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Fine colored linework and clean cel shading with gentle gradients within the color shapes. She makes a long step through an empty rain-soaked alley in a charcoal raincoat and black boots. Her clear umbrella tilts left in her left hand while her right arm swings at her side. She glances back with a steady grin at a bright orange shockwave. A low three-quarter view from across the alley fits both boots and the whole canopy. Violet signs and bright cyan puddles frame the clean orange wave and rose-colored spray."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Reze from Chainsaw Man, slender alluring early-20s woman with messy dark-purple hair tied in a loose low bun with wispy bangs, luminous emerald-green eyes, with a black choker with a small thin silver metal pull-ring at her throat. Wearing her crisp sleeveless white shirt and dark shorts in a glistening rainy Tokyo alley at night. Over-the-shoulder medium portrait beneath a clear umbrella dripping with raindrops, neon cyan and pink bokeh reflecting in her emerald eyes. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "REZE03",
-        "title": "레제 03 · 자전거를 세운 새벽",
-        "category": "일상",
-        "shot": "full",
+        "title": "레제 03 · 한밤의 빈 수영장 달빛 수면 위 미소",
+        "category": "수영장",
+        "shot": "wide",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "레제",
-          "자전거",
-          "식료품",
-          "아침빛"
+          "수영장",
+          "달빛",
+          "와이드"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, reze \\(chainsaw man\\), chainsaw man. Reze has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a fitted navy cardigan and straight dark trousers, she slows beside a pastry shop with a bicycle. Her right hand holds the handlebar and her left carries a little paper bag low by her thigh. From the far curb at eye height, both shoes, the bicycle and a loose panel of clear sky all fit. She looks up when the shop opens. Pale straw sunlight reflects from the window into her face and the spokes."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Reze from Chainsaw Man, slender alluring early-20s woman with messy dark-purple hair tied in a loose low bun with wispy bangs, luminous emerald-green eyes, with a black choker with a small thin silver metal pull-ring at her throat. Poetic widescreen shot floating chest-deep in a quiet moonlit outdoor school pool, wet dark-purple strands framing her collarbones as shimmering turquoise water caustics dance across her tender smile. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "REZE04",
-        "title": "레제 04 · 꽃다발에서 떨어진 한 송이",
-        "category": "거리",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "tags": [
-          "레제",
-          "꽃집",
-          "꽃다발",
-          "흩날리는 꽃잎"
-        ],
-        "body": "masterpiece, best quality, 1girl, solo, reze \\(chainsaw man\\), chainsaw man. Reze has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Fine colored linework and clean cel shading with gentle gradients within the color shapes. Beside a pale outdoor flower stand, she braces a small bouquet against her left forearm and catches one loose blossom on her right palm. She gives the tilted petals a surprised look, green eyes wide. Frame to mid-thigh from the aisle at the level of the flower buckets. Keep both arms clear against light blue wrapping paper. Pink and cream petals scatter bright points of reflected color on her dark jacket."
-      },
-      {
-        "id": "REZE05",
-        "title": "레제 05 · 문 닫은 수영장에 남은 빛",
-        "category": "휴식",
-        "shot": "wide",
-        "ratio": "3:2 (1248×832)",
-        "tags": [
-          "레제",
-          "실내 수영장",
-          "물 반사",
-          "와이드"
-        ],
-        "body": "masterpiece, best quality, 1girl, solo, reze \\(chainsaw man\\), chainsaw man. Reze has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Fine colored linework and clean cel shading with gentle gradients within the color shapes. Still in a light zip jacket and joggers, she sits at the far side of an indoor pool with both hands braced on the bench beside her hips. She turns a little toward the water glowing below a row of windows. A wide view from across the pool keeps her shoes and seating visible beside the luminous water. White caustic patches and lilac ceiling reflections move across the clean turquoise tile."
-      },
-      {
-        "id": "REZE06",
-        "title": "레제 06 · 열차가 지나간 뒤",
-        "category": "여행",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "tags": [
-          "레제",
-          "승강장",
-          "바람",
-          "역광"
-        ],
-        "body": "masterpiece, best quality, 1girl, solo, reze \\(chainsaw man\\), chainsaw man. Reze has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a dark short coat, she stands behind the station line, holding a small ticket in her right hand and pressing the strap of her bag flat at her left shoulder. Wind from a passing silver train lifts loose strands from her bun. At shoulder height from across the platform, the crop through her knees catches an unreadable glance along the train. The window reflections form clean bands of mint, cream and lilac."
-      },
-      {
-        "id": "REZE07",
-        "title": "레제 07 · 바람에 밀린 간판 옆으로",
-        "category": "움직임",
+        "title": "레제 04 · 붉은 석양 기차역 플랫폼의 바람",
+        "category": "기차역",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "레제",
-          "육교",
-          "한 걸음",
-          "로우앵글"
+          "기차역",
+          "노을",
+          "전신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, reze \\(chainsaw man\\), chainsaw man. Reze has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Fine colored linework and clean cel shading with gentle gradients within the color shapes. On a pedestrian bridge, she steps sideways as a light fabric sign whips loose. Her left hand catches the rail, and her right lifts beside her ribs for balance. She wears a fitted olive jacket, dark trousers and ankle boots. The camera is across the bridge at waist height, with the sign flying away from her silhouette and both boots clearly visible. Pale teal light scatters through the fabric against a peach dusk sky."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Reze from Chainsaw Man, slender alluring early-20s woman with messy dark-purple hair tied in a loose low bun with wispy bangs, luminous emerald-green eyes, with a black choker with a small thin silver metal pull-ring at her throat. Wearing her sleeveless white blouse and dark shorts on an open sunlit commuter train platform at crimson sunset. Slight low-angle full-body shot as wind sweeps her loose purple hair against blazing orange clouds. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
-        "id": "REZE08",
-        "title": "레제 08 · 공중전화에서 끊긴 말",
-        "category": "일상",
+        "id": "REZE05",
+        "title": "레제 05 · 공중전화 부스 안 빗방울과 장난스러운 눈빛",
+        "category": "공중전화",
         "shot": "closeup",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "레제",
           "공중전화",
-          "옆얼굴",
-          "손동작"
+          "비",
+          "클로즈업"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, reze \\(chainsaw man\\), chainsaw man. Reze has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a white blouse and dark cardigan, she holds a telephone receiver to her right ear with her right hand. Her left palm holds one coin at chest height. Her eyes turn away as though she has lost her place in a sentence. A close three-quarter view through the open side of the booth includes her face and both hands. Light from the frosted glass casts pale cyan and rose bands across the blush of her cheek."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Reze from Chainsaw Man, slender alluring early-20s woman with messy dark-purple hair tied in a loose low bun with wispy bangs, luminous emerald-green eyes, with a black choker with a small thin silver metal pull-ring at her throat. Wearing her white collared blouse inside a misty glass telephone booth during an evening shower. Luminous close-up peering through rain-beaded glass with warm streetlight bokeh and a teasing half-smile. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
-        "id": "REZE09",
-        "title": "레제 09 · 동전 세탁소의 건조기",
-        "category": "일상",
+        "id": "REZE06",
+        "title": "레제 06 · 하얀 데이지 꽃다발과 새벽 햇살 골목",
+        "category": "꽃",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "레제",
-          "세탁소",
-          "따뜻한 조명",
-          "오프센터"
+          "꽃",
+          "새벽",
+          "상반신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, reze \\(chainsaw man\\), chainsaw man. Reze has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a gray ribbed sweater and dark trousers, she stands sideways by a low folding table, smoothing a towel with her right palm while her left catches the far corner. Her gaze flicks toward a finished dryer. From a few steps away, frame her from above the bun through her thighs. Clear mint and lilac circles shine in the appliance windows, with bright clean light reflected onto her face."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Reze from Chainsaw Man, slender alluring early-20s woman with messy dark-purple hair tied in a loose low bun with wispy bangs, luminous emerald-green eyes, with a black choker with a small thin silver metal pull-ring at her throat. Wearing a soft cream cardigan over her white shirt in a quiet sunlit dawn backstreet, hugging a fresh bouquet of white daisies with gentle morning bloom illuminating her emerald eyes. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
+      },
+      {
+        "id": "REZE07",
+        "title": "레제 07 · 옥상 난간 위 노을빛 실루엣과 미소",
+        "category": "옥상",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "레제",
+          "옥상",
+          "노을",
+          "전신"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Reze from Chainsaw Man, slender alluring early-20s woman with messy dark-purple hair tied in a loose low bun with wispy bangs, luminous emerald-green eyes, with a black choker with a small thin silver metal pull-ring at her throat. Wearing her sleeveless white shirt and dark shorts, slight low-angle full-body shot perched gracefully beside a sunlit concrete rooftop railing against a vast pastel coral-and-violet sunset sky. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
+      },
+      {
+        "id": "REZE08",
+        "title": "레제 08 · 여름 밤 불꽃놀이 아래 환하게 웃는 옆모습",
+        "category": "축제",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "레제",
+          "불꽃놀이",
+          "축제",
+          "클로즈업"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Reze from Chainsaw Man, slender alluring early-20s woman with messy dark-purple hair tied in a loose low bun with wispy bangs, luminous emerald-green eyes, with a black choker with a small thin silver metal pull-ring at her throat. Wearing a dark navy floral summer yukata with her purple hair pinned up softly. Luminous close-up glancing back with a radiant unguarded smile as golden and pink fireworks bloom into glowing bokeh behind her. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
+      },
+      {
+        "id": "REZE09",
+        "title": "레제 09 · 카페 창가 오후의 햇살과 커피잔",
+        "category": "카페",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "레제",
+          "카페",
+          "햇살",
+          "상반신"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Reze from Chainsaw Man, slender alluring early-20s woman with messy dark-purple hair tied in a loose low bun with wispy bangs, luminous emerald-green eyes, with a black choker with a small thin silver metal pull-ring at her throat. Wearing her white collared cafe uniform beside a bright sun-drenched window, propping her chin lightly on one palm with a warm enigmatic grin as dust motes shimmer in the light. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "REZE10",
-        "title": "레제 10 · 항구 입구에 번진 붉은 빛",
-        "category": "야경",
+        "title": "레제 10 · 밤하늘 불꽃과 스파크 속 화려한 턴",
+        "category": "축제",
         "shot": "wide",
-        "ratio": "3:2 (1248×832)",
+        "ratio": "2:3 (832×1248)",
         "tags": [
           "레제",
-          "부둣가",
-          "물보라",
-          "전신"
+          "불꽃",
+          "밤하늘",
+          "와이드"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, reze \\(chainsaw man\\), chainsaw man. Reze has green eyes and dark violet hair in a loose low bun with wispy locks around her face. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a dark coat with an ivory scarf, she stands with one boot forward on a harbor walkway. A distant flare sends a fan of spray above the far rail. Her right hand catches her loose scarf at the shoulder and her left reaches for the rail beside her. A wide side view shows both boots and the line of water behind them. Saturated coral spray and clean cyan reflections separate the dark silhouette from the colorful harbor."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Reze from Chainsaw Man, slender alluring early-20s woman with messy dark-purple hair tied in a loose low bun with wispy bangs, luminous emerald-green eyes, with a black choker with a small thin silver metal pull-ring at her throat. Wearing her sleeveless white blouse and dark shorts on a breezy summer hilltop at night, spinning gracefully with a dazzling smile as golden firework flare and sparkling embers light the sky behind her. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       }
     ],
     "cinematic": [
@@ -1348,7 +1348,7 @@ const WORK_CATALOG = [
           "비",
           "클로즈업"
         ],
-        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man, slender early-20s woman with dark purple hair tied in a loose low bun with messy face-framing bangs, luminous emerald-green eyes, wearing a black choker with a small thin silver metal pull-ring at her throat. Intimate 85mm cinematic close-up inside a dim vintage Tokyo cafe during an evening downpour. Wearing her white sleeveless collared blouse and dark bow tie, she leans forward on the wooden counter with a slow, sleepy smile, warm amber pendant light and neon rain streaks reflecting across her emerald eyes. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man, slender early-20s woman with dark purple hair tied in a loose low bun with messy face-framing bangs, luminous emerald-green eyes. Intimate 85mm cinematic close-up inside a dim vintage Tokyo cafe during an evening downpour. Wearing her white sleeveless collared blouse and dark bow tie, she leans forward on the wooden counter with a slow, sleepy smile, warm amber pendant light and neon rain streaks reflecting across her emerald eyes. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       },
       {
         "id": "CINE-REZE02",
@@ -1362,7 +1362,7 @@ const WORK_CATALOG = [
           "비",
           "뒤돌아봄"
         ],
-        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man, slender early-20s woman with dark purple hair tied in a loose low bun with messy face-framing bangs, luminous emerald-green eyes, wearing a black choker with a small thin silver metal pull-ring at her throat. Moody cinematic over-the-shoulder medium shot in a rain-drenched neon alley at night. Wearing her crisp sleeveless white shirt and dark shorts, she looks back over one shoulder beneath a clear umbrella dripping with silver raindrops, emerald eyes glowing with an enigmatic teasing smile. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man, slender early-20s woman with dark purple hair tied in a loose low bun with messy face-framing bangs, luminous emerald-green eyes. Moody cinematic over-the-shoulder medium shot in a rain-drenched neon alley at night. Wearing her crisp sleeveless white shirt and dark shorts, she looks back over one shoulder beneath a clear umbrella dripping with silver raindrops, emerald eyes glowing with an enigmatic teasing smile. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       },
       {
         "id": "CINE-REZE03",
@@ -1376,7 +1376,7 @@ const WORK_CATALOG = [
           "비",
           "네온"
         ],
-        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man, slender early-20s woman with dark purple hair tied in a loose low bun with messy face-framing bangs, luminous emerald-green eyes, wearing a black choker with a small thin silver metal pull-ring at her throat. Atmospheric cinematic portrait inside a cramped glass telephone booth during a torrential rainstorm. Fogged glass beads with crimson and cyan streetlight bokeh as she rests one shoulder against the booth frame, looking up through wet purple bangs with an irresistibly playful gaze. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man, slender early-20s woman with dark purple hair tied in a loose low bun with messy face-framing bangs, luminous emerald-green eyes, with a black choker with a small thin silver metal pull-ring at her throat. Atmospheric cinematic portrait inside a cramped glass telephone booth during a torrential rainstorm. Fogged glass beads with crimson and cyan streetlight bokeh as she rests one shoulder against the booth frame, looking up through wet purple bangs with an irresistibly playful gaze. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       },
       {
         "id": "CINE-REZE04",
@@ -1390,7 +1390,7 @@ const WORK_CATALOG = [
           "로우앵글",
           "전신"
         ],
-        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man, slender early-20s woman with dark purple hair tied in a loose low bun with messy face-framing bangs, luminous emerald-green eyes, wearing a black choker with a small thin silver metal pull-ring at her throat. Dramatic low-angle full-body shot looking up at her standing barefoot on a rain-slicked concrete rooftop parapet against a bruised violet storm sky. Her white shirt clings in the wind as one finger hooks lightly near the tiny silver pull-ring on her choker, Tokyo neon towers glowing far below. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man, slender early-20s woman with dark purple hair tied in a loose low bun with messy face-framing bangs, luminous emerald-green eyes, with a black choker with a small thin silver metal pull-ring at her throat. Dramatic low-angle full-body shot looking up at her standing barefoot on a rain-slicked concrete rooftop parapet against a bruised violet storm sky. Her white shirt clings in the wind as one finger hooks lightly near the tiny silver pull-ring on her choker, Tokyo neon towers glowing far below. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       },
       {
         "id": "CINE-REZE05",
@@ -1404,7 +1404,7 @@ const WORK_CATALOG = [
           "달빛",
           "감성"
         ],
-        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man, slender early-20s woman with dark purple hair tied in a loose low bun with messy face-framing bangs, luminous emerald-green eyes, wearing a black choker with a small thin silver metal pull-ring at her throat. Poetic widescreen cinematic film still inside an empty night pool lit only by pale moonlight and shimmering turquoise water ripples. Floating chest-deep with wet purple hair clinging to her collarbones, she tilts her head back with a quiet, fleetingly tender smile. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man, slender early-20s woman with dark purple hair tied in a loose low bun with messy face-framing bangs, luminous emerald-green eyes, with a black choker with a small thin silver metal pull-ring at her throat. Poetic widescreen cinematic film still inside an empty night pool lit only by pale moonlight and shimmering turquoise water ripples. Floating chest-deep with wet purple hair clinging to her collarbones, she tilts her head back with a quiet, fleetingly tender smile. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       },
       {
         "id": "CINE-REZE06",
@@ -1418,7 +1418,7 @@ const WORK_CATALOG = [
           "노을",
           "와이드"
         ],
-        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man, slender early-20s woman with dark purple hair tied in a loose low bun with messy face-framing bangs, luminous emerald-green eyes, wearing a black choker with a small thin silver metal pull-ring at her throat. Melancholic widescreen 35mm movie still on an open-air commuter train platform drenched in blazing crimson sunset light. A blurred silver train rushes past behind her, blowing her dark purple hair and loose ribbons wildly as she stands still with a bittersweet half-smile. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man, slender early-20s woman with dark purple hair tied in a loose low bun with messy face-framing bangs, luminous emerald-green eyes, with a black choker with a small thin silver metal pull-ring at her throat. Melancholic widescreen 35mm movie still on an open-air commuter train platform drenched in blazing crimson sunset light. A blurred silver train rushes past behind her, blowing her dark purple hair and loose ribbons wildly as she stands still with a bittersweet half-smile. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       },
       {
         "id": "CINE-REZE07",
@@ -1432,7 +1432,7 @@ const WORK_CATALOG = [
           "전투",
           "로우앵글"
         ],
-        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man, slender early-20s woman with dark purple hair tied in a loose low bun with messy face-framing bangs, luminous emerald-green eyes, wearing a black choker with a small thin silver metal pull-ring at her throat. Explosive Dutch-angle action shot from a low street perspective as blazing orange shockwaves and glowing embers erupt behind her. Mid-stride through billowing smoke and shattered asphalt, she glances back with a fierce, dazzling grin while golden blast light rims her silhouette. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man, slender early-20s woman with dark purple hair tied in a loose low bun with messy face-framing bangs, luminous emerald-green eyes, with a black choker with a small thin silver metal pull-ring at her throat. Explosive Dutch-angle action shot from a low street perspective as blazing orange shockwaves and glowing embers erupt behind her. Mid-stride through billowing smoke and shattered asphalt, she glances back with a fierce, dazzling grin while golden blast light rims her silhouette. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       },
       {
         "id": "CINE-REZE08",
@@ -1446,7 +1446,7 @@ const WORK_CATALOG = [
           "새벽",
           "감성"
         ],
-        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man, slender early-20s woman with dark purple hair tied in a loose low bun with messy face-framing bangs, luminous emerald-green eyes, wearing a black choker with a small thin silver metal pull-ring at her throat. Quiet, heartbreaking cinematic medium shot in a pale-blue dawn backstreet. Holding a small bouquet of white daisies against her chest, cool early morning mist softens the distant city while gentle sunrise light catches a single tear-bright glint in her emerald eyes. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man, slender early-20s woman with dark purple hair tied in a loose low bun with messy face-framing bangs, luminous emerald-green eyes, with a black choker with a small thin silver metal pull-ring at her throat. Quiet, heartbreaking cinematic medium shot in a pale-blue dawn backstreet. Holding a small bouquet of white daisies against her chest, cool early morning mist softens the distant city while gentle sunrise light catches a single tear-bright glint in her emerald eyes. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       },
       {
         "id": "CINE-REZE09",
@@ -1460,7 +1460,7 @@ const WORK_CATALOG = [
           "각설탕",
           "클로즈업"
         ],
-        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man, slender early-20s woman with dark purple hair tied in a loose low bun with messy face-framing bangs, luminous emerald-green eyes, wearing a black choker with a small thin silver metal pull-ring at her throat. Crisp cinematic close-up across a polished mahogany cafe table bathed in late-afternoon sunbeams. She rests her chin lightly in one hand with a mischievous gleam, watching steam curl up from a porcelain coffee cup as golden dust motes dance in the air. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man, slender early-20s woman with dark purple hair tied in a loose low bun with messy face-framing bangs, luminous emerald-green eyes, with a black choker with a small thin silver metal pull-ring at her throat. Crisp cinematic close-up across a polished mahogany cafe table bathed in late-afternoon sunbeams. She rests her chin lightly in one hand with a mischievous gleam, watching steam curl up from a porcelain coffee cup as golden dust motes dance in the air. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       },
       {
         "id": "CINE-REZE10",
@@ -1474,7 +1474,7 @@ const WORK_CATALOG = [
           "축제",
           "와이드"
         ],
-        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man, slender early-20s woman with dark purple hair tied in a loose low bun with messy face-framing bangs, luminous emerald-green eyes, wearing a black choker with a small thin silver metal pull-ring at her throat. Breathtaking low-angle wide movie still atop a grassy hill overlooking a summer night festival. A massive burst of fireworks blossoms in gold and crimson across the ink-black sky behind her, painting vivid sparks across her smiling face and dark purple hair. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Reze from Chainsaw Man, slender early-20s woman with dark purple hair tied in a loose low bun with messy face-framing bangs, luminous emerald-green eyes, with a black choker with a small thin silver metal pull-ring at her throat. Breathtaking low-angle wide movie still atop a grassy hill overlooking a summer night festival. A massive burst of fireworks blossoms in gold and crimson across the ink-black sky behind her, painting vivid sparks across her smiling face and dark purple hair. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       },
       {
         "id": "CINE-MAKIMA01",
@@ -1571,7 +1571,7 @@ const WORK_CATALOG = [
           "일상",
           "햇살"
         ],
-        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Power from Chainsaw Man, wild energetic early-20s fiend woman with long messy strawberry-blonde hair, two sharp crimson horns curving from her head, golden-amber eyes with distinctive cross-shaped pupils, sharp fangs in a cocky grin, wearing a loosely knotted Public Safety white dress shirt, crooked black tie, open dark blazer and slacks. Warm cinematic medium portrait beside a sunlit apartment window. Wearing a casual oversized hoodie over her shirt, she hugs a fluffy white-and-black cat tightly against her cheek with an uncharacteristically proud, radiant fanged grin, golden afternoon rays haloing her hair and red horns. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Power from Chainsaw Man, wild energetic early-20s fiend woman with long messy strawberry-blonde hair, two sharp crimson horns curving from her head, golden-amber eyes with distinctive cross-shaped pupils, sharp fangs in a cocky grin. Warm cinematic medium portrait beside a sunlit apartment window. Wearing a casual oversized hoodie over her shirt, she hugs a fluffy white-and-black cat tightly against her cheek with an uncharacteristically proud, radiant fanged grin, golden afternoon rays haloing her hair and red horns. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       },
       {
         "id": "CINE-POWER03",
@@ -1622,143 +1622,143 @@ const WORK_CATALOG = [
     "anime": [
       {
         "id": "ELLEN01",
-        "title": "엘렌 조 01 · 얼어붙는 물 위 전투",
-        "category": "얼음 전투",
-        "shot": "wide",
-        "ratio": "3:2 (1248×832)",
+        "title": "엘렌 조 01 · 푸른 빙결 파도를 가르는 대형 가위",
+        "category": "전투",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
         "tags": [
           "엘렌 조",
-          "메이드복",
-          "막대사탕",
-          "얼음"
+          "전투",
+          "얼음",
+          "전신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, ellen joe, zenless zone zero. Ellen Joe has a short black bob with crimson underlayers, red eyes and a large shark tail. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In her black-and-white Victoria Housekeeping maid uniform, she skids through shallow water in an empty station atrium. Her hands are spaced on the handle of her closed oversized mechanical shears, and a lollipop sits at the corner of her mouth. Frost blooms along her path as her tail arcs away from the spray. A wide lateral view includes both boots and the full tail. Saturated ice-blue and lilac color planes lead across the clean white spray."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Ellen Joe from Zenless Zone Zero, curvy stylish early-20s shark-girl with a sleek chin-length jet-black bob with vivid crimson inner highlights, sharp glowing crimson eyes, a tiny shark-tooth smirk, and a sleek dark shark tail. Wearing her gothic black-and-white Victoria Housekeeping maid dress with frilled lace apron and sheer thigh-highs. Dynamic slight low-angle full-body shot dashing forward across sparkling cyan ice shards . Frost blooms along her path from her giant steel shears. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "ELLEN02",
-        "title": "엘렌 조 02 · 최고점 찍고도 무표정",
+        "title": "엘렌 조 02 · 막대사탕과 네온 밤거리 빗속 골목",
         "category": "일상",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "엘렌 조",
-          "후드티",
-          "교복 스커트",
-          "스마트폰"
+          "사탕",
+          "네온",
+          "상반신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, ellen joe, zenless zone zero. Ellen Joe has a short black bob with crimson underlayers, red eyes and a large shark tail. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a gray hoodie and pleated school skirt, she lounges on her stomach across a rumpled bed. Her elbows rest on the mattress while her left hand holds a phone and her right thumb taps the game result. Her red eyes narrow a little as her tail nudges a cushion off the far side. From pillow height, show her face and both hands. Soft blue screen light and pale lavender bedding cast pastel color onto the folds of the hoodie."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Ellen Joe from Zenless Zone Zero, curvy stylish early-20s shark-girl with a sleek chin-length jet-black bob with vivid crimson inner highlights, sharp glowing crimson eyes, a tiny shark-tooth smirk, and a sleek dark shark tail. Wearing her black-and-white Victoria Housekeeping maid dress, leaning lazily against a glowing neon shopfront with a red lollipop tilted at her lips, vivid cyan and pink bokeh reflecting off the damp street. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "ELLEN03",
-        "title": "엘렌 조 03 · 오락실 표정은 진지하게",
-        "category": "코믹",
+        "title": "엘렌 조 03 · 햇살 교복 차림 전철 창가의 졸린 시선",
+        "category": "사복",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "엘렌 조",
+          "교복",
+          "전철",
+          "클로즈업"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Ellen Joe from Zenless Zone Zero, curvy stylish early-20s shark-girl with a sleek chin-length jet-black bob with vivid crimson inner highlights, sharp glowing crimson eyes, a tiny shark-tooth smirk, and a sleek dark shark tail. Wearing her casual dark navy school blazer over a white shirt with red tie inside a sunlit afternoon subway car, resting her cheek against the bright window glass with drowsy half-lidded crimson eyes. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
+      },
+      {
+        "id": "ELLEN04",
+        "title": "엘렌 조 04 · 여름 수영장 튜브 위 시원한 파스텔 휴식",
+        "category": "휴식",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "엘렌 조",
-          "오락실",
-          "집게",
-          "보상"
+          "수영장",
+          "여름",
+          "상반신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, ellen joe, zenless zone zero. Ellen Joe has a short black bob with crimson underlayers, red eyes and a large shark tail. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a cobalt hoodie and dark cargo trousers, she presses one button on a claw machine with her right hand and keeps her left on the joystick. She stares half-lidded at a toy shark inside. The pane sits to one side and her tail curves along the aisle. From a side angle through the knees, pink cabinet light and bright aqua reflections add small clear highlights along her bangs and both control knobs."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Ellen Joe from Zenless Zone Zero, curvy stylish early-20s shark-girl with a sleek chin-length jet-black bob with vivid crimson inner highlights, sharp glowing crimson eyes, a tiny shark-tooth smirk, and a sleek dark shark tail. Wearing a sleek black-and-crimson halter swimsuit lounging beside a sparkling turquoise resort pool, shimmering cyan water reflections dancing across her glossy skin and relaxed smirk. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
-        "id": "ELLEN04",
-        "title": "엘렌 조 04 · 미끄러진 찻잔 받치기",
+        "id": "ELLEN05",
+        "title": "엘렌 조 05 · 빅토리아 저택 햇살 창가 메이드 휴식",
+        "category": "메이드",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "엘렌 조",
+          "메이드",
+          "저택",
+          "전신"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Ellen Joe from Zenless Zone Zero, curvy stylish early-20s shark-girl with a sleek chin-length jet-black bob with vivid crimson inner highlights, sharp glowing crimson eyes, a tiny shark-tooth smirk, and a sleek dark shark tail. Wearing her frilled Victoria Housekeeping maid dress inside a grand sunlit mansion corridor with tall sheer white curtains, resting one hand on her hip with effortless cool charm. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
+      },
+      {
+        "id": "ELLEN06",
+        "title": "엘렌 조 06 · 카페 창가 아이스 파르페와 스트릿 후디",
+        "category": "사복",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "엘렌 조",
+          "카페",
+          "후디",
+          "상반신"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Ellen Joe from Zenless Zone Zero, curvy stylish early-20s shark-girl with a sleek chin-length jet-black bob with vivid crimson inner highlights, sharp glowing crimson eyes, a tiny shark-tooth smirk, and a sleek dark shark tail. Wearing a cozy oversized dark streetwear hoodie and silver choker in a bright sunlit cafe booth beside a tall frosted berry shake, golden window bloom catching her crimson hair highlights. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
+      },
+      {
+        "id": "ELLEN07",
+        "title": "엘렌 조 07 · 옥상 노을빛 아래 대형 가위 실루엣",
+        "category": "전투",
+        "shot": "wide",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "엘렌 조",
+          "옥상",
+          "노을",
+          "와이드"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Ellen Joe from Zenless Zone Zero, curvy stylish early-20s shark-girl with a sleek chin-length jet-black bob with vivid crimson inner highlights, sharp glowing crimson eyes, a tiny shark-tooth smirk, and a sleek dark shark tail. Wearing her Victoria Housekeeping maid dress on a breezy New Eridu skyscraper rooftop at coral-gold sunset, resting her giant shears casually across one shoulder against glowing clouds. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
+      },
+      {
+        "id": "ELLEN08",
+        "title": "엘렌 조 08 · 새벽 편의점 앞 네온 불빛과 캔커피",
+        "category": "사복",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "엘렌 조",
+          "편의점",
+          "새벽",
+          "상반신"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Ellen Joe from Zenless Zone Zero, curvy stylish early-20s shark-girl with a sleek chin-length jet-black bob with vivid crimson inner highlights, sharp glowing crimson eyes, a tiny shark-tooth smirk, and a sleek dark shark tail. Wearing a casual cropped black bomber jacket and headphones around her neck outside a glowing 24-hour convenience store at blue dawn, cool turquoise store light highlighting her amused half-smile. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
+      },
+      {
+        "id": "ELLEN09",
+        "title": "엘렌 조 09 · 소파에 기댄 오후 햇살 클로즈업",
+        "category": "휴식",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "엘렌 조",
+          "휴식",
+          "햇살",
+          "클로즈업"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Ellen Joe from Zenless Zone Zero, curvy stylish early-20s shark-girl with a sleek chin-length jet-black bob with vivid crimson inner highlights, sharp glowing crimson eyes, a tiny shark-tooth smirk, and a sleek dark shark tail. Wearing a soft oversized white t-shirt lounging on a sunlit velvet sofa, blinking slowly toward the viewer with sleepy crimson eyes and warm golden dust motes floating in the air. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
+      },
+      {
+        "id": "ELLEN10",
+        "title": "엘렌 조 10 · 빗방울 맺힌 창문에 그린 작은 상어",
         "category": "일상",
         "shot": "closeup",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "엘렌 조",
-          "메이드복",
-          "찻잔",
-          "표정"
-        ],
-        "body": "masterpiece, best quality, 1girl, solo, ellen joe, zenless zone zero. Ellen Joe has a short black bob with crimson underlayers, red eyes and a large shark tail. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In her maid uniform she stands at a kitchen counter. Her right hand steadies a sliding cup and her left catches the saucer below it. The brief surprise in her red eyes is visible above the edge of the cup. A close view from the end of the counter makes room for both wrists. Cream window light and pale cinnamon reflections define the porcelain and black uniform with clean edged shadows."
-      },
-      {
-        "id": "ELLEN05",
-        "title": "엘렌 조 05 · 얼음 계단 두 칸 내려오기",
-        "category": "얼음 전투",
-        "shot": "full",
-        "ratio": "2:3 (832×1248)",
-        "tags": [
-          "엘렌 조",
-          "계단",
-          "공중",
-          "로우앵글"
-        ],
-        "body": "masterpiece, best quality, 1girl, solo, ellen joe, zenless zone zero. Ellen Joe has a short black bob with crimson underlayers, red eyes and a large shark tail. Fine colored linework and clean cel shading with gentle gradients within the color shapes. She makes a short jump down two frozen steps in her maid uniform and black boots. Her left hand holds her folded shears alongside her thigh and her right opens outward for balance. Her tail follows the curve of the steps behind her. View from several strides away at knee height, with the landing below both feet. Icy cyan highlights slice through clear lavender shadows, and a small curl of frost marks the leap."
-      },
-      {
-        "id": "ELLEN06",
-        "title": "엘렌 조 06 · 새벽 수조의 물결",
-        "category": "근무 중",
-        "shot": "wide",
-        "ratio": "3:2 (1248×832)",
-        "tags": [
-          "엘렌 조",
-          "대형 수조",
-          "메이드복",
-          "와이드"
-        ],
-        "body": "masterpiece, best quality, 1girl, solo, ellen joe, zenless zone zero. Ellen Joe has a short black bob with crimson underlayers, red eyes and a large shark tail. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In her maid uniform she pauses on the dry path beside a floor-to-ceiling aquarium. She holds a folded cleaning cloth by her right thigh and rests her left palm on the top of a low rail. Her red eyes follow the passing fish. A wide level view includes her boots and tail silhouette, with large, bright turquoise caustic shapes gathered on the pale floor."
-      },
-      {
-        "id": "ELLEN07",
-        "title": "엘렌 조 07 · 전철 창에 비친 스티커",
-        "category": "통학길",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "tags": [
-          "엘렌 조",
-          "전철",
-          "이어폰 케이스",
-          "앉은 눈높이"
-        ],
-        "body": "masterpiece, best quality, 1girl, solo, ellen joe, zenless zone zero. Ellen Joe has a short black bob with crimson underlayers, red eyes and a large shark tail. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a short gray jacket and school skirt, she sits on a train seat holding a headphone case open on her left palm while her right hand peels a star sticker from the lid. Her tail rests along the far edge of the seat. A seated eye-level view from across the aisle includes her knees, case and the passing white station signs. Clear sky-blue reflections run along her hands."
-      },
-      {
-        "id": "ELLEN08",
-        "title": "엘렌 조 08 · 편의점 냉동고 앞 마지막 아이스바",
-        "category": "일상",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "tags": [
-          "엘렌 조",
-          "아이스바",
-          "편의점",
-          "시선"
-        ],
-        "body": "masterpiece, best quality, 1girl, solo, ellen joe, zenless zone zero. Ellen Joe has a short black bob with crimson underlayers, red eyes and a large shark tail. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a charcoal hoodie, she leans an inch toward the open freezer, right hand holding the handle and left lifting the last ice pop by the packet. She gives it a satisfied sideways glance. Keep her head through mid-thigh and tail curve visible from a few steps along the aisle. Cool white bounce from the freezer colors her cuffs in crisp cyan, with coral tags across the shelves."
-      },
-      {
-        "id": "ELLEN09",
-        "title": "엘렌 조 09 · 옥상에서 날아간 휴지",
-        "category": "휴식",
-        "shot": "full",
-        "ratio": "2:3 (832×1248)",
-        "tags": [
-          "엘렌 조",
-          "옥상",
-          "바람",
-          "전신"
-        ],
-        "body": "masterpiece, best quality, 1girl, solo, ellen joe, zenless zone zero. Ellen Joe has a short black bob with crimson underlayers, red eyes and a large shark tail. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a light track jacket, dark tapered trousers and sneakers, she stops sideways on a rooftop. A napkin lifts from the bench. Her right hand catches the napkin and her left palm rests on the seat for balance. Her tail turns out behind her boot and she follows the paper with a bored squint. From across the roof at waist height, include both shoes and the bench. Bright blue sky and white edge light color her hair."
-      },
-      {
-        "id": "ELLEN10",
-        "title": "엘렌 조 10 · 빗속 정류장에 그린 상어",
-        "category": "일상",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "tags": [
-          "엘렌 조",
+          "유리창",
           "비",
-          "정류장",
-          "유리"
+          "클로즈업"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, ellen joe, zenless zone zero. Ellen Joe has a short black bob with crimson underlayers, red eyes and a large shark tail. Fine colored linework and clean cel shading with gentle gradients within the color shapes. Wearing a gray rain jacket and dark school skirt, she draws a tiny shark on a misted shelter window with her right fingertip. Her left hand holds a folded umbrella away from her other hip. The tail remains visible beside her, echoing the sketch. From the dry end of the shelter, frame her face and both arms to mid-thigh. A distant mint route display shines through the fine rain in pale violet shadows."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Ellen Joe from Zenless Zone Zero, curvy stylish early-20s shark-girl with a sleek chin-length jet-black bob with vivid crimson inner highlights, sharp glowing crimson eyes, a tiny shark-tooth smirk, and a sleek dark shark tail. Wearing her dark school blazer beside a steamed cafe window on a rainy evening, glancing back with a rare faintly flustered smirk beside a tiny shark drawn in the condensation. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       }
     ],
     "cinematic": [
@@ -1816,7 +1816,7 @@ const WORK_CATALOG = [
           "밤",
           "클로즈업"
         ],
-        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Ellen Joe from Zenless Zone Zero, curvy early-20s shark-girl with a sleek chin-length jet-black bob with crimson inner highlights, sharp crimson eyes, a small shark-tooth smirk, and a sleek dark shark tail, wearing her gothic black-and-white Victoria Housekeeping maid dress with frilled lace apron and sheer black thigh-highs. Atmospheric 85mm cinematic close-up inside a nearly empty midnight subway car. Wearing her casual dark school uniform blazer and pleated skirt, she rests her forehead lazily against the dark window glass as blurred amber city lights streak past her sleepy crimson eyes. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Ellen Joe from Zenless Zone Zero, curvy early-20s shark-girl with a sleek chin-length jet-black bob with crimson inner highlights, sharp crimson eyes, a small shark-tooth smirk, and a sleek dark shark tail. Atmospheric 85mm cinematic close-up inside a nearly empty midnight subway car. Wearing her casual dark school uniform blazer and pleated skirt, she rests her forehead lazily against the dark window glass as blurred amber city lights streak past her sleepy crimson eyes. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       },
       {
         "id": "CINE-ELLEN04",
@@ -1844,7 +1844,7 @@ const WORK_CATALOG = [
           "휴식",
           "햇살"
         ],
-        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Ellen Joe from Zenless Zone Zero, curvy early-20s shark-girl with a sleek chin-length jet-black bob with crimson inner highlights, sharp crimson eyes, a small shark-tooth smirk, and a sleek dark shark tail, wearing her gothic black-and-white Victoria Housekeeping maid dress with frilled lace apron and sheer black thigh-highs. Warm golden-hour cinematic medium shot in a stylish urban cafe booth. Wearing her casual oversized street hoodie and choker, she props her cheek on one hand beside a tall frosted drink, afternoon sunbeams catching the crimson underlayer of her hair and her sharp amused gaze. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Ellen Joe from Zenless Zone Zero, curvy early-20s shark-girl with a sleek chin-length jet-black bob with crimson inner highlights, sharp crimson eyes, a small shark-tooth smirk, and a sleek dark shark tail. Warm golden-hour cinematic medium shot in a stylish urban cafe booth. Wearing her casual oversized street hoodie and choker, she props her cheek on one hand beside a tall frosted drink, afternoon sunbeams catching the crimson underlayer of her hair and her sharp amused gaze. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       },
       {
         "id": "CINE-ELLEN06",
@@ -1886,7 +1886,7 @@ const WORK_CATALOG = [
           "새벽",
           "사복"
         ],
-        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Ellen Joe from Zenless Zone Zero, curvy early-20s shark-girl with a sleek chin-length jet-black bob with crimson inner highlights, sharp crimson eyes, a small shark-tooth smirk, and a sleek dark shark tail, wearing her gothic black-and-white Victoria Housekeeping maid dress with frilled lace apron and sheer black thigh-highs. Moody urban cinematic portrait outside a glowing 24-hour convenience store at blue-hour dawn. Wearing her dark streetwear jacket and headphones around her neck, cool fluorescent store light spills across the damp curb and illuminates her relaxed half-smile. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Ellen Joe from Zenless Zone Zero, curvy early-20s shark-girl with a sleek chin-length jet-black bob with crimson inner highlights, sharp crimson eyes, a small shark-tooth smirk, and a sleek dark shark tail. Moody urban cinematic portrait outside a glowing 24-hour convenience store at blue-hour dawn. Wearing her dark streetwear jacket and headphones around her neck, cool fluorescent store light spills across the damp curb and illuminates her relaxed half-smile. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       },
       {
         "id": "CINE-ELLEN09",
@@ -1993,143 +1993,143 @@ const WORK_CATALOG = [
     "anime": [
       {
         "id": "FIREFLY01",
-        "title": "반디 01 · 불꽃 아래 샘으로 변신",
-        "category": "변신",
-        "shot": "wide",
-        "ratio": "3:2 (1248×832)",
+        "title": "반디 01 · 에메랄드 불꽃과 SAM 날개 각성",
+        "category": "SAM",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
         "tags": [
           "반디",
-          "불꽃놀이",
-          "난간",
-          "샘 아머"
+          "SAM",
+          "화염",
+          "전신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, firefly \\(honkai: star rail\\), honkai: star rail. Firefly has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Fine colored linework and clean cel shading with gentle gradients within the color shapes. She stands by a riverside railing in her white-and-green outfit and orange neckerchief. Mint light draws the first pieces of SAM armor around her bent left forearm. Her open right hand extends toward the viewer at waist height as she looks back over her nearer shoulder. A wide three-quarter view across the deck leaves room around her whole stance and the sky. Coral and gold fireworks outline her silver hair, with green color reflected across the cel shadows."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Firefly from Honkai: Star Rail, graceful ethereal young woman with long flowing silver-white hair fading to pale teal at the tips, luminous jewel-like blue-violet eyes, a dark ribbon hairband. Wearing her cream-and-forest-green collared jacket dress with emerald scarf. Dramatic slight low-angle full-body shot on a starlit balcony as luminous teal-emerald flames and glowing holographic SAM armor wings bloom brilliantly behind her. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "FIREFLY02",
-        "title": "반디 02 · 케이크 위 딸기 구조",
-        "category": "일상",
+        "title": "반디 02 · 페나코니 옥상 황혼 야경과 반딧불이",
+        "category": "반딧불",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "반디",
-          "케이크",
-          "카페",
-          "수줍은 웃음"
+          "페나코니",
+          "야경",
+          "상반신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, firefly \\(honkai: star rail\\), honkai: star rail. Firefly has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Fine colored linework and clean cel shading with gentle gradients within the color shapes. At a cafe booth in a cream blouse with green trim, she catches a rolling strawberry in a dessert spoon with her right hand and steadies its saucer with her left. She looks up with a sheepish smile at the tiny rescue. The opposite seat's eye-level view includes her face and both hands on the table. Candied pink and blue window reflections give the white plate and shadows a clear pastel color."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Firefly from Honkai: Star Rail, graceful ethereal young woman with long flowing silver-white hair fading to pale teal at the tips, luminous jewel-like blue-violet eyes, a dark ribbon hairband. Wearing her cream-and-forest-green jacket dress leaning gently against her secret Penacony rooftop railing overlooking a dazzling golden-violet dreamscape skyline, glowing turquoise fireflies drifting past her tender smile. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "FIREFLY03",
-        "title": "반디 03 · 유리병 밖으로 날아간 반딧불",
-        "category": "휴식",
+        "title": "반디 03 · 햇살 가득한 디저트 카페의 오크 롤 케이크",
+        "category": "카페",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "반디",
+          "카페",
+          "디저트",
+          "햇살"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Firefly from Honkai: Star Rail, graceful ethereal young woman with long flowing silver-white hair fading to pale teal at the tips, luminous jewel-like blue-violet eyes, a dark ribbon hairband. Wearing her cream-and-forest-green dress at a sunlit Penacony terrace cafe, smiling happily beside a pastel cake plate as bright golden afternoon sunlight halos her silver-teal hair. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
+      },
+      {
+        "id": "FIREFLY04",
+        "title": "반디 04 · 빗속 가로등 아래 투명 우산 클로즈업",
+        "category": "비",
         "shot": "closeup",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "반디",
-          "반딧불",
-          "유리병",
+          "비",
+          "우산",
           "클로즈업"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, firefly \\(honkai: star rail\\), honkai: star rail. Firefly has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Fine colored linework and clean cel shading with gentle gradients within the color shapes. On a roof garden she supports a tiny jar in her left palm at upper-chest height and lifts its lid with her right. One firefly appears just above the opening and her lips part in surprise. A close view from beside a planter includes both wrists, her whole face and the floating light. Peach sunset and pastel-green reflections make the jar, her fingers and the blue tones in her hair distinct."
-      },
-      {
-        "id": "FIREFLY04",
-        "title": "반디 04 · 중력이 잠깐 멈춘 관측실",
-        "category": "무중력",
-        "shot": "wide",
-        "ratio": "3:2 (1248×832)",
-        "tags": [
-          "반디",
-          "우주선",
-          "부유",
-          "와이드"
-        ],
-        "body": "masterpiece, best quality, 1girl, solo, firefly \\(honkai: star rail\\), honkai: star rail. Firefly has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a teal-lined white flight jacket and straight gray trousers she drifts a little above the floor of an observation room. Her left hand holds a loop on the wall beside her shoulder, and her right catches a floating notebook at waist height. She looks out the porthole with startled delight. A wide side view keeps both boots separated from the floor and the view of the pastel violet planet open beside her."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Firefly from Honkai: Star Rail, graceful ethereal young woman with long flowing silver-white hair fading to pale teal at the tips, luminous jewel-like blue-violet eyes, a dark ribbon hairband. Wearing her cream jacket dress under a clear umbrella beneath a warm golden streetlamp in evening rain, glistening droplets and soft amber bokeh illuminating her wide blue-violet eyes. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "FIREFLY05",
-        "title": "반디 05 · 전차가 지나가는 대합실",
-        "category": "일상",
-        "shot": "upper",
+        "title": "반디 05 · 은하수 유리 전망대의 별빛 실루엣",
+        "category": "우주",
+        "shot": "wide",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "반디",
-          "도시 전차",
-          "여행 가방",
-          "창빛"
+          "은하수",
+          "우주",
+          "와이드"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, firefly \\(honkai: star rail\\), honkai: star rail. Firefly has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Fine colored linework and clean cel shading with gentle gradients within the color shapes. She stands by the transit hall window holding a small canvas travel bag low in her right hand and resting her left fingertips against the horizontal rail at her waist. She follows a passing electric streetcar with a calm smile. In a view from the end of the window at shoulder height, her hair through her thighs stays visible. Milky morning light and cobalt window reflections keep the cream and teal outfit clear."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Firefly from Honkai: Star Rail, graceful ethereal young woman with long flowing silver-white hair fading to pale teal at the tips, luminous jewel-like blue-violet eyes, a dark ribbon hairband. Wearing her cream-and-emerald dress inside a soaring celestial glass observatory looking out at a swirling pastel nebula, cosmic cyan rim light glowing along her flowing silver hair. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "FIREFLY06",
-        "title": "반디 06 · 빈 극장의 무대 조명",
-        "category": "조용한 순간",
-        "shot": "upper",
+        "title": "반디 06 · 여름 축제 불꽃놀이 아래 유카타 미소",
+        "category": "축제",
+        "shot": "closeup",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "반디",
-          "빈 무대",
-          "커튼",
-          "조명"
+          "유카타",
+          "불꽃놀이",
+          "클로즈업"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, firefly \\(honkai: star rail\\), honkai: star rail. Firefly has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Fine colored linework and clean cel shading with gentle gradients within the color shapes. She stands just inside an old theater in a fitted teal cardigan and ivory blouse. She holds a program at her left hip and cups her right hand beside her face as a single stage light snaps on. Her eyebrows lift. From several seats away at waist height, the crop through the knees keeps both arms clear. Bright peach and pale violet light separate the stiff folds of the curtain and her silver hair."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Firefly from Honkai: Star Rail, graceful ethereal young woman with long flowing silver-white hair fading to pale teal at the tips, luminous jewel-like blue-violet eyes, a dark ribbon hairband. Wearing a soft pale-teal floral summer yukata with her silver hair loosely pinned up, glancing back with rosy cheeks and sparkling eyes as emerald and gold fireworks burst in soft bokeh behind her. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "FIREFLY07",
-        "title": "반디 07 · 다리 위로 퍼진 초록 방벽",
-        "category": "전투",
-        "shot": "wide",
-        "ratio": "3:2 (1248×832)",
+        "title": "반디 07 · 벚꽃 흩날리는 황혼 꽃밭의 뒤돌아봄",
+        "category": "추억",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
         "tags": [
           "반디",
-          "초록 방벽",
-          "통로",
+          "꽃밭",
+          "노을",
           "전신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, firefly \\(honkai: star rail\\), honkai: star rail. Firefly has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Fine colored linework and clean cel shading with gentle gradients within the color shapes. She plants both boots on an open metal causeway, her left palm pressed against a chest-high energy surface and her right hand hooked around a rail. Mint arcs spread out in a broad fan while bright particles drift away from the path. A wide view from across the empty walkway places her in profile and shows both hands and the whole stance. Light teal bands reflect through the clean silver color fields of her forearm armor."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Firefly from Honkai: Star Rail, graceful ethereal young woman with long flowing silver-white hair fading to pale teal at the tips, luminous jewel-like blue-violet eyes, a dark ribbon hairband. Wearing her cream-and-forest-green dress, slight low-angle full-body shot pausing amid a vast meadow of glowing pale-blue flowers bathed in rose-gold sunset light, turning back with a radiant smile. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "FIREFLY08",
-        "title": "반디 08 · 유리온실에서 털어낸 물방울",
-        "category": "일상",
+        "title": "반디 08 · 노을빛 창가 전철 좌석의 고요한 눈빛",
+        "category": "여행",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "반디",
-          "온실",
-          "물방울",
-          "자연광"
+          "전철",
+          "노을",
+          "상반신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, firefly \\(honkai: star rail\\), honkai: star rail. Firefly has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Fine colored linework and clean cel shading with gentle gradients within the color shapes. She stands beside a greenhouse aisle in a cream shirt and green trousers. Her left hand holds a small watering can at hip height while her right lightly lifts the edge of a leaf above the bench. A drop rolls away and she smiles at where it lands. The view from a few steps across the aisle fits her to mid-thigh. Soft daylight and green reflected color make the wet leaf and silver-teal hair glow."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Firefly from Honkai: Star Rail, graceful ethereal young woman with long flowing silver-white hair fading to pale teal at the tips, luminous jewel-like blue-violet eyes, a dark ribbon hairband. Wearing her cream jacket dress seated beside a panoramic sunset train window, warm molten gold sunbeams washing across her cheek and hairband against cool lavender interior shadows. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "FIREFLY09",
-        "title": "반디 09 · 물가에 놓아 보낸 종이등",
-        "category": "축제",
-        "shot": "full",
+        "title": "반디 09 · 아침 햇살 창가 하얀 원피스 클로즈업",
+        "category": "일상",
+        "shot": "closeup",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "반디",
-          "종이등",
-          "저녁 축제",
-          "측면"
+          "아침햇살",
+          "창가",
+          "클로즈업"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, firefly \\(honkai: star rail\\), honkai: star rail. Firefly has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In her cream-and-green outfit at a low waterside landing, she kneels on one knee and guides a floating paper lantern to the calm shallows, one hand on each side of its base. Her face turns a little when the candle glows through the orange paper. From the side of the landing some distance away, both arms, both boots, and the paper lantern fit in the frame. Soft lilac river reflections balance clear golden light."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Firefly from Honkai: Star Rail, graceful ethereal young woman with long flowing silver-white hair fading to pale teal at the tips, luminous jewel-like blue-violet eyes, a dark ribbon hairband. Wearing an airy white lace sundress beside sheer sunlit curtains in a bright morning room, overexposed white window bloom catching her serene gentle smile and silver eyelashes. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "FIREFLY10",
-        "title": "반디 10 · 새벽 창에 걸린 첫 풍경",
-        "category": "여행",
-        "shot": "full",
+        "title": "반디 10 · 새벽안개 낀 석조 둑길의 첫 햇살",
+        "category": "일상",
+        "shot": "wide",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "반디",
           "새벽",
-          "전망차",
-          "아이레벨"
+          "안개",
+          "와이드"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, firefly \\(honkai: star rail\\), honkai: star rail. Firefly has long silver hair with pale teal ends, blue-violet eyes and a dark hairband. Fine colored linework and clean cel shading with gentle gradients within the color shapes. In a light green travel coat, she stands in the empty railcar corridor with her left hand on the straight window rail and her right carrying a rolled map beside her leg. She looks at the first pink clouds with a small reflective smile. A level view from the opposite door frames both boots and the bright rectangle of sky beside her. Apricot glow and cool mint window reflections keep the long silhouette clear."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Firefly from Honkai: Star Rail, graceful ethereal young woman with long flowing silver-white hair fading to pale teal at the tips, luminous jewel-like blue-violet eyes, a dark ribbon hairband. Wearing her cream-and-forest-green jacket dress along a misty lakeside stone causeway at dawn, first pale-gold sunrise rays breaking through pastel clouds to rim-light her silver hair and emerald scarf. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       }
     ],
     "cinematic": [
@@ -2458,7 +2458,7 @@ const WORK_CATALOG = [
           "별빛",
           "미소"
         ],
-        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Altria Pendragon (Saber) from Fate/Grand Order, noble young woman knight with golden blonde hair tied in a braided bun with a royal blue ribbon and a signature ahoge strand, piercing emerald-green eyes, wearing her gleaming silver-plated royal blue battle armor and flowing blue-and-gold skirt. Gentle atmospheric medium portrait in a firefly-lit forest clearing at night. Wearing her casual white blouse and navy ribbon skirt, warm lantern light softens her expression into a rare, serene smile. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Altria Pendragon (Saber) from Fate/Grand Order, noble young woman knight with golden blonde hair tied in a braided bun with a royal blue ribbon and a signature ahoge strand, piercing emerald-green eyes. Gentle atmospheric medium portrait in a firefly-lit forest clearing at night. Wearing her casual white blouse and navy ribbon skirt, warm lantern light softens her expression into a rare, serene smile. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       },
       {
         "id": "CINE-ALTRIA09",
@@ -2542,7 +2542,7 @@ const WORK_CATALOG = [
           "사복",
           "로우앵글"
         ],
-        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Jeanne d'Arc (Alter) from Fate/Grand Order, fierce alluring woman with a choppy silver-white bob, sharp burning golden-amber eyes, black iron headpiece, wearing her dark obsidian-and-silver Avenger armor with tattered crimson-lined black cape and spiked gauntlets. Stylish low-angle full-body shot in a rain-drenched Shinjuku neon alley at midnight. Wearing her iconic dark cropped leather jacket over a fitted black top, ripped shorts, and combat boots, electric crimson and cyan street signs reflect off the wet asphalt. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Jeanne d'Arc (Alter) from Fate/Grand Order, fierce alluring woman with a choppy silver-white bob, sharp burning golden-amber eyes, black iron headpiece. Stylish low-angle full-body shot in a rain-drenched Shinjuku neon alley at midnight. Wearing her iconic dark cropped leather jacket over a fitted black top, ripped shorts, and combat boots, electric crimson and cyan street signs reflect off the wet asphalt. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       },
       {
         "id": "CINE-JEANNE05",
@@ -2584,7 +2584,7 @@ const WORK_CATALOG = [
           "사복",
           "상반신"
         ],
-        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Jeanne d'Arc (Alter) from Fate/Grand Order, fierce alluring woman with a choppy silver-white bob, sharp burning golden-amber eyes, black iron headpiece, wearing her dark obsidian-and-silver Avenger armor with tattered crimson-lined black cape and spiked gauntlets. Atmospheric cinematic medium portrait in a dim moody Shinjuku cafe at dusk. Wearing her dark leather jacket and choker, she props her cheek on one hand beside a steaming black coffee, giving a faintly tsundere side-eye in warm tungsten light. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Jeanne d'Arc (Alter) from Fate/Grand Order, fierce alluring woman with a choppy silver-white bob, sharp burning golden-amber eyes, black iron headpiece. Atmospheric cinematic medium portrait in a dim moody Shinjuku cafe at dusk. Wearing her dark leather jacket and choker, she props her cheek on one hand beside a steaming black coffee, giving a faintly tsundere side-eye in warm tungsten light. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       },
       {
         "id": "CINE-JEANNE08",
@@ -2626,7 +2626,7 @@ const WORK_CATALOG = [
           "등불",
           "감성"
         ],
-        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Jeanne d'Arc (Alter) from Fate/Grand Order, fierce alluring woman with a choppy silver-white bob, sharp burning golden-amber eyes, black iron headpiece, wearing her dark obsidian-and-silver Avenger armor with tattered crimson-lined black cape and spiked gauntlets. Quiet, cinematic medium shot on a snow-dusted winter cobblestone bridge at night. Wearing a dark fur-trimmed winter coat, she holds a warm glowing lantern low at her side, soft golden light catching a rare gentle flicker in her sharp eyes. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Jeanne d'Arc (Alter) from Fate/Grand Order, fierce alluring woman with a choppy silver-white bob, sharp burning golden-amber eyes, black iron headpiece. Quiet, cinematic medium shot on a snow-dusted winter cobblestone bridge at night. Wearing a dark fur-trimmed winter coat, she holds a warm glowing lantern low at her side, soft golden light catching a rare gentle flicker in her sharp eyes. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       },
       {
         "id": "CINE-ISHTAR01",
@@ -2729,7 +2729,7 @@ const WORK_CATALOG = [
           "옥상",
           "로우앵글"
         ],
-        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Rei Ayanami from Neon Genesis Evangelion, delicate ethereal young woman with a short pale-blue bob, luminous ruby-red eyes, and a serene enigmatic gaze, wearing her sleek white-and-black Unit-00 plugsuit with subtle cyan interface accents. Iconic low-angle full-body shot standing on a concrete Tokyo-3 rooftop railing against a colossal pale silver full moon. Wearing her crisp white-and-blue school uniform with red ribbon, wind ruffles her pale-blue hair as cool lunar light wraps her figure in quiet majesty. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Rei Ayanami from Neon Genesis Evangelion, delicate ethereal young woman with a short pale-blue bob, luminous ruby-red eyes, and a serene enigmatic gaze. Iconic low-angle full-body shot standing on a concrete Tokyo-3 rooftop railing against a colossal pale silver full moon. Wearing her crisp white-and-blue school uniform with red ribbon, wind ruffles her pale-blue hair as cool lunar light wraps her figure in quiet majesty. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       },
       {
         "id": "CINE-REI03",
@@ -2757,7 +2757,7 @@ const WORK_CATALOG = [
           "노을",
           "감성"
         ],
-        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Rei Ayanami from Neon Genesis Evangelion, delicate ethereal young woman with a short pale-blue bob, luminous ruby-red eyes, and a serene enigmatic gaze, wearing her sleek white-and-black Unit-00 plugsuit with subtle cyan interface accents. Poetic cinematic medium portrait inside an empty late-afternoon Tokyo-3 classroom. Wearing her blue jumper school uniform, blazing orange sunset rays pour through tall windows, casting long dramatic shadows across wooden desks as she gazes silently toward the sky. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Rei Ayanami from Neon Genesis Evangelion, delicate ethereal young woman with a short pale-blue bob, luminous ruby-red eyes, and a serene enigmatic gaze. Poetic cinematic medium portrait inside an empty late-afternoon Tokyo-3 classroom. Wearing her blue jumper school uniform, blazing orange sunset rays pour through tall windows, casting long dramatic shadows across wooden desks as she gazes silently toward the sky. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       },
       {
         "id": "CINE-REI05",
@@ -2869,7 +2869,7 @@ const WORK_CATALOG = [
           "노을",
           "와이드"
         ],
-        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Asuka Langley Soryu from Neon Genesis Evangelion, striking confident young woman with very long flowing fiery auburn-orange hair, fierce vivid sapphire-blue eyes, signature red A10 neural interface hair clips, wearing her sleek glossy crimson-and-black Unit-02 plugsuit. Sweeping widescreen 35mm movie still atop a colossal UN aircraft carrier deck slicing through sunlit sapphire waves. Wearing her iconic yellow sundress billowing wildly in the ocean gale, she glances back over her shoulder with a dazzling, fearless grin. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Asuka Langley Soryu from Neon Genesis Evangelion, striking confident young woman with very long flowing fiery auburn-orange hair, fierce vivid sapphire-blue eyes, signature red A10 neural interface hair clips. Sweeping widescreen 35mm movie still atop a colossal UN aircraft carrier deck slicing through sunlit sapphire waves. Wearing her iconic yellow sundress billowing wildly in the ocean gale, she glances back over her shoulder with a dazzling, fearless grin. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       },
       {
         "id": "CINE-ASUKA03",
@@ -2897,7 +2897,7 @@ const WORK_CATALOG = [
           "네온",
           "전신"
         ],
-        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Asuka Langley Soryu from Neon Genesis Evangelion, striking confident young woman with very long flowing fiery auburn-orange hair, fierce vivid sapphire-blue eyes, signature red A10 neural interface hair clips, wearing her sleek glossy crimson-and-black Unit-02 plugsuit. Moody slight low-angle full-body shot on a rain-slicked Tokyo-3 pedestrian overpass at twilight. Wearing a dark red hoodie jacket over her casual outfit, wet city headlights and crimson traffic bokeh shimmer behind her windswept auburn hair. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Asuka Langley Soryu from Neon Genesis Evangelion, striking confident young woman with very long flowing fiery auburn-orange hair, fierce vivid sapphire-blue eyes, signature red A10 neural interface hair clips. Moody slight low-angle full-body shot on a rain-slicked Tokyo-3 pedestrian overpass at twilight. Wearing a dark red hoodie jacket over her casual outfit, wet city headlights and crimson traffic bokeh shimmer behind her windswept auburn hair. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       },
       {
         "id": "CINE-ASUKA05",
@@ -3213,7 +3213,7 @@ const WORK_CATALOG = [
           "수면 반사광",
           "보케"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Mualani from Genshin Impact, lively sun-kissed young woman with fluffy silver-white hair tipped with sky-blue highlights, yellow triangular hair streaks, twin shark-fin hair bows, sparkling orange-and-cyan starry eyes, wearing her turquoise Natlan swimwear and white tribal body markings. Eye-level medium portrait leaning forward on a white inflatable float in a glowing twilight resort pool, smiling brightly at the viewer. Shimmering turquoise water caustics and soft violet-pink neon bokeh reflect across her glossy skin and bright starry eyes. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Mualani from Genshin Impact, lively sun-kissed young woman with fluffy silver-white hair tipped with sky-blue highlights, yellow triangular hair streaks, twin shark-fin hair bows, sparkling orange-and-cyan starry eyes, wearing her turquoise Natlan swimwear and white tribal body markings. Eye-level medium portrait leaning forward on a white inflatable float in a glowing twilight resort pool, smiling brightly at the viewer. Shimmering turquoise water caustics and soft violet-pink neon bokeh reflect across her glossy skin and bright starry eyes. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "MUALANI02",
@@ -3227,7 +3227,7 @@ const WORK_CATALOG = [
           "파도",
           "로우앵글"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Mualani from Genshin Impact, lively sun-kissed young woman with fluffy silver-white hair tipped with sky-blue highlights, yellow triangular hair streaks, twin shark-fin hair bows, sparkling orange-and-cyan starry eyes, wearing her turquoise Natlan swimwear and white tribal body markings. Dynamic slight low-angle full-body shot riding her shark-shaped surfboard across a towering crystalline turquoise wave under a blazing tropical sun. Sparkling white sea spray bursts into rainbow mist around her as she throws one arm up in an ecstatic laugh. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Mualani from Genshin Impact, lively sun-kissed young woman with fluffy silver-white hair tipped with sky-blue highlights, yellow triangular hair streaks, twin shark-fin hair bows, sparkling orange-and-cyan starry eyes, wearing her turquoise Natlan swimwear and white tribal body markings. Dynamic slight low-angle full-body shot riding her shark-shaped surfboard across a towering crystalline turquoise wave under a blazing tropical sun. Sparkling white sea spray bursts into rainbow mist around her as she throws one arm up in an ecstatic laugh. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "MUALANI03",
@@ -3241,7 +3241,7 @@ const WORK_CATALOG = [
           "햇살",
           "클로즈업"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Mualani from Genshin Impact, lively sun-kissed young woman with fluffy silver-white hair tipped with sky-blue highlights, yellow triangular hair streaks, twin shark-fin hair bows, sparkling orange-and-cyan starry eyes, wearing her turquoise Natlan swimwear and white tribal body markings. Warm sunlit close-up resting her chin on one hand beside a steamy turquoise spring framed by hibiscus flowers. Dappled golden sunlight filters through palm fronds onto her rosy cheeks and sparkling cyan-orange eyes. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Mualani from Genshin Impact, lively sun-kissed young woman with fluffy silver-white hair tipped with sky-blue highlights, yellow triangular hair streaks, twin shark-fin hair bows, sparkling orange-and-cyan starry eyes, wearing her turquoise Natlan swimwear and white tribal body markings. Warm sunlit close-up resting her chin on one hand beside a steamy turquoise spring framed by hibiscus flowers. Dappled golden sunlight filters through palm fronds onto her rosy cheeks and sparkling cyan-orange eyes. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "MUALANI04",
@@ -3255,7 +3255,7 @@ const WORK_CATALOG = [
           "노을",
           "와이드"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Mualani from Genshin Impact, lively sun-kissed young woman with fluffy silver-white hair tipped with sky-blue highlights, yellow triangular hair streaks, twin shark-fin hair bows, sparkling orange-and-cyan starry eyes, wearing her turquoise Natlan swimwear and white tribal body markings. Sweeping widescreen shot splashing barefoot along a pink-and-gold sunset shoreline with floating translucent water bubbles drifting into the pastel sky. Warm coral sunset rim light outlines her fluffy silver-blue hair. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Mualani from Genshin Impact, lively sun-kissed young woman with fluffy silver-white hair tipped with sky-blue highlights, yellow triangular hair streaks, twin shark-fin hair bows, sparkling orange-and-cyan starry eyes, wearing her turquoise Natlan swimwear and white tribal body markings. Sweeping widescreen shot splashing barefoot along a pink-and-gold sunset shoreline with floating translucent water bubbles drifting into the pastel sky. Warm coral sunset rim light outlines her fluffy silver-blue hair. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "MUALANI05",
@@ -3269,7 +3269,7 @@ const WORK_CATALOG = [
           "등불",
           "상반신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Mualani from Genshin Impact, lively sun-kissed young woman with fluffy silver-white hair tipped with sky-blue highlights, yellow triangular hair streaks, twin shark-fin hair bows, sparkling orange-and-cyan starry eyes, wearing her turquoise Natlan swimwear and white tribal body markings. Radiant eye-level medium portrait at a lively coastal night market holding a chilled pineapple drink with a cheerful wink. Warm golden paper lanterns and cool turquoise ocean breeze create vivid luminous contrast. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Mualani from Genshin Impact, lively sun-kissed young woman with fluffy silver-white hair tipped with sky-blue highlights, yellow triangular hair streaks, twin shark-fin hair bows, sparkling orange-and-cyan starry eyes, wearing her turquoise Natlan swimwear and white tribal body markings. Radiant eye-level medium portrait at a lively coastal night market holding a chilled pineapple drink with a cheerful wink. Warm golden paper lanterns and cool turquoise ocean breeze create vivid luminous contrast. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "FURINA01",
@@ -3283,7 +3283,7 @@ const WORK_CATALOG = [
           "스포트라이트",
           "전신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Furina from Genshin Impact, dazzling theatrical young woman with layered pale silver-white hair streaked with cyan-blue highlights, expressive heterochromatic blue droplet-pupil eyes, wearing her royal blue-and-white Fontaine tailcoat, crisp ruffled jabot, and tilted miniature top hat with blue ribbon. Slight low-angle full-body shot at the center of a luminous blue-and-gold opera stage. Swirling glowing sapphire hydro ribbons and sparkling water droplets float around her as she tips her miniature top hat with a theatrical, proud grin. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Furina from Genshin Impact, dazzling theatrical young woman with layered pale silver-white hair streaked with cyan-blue highlights, expressive heterochromatic blue droplet-pupil eyes, wearing her royal blue-and-white Fontaine tailcoat, crisp ruffled jabot, and tilted miniature top hat with blue ribbon. Slight low-angle full-body shot at the center of a luminous blue-and-gold opera stage. Swirling glowing sapphire hydro ribbons and sparkling water droplets float around her as she tips her miniature top hat with a theatrical, proud grin. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "FURINA02",
@@ -3297,7 +3297,7 @@ const WORK_CATALOG = [
           "마카롱",
           "햇살"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Furina from Genshin Impact, dazzling theatrical young woman with layered pale silver-white hair streaked with cyan-blue highlights, expressive heterochromatic blue droplet-pupil eyes, wearing her royal blue-and-white Fontaine tailcoat, crisp ruffled jabot, and tilted miniature top hat with blue ribbon. Airy high-key medium portrait seated at a sunlit white Fontaine terrace table with pastel macarons and a porcelain teacup. Bright overexposed afternoon sunlight halos her silver-cyan hair as she smiles delightedly. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Furina from Genshin Impact, dazzling theatrical young woman with layered pale silver-white hair streaked with cyan-blue highlights, expressive heterochromatic blue droplet-pupil eyes, wearing her royal blue-and-white Fontaine tailcoat, crisp ruffled jabot, and tilted miniature top hat with blue ribbon. Airy high-key medium portrait seated at a sunlit white Fontaine terrace table with pastel macarons and a porcelain teacup. Bright overexposed afternoon sunlight halos her silver-cyan hair as she smiles delightedly. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "FURINA03",
@@ -3311,7 +3311,7 @@ const WORK_CATALOG = [
           "분수",
           "클로즈업"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Furina from Genshin Impact, dazzling theatrical young woman with layered pale silver-white hair streaked with cyan-blue highlights, expressive heterochromatic blue droplet-pupil eyes, wearing her royal blue-and-white Fontaine tailcoat, crisp ruffled jabot, and tilted miniature top hat with blue ribbon. Intimate luminous close-up beside a glowing moonlit fountain plaza with floating sapphire water orbs. Cool cyan rim light and pastel violet bokeh highlight her jewel-like heterochromatic droplet eyes. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Furina from Genshin Impact, dazzling theatrical young woman with layered pale silver-white hair streaked with cyan-blue highlights, expressive heterochromatic blue droplet-pupil eyes, wearing her royal blue-and-white Fontaine tailcoat, crisp ruffled jabot, and tilted miniature top hat with blue ribbon. Intimate luminous close-up beside a glowing moonlit fountain plaza with floating sapphire water orbs. Cool cyan rim light and pastel violet bokeh highlight her jewel-like heterochromatic droplet eyes. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "FURINA04",
@@ -3325,7 +3325,7 @@ const WORK_CATALOG = [
           "바람",
           "와이드"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Furina from Genshin Impact, dazzling theatrical young woman with layered pale silver-white hair streaked with cyan-blue highlights, expressive heterochromatic blue droplet-pupil eyes, wearing her royal blue-and-white Fontaine tailcoat, crisp ruffled jabot, and tilted miniature top hat with blue ribbon. Sweeping slight low-angle wide shot pausing on a sunlit stone canal bridge overlooking Fontaine's sparkling blue waterways. Her long blue ribbons and tailcoat flutter crisply against a bright cerulean sky filled with fluffy clouds. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Furina from Genshin Impact, dazzling theatrical young woman with layered pale silver-white hair streaked with cyan-blue highlights, expressive heterochromatic blue droplet-pupil eyes, wearing her royal blue-and-white Fontaine tailcoat, crisp ruffled jabot, and tilted miniature top hat with blue ribbon. Sweeping slight low-angle wide shot pausing on a sunlit stone canal bridge overlooking Fontaine's sparkling blue waterways. Her long blue ribbons and tailcoat flutter crisply against a bright cerulean sky filled with fluffy clouds. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "FURINA05",
@@ -3339,7 +3339,7 @@ const WORK_CATALOG = [
           "장미",
           "상반신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Furina from Genshin Impact, dazzling theatrical young woman with layered pale silver-white hair streaked with cyan-blue highlights, expressive heterochromatic blue droplet-pupil eyes, wearing her royal blue-and-white Fontaine tailcoat, crisp ruffled jabot, and tilted miniature top hat with blue ribbon. Dreamy pastel medium shot inside a bright Victorian glass conservatory surrounded by blooming white and blue roses. Soft white window bloom washes across her shoulders with clean lavender ambient shadows. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Furina from Genshin Impact, dazzling theatrical young woman with layered pale silver-white hair streaked with cyan-blue highlights, expressive heterochromatic blue droplet-pupil eyes, wearing her royal blue-and-white Fontaine tailcoat, crisp ruffled jabot, and tilted miniature top hat with blue ribbon. Dreamy pastel medium shot inside a bright Victorian glass conservatory surrounded by blooming white and blue roses. Soft white window bloom washes across her shoulders with clean lavender ambient shadows. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "GANYU01",
@@ -3353,7 +3353,7 @@ const WORK_CATALOG = [
           "연꽃",
           "전신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Ganyu from Genshin Impact, gentle graceful half-qilin woman with long flowing sky-blue hair, delicate dark crimson-tipped curved qilin horns, dreamy violet-gold eyes, wearing her fitted black-and-white Liyue bodysuit with gold trim, blue apron sash, and golden bell at her neck. Graceful slight low-angle full-body shot standing on a moonlit wooden pavilion beside glowing cyan lotus blossoms. Translucent frosted ice crystals and luminous blue petals drift upward around her against a starry indigo sky. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Ganyu from Genshin Impact, gentle graceful half-qilin woman with long flowing sky-blue hair, delicate dark crimson-tipped curved qilin horns, dreamy violet-gold eyes, wearing her fitted black-and-white Liyue bodysuit with gold trim, blue apron sash, and golden bell at her neck. Graceful slight low-angle full-body shot standing on a moonlit wooden pavilion beside glowing cyan lotus blossoms. Translucent frosted ice crystals and luminous blue petals drift upward around her against a starry indigo sky. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "GANYU02",
@@ -3367,7 +3367,7 @@ const WORK_CATALOG = [
           "아침햇살",
           "상반신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Ganyu from Genshin Impact, gentle graceful half-qilin woman with long flowing sky-blue hair, delicate dark crimson-tipped curved qilin horns, dreamy violet-gold eyes, wearing her fitted black-and-white Liyue bodysuit with gold trim, blue apron sash, and golden bell at her neck. Airy high-key medium portrait seated at a sunlit Liyue pavilion desk with neatly stacked scrolls and warm tea. Bright morning sunbeams pour through carved lattice windows, tinting her sky-blue hair with luminous white-cyan highlights. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Ganyu from Genshin Impact, gentle graceful half-qilin woman with long flowing sky-blue hair, delicate dark crimson-tipped curved qilin horns, dreamy violet-gold eyes, wearing her fitted black-and-white Liyue bodysuit with gold trim, blue apron sash, and golden bell at her neck. Airy high-key medium portrait seated at a sunlit Liyue pavilion desk with neatly stacked scrolls and warm tea. Bright morning sunbeams pour through carved lattice windows, tinting her sky-blue hair with luminous white-cyan highlights. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "GANYU03",
@@ -3381,7 +3381,7 @@ const WORK_CATALOG = [
           "설원",
           "와이드"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Ganyu from Genshin Impact, gentle graceful half-qilin woman with long flowing sky-blue hair, delicate dark crimson-tipped curved qilin horns, dreamy violet-gold eyes, wearing her fitted black-and-white Liyue bodysuit with gold trim, blue apron sash, and golden bell at her neck. Radiant widescreen shot atop a misty alpine peak at dawn, drawing a crystalline glowing ice arrow on her ornate blue-and-gold bow. Sparkling frost particles shimmer through golden sunrise rays. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Ganyu from Genshin Impact, gentle graceful half-qilin woman with long flowing sky-blue hair, delicate dark crimson-tipped curved qilin horns, dreamy violet-gold eyes, wearing her fitted black-and-white Liyue bodysuit with gold trim, blue apron sash, and golden bell at her neck. Radiant widescreen shot atop a misty alpine peak at dawn, drawing a crystalline glowing ice arrow on her ornate blue-and-gold bow. Sparkling frost particles shimmer through golden sunrise rays. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "GANYU04",
@@ -3395,7 +3395,7 @@ const WORK_CATALOG = [
           "등불",
           "클로즈업"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Ganyu from Genshin Impact, gentle graceful half-qilin woman with long flowing sky-blue hair, delicate dark crimson-tipped curved qilin horns, dreamy violet-gold eyes, wearing her fitted black-and-white Liyue bodysuit with gold trim, blue apron sash, and golden bell at her neck. Tender luminous close-up looking up as hundreds of glowing golden Xiao lanterns float into the deep blue night sky behind her. Warm amber lantern glow reflects softly in her dreamy violet-gold eyes. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Ganyu from Genshin Impact, gentle graceful half-qilin woman with long flowing sky-blue hair, delicate dark crimson-tipped curved qilin horns, dreamy violet-gold eyes, wearing her fitted black-and-white Liyue bodysuit with gold trim, blue apron sash, and golden bell at her neck. Tender luminous close-up looking up as hundreds of glowing golden Xiao lanterns float into the deep blue night sky behind her. Warm amber lantern glow reflects softly in her dreamy violet-gold eyes. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "GANYU05",
@@ -3409,7 +3409,7 @@ const WORK_CATALOG = [
           "바람",
           "전신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Ganyu from Genshin Impact, gentle graceful half-qilin woman with long flowing sky-blue hair, delicate dark crimson-tipped curved qilin horns, dreamy violet-gold eyes, wearing her fitted black-and-white Liyue bodysuit with gold trim, blue apron sash, and golden bell at her neck. Slight low-angle full-body shot on a sunlit highland cliff dotted with pale white Qingxin flowers. Wind sweeps her long blue hair across the bright sky as she glances back with a serene, gentle smile. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Ganyu from Genshin Impact, gentle graceful half-qilin woman with long flowing sky-blue hair, delicate dark crimson-tipped curved qilin horns, dreamy violet-gold eyes, wearing her fitted black-and-white Liyue bodysuit with gold trim, blue apron sash, and golden bell at her neck. Slight low-angle full-body shot on a sunlit highland cliff dotted with pale white Qingxin flowers. Wind sweeps her long blue hair across the bright sky as she glances back with a serene, gentle smile. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       }
     ]
   },
@@ -3751,7 +3751,7 @@ const WORK_CATALOG = [
           "노을",
           "와이드"
         ],
-        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Ai Hoshino from Oshi no Ko, dazzling charismatic pop idol with long flowing deep-violet-magenta hair, iconic luminous purple eyes with radiant six-pointed white star highlights, wearing her sparkling pink-and-white frilled idol stage dress with a large bunny hair ornament and heart accessories. Nostalgic widescreen 35mm movie still on a sunlit Tokyo pedestrian bridge overlooking golden-hour skyscrapers. Wearing her casual cream cardigan and dark beret, swirling pink cherry blossom petals stream past her smiling face as sunset flare halos her long violet hair. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Ai Hoshino from Oshi no Ko, dazzling charismatic pop idol with long flowing deep-violet-magenta hair, iconic luminous purple eyes with radiant six-pointed white star highlights. Nostalgic widescreen 35mm movie still on a sunlit Tokyo pedestrian bridge overlooking golden-hour skyscrapers. Wearing her casual cream cardigan and dark beret, swirling pink cherry blossom petals stream past her smiling face as sunset flare halos her long violet hair. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       },
       {
         "id": "CINE-AI04",
@@ -3795,7 +3795,7 @@ const WORK_CATALOG = [
           "스포트라이트",
           "전신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Ai Hoshino from Oshi no Ko, dazzling charismatic pop idol with long flowing deep-violet-magenta hair, iconic luminous purple eyes with radiant six-pointed white star highlights, wearing her sparkling pink-and-white frilled idol stage dress with a large bunny hair ornament. Dazzling slight low-angle full-body concert shot on a glowing stadium stage bathed in magenta, cyan, and gold spotlights. She strikes an energetic idol wink with one hand raised as sparkling confetti and heart-shaped light particles rain down. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Ai Hoshino from Oshi no Ko, dazzling charismatic pop idol with long flowing deep-violet-magenta hair, iconic luminous purple eyes with radiant six-pointed white star highlights, wearing her sparkling pink-and-white frilled idol stage dress with a large bunny hair ornament. Dazzling slight low-angle full-body concert shot on a glowing stadium stage bathed in magenta, cyan, and gold spotlights. She strikes an energetic idol wink with one hand raised as sparkling confetti and heart-shaped light particles rain down. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "AI02",
@@ -3809,7 +3809,7 @@ const WORK_CATALOG = [
           "클로즈업",
           "글로우"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Ai Hoshino from Oshi no Ko, dazzling charismatic pop idol with long flowing deep-violet-magenta hair, iconic luminous purple eyes with radiant six-pointed white star highlights, wearing her sparkling pink-and-white frilled idol stage dress with a large bunny hair ornament. Sparkling ultra-crisp close-up framing her radiant face with dazzling six-pointed white stars gleaming inside her vivid violet eyes. Soft pink-and-cyan stage rim light blooms along her eyelashes and glossy hair. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Ai Hoshino from Oshi no Ko, dazzling charismatic pop idol with long flowing deep-violet-magenta hair, iconic luminous purple eyes with radiant six-pointed white star highlights, wearing her sparkling pink-and-white frilled idol stage dress with a large bunny hair ornament. Sparkling ultra-crisp close-up framing her radiant face with dazzling six-pointed white stars gleaming inside her vivid violet eyes. Soft pink-and-cyan stage rim light blooms along her eyelashes and glossy hair. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "AI03",
@@ -3823,7 +3823,7 @@ const WORK_CATALOG = [
           "노을",
           "와이드"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Ai Hoshino from Oshi no Ko, dazzling charismatic pop idol with long flowing deep-violet-magenta hair, iconic luminous purple eyes with radiant six-pointed white star highlights, wearing her sparkling pink-and-white frilled idol stage dress with a large bunny hair ornament. Vibrant widescreen shot on a sunlit Tokyo pedestrian bridge wearing her casual cream cardigan and dark beret. Swirling pastel sakura petals catch golden sunset backlighting around her smiling silhouette. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Ai Hoshino from Oshi no Ko, dazzling charismatic pop idol with long flowing deep-violet-magenta hair, iconic luminous purple eyes with radiant six-pointed white star highlights, wearing her casual cream cardigan, dark beret, and chic skirt. Vibrant widescreen shot on a sunlit Tokyo pedestrian bridge. Swirling pastel sakura petals catch golden sunset backlighting around her smiling silhouette. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "AI04",
@@ -3837,7 +3837,7 @@ const WORK_CATALOG = [
           "거울",
           "상반신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Ai Hoshino from Oshi no Ko, dazzling charismatic pop idol with long flowing deep-violet-magenta hair, iconic luminous purple eyes with radiant six-pointed white star highlights, wearing her sparkling pink-and-white frilled idol stage dress with a large bunny hair ornament. Luminous medium portrait beside glowing warm backstage vanity mirror bulbs, touching one fingertip playfully to her lips with a charismatic, secretive grin. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Ai Hoshino from Oshi no Ko, dazzling charismatic pop idol with long flowing deep-violet-magenta hair, iconic luminous purple eyes with radiant six-pointed white star highlights, wearing her sparkling pink-and-white frilled idol stage dress with a large bunny hair ornament. Luminous medium portrait beside glowing warm backstage vanity mirror bulbs, touching one fingertip playfully to her lips with a charismatic, secretive grin. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "AI05",
@@ -3851,7 +3851,7 @@ const WORK_CATALOG = [
           "불꽃놀이",
           "상반신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Ai Hoshino from Oshi no Ko, dazzling charismatic pop idol with long flowing deep-violet-magenta hair, iconic luminous purple eyes with radiant six-pointed white star highlights, wearing her sparkling pink-and-white frilled idol stage dress with a large bunny hair ornament. Vibrant night-festival medium portrait wearing a pastel violet floral yukata with dazzling gold-and-pink fireworks blooming in soft bokeh across the indigo sky behind her. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Ai Hoshino from Oshi no Ko, dazzling charismatic pop idol with long flowing deep-violet-magenta hair, iconic luminous purple eyes with radiant six-pointed white star highlights, wearing a pastel violet floral summer yukata with her violet hair loosely pinned up. Vibrant night-festival medium portrait with dazzling gold-and-pink fireworks blooming in soft bokeh across the indigo sky behind her. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       }
     ]
   },
@@ -3945,7 +3945,7 @@ const WORK_CATALOG = [
           "하늘",
           "전신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Shiroko Sunaookami from Blue Archive, athletic cool-headed wolf-girl student with a short silver-gray bob, pointed gray wolf ears, bright cyan-blue eyes with white concentric rings, a glowing hollow cyan circular halo floating above her head, wearing her white-and-navy Abydos sailor uniform with a signature sky-blue striped scarf. Crisp slight low-angle full-body shot standing on a sunlit school rooftop beside a chain-link fence against a vast cerulean sky and towering white clouds. Wind lifts her sky-blue scarf as her glowing cyan halo shines brightly overhead. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Shiroko Sunaookami from Blue Archive, athletic cool-headed wolf-girl student with a short silver-gray bob, pointed gray wolf ears, bright cyan-blue eyes with white concentric rings, a glowing hollow cyan circular halo floating above her head, wearing her white-and-navy Abydos sailor uniform with a signature sky-blue striped scarf. Crisp slight low-angle full-body shot standing on a sunlit school rooftop beside a chain-link fence against a vast cerulean sky and towering white clouds. Wind lifts her sky-blue scarf as her glowing cyan halo shines brightly overhead. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "SHIROKO02",
@@ -3959,7 +3959,7 @@ const WORK_CATALOG = [
           "아침햇살",
           "상반신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Shiroko Sunaookami from Blue Archive, athletic cool-headed wolf-girl student with a short silver-gray bob, pointed gray wolf ears, bright cyan-blue eyes with white concentric rings, a glowing hollow cyan circular halo floating above her head, wearing her white-and-navy Abydos sailor uniform with a signature sky-blue striped scarf. Vibrant sunlit medium portrait wearing her sleek white-and-cyan cycling jersey beside a road bike along a sparkling riverside path at morning golden hour. Bright white sunlight catches sweat-kissed glow on her cheek and her calm friendly smile. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Shiroko Sunaookami from Blue Archive, athletic cool-headed wolf-girl student with a short silver-gray bob, pointed gray wolf ears, bright cyan-blue eyes with white concentric rings, a glowing hollow cyan circular halo floating above her head, wearing her sleek white-and-cyan cycling jersey with her signature sky-blue striped scarf. Vibrant sunlit medium portrait beside a road bike along a sparkling riverside path at morning golden hour. Bright white sunlight catches sweat-kissed glow on her cheek and her calm friendly smile. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "SHIROKO03",
@@ -3973,7 +3973,7 @@ const WORK_CATALOG = [
           "창가",
           "클로즈업"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Shiroko Sunaookami from Blue Archive, athletic cool-headed wolf-girl student with a short silver-gray bob, pointed gray wolf ears, bright cyan-blue eyes with white concentric rings, a glowing hollow cyan circular halo floating above her head, wearing her white-and-navy Abydos sailor uniform with a signature sky-blue striped scarf. Clean high-key close-up resting her cheek lightly against her palm beside a bright sunlit classroom window. Overexposed white window bloom frames her silver hair, wolf ears, and luminous cyan ringed eyes. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Shiroko Sunaookami from Blue Archive, athletic cool-headed wolf-girl student with a short silver-gray bob, pointed gray wolf ears, bright cyan-blue eyes with white concentric rings, a glowing hollow cyan circular halo floating above her head, wearing her white-and-navy Abydos sailor uniform with a signature sky-blue striped scarf. Clean high-key close-up resting her cheek lightly against her palm beside a bright sunlit classroom window. Overexposed white window bloom frames her silver hair, wolf ears, and luminous cyan ringed eyes. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "SHIROKO04",
@@ -3987,7 +3987,7 @@ const WORK_CATALOG = [
           "노을",
           "와이드"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Shiroko Sunaookami from Blue Archive, athletic cool-headed wolf-girl student with a short silver-gray bob, pointed gray wolf ears, bright cyan-blue eyes with white concentric rings, a glowing hollow cyan circular halo floating above her head, wearing her white-and-navy Abydos sailor uniform with a signature sky-blue striped scarf. Sweeping widescreen shot standing along a sunlit desert overpass overlooking Abydos ruins at vibrant orange-and-violet sunset. Golden rim light outlines her fluttering blue scarf and glowing cyan halo. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Shiroko Sunaookami from Blue Archive, athletic cool-headed wolf-girl student with a short silver-gray bob, pointed gray wolf ears, bright cyan-blue eyes with white concentric rings, a glowing hollow cyan circular halo floating above her head, wearing her white-and-navy Abydos sailor uniform with a signature sky-blue striped scarf. Sweeping widescreen shot standing along a sunlit desert overpass overlooking Abydos ruins at vibrant orange-and-violet sunset. Golden rim light outlines her fluttering blue scarf and glowing cyan halo. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "SHIROKO05",
@@ -4001,7 +4001,7 @@ const WORK_CATALOG = [
           "우산",
           "상반신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Shiroko Sunaookami from Blue Archive, athletic cool-headed wolf-girl student with a short silver-gray bob, pointed gray wolf ears, bright cyan-blue eyes with white concentric rings, a glowing hollow cyan circular halo floating above her head, wearing her white-and-navy Abydos sailor uniform with a signature sky-blue striped scarf. Fresh atmospheric medium portrait holding a clear umbrella on a glistening sunlit street right after a summer shower. Raindrop bokeh sparkles against pastel sky reflections on her uniform. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Shiroko Sunaookami from Blue Archive, athletic cool-headed wolf-girl student with a short silver-gray bob, pointed gray wolf ears, bright cyan-blue eyes with white concentric rings, a glowing hollow cyan circular halo floating above her head, wearing her white-and-navy Abydos sailor uniform with a signature sky-blue striped scarf. Fresh atmospheric medium portrait holding a clear umbrella on a glistening sunlit street right after a summer shower. Raindrop bokeh sparkles against pastel sky reflections on her uniform. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "BA_ASUNA01",
@@ -4015,7 +4015,7 @@ const WORK_CATALOG = [
           "햇살",
           "전신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Asuna Ichinose from Blue Archive, cheerful tall curvy student with very long flowing honey-brown hair, sparkling sky-blue eyes, a delicate thin golden halo floating above her head, wearing her crisp black-and-white C&C maid dress with frilled apron and playful radiant smile. Bright slight low-angle full-body shot inside a sunlit marble salon with tall sheer white curtains. She lifts one edge of her frilled maid apron in a playful curtsy with a dazzling, beaming smile as golden daylight blooms behind her. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Asuna Ichinose from Blue Archive, cheerful tall curvy student with very long flowing honey-brown hair, sparkling sky-blue eyes, a delicate thin golden halo floating above her head, wearing her crisp black-and-white C&C maid dress with frilled apron and playful radiant smile. Bright slight low-angle full-body shot inside a sunlit marble salon with tall sheer white curtains. She lifts one edge of her frilled maid apron in a playful curtsy with a dazzling, beaming smile as golden daylight blooms behind her. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "BA_ASUNA02",
@@ -4029,7 +4029,7 @@ const WORK_CATALOG = [
           "네온",
           "상반신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Asuna Ichinose from Blue Archive, cheerful tall curvy student with very long flowing honey-brown hair, sparkling sky-blue eyes, a delicate thin golden halo floating above her head, wearing her crisp black-and-white C&C maid dress with frilled apron and playful radiant smile. Dazzling high-contrast luminous medium portrait wearing her sleek glossy midnight-blue bunny suit with white bunny ears and cuffs inside a sparkling neon-lit lounge. Vivid cyan and magenta bokeh orbs float behind her bright energetic wink. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Asuna Ichinose from Blue Archive, cheerful tall curvy student with very long flowing honey-brown hair, sparkling sky-blue eyes, a delicate thin golden halo floating above her head, wearing her sleek glossy midnight-blue bunny suit with white bunny ears and white cuffs, flashing a playful radiant smile. Dazzling high-contrast luminous medium portrait inside a sparkling neon-lit lounge. Vivid cyan and magenta bokeh orbs float behind her bright energetic wink. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "BA_ASUNA03",
@@ -4043,7 +4043,7 @@ const WORK_CATALOG = [
           "클로즈업",
           "미소"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Asuna Ichinose from Blue Archive, cheerful tall curvy student with very long flowing honey-brown hair, sparkling sky-blue eyes, a delicate thin golden halo floating above her head, wearing her crisp black-and-white C&C maid dress with frilled apron and playful radiant smile. Radiant 85mm close-up leaning gently forward near a bright sunlit window, her long honey-brown hair glowing with golden-white rim light and soft floating dust motes. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Asuna Ichinose from Blue Archive, cheerful tall curvy student with very long flowing honey-brown hair, sparkling sky-blue eyes, a delicate thin golden halo floating above her head, wearing her crisp black-and-white C&C maid dress with frilled apron and playful radiant smile. Radiant 85mm close-up leaning gently forward near a bright sunlit window, her long honey-brown hair glowing with golden-white rim light and soft floating dust motes. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "BA_ASUNA04",
@@ -4057,7 +4057,7 @@ const WORK_CATALOG = [
           "하늘",
           "와이드"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Asuna Ichinose from Blue Archive, cheerful tall curvy student with very long flowing honey-brown hair, sparkling sky-blue eyes, a delicate thin golden halo floating above her head, wearing her crisp black-and-white C&C maid dress with frilled apron and playful radiant smile. Sweeping slight low-angle wide shot along a futuristic white glass sky-terrace overlooking bright blue city towers. Breezy sunlight sweeps her long hair dramatically across the frame. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Asuna Ichinose from Blue Archive, cheerful tall curvy student with very long flowing honey-brown hair, sparkling sky-blue eyes, a delicate thin golden halo floating above her head, wearing her crisp black-and-white C&C maid dress with frilled apron and playful radiant smile. Sweeping slight low-angle wide shot along a futuristic white glass sky-terrace overlooking bright blue city towers. Breezy sunlight sweeps her long hair dramatically across the frame. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "BA_ASUNA05",
@@ -4071,7 +4071,7 @@ const WORK_CATALOG = [
           "파르페",
           "상반신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Asuna Ichinose from Blue Archive, cheerful tall curvy student with very long flowing honey-brown hair, sparkling sky-blue eyes, a delicate thin golden halo floating above her head, wearing her crisp black-and-white C&C maid dress with frilled apron and playful radiant smile. Cheerful sunlit medium portrait holding a tall pastel berry parfait in a bright glass-walled cafe. Glossy specular highlights sparkle across her sky-blue eyes and cheerful grin. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Asuna Ichinose from Blue Archive, cheerful tall curvy student with very long flowing honey-brown hair, sparkling sky-blue eyes, a delicate thin golden halo floating above her head, wearing her crisp black-and-white C&C maid dress with frilled apron and playful radiant smile. Cheerful sunlit medium portrait holding a tall pastel berry parfait in a bright glass-walled cafe. Glossy specular highlights sparkle across her sky-blue eyes and cheerful grin. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "HOSHINO01",
@@ -4085,7 +4085,7 @@ const WORK_CATALOG = [
           "노을",
           "상반신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Hoshino Takanashi from Blue Archive, petite laid-back student with long wavy sakura-pink hair, distinctive heterochromatic cyan-and-gold eyes, a layered pastel-pink circular halo floating above her head, wearing her Abydos white blouse, blue pleated skirt, and loosely knotted necktie. Dreamy golden-hour medium portrait leaning lazily across a sunlit wooden classroom desk, blinking up with a drowsy affectionate smile. Molten amber sunlight contrasts with cool lavender classroom shadows and her glowing pink halo. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Hoshino Takanashi from Blue Archive, petite laid-back student with long wavy sakura-pink hair, distinctive heterochromatic cyan-and-gold eyes, a layered pastel-pink circular halo floating above her head, wearing her Abydos white blouse, blue pleated skirt, and loosely knotted necktie. Dreamy golden-hour medium portrait leaning lazily across a sunlit wooden classroom desk, blinking up with a drowsy affectionate smile. Molten amber sunlight contrasts with cool lavender classroom shadows and her glowing pink halo. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "HOSHINO02",
@@ -4099,7 +4099,7 @@ const WORK_CATALOG = [
           "오드아이",
           "클로즈업"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Hoshino Takanashi from Blue Archive, petite laid-back student with long wavy sakura-pink hair, distinctive heterochromatic cyan-and-gold eyes, a layered pastel-pink circular halo floating above her head, wearing her Abydos white blouse, blue pleated skirt, and loosely knotted necktie. Luminous close-up standing before a glowing azure aquarium tank filled with drifting jellyfish and sparkling water ripples. Translucent cyan light reflects across her pink bangs and heterochromatic blue-gold eyes. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Hoshino Takanashi from Blue Archive, petite laid-back student with long wavy sakura-pink hair, distinctive heterochromatic cyan-and-gold eyes, a layered pastel-pink circular halo floating above her head, wearing her Abydos white blouse, blue pleated skirt, and loosely knotted necktie. Luminous close-up standing before a glowing azure aquarium tank filled with drifting jellyfish and sparkling water ripples. Translucent cyan light reflects across her pink bangs and heterochromatic blue-gold eyes. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "HOSHINO03",
@@ -4113,7 +4113,7 @@ const WORK_CATALOG = [
           "여름",
           "전신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Hoshino Takanashi from Blue Archive, petite laid-back student with long wavy sakura-pink hair, distinctive heterochromatic cyan-and-gold eyes, a layered pastel-pink circular halo floating above her head, wearing her Abydos white blouse, blue pleated skirt, and loosely knotted necktie. Bright slight low-angle full-body shot wearing her white-and-sky-blue summer swimsuit on a sunlit seaside pier overlooking glittering turquoise waves. Sparkling ocean spray and airy sky-blue shadows give a crisp summer key-visual feel. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Hoshino Takanashi from Blue Archive, petite laid-back student with long wavy sakura-pink hair, distinctive heterochromatic cyan-and-gold eyes, a layered pastel-pink circular halo floating above her head, wearing her white-and-sky-blue summer swimsuit. Bright slight low-angle full-body shot on a sunlit seaside pier overlooking glittering turquoise waves. Sparkling ocean spray and airy sky-blue shadows give a crisp summer key-visual feel. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "HOSHINO04",
@@ -4127,7 +4127,7 @@ const WORK_CATALOG = [
           "사막",
           "와이드"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Hoshino Takanashi from Blue Archive, petite laid-back student with long wavy sakura-pink hair, distinctive heterochromatic cyan-and-gold eyes, a layered pastel-pink circular halo floating above her head, wearing her Abydos white blouse, blue pleated skirt, and loosely knotted necktie. Poetic widescreen shot seated atop a breezy sand ridge beneath a vast twilight sky bursting with stars. Her luminous pastel-pink halo casts soft rose highlights across her flowing pink hair. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Hoshino Takanashi from Blue Archive, petite laid-back student with long wavy sakura-pink hair, distinctive heterochromatic cyan-and-gold eyes, a layered pastel-pink circular halo floating above her head, wearing her Abydos white blouse, blue pleated skirt, and loosely knotted necktie. Poetic widescreen shot seated atop a breezy sand ridge beneath a vast twilight sky bursting with stars. Her luminous pastel-pink halo casts soft rose highlights across her flowing pink hair. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "HOSHINO05",
@@ -4141,7 +4141,7 @@ const WORK_CATALOG = [
           "등굣길",
           "상반신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Hoshino Takanashi from Blue Archive, petite laid-back student with long wavy sakura-pink hair, distinctive heterochromatic cyan-and-gold eyes, a layered pastel-pink circular halo floating above her head, wearing her Abydos white blouse, blue pleated skirt, and loosely knotted necktie. Airy pastel medium portrait walking along a sunlit tree-lined avenue as pink sakura petals drift past her cheek. Soft overexposed morning sunlight halos her wavy pink locks. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Hoshino Takanashi from Blue Archive, petite laid-back student with long wavy sakura-pink hair, distinctive heterochromatic cyan-and-gold eyes, a layered pastel-pink circular halo floating above her head, wearing her Abydos white blouse, blue pleated skirt, and loosely knotted necktie. Airy pastel medium portrait walking along a sunlit tree-lined avenue as pink sakura petals drift past her cheek. Soft overexposed morning sunlight halos her wavy pink locks. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       }
     ]
   },
@@ -4160,7 +4160,7 @@ const WORK_CATALOG = [
           "기타",
           "로우앵글"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Hitori Gotoh (Bocchi) from Bocchi the Rock!, shy endearing high school guitarist with long wavy pastel-pink hair, bright aqua-blue eyes, twin blue-and-yellow cube hairpins on her right bangs, wearing her signature oversized pink track jacket over a pleated gray school skirt and carrying her glossy black-and-gold Les Paul electric guitar. Electrifying slight low-angle full-body shot on a neon-lit underground livehouse stage. Stepping forward into a blazing cyan-and-magenta spotlight as she nails a soaring guitar solo, glowing stage haze and lens flare haloing her flying pink hair. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Hitori Gotoh (Bocchi) from Bocchi the Rock!, shy endearing high school guitarist with long wavy pastel-pink hair, bright aqua-blue eyes, twin blue-and-yellow cube hairpins on her right bangs, wearing her signature oversized pink track jacket over a pleated gray school skirt and carrying her glossy black-and-gold Les Paul electric guitar. Electrifying slight low-angle full-body shot on a neon-lit underground livehouse stage. Stepping forward into a blazing cyan-and-magenta spotlight as she nails a soaring guitar solo, glowing stage haze and lens flare haloing her flying pink hair. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "BOCCHI02",
@@ -4174,7 +4174,7 @@ const WORK_CATALOG = [
           "노을",
           "와이드"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Hitori Gotoh (Bocchi) from Bocchi the Rock!, shy endearing high school guitarist with long wavy pastel-pink hair, bright aqua-blue eyes, twin blue-and-yellow cube hairpins on her right bangs, wearing her signature oversized pink track jacket over a pleated gray school skirt and carrying her glossy black-and-gold Les Paul electric guitar. Nostalgic widescreen shot strolling through a narrow sunlit Shimokitazawa backstreet lined with vintage indie shop signs at golden sunset, guitar gig bag slung over her shoulder as warm amber rays spill down the lane. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Hitori Gotoh (Bocchi) from Bocchi the Rock!, shy endearing high school guitarist with long wavy pastel-pink hair, bright aqua-blue eyes, twin blue-and-yellow cube hairpins on her right bangs, wearing her signature oversized pink track jacket over a pleated gray school skirt and carrying her glossy black-and-gold Les Paul electric guitar. Nostalgic widescreen shot strolling through a narrow sunlit Shimokitazawa backstreet lined with vintage indie shop signs at golden sunset, guitar gig bag slung over her shoulder as warm amber rays spill down the lane. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "BOCCHI03",
@@ -4188,7 +4188,7 @@ const WORK_CATALOG = [
           "클로즈업",
           "감성"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Hitori Gotoh (Bocchi) from Bocchi the Rock!, shy endearing high school guitarist with long wavy pastel-pink hair, bright aqua-blue eyes, twin blue-and-yellow cube hairpins on her right bangs, wearing her signature oversized pink track jacket over a pleated gray school skirt and carrying her glossy black-and-gold Les Paul electric guitar. Delicate high-key close-up beside a bright sunlit bedroom window, peeking shyly over the collar of her pink track jacket with sparkling clear aqua-blue eyes and twin cube hairpins gleaming in the soft window bloom. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Hitori Gotoh (Bocchi) from Bocchi the Rock!, shy endearing high school guitarist with long wavy pastel-pink hair, bright aqua-blue eyes, twin blue-and-yellow cube hairpins on her right bangs, wearing her signature oversized pink track jacket over a pleated gray school skirt and carrying her glossy black-and-gold Les Paul electric guitar. Delicate high-key close-up beside a bright sunlit bedroom window, peeking shyly over the collar of her pink track jacket with sparkling clear aqua-blue eyes and twin cube hairpins gleaming in the soft window bloom. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "BOCCHI04",
@@ -4202,7 +4202,7 @@ const WORK_CATALOG = [
           "바다",
           "전신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Hitori Gotoh (Bocchi) from Bocchi the Rock!, shy endearing high school guitarist with long wavy pastel-pink hair, bright aqua-blue eyes, twin blue-and-yellow cube hairpins on her right bangs, wearing her signature oversized pink track jacket over a pleated gray school skirt and carrying her glossy black-and-gold Les Paul electric guitar. Crisp slight low-angle full-body shot on sunlit coastal stone steps overlooking sparkling sapphire ocean waves under a bright summer sky. Wind sweeps her pastel pink hair across the sunlit breeze. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Hitori Gotoh (Bocchi) from Bocchi the Rock!, shy endearing high school guitarist with long wavy pastel-pink hair, bright aqua-blue eyes, twin blue-and-yellow cube hairpins on her right bangs, wearing her signature oversized pink track jacket over a pleated gray school skirt and carrying her glossy black-and-gold Les Paul electric guitar. Crisp slight low-angle full-body shot on sunlit coastal stone steps overlooking sparkling sapphire ocean waves under a bright summer sky. Wind sweeps her pastel pink hair across the sunlit breeze. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "BOCCHI05",
@@ -4216,7 +4216,7 @@ const WORK_CATALOG = [
           "네온",
           "상반신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Hitori Gotoh (Bocchi) from Bocchi the Rock!, shy endearing high school guitarist with long wavy pastel-pink hair, bright aqua-blue eyes, twin blue-and-yellow cube hairpins on her right bangs, wearing her signature oversized pink track jacket over a pleated gray school skirt and carrying her glossy black-and-gold Les Paul electric guitar. Atmospheric medium portrait holding a clear umbrella beside a glowing turquoise vending machine in a quiet rainy Shimokitazawa alley, soft neon bokeh shimmering across her pink jacket. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Hitori Gotoh (Bocchi) from Bocchi the Rock!, shy endearing high school guitarist with long wavy pastel-pink hair, bright aqua-blue eyes, twin blue-and-yellow cube hairpins on her right bangs, wearing her signature oversized pink track jacket over a pleated gray school skirt and carrying her glossy black-and-gold Les Paul electric guitar. Atmospheric medium portrait holding a clear umbrella beside a glowing turquoise vending machine in a quiet rainy Shimokitazawa alley, soft neon bokeh shimmering across her pink jacket. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       }
     ]
   },
@@ -4235,7 +4235,7 @@ const WORK_CATALOG = [
           "햇살",
           "상반신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Marin Kitagawa from My Dress-Up Darling, radiant stylish gyaru high school girl with very long straight golden-blonde hair fading to vibrant coral-pink at the tips, large sparkling dark-pink eyes, silver hoop earrings, wearing her crisp white school shirt with loose blue striped tie, plaid miniskirt, and layered chokers. Dazzling high-key golden-hour medium portrait turning back toward the camera beside tall sunlit classroom windows. Overexposed warm afternoon sunlight halos her blonde-to-pink hair with glowing specular flare and airy sky-blue shadows. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Marin Kitagawa from My Dress-Up Darling, radiant stylish gyaru high school girl with very long straight golden-blonde hair fading to vibrant coral-pink at the tips, large sparkling dark-pink eyes, silver hoop earrings, wearing her crisp white school shirt with loose blue striped tie, plaid miniskirt, and layered chokers. Dazzling high-key golden-hour medium portrait turning back toward the camera beside tall sunlit classroom windows. Overexposed warm afternoon sunlight halos her blonde-to-pink hair with glowing specular flare and airy sky-blue shadows. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "MARIN02",
@@ -4249,7 +4249,7 @@ const WORK_CATALOG = [
           "여름",
           "전신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Marin Kitagawa from My Dress-Up Darling, radiant stylish gyaru high school girl with very long straight golden-blonde hair fading to vibrant coral-pink at the tips, large sparkling dark-pink eyes, silver hoop earrings, wearing her crisp white school shirt with loose blue striped tie, plaid miniskirt, and layered chokers. Vibrant slight low-angle full-body shot on a sunlit white sandy beach wearing her colorful floral summer bikini, laughing brightly as sparkling turquoise sea spray catches the midday sun. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Marin Kitagawa from My Dress-Up Darling, radiant stylish gyaru high school girl with very long straight golden-blonde hair fading to vibrant coral-pink at the tips, large sparkling dark-pink eyes, silver hoop earrings, wearing her colorful floral summer bikini and layered anklets. Vibrant slight low-angle full-body shot on a sunlit white sandy beach, laughing brightly as sparkling turquoise sea spray catches the midday sun. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "MARIN03",
@@ -4263,7 +4263,7 @@ const WORK_CATALOG = [
           "불꽃놀이",
           "클로즈업"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Marin Kitagawa from My Dress-Up Darling, radiant stylish gyaru high school girl with very long straight golden-blonde hair fading to vibrant coral-pink at the tips, large sparkling dark-pink eyes, silver hoop earrings, wearing her crisp white school shirt with loose blue striped tie, plaid miniskirt, and layered chokers. Heart-fluttering luminous close-up wearing a pastel pink patterned yukata with her hair styled up, vibrant gold-and-magenta fireworks bursting into sparkling bokeh behind her beaming eyes. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Marin Kitagawa from My Dress-Up Darling, radiant stylish gyaru high school girl with very long straight golden-blonde hair fading to vibrant coral-pink at the tips, large sparkling dark-pink eyes, silver hoop earrings, with her blonde-to-pink hair styled up in a loose festive updo with wispy face-framing strands, wearing a delicate pastel pink floral summer yukata with a soft ivory obi. Heart-fluttering luminous close-up looking back over her shoulder, vibrant gold-and-magenta fireworks bursting into sparkling bokeh behind her beaming eyes. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "MARIN04",
@@ -4277,7 +4277,7 @@ const WORK_CATALOG = [
           "패션",
           "전신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Marin Kitagawa from My Dress-Up Darling, radiant stylish gyaru high school girl with very long straight golden-blonde hair fading to vibrant coral-pink at the tips, large sparkling dark-pink eyes, silver hoop earrings, wearing her crisp white school shirt with loose blue striped tie, plaid miniskirt, and layered chokers. Stylish slight low-angle full-body shot along a bright trendy Tokyo shopping street wearing an off-shoulder cream knit top, pleated mini skirt, and chic accessories, flashing a confident playful peace sign. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Marin Kitagawa from My Dress-Up Darling, radiant stylish gyaru high school girl with very long straight golden-blonde hair fading to vibrant coral-pink at the tips, large sparkling dark-pink eyes, silver hoop earrings, wearing an off-shoulder cream knit top, pleated mini skirt, and chic layered accessories. Stylish slight low-angle full-body shot along a bright trendy Tokyo shopping street, flashing a confident playful peace sign. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "MARIN05",
@@ -4291,7 +4291,7 @@ const WORK_CATALOG = [
           "아침햇살",
           "상반신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Marin Kitagawa from My Dress-Up Darling, radiant stylish gyaru high school girl with very long straight golden-blonde hair fading to vibrant coral-pink at the tips, large sparkling dark-pink eyes, silver hoop earrings, wearing her crisp white school shirt with loose blue striped tie, plaid miniskirt, and layered chokers. Breezy sunlit medium portrait leaning casually beside a panoramic commuter train window with wireless earbuds, crisp morning sunlight catching her silver hoops and radiant smile. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Marin Kitagawa from My Dress-Up Darling, radiant stylish gyaru high school girl with very long straight golden-blonde hair fading to vibrant coral-pink at the tips, large sparkling dark-pink eyes, silver hoop earrings, wearing her crisp white school shirt with loose blue striped tie, plaid miniskirt, and layered chokers. Breezy sunlit medium portrait leaning casually beside a panoramic commuter train window with wireless earbuds, crisp morning sunlight catching her silver hoops and radiant smile. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       }
     ]
   },
@@ -4310,7 +4310,7 @@ const WORK_CATALOG = [
           "햇살",
           "상반신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Chisato Nishikigi from Lycoris Recoil, bright energetic young woman with a wavy platinum-blonde bob, vivid ruby-red eyes, a large crimson ribbon tied on the left side of her hair, wearing her signature red-and-navy Lycoris belted dress uniform with crisp white collar and knee-high socks. Warm high-key medium portrait inside traditional sunlit Cafe LycoReco wearing her red-and-white kimono apron, presenting a colorful matcha parfait with a beaming infectious smile as golden window sunbeams dance through dust motes. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Chisato Nishikigi from Lycoris Recoil, bright energetic young woman with a wavy platinum-blonde bob, vivid ruby-red eyes, a large crimson ribbon tied on the left side of her hair, wearing her traditional red-and-white Cafe LycoReco kimono uniform and crisp white apron. Warm high-key medium portrait inside sunlit Cafe LycoReco, presenting a colorful matcha parfait with a beaming infectious smile as golden window sunbeams dance through dust motes. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "CHISATO02",
@@ -4324,7 +4324,7 @@ const WORK_CATALOG = [
           "노을",
           "로우앵글"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Chisato Nishikigi from Lycoris Recoil, bright energetic young woman with a wavy platinum-blonde bob, vivid ruby-red eyes, a large crimson ribbon tied on the left side of her hair, wearing her signature red-and-navy Lycoris belted dress uniform with crisp white collar and knee-high socks. Kinetic slight low-angle Dutch-tilt full-body shot leaping smoothly across a sunlit glass terrace overlooking Tokyo Tower at golden hour, her crimson Lycoris skirt and red ribbon billowing dramatically against glowing clouds. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Chisato Nishikigi from Lycoris Recoil, bright energetic young woman with a wavy platinum-blonde bob, vivid ruby-red eyes, a large crimson ribbon tied on the left side of her hair, wearing her signature red-and-navy Lycoris belted dress uniform with crisp white collar and knee-high socks. Kinetic slight low-angle Dutch-tilt full-body shot leaping smoothly across a sunlit glass terrace overlooking Tokyo Tower at golden hour, her crimson Lycoris skirt and red ribbon billowing dramatically against glowing clouds. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "CHISATO03",
@@ -4338,7 +4338,7 @@ const WORK_CATALOG = [
           "클로즈업",
           "미소"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Chisato Nishikigi from Lycoris Recoil, bright energetic young woman with a wavy platinum-blonde bob, vivid ruby-red eyes, a large crimson ribbon tied on the left side of her hair, wearing her signature red-and-navy Lycoris belted dress uniform with crisp white collar and knee-high socks. Sparkling luminous close-up inside a glowing blue aquarium tunnel as shimmering cyan water reflections dance across her platinum-blonde bob and cheerful ruby-red eyes. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Chisato Nishikigi from Lycoris Recoil, bright energetic young woman with a wavy platinum-blonde bob, vivid ruby-red eyes, a large crimson ribbon tied on the left side of her hair, wearing her signature red-and-navy Lycoris belted dress uniform with crisp white collar and knee-high socks. Sparkling luminous close-up inside a glowing blue aquarium tunnel as shimmering cyan water reflections dance across her platinum-blonde bob and cheerful ruby-red eyes. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "CHISATO04",
@@ -4352,7 +4352,7 @@ const WORK_CATALOG = [
           "강변",
           "와이드"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Chisato Nishikigi from Lycoris Recoil, bright energetic young woman with a wavy platinum-blonde bob, vivid ruby-red eyes, a large crimson ribbon tied on the left side of her hair, wearing her signature red-and-navy Lycoris belted dress uniform with crisp white collar and knee-high socks. Sweeping widescreen shot pausing along a sunlit cherry-blossom riverside promenade overlooking Tokyo Skytree. Pastel pink petals swirl brightly across a clear cerulean sky. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Chisato Nishikigi from Lycoris Recoil, bright energetic young woman with a wavy platinum-blonde bob, vivid ruby-red eyes, a large crimson ribbon tied on the left side of her hair, wearing her signature red-and-navy Lycoris belted dress uniform with crisp white collar and knee-high socks. Sweeping widescreen shot pausing along a sunlit cherry-blossom riverside promenade overlooking Tokyo Skytree. Pastel pink petals swirl brightly across a clear cerulean sky. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       },
       {
         "id": "CHISATO05",
@@ -4366,7 +4366,7 @@ const WORK_CATALOG = [
           "여름",
           "전신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, vibrant luminous anime illustration, fine colored lineart, clean cel shading. Chisato Nishikigi from Lycoris Recoil, bright energetic young woman with a wavy platinum-blonde bob, vivid ruby-red eyes, a large crimson ribbon tied on the left side of her hair, wearing her signature red-and-navy Lycoris belted dress uniform with crisp white collar and knee-high socks. Radiant slight low-angle full-body shot on a dazzling tropical beach wearing a breezy white sundress and sunglasses perched on her head, smiling joyfully against turquoise waves. Bright specular highlights, cool blue-lavender ambient shadows, soft luminous bloom, crisp transparent anime coloring."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, luminous anime illustration, delicate thin colored lineart, soft painterly anime shading, glossy skin highlights, subsurface scattering, soft airbrush blush, dreamy bloom, shallow depth of field. Chisato Nishikigi from Lycoris Recoil, bright energetic young woman with a wavy platinum-blonde bob, vivid ruby-red eyes, a large crimson ribbon tied on the left side of her hair, wearing a breezy white summer sundress with sunglasses perched on her head. Radiant slight low-angle full-body shot on a dazzling tropical beach, smiling joyfully against turquoise waves. Bright specular highlights, pale blue-lavender ambient shadows, floating light motes, crisp transparent anime coloring."
       }
     ]
   },
@@ -4736,7 +4736,7 @@ const WORK_CATALOG = [
           "사복",
           "전신"
         ],
-        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Nobara Kugisaki from Jujutsu Kaisen, confident stylish young woman sorcerer with a sleek chin-length auburn-orange bob, fierce warm brown eyes, wearing her tailored dark-navy Jujutsu High jacket with gold swirl button, dark skirt, brown utility belt, and holding her black steel hammer. Crisp slight low-angle full-body shot strolling down a golden-hour Tokyo avenue wearing a chic camel trench coat over a dark turtleneck, carrying a boutique bag with an effortlessly cool grin. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Nobara Kugisaki from Jujutsu Kaisen, confident stylish young woman sorcerer with a sleek chin-length auburn-orange bob, fierce warm brown eyes. Crisp slight low-angle full-body shot strolling down a golden-hour Tokyo avenue wearing a chic camel trench coat over a dark turtleneck, carrying a boutique bag with an effortlessly cool grin. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       }
     ]
   },
@@ -4867,7 +4867,7 @@ const WORK_CATALOG = [
           "노을",
           "상반신"
         ],
-        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Surtr from Arknights, striking aloof Sarkaz woman with very long cascading fiery crimson-red hair, curved dark obsidian demon horns, piercing violet-red eyes, wearing her sleek black cropped leather jacket over a fitted dark gothic dress, plaid skirt, and wielding her colossal greatsword Laevateinn wreathed in molten lava flames. Stylish golden-hour medium portrait wearing her chic black summer sundress and sunglasses along a sunlit coastal boardwalk, holding a melting vanilla ice cream cone with a faintly softened expression. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Surtr from Arknights, striking aloof Sarkaz woman with very long cascading fiery crimson-red hair, curved dark obsidian demon horns, piercing violet-red eyes. Stylish golden-hour medium portrait wearing her chic black summer sundress and sunglasses along a sunlit coastal boardwalk, holding a melting vanilla ice cream cone with a faintly softened expression. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       },
       {
         "id": "CINE-SURTR05",
@@ -5031,7 +5031,7 @@ const WORK_CATALOG = [
           "일상",
           "상반신"
         ],
-        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Makoto Niijima from Persona 5, poised fierce young woman Phantom Thief (Queen) with a sleek chin-length dark-chestnut bob and braided headband, sharp ruby-red eyes, wearing her form-fitting matte-black-and-navy armored leather biker bodysuit, spiked silver shoulder pauldrons, flowing dark scarf, and sleek iron mask. Cozy cinematic medium portrait inside vintage amber-lit Cafe Leblanc during a rainy evening. Wearing her crisp Shujin Academy houndstooth blazer and cream sweater vest, warm tungsten light softens her intelligent smile. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Makoto Niijima from Persona 5, poised fierce young woman Phantom Thief (Queen) with a sleek chin-length dark-chestnut bob and braided headband, sharp ruby-red eyes. Cozy cinematic medium portrait inside vintage amber-lit Cafe Leblanc during a rainy evening. Wearing her crisp Shujin Academy houndstooth blazer and cream sweater vest, warm tungsten light softens her intelligent smile. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       }
     ]
   },
