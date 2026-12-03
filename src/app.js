@@ -170,7 +170,7 @@ const STYLE_RECIPES = {
       { k: "스텝 / CFG / 샘플러", v: "24 steps · CFG 4.5 · ER SDE 또는 Euler a" },
       { k: "기본 해상도 / 업스케일", v: "832×1248 · 4배 애니샤프 + ADetailer 권장" }
     ],
-    tip: "호세키 단독(카비스 OFF) + 부드러운 반무테 글로우 공식(soft painterly anime shading, dreamy bloom)으로 가장 투명하고 화사한 색감이 나옵니다. 본문 전체를 Positive에 붙이세요.",
+    tip: "호세키 단독(카비스 OFF) + 1티어 2D 일러스트 공식(top-tier 2D anime illustration, thin lineart, subtle film grain, no 3D look)으로 3D 질감 없이 투명하고 극적인 색감이 나옵니다.",
     negative: "worst quality, low quality, jpeg artifacts, signature, sepia, fewer digits, extra digits, bad hands, bad anatomy, watermark, censored, score_1, score_2, score_3"
   }
 };

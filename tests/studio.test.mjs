@@ -159,7 +159,7 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
     ['페르소나 5', 5, ['니지마 마코토', 5, 'CINE-MAKOTO01', /Johanna/]],
     ['파이널 판타지 VII', 5, ['티파 록하트', 5, 'CINE-TIFA01', /Midgar/]]
   ];
-  const addedAnimeTitles = ['원신', '최애의 아이', '블루 아카이브', '봇치 더 록!', '그 비스크 돌은 사랑을 한다', '리코리스 리코일'];
+  const addedAnimeTitles = ['Fate/Grand Order', '스파이 패밀리', '원신', '귀멸의 칼날', '최애의 아이', '블루 아카이브', '봇치 더 록!', '그 비스크 돌은 사랑을 한다', '리코리스 리코일', '명조: 워더링 웨이브'];
   const animeOnlyTitles = ['블루 아카이브', '봇치 더 록!', '그 비스크 돌은 사랑을 한다', '리코리스 리코일'];
   const addedCineTitles = addedWorks.map(([title]) => title);
   const allTargetTitles = [
@@ -167,11 +167,11 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
     'Fate/Grand Order', '신세기 에반게리온', '스파이 패밀리', '원신', '달링 인 더 프랑키스',
     '귀멸의 칼날', '바이올렛 에버가든', '최애의 아이', '진격의 거인',
     ...animeOnlyTitles,
-    '공각기동대', '약사의 혼잣말', '카우보이 비밥', '주술회전', '명일방주', '소드 아트 온라인', '페르소나 5', '파이널 판타지 VII'
+    '공각기동대', '약사의 혼잣말', '카우보이 비밥', '주술회전', '명일방주', '소드 아트 온라인', '페르소나 5', '파이널 판타지 VII', '명조: 워더링 웨이브'
   ];
   for (const [style, ids, prefix, signature] of [
     ['cinematic', ['CINE01', 'CINE02'], 'CINE-', /^masterpiece, very aesthetic, cinematic semi-realistic anime illustration\..*directional light, dimensional shadows/],
-    ['anime', ['ANIME01', 'ANIME02', 'ANIME03', 'ANIME04', 'ANIME05', 'ANIME06', 'ANIME07', 'ANIME08', 'ANIME09', 'ANIME10', 'ANIME11', 'ANIME12', 'ANIME13'], '', /^masterpiece, best quality, 1girl, solo,.*soft painterly anime shading/]
+    ['anime', ['ANIME01', 'ANIME02', 'ANIME03', 'ANIME04', 'ANIME05', 'ANIME06', 'ANIME07', 'ANIME08', 'ANIME09', 'ANIME10', 'ANIME11', 'ANIME12', 'ANIME13'], '', /^masterpiece, best quality, 1girl, solo,.*top-tier 2D anime illustration/]
   ]) {
     await selectSection(page, style, /^Others/);
     const picker = page.getByRole('group', { name: '작품', exact: true });
@@ -197,7 +197,7 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
       const bodies = await page.locator('#prompt-grid article .prompt-box p').allTextContents();
       const expectedCount = style === 'cinematic'
         ? ({ FRIEREN: 16, REZE: 21, ELLEN: 16, FIREFLY: 15 }[character] ?? 10)
-        : 10;
+        : ({ REZE: 15, ELLEN: 15, FIREFLY: 20 }[character] ?? 10);
       assert.equal(bodies.length, expectedCount);
       assert.equal(new Set(bodies).size, expectedCount);
       for (const body of bodies) assert.match(body, signature);
@@ -254,7 +254,7 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
     page.getByRole('button', { name: 'TXT 저장' }).click()
   ]);
   const exported = await readFile(await download.path(), 'utf8');
-  assert.match(exported, /^# 애니 일러스트 \(Anima\) - 붕괴: 스타레일 \(10개\)/);
+  assert.match(exported, /^# 애니 일러스트 \(Anima\) - 붕괴: 스타레일 \(20개\)/);
   assert.ok(exported.includes(`## 네거티브 프롬프트\n${negative}\n`));
   assert.ok(exported.includes(positive));
 
