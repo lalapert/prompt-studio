@@ -1174,6 +1174,76 @@ const WORK_CATALOG = [
           "와이드"
         ],
         "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Fern from Sousou no Frieren, poised young woman mage with very long straight deep-violet hair, calm purple eyes, wearing her long black belted mage coat over a white dress and holding her tall dark wooden staff with a violet gemstone. Sweeping widescreen 35mm movie still on a windswept misty highland ridge at dawn. Viewed from a slight low three-quarter angle, her long black coat and violet hair billow across a vast sea of pale clouds as first pink-gold sunrise rays break over distant peaks. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-UBEL01",
+        "title": "위벨 01 · 달빛 안개 숲 서늘한 초록 눈 클로즈업",
+        "category": "위벨",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "위벨",
+          "시네마틱",
+          "숲",
+          "달빛"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Ubel from Frieren: Beyond Journey's End, enigmatic dangerous young mage woman with dark forest-green hair tied in a high side ponytail, sharp half-lidded luminous emerald-green eyes, a chilling playful smirk, wearing her signature sleek sleeveless black mage dress with side strap details and dark arm-warmers. Close-up three-quarter portrait standing inside a misty moonlit pine forest. Cold silvery-blue moonlight filtering through forest mist with eerie emerald eye catchlights. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-UBEL02",
+        "title": "위벨 02 · 비 오는 중세 석조 골목 어두운 미소",
+        "category": "위벨",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "위벨",
+          "시네마틱",
+          "비",
+          "골목"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Ubel from Frieren: Beyond Journey's End, slender dark-green-haired mage with sharp emerald eyes and a sly unnerving smile, wearing her sleek sleeveless black dress and dark gloves. Waist-up three-quarter shot leaning casually against a wet medieval stone archway during a midnight downpour. Cold wet moonlight on dark cobblestones with a single warm distant lantern rim. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-UBEL03",
+        "title": "위벨 03 · 촛불 어두운 석조 복도 나른한 시선",
+        "category": "위벨",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "위벨",
+          "시네마틱",
+          "촛불",
+          "복도"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Ubel from Frieren: Beyond Journey's End, captivating dark-green-haired young mage with half-lidded emerald eyes, wearing her black sleeveless mage outfit. Intimate chest-up portrait in a shadowy gothic stone corridor lit by flickering wall sconces. Moody warm amber candlelight contrasting sharply against deep cold dungeon shadows. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-UBEL04",
+        "title": "위벨 04 · 달빛 고대 폐허 바람에 날리는 머리",
+        "category": "위벨",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "위벨",
+          "시네마틱",
+          "폐허",
+          "달빛"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Ubel from Frieren: Beyond Journey's End, dangerous graceful mage with windswept dark green ponytail, sharp luminous emerald eyes, wearing her black sleeveless dress. Waist-up three-quarter shot standing among shattered moonlit stone columns with glowing pale green magical slash motes drifting in the night air. High-contrast silver moonlight and faint sharp emerald magic rim highlights. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-UBEL05",
+        "title": "위벨 05 · 붉은 황혼 숲길 뒤돌아보는 위험한 눈빛",
+        "category": "위벨",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "위벨",
+          "시네마틱",
+          "황혼",
+          "숲"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Ubel from Frieren: Beyond Journey's End, sleek dark-green-haired young woman with glowing emerald eyes, wearing her black mage dress. Waist-up three-quarter view glancing back over her shoulder along a shadowy forest trail bathed in deep crimson-orange twilight rays. Dramatic low sunset shafts piercing dark tree silhouettes. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       }
     ]
   },
@@ -1318,7 +1388,7 @@ const WORK_CATALOG = [
           "밤하늘",
           "와이드"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Reze from Chainsaw Man, slender alluring early-20s woman with messy dark-purple hair tied in a loose low bun with wispy bangs, luminous emerald-green eyes, with a black choker with a small thin silver metal pull-ring at her throat. Wearing her sleeveless white blouse and dark shorts on a breezy summer hilltop at night, spinning gracefully with a dazzling smile as golden firework flare and sparkling embers light the sky behind her. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Reze from Chainsaw Man, slender young woman with messy dark-purple hair tied in a loose low bun with fluttering side-swept bangs, luminous emerald-green eyes, wearing a fitted black leather choker snugly around the center of her neck with a small silver pull-pin ring resting cleanly above the open collar of her sleeveless white collared shirt and dark shorts. Waist-up three-quarter portrait turning gracefully back over her shoulder with a bright carefree smile, gazing up toward huge golden-amber and pink fireworks bursting in a dazzling flare across a deep twilight-indigo night sky. Warm glowing firework rim lighting along her hair and shoulders, crisp cool ambient shadows, drifting golden sparks and light motes, no 3D look."
       },
       {
         "id": "MAKIMA01",
@@ -1702,7 +1772,7 @@ const WORK_CATALOG = [
           "얼음",
           "전신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Ellen Joe from Zenless Zone Zero, curvy stylish early-20s shark-girl with a sleek chin-length jet-black bob with vivid crimson inner highlights, sharp glowing crimson eyes, a tiny shark-tooth smirk, and a sleek dark shark tail. Wearing her gothic black-and-white Victoria Housekeeping maid dress with frilled lace apron and sheer thigh-highs. Dynamic slight low-angle full-body shot dashing forward across sparkling cyan ice shards . Frost blooms along her path from her giant steel shears. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Ellen Joe from Zenless Zone Zero, cool sharp-eyed young woman with short jet-black bob hair with crimson red inner tips, glowing amber-red eyes, tiny sharp shark teeth in a confident smirk, wearing a detailed black-and-white frilled gothic maid uniform with white lace headpiece and choker, a single glossy dark-gray shark tail curving cleanly to one side behind her. Waist-up three-quarter action stance with her right arm bent naturally at her side resting the sleek crimson-and-black shark-shears handle lightly over her right shoulder and her left hand resting casually on her hip. Frost blooms along her path as translucent cyan-blue ice crystals and sharp frost shards erupt across the lower foreground against a deep indigo night backdrop. Dazzling cyan rim lighting, crisp cool ambient shadows, sparkling ice light motes, no 3D look."
       },
       {
         "id": "ELLEN02",
@@ -1758,7 +1828,7 @@ const WORK_CATALOG = [
           "저택",
           "전신"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Ellen Joe from Zenless Zone Zero, curvy stylish early-20s shark-girl with a sleek chin-length jet-black bob with vivid crimson inner highlights, sharp glowing crimson eyes, a tiny shark-tooth smirk, and a sleek dark shark tail. Wearing her frilled Victoria Housekeeping maid dress inside a grand sunlit mansion corridor with tall sheer white curtains, resting one hand on her hip with effortless cool charm. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Ellen Joe from Zenless Zone Zero, cool sharp-eyed young woman with short jet-black bob hair with crimson red inner tips, glowing amber-red eyes, playful sly smirk showing tiny shark teeth, wearing a detailed black-and-white frilled gothic maid dress with white lace headband and black choker, a single sleek dark-gray shark tail curving smoothly out to the right side behind her. Waist-up three-quarter portrait standing beside tall sunlit corridor windows with sheer white curtains billowing in the breeze, one hand resting casually on her waist as she glances toward the viewer. Bright airy morning window backlight, dazzling rim lighting along her hair and shoulders, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "ELLEN06",
@@ -1884,7 +1954,7 @@ const WORK_CATALOG = [
           "달빛",
           "와이드"
         ],
-        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Hoshimi Miyabi from Zenless Zone Zero, regal fox-thiren swordswoman with long flowing jet-black hair, tall pointed black fox ears, sharp piercing crimson eyes, wearing her dark navy Section 6 coat. Sweeping widescreen 2D action shot mid-step through a silver moonlit bamboo grove, a razor-sharp crescent arc of luminous cyan frost light slicing across drifting leaves. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Hoshimi Miyabi from Zenless Zone Zero, poised stoic fox-girl swordswoman with long flowing jet-black hair, tall pointed black-and-white fox ears, piercing glowing crimson eyes, wearing her signature teal-blue and black tactical haori jacket over a dark pleated skirt with clean minimal trim. Dynamic front three-quarter mid-slash action pose leaning forward as she swings her katana with both hands, sweeping a razor-sharp luminous cyan moonlight slash arc across the foreground while her long black hair and coat hem billow in the wind. Giant luminous pale full moon and misty bamboo forest silhouettes rising behind her, dazzling cyan rim lighting, crisp cool ambient shadows, drifting glowing embers and bamboo leaves, no 3D look."
       },
       {
         "id": "MIYABI05",
@@ -1899,6 +1969,146 @@ const WORK_CATALOG = [
           "야경"
         ],
         "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Hoshimi Miyabi from Zenless Zone Zero, regal fox-thiren swordswoman with long flowing jet-black hair, tall pointed black fox ears, sharp piercing crimson eyes, wearing a sleek casual black zip jacket over a fitted white tank top. Slightly high-angle candid night portrait beside a glowing blue-white Japanese vending machine, cool fluorescent light illuminating her serene half-smile and glossy collarbones. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "BURNICE01",
+        "title": "버니스 01 · 네온 펍 바텐더 불꽃 스파크와 윙크",
+        "category": "버니스",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "버니스",
+          "네온펍",
+          "불꽃",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Burnice White from Zenless Zone Zero, vibrant energetic young woman with long golden-blonde hair in playful high twin tails, sparkling bright crimson-amber eyes, an exuberant playful wink, wearing her signature sleek black-and-red cropped biker leather jacket with flame trim, black choker, and dark pleated skirt. Close-up three-quarter shot behind a neon-lit desert biker bar counter with glowing amber cocktails and tiny golden flame sparks dancing in the air. Vibrant neon magenta-and-amber bar glow with blazing warm rim light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "BURNICE02",
+        "title": "버니스 02 · 사막 하이웨이 노을빛 선글라스 포즈",
+        "category": "버니스",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "버니스",
+          "사막",
+          "노을",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Burnice White from Zenless Zone Zero, lively blonde twin-tail girl with bright crimson eyes, wearing her cropped black-and-red leather biker outfit and stylish dark aviator sunglasses perched on her head. Waist-up three-quarter portrait standing beside a desert highway guardrail under a blazing orange-and-magenta sunset sky. Blazing golden-orange sunset rim light and crisp twilight violet shadows. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "BURNICE03",
+        "title": "버니스 03 · 밤거리 화염 이펙트 액션 미소",
+        "category": "버니스",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "버니스",
+          "화염",
+          "액션",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Burnice White from Zenless Zone Zero, fearless cheerful young woman with fluttering blonde twin tails, glowing amber-red eyes, wearing her black-and-red biker leather jacket and fingerless gloves. Dynamic waist-up three-quarter shot raising one gloved hand playfully as bright swirling orange-gold fire ribbons and glowing embers arc across the dark neon night sky behind her. Intense warm firelight rim glow contrasting against cool deep-blue night shadows. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "BURNICE04",
+        "title": "버니스 04 · 심야 사막 캠프파이어 별빛 아래 휴식",
+        "category": "버니스",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "버니스",
+          "캠프파이어",
+          "별빛",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Burnice White from Zenless Zone Zero, cheerful blonde girl with twin tails, glowing crimson-amber eyes, wearing her black-and-red cropped biker jacket. Warm chest-up portrait smiling brightly beside a crackling desert campfire under a vast starry indigo night sky. Warm flickering campfire glow on her face and crisp indigo moonlight behind. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "BURNICE05",
+        "title": "버니스 05 · 네온 아케이드 거리 캔음료와 스트릿 무드",
+        "category": "버니스",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "버니스",
+          "네온거리",
+          "스트릿",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Burnice White from Zenless Zone Zero, energetic blonde twin-tail young woman with sparkling crimson eyes, wearing her red-trimmed black biker jacket and choker. Waist-up three-quarter shot leaning casually against a glowing neon vending machine in a vibrant night street holding a chilled Nitro-Fuel energy can. Vibrant cyan, pink, and amber neon street reflections. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ASTRA01",
+        "title": "아스트라 야오 01 · 뉴 에리두 스타라이트 무대 스포트라이트",
+        "category": "아스트라 야오",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "아스트라야오",
+          "무대",
+          "아이돌",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Astra Yao from Zenless Zone Zero, glamorous radiant pop star young woman with long silky jet-black hair, sparkling emerald-teal eyes, a dazzling warm smile, wearing an exquisite crimson-and-white modern cheongsam-inspired concert gown with gold floral accents and delicate pearl earrings. Close-up three-quarter portrait on a grand glittering concert stage holding a sleek white-and-gold microphone. Brilliant golden-pink stage spotlights, floating golden confetti, and dreamy bokeh. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ASTRA02",
+        "title": "아스트라 야오 02 · 고층 발코니 야경 드레스와 밤바람",
+        "category": "아스트라 야오",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "아스트라야오",
+          "야경",
+          "드레스",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Astra Yao from Zenless Zone Zero, elegant superstar with long flowing jet-black hair, luminous teal-green eyes, wearing her glamorous red-and-white silk evening dress with gold embroidery. Waist-up three-quarter portrait resting lightly on a luxury penthouse balcony railing overlooking the sparkling neon skyline of New Eridu at night. Shimmering gold-and-cyan city bokeh and crisp moonlight rim light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ASTRA03",
+        "title": "아스트라 야오 03 · 레코드숍 오후 햇살 사복 미소",
+        "category": "아스트라 야오",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "아스트라야오",
+          "레코드숍",
+          "일상",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Astra Yao from Zenless Zone Zero, charming black-haired young woman with bright emerald-teal eyes, wearing a chic off-shoulder ivory knit top, delicate gold necklace, and stylish tinted sunglasses tucked in her hair. Warm chest-up portrait inside a sunlit vintage vinyl record shop holding a retro album sleeve. Warm golden afternoon window sunlight and cozy nostalgic bokeh. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ASTRA04",
+        "title": "아스트라 야오 04 · 비 오는 밤 네온 거리 투명 우산",
+        "category": "아스트라 야오",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "아스트라야오",
+          "비",
+          "우산",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Astra Yao from Zenless Zone Zero, graceful jet-black-haired singer with luminous teal eyes, wearing a stylish tailored cream trench coat over a crimson dress. Waist-up three-quarter portrait holding a clear umbrella beaded with raindrops on a dazzling neon-lit theater boulevard at night. Glowing magenta and warm golden marquee reflections on wet glass. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ASTRA05",
+        "title": "아스트라 야오 05 · 노을빛 옥상 테라스 바람에 날리는 흑발",
+        "category": "아스트라 야오",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "아스트라야오",
+          "노을",
+          "옥상",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Astra Yao from Zenless Zone Zero, radiant black-haired diva with bright emerald-teal eyes, wearing her flowing red-and-white silk concert dress. Waist-up three-quarter shot turning gracefully toward the viewer on a rooftop terrace bathed in warm sunset gold and pastel violet clouds. Blazing golden-hour rim light and airy atmospheric glow. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ],
     "cinematic": [
@@ -2125,6 +2335,146 @@ const WORK_CATALOG = [
           "와이드"
         ],
         "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Hoshimi Miyabi from Zenless Zone Zero, regal slender fox-thiren swordswoman with very long straight jet-black hair, tall pointed black fox ears, calm piercing crimson eyes, wearing her dark navy Section 6 uniform coat with crisp gold trim, black pleated skirt, and carrying her cursed sheathed katana Tailless. Sweeping panoramic movie still on a rain-washed skyscraper heliport overlooking New Eridu at golden sunset. Her long dark hair streams across the fiery amber sky as she rests one hand lightly on her sword hilt, surveying the glittering skyline below. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-JANEDOE01",
+        "title": "제인 도 01 · 비 오는 네온 뒷골목 치명적인 미소",
+        "category": "제인 도",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "제인도",
+          "시네마틱",
+          "네온",
+          "뒷골목"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Jane Doe from Zenless Zone Zero, sly alluring covert operative with sleek short dark-gray-black bob hair with red-tinted inner tips, pointed dark mouse ears and a thin sleek dark tail, sharp glowing amber-gold eyes, a teasing confident smirk, wearing her signature cropped black-and-red tactical biker jacket, silver chain accents, and dark fingerless gloves. Waist-up three-quarter shot leaning against a rain-wet brick wall in a neon-drenched night alley. Sizzling crimson-and-cyan neon rain reflections and sharp wet highlights. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-JANEDOE02",
+        "title": "제인 도 02 · 어두운 취조실 스포트라이트 느와르 클로즈업",
+        "category": "제인 도",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "제인도",
+          "시네마틱",
+          "느와르",
+          "클로즈업"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Jane Doe from Zenless Zone Zero, cunning charismatic woman with dark bob hair, small mouse ears, piercing amber eyes, wearing her black leather-trimmed cropped jacket and dark choker. Intense close-up three-quarter portrait seated under a single hanging overhead lamp in a dark concrete interrogation room. Stark high-contrast overhead spotlight sculpting her face against pitch-dark shadows. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-JANEDOE03",
+        "title": "제인 도 03 · 빗속 투명 우산 아래 밤거리 잠입",
+        "category": "제인 도",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "제인도",
+          "시네마틱",
+          "비",
+          "우산"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Jane Doe from Zenless Zone Zero, sleek dark-haired undercover agent with pointed ears, luminous amber eyes, wearing her fitted black-and-red cropped jacket. Waist-up three-quarter shot glancing slyly over her shoulder under a clear rain-speckled umbrella amidst blurred city headlights. Moody wet asphalt reflections with glowing red taillights and cool cyan rain. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-JANEDOE04",
+        "title": "제인 도 04 · 고층 옥상 야경 감시 바람에 날리는 단발",
+        "category": "제인 도",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "제인도",
+          "시네마틱",
+          "옥상",
+          "야경"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Jane Doe from Zenless Zone Zero, agile covert agent with windswept dark bob hair, small dark ears, sharp golden-amber eyes, wearing her black-and-red tactical jacket. Waist-up three-quarter shot crouched lightly by a concrete rooftop ledge overlooking the glowing fog-wrapped skyline of New Eridu. Cool silver moonlight and vibrant neon horizon rim light. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-JANEDOE05",
+        "title": "제인 도 05 · 붉은 네온 사인 앞 강렬한 눈빛 클로즈업",
+        "category": "제인 도",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "제인도",
+          "시네마틱",
+          "네온",
+          "클로즈업"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Jane Doe from Zenless Zone Zero, captivating dark-haired woman with red hair tips, pointed ears, glowing amber eyes, wearing her black leather collar and cropped jacket. Tight cinematic close-up with vivid red neon tube glow washing across her cheekbones in the dark rain. Bold ruby-red neon key light and deep cool teal shadow fill. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-EVELYN01",
+        "title": "이블린 01 · 검은 정장 재킷 호텔 복도 시네마틱 워킹",
+        "category": "이블린",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "이블린",
+          "시네마틱",
+          "정장",
+          "호텔"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Evelyn Chevalier from Zenless Zone Zero, poised lethal bodyguard woman with long sleek golden-blonde hair tied in a neat low ponytail, sharp cool icy-blue eyes, wearing a sharp tailored black suit jacket draped smoothly over a fitted black vest, crisp white dress shirt, and dark leather gloves. Waist-up three-quarter shot walking calmly down a dimly lit luxury hotel corridor lined with warm wall sconces. Refined warm golden corridor sconce lighting and crisp architectural shadows. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-EVELYN02",
+        "title": "이블린 02 · 비 오는 밤 네온 거리 보디가드 경계",
+        "category": "이블린",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "이블린",
+          "시네마틱",
+          "비",
+          "네온"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Evelyn Chevalier from Zenless Zone Zero, cool composed blonde agent with sharp icy-blue eyes, wearing her tailored black suit jacket over a sleek dark vest and leather gloves. Waist-up three-quarter shot standing alert beside a gleaming black luxury sedan in the pouring rain with blurred neon city lights behind her. Cold wet moonlight, sharp headlight beams, and cyan-amber rain bokeh. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-EVELYN03",
+        "title": "이블린 03 · 붉은 불꽃 와이어 액션 클로즈업",
+        "category": "이블린",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "이블린",
+          "시네마틱",
+          "불꽃",
+          "액션"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Evelyn Chevalier from Zenless Zone Zero, fierce elegant blonde fighter with glowing cool blue eyes, wearing her sleek black-and-red tailored combat suit and leather gloves. Dynamic waist-up three-quarter shot pulling a glowing crimson-orange incandescent wire taut with one gloved hand as fiery sparks erupt across the dark warehouse. Blazing orange-red spark illumination cutting across deep slate-blue shadows. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-EVELYN04",
+        "title": "이블린 04 · 고층 와인 바 야경 창가 차가운 옆모습",
+        "category": "이블린",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "이블린",
+          "시네마틱",
+          "바",
+          "야경"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Evelyn Chevalier from Zenless Zone Zero, sophisticated blonde woman with sleek low ponytail, calm piercing blue eyes, wearing her sharp black tailored blazer and subtle gold ear-cuff. Close-up three-quarter portrait beside a dark penthouse window overlooking glittering city lights. Subtle golden city bokeh and crisp cool blue window rim light. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-EVELYN05",
+        "title": "이블린 05 · 노을빛 유리 로비 역광 카리스마 클로즈업",
+        "category": "이블린",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "이블린",
+          "시네마틱",
+          "노을",
+          "클로즈업"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Evelyn Chevalier from Zenless Zone Zero, statuesque blonde bodyguard with sharp icy-blue eyes, wearing her tailored black jacket and white collared shirt. Intense close-up three-quarter portrait in a soaring glass-and-marble lobby bathed in blazing late-afternoon amber sunlight. Warm golden-hour rim light slicing through crisp architectural shadows. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       }
     ]
   },
@@ -2410,6 +2760,286 @@ const WORK_CATALOG = [
           "전신"
         ],
         "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Acheron from Honkai: Star Rail, striking enigmatic swordswoman with very long flowing deep-violet hair, piercing amethyst eyes, slender dark-purple odachi katana, wearing her dark asymmetrical coat. Poetic slight low-angle full-body shot standing atop a mirrored dark lake beneath a colossal crimson moon, shimmering red-and-silver ripples radiating around her. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "THEHERTA01",
+        "title": "더 헤르타 01 · 보랏빛 수정 거울과 마녀 모자 클로즈업",
+        "category": "더 헤르타",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "더헤르타",
+          "마녀모자",
+          "거울",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The Herta from Honkai: Star Rail, proud genius witch-scholar young woman with long wavy chestnut-brown hair, sparkling luminous violet eyes, a confident haughty smirk, wearing an ornate oversized violet-and-black velvet witch hat with golden key charms and a lace-trimmed purple-and-white ruffled scholar dress. Waist-up three-quarter portrait standing beside floating crystalline mirrors reflecting starry cosmic nebulae, one hand resting lightly on the rim of her witch hat. Luminous amethyst-violet crystal reflections and glittering stardust aura. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "THEHERTA02",
+        "title": "더 헤르타 02 · 우주 서재 창가 별빛 열쇠 지팡이",
+        "category": "더 헤르타",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "더헤르타",
+          "서재",
+          "별빛",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The Herta from Honkai: Star Rail, elegant genius witch-scholar with long wavy chestnut-brown hair, luminous violet eyes, wearing an ornate violet witch hat and gold-trimmed purple scholar gown. Three-quarter waist-up shot inside a grand celestial observatory library with floating open grimoires, her right hand resting casually on her golden key-shaped staff held upright beside her while stardust drifts through tall arched windows. Radiant blue-violet starlight pouring through tall observatory glass. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "THEHERTA03",
+        "title": "더 헤르타 03 · 티타임 발코니 오후 햇살과 찻잔",
+        "category": "더 헤르타",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "더헤르타",
+          "발코니",
+          "티타임",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The Herta from Honkai: Star Rail, poised young woman with long wavy chestnut-brown hair, luminous violet eyes, wearing a delicate violet-and-white ruffled blouse and velvet ribbon choker without her hat. Relaxed chest-up portrait at a sunlit marble space-station terrace, holding a fine porcelain teacup with one hand while gazing coolly over the rim at the viewer. Warm golden afternoon sunlight with airy pastel sky bokeh. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "THEHERTA04",
+        "title": "더 헤르타 04 · 흩날리는 마법진과 수정 파편 액션",
+        "category": "더 헤르타",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "더헤르타",
+          "마법진",
+          "액션",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The Herta from Honkai: Star Rail, brilliant witch-scholar with long flowing chestnut-brown hair, bright violet eyes, wearing her grand violet witch hat and flowing layered purple cloak. Dynamic waist-up pose extending one graceful gloved hand forward as glowing geometric magenta-and-gold magic circles and floating crystal shards bloom across the night sky. Brilliant violet-gold magical glow illuminating her face and hair. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "THEHERTA05",
+        "title": "더 헤르타 05 · 심야 천문대 보름달 역광 실루엣",
+        "category": "더 헤르타",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "더헤르타",
+          "보름달",
+          "역광",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The Herta from Honkai: Star Rail, slender young woman with long windswept chestnut-brown hair, luminous violet eyes, wearing her iconic ornate purple witch hat and laced violet coat. Waist-up three-quarter shot turning back over her shoulder on a high starlit balcony beneath a giant glowing silver moon and swirling galaxy clouds. Crisp silvery-violet moonlight rim light tracing her hat brim and flowing hair. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CASTORICE01",
+        "title": "카스토리스 01 · 보랏빛 나비 군무와 꽃밭 클로즈업",
+        "category": "카스토리스",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "카스토리스",
+          "나비",
+          "꽃밭",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Castorice from Honkai: Star Rail, ethereal gentle young woman with long silky pale lavender-silver hair, delicate pointed elf ears, serene luminous lilac eyes, wearing an ornate white-and-amethyst Greco-fantasy gown with floral embroidery and translucent lilac veil sleeves. Close-up three-quarter portrait in a misty twilight meadow as glowing translucent purple-blue butterflies flutter gently around her face and fingertips. Dreamy iridescent lavender butterfly glow and soft twilight mist. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CASTORICE02",
+        "title": "카스토리스 02 · 달빛 고대 석조 신전 기둥 옆",
+        "category": "카스토리스",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "카스토리스",
+          "신전",
+          "달빛",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Castorice from Honkai: Star Rail, graceful ethereal young woman with long flowing pale lavender hair, pointed elf ears, soft melancholic violet eyes, wearing her white-and-purple silk dress with delicate gold accents. Waist-up three-quarter shot standing beside weathered white marble temple columns overlooking a glowing sea of clouds under a pale crescent moon. Silvery moonlight and glowing violet petals drifting through cool mist. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CASTORICE03",
+        "title": "카스토리스 03 · 햇살 창가 꽃다발을 품은 오후",
+        "category": "카스토리스",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "카스토리스",
+          "창가",
+          "꽃다발",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Castorice from Honkai: Star Rail, gentle young woman with long silky pale lavender hair, pointed elf ears, warm luminous lilac eyes, wearing a soft ivory-and-lavender lace dress. Sunlit waist-up portrait standing beside an arched stone window holding a small bouquet of pale purple anemones close to her chest with a quiet tender smile. Bright airy morning sunbeams and soft pastel lavender highlights. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CASTORICE04",
+        "title": "카스토리스 04 · 황혼의 수면 위 별빛 반영",
+        "category": "카스토리스",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "카스토리스",
+          "수면",
+          "황혼",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Castorice from Honkai: Star Rail, slender ethereal woman with long pale lavender hair drifting in the breeze, pointed elf ears, serene violet eyes, wearing her flowing amethyst-trimmed white dress. Three-quarter view standing above a calm mirror-like twilight lake reflecting deep indigo stars and glowing lavender butterflies. Warm peach-to-violet sunset horizon glow with shimmering water reflections. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CASTORICE05",
+        "title": "카스토리스 05 · 흩날리는 라벤더 꽃잎과 바람 로우앵글",
+        "category": "카스토리스",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "카스토리스",
+          "꽃잎",
+          "로우앵글",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Castorice from Honkai: Star Rail, ethereal pale-lavender-haired elf maiden with luminous lilac eyes, wearing her ornate white-and-violet fantasy gown with trailing ribbons. Gentle low-angle waist-up portrait looking calmly down toward the viewer against towering white clouds and a clear twilight sky filled with swirling lavender petals. Airy sky backlight and delicate iridescent violet rim light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "SPARKLE01",
+        "title": "스파클 01 · 여우 가면과 네온 금붕어 축제 야경",
+        "category": "스파클",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "스파클",
+          "여우가면",
+          "네온",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Sparkle from Honkai: Star Rail, mischievous petite young woman with dark brown hair in playful twin tails tied with red ribbons, sparkling crimson-pink eyes with floral highlights, a teasing playful grin, wearing a stylized crimson-and-black floral kimono-inspired outfit with a white fox mask perched on the side of her head. Close-up three-quarter shot amidst glowing translucent red-gold holographic koi fish and warm festival lanterns at night. Vibrant crimson-and-gold neon lantern glow and sparkling bokeh. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "SPARKLE02",
+        "title": "스파클 02 · 붉은 제등 골목 뒤돌아보는 장난스러운 시선",
+        "category": "스파클",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "스파클",
+          "제등",
+          "골목",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Sparkle from Honkai: Star Rail, playful dark-haired twin-tail girl with bright crimson eyes and a cheeky wink, wearing her red-and-black modern kimono dress with gold bells and red ribbon ornaments. Waist-up three-quarter shot turning back over her shoulder in a lantern-lit night street while holding a delicate white painted fox mask lightly near her cheek. Warm scarlet lantern illumination contrasting with cool indigo night shadows. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "SPARKLE03",
+        "title": "스파클 03 · 불꽃놀이 밤하늘 아래 화려한 미소",
+        "category": "스파클",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "스파클",
+          "불꽃놀이",
+          "밤하늘",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Sparkle from Honkai: Star Rail, energetic twin-tail girl with dark brown hair, bright crimson eyes, wearing her crimson floral festival dress and white fox mask tucked in her hair. Waist-up portrait on a high wooden balcony with both hands behind her back as massive golden-red fireworks burst across the deep night sky behind her. Brilliant golden-crimson firework rim lighting and drifting sparks. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "SPARKLE04",
+        "title": "스파클 04 · 거울의 방 붉은 꽃잎과 몽환적 클로즈업",
+        "category": "스파클",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "스파클",
+          "거울",
+          "꽃잎",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Sparkle from Honkai: Star Rail, enigmatic playful young woman with dark brown twin tails, vivid crimson eyes, wearing her black-and-red floral halter kimono with subtle gold trim. Intimate chest-up portrait surrounded by floating red camellia petals and kaleidoscopic glass reflections in a glowing twilight theater. Dramatic ruby-pink rim light and shimmering glass bokeh. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "SPARKLE05",
+        "title": "스파클 05 · 페나코니 네온 발코니 바람과 윙크",
+        "category": "스파클",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "스파클",
+          "페나코니",
+          "네온",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Sparkle from Honkai: Star Rail, playful young woman with fluttering dark brown twin tails, bright crimson eyes, wearing her red-and-black kimono outfit and white fox mask on her hair. Waist-up three-quarter shot leaning lightly against a glowing golden art-deco balcony railing overlooking a dazzling neon dreamscape city at night. Vibrant magenta-and-gold city lights with crisp rim illumination. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ROBIN01",
+        "title": "로빈 01 · 페나코니 스타라이트 무대 스포트라이트",
+        "category": "로빈",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "로빈",
+          "무대",
+          "아이돌",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Robin from Honkai: Star Rail, radiant angelic pop diva with long wavy pale lavender-silver hair, delicate white feathered wing ornaments behind her ears, sparkling emerald-teal eyes, a warm graceful smile, wearing an elegant white-and-gold off-shoulder concert gown with pearl accents and a glowing halo behind her head. Waist-up three-quarter portrait on a grand concert stage holding a vintage gold-trimmed microphone with one hand. Dazzling golden stage spotlight, drifting white feathers, and iridescent star bokeh. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ROBIN02",
+        "title": "로빈 02 · 별빛 테라스 황금빛 밤바람 클로즈업",
+        "category": "로빈",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "로빈",
+          "테라스",
+          "야경",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Robin from Honkai: Star Rail, graceful young woman with long pale lavender-white hair, soft feathered ear-wings, luminous aqua-green eyes, wearing her white-and-lavender silk evening dress with delicate golden jewelry. Close-up three-quarter shot leaning lightly on a gilded art-deco balcony under a starry sky overlooking glowing Penacony towers. Warm golden city bokeh and soft silvery-blue moonlight rim light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ROBIN03",
+        "title": "로빈 03 · 아침 햇살 커튼 창가 조용한 휴식",
+        "category": "로빈",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "로빈",
+          "창가",
+          "아침햇살",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Robin from Honkai: Star Rail, serene angelic singer with long silky pale lavender hair, tiny white ear-wings, gentle emerald-blue eyes, wearing a light cream-and-lavender lace dress. Waist-up portrait beside tall sunlit suite windows with sheer white curtains fluttering in the morning breeze, gazing softly toward the viewer. Bright airy golden morning sunlight and luminous soft bloom. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ROBIN04",
+        "title": "로빈 04 · 그랜드 피아노 앞 감성적인 옆모습",
+        "category": "로빈",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "로빈",
+          "피아노",
+          "감성",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Robin from Honkai: Star Rail, elegant young woman with long pale lavender hair, delicate white ear-wings, luminous teal eyes, wearing a flowing pearlescent white concert dress. Waist-up three-quarter side view seated gracefully at a glossy white grand piano with floating golden musical sparkles and translucent feathers in a sunlit hall. Soft warm beam of golden skylight and shimmering floating dust motes. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ROBIN05",
+        "title": "로빈 05 · 흩날리는 순백 깃털과 노을 하늘 로우앵글",
+        "category": "로빈",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "로빈",
+          "깃털",
+          "노을",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Robin from Honkai: Star Rail, radiant young woman with windswept pale lavender hair, feathered ear-wings, glowing teal eyes, wearing her white-and-gold stage gown. Gentle low-angle waist-up portrait turning gracefully with floating luminous white feathers swirling against a pastel pink-and-gold sunset sky. Warm peach-gold sunset rim lighting and airy atmospheric glow. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ],
     "cinematic": [
@@ -2622,6 +3252,76 @@ const WORK_CATALOG = [
           "전투"
         ],
         "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Kafka from Honkai: Star Rail, alluring tall curvy woman with long wavy wine-magenta hair, hypnotic pale violet-lavender eyes, dark aviator sunglasses pushed up into her hair, wearing her white ruffled blouse, black-and-burgundy cropped corset vest, dark coat draped over her shoulders, burgundy gloves, and black shorts with sheer dark tights. Tension-filled cinematic medium shot inside a stark red-lit space-station corridor filled with drifting smoke. Turning gracefully with her slender katana gleaming across the foreground, dramatic scarlet rim lighting outlines her hair and enigmatic smile. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-ACHERON01",
+        "title": "아케론 01 · 흑백 빗속을 가르는 붉은 번개와 발도",
+        "category": "아케론",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "아케론",
+          "시네마틱",
+          "빗속",
+          "번개"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Acheron from Honkai: Star Rail, stoic melancholic swordswoman with long flowing dark violet-indigo hair, sharp luminous purple eyes, wearing her sleek asymmetrical black-and-crimson leather coat, choker, and fingerless gloves. Standing calmly in a monochrome rain-drenched ruined street as a single vivid crimson lightning arc illuminates her face and the long odachi hilt gripped firmly at her waist. Stark silver-gray rain atmosphere pierced by razor-sharp crimson lightning reflections. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-ACHERON02",
+        "title": "아케론 02 · 검은 우산 아래 빗방울과 고독한 옆모습",
+        "category": "아케론",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "아케론",
+          "시네마틱",
+          "우산",
+          "클로즈업"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Acheron from Honkai: Star Rail, quiet enigmatic young woman with damp dark purple hair clinging to her cheek, deep amethyst eyes, wearing her dark leather jacket and choker. Intimate close-up three-quarter portrait beneath a black umbrella on a misty neon-lit night bridge, raindrops glistening along the umbrella edge and her collar. Moody cool slate-blue rain light with a single warm amber streetlamp rim. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-ACHERON03",
+        "title": "아케론 03 · 붉은 달빛 아래 폐허 위 흩날리는 코트",
+        "category": "아케론",
+        "shot": "wide",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "아케론",
+          "시네마틱",
+          "붉은달",
+          "폐허"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Acheron from Honkai: Star Rail, solitary swordswoman with long dark violet hair streaming in the storm wind, piercing violet eyes, wearing her tattered dark asymmetrical coat with crimson lining. Medium-wide three-quarter shot standing on rain-slick broken stone steps beneath a colossal blood-red moon and drifting ash. Deep scarlet moonlight rimming her silhouette against pitch-indigo storm clouds. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-ACHERON04",
+        "title": "아케론 04 · 안개 낀 강가 붉은 꽃잎과 칼집",
+        "category": "아케론",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "아케론",
+          "시네마틱",
+          "강가",
+          "안개"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Acheron from Honkai: Star Rail, serene melancholic warrior with long dark purple hair, glowing violet eyes, wearing her black-and-red leather coat. Waist-up three-quarter shot standing along a misty midnight riverbank as glowing crimson spider-lily petals drift across the dark water. Cool moonlit river fog contrasted with glowing ruby-red petal reflections. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-ACHERON05",
+        "title": "아케론 05 · 네온 폐허 골목 차가운 시선 클로즈업",
+        "category": "아케론",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "아케론",
+          "시네마틱",
+          "네온",
+          "클로즈업"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Acheron from Honkai: Star Rail, striking stoic woman with dark violet hair and luminous purple eyes, wearing her dark leather choker and high-collared coat. Tight cinematic close-up turning slightly toward the viewer in a rain-soaked neon alleyway with blurred red-and-cyan reflections behind her. Razor-sharp cyan and crimson neon split lighting across her cheek and eyes. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       }
     ]
   },
@@ -3622,6 +4322,146 @@ const WORK_CATALOG = [
           "로우앵글"
         ],
         "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Furina from Genshin Impact, dazzling theatrical young woman with layered pale silver-white hair streaked with cyan-blue highlights, striking heterochromatic blue eyes with droplet-shaped pupils, wearing her ornate Fontaine royal blue-and-white tailored tailcoat, crisp jabot, dark blue shorts, and tilted miniature top hat adorned with a glowing blue ribbon. Kinetic low-angle Dutch-tilt action shot atop a moonlit coastal cliff as luminous sapphire water blades arc gracefully from her gleaming ceremonial rapier. Sea spray and glowing cerulean mist swirl violently around her billowing tailcoat. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-ARLECCHINO01",
+        "title": "아를레키노 01 · 붉은 달빛 고딕 홀 화이트 수트 카리스마",
+        "category": "아를레키노",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "아를레키노",
+          "시네마틱",
+          "붉은달",
+          "수트"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Arlecchino from Genshin Impact, commanding aristocratic woman with sleek white hair streaked with black locks tied in a high ponytail, piercing dark eyes with glowing crimson X-shaped pupils, wearing her tailored white-and-black Fatui Harbinger coat-suit with crimson lining and dark blackened-red gloves. Waist-up three-quarter shot standing inside a towering gothic cathedral hall bathed in crimson moonbeams from a giant rose window. Dramatic blood-red crimson moon shafts slicing through dusty gothic shadows. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-ARLECCHINO02",
+        "title": "아를레키노 02 · 벽난로 불꽃 앞 서늘한 시선 클로즈업",
+        "category": "아를레키노",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "아를레키노",
+          "시네마틱",
+          "벽난로",
+          "클로즈업"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Arlecchino from Genshin Impact, composed intimidating noblewoman with black-streaked white hair, glowing crimson X-pupil eyes, wearing her sharp white-and-black high-collared formal coat. Close-up three-quarter portrait seated in a dark velvet armchair beside a roaring crimson-orange fireplace, embers drifting gently across the foreground. Warm flickering firelight sculpting one side of her face against deep charcoal shadows. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-ARLECCHINO03",
+        "title": "아를레키노 03 · 비 오는 밤 대성당 계단 위 검은 우산",
+        "category": "아를레키노",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "아를레키노",
+          "시네마틱",
+          "비",
+          "성당"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Arlecchino from Genshin Impact, stately white-and-black-haired woman with sharp crimson X-eyes, wearing her sleek tailored white-and-black Harbinger coat. Waist-up three-quarter shot descending rain-slick stone cathedral steps at night beneath a black umbrella as warm streetlamps glow through heavy rain mist. Cold midnight rain sheen balanced by crisp golden-amber lantern rim light. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-ARLECCHINO04",
+        "title": "아를레키노 04 · 붉은 불꽃 실루엣과 치명적인 미소",
+        "category": "아를레키노",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "아를레키노",
+          "시네마틱",
+          "불꽃",
+          "카리스마"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Arlecchino from Genshin Impact, razor-sharp aristocratic woman with black-streaked white hair, glowing scarlet X-pupils, wearing her black-and-white tailored jacket and dark crimson gloves. Intense close-up raising one dark-gloved hand slightly as eerie crimson-black balemoon flames curl softly above her fingertips. Eerie vivid scarlet flame light casting sharp shadows across her face. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-ARLECCHINO05",
+        "title": "아를레키노 05 · 안개 낀 밤 발코니 폰타인 야경 역광",
+        "category": "아를레키노",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "아를레키노",
+          "시네마틱",
+          "발코니",
+          "야경"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Arlecchino from Genshin Impact, tall poised woman with windswept white-and-black hair, piercing crimson X-eyes, wearing her long white-and-black formal coat. Waist-up three-quarter view standing beside a carved stone balcony overlooking misty nocturnal Fontaine spires under a pale silver moon. Crisp silver moonlight backlight with subtle crimson reflection in her eyes. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-SKIRK01",
+        "title": "스커크 01 · 심연의 별빛 동굴 보랏빛 검기",
+        "category": "스커크",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "스커크",
+          "시네마틱",
+          "심연",
+          "별빛"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Skirk from Genshin Impact, mysterious otherworldly swordswoman with long flowing pale silver-white hair fading to icy lavender, piercing luminous crimson-violet eyes, wearing her sleek dark abyssal-indigo and white fitted bodysuit-armor with glowing cosmic accents. Waist-up three-quarter shot standing inside a vast crystalline abyssal cavern illuminated by swirling galaxy rifts and glowing violet energy blades. Deep cosmic indigo-and-violet bioluminescent lighting with crisp starlight rim glow. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-SKIRK02",
+        "title": "스커크 02 · 무중력 물빛 공간 은발 역광 클로즈업",
+        "category": "스커크",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "스커크",
+          "시네마틱",
+          "무중력",
+          "클로즈업"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Skirk from Genshin Impact, serene aloof warrior with weightless silver-white hair drifting softly around her shoulders, sharp glowing ruby-violet eyes, wearing her dark cosmic-trimmed collar and armor. Close-up three-quarter portrait suspended in a dim abyssal sea of floating water droplets and distant stardust. Ethereal cerulean-violet underwater-like light beams and sharp silver rim light. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-SKIRK03",
+        "title": "스커크 03 · 차원의 틈새 앞 서늘한 뒤돌아봄",
+        "category": "스커크",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "스커크",
+          "시네마틱",
+          "차원",
+          "역광"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Skirk from Genshin Impact, enigmatic silver-haired warrior with luminous crimson-purple eyes, wearing her sleek dark-navy and white abyssal combat attire. Waist-up three-quarter shot glancing coldly over her shoulder before a jagged glowing purple dimensional rift crackling with starlight. High-contrast electric violet rift backlight cutting through dark atmospheric haze. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-SKIRK04",
+        "title": "스커크 04 · 빙결 수정 절벽 위 별빛 바람",
+        "category": "스커크",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "스커크",
+          "시네마틱",
+          "수정",
+          "절벽"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Skirk from Genshin Impact, poised pale-silver-haired swordswoman with cold glowing red-violet eyes, wearing her intricate dark abyssal armor and flowing translucent sash. Waist-up shot standing on a dark crystalline precipice overlooking an endless starry void with drifting cosmic mist. Cold silver-blue starlight and iridescent violet crystal reflections. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-SKIRK05",
+        "title": "스커크 05 · 어두운 성운 속 빛나는 눈빛 클로즈업",
+        "category": "스커크",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "스커크",
+          "시네마틱",
+          "성운",
+          "클로즈업"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Skirk from Genshin Impact, striking otherworldly woman with silver-lavender strands framing her face, intense luminous crimson-violet eyes, wearing her high-collared dark abyssal outfit. Tight cinematic close-up surrounded by faint drifting cosmic embers and deep midnight nebula shadows. Subtle icy-blue rim light highlighting her hair and piercing eyes. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       }
     ],
     "anime": [
@@ -3834,6 +4674,146 @@ const WORK_CATALOG = [
           "전신"
         ],
         "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Ganyu from Genshin Impact, gentle graceful half-qilin woman with long flowing sky-blue hair, delicate dark crimson-tipped curved qilin horns, dreamy violet-gold eyes, wearing her fitted black-and-white Liyue bodysuit with gold trim, blue apron sash, and golden bell at her neck. Slight low-angle full-body shot on a sunlit highland cliff dotted with pale white Qingxin flowers. Wind sweeps her long blue hair across the bright sky as she glances back with a serene, gentle smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "HUTAO01",
+        "title": "호두 01 · 붉은 피안화와 유령 불꽃 야간 클로즈업",
+        "category": "호두",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "호두",
+          "피안화",
+          "불꽃",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Hu Tao from Genshin Impact, mischievous lively young woman with long dark brown hair in low twin tails, bright crimson eyes with iconic white plum-blossom shaped pupils, a cheeky playful grin, wearing her dark brown-and-crimson Wangsheng Funeral Parlor coat, mandarin collar, and signature dark hat adorned with plum blossoms and gold talisman. Close-up three-quarter portrait surrounded by glowing scarlet spider lilies and floating cyan-white spirit flames at night. Vivid crimson-and-cyan spirit fire rim lighting and swirling glowing embers. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "HUTAO02",
+        "title": "호두 02 · 리월 해등절 밤하늘 등불과 환한 미소",
+        "category": "호두",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "호두",
+          "해등절",
+          "등불",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Hu Tao from Genshin Impact, cheerful dark-haired twin-tail girl with sparkling plum-blossom crimson eyes, wearing her iconic dark coat with crimson accents and plum-blossom hat. Waist-up three-quarter portrait on a curved Liyue wooden bridge as hundreds of warm glowing golden Xiao Lanterns rise into the deep indigo night sky. Warm golden lantern illumination and sparkling sky bokeh. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "HUTAO03",
+        "title": "호두 03 · 붉은 단풍 숲 오후 햇살 장난스러운 포즈",
+        "category": "호두",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "호두",
+          "단풍",
+          "가을",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Hu Tao from Genshin Impact, playful young woman with long dark brown twin tails, vivid crimson flower-pupil eyes, wearing her dark crimson-trimmed Liyue coat and plum-blossom hat. Waist-up three-quarter shot making a playful finger-peace gesture near her eye beneath a canopy of blazing autumn red maple leaves. Crisp golden autumn sunbeams filtering through scarlet foliage. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "HUTAO04",
+        "title": "호두 04 · 달빛 기와지붕 위 푸른 도깨비불과 여유",
+        "category": "호두",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "호두",
+          "달빛",
+          "지붕",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Hu Tao from Genshin Impact, nimble dark-haired girl with glowing crimson plum-blossom eyes, wearing her traditional dark coat with crimson sleeves and hat. Waist-up three-quarter portrait perched calmly beside an ornate curved Liyue tile roof beneath a huge bright full moon with a cute tiny glowing white ghost floating nearby. Silvery moonlight rim light and soft glowing turquoise ghost glow. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "HUTAO05",
+        "title": "호두 05 · 찻집 창가 햇살 속 모자 벗은 일상 클로즈업",
+        "category": "호두",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "호두",
+          "찻집",
+          "일상",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Hu Tao from Genshin Impact, charming young woman with long dark brown twin tails without her hat, bright crimson plum-blossom eyes, wearing her neat crimson-and-black traditional collar blouse. Relaxed chest-up portrait beside a sunlit Liyue teahouse lattice window holding a warm ceramic teacup with a teasing smile. Warm airy afternoon sunlight and soft glowing dust motes. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "NAVIA01",
+        "title": "나비아 01 · 폰타인 햇살 테라스 황금빛 선글라스와 우산",
+        "category": "나비아",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "나비아",
+          "폰타인",
+          "햇살",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Navia from Genshin Impact, radiant glamorous young woman with long voluminous wavy golden-blonde hair, sparkling bright sky-blue eyes, a confident warm smile, wearing her ornate black-and-gold Fontaine Victorian-style ruffled dress, white lace trim, and wide-brimmed navy-and-gold feathered hat with stylish sunglasses. Waist-up three-quarter portrait on a sunlit marble Fontaine terrace holding her ornate golden-and-black lace parasol resting lightly over one shoulder. Brilliant sunlit Fontaine sky backlight and sparkling golden rim light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "NAVIA02",
+        "title": "나비아 02 · 파스텔 마카롱 카페 창가 화사한 클로즈업",
+        "category": "나비아",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "나비아",
+          "카페",
+          "마카롱",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Navia from Genshin Impact, cheerful golden-blonde young woman with bright blue eyes, wearing her black-and-gold ruffled Fontaine dress with delicate rose ornaments and gold necklace. Close-up three-quarter portrait seated at a bright Parisian-style Fontaine café table with colorful pastel macarons and flowers beside sunlit glass. Airy warm morning café sunlight and clean pastel shadows. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "NAVIA03",
+        "title": "나비아 03 · 바닷바람 부두 위 황금빛 노을과 드레스",
+        "category": "나비아",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "나비아",
+          "부두",
+          "노을",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Navia from Genshin Impact, elegant blonde woman with windswept wavy golden hair, luminous sky-blue eyes, wearing her ornate black-and-gold Fontaine coat-dress and feathered hat. Waist-up three-quarter portrait standing along a sunlit coastal harbor pier with sparkling ocean water and golden sunset clouds behind her. Warm golden-hour sunset rim light and shimmering sea reflections. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "NAVIA04",
+        "title": "나비아 04 · 비 갠 뒤 폰타인 석조 광장 화려한 미소",
+        "category": "나비아",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "나비아",
+          "광장",
+          "비갠후",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Navia from Genshin Impact, radiant blonde lady with bright blue eyes, wearing her gold-trimmed black-and-white ruffled dress and wide feathered hat. Waist-up three-quarter shot glancing cheerfully over her shoulder in a grand European-style Fontaine plaza sparkling after rain beneath clear azure skies. Crisp bright post-rain daylight and sparkling fountain mist. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "NAVIA05",
+        "title": "나비아 05 · 황금빛 별밤 발코니 샴페인 잔과 야경",
+        "category": "나비아",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "나비아",
+          "야경",
+          "발코니",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Navia from Genshin Impact, glamorous wavy golden-blonde young woman with sparkling blue eyes, wearing her gold-embroidered black evening dress without her hat. Close-up three-quarter portrait on a grand illuminated marble balcony overlooking glowing Fontaine city lights at night. Warm golden palace bokeh and crisp silvery moonlight rim light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ]
   },
@@ -4276,6 +5256,76 @@ const WORK_CATALOG = [
           "와이드"
         ],
         "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Ai Hoshino from Oshi no Ko, dazzling charismatic pop idol with long flowing deep-violet-magenta hair, iconic luminous purple eyes with radiant six-pointed white star highlights, wearing her sparkling pink-and-white frilled idol stage dress with a large bunny hair ornament and heart accessories. Emotional sweeping widescreen movie still from behind and slightly to the side on an enormous concert runway. Blinding white-and-pink backlighting outlines her flowing hair and outstretched hand facing a roaring sea of golden starlight. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-AKANE01",
+        "title": "쿠로카와 아카네 01 · 어두운 무대 스포트라이트 별눈 각성",
+        "category": "쿠로카와 아카네",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "아카네",
+          "시네마틱",
+          "무대",
+          "별눈"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Kurokawa Akane from Oshi no Ko, deeply expressive young actress with sleek shoulder-length navy-blue bob hair, mesmerizing sapphire-blue eyes glowing with luminous star-shaped highlights, wearing a refined dark theatrical stage dress with delicate lace collar. Dramatic close-up three-quarter portrait standing alone on a darkened theater stage pierced by a single brilliant cold spotlight beam. Stark theatrical spotlight cone, floating stage dust motes, and radiant starlight eye glow. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-AKANE02",
+        "title": "쿠로카와 아카네 02 · 비 오는 밤 육교 위 고독한 시선",
+        "category": "쿠로카와 아카네",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "아카네",
+          "시네마틱",
+          "비",
+          "육교"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Kurokawa Akane from Oshi no Ko, delicate blue-haired young woman with luminous deep-blue eyes, wearing a damp cream knit cardigan over a dark school uniform skirt. Waist-up three-quarter shot standing by a rain-slick pedestrian overpass railing at night with blurred city headlights streaming below. Moody cool sapphire rain atmosphere with glowing warm amber and red traffic bokeh. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-AKANE03",
+        "title": "쿠로카와 아카네 03 · 분장실 거울 조명 앞 고요한 집중",
+        "category": "쿠로카와 아카네",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "아카네",
+          "시네마틱",
+          "분장실",
+          "거울"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Kurokawa Akane from Oshi no Ko, poised actress with sleek dark-blue hair and focused glowing sapphire eyes, wearing a chic dark stage rehearsal blouse. Intimate close-up three-quarter portrait seated before a glowing backstage vanity mirror lined with warm tungsten bulbs. Warm golden mirror bulb illumination contrasting with cool backstage twilight shadows. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-AKANE04",
+        "title": "쿠로카와 아카네 04 · 밤바람 부는 도쿄 강변 다리 위",
+        "category": "쿠로카와 아카네",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "아카네",
+          "시네마틱",
+          "다리",
+          "야경"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Kurokawa Akane from Oshi no Ko, graceful young woman with windswept navy-blue hair, luminous star-flecked blue eyes, wearing a long tailored beige trench coat over a dark dress. Waist-up three-quarter shot leaning lightly on a riverside bridge railing overlooking shimmering Tokyo night water reflections. Crisp moonlight and shimmering golden-cyan city lights across dark water. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-AKANE05",
+        "title": "쿠로카와 아카네 05 · 노을빛 텅 빈 극장 객석 역광",
+        "category": "쿠로카와 아카네",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "아카네",
+          "시네마틱",
+          "극장",
+          "노을"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Kurokawa Akane from Oshi no Ko, serene young actress with silky navy-blue hair, deep luminous blue eyes, wearing a classic white collared blouse and dark pleated skirt. Waist-up three-quarter portrait standing amidst rows of crimson velvet theater seats bathed in a dramatic shaft of golden-amber sunset light. Warm golden sunset light beam cutting across deep crimson and indigo theater shadows. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       }
     ],
     "anime": [
@@ -4638,6 +5688,286 @@ const WORK_CATALOG = [
           "상반신"
         ],
         "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Hoshino Takanashi from Blue Archive, petite laid-back student with long wavy sakura-pink hair, distinctive heterochromatic cyan-and-gold eyes, a layered pastel-pink circular halo floating above her head, wearing her Abydos white blouse, blue pleated skirt, and loosely knotted necktie. Airy pastel medium portrait walking along a sunlit tree-lined avenue as pink sakura petals drift past her cheek. Soft overexposed morning sunlight halos her wavy pink locks. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MIKA01",
+        "title": "미카 01 · 스테인드글라스 성당 은하수 날개 역광",
+        "category": "미소노 미카",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "미카",
+          "성당",
+          "날개",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Misono Mika from Blue Archive, radiant sweet young woman with long flowing pastel-pink hair fading to soft golden-blonde tips, sparkling golden-amber eyes, a bright heartwarming smile, a luminous pastel halo above her head and soft white feathered angel wings behind her back, wearing her ornate white-and-pink Trinity academy princess uniform with gold trim and blue ribbon. Waist-up three-quarter portrait standing inside a sunlit cathedral with towering stained-glass windows. Rainbow stained-glass sunbeams, iridescent starlight sparkles, and airy golden backlight. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MIKA02",
+        "title": "미카 02 · 벚꽃 흩날리는 트리니티 산책로 미소",
+        "category": "미소노 미카",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "미카",
+          "벚꽃",
+          "봄",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Misono Mika from Blue Archive, cheerful young woman with long pastel-pink hair, bright golden eyes, glowing pastel halo and white feathered wings, wearing her white-and-pink Trinity school uniform. Close-up three-quarter portrait walking beneath blooming sakura trees as pink cherry blossom petals drift across the clear blue spring sky. Fresh bright spring sunlight and soft pink blossom rim highlights. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MIKA03",
+        "title": "미카 03 · 달빛 성당 테라스 은하수 밤하늘",
+        "category": "미소노 미카",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "미카",
+          "달빛",
+          "테라스",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Misono Mika from Blue Archive, graceful pastel-pink-haired girl with soft golden eyes, glowing halo and translucent starry-white wings, wearing her white-and-pink Trinity uniform with flowing capelet. Waist-up three-quarter view leaning lightly against a carved stone balcony overlooking a glittering starry night sky and nebula clouds. Dreamy indigo-and-lavender starlight rim glow and shimmering stardust motes. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MIKA04",
+        "title": "미카 04 · 햇살 카페 창가 롤케이크와 장난스러운 웃음",
+        "category": "미소노 미카",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "미카",
+          "카페",
+          "일상",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Misono Mika from Blue Archive, bright sweet girl with long pastel-pink hair, sparkling golden eyes, glowing pastel halo, wearing a cozy cream cardigan over a pastel-pink collared blouse. Relaxed chest-up portrait seated beside a sunlit patisserie window with a strawberry roll cake and iced tea on the table in front of her. Warm bright afternoon café sunlight and clean pastel shadows. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MIKA05",
+        "title": "미카 05 · 노을빛 학교 옥상 난간 바람에 날리는 머리",
+        "category": "미소노 미카",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "미카",
+          "옥상",
+          "노을",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Misono Mika from Blue Archive, lovely pastel-pink-haired student with glowing golden eyes, floating halo and soft white wings, wearing her white-and-pink Trinity academy uniform. Waist-up three-quarter portrait standing by a school rooftop railing as warm orange-pink sunset wind sweeps through her hair and ribbons. Golden-hour sunset rim light and glowing amber sky clouds. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "RIO01",
+        "title": "리오 01 · 밀레니엄 고층 유리창 야경 오피스 역광",
+        "category": "츠카츠키 리오",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "리오",
+          "야경",
+          "오피스",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Tsukatsuki Rio from Blue Archive, tall poised cool-beauty young woman with long sleek straight jet-black hair, piercing crimson-red eyes, composed intelligent expression, a crisp dark-crimson geometric halo above her head, wearing a sleek fitted black blazer over a crisp white collared shirt, red necktie, and dark pencil skirt. Waist-up three-quarter portrait standing beside floor-to-ceiling glass windows overlooking a glittering futuristic blue-and-cyan night cityscape. Cool cyan city neon glow and crisp rim light along her black hair and blazer. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "RIO02",
+        "title": "리오 02 · 비 오는 밤 투명 우산 아래 고요한 시선",
+        "category": "츠카츠키 리오",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "리오",
+          "비",
+          "우산",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Tsukatsuki Rio from Blue Archive, elegant cool young woman with long straight jet-black hair, luminous crimson eyes, crisp geometric red halo, wearing a tailored dark charcoal trench coat over her crisp white shirt and crimson tie. Close-up three-quarter portrait holding a clear vinyl umbrella dotted with glowing raindrops on a neon-lit rainy boulevard at night. Crisp cyan and warm streetlamp bokeh reflections across her hair and wet umbrella. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "RIO03",
+        "title": "리오 03 · 새벽 유리 회랑 차가운 아침 햇살 클로즈업",
+        "category": "츠카츠키 리오",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "리오",
+          "아침",
+          "유리회랑",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Tsukatsuki Rio from Blue Archive, refined poised woman with long straight jet-black hair, calm striking crimson eyes, subtle geometric red halo, wearing her black Millennium Seminar blazer and white blouse. Chest-up three-quarter portrait in a minimalist white-and-glass corridor as crisp cool morning sunlight streams across the glass panels. Clean bright white morning backlight and crisp cerulean ambient shadows. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "RIO04",
+        "title": "리오 04 · 고층 라운지 창가 블랙 커피와 여유로운 옆모습",
+        "category": "츠카츠키 리오",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "리오",
+          "라운지",
+          "커피",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Tsukatsuki Rio from Blue Archive, sophisticated black-haired young woman with piercing crimson eyes and faint geometric halo, wearing a sleek sleeveless black turtleneck dress and thin silver watch. Waist-up three-quarter side view seated calmly at a minimalist twilight sky-lounge window holding a dark ceramic coffee cup. Soft indigo twilight window light with warm interior amber accent glow. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "RIO05",
+        "title": "리오 05 · 옥상 난간 적란운 아래 휘날리는 흑발",
+        "category": "츠카츠키 리오",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "리오",
+          "옥상",
+          "적란운",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Tsukatsuki Rio from Blue Archive, cool statuesque young woman with long straight jet-black hair streaming in the breeze, sharp crimson eyes, geometric red halo, wearing her tailored black blazer over a white shirt and red tie. Gentle low-angle waist-up portrait standing at a modern skyscraper rooftop railing against massive bright white cumulus clouds and deep azure sky. High-contrast bright daylight sky backlight and crisp silver rim light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "YUUKA01",
+        "title": "유우카 01 · 세미나실 오후 햇살 창가 살짝 뾰로통한 미소",
+        "category": "하야세 유우카",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "유우카",
+          "세미나실",
+          "햇살",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Hayase Yuuka from Blue Archive, bright diligent young woman with long dark indigo-violet hair tied in high twin tails, sparkling lavender-blue eyes, a cute slightly flustered smile, a glowing pale-blue geometric halo above her head, wearing her crisp Millennium white-and-navy blazer uniform with blue tie and pleated skirt. Close-up three-quarter portrait standing beside sunlit office windows holding a sleek digital tablet against her chest. Warm golden afternoon window sunbeams and clean airy pastel highlights. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "YUUKA02",
+        "title": "유우카 02 · 방과 후 교실 창가 노을빛과 바람",
+        "category": "하야세 유우카",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "유우카",
+          "교실",
+          "노을",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Hayase Yuuka from Blue Archive, charming student with dark purple-blue twin tails, bright violet-blue eyes, glowing blue halo, wearing her white collared blouse and navy tie with blazer draped neatly. Waist-up three-quarter shot leaning lightly beside an open classroom window as warm golden sunset breeze lifts her twin tails. Rich golden-amber sunset rim light and soft cool classroom shadows. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "YUUKA03",
+        "title": "유우카 03 · 도심 야경 산책로 가로등 아래 미소",
+        "category": "하야세 유우카",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "유우카",
+          "야경",
+          "산책",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Hayase Yuuka from Blue Archive, sweet young woman with dark indigo twin tails, luminous violet-blue eyes, faint blue geometric halo, wearing a cozy cream knit sweater and navy pleated skirt with a neat scarf. Chest-up three-quarter portrait glancing warmly at the viewer along a modern city promenade lined with glowing evening lights. Warm golden streetlamp glow balanced against cool cobalt-blue night bokeh. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "YUUKA04",
+        "title": "유우카 04 · 맑은 여름 하늘 옥상 난간 청량한 포즈",
+        "category": "하야세 유우카",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "유우카",
+          "옥상",
+          "여름하늘",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Hayase Yuuka from Blue Archive, energetic student with fluttering dark indigo-purple twin tails, sparkling lavender-blue eyes, glowing blue halo, wearing her Millennium white-and-navy school uniform. Waist-up three-quarter portrait resting one hand on a rooftop fence against brilliant white summer clouds and vivid blue sky. Crisp bright summer daylight backlight and sparkling rim highlights. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "YUUKA05",
+        "title": "유우카 05 · 비 갠 오후 투명 우산과 무지개빛 거리",
+        "category": "하야세 유우카",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "유우카",
+          "비갠후",
+          "우산",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Hayase Yuuka from Blue Archive, bright young woman with dark purple-blue twin tails, clear violet-blue eyes, glowing geometric halo, wearing her white-and-navy Millennium blazer uniform. Waist-up portrait holding a closed clear umbrella at her side on a sparkling sunlit wet sidewalk just after a summer shower. Fresh sparkling post-rain sunlight and crisp cerulean sky reflections. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "TOKI01",
+        "title": "토키 01 · 햇살 저택 복도 창가 쿨한 메이드 포즈",
+        "category": "아스마 토키",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "토키",
+          "메이드",
+          "복도",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Asuma Toki from Blue Archive, cool composed young woman with long silky pale ash-blonde hair tied with a neat ribbon, serene icy-blue eyes, a subtle glowing cyan geometric halo above her head, wearing a sleek fitted navy-and-white C&C maid uniform with crisp white apron, lace headband, and black choker. Waist-up three-quarter portrait standing poised beside tall sunlit mansion windows with billowing white curtains. Bright airy morning backlight and crisp cool cerulean shadows. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "TOKI02",
+        "title": "토키 02 · 적란운 역광 옥상 난간 바람과 피스 사인",
+        "category": "아스마 토키",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "토키",
+          "옥상",
+          "적란운",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Asuma Toki from Blue Archive, deadpan cute young woman with pale ash-blonde hair streaming in the wind, calm sky-blue eyes, glowing cyan halo, wearing her crisp navy-and-white maid dress with white lace headband. Gentle low-angle waist-up portrait standing by a rooftop railing making a quiet subtle peace sign with one hand against massive luminous cumulus clouds. Radiant bright sky backlight and dazzling silver-blue rim light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "TOKI03",
+        "title": "토키 03 · 카페 창가 오후 티타임과 홍차 잔",
+        "category": "아스마 토키",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "토키",
+          "티타임",
+          "카페",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Asuma Toki from Blue Archive, poised ash-blonde young woman with clear icy-blue eyes and faint cyan halo, wearing her neat navy-and-white maid uniform with white collar ribbon. Close-up three-quarter portrait standing beside a bright afternoon café table gracefully holding a silver tea tray with a porcelain cup. Soft warm afternoon window sunlight with crisp clean highlights. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "TOKI04",
+        "title": "토키 04 · 심야 네온 도심 발코니 고요한 경계",
+        "category": "아스마 토키",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "토키",
+          "야경",
+          "네온",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Asuma Toki from Blue Archive, stoic ash-blonde agent with luminous icy-blue eyes, glowing cyan halo, wearing her fitted navy-and-white tactical maid uniform. Waist-up three-quarter shot standing calmly on a high-rise glass balcony overlooking shimmering cyan and magenta city lights at night. Sharp electric cyan neon rim lighting against deep indigo night sky. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "TOKI05",
+        "title": "토키 05 · 노을빛 전철 창가 고요한 옆모습 클로즈업",
+        "category": "아스마 토키",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "토키",
+          "전철",
+          "노을",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Asuma Toki from Blue Archive, serene young woman with pale ash-blonde hair, calm blue eyes, subtle cyan halo, wearing a clean white blouse and dark navy pleated skirt. Close-up three-quarter portrait seated beside a commuter train window bathed in warm golden-orange sunset light as the coastal skyline blurs outside. Warm golden-hour window glow contrasting with cool lavender cabin shadows. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ]
   },
@@ -5748,10 +7078,433 @@ const WORK_CATALOG = [
           "역광"
         ],
         "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Changli from Wuthering Waves, graceful woman with long peach-blonde hair fading to crimson tips and golden eyes, wearing a loose crisp white button-down shirt slipping off one shoulder on a breezy sunlit balcony against towering white summer clouds. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "SHOREKEEPER01",
+        "title": "파수인 01 · 푸른 결정 나비와 별빛 검은 해안 클로즈업",
+        "category": "파수인",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "파수인",
+          "나비",
+          "별빛",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The Shorekeeper from Wuthering Waves, ethereal serene young woman with long flowing pale icy-blue hair, luminous aquamarine-blue eyes, a gentle devoted gaze, wearing an intricate pearlescent white-and-midnight-blue asymmetrical dress with sheer translucent celestial veil sleeves and glowing sapphire crystal accents. Close-up three-quarter portrait surrounded by glowing translucent blue crystal butterflies over a starry dark ocean horizon. Radiant cyan-blue bioluminescent butterfly glow and starry atmospheric depth. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "SHOREKEEPER02",
+        "title": "파수인 02 · 별빛 해변 그랜드 피아노 연주",
+        "category": "파수인",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "파수인",
+          "피아노",
+          "별빛",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The Shorekeeper from Wuthering Waves, graceful pale-blue-haired ethereal woman with luminous aqua eyes, wearing her sheer white-and-navy celestial gown with crystal ornaments. Waist-up three-quarter view seated gracefully at a crystalline grand piano on a shallow mirror-like starlit shore as glowing blue butterflies rise from the keys. Shimmering sapphire moonlight reflections and airy cyan rim light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "SHOREKEEPER03",
+        "title": "파수인 03 · 맑은 아침 빛줄기와 투명한 베일 역광",
+        "category": "파수인",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "파수인",
+          "베일",
+          "아침햇살",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The Shorekeeper from Wuthering Waves, serene young woman with silky pale ice-blue hair, crystal-clear aqua eyes, wearing her delicate pearlescent white dress and flowing translucent sky-blue veil. Chest-up portrait turning gently toward the viewer as bright morning sunbeams pass through her sheer veil. Luminous airy white-and-cyan backlight with sparkling prismatic light motes. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "SHOREKEEPER04",
+        "title": "파수인 04 · 달빛 수면 위 빛나는 파문과 고요한 미소",
+        "category": "파수인",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "파수인",
+          "달빛",
+          "수면",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The Shorekeeper from Wuthering Waves, slender ethereal woman with long windswept pale-blue hair, glowing aqua eyes, wearing her white-and-midnight-blue flowing celestial dress. Waist-up three-quarter portrait standing amidst calm glowing bioluminescent ripples beneath a giant silver moon and shimmering nebula sky. Crisp silvery-cyan moonlight rim glow and sparkling water reflections. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "SHOREKEEPER05",
+        "title": "파수인 05 · 유리 온실 별빛 천장 아래 푸른 꽃잎",
+        "category": "파수인",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "파수인",
+          "온실",
+          "별빛",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The Shorekeeper from Wuthering Waves, graceful young woman with long pale ice-blue hair, serene aquamarine eyes, wearing her pearlescent white dress with glowing blue crystal brooch. Waist-up shot inside a lofty glass observatory conservatory filled with glowing azure blossoms and floating crystal butterflies. Soft iridescent cyan and violet skylight glow. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CAMELLYA01",
+        "title": "카멜리아 01 · 붉은 동백 덩굴과 매혹적인 미소 클로즈업",
+        "category": "카멜리아",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "카멜리아",
+          "동백",
+          "매혹",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Camellya from Wuthering Waves, captivating eccentric young woman with long wavy snow-white hair fading into vivid crimson-red tips, hypnotic glowing ruby-magenta eyes, a thrilling playful smile, wearing an intricate white-and-crimson camellia-petal corset dress with dark thorny vine accents. Close-up three-quarter portrait framed by blooming scarlet camellia blossoms and drifting red petals in a moonlit garden. Vivid crimson-petal highlights against crisp indigo-blue moonlight. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CAMELLYA02",
+        "title": "카멜리아 02 · 달빛 밤하늘 아래 붉은 꽃잎 폭풍",
+        "category": "카멜리아",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "카멜리아",
+          "꽃잎",
+          "달빛",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Camellya from Wuthering Waves, slender captivating woman with swirling white-to-crimson hair, luminous red eyes, wearing her dramatic white-and-red floral gothic dress. Dynamic waist-up three-quarter pose tilting her head back slightly as a whirlwind of glowing scarlet camellia petals and thorny silhouettes spirals across a glowing full moon. High-contrast silvery moonlight rim light and glowing crimson sparks. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CAMELLYA03",
+        "title": "카멜리아 03 · 고딕 석조 난간 위 나른한 시선",
+        "category": "카멜리아",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "카멜리아",
+          "석조난간",
+          "야경",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Camellya from Wuthering Waves, alluring young woman with long white hair tipped in crimson, intense ruby eyes, wearing her white-and-scarlet camellia-inspired dress. Waist-up three-quarter shot resting one elbow casually on a carved dark stone balustrade overlooking a misty twilight valley with red petals drifting past. Cool sapphire twilight shadows and sharp crimson rim highlights. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CAMELLYA04",
+        "title": "카멜리아 04 · 햇살 온실 속 순백과 진홍의 대비",
+        "category": "카멜리아",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "카멜리아",
+          "온실",
+          "대비",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Camellya from Wuthering Waves, striking young woman with silky white-and-crimson hair, sparkling ruby eyes, wearing her delicate white petal-layered dress with red ribbon details. Sunlit chest-up portrait among lush dark green foliage and scarlet camellias in a bright glass conservatory. Bright airy sunlight filtering through glass with rich red-and-white color pop. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CAMELLYA05",
+        "title": "카멜리아 05 · 붉은 노을 언덕 바람에 휘날리는 머릿결",
+        "category": "카멜리아",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "카멜리아",
+          "노을",
+          "바람",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Camellya from Wuthering Waves, wild graceful young woman with long white-to-red hair streaming dramatically in the wind, glowing crimson eyes, wearing her crimson-trimmed white floral dress. Waist-up three-quarter portrait on a windswept hilltop bathed in blazing amber-crimson sunset light. Blazing sunset rim light and swirling glowing red petals. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CARTETHYIA01",
+        "title": "카르티시아 01 · 구름 위 빛줄기와 푸른 리본 성녀 클로즈업",
+        "category": "카르티시아",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "카르티시아",
+          "성녀",
+          "빛줄기",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Cartethyia from Wuthering Waves, pure luminous young woman with long flowing pale silver-blonde hair, delicate pointed elf ears, crystal-clear cerulean-blue eyes, a serene hopeful expression, wearing an ornate white-and-azure fantasy maiden dress with flowing sky-blue ribbons and delicate golden laurel ornament. Close-up three-quarter portrait standing high above sunlit clouds as radiant golden-white light shafts break through the sky. Radiant celestial sky backlight and sparkling azure light motes. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CARTETHYIA02",
+        "title": "카르티시아 02 · 고대 성당 아치 창가 햇살과 바람",
+        "category": "카르티시아",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "카르티시아",
+          "성당",
+          "창가",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Cartethyia from Wuthering Waves, graceful silver-blonde elf maiden with luminous sky-blue eyes, wearing her white-and-cobalt layered dress with trailing ribbons. Waist-up three-quarter shot standing beside a towering gothic stone archway overlooking a shimmering azure sea and floating clouds. Crisp sunlit ocean breeze glow and clean airy cerulean shadows. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CARTETHYIA03",
+        "title": "카르티시아 03 · 바람 부는 절벽 푸른 꽃밭 로우앵글",
+        "category": "카르티시아",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "카르티시아",
+          "꽃밭",
+          "로우앵글",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Cartethyia from Wuthering Waves, ethereal young woman with windswept long silver-blonde hair, pointed elf ears, sparkling blue eyes, wearing her white-and-blue ribboned dress. Gentle low-angle waist-up portrait turning gracefully on a sunlit cliff meadow carpeted with tiny blue wildflowers beneath towering white cumulus clouds. Bright summer sky backlight and dazzling golden-white rim light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CARTETHYIA04",
+        "title": "카르티시아 04 · 별빛 호수 수면 위 고요한 기도",
+        "category": "카르티시아",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "카르티시아",
+          "별빛",
+          "호수",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Cartethyia from Wuthering Waves, serene elf maiden with pale silver-blonde hair, luminous cerulean eyes, wearing her white-and-azure silk gown. Chest-up three-quarter portrait with her hands clasped softly near her heart beside a glowing starlit mirror lake at twilight. Dreamy sapphire starlight reflections and gentle cyan rim illumination. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "CARTETHYIA05",
+        "title": "카르티시아 05 · 황금빛 노을 회랑의 부드러운 미소",
+        "category": "카르티시아",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "카르티시아",
+          "노을",
+          "회랑",
+          "신규"
+        ],
+        "body": "masterpiece, best quality, 1girl, solo, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Cartethyia from Wuthering Waves, gentle silver-blonde young woman with pointed elf ears, warm bright blue eyes, wearing her white-and-blue fantasy dress with gold accents. Waist-up three-quarter portrait in a sunlit ancient marble colonnade bathed in warm golden-peach sunset light. Warm golden-hour rim light contrasting with soft lavender-blue stone shadows. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      }
+    ],
+    "cinematic": [
+      {
+        "id": "CINE-CHANGLI01",
+        "title": "장리 01 · 붉은 불사조 불꽃 깃털과 야간 누각",
+        "category": "장리",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "장리",
+          "시네마틱",
+          "불꽃",
+          "누각"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Changli from Wuthering Waves, graceful alluring strategist woman with long flowing peach-white hair tipped with glowing flame-crimson ends, mesmerizing amber-crimson eyes, wearing her ornate crimson-and-white silk robe-dress with gold phoenix embroidery and dark feather accents. Waist-up three-quarter shot standing on a dark wooden pavilion terrace at night as glowing phoenix embers and burning red feathers drift through the air. Blazing amber-crimson firelight rim glow against deep midnight indigo shadows. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-CHANGLI02",
+        "title": "장리 02 · 대나무 숲 노을빛 속 매혹적인 미소",
+        "category": "장리",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "장리",
+          "시네마틱",
+          "대나무숲",
+          "노을"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Changli from Wuthering Waves, elegant woman with long ivory-to-crimson hair, luminous fiery-amber eyes, wearing her crimson-and-white silk attire with delicate gold hairpin. Close-up three-quarter portrait amidst tall misty bamboo stalks pierced by blazing orange-gold sunset shafts. Rich golden-scarlet sunset beams and warm rim highlights along her hair. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-CHANGLI03",
+        "title": "장리 03 · 촛불 바둑판 앞 지적인 옆모습 클로즈업",
+        "category": "장리",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "장리",
+          "시네마틱",
+          "바둑",
+          "촛불"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Changli from Wuthering Waves, poised intelligent beauty with long pale-ivory hair fading to crimson, calm glowing amber eyes, wearing her refined crimson-and-white silk sleeve robe. Intimate chest-up portrait seated beside a wooden Go board in a dim lantern-lit study, holding a single dark stone gracefully between her fingers. Warm intimate candlelight sculpting her cheekbones against cool dark wooden shadows. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-CHANGLI04",
+        "title": "장리 04 · 붉은 단풍 폭풍 속 역광 실루엣",
+        "category": "장리",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "장리",
+          "시네마틱",
+          "단풍",
+          "역광"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Changli from Wuthering Waves, striking woman with windswept ivory-and-crimson hair, glowing amber eyes, wearing her flowing red-and-white phoenix-motif dress. Waist-up three-quarter shot turning gracefully in a twilight courtyard as fiery red maple leaves and glowing sparks swirl around her. Dramatic scarlet-orange rim lighting and moody twilight mist. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-CHANGLI05",
+        "title": "장리 05 · 비 갠 밤 붉은 우산과 불빛 반영",
+        "category": "장리",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "장리",
+          "시네마틱",
+          "우산",
+          "야경"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Changli from Wuthering Waves, serene alluring woman with long pale-to-crimson hair, luminous amber eyes, wearing her elegant crimson-and-white silk coat. Waist-up shot holding a crimson oiled-paper umbrella along a wet lantern-lit stone bridge at night. Warm vermilion lantern glow reflected on damp stone and cool midnight fog. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-YINLIN01",
+        "title": "음림 01 · 비 오는 네온 뒷골목 붉은 번개 실",
+        "category": "음림",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "음림",
+          "시네마틱",
+          "네온",
+          "번개"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Yinlin from Wuthering Waves, sultry sharp-eyed investigator with long flowing crimson-red hair, piercing luminous emerald-green eyes, wearing her sleek black-and-crimson fitted leather tactical dress with gold accents and dark gloves. Waist-up three-quarter shot standing in a rain-drenched neon alleyway at night as crackling crimson lightning threads dance delicately around her gloved fingertips. Electric crimson lightning highlights and moody cyan-and-red neon rain reflections. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-YINLIN02",
+        "title": "음림 02 · 어두운 조사실 창가 블라인드 그림자 클로즈업",
+        "category": "음림",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "음림",
+          "시네마틱",
+          "느와르",
+          "클로즈업"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Yinlin from Wuthering Waves, alluring cool woman with long wavy crimson hair, vivid emerald eyes, wearing her dark leather-trimmed crimson high-collar outfit. Close-up three-quarter noir portrait standing beside Venetian blinds in a dimly lit night office, thin bands of cool streetlight slicing across her face and hair. Classic film-noir venetian-blind light shafts with cool blue-teal shadows. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-YINLIN03",
+        "title": "음림 03 · 빗속 투명 우산 아래 매혹적인 뒤돌아봄",
+        "category": "음림",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "음림",
+          "시네마틱",
+          "빗속",
+          "우산"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Yinlin from Wuthering Waves, striking crimson-haired woman with glowing emerald-green eyes, wearing a dark tailored trench coat over her sleek crimson-and-black outfit. Waist-up three-quarter portrait glancing back over her shoulder under a clear rain-beaded umbrella on a glistening night boulevard. Sharp neon magenta and amber bokeh reflections across wet rain streaks. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-YINLIN04",
+        "title": "음림 04 · 심야 옥상 난간 붉은 머릿결 역광",
+        "category": "음림",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "음림",
+          "시네마틱",
+          "옥상",
+          "야경"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Yinlin from Wuthering Waves, poised dangerous beauty with long crimson hair whipping in the night wind, luminous green eyes, wearing her black-and-red tactical leather dress. Waist-up three-quarter view leaning casually against a dark rooftop railing overlooking a misty cyberpunk-style city skyline. Cold cyan moonlight rim light contrasting with her vivid crimson hair. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-YINLIN05",
+        "title": "음림 05 · 붉은 네온 바 카운터 차가운 미소 클로즈업",
+        "category": "음림",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "음림",
+          "시네마틱",
+          "바",
+          "클로즈업"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Yinlin from Wuthering Waves, captivating crimson-haired woman with sharp emerald eyes and a knowing half-smile, wearing her black leather choker and crimson-accented coat. Chest-up portrait seated at a dim upscale cocktail bar with glowing ruby and amber glass reflections. Moody low-key amber bar light and crisp crimson rim highlights. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-ZANI01",
+        "title": "젠니 01 · 심야 오피스 창가 느슨한 넥타이와 나른한 눈빛",
+        "category": "젠니",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "젠니",
+          "시네마틱",
+          "오피스",
+          "느와르"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Zani from Wuthering Waves, cool tired-chic woman with sleek layered silver-white hair, small curved dark demon horns, piercing glowing amber-crimson eyes, wearing a crisp slightly unbuttoned white dress shirt with a loosened crimson necktie and a tailored dark charcoal trench coat draped over her shoulders. Close-up three-quarter portrait beside rain-streaked high-rise office glass overlooking glowing midnight city lights. Moody cool slate-blue city window light and warm amber desk lamp rim glow. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-ZANI02",
+        "title": "젠니 02 · 비 오는 도시 발코니 밤바람과 코트",
+        "category": "젠니",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "젠니",
+          "시네마틱",
+          "발코니",
+          "비"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Zani from Wuthering Waves, composed silver-haired woman with dark horns, luminous amber-red eyes, wearing her sharp white shirt, crimson tie, and dark charcoal tailored blazer. Waist-up three-quarter shot leaning one elbow on a wet stone balcony railing above a misty neon European-style metropolis at night. Crisp cyan streetlamp reflections and deep noir atmospheric rain mist. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-ZANI03",
+        "title": "젠니 03 · 심야 재즈 바 카운터 위스키 잔과 휴식",
+        "category": "젠니",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "젠니",
+          "시네마틱",
+          "바",
+          "클로즈업"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Zani from Wuthering Waves, stylish silver-haired woman with dark curved horns, calm glowing amber eyes, wearing her crisp white collared shirt with rolled sleeves and loosened red tie. Intimate chest-up portrait resting at a dimly lit mahogany bar counter beside a crystal glass of amber drink. Warm golden-amber low-key bar lighting and deep velvety shadows. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-ZANI04",
+        "title": "젠니 04 · 새벽 안개 낀 돌바닥 골목길 코트 워킹",
+        "category": "젠니",
+        "shot": "medium",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "젠니",
+          "시네마틱",
+          "새벽",
+          "골목"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Zani from Wuthering Waves, tall sharp-eyed woman with silver-white hair, small dark horns, glowing amber eyes, wearing her dark charcoal trench coat over white shirt and crimson tie. Waist-up three-quarter shot walking calmly through a misty blue-hour cobblestone street with warm vintage streetlamps glowing behind her. Cool dawn blue mist pierced by warm golden streetlamp rim light. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
+      },
+      {
+        "id": "CINE-ZANI05",
+        "title": "젠니 05 · 붉은 석양 아치 회랑 속 강렬한 클로즈업",
+        "category": "젠니",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "젠니",
+          "시네마틱",
+          "노을",
+          "클로즈업"
+        ],
+        "body": "masterpiece, very aesthetic, cinematic semi-realistic anime illustration. Zani from Wuthering Waves, striking silver-haired woman with dark horns and intense glowing amber-red eyes, wearing her tailored dark vest over a white collared shirt and red tie. Dramatic close-up three-quarter portrait inside a grand stone colonnade sliced by blazing late-afternoon orange-red sunbeams. Sharp golden-scarlet sunset shafts cutting across deep architectural shadows. Rich atmospheric depth, strong directional light, dimensional shadows, dramatic rim lighting, theatrical anime film still quality."
       }
     ]
   }
 ];
+
 const EXCLUDED_LOG = [
   {
     "id": "#02",

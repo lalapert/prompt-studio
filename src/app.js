@@ -153,7 +153,7 @@ const STYLE_RECIPES = {
       { k: "확산 모델", v: "애니반실사(Krea2)_무검열터보_다시와.safetensors (또는 공식터보_NVFP4)" },
       { k: "CLIP · krea2", v: "qwen3vl_4b_fp8_scaled.safetensors" },
       { k: "VAE", v: "애니(Anima)전용_색감보정VAE.safetensors" },
-      { k: "스타일 LoRA · 적용 순서", v: "화질미감강화_마스터피스 1.30 → 감성색감_멜랑콜리 1.00" },
+      { k: "스타일 LoRA · 적용 순서", v: "화질미감강화_마스터피스 0.80 → 감성색감_멜랑콜리 0.70" },
       { k: "스텝 / CFG / 샘플러", v: "8 steps · CFG 1.0 · euler / simple" },
       { k: "기본 해상도 / 업스케일", v: "832×1248 · 4배 애니샤프 (선택)" }
     ],

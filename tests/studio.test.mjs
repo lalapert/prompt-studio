@@ -144,11 +144,11 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
     ['Fate/Grand Order', 25, ['세이버', 10, 'CINE-ALTRIA01', /Excalibur/], ['잔느 얼터', 10, 'CINE-JEANNE01', /Avenger armor/], ['이슈타르', 5, 'CINE-ISHTAR01', /Maanna/]],
     ['신세기 에반게리온', 20, ['레이', 10, 'CINE-REI01', /Unit-00/], ['아스카', 10, 'CINE-ASUKA01', /Unit-02/]],
     ['스파이 패밀리', 5, ['요르 포저', 5, 'CINE-YOR01', /Thorn Princess/]],
-    ['원신', 10, ['라이덴 쇼군', 5, 'CINE-RAIDEN01', /Engulfing Lightning/], ['푸리나', 5, 'CINE-FURINA01', /Opera Epiclese/]],
+    ['원신', 20, ['라이덴 쇼군', 5, 'CINE-RAIDEN01', /Engulfing Lightning/], ['푸리나', 5, 'CINE-FURINA01', /Opera Epiclese/], ['아를레키노', 5, 'CINE-ARLECCHINO01', /crimson moon/], ['스커크', 5, 'CINE-SKIRK01', /abyssal/]],
     ['달링 인 더 프랑키스', 5, ['제로투', 5, 'CINE-ZEROTWO01', /sakura trees/]],
     ['귀멸의 칼날', 10, ['코쵸우 시노부', 5, 'CINE-SHINOBU01', /wisteria/], ['칸로지 미츠리', 5, 'CINE-MITSURI01', /nichirin/]],
     ['바이올렛 에버가든', 5, ['바이올렛 에버가든', 5, 'CINE-VIOLET01', /parasol/]],
-    ['최애의 아이', 5, ['호시노 아이', 5, 'CINE-AI01', /star highlights/]],
+    ['최애의 아이', 10, ['호시노 아이', 5, 'CINE-AI01', /star highlights/], ['쿠로카와 아카네', 5, 'CINE-AKANE01', /spotlight/]],
     ['진격의 거인', 5, ['미카사 아커만', 5, 'CINE-MIKASA01', /ODM/]],
     ['공각기동대', 5, ['쿠사나기 모토코', 5, 'CINE-MOTOKO01', /megacity/]],
     ['약사의 혼잣말', 5, ['마오마오', 5, 'CINE-MAOMAO01', /emerald elixir/]],
@@ -157,7 +157,8 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
     ['명일방주', 10, ['텍사스', 5, 'CINE-TEXAS01', /Siracusan/], ['수르트', 5, 'CINE-SURTR01', /Laevateinn/]],
     ['소드 아트 온라인', 5, ['아스나', 5, 'CINE-SAO_ASUNA01', /Lambent Light/]],
     ['페르소나 5', 5, ['니지마 마코토', 5, 'CINE-MAKOTO01', /Johanna/]],
-    ['파이널 판타지 VII', 5, ['티파 록하트', 5, 'CINE-TIFA01', /Midgar/]]
+    ['파이널 판타지 VII', 5, ['티파 록하트', 5, 'CINE-TIFA01', /Midgar/]],
+    ['명조: 워더링 웨이브', 15, ['장리', 5, 'CINE-CHANGLI01', /phoenix/], ['음림', 5, 'CINE-YINLIN01', /crimson lightning/], ['젠니', 5, 'CINE-ZANI01', /trench coat/]]
   ];
   const addedAnimeTitles = ['Fate/Grand Order', '스파이 패밀리', '원신', '귀멸의 칼날', '최애의 아이', '블루 아카이브', '봇치 더 록!', '그 비스크 돌은 사랑을 한다', '리코리스 리코일', '명조: 워더링 웨이브'];
   const animeOnlyTitles = ['블루 아카이브', '봇치 더 록!', '그 비스크 돌은 사랑을 한다', '리코리스 리코일'];
@@ -196,8 +197,8 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
       assert.equal(await page.locator('#active-section-title').innerText(), title);
       const bodies = await page.locator('#prompt-grid article .prompt-box p').allTextContents();
       const expectedCount = style === 'cinematic'
-        ? ({ FRIEREN: 16, REZE: 21, ELLEN: 16, FIREFLY: 15 }[character] ?? 10)
-        : ({ REZE: 15, ELLEN: 15, FIREFLY: 20 }[character] ?? 10);
+        ? ({ FRIEREN: 21, REZE: 21, ELLEN: 26, FIREFLY: 20 }[character] ?? 10)
+        : ({ REZE: 15, ELLEN: 25, FIREFLY: 40 }[character] ?? 10);
       assert.equal(bodies.length, expectedCount);
       assert.equal(new Set(bodies).size, expectedCount);
       for (const body of bodies) assert.match(body, signature);
@@ -254,7 +255,7 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
     page.getByRole('button', { name: 'TXT 저장' }).click()
   ]);
   const exported = await readFile(await download.path(), 'utf8');
-  assert.match(exported, /^# 애니 일러스트 \(Anima\) - 붕괴: 스타레일 \(20개\)/);
+  assert.match(exported, /^# 애니 일러스트 \(Anima\) - 붕괴: 스타레일 \(40개\)/);
   assert.ok(exported.includes(`## 네거티브 프롬프트\n${negative}\n`));
   assert.ok(exported.includes(positive));
 
