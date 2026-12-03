@@ -593,6 +593,30 @@ function renderPrompts() {
           <div class="prompt-box rounded-xl border border-white/5 bg-surface-950 p-3 max-h-36 overflow-y-auto">
             <p class="font-mono text-[11px] leading-relaxed text-slate-300 select-all">${escapeHtml(fullPrompt)}</p>
           </div>
+          ${state.style === "anime" ? `
+            <div class="mt-2">
+              <button type="button" onclick="toggleConvertPanel('${item.id}')" aria-expanded="false" data-convert-toggle="${item.id}" class="w-full flex items-center justify-between rounded-xl border border-indigo-500/25 bg-indigo-950/25 hover:bg-indigo-900/35 px-3 py-1.5 text-[11px] font-semibold text-indigo-200 transition">
+                <span>🎨 화풍 변환 (반실사 · 예쁜선화)</span>
+                <span class="convert-arrow text-[10px] text-indigo-300">▼ 열기</span>
+              </button>
+              <div id="convert-panel-${item.id}" hidden class="mt-2 space-y-2 rounded-xl border border-indigo-500/20 bg-surface-950/90 p-2.5">
+                <div>
+                  <div class="mb-1 flex items-center justify-between gap-2">
+                    <span class="text-[11px] font-semibold text-rose-300">반실사 (니지시스) 변환</span>
+                    <button type="button" onclick="copyConvertedPrompt('${item.id}', 'semireal')" class="rounded-lg bg-white/10 hover:bg-rose-600 px-2 py-1 text-[10px] font-semibold text-white transition">반실사 복사</button>
+                  </div>
+                  <p data-converted="semireal" class="font-mono text-[10.5px] leading-relaxed text-slate-300 max-h-24 overflow-y-auto select-all">${escapeHtml(convertAnimeToSemireal(fullPrompt))}</p>
+                </div>
+                <div class="border-t border-white/10 pt-2">
+                  <div class="mb-1 flex items-center justify-between gap-2">
+                    <span class="text-[11px] font-semibold text-sky-300">예쁜선화 변환</span>
+                    <button type="button" onclick="copyConvertedPrompt('${item.id}', 'prettyline')" class="rounded-lg bg-white/10 hover:bg-sky-600 px-2 py-1 text-[10px] font-semibold text-white transition">예쁜선화 복사</button>
+                  </div>
+                  <p data-converted="prettyline" class="font-mono text-[10.5px] leading-relaxed text-slate-300 max-h-24 overflow-y-auto select-all">${escapeHtml(convertAnimeToPrettyline(fullPrompt))}</p>
+                </div>
+              </div>
+            </div>
+          ` : ""}
           ${item.caption ? `
             <div class="mt-2 rounded-xl border border-white/5 bg-surface-950 p-3">
               <div class="mb-1 flex items-center justify-between gap-2">

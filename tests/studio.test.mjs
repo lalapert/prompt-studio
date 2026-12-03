@@ -110,7 +110,7 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
 
   await selectSection(page, 'semireal', /SERA \(반실사/);
   await page.locator('#filter-pills').getByRole('button', { name: '전신', exact: true }).click();
-  assert.equal(await page.locator('#prompt-grid article').count(), 61);
+  assert.equal(await page.locator('#prompt-grid article').count(), 68);
   for (const [id, framing] of [
     ['N01', /at her eye height and faces her squarely, with a level lens.*frames run horizontally.*below both heels/],
     ['C14', /looks gently up from one side.*underside of the nearest concrete beam.*beneath both boots/],
