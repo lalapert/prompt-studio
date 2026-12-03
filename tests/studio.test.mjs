@@ -260,7 +260,7 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
 
   await page.setViewportSize({ width: 390, height: 844 });
   await page.reload();
-  assert.match(await page.locator('#mobile-active-label').innerText(), /애니 일러스트 \(보류\) · 붕괴: 스타레일/);
+  assert.match(await page.locator('#mobile-active-label').innerText(), /애니 일러스트 \(Anima\) · 붕괴: 스타레일/);
   assert.equal(await page.locator('#section-picker').evaluate(nav => nav.previousElementSibling.id), 'studio-search');
   await selectSection(page, 'lineart', /^KIRA/);
   assert.match(await page.locator('#active-section-title').innerText(), /KIRA/);
@@ -324,7 +324,7 @@ test('새 작품에 카드를 저장하면 해당 화풍 메뉴에 생기고 다
   await page.getByRole('button', { name: '삭제', exact: true }).click();
   assert.equal(await workButton.count(), 0);
   assert.equal(await page.locator('#active-section-title').innerText(), 'Others');
-  assert.equal(await page.locator('#prompt-grid article').count(), 3);
+  assert.equal(await page.locator('#prompt-grid article').count(), 13);
 
   await selectSection(page, 'cinematic', title);
   assert.equal(await page.getByText('Cinematic 2B', { exact: true }).count(), 1);
