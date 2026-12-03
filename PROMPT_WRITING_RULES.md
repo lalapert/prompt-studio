@@ -127,7 +127,7 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
 
 - **구조**: 화면 오른쪽 위 `성인` 토글로 모드를 바꾼다. 일반 카드는 `src/prompts.js`(`PROMPT_CATALOG`, `WORK_CATALOG`), 성인 카드는 `src/prompts-adult.js`(`ADULT_PROMPT_CATALOG`, `ADULT_WORK_CATALOG`)에 둔다. 성인 모드에서는 성인 카드만, 일반 모드에서는 일반 카드만 보인다. 성인 카드가 없는 화풍(한국인, 시네마틱)과 작품은 성인 모드 메뉴에서 빠진다.
 - **성인 카드**: v28까지의 `유혹구도` 카드 545장을 본문 그대로 복사했다. ID는 일반 카드와 같고, 체크 기록은 `adult:` 접두어로 따로 저장한다. 원작 미성년 캐릭터 카드 19장은 성인 카탈로그에 넣지 않는다.
-- **일반 카드의 가림**: 같은 545장의 일반 버전은 아래처럼 바꿨다. Krea2 화풍은 네거티브가 없으므로 본문으로만 가린다.
+- **일반 카드의 가림**: 같은 545장의 일반 버전은 아래처럼 바꿨다(A 63장, C 90장, 잠금 문구만 392장). Krea2 화풍은 네거티브가 없으므로 본문으로만 가린다. 잠금 문구는 화풍 꼬리 문구(`clean ink contours with`, `limited pop-art`, `Dazzling rim lighting` 등) 바로 앞에 넣는다. A·C·잠금 문구는 가림용 고정 문구라 중복 장면 검수에서 제외한다.
   - **A · 물건으로 감싸기**: 시트·이불·수건·커튼 같은 불투명한 물건을 겨드랑이부터 무릎까지 감아 양팔 아래로 단단히 고정한다. 끝에 `tasteful non-explicit gravure framing, her chest and hips fully covered by the <물건>`.
   - **C · 튜브톱 + 불투명 팬티**: `fitted strapless bandeau tube top and high-waisted opaque briefs`. 열린 셔츠·후드·앞치마는 그 위에 남긴다. 끝에 `tasteful non-explicit gravure framing, the tube top and briefs stay fully in place`.
   - **옷을 입은 카드**(란제리, 비키니, 바디수트, 드레스 등): 본문 끝에 `tasteful non-explicit gravure framing, her outfit stays fully in place with opaque fabric over her chest and hips`만 붙인다.

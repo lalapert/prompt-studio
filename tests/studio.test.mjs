@@ -227,7 +227,7 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
   assert.match(recipe, /애니대비강화_카비스_밸런스\.safetensors/);
   assert.equal(await page.locator('#recipe-enhance-badge').isVisible(), false);
 
-  const negative = 'worst quality, low quality, jpeg artifacts, signature, sepia, fewer digits, extra digits, bad hands, bad anatomy, watermark, censored, score_1, score_2, score_3';
+  const negative = 'worst quality, low quality, jpeg artifacts, signature, sepia, fewer digits, extra digits, bad hands, bad anatomy, watermark, score_1, score_2, score_3, nipples, areolae, nude, completely nude, topless, bottomless, pussy, genitals, pubic hair, exposed crotch';
   await page.getByRole('button', { name: '네거티브 복사' }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, negative);
   const positive = await firstCard.locator('.prompt-box').innerText();
@@ -610,7 +610,7 @@ test('성인 토글을 켜면 성인 카드만, 끄면 일반 카드만 보이�
 
   await selectSection(page, 'semireal', 'SERA (반실사 MAIN OC)');
   assert.equal(await page.locator('#prompt-grid article').count(), 170);
-  assert.equal(await page.locator('#collected-count').innerText(), '0');
+  assert.equal(await page.locator('#collected-count').innerText(), '32');
   const generalBody = await card(page, 'SA45').locator('.prompt-box').innerText();
   assert.notEqual(generalBody, adultBody);
   assert.match(generalBody, /tasteful non-explicit gravure framing/);
