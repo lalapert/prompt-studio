@@ -1937,6 +1937,188 @@ const PROMPT_CATALOG = {
           "전신"
         ],
         "body": "Semi-realistic anime fashion editorial. The viewer is several steps across the reading room at the height of a low shelf, looking gently upward. The underside of the ladder rung and the edges of the dark bookshelves show the viewpoint. Frame her whole figure with the foot on the rung and the floor beneath the other heel both visible. An early 20s cool chic adult woman with medium-long straight pale platinum-blonde hair reaching just below her chest to mid-back, airy bangs, sharp jawline, dewy glossy ivory skin, luminous ruby-red fox-like eyes glancing down at the viewer, delicate silver cross pendant necklace and thin silver rings, voluptuous curvy S-line figure, large bust, slim waist, bare legs, wearing an unbuttoned crisp white oversized dress shirt tied high at the waist over a black lace bralette, tight black high-waisted mini skirt, and glossy black pointed-toe stiletto heels, standing with one foot stepped onto the bottom rung of a dark wooden library ladder while holding an antique black leather-bound book against her hip, tall dark bookshelves and warm reading lamp glow behind her contrasting with crisp directional window light, sharp shadows, shallow depth of field"
+      },
+      {
+        "id": "SA19",
+        "title": "세라 유혹 19 · 소파 엎드려 게임하는 로우 백뷰",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SERA",
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, low rear view from the near end of a dark navy sofa, she lies on her stomach propped on her elbows facing a large wall-mounted TV that glows with a bright fantasy video game, a controller in her hands, her bare thighs and hips closest to the camera and her head small near the screen, wearing a white cropped camisole and black lace panties with her feet lazily kicked up, glancing back over her shoulder with a lazy teasing smile, warm daylight through sheer curtains, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SA20",
+        "title": "세라 유혹 20 · 반쯤 열린 문틈 엿보기 레이스 브라 숨 고르기",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SERA",
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, seen through the narrow gap of a half-open dark wooden door, voyeur peeking angle with the blurred door edge and a brass latch filling the foreground, she leans against the door frame with one palm pressed flat on the wood, bare shoulders and back turned toward the gap in a dark lace bra with thin straps, head turned back with a heavy blush, sweat-damp strands stuck to her cheek, half-closed teary eyes and parted lips catching her breath, bright sheer white curtains behind her, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SA21",
+        "title": "세라 유혹 21 · 선물상자 속 리본 포장 손목 묶음 탑다운",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SERA",
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, top-down view, she lies on her back inside an open gift box lined with pine branches and shiny gold and red ornaments, both arms raised above her head with her wrists loosely tied together by a big red satin ribbon bow, glossy red ribbons wrapped snugly across her chest and hips like gift wrapping, a small gold bell at her throat, knees bent and pressed together, gazing calmly up at the viewer with a faint blush, warm candlelight, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SA22",
+        "title": "세라 유혹 22 · 침대 끝 레이스 팬티 허리끈에 엄지 건 하이앵글",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SERA",
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, high-angle view, sitting on the edge of an unmade bed in morning light wearing only an oversized cropped tee and black lace panties, both thumbs hooked into the side straps of her panties and tugging them slightly down her hips, knees pressed together, biting her lower lip with a shy teasing glance up at the viewer, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SA23",
+        "title": "세라 유혹 23 · 비 오는 밤 남자 셔츠 한 장 현관 마중",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SERA",
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, at a dim apartment doorway on a rainy night, she stands barefoot wearing only an oversized men's white dress shirt damp at the shoulders, black lace underwear faintly visible beneath the clinging fabric, one hand holding the door open, wet hair clinging to her neck, inviting half-lidded gaze, rain-streaked window and warm hallway light behind, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SA24",
+        "title": "세라 유혹 24 · 헝클어진 시트 위 막 깨어난 상기된 얼굴",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SERA",
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, close high-angle view as she lies on tangled white sheets just after waking, a thin silk nightdress strap slipped off one shoulder, sweat-damp hair fanned across the pillow, flushed cheeks, hazy half-open eyes and parted lips catching her breath, one hand resting on her chest, soft dawn light, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SA25",
+        "title": "세라 유혹 25 · 빈 강의실 블라우스 단추 풀린 강사",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SERA",
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, a university lecturer alone in an empty lecture hall after class, leaning back against the chalkboard in a tight white blouse with the top buttons undone over deep cleavage and a lace bra edge, black pencil skirt, thin glasses slipping down her nose, a pointer pressed to her lips, amused teasing look at the viewer, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SA26",
+        "title": "세라 유혹 26 · 수영장 가장자리 팔 걸친 하이앵글",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SERA",
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, high-angle view from the pool deck, she leans her forearms on the tiled edge of a sparkling pool with the water up to her chest, a tiny white bikini top shimmering beneath the rippling surface, wet hair slicked back, looking up at the viewer with a sly smile and droplets on her shoulders, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SA27",
+        "title": "세라 유혹 27 · 경찰 코스프레 수갑 흔드는 POV 로우앵글",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SERA",
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, dramatic low POV angle in a dim room, she leans forward over the viewer on a bed in a short-sleeve police cosplay shirt unbuttoned over deep cleavage, tight dark mini skirt, black thigh-high stockings with a leg garter, black gloves dangling metal handcuffs from one raised hand, confident wicked smile, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SA28",
+        "title": "세라 유혹 28 · 호텔 침대 시트 한 장 두른 다음 날 아침",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SERA",
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, the morning after in a messy hotel bed, she sits up wrapped only in a white bedsheet held loosely at her chest, bare shoulders and back, a man's necktie and her dress lying on the floor, tousled hair and a soft lazy smile toward the viewer, golden window light, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SA29",
+        "title": "세라 유혹 29 · 드레스 지퍼 올려달라는 뒤태",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SERA",
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, rear view in a bedroom, she holds the front of an unzipped satin evening dress against her chest while looking back over her shoulder, the open zipper revealing her bare back down to the waist, silently asking the viewer to zip her up with a teasing smile, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SA30",
+        "title": "세라 유혹 30 · 넥타이 끌어당기는 키스 직전 POV",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SERA",
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, POV close shot, she grabs the viewer's necktie and pulls him toward her face, lips slightly parted inches from the camera, half-lidded eyes, a silk camisole strap slipping off her shoulder, dim warm lamplight, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SA31",
+        "title": "세라 유혹 31 · 호텔 침대 끝 가터 고정하는 다리 올리기",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SERA",
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, sitting on the edge of a hotel bed with one foot propped on the mattress as she clips a garter strap to a sheer black stocking, black lace lingerie and an open silk robe, eyes lifting to the viewer with a slow smile, crisp studio clarity, soft luminous rim light."
+      },
+      {
+        "id": "SA32",
+        "title": "세라 유혹 32 · 새벽 발코니 바람에 날리는 시스루 슬립",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SERA",
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "Semi-realistic anime fashion editorial. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, on a high-rise balcony at dawn, wind pressing a sheer white slip dress against her body and lifting its hem, one hand holding the railing and the other sweeping her hair back, a faint silhouette visible through the fabric against the pale sky, dreamy half-lidded gaze, crisp studio clarity, soft luminous rim light."
       }
     ],
     "sera_training": [
@@ -3118,6 +3300,97 @@ const PROMPT_CATALOG = {
           "아이레벨"
         ],
         "body": "NijiSIS, semi-realistic anime fashion editorial of a confident woman in her mid-20s in the sidewalk outside an old theater. The camera looks straight across the sidewalk at the height of her gaze, with a horizontal row of lit ticket-window frames extending behind her. Her right profile faces the sign beside the ticket booth, her head level and shoulders easy. Frame her from a clear margin above her hair to mid-thigh, with the setting visible beside her. Layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist. She wears a burgundy blazer over a black turtleneck. Amber marquee light with cool reflections in the glass. masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RINA06",
+        "title": "린 유혹 06 · 운동 후 땀 젖은 스포츠브라 머리 묶기",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "RIN",
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, after a late workout in a gym locker room, she raises both arms to tie her hair with a hair tie held between her lips, an oversized basketball jersey cut open at the sides over a sweat-soaked black sports bra, glistening sweat on her collarbone and underarms, flushed cheeks and a tired sultry glance. Crisp natural light, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RINA07",
+        "title": "린 유혹 07 · 카페 테이블 비키니 끈 천천히 푸는 도발",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "RIN",
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, at a sunlit beach cafe table, she leans forward on one elbow in a tiny string bikini, fingertips of her free hand slowly pulling the side tie of her bikini top loose so the bow unravels, looking straight at the viewer with a sly knowing half-lidded smile and a light flush. Crisp natural light, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RINA08",
+        "title": "린 유혹 08 · 악마 코스프레 레오타드 트라이던트 안락의자",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "RIN",
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, devil cosplay at a Halloween party, glossy black cutout leotard with small red horns, a slim spade-tipped tail and sheer black stockings, perched on a velvet armchair with one leg hooked over the armrest, twirling a small trident and smirking down at the viewer, purple and red party lights. Crisp natural light, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RINA09",
+        "title": "린 유혹 09 · 야경 창가 맥주와 치킨 흘러내린 티셔츠",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "RIN",
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, late at night at a table by a city skyline window, tipsy beside a foaming beer mug and a plate of fried chicken, an oversized white tee slipping off one shoulder to show a thin bra strap and cleavage, pink lounge shorts, cheek resting on her hand, flushed drunken smile and sleepy eyes. Crisp natural light, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RINA10",
+        "title": "린 유혹 10 · 무릎 위 마주 앉아 목 감싸는 POV",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "RIN",
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, POV from below as she sits on the viewer's lap facing him, arms draped around his neck, wearing a loose silk camisole slipping down one shoulder and short lounge shorts, forehead almost touching the camera, flushed cheeks and a soft daring smile. Crisp natural light, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RINA11",
+        "title": "린 유혹 11 · 침대 엎드려 팔 뻗은 탑다운 백뷰",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "RIN",
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, top-down view from directly above, she lies face down on a cream bed with arms stretched forward, wearing a tight glossy black bodysuit with an open diamond back cutout and thigh garters, hips raised slightly, hair falling over her face, long soft shadows on the sheets. Crisp natural light, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RINA12",
+        "title": "린 유혹 12 · 노천탕 수건 한 장 바위 위 뒤돌아봄",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "RIN",
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, at a steaming open-air hot spring at night, she sits on a smooth rock wrapped in a small white towel that barely reaches her thighs, one leg dipped in the water, flushed skin and damp hair pinned up, glancing over her shoulder through the steam. Crisp natural light, masterpiece, very aesthetic, zidiusArt."
       }
     ],
     "sena": [
@@ -3605,6 +3878,84 @@ const PROMPT_CATALOG = {
           "근접"
         ],
         "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Eye-level close-up portrait, straight horizontal framing. Wearing a fitted cream knit sweater at a sunlit window table, she lifts a short glass of iced lemon tea with one hand near chest height. Her glossy pastel lemon-yellow manicured nails stand out neatly against the clear glass. She smiles with quiet delight as bright daylight refracts through the ice and pale turquoise saucer."
+      },
+      {
+        "id": "SENAA06",
+        "title": "세나 유혹 06 · 피자 치즈 길게 늘어나는 한입",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SENA",
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Lounging on a couch in an oversized off-shoulder tee, she bites a pizza slice and pulls it away so a long string of melted cheese stretches between her lips and the slice, eyes glancing up at the viewer with playful mischief and a light blush."
+      },
+      {
+        "id": "SENAA07",
+        "title": "세나 유혹 07 · 부엌 앞치마 뒤로 묶는 뒤돌아봄",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SENA",
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Rear three-quarter view in a sunny kitchen, she ties a frilly white apron behind her back over a tiny camisole and short shorts, bare back and shoulders exposed, glancing over her shoulder with a sweet knowing smile."
+      },
+      {
+        "id": "SENAA08",
+        "title": "세나 유혹 08 · 고양이 귀 키홀 란제리 냥 포즈",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SENA",
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Kneeling on a bed in a black cat-ear headband and keyhole cat lingerie with a bell choker, hands curled like paws beside her face in a playful pose, teasing grin."
+      },
+      {
+        "id": "SENAA09",
+        "title": "세나 유혹 09 · 남자 셔츠 단추 채우는 아침 창가",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SENA",
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Standing by a sunlit window in the morning, she buttons an oversized men's dress shirt that is all she wears, only the middle buttons fastened, bare legs and a glimpse of lace underwear, rumpled bed behind, glancing over with a shy secretive smile."
+      },
+      {
+        "id": "SENAA10",
+        "title": "세나 유혹 10 · 서프보드 뒤에 몸 숨기고 윙크",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SENA",
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. On a bright beach, she hugs an upright surfboard in front of her body so only her bare shoulders, hips and long legs show at its sides, as if nothing is underneath, peeking around the board with a mischievous wink, a thin bikini tie just visible at her hip."
+      },
+      {
+        "id": "SENAA11",
+        "title": "세나 유혹 11 · 등 뒤 브라 후크 푸는 어깨 너머 시선",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SENA",
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Rear three-quarter view, kneeling on crisp white sheets, she reaches behind her back to unhook the clasp of a black lace bra while a sheer robe pools around her waist, looking back over her bare shoulder at the viewer with heavy-lidded eyes and a faint flush."
       }
     ],
     "others": [
@@ -4211,6 +4562,90 @@ const PROMPT_CATALOG = {
           "오피스"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Three-quarter body semi-realistic anime illustration. A level lens at the subject’s eye height, directed horizontally across the scene. An elegant mid-20s woman with caramel-blonde layered hair, warm amber eyes, hourglass silhouette, wearing a draped ivory silk blouse and high-waisted black tailored trousers inside a sunlit showroom"
+      },
+      {
+        "id": "SOA07",
+        "title": "반실사 유혹 07 · 산타 드레스 리본 묶인 손목 침대 하이앵글",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long honey-brown waves and hazel eyes, voluminous hourglass figure, high-angle shot looking down as she lies on rumpled white bedsheets in a red velvet off-shoulder Santa minidress with white fur trim riding up her thighs, wrists bound loosely above her head with a red ribbon, Santa hat slipping off, flushed cheeks and a pleading upward glance, wrapped presents and a glowing Christmas tree behind, crisp natural rim lighting."
+      },
+      {
+        "id": "SOA08",
+        "title": "반실사 유혹 08 · 소파 위 무릎 세우고 스타킹 끌어내리기",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with a sleek jet-black bob and sharp grey eyes, voluminous hourglass figure, sitting on a white sofa with one knee drawn up, she slowly peels a sheer black thigh-high stocking down her leg with both hands, a loose white blouse and frilled black skirt riding up her bare thigh, eyes lowered to her task with a languid expression, soft window light, crisp natural rim lighting."
+      },
+      {
+        "id": "SOA09",
+        "title": "반실사 유혹 09 · 피팅룸 시스루 란제리 거울 셀카",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long ash-blonde hair in loose curls and pale blue eyes, voluminous hourglass figure, in a boutique fitting room, she takes a mirror selfie in a new sheer black lace lingerie set with a garter belt, phone covering half her face, hip cocked to one side, curtain half drawn, warm spotlights, crisp natural rim lighting."
+      },
+      {
+        "id": "SOA10",
+        "title": "반실사 유혹 10 · 호텔 스위트 문가 반쯤 풀린 바스로브",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long dark chestnut hair with a side part and warm amber eyes, voluminous hourglass figure, in a hotel suite doorway at night, a loosely tied white bathrobe slipping open at the chest and off one shoulder, damp hair, holding a champagne glass, city lights behind her, inviting half-lidded smile, crisp natural rim lighting."
+      },
+      {
+        "id": "SOA11",
+        "title": "반실사 유혹 11 · 침대 위 네 발로 다가오는 정면",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with a messy copper-red shag cut and green eyes, voluminous hourglass figure, front view on a bed, she crawls toward the camera on all fours in a lace slip dress, the loose neckline showing deep cleavage, hair falling forward, looking up at the viewer with a predatory smile, crisp natural rim lighting."
+      },
+      {
+        "id": "SOA12",
+        "title": "반실사 유혹 12 · 김 서린 샤워 유리 너머 실루엣",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long straight silver-lilac hair and violet eyes, voluminous hourglass figure, behind a fogged glass shower door, her silhouette blurred by steam with one palm and her cheek pressed against the glass, only her face and hand in clear focus where the fog is wiped away, wet hair, looking at the viewer with a sly smile, crisp natural rim lighting."
+      },
+      {
+        "id": "SOA13",
+        "title": "반실사 유혹 13 · 젖은 경영 수영복 양팔 올린 클로즈업",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "반실사",
+          "유혹구도"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with a high black ponytail and deep brown eyes, voluminous hourglass figure, close upper body shot, both arms raised behind her head in a wet glossy black competition swimsuit with blue side panels, water streaming down her arms, collarbone and chest, damp hair, calm half-lidded gaze and parted lips, dark backdrop, crisp natural rim lighting."
       }
     ]
   },
@@ -5921,6 +6356,149 @@ const PROMPT_CATALOG = {
           "포스터"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, bright clean flat graphic cel shading with sharp white highlights and explosive cobalt-blue accents on a crisp bright white background. Ao is a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure. She has an hourglass figure with a full bust and a defined waist. She has a high navy ponytail, straight bangs, cobalt-blue spiral eyes and small cobalt ear cuffs. In a fitted ivory tee, cobalt overshirt and gray trousers, she straightens a small exhibition poster on a lobby wall. She places one palm on each top corner at shoulder height, leaving a little bend in both elbows. Her face turns toward the outer edge to check the alignment. An off-center view from chest height keeps the poster beside her and her whole figure to mid-thigh. Glare from the lobby window makes a fine white stripe above the poster's bold cobalt-blue print."
+      },
+      {
+        "id": "AO-A19",
+        "title": "아오 유혹 19 · 비 오는 밤 남자 셔츠 한 장 현관 마중",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "아오",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, at a dim apartment doorway on a rainy night, she stands barefoot wearing only an oversized men's white dress shirt damp at the shoulders, black lace underwear faintly visible beneath the clinging fabric, one hand holding the door open, wet hair clinging to her neck, inviting half-lidded gaze, rain-streaked window and warm hallway light behind, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-A20",
+        "title": "아오 유혹 20 · 침대 위 바니슈트 무릎 꿇고 올려다봄",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "아오",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, high-angle shot, kneeling on white bedsheets in a glossy strapless bunny suit leotard with tall ears, bow tie, wrist cuffs and black pantyhose with a thigh strap, hands planted between her knees pushing her chest forward, looking up at the viewer with sleepy half-lidded eyes, backlit sheer curtains, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-A21",
+        "title": "아오 유혹 21 · 드레스 지퍼 올려달라는 뒤태",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "아오",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, rear view in a bedroom, she holds the front of an unzipped satin evening dress against her chest while looking back over her shoulder, the open zipper revealing her bare back down to the waist, silently asking the viewer to zip her up with a teasing smile, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-A22",
+        "title": "아오 유혹 22 · 책상에 가슴 기댄 오프숄더 니트 나른함",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "아오",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, leaning over a wooden desk by a bright window, her full chest resting on her folded arms in a tight cream off-shoulder ribbed knit sweater, bare shoulder and collarbone exposed, head tilted with sleepy half-lidded eyes and red-painted nails, soft daylight, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-A23",
+        "title": "아오 유혹 23 · 소파 엎드려 게임하는 로우 백뷰",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "아오",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, low rear view from the near end of a dark navy sofa, she lies on her stomach propped on her elbows facing a large wall-mounted TV that glows with a bright fantasy video game, a controller in her hands, her bare thighs and hips closest to the camera and her head small near the screen, wearing a white cropped camisole and black lace panties with her feet lazily kicked up, glancing back over her shoulder with a lazy teasing smile, warm daylight through sheer curtains, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-A24",
+        "title": "아오 유혹 24 · 호텔 침대 끝 가터 고정하는 다리 올리기",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "아오",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, sitting on the edge of a hotel bed with one foot propped on the mattress as she clips a garter strap to a sheer black stocking, black lace lingerie and an open silk robe, eyes lifting to the viewer with a slow smile, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-A25",
+        "title": "아오 유혹 25 · 수족관 유리에 기댄 비키니 반대편 시점",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "아오",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, viewed through a large aquarium glass panel, she presses her palms and chest against the glass in a tiny bikini, her breath fogging a small patch, playful smile, blue water caustics rippling across her skin, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-A26",
+        "title": "아오 유혹 26 · 침대 위 내려다보는 POV 반쯤 풀린 블라우스",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "아오",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, POV from above as if leaning over her, she lies on her back on a bed with hair spread across the pillow, hands resting beside her face, a blouse half unbuttoned over a lace bra, flushed cheeks and a nervous anticipating gaze up at the viewer, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-A27",
+        "title": "아오 유혹 27 · 넥타이 끌어당기는 키스 직전 POV",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "아오",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, POV close shot, she grabs the viewer's necktie and pulls him toward her face, lips slightly parted inches from the camera, half-lidded eyes, a silk camisole strap slipping off her shoulder, dim warm lamplight, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-A28",
+        "title": "아오 유혹 28 · 풀린 비키니 상의 팔로 끌어안은 당황",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "아오",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, on bright summer sand, her halter bikini top has come untied and slips down, both arms crossed tightly over her chest to hold it in place, loose strings dangling, water droplets on flushed skin, wide-eyed flustered expression and a deep blush toward the camera, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "AO-A29",
+        "title": "아오 유혹 29 · 호텔 스위트 문가 반쯤 풀린 바스로브",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "아오",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a curvy voluptuous early-20s fashion model with a large heavy bust, narrow waist, and glamorous hourglass figure, dark-navy hair in a high ponytail with blunt bangs, cobalt-blue ear cuffs and long bar earring, blue choker, in a hotel suite doorway at night, a loosely tied white bathrobe slipping open at the chest and off one shoulder, damp hair, holding a champagne glass, city lights behind her, inviting half-lidded smile, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
       }
     ],
     "sion": [
@@ -7462,6 +8040,149 @@ const PROMPT_CATALOG = {
           "정오"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, bright clean flat graphic cel shading with sharp white highlights and explosive electric-cyan accents on a crisp bright white background. Sion is a petite curvy early-20s woman with a large heavy bust, narrow waist, and soft glamorous hourglass figure. She has a chin-length silver-white bob, straight bangs, ice-cyan spiral eyes and black drop earrings. In a fitted charcoal sweater and gray skirt with opaque tights, she stands upright at the rooftop bench. Her right palm rests lightly on the end of the bench and her left holds a small timer at waist level. She studies it through half-lowered eyelids. A three-quarter view from across the roof captures her whole figure and both shoes. Noon light lays a sharp rectangle below the railing. Use solid ice-cyan on the small timer she is checking, with the other surfaces in crisp bright white, clean off-white and light cool gray."
+      },
+      {
+        "id": "SI-A17",
+        "title": "시온 유혹 17 · 반쯤 열린 문틈 엿보기 레이스 브라 숨 고르기",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "시온",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a petite curvy early-20s woman with a large heavy bust, narrow waist, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, seen through the narrow gap of a half-open dark wooden door, voyeur peeking angle with the blurred door edge and a brass latch filling the foreground, she leans against the door frame with one palm pressed flat on the wood, bare shoulders and back turned toward the gap in a dark lace bra with thin straps, head turned back with a heavy blush, sweat-damp strands stuck to her cheek, half-closed teary eyes and parted lips catching her breath, bright sheer white curtains behind her, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
+      },
+      {
+        "id": "SI-A18",
+        "title": "시온 유혹 18 · 니트 머리 위로 벗는 순간 언더 브라",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "시온",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a petite curvy early-20s woman with a large heavy bust, narrow waist, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, kneeling on a bed mid-undress, she pulls a knit sweater up over her head with both arms raised, face half hidden in the fabric, bare midriff and the underside of a lace bra exposed, soft messy bedroom light, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
+      },
+      {
+        "id": "SI-A19",
+        "title": "시온 유혹 19 · 선물상자 속 리본 포장 손목 묶음 탑다운",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "시온",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a petite curvy early-20s woman with a large heavy bust, narrow waist, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, top-down view, she lies on her back inside an open gift box lined with pine branches and shiny gold and red ornaments, both arms raised above her head with her wrists loosely tied together by a big red satin ribbon bow, glossy red ribbons wrapped snugly across her chest and hips like gift wrapping, a small gold bell at her throat, knees bent and pressed together, gazing calmly up at the viewer with a faint blush, warm candlelight, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
+      },
+      {
+        "id": "SI-A20",
+        "title": "시온 유혹 20 · 헝클어진 시트 위 막 깨어난 상기된 얼굴",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "시온",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a petite curvy early-20s woman with a large heavy bust, narrow waist, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, close high-angle view as she lies on tangled white sheets just after waking, a thin silk nightdress strap slipped off one shoulder, sweat-damp hair fanned across the pillow, flushed cheeks, hazy half-open eyes and parted lips catching her breath, one hand resting on her chest, soft dawn light, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
+      },
+      {
+        "id": "SI-A21",
+        "title": "시온 유혹 21 · 고양이 귀 키홀 란제리 냥 포즈",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "시온",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a petite curvy early-20s woman with a large heavy bust, narrow waist, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, kneeling on a bed in a black cat-ear headband and keyhole cat lingerie with a bell choker, hands curled like paws beside her face in a playful pose, teasing grin, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
+      },
+      {
+        "id": "SI-A22",
+        "title": "시온 유혹 22 · 수영장 안 상의 잃고 손으로 가린 당황",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "시온",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a petite curvy early-20s woman with a large heavy bust, narrow waist, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, standing chest-deep in a bright pool, her bikini top drifting away on the water behind her, both hands covering her chest with shoulders hunched, wet hair clinging to her cheeks, embarrassed pout and a deep blush aimed at the viewer, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
+      },
+      {
+        "id": "SI-A23",
+        "title": "시온 유혹 23 · 흩어진 옷가지 사이 러그 위 애프터 씬",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "시온",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a petite curvy early-20s woman with a large heavy bust, narrow waist, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, sitting on a fluffy rug at the foot of a messy bed with clothes scattered across the floor around her, wearing only a mismatched lace bra and panties with one strap slipping off her shoulder, hair tousled, hugging one knee with flushed cheeks and a sheepish satisfied smile, late-night lamplight, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
+      },
+      {
+        "id": "SI-A24",
+        "title": "시온 유혹 24 · 무릎 위 마주 앉아 목 감싸는 POV",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "시온",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a petite curvy early-20s woman with a large heavy bust, narrow waist, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, POV from below as she sits on the viewer's lap facing him, arms draped around his neck, wearing a loose silk camisole slipping down one shoulder and short lounge shorts, forehead almost touching the camera, flushed cheeks and a soft daring smile, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
+      },
+      {
+        "id": "SI-A25",
+        "title": "시온 유혹 25 · 소파 위 무릎 세우고 스타킹 끌어내리기",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "시온",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a petite curvy early-20s woman with a large heavy bust, narrow waist, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, sitting on a white sofa with one knee drawn up, she slowly peels a sheer black thigh-high stocking down her leg with both hands, a loose white blouse and frilled black skirt riding up her bare thigh, eyes lowered to her task with a languid expression, soft window light, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
+      },
+      {
+        "id": "SI-A26",
+        "title": "시온 유혹 26 · 노천탕 수건 한 장 바위 위 뒤돌아봄",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "시온",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a petite curvy early-20s woman with a large heavy bust, narrow waist, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, at a steaming open-air hot spring at night, she sits on a smooth rock wrapped in a small white towel that barely reaches her thighs, one leg dipped in the water, flushed skin and damp hair pinned up, glancing over her shoulder through the steam, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
+      },
+      {
+        "id": "SI-A27",
+        "title": "시온 유혹 27 · 경찰 코스프레 수갑 흔드는 POV 로우앵글",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "시온",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a petite curvy early-20s woman with a large heavy bust, narrow waist, and soft glamorous hourglass figure, chin-length silver-white layered bob hair with blunt bangs, black teardrop earrings, studded black choker, dramatic low POV angle in a dim room, she leans forward over the viewer on a bed in a short-sleeve police cosplay shirt unbuttoned over deep cleavage, tight dark mini skirt, black thigh-high stockings with a leg garter, black gloves dangling metal handcuffs from one raised hand, confident wicked smile, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
       }
     ],
     "minty": [
@@ -7475,7 +8196,7 @@ const PROMPT_CATALOG = {
           "오락실",
           "토큰"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. She wears a mint zip cardigan over a dark fitted tee and black jeans. At an arcade counter she shows an empty left palm at waist level, presenting a token upright in her right hand near her shoulder like the punch line of a trick. She raises one eyebrow, waiting for a reaction. The camera looks across the counter to mid-thigh and keeps both hands on separate sides. Screen light makes a mint edge on her twin buns. Use solid seafoam-mint on the arcade counter's large button panel, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. She wears a mint zip cardigan over a dark fitted tee and black jeans. At an arcade counter she shows an empty left palm at waist level, presenting a token upright in her right hand near her shoulder like the punch line of a trick. She raises one eyebrow, waiting for a reaction. The camera looks across the counter to mid-thigh and keeps both hands on separate sides. Screen light makes a mint edge on her twin buns. Use solid seafoam-mint on the arcade counter's large button panel, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW09",
@@ -7487,7 +8208,7 @@ const PROMPT_CATALOG = {
           "철제 환기통",
           "로우앵글"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a charcoal jacket, mint tee and straight black pants, she stops by a tall industrial louver. She holds both arms at unequal angles close to her sides, imitating the crooked silhouette of a pipe on the wall. Her eyes brighten as she checks whether the shadow lines up. From several steps away at waist height the frame includes her whole figure and the underside of the louver. One sharp side light pins the unusual shadow beside her. Use solid seafoam-mint on the industrial louver's broad metal frame, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a charcoal jacket, mint tee and straight black pants, she stops by a tall industrial louver. She holds both arms at unequal angles close to her sides, imitating the crooked silhouette of a pipe on the wall. Her eyes brighten as she checks whether the shadow lines up. From several steps away at waist height the frame includes her whole figure and the underside of the louver. One sharp side light pins the unusual shadow beside her. Use solid seafoam-mint on the industrial louver's broad metal frame, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN10",
@@ -7500,7 +8221,7 @@ const PROMPT_CATALOG = {
           "측면",
           "프로필"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, straight-on 90-degree side profile bust-up of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, crisp jawline, black ear piercings, tight black mock-neck sleeveless top, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her eyes narrow with amusement and a faint closed-lip smile touches one corner. Use solid seafoam-mint on the paper backdrop behind the side profile, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, straight-on 90-degree side profile bust-up of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, crisp jawline, black ear piercings, tight black mock-neck sleeveless top, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her eyes narrow with amusement and a faint closed-lip smile touches one corner. Use solid seafoam-mint on the paper backdrop behind the side profile, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW51",
@@ -7513,7 +8234,7 @@ const PROMPT_CATALOG = {
           "오프센터",
           "장난"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework and flat graphic cel shading with crisp edge highlights. Minty is an 18-year-old young woman with a slender build, ash-mint twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a white zip jacket and charcoal trousers, she sits side-on on a parked seafoam-mint scooter, near foot down. Her left palm rests on the seat and the right raises a key near her shoulder as if presenting a prize. A three-quarter view from across the lane includes her to the knees and leaves space around both forearms. She gives the viewer a sly smile. The scooter's wide front shell carries the mint color."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework and flat graphic cel shading with crisp edge highlights. Minty is an early-20s adult woman with a slender build, ash-mint twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a white zip jacket and charcoal trousers, she sits side-on on a parked seafoam-mint scooter, near foot down. Her left palm rests on the seat and the right raises a key near her shoulder as if presenting a prize. A three-quarter view from across the lane includes her to the knees and leaves space around both forearms. She gives the viewer a sly smile. The scooter's wide front shell carries the mint color."
       },
       {
         "id": "MN20",
@@ -7526,7 +8247,7 @@ const PROMPT_CATALOG = {
           "부티크",
           "선글라스"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, eye-level three-quarter shot of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, tilting neon-mint tinted sunglasses down her nose with a restrained sideways smile, wearing a black leather corset top and silver chain belt, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. A deadpan, closed-lip expression makes the joke funnier. Use solid seafoam-mint on the solid display panel beside the mirror, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, eye-level three-quarter shot of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, tilting neon-mint tinted sunglasses down her nose with a restrained sideways smile, wearing a black leather corset top and silver chain belt, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. A deadpan, closed-lip expression makes the joke funnier. Use solid seafoam-mint on the solid display panel beside the mirror, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN02",
@@ -7539,7 +8260,7 @@ const PROMPT_CATALOG = {
           "테크웨어",
           "전신"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, cropped white techwear jacket, black cargo shorts, chunky sneakers in a minimalist cyber cafe, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her eyes narrow with amusement and a faint closed-lip smile touches one corner. Use solid seafoam-mint on the broad panel behind the cyber cafe desk, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, cropped white techwear jacket, black cargo shorts, chunky sneakers in a minimalist cyber cafe, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her eyes narrow with amusement and a faint closed-lip smile touches one corner. Use solid seafoam-mint on the broad panel behind the cyber cafe desk, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW20",
@@ -7551,7 +8272,7 @@ const PROMPT_CATALOG = {
           "스케이트",
           "벤치"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a mint hoodie, dark trousers and lace-up skates, she sits near the end of a bench with both skates planted. She takes one lace end in each hand and pulls the bow even, letting one skeptical look slip toward a crooked lace tip. The lens is a little off to the side at seated shoulder height and includes her full silhouette, separated hands and skates. Mint signage reflects in the floor beside the bench. Use solid seafoam-mint on the end of the bench beside the skates, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a mint hoodie, dark trousers and lace-up skates, she sits near the end of a bench with both skates planted. She takes one lace end in each hand and pulls the bow even, letting one skeptical look slip toward a crooked lace tip. The lens is a little off to the side at seated shoulder height and includes her full silhouette, separated hands and skates. Mint signage reflects in the floor beside the bench. Use solid seafoam-mint on the end of the bench beside the skates, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW50",
@@ -7563,7 +8284,7 @@ const PROMPT_CATALOG = {
           "리허설",
           "역광"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. Wearing a cropped mint track jacket over a fitted black tee, slim charcoal trousers and trainers, she steps through a rehearsal-room doorway. Her left hand reaches back sideways to touch the light switch at rib height, while her right holds a canvas tote clear of her thigh. She looks back over the nearer shoulder with a quick grin. The camera stands across the corridor with a clear view of both shoes and open space by her hands. Hall light draws a mint edge around her silhouette."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. Wearing a cropped mint track jacket over a fitted black tee, slim charcoal trousers and trainers, she steps through a rehearsal-room doorway. Her left hand reaches back sideways to touch the light switch at rib height, while her right holds a canvas tote clear of her thigh. She looks back over the nearer shoulder with a quick grin. The camera stands across the corridor with a clear view of both shoes and open space by her hands. Hall light draws a mint edge around her silhouette."
       },
       {
         "id": "MN-NEW40",
@@ -7575,7 +8296,7 @@ const PROMPT_CATALOG = {
           "출입증",
           "동아리실"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. Wearing a mint vest over a charcoal knit, she presents a card to a waist-high reader with her right hand while her left steadies the strap of her small bag beside her hip. Watching the light turn green, she lifts an eyebrow as if the machine has done her a personal favor. A chest-height view across the entry frames her to mid-thigh with both arms clear. The reader adds a mint reflection along its dark casing."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. Wearing a mint vest over a charcoal knit, she presents a card to a waist-high reader with her right hand while her left steadies the strap of her small bag beside her hip. Watching the light turn green, she lifts an eyebrow as if the machine has done her a personal favor. A chest-height view across the entry frames her to mid-thigh with both arms clear. The reader adds a mint reflection along its dark casing."
       },
       {
         "id": "MN09",
@@ -7588,7 +8309,7 @@ const PROMPT_CATALOG = {
           "셔츠",
           "글래머"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, eye-level seated shot of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, an open crisp white overshirt over a fitted black ribbed top beside a sunlit window, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips rest together and one eyebrow lifts. Use solid seafoam-mint on the large frosted window beside her, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, eye-level seated shot of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, an open crisp white overshirt over a fitted black ribbed top beside a sunlit window, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips rest together and one eyebrow lifts. Use solid seafoam-mint on the large frosted window beside her, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW57",
@@ -7601,7 +8322,7 @@ const PROMPT_CATALOG = {
           "포즈",
           "장난"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework and flat graphic cel shading with crisp edge highlights. Minty is an 18-year-old young woman with a slender build, ash-mint twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a fitted ash-gray knit she stands beside an open shop window. Her left palm steadies the bottom of a broad seafoam-mint sign and her right turns it on its hook. She looks past it with a false air of solemnity. The frame through the thighs leaves a little air between her elbows. A matching mint strip is painted on the window frame."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework and flat graphic cel shading with crisp edge highlights. Minty is an early-20s adult woman with a slender build, ash-mint twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a fitted ash-gray knit she stands beside an open shop window. Her left palm steadies the bottom of a broad seafoam-mint sign and her right turns it on its hook. She looks past it with a false air of solemnity. The frame through the thighs leaves a little air between her elbows. A matching mint strip is painted on the window frame."
       },
       {
         "id": "MN-NEW08",
@@ -7613,7 +8334,7 @@ const PROMPT_CATALOG = {
           "주크박스",
           "다이너"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a white fitted tee and an open mint overshirt, she stands beside a jukebox. Her right finger rests on a selection button and her left hand waits on the machine's lower edge. She shoots a conspiratorial look across the room, one corner of her mouth lifting. An off-center shot from a few stools away leaves room for her at mid-thigh and the jukebox glow beside her. Its mint lights ripple across the chrome trim. Use solid seafoam-mint on the lit inner edging of the jukebox, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a white fitted tee and an open mint overshirt, she stands beside a jukebox. Her right finger rests on a selection button and her left hand waits on the machine's lower edge. She shoots a conspiratorial look across the room, one corner of her mouth lifting. An off-center shot from a few stools away leaves room for her at mid-thigh and the jukebox glow beside her. Its mint lights ripple across the chrome trim. Use solid seafoam-mint on the lit inner edging of the jukebox, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-A07",
@@ -7626,7 +8347,7 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, from below at water level beside a bright pool, leaning on the wet edge wearing a soaked semi-transparent sheer white shirt clinging tightly over a vivid bikini clearly visible underneath, glistening droplets, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, from below at water level beside a bright pool, leaning on the wet edge wearing a soaked semi-transparent sheer white shirt clinging tightly over a vivid bikini clearly visible underneath, glistening droplets, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
       },
       {
         "id": "MN-NEW44",
@@ -7638,7 +8359,7 @@ const PROMPT_CATALOG = {
           "비옷",
           "지하보도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a mint raincoat over dark trousers and rubber boots, she reaches the exit of a tiled underpass. Her left hand holds her folded umbrella beside one thigh and her right raises briefly in a wave at shoulder height. She squints at the bright rain and laughs. The camera is down the steps far enough to frame her whole stance and the underside of the entrance canopy. Cool mint reflections spread over the wet stair edges. Use solid seafoam-mint on the tiled wall panel along the underpass exit, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a mint raincoat over dark trousers and rubber boots, she reaches the exit of a tiled underpass. Her left hand holds her folded umbrella beside one thigh and her right raises briefly in a wave at shoulder height. She squints at the bright rain and laughs. The camera is down the steps far enough to frame her whole stance and the underside of the entrance canopy. Cool mint reflections spread over the wet stair edges. Use solid seafoam-mint on the tiled wall panel along the underpass exit, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW59",
@@ -7651,7 +8372,7 @@ const PROMPT_CATALOG = {
           "자판기",
           "근접"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework and flat graphic cel shading with crisp edge highlights. Minty is an 18-year-old young woman with a slender build, ash-mint twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. Wearing a white crewneck and charcoal cardigan, she stands beside the corner of a vending machine. She holds a backed sticker against the lit side panel with her right thumb. Her left keeps the paper wrapper clear of her chest. The close oblique view sees her shoulders and both hands. She tests an innocent expression. A seafoam-mint display panel illuminates the sticker."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework and flat graphic cel shading with crisp edge highlights. Minty is an early-20s adult woman with a slender build, ash-mint twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. Wearing a white crewneck and charcoal cardigan, she stands beside the corner of a vending machine. She holds a backed sticker against the lit side panel with her right thumb. Her left keeps the paper wrapper clear of her chest. The close oblique view sees her shoulders and both hands. She tests an innocent expression. A seafoam-mint display panel illuminates the sticker."
       },
       {
         "id": "MN04",
@@ -7664,7 +8385,7 @@ const PROMPT_CATALOG = {
           "스쿠터",
           "스트릿"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, slight low-angle three-quarter shot of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, cropped white zip hoodie and pleated mini skirt leaning on a retro mint scooter, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. A deadpan, closed-lip expression makes the joke funnier."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, slight low-angle three-quarter shot of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, cropped white zip hoodie and pleated mini skirt leaning on a retro mint scooter, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. A deadpan, closed-lip expression makes the joke funnier."
       },
       {
         "id": "MN34",
@@ -7677,7 +8398,7 @@ const PROMPT_CATALOG = {
           "후면",
           "옥상"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle over-the-shoulder back-view full shot of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, glancing back with a quick wink with relaxed lips over her shoulder, wearing an open-back black halter top and mini cargo skirt with mint chains, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her eyes narrow with amusement and a faint closed-lip smile touches one corner. Use solid seafoam-mint on the lower case of the rooftop sign, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle over-the-shoulder back-view full shot of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, glancing back with a quick wink with relaxed lips over her shoulder, wearing an open-back black halter top and mini cargo skirt with mint chains, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her eyes narrow with amusement and a faint closed-lip smile touches one corner. Use solid seafoam-mint on the lower case of the rooftop sign, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN17",
@@ -7690,7 +8411,7 @@ const PROMPT_CATALOG = {
           "레코드숍",
           "망사"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, slight low-angle three-quarter shot of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, browsing punk vinyl records with wired earbuds in one ear, wearing a black cropped halter top over a fishnet turtleneck, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips rest together and one eyebrow lifts. Use solid seafoam-mint on the record sleeve at her nearest hand, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, slight low-angle three-quarter shot of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, browsing punk vinyl records with wired earbuds in one ear, wearing a black cropped halter top over a fishnet turtleneck, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips rest together and one eyebrow lifts. Use solid seafoam-mint on the record sleeve at her nearest hand, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN42",
@@ -7703,7 +8424,7 @@ const PROMPT_CATALOG = {
           "9:16",
           "배경화면"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, eye-level close-up portrait of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, clean negative space above her twin buns, subtle lopsided smile and glowing neon-mint spiral eyes looking straight ahead in her signature black knit & fishnet, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her eyes narrow with amusement and a faint closed-lip smile touches one corner. Use solid seafoam-mint on the graphic backdrop beside her hair, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, eye-level close-up portrait of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, clean negative space above her twin buns, subtle lopsided smile and glowing neon-mint spiral eyes looking straight ahead in her signature black knit & fishnet, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her eyes narrow with amusement and a faint closed-lip smile touches one corner. Use solid seafoam-mint on the graphic backdrop beside her hair, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN08",
@@ -7716,7 +8437,7 @@ const PROMPT_CATALOG = {
           "스케이트",
           "전신"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, slight low-angle three-quarter shot of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, oversized black graphic tee, denim shorts, carrying a neon-mint skateboard under her arm, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. A deadpan, closed-lip expression makes the joke funnier. Use solid seafoam-mint on the painted contact stripe across the ramp, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, slight low-angle three-quarter shot of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, oversized black graphic tee, denim shorts, carrying a neon-mint skateboard under her arm, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. A deadpan, closed-lip expression makes the joke funnier. Use solid seafoam-mint on the painted contact stripe across the ramp, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW55",
@@ -7729,7 +8450,7 @@ const PROMPT_CATALOG = {
           "와이드",
           "균형"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework and flat graphic cel shading with crisp edge highlights. Minty is an 18-year-old young woman with a slender build, ash-mint twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a charcoal zip top, straight trousers and roller skates, she coasts slowly into a wide arc next to a seafoam-mint rink edge. Her left hand stays open at shoulder height and the right reaches lightly near her hip for balance. The view from across the floor keeps both skates and both arms set apart. She lets out a pleased, crooked smile. Mint paint highlights the rink's broad apron."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework and flat graphic cel shading with crisp edge highlights. Minty is an early-20s adult woman with a slender build, ash-mint twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a charcoal zip top, straight trousers and roller skates, she coasts slowly into a wide arc next to a seafoam-mint rink edge. Her left hand stays open at shoulder height and the right reaches lightly near her hip for balance. The view from across the floor keeps both skates and both arms set apart. She lets out a pleased, crooked smile. Mint paint highlights the rink's broad apron."
       },
       {
         "id": "MN-A14",
@@ -7742,7 +8463,7 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, bright sunlit modern office, perched on the edge of a sleek white desk wearing a fitted crisp white blouse with top buttons undone and tight pencil mini skirt with sheer black tights, one hand loosening her collar, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, bright sunlit modern office, perched on the edge of a sleek white desk wearing a fitted crisp white blouse with top buttons undone and tight pencil mini skirt with sheer black tights, one hand loosening her collar, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
       },
       {
         "id": "MN01",
@@ -7755,7 +8476,7 @@ const PROMPT_CATALOG = {
           "네온민트",
           "시그니처"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, close-up of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, holding a glowing mint drink beside her cheek with a knowing closed-lip smile, the straw away from her face, black off-shoulder knit over fishnet turtleneck, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips rest together and one eyebrow lifts."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, close-up of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, holding a glowing mint drink beside her cheek with a knowing closed-lip smile, the straw away from her face, black off-shoulder knit over fishnet turtleneck, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips rest together and one eyebrow lifts."
       },
       {
         "id": "MN-NEW33",
@@ -7767,7 +8488,7 @@ const PROMPT_CATALOG = {
           "교실",
           "블라인드"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a fitted dark knit, mint short jacket and straight jeans, she stands beside a window. She holds the blind cord at shoulder height with her left hand and sets her right palm on the sill. She peers at the one line of sunlight she has let into the empty room and gives a tiny pat of approval on the sill. A full-length three-quarter view from across the desks includes both shoes. The line of light travels diagonally across the floor. Use solid seafoam-mint on the blind slats at the edge of the light, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a fitted dark knit, mint short jacket and straight jeans, she stands beside a window. She holds the blind cord at shoulder height with her left hand and sets her right palm on the sill. She peers at the one line of sunlight she has let into the empty room and gives a tiny pat of approval on the sill. A full-length three-quarter view from across the desks includes both shoes. The line of light travels diagonally across the floor. Use solid seafoam-mint on the blind slats at the edge of the light, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN41",
@@ -7780,7 +8501,7 @@ const PROMPT_CATALOG = {
           "헬멧",
           "전신"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, tucking a matte black helmet with neon-mint visor under her arm, wearing a fitted black zip bodysuit and wide cargo pants, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips rest together and one eyebrow lifts. Use solid seafoam-mint on the lacquered panel of her helmet, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, tucking a matte black helmet with neon-mint visor under her arm, wearing a fitted black zip bodysuit and wide cargo pants, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips rest together and one eyebrow lifts. Use solid seafoam-mint on the lacquered panel of her helmet, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN23",
@@ -7793,7 +8514,7 @@ const PROMPT_CATALOG = {
           "기타",
           "전신"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, slinging a sleek black-and-mint electric guitar across her torso, wearing a cropped black leather vest, studded choker, and ripped black jeans, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips stay softly closed as she glances sideways. Use solid seafoam-mint on the body of the electric guitar, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, slinging a sleek black-and-mint electric guitar across her torso, wearing a cropped black leather vest, studded choker, and ripped black jeans, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips stay softly closed as she glances sideways. Use solid seafoam-mint on the body of the electric guitar, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW18",
@@ -7805,7 +8526,7 @@ const PROMPT_CATALOG = {
           "레코드숍",
           "표정"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a fitted black knit with a mint collar, she leans just enough to set her left forearm on a record shop counter. Her right hand taps a beat beside an upright record sleeve. She squeezes one eye a little in delight when the rhythm changes. From a stool on the open side, the viewer sees her face, elbows and both hands at the bottom of the close frame. The sleeve's seafoam-mint print reflects onto the black countertop."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a fitted black knit with a mint collar, she leans just enough to set her left forearm on a record shop counter. Her right hand taps a beat beside an upright record sleeve. She squeezes one eye a little in delight when the rhythm changes. From a stool on the open side, the viewer sees her face, elbows and both hands at the bottom of the close frame. The sleeve's seafoam-mint print reflects onto the black countertop."
       },
       {
         "id": "MN-NEW29",
@@ -7817,7 +8538,7 @@ const PROMPT_CATALOG = {
           "오락실",
           "인형"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a black knit tee and mint bomber, she catches a small plush star with her left hand at the prize door and presses the door up with her right. Her eyes are wide and she's grinning in surprise. Seen from an open side of the machine, her figure to below the knees and her bent arms fit beside the glowing prize slot. The green cabinet light catches each edge of the plush. Use solid seafoam-mint on the plush star at the prize slot, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a black knit tee and mint bomber, she catches a small plush star with her left hand at the prize door and presses the door up with her right. Her eyes are wide and she's grinning in surprise. Seen from an open side of the machine, her figure to below the knees and her bent arms fit beside the glowing prize slot. The green cabinet light catches each edge of the plush. Use solid seafoam-mint on the plush star at the prize slot, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW16",
@@ -7829,7 +8550,7 @@ const PROMPT_CATALOG = {
           "계단",
           "댄스"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a black mint-trimmed track jacket, slim jeans and white sneakers, she plants one foot on the landing and taps the next stair with the other. She holds the rail with her left hand and flicks her right hand out at hip height on the beat, grinning at the click of her shoe. View the full figure from the opposite landing, slightly below her waist. Light through the grating throws diagonal patterns on the wall. Use solid seafoam-mint on the large painted surface past the railing, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a black mint-trimmed track jacket, slim jeans and white sneakers, she plants one foot on the landing and taps the next stair with the other. She holds the rail with her left hand and flicks her right hand out at hip height on the beat, grinning at the click of her shoe. View the full figure from the opposite landing, slightly below her waist. Light through the grating throws diagonal patterns on the wall. Use solid seafoam-mint on the large painted surface past the railing, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW30",
@@ -7841,7 +8562,7 @@ const PROMPT_CATALOG = {
           "반사경",
           "거리"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a fitted mint tee, short black windbreaker and dark jeans, she stops below a corner safety mirror. Her left hand holds her folded jacket scarf beside one thigh and her right hand makes a small salute at shoulder height toward the empty lane. Her mouth curls in an amused half-smile. Seen from near the opposite curb with both feet visible, her lit silhouette stays low in the frame while the convex mirror reflects the striped ceiling behind her. Use solid seafoam-mint on the frame of the convex street mirror, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a fitted mint tee, short black windbreaker and dark jeans, she stops below a corner safety mirror. Her left hand holds her folded jacket scarf beside one thigh and her right hand makes a small salute at shoulder height toward the empty lane. Her mouth curls in an amused half-smile. Seen from near the opposite curb with both feet visible, her lit silhouette stays low in the frame while the convex mirror reflects the striped ceiling behind her. Use solid seafoam-mint on the frame of the convex street mirror, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-A02",
@@ -7854,7 +8575,7 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, bright crisp studio backdrop, wearing a glossy strapless black bunny girl leotard with tall bunny ears, crisp white collar, bow tie, wrist cuffs, and sheer black thigh-high stockings, confident S-curve hip tilt, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, bright crisp studio backdrop, wearing a glossy strapless black bunny girl leotard with tall bunny ears, crisp white collar, bow tie, wrist cuffs, and sheer black thigh-high stockings, confident S-curve hip tilt, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
       },
       {
         "id": "MN-NEW54",
@@ -7867,7 +8588,7 @@ const PROMPT_CATALOG = {
           "소품",
           "아이레벨"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework and flat graphic cel shading with crisp edge highlights. Minty is an 18-year-old young woman with a slender build, ash-mint twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a short gray cardigan, she rests her left palm on a seafoam-mint counter and presses a paper straw down with her right hand. The straw bends just enough to make her grin. From the adjacent stool at eye height, the view includes her shoulders and both hands through the waist. The cup's wrap shares the mint color of the counter."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework and flat graphic cel shading with crisp edge highlights. Minty is an early-20s adult woman with a slender build, ash-mint twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a short gray cardigan, she rests her left palm on a seafoam-mint counter and presses a paper straw down with her right hand. The straw bends just enough to make her grin. From the adjacent stool at eye height, the view includes her shoulders and both hands through the waist. The cup's wrap shares the mint color of the counter."
       },
       {
         "id": "MN18",
@@ -7880,7 +8601,7 @@ const PROMPT_CATALOG = {
           "아이스크림",
           "클로즈업"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, wide-angle close-up of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, holding a glowing neon-mint soda popsicle near her closed-lip side smile, cheek sticker clearly visible under bright convenience store lighting, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her eyes narrow with amusement and a faint closed-lip smile touches one corner. Use solid seafoam-mint on the packet of the ice pop and its tiny label, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, wide-angle close-up of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, holding a glowing neon-mint soda popsicle near her closed-lip side smile, cheek sticker clearly visible under bright convenience store lighting, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her eyes narrow with amusement and a faint closed-lip smile touches one corner. Use solid seafoam-mint on the packet of the ice pop and its tiny label, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW49",
@@ -7892,7 +8613,7 @@ const PROMPT_CATALOG = {
           "작업실",
           "스티커"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. She wears a fitted charcoal crewneck. In front of a high worktable she steadies a painted mint sign with her left hand and slowly lifts the edge of its masking film with her right. She gives the crisp new border a look of fierce mock approval. The camera is close at her eye height, with the sign at the bottom of the frame and both wrists clear. Warm task light glows through the lifted edge of the film."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. She wears a fitted charcoal crewneck. In front of a high worktable she steadies a painted mint sign with her left hand and slowly lifts the edge of its masking film with her right. She gives the crisp new border a look of fierce mock approval. The camera is close at her eye height, with the sign at the bottom of the frame and both wrists clear. Warm task light glows through the lifted edge of the film."
       },
       {
         "id": "MN33",
@@ -7905,7 +8626,7 @@ const PROMPT_CATALOG = {
           "카메라",
           "스트릿"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, eye-level three-quarter shot of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, holding a compact black-and-silver film camera up near her cheek with black nails, wearing a cropped black denim jacket over a mesh top, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips rest together and one eyebrow lifts. Use solid seafoam-mint on the strap on the vintage camera, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, eye-level three-quarter shot of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, holding a compact black-and-silver film camera up near her cheek with black nails, wearing a cropped black denim jacket over a mesh top, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips rest together and one eyebrow lifts. Use solid seafoam-mint on the strap on the vintage camera, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW03",
@@ -7917,7 +8638,7 @@ const PROMPT_CATALOG = {
           "스케이트보드",
           "야간"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a black bomber over a mint tee, straight cargo trousers and flat sneakers, she walks through a lit alley carrying a skateboard by its middle in her left hand. Her right hand swings low beside her other thigh. Spotting a familiar stencil, she cracks a quick sideways grin. A few steps across the alley, the level lens shows her whole stride and the board beside her, against the glow from a green shop sign. Use solid seafoam-mint on the graphic face of the skateboard, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a black bomber over a mint tee, straight cargo trousers and flat sneakers, she walks through a lit alley carrying a skateboard by its middle in her left hand. Her right hand swings low beside her other thigh. Spotting a familiar stencil, she cracks a quick sideways grin. A few steps across the alley, the level lens shows her whole stride and the board beside her, against the glow from a green shop sign. Use solid seafoam-mint on the graphic face of the skateboard, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN35",
@@ -7930,7 +8651,7 @@ const PROMPT_CATALOG = {
           "스튜디오",
           "스포티"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, posing dynamically against a stark white studio wall, wearing a fitted black-and-mint racing crop top, athletic shorts, and knee-high socks, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips stay softly closed as she glances sideways. Use solid seafoam-mint on the large graphic panel on the side of the white studio sweep, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, posing dynamically against a stark white studio wall, wearing a fitted black-and-mint racing crop top, athletic shorts, and knee-high socks, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips stay softly closed as she glances sideways. Use solid seafoam-mint on the large graphic panel on the side of the white studio sweep, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-A01",
@@ -7943,7 +8664,7 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, from above, high-angle leaning forward toward the camera, wearing an unbuttoned crisp white dress shirt slipping off one bare shoulder over a sleek black lace bralette and pleated mini skirt, rosy blush and alluring upward gaze, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, from above, high-angle leaning forward toward the camera, wearing an unbuttoned crisp white dress shirt slipping off one bare shoulder over a sleek black lace bralette and pleated mini skirt, rosy blush and alluring upward gaze, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
       },
       {
         "id": "MN-NEW38",
@@ -7955,7 +8676,7 @@ const PROMPT_CATALOG = {
           "리허설",
           "바닥 테이프"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a white fitted tee, mint warm-up jacket and black trousers, she steps from one rehearsal mark to another as if playing a sidewalk game. Her right hand hovers at one side at waist height and her left opens the other way for balance. The camera looks from a raised doorway a few steps back, showing the whole stride and the mint geometric lines around it. She looks down just as her shoe fits the mark and breaks into a grin."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a white fitted tee, mint warm-up jacket and black trousers, she steps from one rehearsal mark to another as if playing a sidewalk game. Her right hand hovers at one side at waist height and her left opens the other way for balance. The camera looks from a raised doorway a few steps back, showing the whole stride and the mint geometric lines around it. She looks down just as her shoe fits the mark and breaks into a grin."
       },
       {
         "id": "MN-A05",
@@ -7968,7 +8689,7 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, from below, rear three-quarter angle looking back over her shoulder wearing a fitted monochrome pleated maid minidress and sheer black garter thigh-highs, one hand lightly lifting her skirt hem with rosy blush, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, from below, rear three-quarter angle looking back over her shoulder wearing a fitted monochrome pleated maid minidress and sheer black garter thigh-highs, one hand lightly lifting her skirt hem with rosy blush, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
       },
       {
         "id": "MN-NEW01",
@@ -7980,7 +8701,7 @@ const PROMPT_CATALOG = {
           "정비소",
           "장난"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a fitted black crewneck, she balances a small metal case on the tall workbench, cupping its edge with her left hand and smoothing a lopsided mint star decal on it with her right thumb. She looks up to see if anyone noticed, lips pressed into an almost-smile. The viewer is near the end of the bench at her eye height, with both hands visible just below her face. A work light catches scratches around the bright star. Use solid seafoam-mint on the work case's wide side panel around the star, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a fitted black crewneck, she balances a small metal case on the tall workbench, cupping its edge with her left hand and smoothing a lopsided mint star decal on it with her right thumb. She looks up to see if anyone noticed, lips pressed into an almost-smile. The viewer is near the end of the bench at her eye height, with both hands visible just below her face. A work light catches scratches around the bright star. Use solid seafoam-mint on the work case's wide side panel around the star, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW25",
@@ -7992,7 +8713,7 @@ const PROMPT_CATALOG = {
           "댄스",
           "측면"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. Wearing a fitted mint athletic tee, straight black dance pants and flat trainers, she catches herself in one playful side step on a rehearsal floor. Her right forearm lifts near her shoulder and her left opens a little to the side at waist height. A laugh breaks through while she holds the beat. The camera is a few meters away from the clear wall, with studio floor visible around both shoes. A strip of mint light repeats the line of the floor tape."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. Wearing a fitted mint athletic tee, straight black dance pants and flat trainers, she catches herself in one playful side step on a rehearsal floor. Her right forearm lifts near her shoulder and her left opens a little to the side at waist height. A laugh breaks through while she holds the beat. The camera is a few meters away from the clear wall, with studio floor visible around both shoes. A strip of mint light repeats the line of the floor tape."
       },
       {
         "id": "MN-NEW22",
@@ -8004,7 +8725,7 @@ const PROMPT_CATALOG = {
           "재킷",
           "장난"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a fitted white tee and black straight trousers, she stands in a rehearsal hallway and holds one open edge of her charcoal jacket in each hand at waist height to reveal the bright mint lining. She lifts her eyebrows as if unveiling a formal costume. The camera is level from a few steps away and frames her from hair to mid-thigh, with the fabric clear of her elbows. Low edge light lights up the lining. Use solid seafoam-mint on the door panel across from her open jacket, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a fitted white tee and black straight trousers, she stands in a rehearsal hallway and holds one open edge of her charcoal jacket in each hand at waist height to reveal the bright mint lining. She lifts her eyebrows as if unveiling a formal costume. The camera is level from a few steps away and frames her from hair to mid-thigh, with the fabric clear of her elbows. Low edge light lights up the lining. Use solid seafoam-mint on the door panel across from her open jacket, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW36",
@@ -8016,7 +8737,7 @@ const PROMPT_CATALOG = {
           "카페",
           "종이"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. Wearing a fitted mint knit, she sits at a cafe table. She steadies a folded straw wrapper with her left index finger and presses the last crease with her right thumb. She looks up with a sly pleased smile, the little paper star visible against the table. The close view from the neighboring seat includes her face, both forearms and the star. A warm light patch crosses the mint saucer."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. Wearing a fitted mint knit, she sits at a cafe table. She steadies a folded straw wrapper with her left index finger and presses the last crease with her right thumb. She looks up with a sly pleased smile, the little paper star visible against the table. The close view from the neighboring seat includes her face, both forearms and the star. A warm light patch crosses the mint saucer."
       },
       {
         "id": "MN-NEW15",
@@ -8028,7 +8749,7 @@ const PROMPT_CATALOG = {
           "포토부스",
           "혀 장난"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a mint cardigan over a charcoal tee, she sits inside a photo booth. Her right hand flashes a peace sign beside one shoulder and her left grips the edge of the stool beside her ribs. She sticks out the tip of her tongue for a moment as the flash fires. The camera faces her squarely with room above both buns and below both elbows. Pale flash light cuts sharply against the dark curtain. Use solid seafoam-mint on the side curtain inside the photo booth, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a mint cardigan over a charcoal tee, she sits inside a photo booth. Her right hand flashes a peace sign beside one shoulder and her left grips the edge of the stool beside her ribs. She sticks out the tip of her tongue for a moment as the flash fires. The camera faces her squarely with room above both buns and below both elbows. Pale flash light cuts sharply against the dark curtain. Use solid seafoam-mint on the side curtain inside the photo booth, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW48",
@@ -8040,7 +8761,7 @@ const PROMPT_CATALOG = {
           "타이머",
           "스냅"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. Wearing a fitted mint cardigan and dark trousers, she poses in front of a phone on a small tripod just beside the lens. Her right hand flashes a quick greeting at shoulder height; her left holds the remote down by her hip. She tries to keep a straight face as the timer beeps. Seen from a few steps back at chest height, the view includes both hands and her body to mid-thigh. A narrow rehearsal lamp lights the mint cardigan. Use solid seafoam-mint on the phone case and the small remote at her side, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. Wearing a fitted mint cardigan and dark trousers, she poses in front of a phone on a small tripod just beside the lens. Her right hand flashes a quick greeting at shoulder height; her left holds the remote down by her hip. She tries to keep a straight face as the timer beeps. Seen from a few steps back at chest height, the view includes both hands and her body to mid-thigh. A narrow rehearsal lamp lights the mint cardigan. Use solid seafoam-mint on the phone case and the small remote at her side, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW13",
@@ -8052,7 +8773,7 @@ const PROMPT_CATALOG = {
           "자전거",
           "지하도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a black jacket with mint piping, charcoal trousers and white sneakers, she walks a bicycle through a tiled underpass. Her left hand guides the near grip and her right thumb rings the bell once at the other end of the bar. She smiles at the echo. The camera waits across the open edge of the ramp, with space beneath her shoes and the front tire. Two sets of tunnel lights make staggered lines in the background. Use solid seafoam-mint on the bicycle's painted frame, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a black jacket with mint piping, charcoal trousers and white sneakers, she walks a bicycle through a tiled underpass. Her left hand guides the near grip and her right thumb rings the bell once at the other end of the bar. She smiles at the echo. The camera waits across the open edge of the ramp, with space beneath her shoes and the front tire. Two sets of tunnel lights make staggered lines in the background. Use solid seafoam-mint on the bicycle's painted frame, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN11",
@@ -8065,7 +8786,7 @@ const PROMPT_CATALOG = {
           "비키니",
           "글래머"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, eye-level full body of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, sleek black triangle bikini holding a mint cold drink by white pool tiles, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips stay softly closed as she glances sideways. Use solid seafoam-mint on the wide stripe of pool tile above the water, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, eye-level full body of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, sleek black triangle bikini holding a mint cold drink by white pool tiles, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips stay softly closed as she glances sideways. Use solid seafoam-mint on the wide stripe of pool tile above the water, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-A12",
@@ -8078,7 +8799,7 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, from below, bright breezy rooftop terrace, wearing a cropped off-shoulder knit top and short pleated miniskirt lifted slightly by a gust of wind showing sheer thigh-high stockings and lace shorts hem, one hand steadying her skirt, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, from below, bright breezy rooftop terrace, wearing a cropped off-shoulder knit top and short pleated miniskirt lifted slightly by a gust of wind showing sheer thigh-high stockings and lace shorts hem, one hand steadying her skirt, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
       },
       {
         "id": "MN-NEW60",
@@ -8091,7 +8812,7 @@ const PROMPT_CATALOG = {
           "앉은 포즈",
           "웃음"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework and flat graphic cel shading with crisp edge highlights. Minty is an 18-year-old young woman with a slender build, ash-mint twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. She sits on a low rail bench in a gray knit and charcoal jeans. Her right palm opens at chest height toward a paper plane; the left rests on the seat beside her so both shoulders read clearly. From the far end at seated eye height, the framing includes the plane and her torso through the knees. She gives it a mischievous grin. Seafoam-mint paint defines the wall panel behind the bench."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework and flat graphic cel shading with crisp edge highlights. Minty is an early-20s adult woman with a slender build, ash-mint twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. She sits on a low rail bench in a gray knit and charcoal jeans. Her right palm opens at chest height toward a paper plane; the left rests on the seat beside her so both shoulders read clearly. From the far end at seated eye height, the framing includes the plane and her torso through the knees. She gives it a mischievous grin. Seafoam-mint paint defines the wall panel behind the bench."
       },
       {
         "id": "MN30",
@@ -8104,7 +8825,7 @@ const PROMPT_CATALOG = {
           "고가도로",
           "전신"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, holding a neon-mint grip-tape skateboard vertically beside her leg, wearing a black cropped turtleneck and baggy low-rise cargo pants, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her eyes narrow with amusement and a faint closed-lip smile touches one corner."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, holding a neon-mint grip-tape skateboard vertically beside her leg, wearing a black cropped turtleneck and baggy low-rise cargo pants, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her eyes narrow with amusement and a faint closed-lip smile touches one corner."
       },
       {
         "id": "MN-NEW53",
@@ -8117,7 +8838,7 @@ const PROMPT_CATALOG = {
           "스텝",
           "전신"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework and flat graphic cel shading with crisp edge highlights. Minty is an 18-year-old young woman with a slender build, ash-mint twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a white tee, charcoal jeans and mint-trim sneakers, she turns on a broad landing. Her right palm takes the seafoam-mint rail as her left swings out near her hip. The lens is across the landing, slightly below her waist. Both feet stay separate and the underside of the landing shows above. She laughs at the squeak of one shoe. Mint paint continues down the handrail to the wall."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework and flat graphic cel shading with crisp edge highlights. Minty is an early-20s adult woman with a slender build, ash-mint twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a white tee, charcoal jeans and mint-trim sneakers, she turns on a broad landing. Her right palm takes the seafoam-mint rail as her left swings out near her hip. The lens is across the landing, slightly below her waist. Both feet stay separate and the underside of the landing shows above. She laughs at the squeak of one shoe. Mint paint continues down the handrail to the wall."
       },
       {
         "id": "MN25",
@@ -8130,7 +8851,7 @@ const PROMPT_CATALOG = {
           "초커",
           "스트릿"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, eye-level three-quarter shot of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, posing beside sleek black leather studio chairs, wearing a fitted black asymmetrical cut-out top, fishnet arm warmers, and silver rings, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips rest together and one eyebrow lifts. Use solid seafoam-mint on the work drawer panel in the studio, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, eye-level three-quarter shot of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, posing beside sleek black leather studio chairs, wearing a fitted black asymmetrical cut-out top, fishnet arm warmers, and silver rings, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips rest together and one eyebrow lifts. Use solid seafoam-mint on the work drawer panel in the studio, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW41",
@@ -8142,7 +8863,7 @@ const PROMPT_CATALOG = {
           "발판",
           "포스터"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a mint overshirt, fitted white tee and dark straight-leg pants, she stands on the first step of a stable work platform. Her left hand grips the side rail and her right straightens the edge of a print at shoulder height. She eyes the crooked line with a mischievous squint. The viewer stands back in a level full-length view with both feet, the rail and the print visible. Soft gallery light cuts diagonally across the wall. Use solid seafoam-mint on the side of the work platform next to the print, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a mint overshirt, fitted white tee and dark straight-leg pants, she stands on the first step of a stable work platform. Her left hand grips the side rail and her right straightens the edge of a print at shoulder height. She eyes the crooked line with a mischievous squint. The viewer stands back in a level full-length view with both feet, the rail and the print visible. Soft gallery light cuts diagonally across the wall. Use solid seafoam-mint on the side of the work platform next to the print, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN03",
@@ -8155,7 +8876,7 @@ const PROMPT_CATALOG = {
           "데스크",
           "상반신"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, eye-level upper body of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, black off-shoulder knit, white headphones, sitting beside a glowing neon-mint gaming monitor, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips stay softly closed as she glances sideways. Use solid seafoam-mint on the keyboard casing and its desk mat, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, eye-level upper body of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, black off-shoulder knit, white headphones, sitting beside a glowing neon-mint gaming monitor, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips stay softly closed as she glances sideways. Use solid seafoam-mint on the keyboard casing and its desk mat, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN22",
@@ -8168,7 +8889,7 @@ const PROMPT_CATALOG = {
           "포토부스",
           "클로즈업"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, wide-angle close-up of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, flashing a double peace sign with black-painted nails and a mischievous wink, crisp overhead flash shadows, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her eyes narrow with amusement and a faint closed-lip smile touches one corner. Use solid seafoam-mint on the back panel of the photo booth, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, wide-angle close-up of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, flashing a double peace sign with black-painted nails and a mischievous wink, crisp overhead flash shadows, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her eyes narrow with amusement and a faint closed-lip smile touches one corner. Use solid seafoam-mint on the back panel of the photo booth, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW42",
@@ -8180,7 +8901,7 @@ const PROMPT_CATALOG = {
           "라디오",
           "표정 변화"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a fitted black knit, she rests her left hand on the corner of an old radio sitting on a worktable. Her right turns the tuner a little and she opens her eyes with a surprised smile as the signal comes through. A close oblique view at eye height fits the face, shoulders and two wrists at the table edge. A mint frequency light trails across the metal speaker grille."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a fitted black knit, she rests her left hand on the corner of an old radio sitting on a worktable. Her right turns the tuner a little and she opens her eyes with a surprised smile as the signal comes through. A close oblique view at eye height fits the face, shoulders and two wrists at the table edge. A mint frequency light trails across the metal speaker grille."
       },
       {
         "id": "MN-NEW46",
@@ -8192,7 +8913,7 @@ const PROMPT_CATALOG = {
           "역",
           "에스컬레이터"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. She wears a mint quilted jacket, charcoal trousers and flat sneakers. Standing still on an escalator tread, she keeps her right hand on the moving rail and carries a small shopping bag low in the other. She gives a deadpan imitation of the smile on the poster across the landing. The camera looks from the opposite balcony, keeping her full silhouette and both shoes separate from the adjacent rails. Thin fluorescent lines draw the eye through the station. Use solid seafoam-mint on the long graphic band on the poster at the landing, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. She wears a mint quilted jacket, charcoal trousers and flat sneakers. Standing still on an escalator tread, she keeps her right hand on the moving rail and carries a small shopping bag low in the other. She gives a deadpan imitation of the smile on the poster across the landing. The camera looks from the opposite balcony, keeping her full silhouette and both shoes separate from the adjacent rails. Thin fluorescent lines draw the eye through the station. Use solid seafoam-mint on the long graphic band on the poster at the landing, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW32",
@@ -8204,7 +8925,7 @@ const PROMPT_CATALOG = {
           "문구점",
           "도장"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a fitted gray tee with mint cuffs, she stands at a stationery counter. One hand presses a rubber stamp onto a blank test card, while the other keeps the card flat. Her nose scrunches in satisfaction as she checks the print. The close eye-level view keeps both wrists clearly below her face at the edge of the counter. A green spot from the shop window lights up the stamped shape. Use solid seafoam-mint on the base of the rubber stamp and the test print, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a fitted gray tee with mint cuffs, she stands at a stationery counter. One hand presses a rubber stamp onto a blank test card, while the other keeps the card flat. Her nose scrunches in satisfaction as she checks the print. The close eye-level view keeps both wrists clearly below her face at the edge of the counter. A green spot from the shop window lights up the stamped shape. Use solid seafoam-mint on the base of the rubber stamp and the test print, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW28",
@@ -8216,7 +8937,7 @@ const PROMPT_CATALOG = {
           "축제",
           "리본"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a mint blouse, charcoal straight trousers and low sneakers, she steps sideways by a festival table to catch a loose seafoam-mint ribbon in her right hand. Her left palm stays on the end of the table for balance. She looks at the fluttering end as if it has just challenged her. An open three-quarter view from across the aisle fits her, both feet and the ribbon curling sideways. Afternoon light glows through the thin fabric."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a mint blouse, charcoal straight trousers and low sneakers, she steps sideways by a festival table to catch a loose seafoam-mint ribbon in her right hand. Her left palm stays on the end of the table for balance. She looks at the fluttering end as if it has just challenged her. An open three-quarter view from across the aisle fits her, both feet and the ribbon curling sideways. Afternoon light glows through the thin fabric."
       },
       {
         "id": "MN40",
@@ -8229,7 +8950,7 @@ const PROMPT_CATALOG = {
           "편의점",
           "스트릿"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, eye-level three-quarter shot of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, sitting on a metal outdoor bench holding chopsticks with a playful smirk, wearing a black off-shoulder knit over fishnet, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. A deadpan, closed-lip expression makes the joke funnier. Use solid seafoam-mint on the sleeve of the cup noodles, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, eye-level three-quarter shot of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, sitting on a metal outdoor bench holding chopsticks with a playful smirk, wearing a black off-shoulder knit over fishnet, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. A deadpan, closed-lip expression makes the joke funnier. Use solid seafoam-mint on the sleeve of the cup noodles, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW56",
@@ -8242,7 +8963,7 @@ const PROMPT_CATALOG = {
           "낮은 시점",
           "전신"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework and flat graphic cel shading with crisp edge highlights. Minty is an 18-year-old young woman with a slender build, ash-mint twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. She wears a white short jacket and charcoal trousers, holding a small tote by her right thigh. She stretches her left palm toward a seafoam-tinted automatic door as it opens, with her feet an easy step apart. A low three-quarter view from across the entrance catches the header's underside and whole stance. Her smile is quietly conspiratorial. The door panels carry the mint color."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework and flat graphic cel shading with crisp edge highlights. Minty is an early-20s adult woman with a slender build, ash-mint twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. She wears a white short jacket and charcoal trousers, holding a small tote by her right thigh. She stretches her left palm toward a seafoam-tinted automatic door as it opens, with her feet an easy step apart. A low three-quarter view from across the entrance catches the header's underside and whole stance. Her smile is quietly conspiratorial. The door panels carry the mint color."
       },
       {
         "id": "MN-NEW12",
@@ -8254,7 +8975,7 @@ const PROMPT_CATALOG = {
           "카세트",
           "작업실"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a mint striped cardigan and slim black jeans, she stands at a narrow stereo cabinet. Her left hand stays open beside the tape door, and her right turns a labeled cassette toward the slot. She keeps her face studiously innocent while looking at the label. Viewed from across the room at chest height, her torso and arms fit alongside the cabinet to mid-thigh. A green level meter makes a stripe below her fingertips. Use solid seafoam-mint on the faceplate of the tape cabinet, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a mint striped cardigan and slim black jeans, she stands at a narrow stereo cabinet. Her left hand stays open beside the tape door, and her right turns a labeled cassette toward the slot. She keeps her face studiously innocent while looking at the label. Viewed from across the room at chest height, her torso and arms fit alongside the cabinet to mid-thigh. A green level meter makes a stripe below her fingertips. Use solid seafoam-mint on the faceplate of the tape cabinet, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW45",
@@ -8266,7 +8987,7 @@ const PROMPT_CATALOG = {
           "포스터",
           "장난"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a fitted charcoal tee with a mint jacket and dark jeans, she holds a small festival poster flat at rib height with her left palm, pressing one piece of tape onto the upper corner with her right. The poster is next to her, and she gives the deliberately tilted edge an approving sideways grin. The lens is off to the open side at shoulder height and frames her from hair to mid-thigh. A patch of window light brightens the mint print."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a fitted charcoal tee with a mint jacket and dark jeans, she holds a small festival poster flat at rib height with her left palm, pressing one piece of tape onto the upper corner with her right. The poster is next to her, and she gives the deliberately tilted edge an approving sideways grin. The lens is off to the open side at shoulder height and frames her from hair to mid-thigh. A patch of window light brightens the mint print."
       },
       {
         "id": "MN-NEW31",
@@ -8278,7 +8999,7 @@ const PROMPT_CATALOG = {
           "작품 보드",
           "스티커"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. She wears a mint zip cardigan and charcoal trousers. At an art display she holds a sheet of stickers at her left hip and presses one tiny star beside her own sketch with her right index finger. She gives the viewer a sidelong look, trying to pass it off as part of the design. The camera is several feet back at shoulder height, showing her to mid-thigh beside the board. Cool ceiling light brightens the mint border."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. She wears a mint zip cardigan and charcoal trousers. At an art display she holds a sheet of stickers at her left hip and presses one tiny star beside her own sketch with her right index finger. She gives the viewer a sidelong look, trying to pass it off as part of the design. The camera is several feet back at shoulder height, showing her to mid-thigh beside the board. Cool ceiling light brightens the mint border."
       },
       {
         "id": "MN-A13",
@@ -8291,7 +9012,7 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, bright sun-drenched white linen bedroom, kneeling on crisp white sheets leaning forward in a loosely unbuttoned oversized white dress shirt slipping off both shoulders over a delicate lace bralette and lace-trim shorts, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, bright sun-drenched white linen bedroom, kneeling on crisp white sheets leaning forward in a loosely unbuttoned oversized white dress shirt slipping off both shoulders over a delicate lace bralette and lace-trim shorts, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
       },
       {
         "id": "MN06",
@@ -8304,7 +9025,7 @@ const PROMPT_CATALOG = {
           "게임기",
           "클로즈업"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, tilted close-up of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, cheeky wink holding a translucent neon-mint handheld game console toward the camera lens, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her eyes narrow with amusement and a faint closed-lip smile touches one corner. Use solid seafoam-mint on the translucent casing of her handheld game, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, tilted close-up of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, cheeky wink holding a translucent neon-mint handheld game console toward the camera lens, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her eyes narrow with amusement and a faint closed-lip smile touches one corner. Use solid seafoam-mint on the translucent casing of her handheld game, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN27",
@@ -8317,7 +9038,7 @@ const PROMPT_CATALOG = {
           "하라주쿠",
           "전신"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, walking down a sunlit alley wearing an oversized black mesh sweater, pleated plaid mini skirt with chains, and chunky platform boots, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips stay softly closed as she glances sideways. Use solid seafoam-mint on the wide awning of the street stall behind her, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, walking down a sunlit alley wearing an oversized black mesh sweater, pleated plaid mini skirt with chains, and chunky platform boots, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips stay softly closed as she glances sideways. Use solid seafoam-mint on the wide awning of the street stall behind her, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN38",
@@ -8330,7 +9051,7 @@ const PROMPT_CATALOG = {
           "셔터",
           "전신"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, crouching stylishly in front of a rolled metal shutter tagged in neon-mint, wearing an oversized black hoodie, fishnet shorts, and platform sneakers, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her eyes narrow with amusement and a faint closed-lip smile touches one corner. Use solid seafoam-mint on the main painted panel of the rolling shutter, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, crouching stylishly in front of a rolled metal shutter tagged in neon-mint, wearing an oversized black hoodie, fishnet shorts, and platform sneakers, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her eyes narrow with amusement and a faint closed-lip smile touches one corner. Use solid seafoam-mint on the main painted panel of the rolling shutter, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN39",
@@ -8343,7 +9064,7 @@ const PROMPT_CATALOG = {
           "헤드폰",
           "클로즈업"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, close-up of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, pulling one earcup of sleek black studio headphones back with black-nailed fingers, playful wink and cheek sticker, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips stay softly closed as she glances sideways. Use solid seafoam-mint on the outer shell of the earcup she has lifted, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, close-up of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, pulling one earcup of sleek black studio headphones back with black-nailed fingers, playful wink and cheek sticker, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips stay softly closed as she glances sideways. Use solid seafoam-mint on the outer shell of the earcup she has lifted, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-A04",
@@ -8356,7 +9077,7 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, caught in bright summer rain wearing a soaked semi-transparent sheer white collared shirt clinging closely to her curves with a vivid halter bralette clearly visible underneath, glistening water droplets and alluring half-lidded eyes, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, caught in bright summer rain wearing a soaked semi-transparent sheer white collared shirt clinging closely to her curves with a vivid halter bralette clearly visible underneath, glistening water droplets and alluring half-lidded eyes, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
       },
       {
         "id": "MN-NEW27",
@@ -8368,7 +9089,7 @@ const PROMPT_CATALOG = {
           "비 오는 날",
           "이어폰"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. She wears a fitted white knit and an open mint rain jacket. Under a narrow awning, she cradles a small closed earbud case in her left palm and dabs a drop from it with a tissue in her right. She gives the dry case a mock-serious inspection. A close view from inside the doorway includes her face, shoulders and hands near her chest. The edge of the awning drops silver beads behind her. Use solid seafoam-mint on the translucent earbud case, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. She wears a fitted white knit and an open mint rain jacket. Under a narrow awning, she cradles a small closed earbud case in her left palm and dabs a drop from it with a tissue in her right. She gives the dry case a mock-serious inspection. A close view from inside the doorway includes her face, shoulders and hands near her chest. The edge of the awning drops silver beads behind her. Use solid seafoam-mint on the translucent earbud case, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN12",
@@ -8381,7 +9102,7 @@ const PROMPT_CATALOG = {
           "후면",
           "전신"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, eye-level over-the-shoulder back-view full shot of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, sleek open-back black crop top and denim shorts in a sunlit concrete alley, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. A deadpan, closed-lip expression makes the joke funnier. Use solid seafoam-mint on the shutter panel beyond her shoulder, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, eye-level over-the-shoulder back-view full shot of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, sleek open-back black crop top and denim shorts in a sunlit concrete alley, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. A deadpan, closed-lip expression makes the joke funnier. Use solid seafoam-mint on the shutter panel beyond her shoulder, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN37",
@@ -8394,7 +9115,7 @@ const PROMPT_CATALOG = {
           "다이너",
           "쉐이크"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, eye-level three-quarter shot of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, leaning on a retro chrome diner counter beside a tall glowing mint milkshake, wearing a cropped black bowling shirt over mesh, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips rest together and one eyebrow lifts. Use solid seafoam-mint on the shake cup and the edge of the counter, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, eye-level three-quarter shot of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, leaning on a retro chrome diner counter beside a tall glowing mint milkshake, wearing a cropped black bowling shirt over mesh, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips rest together and one eyebrow lifts. Use solid seafoam-mint on the shake cup and the edge of the counter, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW11",
@@ -8406,7 +9127,7 @@ const PROMPT_CATALOG = {
           "헤드폰",
           "음악"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. She wears a fitted charcoal knit. With her left hand she holds one earcup of a pair of headphones lightly against her ear. Her right hand steadies the dangling earcup at shoulder height. She looks sideways at the unusually loud track with a startled grin. The close eye-level angle includes both hands and the headband tilted beside her hair. A thin mint reflection travels along the earcup rim."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. She wears a fitted charcoal knit. With her left hand she holds one earcup of a pair of headphones lightly against her ear. Her right hand steadies the dangling earcup at shoulder height. She looks sideways at the unusually loud track with a startled grin. The close eye-level angle includes both hands and the headband tilted beside her hair. A thin mint reflection travels along the earcup rim."
       },
       {
         "id": "MN-NEW06",
@@ -8418,7 +9139,7 @@ const PROMPT_CATALOG = {
           "우산",
           "육교"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a short dark raincoat, mint scarf, charcoal jeans and rubber boots, she makes one small sideways hop over a shallow puddle on the open walkway. Her left hand holds an umbrella above her left shoulder, while her right opens naturally at waist height for balance. She laughs as her shoe reaches the dry patch. The frame from a few meters down the bridge includes her whole figure and the puddle. Mint handrails cut through the silvery rain."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a short dark raincoat, mint scarf, charcoal jeans and rubber boots, she makes one small sideways hop over a shallow puddle on the open walkway. Her left hand holds an umbrella above her left shoulder, while her right opens naturally at waist height for balance. She laughs as her shoe reaches the dry patch. The frame from a few meters down the bridge includes her whole figure and the puddle. Mint handrails cut through the silvery rain."
       },
       {
         "id": "MN19",
@@ -8431,7 +9152,7 @@ const PROMPT_CATALOG = {
           "자판기",
           "전신"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, leaning against a neon-mint glowing vending machine on a sunlit rooftop, wearing a cropped black zip jacket, pleated mini skirt, and buckled leg warmers, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips stay softly closed as she glances sideways. Use solid seafoam-mint on the large front panel of the vending machine, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, leaning against a neon-mint glowing vending machine on a sunlit rooftop, wearing a cropped black zip jacket, pleated mini skirt, and buckled leg warmers, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips stay softly closed as she glances sideways. Use solid seafoam-mint on the large front panel of the vending machine, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN32",
@@ -8444,7 +9165,7 @@ const PROMPT_CATALOG = {
           "민트초코",
           "카페"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, eye-level three-quarter shot of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, seated at a dark metal bistro table stirring an iced mint-chocolate frappe with a black spoon, wearing a fishnet-layered black crop top, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. A deadpan, closed-lip expression makes the joke funnier. Use solid seafoam-mint on the opaque outer face of the ice cup, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, eye-level three-quarter shot of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, seated at a dark metal bistro table stirring an iced mint-chocolate frappe with a black spoon, wearing a fishnet-layered black crop top, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. A deadpan, closed-lip expression makes the joke funnier. Use solid seafoam-mint on the opaque outer face of the ice cup, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN29",
@@ -8457,7 +9178,7 @@ const PROMPT_CATALOG = {
           "드링크",
           "클로즈업"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, wide-angle close-up of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, holding a glowing mint-green jelly cup near her shoulder, glancing past the camera with one eyebrow raised, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips rest together and one eyebrow lifts. Use solid seafoam-mint on the straw and the large translucent part of the drink glass, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, wide-angle close-up of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, holding a glowing mint-green jelly cup near her shoulder, glancing past the camera with one eyebrow raised, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips rest together and one eyebrow lifts. Use solid seafoam-mint on the straw and the large translucent part of the drink glass, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN13",
@@ -8470,7 +9191,7 @@ const PROMPT_CATALOG = {
           "테크웨어",
           "전신"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, striding across a crisp sunlit crosswalk wearing a cropped black utility techwear vest over a white ribbed top, baggy black parachute pants with neon-mint straps, and chunky platform boots, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips rest together and one eyebrow lifts. Use solid seafoam-mint on the broad panel at the street crossing, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, striding across a crisp sunlit crosswalk wearing a cropped black utility techwear vest over a white ribbed top, baggy black parachute pants with neon-mint straps, and chunky platform boots, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips rest together and one eyebrow lifts. Use solid seafoam-mint on the broad panel at the street crossing, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW43",
@@ -8482,7 +9203,7 @@ const PROMPT_CATALOG = {
           "정비대",
           "투명 봉투"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. She wears a mint work shirt over a fitted charcoal tee. Standing at a broad workbench, she supports a transparent bag of loose screws on her left palm and taps the name label with her right finger. She shoots a knowing smile toward the end of the bench. A view from shoulder height leaves both hands and her body through the hips in frame. The overhead light outlines the little steel pieces inside. Use solid seafoam-mint on the printed color strip on the lost-parts bag, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. She wears a mint work shirt over a fitted charcoal tee. Standing at a broad workbench, she supports a transparent bag of loose screws on her left palm and taps the name label with her right finger. She shoots a knowing smile toward the end of the bench. A view from shoulder height leaves both hands and her body through the hips in frame. The overhead light outlines the little steel pieces inside. Use solid seafoam-mint on the printed color strip on the lost-parts bag, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN26",
@@ -8495,7 +9216,7 @@ const PROMPT_CATALOG = {
           "루프탑",
           "칵테일"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, slight low-angle three-quarter shot of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, raising a chilled neon-mint canned cocktail with a playful smirk, wearing a black satin halter crop top and high-waisted cargo skirt, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her eyes narrow with amusement and a faint closed-lip smile touches one corner. Use solid seafoam-mint on the outer color band of the soda can, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, slight low-angle three-quarter shot of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, raising a chilled neon-mint canned cocktail with a playful smirk, wearing a black satin halter crop top and high-waisted cargo skirt, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her eyes narrow with amusement and a faint closed-lip smile touches one corner. Use solid seafoam-mint on the outer color band of the soda can, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN07",
@@ -8508,7 +9229,7 @@ const PROMPT_CATALOG = {
           "아케이드",
           "전신"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, black corset crop top, high-waisted cargo pants, leaning against a glowing mint arcade cabinet, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips stay softly closed as she glances sideways."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, black corset crop top, high-waisted cargo pants, leaning against a glowing mint arcade cabinet, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips stay softly closed as she glances sideways."
       },
       {
         "id": "MN05",
@@ -8521,7 +9242,7 @@ const PROMPT_CATALOG = {
           "홀터넥",
           "글래머"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, eye-level three-quarter shot of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, tight white halter crop top and ultra-short black leather skirt, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips rest together and one eyebrow lifts. Use solid seafoam-mint on the colored curtain beside the window, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, eye-level three-quarter shot of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, tight white halter crop top and ultra-short black leather skirt, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips rest together and one eyebrow lifts. Use solid seafoam-mint on the colored curtain beside the window, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN15",
@@ -8534,7 +9255,7 @@ const PROMPT_CATALOG = {
           "게이밍",
           "헤드셋"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, eye-level three-quarter shot of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, wearing sleek black-and-mint cat-ear cyber headphones around her neck, leaning over a glowing neon-mint mechanical keyboard in an oversized black graphic hoodie, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips stay softly closed as she glances sideways. Use solid seafoam-mint on the mechanical keyboard shell, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, eye-level three-quarter shot of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, wearing sleek black-and-mint cat-ear cyber headphones around her neck, leaning over a glowing neon-mint mechanical keyboard in an oversized black graphic hoodie, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips stay softly closed as she glances sideways. Use solid seafoam-mint on the mechanical keyboard shell, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN28",
@@ -8547,7 +9268,7 @@ const PROMPT_CATALOG = {
           "런드리",
           "전신"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, perched casually on top of a sleek white front-load washer bathed in neon-mint light, wearing a black crop tee, fishnet tights, and combat boots, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. A deadpan, closed-lip expression makes the joke funnier."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, perched casually on top of a sleek white front-load washer bathed in neon-mint light, wearing a black crop tee, fishnet tights, and combat boots, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. A deadpan, closed-lip expression makes the joke funnier."
       },
       {
         "id": "MN24",
@@ -8560,7 +9281,7 @@ const PROMPT_CATALOG = {
           "지하철",
           "후드"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, slight low-angle three-quarter shot of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, leaning against a sunlit tile pillar holding a metallic phone case, wearing a cropped black zip hoodie over a neon-mint bikini top, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. A deadpan, closed-lip expression makes the joke funnier. Use solid seafoam-mint on the glass stripe on the platform screen, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, slight low-angle three-quarter shot of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, leaning against a sunlit tile pillar holding a metallic phone case, wearing a cropped black zip hoodie over a neon-mint bikini top, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. A deadpan, closed-lip expression makes the joke funnier. Use solid seafoam-mint on the glass stripe on the platform screen, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW47",
@@ -8572,7 +9293,7 @@ const PROMPT_CATALOG = {
           "발끝",
           "가게 앞"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a mint striped top with a charcoal jacket and straight jeans, she stands in a stripe of light outside a closed shop. She turns one shoe slightly outward to look at a mint lace bow. Her left hand holds a folded shopping bag and her right hangs loosely beside her own thigh. A playful little smile reaches her face as she admires the bow. A low but distant view includes her entire figure and the bright window base along the pavement."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a mint striped top with a charcoal jacket and straight jeans, she stands in a stripe of light outside a closed shop. She turns one shoe slightly outward to look at a mint lace bow. Her left hand holds a folded shopping bag and her right hangs loosely beside her own thigh. A playful little smile reaches her face as she admires the bow. A low but distant view includes her entire figure and the bright window base along the pavement."
       },
       {
         "id": "MN14",
@@ -8585,7 +9306,7 @@ const PROMPT_CATALOG = {
           "카페",
           "클로즈업"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, wide-angle close-up of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, mischievous closed-lip smile holding up a tall iced mint-latte cup with a black straw, wearing an off-shoulder black ribbed knit over fishnet sleeves, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her eyes narrow with amusement and a faint closed-lip smile touches one corner."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, wide-angle close-up of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, mischievous closed-lip smile holding up a tall iced mint-latte cup with a black straw, wearing an off-shoulder black ribbed knit over fishnet sleeves, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her eyes narrow with amusement and a faint closed-lip smile touches one corner."
       },
       {
         "id": "MN-NEW19",
@@ -8597,7 +9318,7 @@ const PROMPT_CATALOG = {
           "공구함",
           "종이 쪽지"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. Wearing a mint tee and light charcoal work jacket, she opens a shallow tool drawer with her left hand and pulls one folded paper slip from it with her right. She lifts the slip to her ribs and makes a show of puzzling over it. The camera stands at the open end of the bench at shoulder height, with her hands and body to mid-thigh in view. A thin work light picks out the rim of the drawer. Use solid seafoam-mint on the face of the open tool drawer, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. Wearing a mint tee and light charcoal work jacket, she opens a shallow tool drawer with her left hand and pulls one folded paper slip from it with her right. She lifts the slip to her ribs and makes a show of puzzling over it. The camera stands at the open end of the bench at shoulder height, with her hands and body to mid-thigh in view. A thin work light picks out the rim of the drawer. Use solid seafoam-mint on the face of the open tool drawer, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-A06",
@@ -8610,7 +9331,7 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, from above, sunlit poolside lounger reclining in a striped halter bikini under an unbuttoned knotted sheer white beach shirt and low-rise denim hotpants, one arm raised behind her head arching her torso, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, from above, sunlit poolside lounger reclining in a striped halter bikini under an unbuttoned knotted sheer white beach shirt and low-rise denim hotpants, one arm raised behind her head arching her torso, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
       },
       {
         "id": "MN31",
@@ -8623,7 +9344,7 @@ const PROMPT_CATALOG = {
           "댄스플로어",
           "니트"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, slight low-angle three-quarter shot of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, framed by sharp neon-mint graphic light beams, wearing an off-shoulder black distressed knit sweater and silver chain necklace, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips stay softly closed as she glances sideways. Use solid seafoam-mint on the illuminated wall panel beside the dance floor, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, slight low-angle three-quarter shot of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, framed by sharp neon-mint graphic light beams, wearing an off-shoulder black distressed knit sweater and silver chain necklace, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips stay softly closed as she glances sideways. Use solid seafoam-mint on the illuminated wall panel beside the dance floor, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-A10",
@@ -8636,7 +9357,7 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, bright pure white studio lighting, reclining gracefully on crisp white linen in a stylish anime bandage-wrapped fashion outfit accentuating her waist and collarbone, high-angle selfie perspective with flushed cheeks, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, bright pure white studio lighting, reclining gracefully on crisp white linen in a stylish anime bandage-wrapped fashion outfit accentuating her waist and collarbone, high-angle selfie perspective with flushed cheeks, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
       },
       {
         "id": "MN-NEW24",
@@ -8648,7 +9369,7 @@ const PROMPT_CATALOG = {
           "카페",
           "손가락 낙서"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a fitted mint cardigan and dark jeans, she stands at a cafe window. Her right index finger draws a crooked little face in the condensation, while her left palm rests on the sill beside her. She checks the expression against her own exaggerated frown. The view from a neighboring table is level and slightly to her open side, with room for both arms and the drawing. Warm cafe light outlines the mark in the cool glass. Use solid seafoam-mint on the colored panel just below the cafe window, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a fitted mint cardigan and dark jeans, she stands at a cafe window. Her right index finger draws a crooked little face in the condensation, while her left palm rests on the sill beside her. She checks the expression against her own exaggerated frown. The view from a neighboring table is level and slightly to her open side, with room for both arms and the drawing. Warm cafe light outlines the mark in the cool glass. Use solid seafoam-mint on the colored panel just below the cafe window, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN21",
@@ -8661,7 +9382,7 @@ const PROMPT_CATALOG = {
           "야간골목",
           "전신"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, standing in a crisp concrete alley lit by neon-mint signage, wearing an oversized black bomber jacket slipped off one shoulder, fishnet top, and cargo shorts, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips rest together and one eyebrow lifts. Use solid seafoam-mint on the neon sign's flat graphic reflection on the wall, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, standing in a crisp concrete alley lit by neon-mint signage, wearing an oversized black bomber jacket slipped off one shoulder, fishnet top, and cargo shorts, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. Her lips rest together and one eyebrow lifts. Use solid seafoam-mint on the neon sign's flat graphic reflection on the wall, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW14",
@@ -8673,7 +9394,7 @@ const PROMPT_CATALOG = {
           "빵집",
           "종이 봉투"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. She wears a fitted mint knit and faded charcoal jeans. Outside a bakery she holds a small paper bag open by one top edge in each hand. She looks from a stray crumb on the bag to the viewer with an unconvincingly innocent face. The camera is just off the shopfront at her eye height and frames her from hair to waist plus the bag. Warm shop light lands on the paper and her outer sleeves. Use solid seafoam-mint on the panel of the paper bakery bag, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. She wears a fitted mint knit and faded charcoal jeans. Outside a bakery she holds a small paper bag open by one top edge in each hand. She looks from a stray crumb on the bag to the viewer with an unconvincingly innocent face. The camera is just off the shopfront at her eye height and frames her from hair to waist plus the bag. Warm shop light lands on the paper and her outer sleeves. Use solid seafoam-mint on the panel of the paper bakery bag, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-A09",
@@ -8686,7 +9407,7 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, bright sunlit window seat with legs crossed, wearing a figure-hugging sleeveless white silk qipao with keyhole chest cutout and high side slits showcasing sheer black thigh-high stockings, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, bright sunlit window seat with legs crossed, wearing a figure-hugging sleeveless white silk qipao with keyhole chest cutout and high side slits showcasing sheer black thigh-high stockings, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
       },
       {
         "id": "MN36",
@@ -8699,7 +9420,7 @@ const PROMPT_CATALOG = {
           "비",
           "우산"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, holding a sleek black umbrella with neon-mint rim lighting, wearing an oversized black leather jacket over a fishnet mini dress, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. A deadpan, closed-lip expression makes the joke funnier."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, holding a sleek black umbrella with neon-mint rim lighting, wearing an oversized black leather jacket over a fishnet mini dress, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. A deadpan, closed-lip expression makes the joke funnier."
       },
       {
         "id": "MN-NEW26",
@@ -8711,7 +9432,7 @@ const PROMPT_CATALOG = {
           "횡단보도",
           "저녁"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a charcoal bomber over a mint tee, straight black jeans and sneakers, she waits at the curb with both feet on the pavement. A folded tote hangs from her right hand just clear of her leg. She lifts the fingers of her left hand at shoulder height toward a friend across the road and holds back a laugh. A distant level view fits her and the long crosswalk stripes. The traffic signal throws a fine green reflection over the pavement. Use solid seafoam-mint on the route board next to the crosswalk, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a charcoal bomber over a mint tee, straight black jeans and sneakers, she waits at the curb with both feet on the pavement. A folded tote hangs from her right hand just clear of her leg. She lifts the fingers of her left hand at shoulder height toward a friend across the road and holds back a laugh. A distant level view fits her and the long crosswalk stripes. The traffic signal throws a fine green reflection over the pavement. Use solid seafoam-mint on the route board next to the crosswalk, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW04",
@@ -8723,7 +9444,7 @@ const PROMPT_CATALOG = {
           "탄산",
           "표정 변화"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. Wearing a mint ribbed tee, she lowers a soda can slightly in her right hand while her left rests on the diner counter near the napkin holder. She squints and pulls her lips into an exaggerated little pout at the fizz. The close view from the neighboring stool fits her eyes, shoulders, and both hands along the open edge of the counter. A strip of pale light catches fine droplets on the can. Use solid seafoam-mint on the rim and label of the soda can, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. Wearing a mint ribbed tee, she lowers a soda can slightly in her right hand while her left rests on the diner counter near the napkin holder. She squints and pulls her lips into an exaggerated little pout at the fizz. The close view from the neighboring stool fits her eyes, shoulders, and both hands along the open edge of the counter. A strip of pale light catches fine droplets on the can. Use solid seafoam-mint on the rim and label of the soda can, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-A08",
@@ -8736,7 +9457,7 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, from above, bright sunlit studio wearing a fitted white anime nurse cosplay dress with partially unzipped neckline, nurse cap, stethoscope, and sheer white thigh-high stockings, leaning forward with alluring gaze, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, from above, bright sunlit studio wearing a fitted white anime nurse cosplay dress with partially unzipped neckline, nurse cap, stethoscope, and sheer white thigh-high stockings, leaning forward with alluring gaze, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
       },
       {
         "id": "MN-NEW07",
@@ -8748,7 +9469,7 @@ const PROMPT_CATALOG = {
           "오락실",
           "조이스틱"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a mint track jacket over a fitted black tee, she stands at an arcade cabinet. Her right hand stays on the joystick and her left hovers above the button row. She watches the screen with a mischievous, tightly held smile. Seen from one cabinet over at chest height, her face and both forearms are visible above the narrow controls. Cool screen light splits her bangs into alternating bright and dark shapes."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a mint track jacket over a fitted black tee, she stands at an arcade cabinet. Her right hand stays on the joystick and her left hovers above the button row. She watches the screen with a mischievous, tightly held smile. Seen from one cabinet over at chest height, her face and both forearms are visible above the narrow controls. Cool screen light splits her bangs into alternating bright and dark shapes."
       },
       {
         "id": "MN-NEW58",
@@ -8761,7 +9482,7 @@ const PROMPT_CATALOG = {
           "오락실",
           "전신"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework and flat graphic cel shading with crisp edge highlights. Minty is an 18-year-old young woman with a slender build, ash-mint twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a mint-lined charcoal jacket and gray trousers, she starts to rise from a low booth. Her right hand lifts a small gift box while her left presses the seat for balance. The whole movement fits from across the aisle at waist height, with the heels on the floor. Her eyes go wide at the unexpectedly light box. The seafoam-mint bench and the large lid give the frame its bright color."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework and flat graphic cel shading with crisp edge highlights. Minty is an early-20s adult woman with a slender build, ash-mint twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a mint-lined charcoal jacket and gray trousers, she starts to rise from a low booth. Her right hand lifts a small gift box while her left presses the seat for balance. The whole movement fits from across the aisle at waist height, with the heels on the floor. Her eyes go wide at the unexpectedly light box. The seafoam-mint bench and the large lid give the frame its bright color."
       },
       {
         "id": "MN-A15",
@@ -8774,7 +9495,7 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, bright white studio spotlight, both arms raised behind her head arching her back in a figure-hugging black cutout satin bodysuit with sheer mesh neckline, sultry half-lidded eyes, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, bright white studio spotlight, both arms raised behind her head arching her back in a figure-hugging black cutout satin bodysuit with sheer mesh neckline, sultry half-lidded eyes, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
       },
       {
         "id": "MN-NEW17",
@@ -8786,7 +9507,7 @@ const PROMPT_CATALOG = {
           "발광 패널",
           "사이드라이트"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. She wears a gray tee with a short mint windbreaker. Beside a translucent seafoam-mint display, she spreads her left palm on its bright surface and holds a transit card near her right hip. She peeks around the unobstructed edge with a crooked smile. The lens is at shoulder height from across the stop and frames her to the thighs. The sign outlines her nearest sleeve in mint and leaves the far wall in gray shadow."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. She wears a gray tee with a short mint windbreaker. Beside a translucent seafoam-mint display, she spreads her left palm on its bright surface and holds a transit card near her right hip. She peeks around the unobstructed edge with a crooked smile. The lens is at shoulder height from across the stop and frames her to the thighs. The sign outlines her nearest sleeve in mint and leaves the far wall in gray shadow."
       },
       {
         "id": "MN-NEW37",
@@ -8798,7 +9519,7 @@ const PROMPT_CATALOG = {
           "헬멧",
           "손 디테일"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. She wears a fitted charcoal tee and light mint jacket. She steadies a helmet at chest height with her left palm and closes its dangling buckle with her right hand. She gives the buckle a theatrical squint and a pleased grin at the click. The close three-quarter view includes her face, twin buns, shoulders and both hands. Daylight gives the mint helmet rim a crisp white edge against the workshop wall."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. She wears a fitted charcoal tee and light mint jacket. She steadies a helmet at chest height with her left palm and closes its dangling buckle with her right hand. She gives the buckle a theatrical squint and a pleased grin at the click. The close three-quarter view includes her face, twin buns, shoulders and both hands. Daylight gives the mint helmet rim a crisp white edge against the workshop wall."
       },
       {
         "id": "MN-NEW34",
@@ -8810,7 +9531,7 @@ const PROMPT_CATALOG = {
           "트램",
           "표정 변화"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. Wearing a mint cardigan over a white tee and charcoal trousers, she stands in an almost empty tram. Her right hand takes the rail at shoulder height while her left holds a folded route map at her waist. She double-takes at a stop sign outside and laughs at herself. The camera is level from the clear side of the aisle, framing her to the thighs. White bands from the platform skim the dark interior. Use solid seafoam-mint on the large horizontal strip on the tram window, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. Wearing a mint cardigan over a white tee and charcoal trousers, she stands in an almost empty tram. Her right hand takes the rail at shoulder height while her left holds a folded route map at her waist. She double-takes at a stop sign outside and laughs at herself. The camera is level from the clear side of the aisle, framing her to the thighs. White bands from the platform skim the dark interior. Use solid seafoam-mint on the large horizontal strip on the tram window, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW10",
@@ -8822,7 +9543,7 @@ const PROMPT_CATALOG = {
           "종이 소품",
           "코믹"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. Wearing a mint polo, she sits at a cafe booth and sets a crooked paper crown on her own head. Both hands lightly pinch its outer edges beside her temples, leaving her eyebrows clear. She stares solemnly at the viewer just long enough for the joke to land. A wide close crop from the opposite seat includes her shoulders, both elbows and headroom. Window light makes the white paper glow against the seafoam-mint booth cushion."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. Wearing a mint polo, she sits at a cafe booth and sets a crooked paper crown on her own head. Both hands lightly pinch its outer edges beside her temples, leaving her eyebrows clear. She stares solemnly at the viewer just long enough for the joke to land. A wide close crop from the opposite seat includes her shoulders, both elbows and headroom. Window light makes the white paper glow against the seafoam-mint booth cushion."
       },
       {
         "id": "MN-NEW05",
@@ -8834,7 +9555,7 @@ const PROMPT_CATALOG = {
           "벽화",
           "색표"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. She wears a black utility jacket over a white fitted tee and charcoal jeans. Beside a mural, she holds a mint color swatch in her left hand near her waist and points to a surprisingly close patch with her right index finger. Her smile is small and smug. The viewer stands several steps away at her chest height, framing her to mid-thigh with the wall off to her side. A narrow spotlight reveals the dry brush texture."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. She wears a black utility jacket over a white fitted tee and charcoal jeans. Beside a mural, she holds a mint color swatch in her left hand near her waist and points to a surprisingly close patch with her right index finger. Her smile is small and smug. The viewer stands several steps away at her chest height, framing her to mid-thigh with the wall off to her side. A narrow spotlight reveals the dry brush texture."
       },
       {
         "id": "MN-A03",
@@ -8847,7 +9568,7 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, from below, dramatic low rear three-quarter angle glancing back over her bare shoulder, wearing fitted dark denim hotpants, sheer black thigh-high stockings with garter straps, and a cropped jacket slipping off one shoulder, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, from below, dramatic low rear three-quarter angle glancing back over her bare shoulder, wearing fitted dark denim hotpants, sheer black thigh-high stockings with garter straps, and a cropped jacket slipping off one shoulder, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
       },
       {
         "id": "MN-NEW39",
@@ -8859,7 +9580,7 @@ const PROMPT_CATALOG = {
           "캔디",
           "혀 장난"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a fitted charcoal long-sleeve tee, she sits at a candy counter with a mint wrapper open on her left palm. Her right hand lowers a small sour sweet from her mouth. She sticks out the tip of her tongue for a beat and squints one eye at the tart taste. The close crop from the next seat includes her face and both hands held below her chin. Bright counter lighting makes the silver wrapper shine. Use solid seafoam-mint on the unfolded candy wrapper on her palm, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a fitted charcoal long-sleeve tee, she sits at a candy counter with a mint wrapper open on her left palm. Her right hand lowers a small sour sweet from her mouth. She sticks out the tip of her tongue for a beat and squints one eye at the tart taste. The close crop from the next seat includes her face and both hands held below her chin. Bright counter lighting makes the silver wrapper shine. Use solid seafoam-mint on the unfolded candy wrapper on her palm, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW52",
@@ -8872,7 +9593,7 @@ const PROMPT_CATALOG = {
           "표정",
           "근접"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework and flat graphic cel shading with crisp edge highlights. Minty is an 18-year-old young woman with a slender build, ash-mint twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a fitted charcoal crewneck she holds an open seafoam-mint tin on her left palm and pinches a wrapped piece of gum with the right. Her eyebrows lift with mock seriousness as if offering a bribe. A close seated angle holds both wrists in front of her upper torso. The tin and the broad mint wall panel behind it hold the color."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework and flat graphic cel shading with crisp edge highlights. Minty is an early-20s adult woman with a slender build, ash-mint twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a fitted charcoal crewneck she holds an open seafoam-mint tin on her left palm and pinches a wrapped piece of gum with the right. Her eyebrows lift with mock seriousness as if offering a bribe. A close seated angle holds both wrists in front of her upper torso. The tin and the broad mint wall panel behind it hold the color."
       },
       {
         "id": "MN-A11",
@@ -8885,7 +9606,7 @@ const PROMPT_CATALOG = {
           "카라선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, from above, bright sunlit studio wood floor, arching her back with both arms raised tying her hair while holding a thin black hair tie between her lips, wearing a tight white ribbed crop top and dark mini shorts, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, from above, bright sunlit studio wood floor, arching her back with both arms raised tying her hair while holding a thin black hair tie between her lips, wearing a tight white ribbed crop top and dark mini shorts, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
       },
       {
         "id": "MN-NEW21",
@@ -8897,7 +9618,7 @@ const PROMPT_CATALOG = {
           "스티커",
           "작업대"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. Wearing a fitted gray henley, she sits at a high worktable holding a small sheet steady with her left palm and cutting a curved corner with craft scissors in her right. Both forearms rest near the table edge. She studies the new shape with a small satisfied smile. An eye-level close view from across the worktable includes her face and both hands. The mint offcuts glow against a dark mat."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. Wearing a fitted gray henley, she sits at a high worktable holding a small sheet steady with her left palm and cutting a curved corner with craft scissors in her right. Both forearms rest near the table edge. She studies the new shape with a small satisfied smile. An eye-level close view from across the worktable includes her face and both hands. The mint offcuts glow against a dark mat."
       },
       {
         "id": "MN-NEW35",
@@ -8909,7 +9630,7 @@ const PROMPT_CATALOG = {
           "콘서트",
           "티켓"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a fitted black tee with a mint collar and a short charcoal jacket, she holds a concert ticket between the fingers of her right hand at shoulder height. Her left rests on the small ticket counter. She lifts her chin with haughty mock pride. From a few steps away at shoulder height, the lens fits her hair to thighs and the horizontal countertop. A bright strip of mint light outlines the printed date."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a fitted black tee with a mint collar and a short charcoal jacket, she holds a concert ticket between the fingers of her right hand at shoulder height. Her left rests on the small ticket counter. She lifts her chin with haughty mock pride. From a few steps away at shoulder height, the lens fits her hair to thighs and the horizontal countertop. A bright strip of mint light outlines the printed date."
       },
       {
         "id": "MN16",
@@ -8922,7 +9643,7 @@ const PROMPT_CATALOG = {
           "스케이트파크",
           "전신"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an 18-year-old young woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, sitting casually on a concrete skatepark ledge wearing an oversized black-and-mint graphic tee, distressed denim shorts, fishnet tights, and platform sneakers, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. A deadpan, closed-lip expression makes the joke funnier. Use solid seafoam-mint on the painted side panel of the ramp, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, flat graphic cel shading with sharp white highlights, hypnotic mint-green spiral eyes, low-angle full body of an early-20s adult woman with a slender frame and a playful, mischievous demeanor, ash-mint hair in messy twin low buns and loose framing strands, cheek sticker, black nails, sitting casually on a concrete skatepark ledge wearing an oversized black-and-mint graphic tee, distressed denim shorts, fishnet tights, and platform sneakers, limited pop-art palette with explosive neon-mint accents, crisp sunlight shadows. A deadpan, closed-lip expression makes the joke funnier. Use solid seafoam-mint on the painted side panel of the ramp, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN-NEW23",
@@ -8934,7 +9655,111 @@ const PROMPT_CATALOG = {
           "옥상",
           "네온"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an 18-year-old young woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a mint hoodie under a black jacket, charcoal trousers and canvas shoes, she waits beside a low rooftop fence. Her right palm rests on the rail at waist height and her left hand hangs loose beside her other thigh. She keeps her eyes on the sign until it lights up, then suppresses a grin. A few meters away, the frame includes her whole stance and the underside of the sign. Mint light falls in one broad streak across the gravel."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek. In a mint hoodie under a black jacket, charcoal trousers and canvas shoes, she waits beside a low rooftop fence. Her right palm rests on the rail at waist height and her left hand hangs loose beside her other thigh. She keeps her eyes on the sign until it lights up, then suppresses a grin. A few meters away, the frame includes her whole stance and the underside of the sign. Mint light falls in one broad streak across the gravel."
+      },
+      {
+        "id": "MN-A16",
+        "title": "민티 유혹 16 · 피자 치즈 길게 늘어나는 한입",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "민티",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, lounging on a couch in an oversized off-shoulder tee, she bites a pizza slice and pulls it away so a long string of melted cheese stretches between her lips and the slice, eyes glancing up at the viewer with playful mischief and a light blush, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+      },
+      {
+        "id": "MN-A17",
+        "title": "민티 유혹 17 · 야경 창가 맥주와 치킨 흘러내린 티셔츠",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "민티",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, late at night at a table by a city skyline window, tipsy beside a foaming beer mug and a plate of fried chicken, an oversized white tee slipping off one shoulder to show a thin bra strap and cleavage, pink lounge shorts, cheek resting on her hand, flushed drunken smile and sleepy eyes, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+      },
+      {
+        "id": "MN-A18",
+        "title": "민티 유혹 18 · 서프보드 뒤에 몸 숨기고 윙크",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "민티",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, on a bright beach, she hugs an upright surfboard in front of her body so only her bare shoulders, hips and long legs show at its sides, as if nothing is underneath, peeking around the board with a mischievous wink, a thin bikini tie just visible at her hip, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+      },
+      {
+        "id": "MN-A19",
+        "title": "민티 유혹 19 · 부엌 앞치마 뒤로 묶는 뒤돌아봄",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "민티",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, rear three-quarter view in a sunny kitchen, she ties a frilly white apron behind her back over a tiny camisole and short shorts, bare back and shoulders exposed, glancing over her shoulder with a sweet knowing smile, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+      },
+      {
+        "id": "MN-A20",
+        "title": "민티 유혹 20 · 젖은 경영 수영복 양팔 올린 클로즈업",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "민티",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, close upper body shot, both arms raised behind her head in a wet glossy black competition swimsuit with blue side panels, water streaming down her arms, collarbone and chest, damp hair, calm half-lidded gaze and parted lips, dark backdrop, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+      },
+      {
+        "id": "MN-A21",
+        "title": "민티 유혹 21 · 호텔 침대 시트 한 장 두른 다음 날 아침",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "민티",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, the morning after in a messy hotel bed, she sits up wrapped only in a white bedsheet held loosely at her chest, bare shoulders and back, a man's necktie and her dress lying on the floor, tousled hair and a soft lazy smile toward the viewer, golden window light, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+      },
+      {
+        "id": "MN-A22",
+        "title": "민티 유혹 22 · 카페 테이블 비키니 끈 천천히 푸는 도발",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "민티",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, at a sunlit beach cafe table, she leans forward on one elbow in a tiny string bikini, fingertips of her free hand slowly pulling the side tie of her bikini top loose so the bow unravels, looking straight at the viewer with a sly knowing half-lidded smile and a light flush, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+      },
+      {
+        "id": "MN-A23",
+        "title": "민티 유혹 23 · 피팅룸 시스루 란제리 거울 셀카",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "민티",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty is an early-20s adult woman with a slender build, ash-mint hair in twin low buns, mint-green spiral eyes and a tiny star sticker on one cheek, in a boutique fitting room, she takes a mirror selfie in a new sheer black lace lingerie set with a garter belt, phone covering half her face, hip cocked to one side, curtain half drawn, warm spotlights, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
       }
     ],
     "kira": [
@@ -9117,6 +9942,58 @@ const PROMPT_CATALOG = {
           "스튜디오"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, straight-on eye-level bust-up close-up of a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, cool alluring gaze with a subtle smirk, wearing a fitted black sweetheart-neck corset top and silver cross pendant, stark white studio background with a bold hot-pink graphic stripe, limited pop-art color palette with explosive hot-pink accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+      },
+      {
+        "id": "KL-A01",
+        "title": "키라 유혹 01 · 악마 코스프레 레오타드 트라이던트 안락의자",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "KIRA",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, devil cosplay at a Halloween party, glossy black cutout leotard with small red horns, a slim spade-tipped tail and sheer black stockings, perched on a velvet armchair with one leg hooked over the armrest, twirling a small trident and smirking down at the viewer, purple and red party lights, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+      },
+      {
+        "id": "KL-A02",
+        "title": "키라 유혹 02 · 빈 강의실 블라우스 단추 풀린 강사",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "KIRA",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, a university lecturer alone in an empty lecture hall after class, leaning back against the chalkboard in a tight white blouse with the top buttons undone over deep cleavage and a lace bra edge, black pencil skirt, thin glasses slipping down her nose, a pointer pressed to her lips, amused teasing look at the viewer, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+      },
+      {
+        "id": "KL-A03",
+        "title": "키라 유혹 03 · 침대 위 네 발로 다가오는 정면",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "KIRA",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, front view on a bed, she crawls toward the camera on all fours in a lace slip dress, the loose neckline showing deep cleavage, hair falling forward, looking up at the viewer with a predatory smile, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+      },
+      {
+        "id": "KL-A04",
+        "title": "키라 유혹 04 · 김 서린 샤워 유리 너머 실루엣",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "KIRA",
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, behind a fogged glass shower door, her silhouette blurred by steam with one palm and her cheek pressed against the glass, only her face and hand in clear focus where the fog is wiped away, wet hair, looking at the viewer with a sly smile, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
       }
     ],
     "others": [
@@ -9941,6 +10818,90 @@ const PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic neon-magenta eyes, a curvy glamorous early-20s anime woman with a narrow waist and full bust, caught in bright summer rain wearing a soaked semi-transparent sheer white collared shirt clinging closely to her curves with a vivid halter bralette clearly visible underneath, glistening water droplets and alluring half-lidded eyes, limited pop-art palette with explosive neon-magenta accents and crisp bright sunlight"
+      },
+      {
+        "id": "LO-A09",
+        "title": "선화 유혹 09 · 침대 엎드려 팔 뻗은 탑다운 백뷰",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic neon-magenta eyes, a curvy glamorous early-20s anime woman with long wavy raven-black hair, narrow waist and full bust, top-down view from directly above, she lies face down on a cream bed with arms stretched forward, wearing a tight glossy black bodysuit with an open diamond back cutout and thigh garters, hips raised slightly, hair falling over her face, long soft shadows on the sheets, limited pop-art palette with explosive neon-magenta accents and crisp bright sunlight"
+      },
+      {
+        "id": "LO-A10",
+        "title": "선화 유혹 10 · 창가 독서 음료컵 가슴 위에 얹고 빨대",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic sunset-orange eyes, a curvy glamorous early-20s anime woman with a choppy copper shag bob, narrow waist and full bust, on a sunny window seat, reading a hardcover book in a tight white long-sleeve tee and jeans, an iced drink cup balanced on her chest as she sips through the straw hands-free, eyes on the page, unaware sensual calm, limited pop-art palette with explosive sunset-orange accents and crisp bright sunlight"
+      },
+      {
+        "id": "LO-A11",
+        "title": "선화 유혹 11 · 산타 드레스 리본 묶인 손목 침대 하이앵글",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic lime-green eyes, a curvy glamorous early-20s anime woman with long straight platinum hair, narrow waist and full bust, high-angle shot looking down as she lies on rumpled white bedsheets in a red velvet off-shoulder Santa minidress with white fur trim riding up her thighs, wrists bound loosely above her head with a red ribbon, Santa hat slipping off, flushed cheeks and a pleading upward glance, wrapped presents and a glowing Christmas tree behind, limited pop-art palette with explosive lime-green accents and crisp bright sunlight"
+      },
+      {
+        "id": "LO-A12",
+        "title": "선화 유혹 12 · 침대 끝 레이스 팬티 허리끈에 엄지 건 하이앵글",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic electric-violet eyes, a curvy glamorous early-20s anime woman with long lavender hair in a loose side braid, narrow waist and full bust, high-angle view, sitting on the edge of an unmade bed in morning light wearing only an oversized cropped tee and black lace panties, both thumbs hooked into the side straps of her panties and tugging them slightly down her hips, knees pressed together, biting her lower lip with a shy teasing glance up at the viewer, limited pop-art palette with explosive electric-violet accents and crisp bright sunlight"
+      },
+      {
+        "id": "LO-A13",
+        "title": "선화 유혹 13 · 피팅룸 시스루 란제리 거울 셀카",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic scarlet-red eyes, a curvy glamorous early-20s anime woman with long black hime-cut hair, narrow waist and full bust, in a boutique fitting room, she takes a mirror selfie in a new sheer black lace lingerie set with a garter belt, phone covering half her face, hip cocked to one side, curtain half drawn, warm spotlights, limited pop-art palette with explosive scarlet-red accents and crisp bright sunlight"
+      },
+      {
+        "id": "LO-A14",
+        "title": "선화 유혹 14 · 새벽 발코니 바람에 날리는 시스루 슬립",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic golden-yellow eyes, a curvy glamorous early-20s anime woman with a short silver pixie cut, narrow waist and full bust, on a high-rise balcony at dawn, wind pressing a sheer white slip dress against her body and lifting its hem, one hand holding the railing and the other sweeping her hair back, a faint silhouette visible through the fabric against the pale sky, dreamy half-lidded gaze, limited pop-art palette with explosive golden-yellow accents and crisp bright sunlight"
+      },
+      {
+        "id": "LO-A15",
+        "title": "선화 유혹 15 · 등 뒤 브라 후크 푸는 어깨 너머 시선",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "카라선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic aqua-teal eyes, a curvy glamorous early-20s anime woman with a long teal wolf-cut, narrow waist and full bust, rear three-quarter view, kneeling on crisp white sheets, she reaches behind her back to unhook the clasp of a black lace bra while a sheer robe pools around her waist, looking back over her bare shoulder at the viewer with heavy-lidded eyes and a faint flush, limited pop-art palette with explosive aqua-teal accents and crisp bright sunlight"
       }
     ]
   },
@@ -10305,6 +11266,32 @@ const PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, rear three-quarter angle glancing back over her bare shoulder, wearing a fitted pleated minidress and sheer thigh-high stockings with garter straps, one hand lightly holding her skirt hem with a faint rosy blush, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOAA05",
+        "title": "노아 유혹 05 · 책상에 가슴 기댄 오프숄더 니트 나른함",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, leaning over a wooden desk by a bright window, her full chest resting on her folded arms in a tight cream off-shoulder ribbed knit sweater, bare shoulder and collarbone exposed, head tilted with sleepy half-lidded eyes and red-painted nails, soft daylight, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "NOAA06",
+        "title": "노아 유혹 06 · 니트 머리 위로 벗는 순간 언더 브라",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, narrow waist and full bust, kneeling on a bed mid-undress, she pulls a knit sweater up over her head with both arms raised, face half hidden in the fabric, bare midriff and the underside of a lace bra exposed, soft messy bedroom light, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       }
     ],
     "vera": [
@@ -10667,6 +11654,32 @@ const PROMPT_CATALOG = {
           "리본"
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, eye-level shoulder-up portrait with her long straight platinum hair loosely half-tied with a crisp emerald-green satin ribbon, fingertips brushing a strand near her cheek, gentle warm smile and clear emerald-green eyes, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERAA05",
+        "title": "베라 유혹 05 · 드레스 지퍼 올려달라는 뒤태",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, rear view in a bedroom, she holds the front of an unzipped satin evening dress against her chest while looking back over her shoulder, the open zipper revealing her bare back down to the waist, silently asking the viewer to zip her up with a teasing smile, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "VERAA06",
+        "title": "베라 유혹 06 · 호텔 침대 끝 가터 고정하는 다리 올리기",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with long straight pale platinum-blonde hair and airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, narrow waist and full bust, sitting on the edge of a hotel bed with one foot propped on the mattress as she clips a garter strap to a sheer black stocking, black lace lingerie and an open silk robe, eyes lifting to the viewer with a slow smile, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       }
     ],
     "random": [
@@ -11004,6 +12017,18 @@ const PROMPT_CATALOG = {
           "무릎샷"
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with high straight platinum-blonde ponytail, wispy side locks, clear lilac-violet eyes, slight low-angle three-quarter standing pose glancing back over her shoulder with cool poise, wearing a fitted lilac-purple off-shoulder ribbed sweater and high-waisted black tailored mini skirt, silver bar earrings, limited monochrome and lilac-purple color palette"
+      },
+      {
+        "id": "PRETTYA05",
+        "title": "랜덤 유혹 05 · 남자 셔츠 단추 채우는 아침 창가",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "예쁜선화",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, standing by a sunlit window in the morning, she buttons an oversized men's dress shirt that is all she wears, only the middle buttons fastened, bare legs and a glimpse of lace underwear, rumpled bed behind, glancing over with a shy secretive smile, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       }
     ]
   },
@@ -11488,7 +12513,6 @@ const PROMPT_CATALOG = {
     ]
   }
 };
-
 const WORK_CATALOG = [
   {
     "title": "장송의 프리렌",
@@ -13349,6 +14373,19 @@ const WORK_CATALOG = [
           "로우앵글"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, acheron \\(honkai: star rail\\), honkai: star rail, long dark purple hair, violet eyes, black leather jacket, choker, odachi, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Acheron from Honkai: Star Rail, striking enigmatic swordswoman with very long flowing deep-violet hair, piercing amethyst eyes, slender dark-purple odachi katana, wearing her sleek asymmetrical black-and-violet sleeveless coat, dark shorts, and thigh-high boots. Electrifying low-angle Dutch-tilt action shot in pouring midnight rain as a stark crimson lightning slash and glowing red cross lens flare cut across a muted monochrome storm. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "ACHERON06",
+        "title": "아케론 06 · 드레스 지퍼 올려달라는 뒤태",
+        "category": "아케론",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "아케론",
+          "신규",
+          "유혹구도"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, acheron \\(honkai: star rail\\), honkai: star rail, long dark purple hair, violet eyes, choker, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rear view in a bedroom, she holds the front of an unzipped satin evening dress against her chest while looking back over her shoulder, the open zipper revealing her bare back down to the waist, silently asking the viewer to zip her up with a teasing smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ],
     "cinematic": []
@@ -13770,6 +14807,45 @@ const WORK_CATALOG = [
           "애니이식"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, souryuu asuka langley, long orange-red hair, blue eyes, red interface headset clips, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Asuka Langley Soryu from striking confident young woman with very long flowing fiery auburn-orange hair, fierce vivid sapphire-blue eyes, signature red A10 neural interface hair clips, wearing her sleek glossy crimson-and-black Unit-02 plugsuit. Commanding low-angle full-body shot standing on an elevated steel gantry directly in front of the massive crimson head of Unit-02. With one hand on her hip and fiery auburn hair whipping in the exhaust vents, dramatic orange floodlights blaze across her glossy red plugsuit. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MISATO01",
+        "title": "미사토 01 · 어질러진 부엌 캔맥주와 흘러내린 티셔츠",
+        "category": "미사토",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "미사토",
+          "신규",
+          "유혹구도"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, katsuragi misato, neon genesis evangelion, long purple hair, brown eyes, silver cross necklace, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Late at night at a table in a cluttered apartment kitchen, tipsy beside a dented beer can and a half-eaten bowl of instant noodles, an oversized white tee slipping off one shoulder to show a thin bra strap and cleavage, pink lounge shorts, cheek resting on her hand, flushed drunken smile and sleepy eyes. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MISATO02",
+        "title": "미사토 02 · 남자 셔츠 단추 채우는 아침 창가",
+        "category": "미사토",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "미사토",
+          "신규",
+          "유혹구도"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, katsuragi misato, neon genesis evangelion, long purple hair, brown eyes, silver cross necklace, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Standing by a sunlit window in the morning, she buttons an oversized men's dress shirt that is all she wears, only the middle buttons fastened, bare legs and a glimpse of lace underwear, rumpled bed behind, glancing over with a shy secretive smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "MISATO03",
+        "title": "미사토 03 · 수영장 가장자리 팔 걸친 하이앵글",
+        "category": "미사토",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "미사토",
+          "신규",
+          "유혹구도"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, katsuragi misato, neon genesis evangelion, long purple hair, brown eyes, silver cross necklace, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. High-angle view from the pool deck, she leans her forearms on the tiled edge of a sparkling pool with the water up to her chest, a tiny white bikini top shimmering beneath the rippling surface, wet hair slicked back, looking up at the viewer with a sly smile and droplets on her shoulders. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ]
   },
@@ -14502,6 +15578,19 @@ const WORK_CATALOG = [
           "애니이식"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, skirk \\(genshin impact\\), genshin impact, long pale silver-lavender hair, red-violet eyes, dark abyssal bodysuit armor, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Skirk from Genshin Impact, mysterious otherworldly swordswoman with long flowing pale silver-white hair fading to icy lavender, piercing luminous crimson-violet eyes, wearing her sleek dark abyssal-indigo and white fitted bodysuit-armor with glowing cosmic accents. Waist-up three-quarter shot standing inside a vast crystalline abyssal cavern illuminated by swirling galaxy rifts and glowing violet energy blades. Deep cosmic indigo-and-violet bioluminescent lighting with crisp starlight rim glow. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "GANYU06",
+        "title": "감우 06 · 서류 더미 책상에 기대 조는 오프숄더 니트",
+        "category": "감우",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "감우",
+          "신규",
+          "유혹구도"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ganyu \\(genshin impact\\), genshin impact, long pale blue hair, curved red-black horns, violet-gold eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dozing over a wooden desk piled with Liyue paperwork by a bright window, her full chest resting on her folded arms in a tight cream off-shoulder ribbed knit sweater, bare shoulder and collarbone exposed, head tilted with sleepy half-lidded eyes and red-painted nails, soft daylight. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ]
   },
@@ -17213,6 +18302,236 @@ const WORK_CATALOG = [
       }
     ],
     "cinematic": []
+  },
+  {
+    "title": "이 멋진 세계에 축복을!",
+    "cinematic": [],
+    "anime": [
+      {
+        "id": "AQUA01",
+        "title": "아쿠아 01 · 길드 주점 맥주잔 들고 건배하는 웃음",
+        "category": "아쿠아",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "아쿠아",
+          "주점"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, aqua \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blue hair, half updo, loop hair ornament, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. In a lively lantern-lit adventurers' guild tavern, she lifts a huge foaming beer mug high in a cheerful toast in her blue and white goddess outfit, flushed happy grin with eyes squeezed shut, wooden tables and warm amber light behind. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "AQUA02",
+        "title": "아쿠아 02 · 호숫가 물의 여신 정화 의식",
+        "category": "아쿠아",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "아쿠아",
+          "호수"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, aqua \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blue hair, half updo, loop hair ornament, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Standing barefoot at the edge of a clear mountain lake at dawn, both hands raised as glowing ribbons of water spiral up around her, her blue skirt and translucent sash fluttering, serene confident smile, mist on the water. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "AQUA03",
+        "title": "아쿠아 03 · 피자 치즈 길게 늘어나는 한입",
+        "category": "아쿠아",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "아쿠아",
+          "신규",
+          "유혹구도"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, aqua \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blue hair, half updo, loop hair ornament, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Lounging on a couch in an oversized off-shoulder tee, she bites a pizza slice and pulls it away so a long string of melted cheese stretches between her lips and the slice, eyes glancing up at the viewer with playful mischief and a light blush. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "AQUA04",
+        "title": "아쿠아 04 · 수영장 안 상의 잃고 손으로 가린 당황",
+        "category": "아쿠아",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "아쿠아",
+          "신규",
+          "유혹구도"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, aqua \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blue hair, half updo, loop hair ornament, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Standing chest-deep in a bright pool, her bikini top drifting away on the water behind her, both hands covering her chest with shoulders hunched, wet hair clinging to her cheeks, embarrassed pout and a deep blush aimed at the viewer. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "AQUA05",
+        "title": "아쿠아 05 · 서프보드 뒤에 몸 숨기고 윙크",
+        "category": "아쿠아",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "아쿠아",
+          "신규",
+          "유혹구도"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, aqua \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blue hair, half updo, loop hair ornament, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. On a bright beach, she hugs an upright surfboard in front of her body so only her bare shoulders, hips and long legs show at its sides, as if nothing is underneath, peeking around the board with a mischievous wink, a thin bikini tie just visible at her hip. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "DARKNESS01",
+        "title": "다크니스 01 · 성벽 위 갑옷 기사 바람 맞는 전신",
+        "category": "다크니스",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "다크니스",
+          "갑옷"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, darkness \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blonde hair, high ponytail, black hair ribbon, blue eyes, voluptuous tall knight woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Standing on a sunlit stone castle rampart in her silver-and-white crusader armor, greatsword planted point-down in front of her, long ponytail streaming in the wind, proud resolute gaze over the town below. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "DARKNESS02",
+        "title": "다크니스 02 · 저택 정원 드레스 차 한 잔",
+        "category": "다크니스",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "다크니스",
+          "정원"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, darkness \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blonde hair, high ponytail, black hair ribbon, blue eyes, voluptuous tall knight woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. In the garden of a noble mansion, wearing an elegant navy day dress with her hair let down, delicately holding a porcelain teacup, poised gentle smile, roses and soft afternoon light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "DARKNESS03",
+        "title": "다크니스 03 · 산타 드레스 리본 묶인 손목 침대 하이앵글",
+        "category": "다크니스",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "다크니스",
+          "신규",
+          "유혹구도"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, darkness \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blonde hair, high ponytail, black hair ribbon, blue eyes, voluptuous tall knight woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. High-angle shot looking down as she lies on rumpled white bedsheets in a red velvet off-shoulder Santa minidress with white fur trim riding up her thighs, wrists bound loosely above her head with a red ribbon, Santa hat slipping off, flushed cheeks and a pleading upward glance, wrapped presents and a glowing Christmas tree behind. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "DARKNESS04",
+        "title": "다크니스 04 · 등 뒤 브라 후크 푸는 어깨 너머 시선",
+        "category": "다크니스",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "다크니스",
+          "신규",
+          "유혹구도"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, darkness \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blonde hair, high ponytail, black hair ribbon, blue eyes, voluptuous tall knight woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rear three-quarter view, kneeling on crisp white sheets, she reaches behind her back to unhook the clasp of a black lace bra while a sheer robe pools around her waist, looking back over her bare shoulder at the viewer with heavy-lidded eyes and a faint flush. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "DARKNESS05",
+        "title": "다크니스 05 · 노천탕 수건 한 장 바위 위 뒤돌아봄",
+        "category": "다크니스",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "다크니스",
+          "신규",
+          "유혹구도"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, darkness \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blonde hair, high ponytail, black hair ribbon, blue eyes, voluptuous tall knight woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. At a steaming open-air hot spring at night, she sits on a smooth rock wrapped in a small white towel that barely reaches her thighs, one leg dipped in the water, flushed skin and damp hair pinned up, glancing over her shoulder through the steam. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "WIZ01",
+        "title": "위즈 01 · 마도구점 카운터 포션 정리",
+        "category": "위즈",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "위즈",
+          "마도구점"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, wiz \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long wavy brown hair, hair over one eye, dark brown eyes, voluptuous gentle woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Behind the wooden counter of a cozy magic item shop, she arranges glowing potion bottles on a shelf in her dark purple robe, gentle absent-minded smile, dust motes in warm window light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "WIZ02",
+        "title": "위즈 02 · 눈 내리는 밤 가로등 아래 숄",
+        "category": "위즈",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "위즈",
+          "눈"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, wiz \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long wavy brown hair, hair over one eye, dark brown eyes, voluptuous gentle woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Under a snowy street lamp at night, wrapped in a soft knit shawl over her dark purple dress, catching snowflakes on her palm with a quiet melancholic smile, warm lamplight against blue snow. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "WIZ03",
+        "title": "위즈 03 · 부엌 앞치마 뒤로 묶는 뒤돌아봄",
+        "category": "위즈",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "위즈",
+          "신규",
+          "유혹구도"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, wiz \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long wavy brown hair, hair over one eye, dark brown eyes, voluptuous gentle woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rear three-quarter view in a sunny kitchen, she ties a frilly white apron behind her back over a tiny camisole and short shorts, bare back and shoulders exposed, glancing over her shoulder with a sweet knowing smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "WIZ04",
+        "title": "위즈 04 · 소파 위 무릎 세우고 스타킹 끌어내리기",
+        "category": "위즈",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "위즈",
+          "신규",
+          "유혹구도"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, wiz \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long wavy brown hair, hair over one eye, dark brown eyes, voluptuous gentle woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Sitting on a white sofa with one knee drawn up, she slowly peels a sheer black thigh-high stocking down her leg with both hands, a loose white blouse and frilled black skirt riding up her bare thigh, eyes lowered to her task with a languid expression, soft window light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "YUNYUN01",
+        "title": "융융 01 · 홍마의 마을 마법 연습",
+        "category": "융융",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "융융",
+          "마법"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yunyun \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, brown hair, twintails, pink hair ribbons, red eyes, black cape, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. In a grassy field outside a village, holding her ornate short wand forward as a bright lightning-blue magic circle forms in front of her, determined expression, cape fluttering, clear blue sky. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "YUNYUN02",
+        "title": "융융 02 · 친구에게 보낼 편지 쓰는 책상",
+        "category": "융융",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "융융",
+          "일상"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yunyun \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, brown hair, twintails, pink hair ribbons, red eyes, black cape, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. At a wooden desk by a window, carefully writing a letter with a quill, a small stack of drafts beside her, hopeful shy smile, soft afternoon light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "YUNYUN03",
+        "title": "융융 03 · 보드게임 혼자 두 사람 몫",
+        "category": "융융",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "융융",
+          "보드게임"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yunyun \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, brown hair, twintails, pink hair ribbons, red eyes, black cape, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Sitting cross-legged on a rug in front of a board game laid out for two players, moving pieces for both sides with an earnest focused face, a cup of cocoa beside her, warm lamplight. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "YUNYUN04",
+        "title": "융융 04 · 노을 언덕 위 바람 맞으며 미소",
+        "category": "융융",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "융융",
+          "노을"
+        ],
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yunyun \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, brown hair, twintails, pink hair ribbons, red eyes, black cape, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Standing on a hilltop at sunset with the town below, her black cape and twintails blown sideways by the wind, holding her wand behind her back, bright hopeful smile, orange and violet sky. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      }
+    ]
   }
 ];
 

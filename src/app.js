@@ -346,8 +346,17 @@ function cleanAnimePromptCore(fullPrompt) {
 }
 
 function convertAnimeToSemireal(fullPrompt) {
-  const core = cleanAnimePromptCore(fullPrompt);
-  return `NijiSIS, masterpiece, very aesthetic, semi-realistic anime editorial illustration, luminous translucent skin texture, fine glossy hair strands, rich cinematic depth of field, soft rim lighting. ${core}`;
+  const core = cleanAnimePromptCore(fullPrompt)
+    .replace(/\b(soft\s+)?luminous\s+skin\b/gi, "natural soft matte skin")
+    .replace(/\btranslucent\s+skin\b/gi, "natural soft matte skin")
+    .replace(/\bglossy\s+skin\b/gi, "natural soft matte skin")
+    .replace(/\bglossy\b/gi, "sleek")
+    .replace(/\bDazzling rim lighting,?\s*/gi, "soft natural lighting, ")
+    .replace(/\bfloating light motes\.?\s*/gi, "")
+    .replace(/\s+,/g, ",")
+    .replace(/,\s*,/g, ",")
+    .replace(/[,\.\s]+$/, "");
+  return `NijiSIS, masterpiece, very aesthetic, semi-realistic anime editorial illustration, natural soft matte skin with delicate organic blush, fine silky hair strands, balanced natural photography lighting, rich cinematic depth of field, no plastic sheen, no oily skin. ${core}.`;
 }
 
 function convertAnimeToPrettyline(fullPrompt) {
