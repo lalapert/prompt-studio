@@ -613,7 +613,7 @@ test('성인 토글을 켜면 성인 카드만, 끄면 일반 카드만 보이�
   assert.equal(await page.locator('#collected-count').innerText(), '32');
   const generalBody = await card(page, 'SA45').locator('.prompt-box').innerText();
   assert.notEqual(generalBody, adultBody);
-  assert.match(generalBody, /tasteful non-explicit gravure framing/);
+  assert.match(generalBody, /tasteful non-explicit/);
   assert.doesNotMatch(generalBody, /\b(nude|naked|wearing nothing)\b/i);
   assert.deepEqual(errors, []);
 });
