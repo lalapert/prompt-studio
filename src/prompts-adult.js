@@ -10830,34 +10830,6 @@ const ADULT_WORK_CATALOG = [
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jane doe \\(zenless zone zero\\), zenless zone zero, rat girl, small dark animal ears, ear piercing, short dark grey bob hair, green eyes, red inner lining, choker, fingerless gloves, thin dark rat tail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, soft overcast daylight from a tall loft window with pale grey shadows, sitting cross-legged on a bare concrete studio floor in a stylish anime bandage-wrapped fashion outfit with matte black-and-white crisscross ribbon wraps and a loose ribbon trailing from one wrist, waist-up eye-level mirror-reflection shot as she holds a phone at chest height, tilting her head with a cool smirk, half-lidded eyes, and faint blush. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
-        "id": "EVELYN06",
-        "title": "이블린 06 · 인피니티 풀 젖은 스트래피 비키니 & 오픈 셔츠 로우앵글",
-        "shot": "upper",
-        "ratio": "9:16",
-        "category": "이블린",
-        "tags": [
-          "이블린",
-          "정장",
-          "유혹구도"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, evelyn chevalier, zenless zone zero, blonde hair, low ponytail, blue eyes, leather gloves, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, from below, dramatic low-angle shot in bright summer sunlight at an infinity pool, arms up behind her head arching her back, wearing a sleek glossy black strappy halter bikini with thin side-tie straps and translucent wet white sheer shirt unbuttoned and slipping off her arms, glistening water droplets running down her collarbone and slender waist, sultry half-lidded eyes. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "EVELYN03",
-        "title": "이블린 03 · 선베드 비키니 & 오픈 시스루 셔츠 햇살 하이앵글",
-        "category": "이블린",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "tags": [
-          "이블린",
-          "불꽃",
-          "액션",
-          "애니이식",
-          "유혹구도"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, evelyn chevalier, zenless zone zero, blonde hair, low ponytail, blue eyes, leather gloves, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, from above, bright sunlit high-angle shot reclining on a white poolside lounger, wearing a striped halter bikini under an unbuttoned knotted sheer white beach shirt and low-rise denim hotpants, one arm raised gracefully behind her head arching her torso, sun-kissed skin glistening with water droplets, alluring half-lidded gaze and relaxed warm smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
         "id": "BURNICE03",
         "title": "버니스 03 · 더치 앵글 핏한 컷아웃 바디수트 뒤돌아보는 S라인",
         "category": "버니스",
@@ -10931,36 +10903,6 @@ const ADULT_WORK_CATALOG = [
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jane doe \\(zenless zone zero\\), zenless zone zero, rat girl, small dark animal ears, ear piercing, short dark grey bob hair, green eyes, red inner lining, choker, fingerless gloves, thin dark rat tail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. bright crisp fashion studio backdrop with clean soft drop shadow, voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves wearing a glossy wine-red bunny girl leotard with tall black bunny ears, crisp white collar, red bow tie, wrist cuffs, and black fishnet tights, shot from a low angle perched on a chrome bar stool with legs crossed, a silver cocktail tray on one palm under warm amber spotlight, sly sidelong smirk. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
-        "id": "EVELYN04",
-        "title": "이블린 04 · 로우앵글 풀사이드 젖은 시스루 셔츠 & 비키니 석양",
-        "category": "이블린",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "tags": [
-          "이블린",
-          "바",
-          "야경",
-          "애니이식",
-          "유혹구도"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, evelyn chevalier, zenless zone zero, blonde hair, low ponytail, blue eyes, leather gloves, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. from below, dramatic low-angle shot from water level, wet shirt, see-through shirt, voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves leaning on the wet tiled edge of a sunlit tropical resort pool, soaked semi-transparent sheer white shirt clinging tightly to her curves with a vivid halter bikini clearly visible through the translucent wet fabric, glistening water droplets on her collarbone and arms, sultry half-lidded gaze and soft parted lips, bright golden sunset palm backlight. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "ASTRA03",
-        "title": "아스트라 야오 03 · 치어리더 코스프레 크롭탑 & 플리츠 미니 햇살 스타디움",
-        "category": "아스트라 야오",
-        "shot": "full",
-        "ratio": "2:3 (832×1248)",
-        "tags": [
-          "아스트라야오",
-          "레코드숍",
-          "일상",
-          "신규",
-          "유혹구도"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, astra yao, zenless zone zero, long black hair, teal eyes, pearl earrings, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. bright blue summer sky and sunlit stadium backdrop, voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves wearing a fitted sleeveless white-and-navy cheerleader crop top showing her slender waist and a short pleated miniskirt with thigh-high socks, arching back slightly with one hand behind her head and a captivating rosy-cheeked smile toward the camera. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
         "id": "JANEDOE06",
         "title": "제인 도 06 · 로프트 침대 블랙 메쉬 바디수트 & 오버사이즈 후디",
         "shot": "upper",
@@ -10972,21 +10914,6 @@ const ADULT_WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jane doe \\(zenless zone zero\\), zenless zone zero, rat girl, small dark animal ears, ear piercing, short dark grey bob hair, green eyes, red inner lining, choker, fingerless gloves, thin dark rat tail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, close three-quarter view, loft bedroom with grey concrete walls and warm amber sunrise through tall industrial windows, sitting cross-legged on charcoal sheets, wearing a black mesh lace bodysuit under an oversized grey hoodie unzipped off one shoulder, stretching both arms over her head with a lazy yawn, a phone lying face-down on the pillow, sly sleepy smirk. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "EVELYN05",
-        "title": "이블린 05 · 도서관 책상 버건디 브라렛 안경 너머 시선",
-        "category": "이블린",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "tags": [
-          "이블린",
-          "노을",
-          "클로즈업",
-          "애니이식",
-          "유혹구도"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, evelyn chevalier, zenless zone zero, blonde hair, low ponytail, blue eyes, leather gloves, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, from above, warm golden-hour light through tall library windows, high-angle shot as she leans over a wooden reading desk stacked with old books, wearing a half-unbuttoned pale blue oxford shirt slipping off one shoulder over a burgundy lace bralette that frames her collarbone and bust line, black pencil skirt and sheer black stockings, one hand resting on an open book, sly upward glance over thin reading glasses with soft blush. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "BURNICE05",
@@ -11137,51 +11064,6 @@ const ADULT_WORK_CATALOG = [
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, burnice white, zenless zone zero, blonde hair, twin tails, red eyes, choker, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, low rear view in a cramped bar stockroom after closing, she stands on tiptoe reaching for a bottle on the top shelf wearing nothing, her front hidden from view against the shelves of bottles and crates, a single bare bulb swinging overhead, warm amber light across her bare back, narrow waist and bare buttocks, her bartender vest and skirt dropped on a crate behind her, glancing back over her shoulder with a flustered grin. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
-        "id": "ASTRA05",
-        "title": "아스트라 야오 05 · 간호사 코스프레 병상 걸터앉아 클립보드 안은 미소",
-        "category": "아스트라 야오",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "tags": [
-          "아스트라야오",
-          "노을",
-          "옥상",
-          "신규",
-          "유혹구도"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, astra yao, zenless zone zero, long black hair, teal eyes, pearl earrings, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. from above, bright airy sunlit infirmary studio backdrop, voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves wearing a pale pink double-breasted nurse cosplay dress with a white apron and a tiny folded nurse cap, sitting on the edge of a white hospital bed beside a half-drawn privacy curtain, a clipboard hugged to her chest with one arm, the other hand twirling a pen near her lips, glancing up at the camera with a playful knowing smile and soft blush. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "ASTRA-X01",
-        "title": "아스트라 야오 성인 01 · 녹음 부스 하이스툴 팔로 가린 헤드폰 맨몸",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "category": "아스트라 야오",
-        "tags": [
-          "유혹구도",
-          "L5",
-          "아스트라야오",
-          "녹음실",
-          "야간"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, astra yao, zenless zone zero, long black hair, teal eyes, pearl earrings, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, eye-level view through the glass of a recording studio vocal booth at night, she sits on a tall stool wearing nothing, studio headphones around her neck, her right forearm pressed across her chest hiding both breasts completely and her knees pressed together behind a sheet-music stand that covers her lap, a microphone with a pop filter near her lips, warm red ON AIR light, long hair spilling over one shoulder, shy glance away while biting her lower lip. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "ASTRA-X02",
-        "title": "아스트라 야오 성인 02 · 텅 빈 객석 향한 핀조명 아래 무대 뒤태",
-        "shot": "full",
-        "ratio": "9:16",
-        "category": "아스트라 야오",
-        "tags": [
-          "유혹구도",
-          "L6",
-          "아스트라야오",
-          "무대",
-          "핀조명"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, astra yao, zenless zone zero, long black hair, teal eyes, pearl earrings, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, wide rear view from backstage, she stands center stage of an empty opera house under a single white spotlight wearing nothing, facing the dark rows of empty red velvet seats so her front is hidden from view, arms spread wide as if taking a bow to no one, her long black hair falling down her bare back to her bare buttocks, her pearl earrings catching the light, her gown pooled on the boards at her feet, looking back over her shoulder with a serene tender smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
         "id": "JANEDOE07",
         "title": "제인 도 07 · 청록 라군 풀에 대자로 떠 있는 반사광 수영복",
         "category": "제인 도",
@@ -11192,95 +11074,7 @@ const ADULT_WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jane doe \\(zenless zone zero\\), zenless zone zero, rat girl, small dark animal ears, short dark grey bob hair, green eyes, thin dark rat tail, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Full-length side view from the pool deck, floating on her back in a clear turquoise lagoon pool, late-morning sun glints dancing on the surface wash her wet skin to bright white exactly where a swimsuit would be and no straps are visible, arms spread like a starfish, eyes closed with a carefree smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "EVELYN07",
-        "title": "이블린 07 · 루프탑 선베드 비키니 뒷끈 푸는 어깨 너머 시선",
-        "category": "이블린",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "tags": [
-          "이블린",
-          "속옷",
-          "유혹구도"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, evelyn chevalier, zenless zone zero, blonde hair, low ponytail, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Seated sideways on a sun lounger by a rooftop pool in a black bandeau bikini with a gold ring front, slowly drawing the back tie of her top loose with one hand while dangling sunglasses from the other, over-the-shoulder look with a cool faint smile, late-afternoon skyline glare. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "EVELYN-X01",
-        "title": "이블린 성인 01 · 리무진 뒷좌석 열린 블레이저 아래 블랙 새틴",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "category": "이블린",
-        "tags": [
-          "유혹구도",
-          "L4",
-          "이블린",
-          "리무진",
-          "네온"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, evelyn chevalier, zenless zone zero, blonde hair, low ponytail, blue eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, low angle across the back seat of a dark limousine at night, she sits with legs crossed on the leather bench, wearing a black satin bra set with opaque cups, a garter belt and black stockings under a tailored charcoal blazer hanging open off her shoulders, a champagne flute in her gloved hand, the privacy partition raised, pink and blue neon from passing streets streaking across the tinted window, cool composed gaze with a barely-there smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "EVELYN-X02",
-        "title": "이블린 성인 02 · 요트 선실 둥근 창 발끝 세운 아이보리 새틴 & 시스루 로브",
-        "shot": "full",
-        "ratio": "9:16",
-        "category": "이블린",
-        "tags": [
-          "유혹구도",
-          "L4",
-          "이블린",
-          "요트",
-          "아침"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, evelyn chevalier, zenless zone zero, blonde hair, low ponytail, blue eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, side angle inside a polished teak yacht cabin in early morning, she stands on tiptoe on the berth to look out through a round brass porthole, wearing an ivory satin bra set with opaque cups and a sheer white robe slipping down to her elbows, the rumpled navy bedspread under her feet, bright sea light glittering through the porthole onto her face, serene contented expression with eyes narrowed against the glare. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "EVELYN-X03",
-        "title": "이블린 성인 03 · 야근 사무실 책상 끝 장갑만 낀 채 서류철로 가린 맨몸",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "category": "이블린",
-        "tags": [
-          "유혹구도",
-          "L5",
-          "이블린",
-          "사무실",
-          "야경"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, evelyn chevalier, zenless zone zero, blonde hair, low ponytail, blue eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, low angle from the visitor's chair in a dim executive office after hours, she sits nude on the edge of a dark walnut desk wearing nothing but her black leather gloves, her legs crossed tightly at the knee hiding her lap, a stack of manila folders hugged against her chest with one forearm hiding her breasts completely, her black suit and white shirt folded over the leather chair behind her and a man's cufflinks on the desk blotter, the night city glittering through the floor-to-ceiling window at her back, cool composed gaze with one eyebrow raised. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "EVELYN-X04",
-        "title": "이블린 성인 04 · 헝클어진 침대 무릎 꿇고 머리 묶는 뒷모습",
-        "shot": "full",
-        "ratio": "2:3 (832×1248)",
-        "category": "이블린",
-        "tags": [
-          "유혹구도",
-          "L6",
-          "이블린",
-          "침실",
-          "새벽"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, evelyn chevalier, zenless zone zero, blonde hair, low ponytail, blue eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, rear view at the foot of a rumpled hotel bed at dawn, she kneels upright on the mattress wearing nothing, both arms raised to gather her blonde hair into a low ponytail, her front hidden from view as she faces the headboard, soft dawn light across her bare back and bare buttocks, a man's silk tie hanging from the bedpost and her black leather gloves on the pillow, glancing back over her shoulder with a quiet embarrassed scowl. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "EVELYN-X05",
-        "title": "이블린 성인 05 · 석양 절벽 바위 끝 다이빙 직전 뒤태",
-        "shot": "full",
-        "ratio": "9:16",
-        "category": "이블린",
-        "tags": [
-          "유혹구도",
-          "L6",
-          "이블린",
-          "절벽",
-          "석양"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, evelyn chevalier, zenless zone zero, blonde hair, low ponytail, blue eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, wide high rear view from the cliff path behind her at sunset, she stands at the edge of a flat rock ledge above a secluded turquoise cove wearing nothing, arms folded in front of her chest, her front hidden from view as she faces the open sea, her bare back and bare buttocks lit by a warm golden rim light, her black suit, gloves and boots left folded on the rock behind her, gulls wheeling over the glittering water, glancing back over her shoulder with a daring grin before the dive. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jane doe \\(zenless zone zero\\), zenless zone zero, rat girl, small dark animal ears, short dark grey bob hair, green eyes, thin dark rat tail, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "JANEDOE08",
@@ -11406,19 +11200,6 @@ const ADULT_WORK_CATALOG = [
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, robin \\(honkai: star rail\\), honkai: star rail, long pale lavender hair, small feathered ear wings, teal eyes, halo, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. bright blue summer sky and sunlit stadium backdrop, slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette wearing a cropped lilac-and-white cheer top with a sailor collar and a pleated miniskirt over white ankle socks and sneakers, standing on the bleacher steps shaking two silver pom-poms overhead, seen from a low angle against the sky, bright open-mouthed cheering smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
-        "id": "THEHERTA06",
-        "title": "더 헤르타 06 · 캠퍼스 잔디 바람에 들린 A라인 스커트와 모자 붙잡기",
-        "shot": "full",
-        "ratio": "9:16",
-        "category": "더 헤르타",
-        "tags": [
-          "더헤르타",
-          "마녀모자",
-          "유혹구도"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, the herta \\(honkai: star rail\\), honkai: star rail, long wavy brown hair, violet eyes, oversized purple witch hat, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, low frontal angle on a windy university campus lawn, wearing a cropped lavender blazer and short A-line miniskirt flaring up in a gust to reveal lace-trimmed bloomers and sheer white stockings, holding her hat on with one hand and a stack of papers with the other, unbothered sly smirk, bright clear noon. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
         "id": "SPARKLE03",
         "title": "스파클 03 · 분장실 데이베드 핑크 스트라이프 셔츠 & 여우 가면",
         "category": "스파클",
@@ -11460,81 +11241,6 @@ const ADULT_WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, sparkle \\(honkai: star rail\\), honkai: star rail, dark brown hair, twin tails, red eyes, white fox mask on head, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette, from above, warm afternoon light in a cozy bookstore aisle, caught mid-tumble sitting back on a scatter of fallen paperbacks with one knee raised, wearing a cropped beige cardigan over a lace camisole, short plaid flared skirt, and white thigh-high stockings, one hand still reaching for the ladder rail, looking up at the camera with a startled giggle and pink cheeks. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "THEHERTA03",
-        "title": "더 헤르타 03 · 하이앵글 서재 사다리 백뷰 어깨 너머 시선과 가터",
-        "category": "더 헤르타",
-        "shot": "full",
-        "ratio": "2:3 (832×1248)",
-        "tags": [
-          "더헤르타",
-          "발코니",
-          "티타임",
-          "신규",
-          "유혹구도"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, the herta \\(honkai: star rail\\), honkai: star rail, long wavy brown hair, violet eyes, oversized purple witch hat, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, high rear angle from a mezzanine balcony, glancing back over her shoulder with hips tilted as she leans on a rolling library ladder, wearing a fitted violet velvet mini dress with an open back, sheer black stockings with lace garter straps, an open book pressed to her hip, amused half-lidded eyes and a faint smirk, warm amber lamplight over towering bookshelves. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "THEHERTA05",
-        "title": "더 헤르타 05 · 저녁 연구실 의자에 기대 리본 타이 푸는 랩코트",
-        "category": "더 헤르타",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "tags": [
-          "더헤르타",
-          "보름달",
-          "역광",
-          "신규",
-          "유혹구도"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, the herta \\(honkai: star rail\\), honkai: star rail, long wavy brown hair, violet eyes, oversized purple witch hat, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, cluttered evening research lab lit by glowing monitors, leaning back in a swivel chair with one heel propped on the desk, wearing a lilac silk blouse with a loosened bow tie and a fitted black pencil skirt, a lab coat sliding off her shoulders, one finger hooked in her collar as she peers over thin glasses with a smug amused smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "THEHERTA-X01",
-        "title": "더 헤르타 성인 01 · 인형 공방 작업대 위 바이올렛 레이스 & 마녀 모자",
-        "shot": "full",
-        "ratio": "2:3 (832×1248)",
-        "category": "더 헤르타",
-        "tags": [
-          "유혹구도",
-          "L4",
-          "더헤르타",
-          "공방",
-          "인형"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, the herta \\(honkai: star rail\\), honkai: star rail, long wavy brown hair, violet eyes, oversized purple witch hat, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, high angle in a cluttered puppet workshop at night, she sits cross-legged on the workbench among porcelain puppet masks and spools of thread, wearing a violet lace bra set with opaque cups, a garter belt and sheer black stockings, a sheer purple robe falling off her shoulders, her witch hat tilted, threading a needle over a violet velvet puppet cloak spread across her knees, warm desk lamp glow, smug amused smirk at the viewer. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "THEHERTA-X02",
-        "title": "더 헤르타 성인 02 · 천문대 망원경 앞 별자리 담요 두른 맨몸",
-        "shot": "upper",
-        "ratio": "9:16",
-        "category": "더 헤르타",
-        "tags": [
-          "유혹구도",
-          "L5",
-          "더헤르타",
-          "천문대",
-          "별"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, the herta \\(honkai: star rail\\), honkai: star rail, long wavy brown hair, violet eyes, oversized purple witch hat, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, low angle inside a domed observatory with the roof slit open to the stars, she sits on a stool at the eyepiece of a brass telescope wearing nothing, a navy star-chart blanket draped over her shoulders and held closed at her chest with one hand hiding her breasts completely, her lap and crossed legs hidden behind the brass telescope mount, her witch hat on the floor, starlight and a dim red work lamp, daring sidelong look with one eye still squinted from the eyepiece. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "THEHERTA-X03",
-        "title": "더 헤르타 성인 03 · 유리 온실 연못 달빛 마녀 모자 뒤태",
-        "shot": "full",
-        "ratio": "2:3 (832×1248)",
-        "category": "더 헤르타",
-        "tags": [
-          "유혹구도",
-          "L6",
-          "더헤르타",
-          "연못",
-          "달빛"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, the herta \\(honkai: star rail\\), honkai: star rail, long wavy brown hair, violet eyes, oversized purple witch hat, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, three-quarter rear view in a glass-roofed atrium at night, she wades ankle-deep through a shallow indoor lily pond, her steps rippling the water so it shows no reflection of her wearing nothing but her oversized witch hat, arms folded in front of her chest, her front hidden from view as she walks away, silver moonlight through the glass roof on her bare back and bare buttocks, potted palms around the pond, glancing back over her shoulder with a smug half-lidded smirk. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "KAFKA06",
@@ -11708,7 +11414,7 @@ const ADULT_WORK_CATALOG = [
           "신규",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, acheron \\(honkai: star rail\\), honkai: star rail, long dark purple hair, violet eyes, choker, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rear view from a low angle on a moonlit balcony, one hand on the stone railing, she holds an open-backed black velvet gown to her chest, a single pearl button undone at the small of her back, cherry petals drifting past, glancing back with a faint quiet smile, asking the viewer to fasten it. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, acheron \\(honkai: star rail\\), honkai: star rail, long dark purple hair, violet eyes, choker, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "KAFKA07",
@@ -11760,7 +11466,7 @@ const ADULT_WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, robin \\(honkai: star rail\\), honkai: star rail, long pale lavender hair, small feathered ear wings, teal eyes, halo, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Eye-level side angle from the hotel bedroom, the steamy bathroom door pulled half shut, she leans out from behind it at shoulder height wrapped only in a white bathrobe held closed at her chest, one bare shoulder and bare legs showing, on the marble sink behind her two toothbrushes stand in a single glass beside a man's steel wristwatch laid by the tap, a second bathrobe hanging on the hook inside the door, steam rolling out over the threshold, flushed face with a sweet forced-innocent smile at the viewer. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, robin \\(honkai: star rail\\), honkai: star rail, long pale lavender hair, small feathered ear wings, teal eyes, halo, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "KAFKA09",
@@ -11977,7 +11683,7 @@ const ADULT_WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, robin \\(honkai: star rail\\), honkai: star rail, long pale lavender hair, small feathered ear wings, teal eyes, halo, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Close POV from beside her, she lies back on a white velvet chaise in a moonlit music room, one gloved hand clamped over her lips and the other crumpling a sheet of music, eyes misty and fluttering, brows furrowed, flushed cheeks, a lace shoulder strap slipped loose, her body tensed against the velvet. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, robin \\(honkai: star rail\\), honkai: star rail, long pale lavender hair, small feathered ear wings, teal eyes, halo, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "ROBIN-X01",
@@ -12315,7 +12021,7 @@ const ADULT_WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jeanne d'arc \\(alter\\) \\(fate\\), fate/grand order, short silver-white hair, golden-amber eyes, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Viewed from the water side of a curved aquarium tunnel, a passing manta ray's shadow sliding over her, she leans into the glass with both palms flat above her head and her bust pressed against the pane through a slipping black silk slip, cheek turned sideways on the cool glass, a small circle of fog from her breath, eyes squeezed half shut with a scowling flustered blush, lips parted, rippling blue water light across her skin. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jeanne d'arc \\(alter\\) \\(fate\\), fate/grand order, short silver-white hair, golden-amber eyes, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "JALTER-X01",
@@ -12449,7 +12155,7 @@ const ADULT_WORK_CATALOG = [
           "신규",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, katsuragi misato, neon genesis evangelion, long purple hair, brown eyes, silver cross necklace, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Half-submerged eye-level view from inside a rooftop infinity pool at night, she rests her back and elbows against the glass edge with a beer can in one hand, a black halter bikini top glinting under the pool lights, wet bangs pushed aside, tilting her head toward the viewer with a lazy grin and water beading on her collarbone. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, katsuragi misato, neon genesis evangelion, long purple hair, brown eyes, silver cross necklace, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "MISATO04",
@@ -12488,7 +12194,7 @@ const ADULT_WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, katsuragi misato, neon genesis evangelion, long purple hair, brown eyes, silver cross necklace, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Glimpsed from outside a steamy bathroom, the door cracked open with her bra and blouse draped over the towel rail by the door, she stands behind a fogged glass shower screen as a hazy covered silhouette, flushed and breathless, peering out through a wiped streak with a startled look, soft amber nightlight. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, katsuragi misato, neon genesis evangelion, long purple hair, brown eyes, silver cross necklace, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "MISATO07",
@@ -13196,7 +12902,7 @@ const ADULT_WORK_CATALOG = [
           "무알라니",
           "서핑"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, mualani \\(genshin impact\\), genshin impact, tanned skin, short white-blue hair, teal eyes, flower hair ornament, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rear view from behind at sea level, she sits nude astride her surfboard on calm turquoise water at sunrise, both hands resting on the board in front of her, her front hidden from view, bare back with crisp tan lines and the curve of her bare buttocks on the wet board, short white-blue hair dripping, glancing back over her shoulder with a playful wink, golden sunrise glare and gentle swells. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, mualani \\(genshin impact\\), genshin impact, tanned skin, short white-blue hair, teal eyes, flower hair ornament, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "GANYU06",
@@ -13300,7 +13006,7 @@ const ADULT_WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, raiden shogun, genshin impact, long braided purple hair, violet eyes, mole under eye, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Seen from slightly above in a dim tatami room, she kneels forward bracing both hands against a paper shoji screen, bare shoulders and back with a violet silk kimono slipped down to her elbows, head turned back over her shoulder with glistening teary eyes, flushed cheeks, parted trembling lips and loose strands clinging to her damp neck, the screen trembling under her palms, warm lantern glow behind her. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, raiden shogun, genshin impact, long braided purple hair, violet eyes, mole under eye, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "RAIDEN-X01",
@@ -13418,7 +13124,7 @@ const ADULT_WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Close shot from a low side angle, her cheek pressed against the arm of a dark velvet armchair, the back of her hand pressed over her mouth to muffle her voice, the other hand digging into the upholstery, wet lashes and hazy half-lidded eyes cutting toward the viewer, a stray strand caught on her flushed lips, flickering candlelight. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "ARLECCHINO-X01",
@@ -13544,7 +13250,7 @@ const ADULT_WORK_CATALOG = [
           "아를레키노",
           "호수"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Wide rear view from the shore of a still black lake under a full moon, she wades in nude up to mid-thigh with her arms folded in front of her chest, her front hidden from view, bare back and bare buttocks silvered by moonlight, her tailcoat and boots left on a flat rock in the foreground, red reflections of a distant bonfire on the water, glancing back over her shoulder with a cool inviting stare. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "ARLECCHINO-X10",
@@ -13871,7 +13577,7 @@ const ADULT_WORK_CATALOG = [
           "애니이식",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kanroji mitsuri, kimetsu no yaiba, braided pink hair with green tips, bright green eyes, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, soft pastel morning light diffused through a frosted greenhouse roof among potted ferns, kneeling on a woven rattan mat in a stylish anime bandage-wrapped fashion outfit with blush-pink and white ribbon wraps and a large ribbon bow at the hip, straight-on eye-level framing as she presses both palms to her flushed cheeks with a shy delighted smile and sparkling eyes. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kanroji mitsuri, kimetsu no yaiba, braided pink hair with green tips, bright green eyes, mole under eye, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, soft pastel morning light diffused through a frosted greenhouse roof among potted ferns, kneeling on a woven rattan mat in a stylish anime bandage-wrapped fashion outfit with blush-pink and white ribbon wraps and a large ribbon bow at the hip, straight-on eye-level framing as she presses both palms to her flushed cheeks with a shy delighted smile and sparkling eyes. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "SHINOBU05",
@@ -13945,7 +13651,7 @@ const ADULT_WORK_CATALOG = [
           "애니이식",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kanroji mitsuri, kimetsu no yaiba, braided pink hair with green tips, bright green eyes, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. bright crisp fashion studio backdrop with clean soft drop shadow, voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves wearing a glossy pastel-pink bunny girl leotard with tall white bunny ears, crisp white collar, mint-green bow tie, wrist cuffs, and sheer white thigh-high stockings, seen from slightly above sitting on a round velvet cushion hugging a plush carrot under candy-pink light, bashful sparkling eyes and deep blush. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kanroji mitsuri, kimetsu no yaiba, braided pink hair with green tips, bright green eyes, mole under eye, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. bright crisp fashion studio backdrop with clean soft drop shadow, voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves wearing a glossy pastel-pink bunny girl leotard with tall white bunny ears, crisp white collar, mint-green bow tie, wrist cuffs, and sheer white thigh-high stockings, seen from slightly above sitting on a round velvet cushion hugging a plush carrot under candy-pink light, bashful sparkling eyes and deep blush. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "MITSURI06",
@@ -13958,7 +13664,7 @@ const ADULT_WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kanroji mitsuri, kimetsu no yaiba, braided pink hair with green tips, bright green eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dutch-angle POV from a hospital cot, she kneels at its side and peers down at the viewer in a short white nurse dress with pink cuffs and a lace apron, a heart-printed nurse cap, a stethoscope looped around her neck with the chestpiece cupped in both hands, giggling down with bright flushed cheeks, warm sunset glow through the blinds. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kanroji mitsuri, kimetsu no yaiba, braided pink hair with green tips, bright green eyes, mole under eye, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "MITSURI-X01",
@@ -13972,7 +13678,7 @@ const ADULT_WORK_CATALOG = [
           "칸로지 미츠리",
           "화과자"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kanroji mitsuri, kimetsu no yaiba, braided pink hair with green tips, bright green eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Late night in a pink-lit sweets kitchen, high angle, she sits on the edge of a flour-dusted wooden table in a sheer pink kimono-style robe hanging open over a soft green lace bra with opaque cups and pink panties, a tray of freshly made sakura mochi beside her hip, holding one mochi up toward the viewer with both hands, flustered beaming smile, warm paper lantern light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kanroji mitsuri, kimetsu no yaiba, braided pink hair with green tips, bright green eyes, mole under eye, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Late night in a pink-lit sweets kitchen, high angle, she sits on the edge of a flour-dusted wooden table in a sheer pink kimono-style robe hanging open over a soft green lace bra with opaque cups and pink panties, a tray of freshly made sakura mochi beside her hip, holding one mochi up toward the viewer with both hands, flustered beaming smile, warm paper lantern light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "MITSURI-X02",
@@ -13986,7 +13692,7 @@ const ADULT_WORK_CATALOG = [
           "칸로지 미츠리",
           "포토스튜디오"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kanroji mitsuri, kimetsu no yaiba, braided pink hair with green tips, bright green eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. In a bright photo studio with a pink paper backdrop, straight-on eye-level framing, she sits nude on a white wooden box holding a huge heart-shaped pink balloon against her front that hides her chest and hips completely, braids draped over her shoulders, knees pressed together, a camera on a tripod and a softbox at the right edge, shy glance away with burning cheeks, clean bright studio light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kanroji mitsuri, kimetsu no yaiba, braided pink hair with green tips, bright green eyes, mole under eye, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. In a bright photo studio with a pink paper backdrop, straight-on eye-level framing, she sits nude on a white wooden box holding a huge heart-shaped pink balloon against her front that hides her chest and hips completely, braids draped over her shoulders, knees pressed together, a camera on a tripod and a softbox at the right edge, shy glance away with burning cheeks, clean bright studio light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "MITSURI-X03",
@@ -14000,7 +13706,7 @@ const ADULT_WORK_CATALOG = [
           "칸로지 미츠리",
           "료칸"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kanroji mitsuri, kimetsu no yaiba, braided pink hair with green tips, bright green eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rear view in a quiet ryokan room, she kneels nude on a futon facing an open round window full of falling snow, arms folded in front of her, her front hidden from view, bare back and bare buttocks resting on her heels, long pink-and-green braids hanging down her spine, her yukata folded neatly beside her, glancing back over her shoulder with a tender smile, cool moonlit snow light with warm glow from a charcoal brazier. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kanroji mitsuri, kimetsu no yaiba, braided pink hair with green tips, bright green eyes, mole under eye, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rear view in a quiet ryokan room, she kneels nude on a futon facing an open round window full of falling snow, arms folded in front of her, her front hidden from view, bare back and bare buttocks resting on her heels, long pink-and-green braids hanging down her spine, her yukata folded neatly beside her, glancing back over her shoulder with a tender smile, cool moonlit snow light with warm glow from a charcoal brazier. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ]
   },
@@ -14265,7 +13971,7 @@ const ADULT_WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, faye valentine, cowboy bebop, short dark violet bob hair, green eyes, yellow headband, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Seen from slightly above in a cramped spaceship cabin lit by blinking console lights, she slumps back against the metal bulkhead clutching a crumpled bedsheet to her chest, flushed face, breathless parted lips, dazed glassy eyes, sweat-damp hair stuck to her forehead, a yellow jacket tossed over a pipe beside her. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, faye valentine, cowboy bebop, short dark violet bob hair, green eyes, yellow headband, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "FAYE09",
@@ -14278,7 +13984,7 @@ const ADULT_WORK_CATALOG = [
           "속옷",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, faye valentine, cowboy bebop, short dark violet bob hair, green eyes, yellow headband, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Upper body from a low angle in a smoky casino lounge, she snaps her black bra strap against her shoulder with a flick of her thumb, an unzipped red jacket draped off both arms, a playing card held between two fingers, shooting the viewer a sly wink and a crooked smirk. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, faye valentine, cowboy bebop, short dark violet bob hair, green eyes, yellow headband, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "FAYE-X01",
@@ -14334,7 +14040,7 @@ const ADULT_WORK_CATALOG = [
           "페이 발렌타인",
           "욕조"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, faye valentine, cowboy bebop, short dark violet bob hair, green eyes, yellow headband, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Low angle from beside a cracked porcelain tub aboard the Bebop, she lies back nude in thick foam that hides her chest and everything below completely, one bare foot propped on the rusty faucet, holding a winning lottery ticket up to the bare bulb with both hands, a towel hung on a pipe, breathless laugh with eyes squeezed shut, buzzing yellow bulb light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, faye valentine, cowboy bebop, short dark violet bob hair, green eyes, yellow headband, mature female, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering, soft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "FAYE-X05",
@@ -14519,7 +14225,7 @@ const ADULT_WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, tifa lockhart, final fantasy vii, long straight black hair, crimson eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Full body from a slight low angle, she perches on a bar stool behind a dim cocktail bar in an open black satin shirt and a dark red lace bra with no bottoms, a round serving tray held across her lap as her only cover below the waist, one gloved hand on the tray rim, the other swirling a cocktail glass, calm knowing gaze, neon bar glow. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, tifa lockhart, final fantasy vii, long straight black hair, crimson eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "TIFA09",
@@ -14624,21 +14330,6 @@ const ADULT_WORK_CATALOG = [
     "title": "명조: 워더링 웨이브",
     "anime": [
       {
-        "id": "CANTARELLA03",
-        "title": "칸타렐라 03 · 라일락 오간자 치파오 해파리 어항 데이베드",
-        "category": "칸타렐라",
-        "shot": "full",
-        "ratio": "2:3 (832×1248)",
-        "tags": [
-          "칸타렐라",
-          "역광",
-          "창가",
-          "클로즈업",
-          "유혹구도"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, cantarella \\(wuthering waves\\), wuthering waves, long wavy lavender-violet hair, serene purple eyes, ornate violet-and-white jellyfish-motif dress, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. bright sunlit pavilion window backdrop, voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves wearing a figure-hugging pale lilac organza-layered qipao with translucent fin-like sleeves and high side slits, sheer misty-violet stockings, reclining sideways along a low daybed beside a glass bowl of drifting jellyfish, long overhead shot through hanging silk lanterns, languid half-lidded gaze and a faint mysterious smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
         "id": "CHANGLI04",
         "title": "장리 04 · 전통 서재 붓 든 채 목단추 푸는 오후",
         "category": "장리",
@@ -14669,21 +14360,6 @@ const ADULT_WORK_CATALOG = [
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, changli \\(wuthering waves\\), wuthering waves, long ivory-white hair with crimson tips, amber-red eyes, ornate crimson and white silk phoenix dress, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, over-the-shoulder rear view from slightly above on a vermilion bridge over a lotus pond, turning her head back with a knowing smile, a folding fan half open at her shoulder, wearing a cropped embroidered crimson jacket and a silk side-slit skirt, sheer stockings with gold garter straps, warm sunset glow and drifting lantern reflections. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
-        "id": "ZANI05",
-        "title": "젠니 05 · 고층 라운지 커피잔 내려놓는 그레이 메이드",
-        "category": "젠니",
-        "shot": "full",
-        "ratio": "2:3 (832×1248)",
-        "tags": [
-          "젠니",
-          "노을",
-          "클로즈업",
-          "애니이식",
-          "유혹구도"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, zani \\(wuthering waves\\), wuthering waves, silver-white hair, small dark curved horns, amber-red eyes, loosened red necktie, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, rear three-quarter view from slightly above, bending to set a cup on a polished coffee table in a high-rise lounge, wearing a sleek grey-and-white business-style maid dress with a short pencil skirt, white apron and smoke-grey thigh-high stockings with garter clips, glancing back with a composed polite smile and a hint of blush, cool overcast afternoon window light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
         "id": "CAMELLYA06",
         "title": "카멜리아 06 · 촛불 무도회장 레드 벨벳 쿠션 넘어진 앵글",
         "shot": "full",
@@ -14695,21 +14371,6 @@ const ADULT_WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, camellya \\(wuthering waves\\), wuthering waves, long wavy white hair with crimson tips, ruby red eyes, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, from above, warm candlelit glow in a dim ballroom, sprawled back on a heap of crimson velvet floor pillows after tripping on her heel, one leg bent and one stretched out, wearing an off-shoulder black satin blouse, short tiered red skirt, and black lace-top stockings, a lone high heel lying nearby, gazing up at the camera with a sly flustered smile and rosy cheeks. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "CANTARELLA05",
-        "title": "칸타렐라 05 · 수족관 벽 앞 진주 장식 바이올렛 바디수트",
-        "category": "칸타렐라",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "tags": [
-          "칸타렐라",
-          "운하",
-          "야경",
-          "와이드",
-          "유혹구도"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, cantarella \\(wuthering waves\\), wuthering waves, long wavy lavender-violet hair, serene purple eyes, ornate violet-and-white jellyfish-motif dress, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, arms up, three-quarter angle, wearing an iridescent violet mesh-and-satin cutout bodysuit with pearl trim, both arms floating upward as she sways before a giant glowing aquarium wall, torso curved in a slow S-line, dreamy half-closed eyes and serene smile, rippling teal caustic light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "YINLIN05",
@@ -14742,51 +14403,6 @@ const ADULT_WORK_CATALOG = [
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, camellya \\(wuthering waves\\), wuthering waves, long wavy white hair with crimson tips, ruby red eyes, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. dynamic dutch angle rear three-quarter view, voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves wearing a deep crimson velvet bodysuit with a plunging open back and black lace cutout panels at the hips, leaning one shoulder against a moonlit marble column, gazing back with a languid smoldering smile and heavy-lidded eyes, a dark camellia garden backdrop with drifting red petals under pale moonlight. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
-        "id": "ZANI03",
-        "title": "젠니 03 · 오픈백 바니 거울 앞 뒤돌아보기",
-        "category": "젠니",
-        "shot": "full",
-        "ratio": "2:3 (832×1248)",
-        "tags": [
-          "젠니",
-          "바",
-          "클로즈업",
-          "애니이식",
-          "유혹구도"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, zani \\(wuthering waves\\), wuthering waves, silver-white hair, small dark curved horns, amber-red eyes, loosened red necktie, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. bright crisp fashion studio backdrop with clean soft drop shadow, voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves wearing a glossy low-backed black bunny girl leotard with tall bunny ears, crisp white collar, red bow tie, wrist cuffs, and sheer black pantyhose, in an over-the-shoulder rear view straightening one bunny ear in a tall standing mirror under cool white key light, composed glance back and faint blush. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "ZANI-X01",
-        "title": "젠니 성인 01 · 야근 사무실 의자 컵라면 & 풀린 넥타이",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "category": "젠니",
-        "tags": [
-          "유혹구도",
-          "L4",
-          "젠니",
-          "야근",
-          "애니이식"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, zani \\(wuthering waves\\), wuthering waves, silver-white hair, small dark curved horns, amber-red eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Late overtime in an empty bank office, eye-level, she sits cross-legged in a swivel chair wearing an open white dress shirt over a black lace bra with opaque cups and matching panties with garter straps on sheer stockings, her loosened red necktie hanging around her bare neck, an instant noodle cup steaming on the desk beside a stack of reports, exhausted pout, cold monitor light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "ZANI-X02",
-        "title": "젠니 성인 02 · 체력단련실 라커 벤치 수건 & 권투 글러브",
-        "shot": "full",
-        "ratio": "2:3 (832×1248)",
-        "category": "젠니",
-        "tags": [
-          "유혹구도",
-          "L5",
-          "젠니",
-          "라커룸",
-          "애니이식"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, zani \\(wuthering waves\\), wuthering waves, silver-white hair, small dark curved horns, amber-red eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. After a late shower in the empty office gym locker room, eye-level from the end of the locker row, she sits nude on a wooden bench with a white towel draped loosely from her chest down over her lap, hiding both breasts and her lap completely, her boxing gloves hung on the open locker door, wet silver hair dripping onto her bare shoulders, her loosened red necktie and blouse tossed on the bench beside her, startled half-lidded glance toward the door as footsteps echo in the corridor, warm overhead light and drifting steam. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
         "id": "YINLIN04",
         "title": "음림 04 · 칸막이에 기댄 민소매 간호사 구급상자 곁눈질",
         "category": "음림",
@@ -14817,21 +14433,6 @@ const ADULT_WORK_CATALOG = [
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, changli \\(wuthering waves\\), wuthering waves, long ivory-white hair with crimson tips, amber-red eyes, ornate crimson and white silk phoenix dress, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, soft three-quarter view, palace bedchamber with a carved rosewood bed and paper lanterns glowing through misty dawn, sitting upright at the edge of the bed wearing an oversized ivory silk shirt loosely tied at the waist over a crimson lace bralette, holding a porcelain teacup in both hands, serene composed smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
-        "id": "CANTARELLA04",
-        "title": "칸타렐라 04 · 요트 갑판 뒤돌아보며 포니테일 묶는 홀터 크롭탑",
-        "category": "칸타렐라",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "tags": [
-          "칸타렐라",
-          "수영복",
-          "역광",
-          "여름",
-          "유혹구도"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, cantarella \\(wuthering waves\\), wuthering waves, long wavy lavender-violet hair, serene purple eyes, ornate violet-and-white jellyfish-motif dress, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, over-the-shoulder rear view on a yacht deck in late-afternoon sea glare, gathering her hair into a high ponytail with a pearl-white hair tie resting between her lips, wearing a cropped white halter knit top and navy sailor shorts, coiled ropes and sea spray around her, glancing back over her shoulder with a lazy alluring smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
         "id": "CAMELLYA05",
         "title": "카멜리아 05 · 호숫가 나무 부두 올라서는 비키니",
         "category": "카멜리아",
@@ -14858,7 +14459,7 @@ const ADULT_WORK_CATALOG = [
           "카멜리아",
           "동백"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, camellya \\(wuthering waves\\), wuthering waves, long wavy white hair with crimson tips, ruby red eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Low angle from the floor on a rainy evening, she lounges along a black velvet chaise longue with one stockinged leg hooked over its high backrest, long white-and-crimson hair spilling over the armrest, wearing a crimson lace bra with opaque cups, matching crimson lace panties, a black garter belt and black stockings, tucking a single red camellia into her garter strap by its stem, loose petals scattered across the floorboards, sly toothy grin with half-lidded ruby eyes, rain sliding down the window behind and a low red lamp glowing at the right edge. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, camellya \\(wuthering waves\\), wuthering waves, long wavy white hair with crimson tips, ruby red eyes, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Low angle wearing a crimson lace bra with opaque cups, matching crimson lace panties, a black garter belt and black stockings, tucking a single red camellia into her garter strap by its stem, loose petals scattered across the floorboards, sly toothy grin with half-lidded ruby eyes, rain sliding down the window behind and a low red lamp glowing at the right edge. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "CAMELLYA-X02",
@@ -14904,19 +14505,6 @@ const ADULT_WORK_CATALOG = [
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yinlin \\(wuthering waves\\), wuthering waves, long wavy crimson red hair, emerald green eyes, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. bright blue summer sky and sunlit stadium backdrop, voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves wearing a red-and-white cheer crop top with a lace-up front and a short layered pleated skirt with striped thigh-high socks, striking a pose with one fist raised high and a pom-pom on her hip, tilted dutch-angle shot from the sideline, playful mischievous grin toward the camera. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
-        "id": "CANTARELLA06",
-        "title": "칸타렐라 06 · 해질녘 부두 이슬비 라벤더 새틴 셔츠 & 바이올렛 브라렛",
-        "shot": "upper",
-        "ratio": "9:16",
-        "category": "칸타렐라",
-        "tags": [
-          "칸타렐라",
-          "자판기",
-          "유혹구도"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, cantarella \\(wuthering waves\\), wuthering waves, long wavy lavender-violet hair, serene purple eyes, ornate violet-and-white jellyfish-motif dress, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, waist-up three-quarter view on a seaside pier in a warm twilight drizzle, wet shirt, see-through shirt, soaked lavender satin shirt open at the collar clinging to her curves with a violet lace bralette showing through the glossy wet fabric, leaning on a wet wooden railing with a clear umbrella tilted uselessly behind her, droplets glittering on her collarbone in the lantern glow, languid smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
         "id": "CHANGLI06",
         "title": "장리 06 · 절벽 풀 사다리 오르는 크림슨 비키니 뒤돌아보기",
         "shot": "upper",
@@ -14953,7 +14541,7 @@ const ADULT_WORK_CATALOG = [
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yinlin \\(wuthering waves\\), wuthering waves, long wavy crimson red hair, emerald green eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Seen from outside the fogged rear window of an SUV parked at a dark seaside lot, she is pressed against the glass from inside with both palms spread flat and her cleavage squashed against the pane above a slipping camisole, forehead near the glass as her breath fogs it, body nudged forward against the window, flushed face, hazy half-lidded teary eyes and parted lips, a lighthouse beam sweeping through the rain. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yinlin \\(wuthering waves\\), wuthering waves, long wavy crimson red hair, emerald green eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "CHANGLI07",
@@ -15049,7 +14637,7 @@ const ADULT_WORK_CATALOG = [
           "음림",
           "극장"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yinlin \\(wuthering waves\\), wuthering waves, long wavy crimson red hair, emerald green eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Wide rear view from backstage behind a half-drawn red curtain, she stands nude at center stage under a single white spotlight facing rows of empty velvet seats, her arms folded in front, her front hidden from view, bare back and bare buttocks lit by the spotlight, long wavy crimson hair down her back, a puppet cross-bar lying at her feet, looking back over her shoulder with a sly smile, dust motes in the beam. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yinlin \\(wuthering waves\\), wuthering waves, long wavy crimson red hair, emerald green eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "YINLIN-X06",
@@ -15161,89 +14749,6 @@ const ADULT_WORK_CATALOG = [
           "병풍"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, changli \\(wuthering waves\\), wuthering waves, long ivory-white hair with crimson tips, amber-red eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rear view in her bedchamber, she stands nude before a painted phoenix folding screen, draping her crimson robe over its top edge with one raised hand, facing the screen, her front hidden from view, bare back and bare buttocks in lamplight, glancing back over her shoulder with a poised knowing smile, warm lantern light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "CANTARELLA07",
-        "title": "칸타렐라 07 · 달빛 창가 커튼 휘감고 삐죽",
-        "category": "칸타렐라",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "tags": [
-          "칸타렐라",
-          "암시",
-          "유혹구도"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, cantarella \\(wuthering waves\\), wuthering waves, long wavy lavender-violet hair, serene purple eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Standing by a tall window wearing nothing, someone off-frame tugs at the sheer curtain wrapped around her and she pins it to her chest with one hand, bare shoulders and arms exposed in silver moonlight, narrowed eyes and a pouting huff at the viewer, a vase of lilies on the sill. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "CANTARELLA-X01",
-        "title": "칸타렐라 성인 01 · 조향실 보랏빛 네글리제 & 시험관",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "category": "칸타렐라",
-        "tags": [
-          "유혹구도",
-          "L4",
-          "칸타렐라",
-          "조향실"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, cantarella \\(wuthering waves\\), wuthering waves, long wavy lavender-violet hair, serene purple eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. In a dark perfumery laboratory lined with glass vials, she leans over a workbench pouring a violet tincture between two test tubes over a blue burner flame, wearing a sheer violet negligee over a lavender lace bra with opaque cups, a jellyfish-shaped perfume bottle by her elbow, over-the-shoulder camera, serene focused half-smile, cool blue flame light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "CANTARELLA-X02",
-        "title": "칸타렐라 성인 02 · 달밤 그랜드 피아노 뚜껑 위 다리 꼰 라일락 가터",
-        "shot": "full",
-        "ratio": "2:3 (832×1248)",
-        "category": "칸타렐라",
-        "tags": [
-          "유혹구도",
-          "L4",
-          "칸타렐라",
-          "피아노"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, cantarella \\(wuthering waves\\), wuthering waves, long wavy lavender-violet hair, serene purple eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. In a moonlit piano room, low angle from the keyboard, she sits on the closed lid of a black grand piano with her legs crossed, wearing a lilac satin bralette with opaque cups, a garter belt and pale violet stockings, a sheet of music held loosely in one hand, dreamy half-lidded gaze, silver moonlight from a tall window. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "CANTARELLA-X03",
-        "title": "칸타렐라 성인 03 · 해파리 유리등 떠다니는 유백색 욕조",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "category": "칸타렐라",
-        "tags": [
-          "유혹구도",
-          "L5",
-          "칸타렐라",
-          "욕조"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, cantarella \\(wuthering waves\\), wuthering waves, long wavy lavender-violet hair, serene purple eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. In a dark marble bath lit by floating jellyfish-shaped glass lanterns, she sits nude in milky lavender water up to her ribs, her long wavy hair floating forward over her chest hiding both breasts completely, the cloudy water hiding everything below, eye-level from the water surface, languid serene smile, rippling underwater caustics on the walls. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "CANTARELLA-X04",
-        "title": "칸타렐라 성인 04 · 폐관 후 수족관 터널 유리에 손 댄 뒤태",
-        "shot": "full",
-        "ratio": "9:16",
-        "category": "칸타렐라",
-        "tags": [
-          "유혹구도",
-          "L6",
-          "칸타렐라",
-          "수족관"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, cantarella \\(wuthering waves\\), wuthering waves, long wavy lavender-violet hair, serene purple eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rear view in an empty aquarium tunnel after hours, she stands nude with both palms flat on the glass, her front pressed to the dark tinted glass and hidden from view, the glass showing only the deep blue water beyond, a giant glowing jellyfish drifting just beyond the glass, blue caustic light rippling over her bare back and bare buttocks, long lavender hair down her spine, looking back over her shoulder with a serene dreamy smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "CANTARELLA-X05",
-        "title": "칸타렐라 성인 05 · 보랏빛 거즈 캐노피 침대 머리 넘기는 뒤태",
-        "shot": "full",
-        "ratio": "2:3 (832×1248)",
-        "category": "칸타렐라",
-        "tags": [
-          "유혹구도",
-          "L6",
-          "칸타렐라",
-          "캐노피"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, cantarella \\(wuthering waves\\), wuthering waves, long wavy lavender-violet hair, serene purple eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Three-quarter rear view on a canopy bed draped in violet gauze, she sits on the edge with her back to the camera gathering her long lavender hair over one shoulder, her front hidden from view, bare back and bare buttocks on the silk sheet, a glass bowl of tiny jellyfish on the nightstand, glancing back with a slow mysterious smile, soft lilac lamplight through the gauze. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ]
   },
@@ -15583,7 +15088,7 @@ const ADULT_WORK_CATALOG = [
           "다크니스",
           "강가"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, darkness \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blonde hair, high ponytail, black hair ribbon, blue eyes, voluptuous tall knight woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rear view from slightly above at a riverside after a battle, she kneels nude at the water's edge sitting upright on her heels, wringing out her long wet blonde hair over one shoulder, her front hidden from view as she faces the river, the rippling current showing no reflection, bare back and bare buttocks, her dented armor stacked on the grassy bank at the left and her sword planted beside it, glancing back over her shoulder with a flustered blush, late afternoon sun glinting on the water. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, darkness \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blonde hair, high ponytail, black hair ribbon, blue eyes, voluptuous tall knight woman, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "DARKNESS-X05",

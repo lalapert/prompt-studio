@@ -179,7 +179,7 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
     await selectSection(page, 'anime', title);
     assert.equal(await page.locator('#active-section-title').innerText(), title);
     const bodies = await page.locator('#prompt-grid article .prompt-box p').allTextContents();
-    const expectedCount = { FRIEREN: 22, REZE: 24, ELLEN: 42, FIREFLY: 53 }[character] ?? 10;
+    const expectedCount = { FRIEREN: 22, REZE: 24, ELLEN: 30, FIREFLY: 42 }[character] ?? 10;
     assert.equal(bodies.length, expectedCount);
     assert.equal(new Set(bodies).size, expectedCount);
     for (const body of bodies) assert.match(body, animeSignature);
@@ -227,7 +227,7 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
   assert.match(recipe, /애니대비강화_카비스_밸런스\.safetensors/);
   assert.equal(await page.locator('#recipe-enhance-badge').isVisible(), false);
 
-  const negative = 'worst quality, low quality, jpeg artifacts, signature, sepia, fewer digits, extra digits, bad hands, bad anatomy, watermark, score_1, score_2, score_3, nipples, areolae, nude, completely nude, topless, bottomless, pussy, genitals, pubic hair, exposed crotch';
+  const negative = 'worst quality, low quality, jpeg artifacts, signature, sepia, fewer digits, extra digits, bad hands, bad anatomy, watermark, censored, score_1, score_2, score_3';
   await page.getByRole('button', { name: '네거티브 복사' }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, negative);
   const positive = await firstCard.locator('.prompt-box').innerText();
@@ -239,7 +239,7 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
     page.getByRole('button', { name: 'TXT 저장' }).click()
   ]);
   const exported = await readFile(await download.path(), 'utf8');
-  assert.match(exported, /^# 애니 일러스트 \(Anima\) - 붕괴: 스타레일 \(53개\)/);
+  assert.match(exported, /^# 애니 일러스트 \(Anima\) - 붕괴: 스타레일 \(42개\)/);
   assert.ok(exported.includes(`## 네거티브 프롬프트\n${negative}\n`));
   assert.ok(exported.includes(positive));
 
@@ -604,8 +604,8 @@ test('성인 토글을 켜면 성인 카드만, 끄면 일반 카드만 보이�
   assert.equal(await toggle.getAttribute('aria-checked'), 'true');
   await toggle.click();
   assert.equal(await toggle.getAttribute('aria-checked'), 'false');
-  assert.match(await page.locator('#recipe-negative-text').innerText(), /nipples, areolae/);
-  assert.doesNotMatch(await page.locator('#recipe-negative-text').innerText(), /\bcensored\b/);
+  assert.match(await page.locator('#recipe-negative-text').innerText(), /\bcensored\b/);
+  assert.doesNotMatch(await page.locator('#recipe-negative-text').innerText(), /nipples/);
   assert((await page.locator('#actor-picker button').allInnerTexts()).includes('블루 아카이브'));
 
   await selectSection(page, 'semireal', 'SERA (반실사 MAIN OC)');

@@ -78,7 +78,6 @@ const WORK_STYLES = ["cinematic", "anime"];
 const NEW_WORK_TARGET = "new-work";
 const WORKS_BY_ID = Object.fromEntries(WORK_CATALOG.map(work => [workId(work.title), work]));
 const ADULT_WORKS_BY_ID = Object.fromEntries(ADULT_WORK_CATALOG.map(work => [workId(work.title), work]));
-const GENERAL_NEGATIVE_EXTRA = "nipples, areolae, nude, completely nude, topless, bottomless, pussy, genitals, pubic hair, exposed crotch";
 
 const SHOT_LABELS = {
   closeup: "클로즈업",
@@ -320,10 +319,7 @@ function getCurrentPrompts() {
 }
 
 function getActiveRecipe() {
-  const recipe = SECTIONS[state.style][state.section]?.recipe ?? STYLE_RECIPES[state.style];
-  if (state.adult || !recipe.negative) return recipe;
-  const negative = recipe.negative.replace(/,\s*censored\b/, "");
-  return { ...recipe, negative: `${negative}, ${GENERAL_NEGATIVE_EXTRA}` };
+  return SECTIONS[state.style][state.section]?.recipe ?? STYLE_RECIPES[state.style];
 }
 
 function checkKey(promptId) {
