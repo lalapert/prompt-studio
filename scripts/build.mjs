@@ -16,6 +16,7 @@ let html = readFileSync(new URL('index.html', root), 'utf8');
 const assets = [
   ['styles.css', css],
   ['prompts.js', readFileSync(new URL('src/prompts.js', root))],
+  ['prompts-adult.js', readFileSync(new URL('src/prompts-adult.js', root))],
   ['app.js', readFileSync(new URL('src/app.js', root))]
 ];
 
