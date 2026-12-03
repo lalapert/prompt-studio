@@ -1,6 +1,6 @@
 # 프롬프트 작성 규칙
 
-Prompt Studio의 **반실사 (NijiSIS)**와 **시네마틱 반실사**를 기준으로 정리했다. 카메라 문장은 니지저니에서도 사용할 수 있다. 프롬프트 앞의 `NijiSIS`와 LoRA 설정은 이 프로젝트의 Krea 2 워크플로 기준이다. [Prompt Studio](https://lalapert.github.io/prompt-studio/)
+Prompt Studio의 **반실사 (NijiSIS)**, **애니 일러스트 (Anima)**, **예쁜선화**, **카라선화**를 기준으로 정리한 운영·작성 규칙이다. 프롬프트 앞의 `NijiSIS`와 LoRA 설정은 이 프로젝트의 Krea 2 워크플로 기준이며, 애니 일러스트는 Anima(`Hoseki - LustrousMix`) 기준이다. [Prompt Studio](https://lalapert.github.io/prompt-studio/)
 
 ## 1. 한 컷을 쓰는 순서
 
@@ -61,7 +61,7 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
 
 캐릭터별로 반복되는 표정, 몸의 방향, 소품, 관계의 순간을 찾는다. 한 컷은 몸의 무게중심과 광원 방향을 더해 다시 구성한다. 클로즈업은 표정, 중간 샷은 손과 소품, 전신은 자세와 바닥, 와이드는 인물과 공간의 거리를 활용한다. 예를 들어 레제의 카페는 턱을 괸 따뜻한 근접컷, 빗속은 어깨 너머 전신, 수영장은 인물보다 수면이 넓게 보이는 와이드로 잡았다.
 
-아래는 이번 개편에 참고한 공개 사례다. 팬아트 사례는 일반 등급의 공개 게시물에서 확인했으며, 반응 수치는 해당 게시물에 표시된 표본이다. 포즈는 인물과 장면에 맞게 새로 구성했다.
+아래는 개편에 참고한 공개 사례다. 팬아트 사례는 일반 등급의 공개 게시물에서 확인했으며, 반응 수치는 해당 게시물에 표시된 표본이다. 포즈는 인물과 장면에 맞게 새로 구성했다.
 
 | 캐릭터 | 확인한 소재와 반영한 컷 | 참고 |
 | --- | --- | --- |
@@ -85,3 +85,72 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
 - 가슴이 작아 보이는 컷에서는 옷의 두께, 앞가슴을 가리는 팔이나 소품, 빛과 카메라 위치를 확인한다. 아오와 시온 카드에는 이미 볼륨 표현이 있다. `AO-NEW61`과 `AO-NEW62`는 같은 피팅 구도의 니트와 베스트, `SI-NEW51`과 `SI-NEW61`은 같은 비커 구도의 셔츠·베스트와 리브드 니트다. 비교할 때 시드를 `fixed`로 둔다.
 - 모치즈키 LoRA의 영향을 확인하려면 실제 워크플로에서 쓰고 있는지 먼저 보고, 같은 `SI-NEW61`과 시드에서 그 LoRA의 강도 한 항목을 바꾼다. `1.0` 사용 중이라면 `0.65`는 비교값이다. 이 강도에서 결과가 어떻게 나오는지는 생성으로 확인해야 한다.
 - 업로드된 **카라 반실사** JSON은 Krea 2 Turbo, `8 steps`, `CFG 1.0`, `euler / simple`, 시드 `randomize`로 기록돼 있다. Darkbrush·멜랑콜리·니지시스가 연결된 그래프여서, 카라선화의 실제 LoRA 체인은 생성한 PNG의 워크플로에서 확인해야 한다. Turbo의 8스텝·CFG 1은 공식 템플릿의 기본값이다. [Krea 2 ComfyUI 가이드](https://docs.comfy.org/tutorials/image/krea/krea-2)
+
+---
+
+## 6. 4대 활성 화풍 · 모델 매칭 기준 (v25)
+
+기존 4대 활성 화풍(`anime`, `semireal`, `prettyline`, `lineart`)의 **화풍 렌더링 헤더·테일은 변경하지 않는다.** 개선 작업은 포즈, 표정, 카메라 구도, 상황 연출, 의상 다양성에만 적용한다. (`cinematic` 슬롯은 전 작품 빈 배열 `[]` 유지)
+
+| 화풍 | 사용 모델 / LoRA 조합 | 프롬프트 고정 규격 |
+| --- | --- | --- |
+| **애니 일러스트 (`anime`)** | `애니(Anima)_보석광택_호세키.safetensors` (`Hoseki - LustrousMix [Anima v1.0]`, Cabyss `0.0`) | 헤더 `masterpiece, best quality, very aesthetic, 1girl, solo, ...` / 테일 `top-tier 2D anime illustration.` |
+| **반실사 (`semireal`)** | UNet `애니반실사(Krea2)_무검열터보_다시와.safetensors` + CLIP `qwen3vl_4b_fp8_scaled.safetensors` + VAE `애니(Anima)전용_색감보정VAE.safetensors` + LoRA 마스터피스 `1.30`, 멜랑콜리 `1.00`, 니지시스 `1.00` | `NijiSIS, ...` 접두어 및 캐릭터 고정 DNA 유지 |
+| **예쁜선화 (`prettyline`)** | 선화 계열 워크플로 | 가는 선·흰 배경·저채도 색면 공통 유지 |
+| **카라선화 (`lineart`)** | 선화 계열 워크플로 | 굵은 검은 선·셀 명암·캐릭터별 시그니처 컬러(아오 코발트블루, 시온 아이스 시안, 민티 민트) 유지 |
+
+- **Anima 프롬프팅 구조**: 단부루 소문자 태그(밑줄 대신 공백)와 간결한 자연어 장면 묘사를 `[품질] [인원] [캐릭터/작품] [포즈·구도·의상·조명]` 순으로 배치한다. [Anima 프롬프팅 가이드](https://yodayo.com/posts/7bc3e4a3-a0ed-46ea-b157-060786f15146) · [Anima 자연어 서사 팁](https://note.com/stick_gen/n/n63b608b13a80?hl=en)
+
+## 7. 유혹·화보(Alluring) 비율 & 수위 규칙
+
+유혹 카드는 `유혹구도` 태그로 센다. 카테고리는 OC 화풍에서 `유혹·그라비아`, 애니에서는 캐릭터 이름을 쓴다.
+
+| 화풍 | 목표 비율 | 현재 (`유혹구도` / 전체) |
+| --- | --- | --- |
+| **애니 (`anime`)** | **30%–35%** | `171 / 438` (**39.0%**) |
+| **반실사 (`semireal`)** | **약 20%** | `98 / 367` (**26.7%**) |
+| **카라선화 (`lineart`)** | **약 20%** | `128 / 517` (**24.8%**) |
+| **예쁜선화 (`prettyline`)** | **약 20%** | `47 / 113` (**41.6%**) |
+
+- **v27 상태**: 암시 장면 120장(화풍별 30장)을 넣어 네 화풍 모두 목표 비율을 넘었다. 비율은 일상 장면을 추가해서 다시 맞춘다. 유혹 카드를 빼서 맞추지 않는다.
+
+- **수위**: 성기 노출은 어떤 캐릭터에도 쓰지 않는다. 전후 상황을 암시하는 연출은 쓴다. 예를 들어 흩어진 옷가지, 다음 날 아침의 시트, 남자 셔츠 한 장, 숨 고르는 얼굴, 끈을 푸는 손, POV 구도가 여기에 해당한다.
+- **대상**: 유혹 카드는 원작에서 성인인 캐릭터와 성인 OC(`SERA`, `RIN`, `SENA`, `NOA`, `VERA`, `AO`, `SION`, `MINTY`, `KIRA`)에만 만든다. 원작에서 미성년자인 캐릭터(예: 아스카, 레이, 융융, 블루 아카이브 학생, 키타가와 마린)는 노출 없는 일반 장면만 쓴다.
+- **v26 추가 장면 라이브러리**: 소파 엎드린 로우 백뷰, 문틈 엿보기, 선물상자 리본, 산타 드레스 손목 리본, 비키니 끈 풀기, 팬티 허리끈에 엄지 걸기, 브라 후크 풀기, 비 오는 밤 남자 셔츠, 러그 위 애프터 씬, 막 깨어난 상기된 얼굴, 악마 코스프레, 강사 블라우스, 수영장 가장자리·상의 분실, 서프보드 가리기, 수족관 유리, 경찰 코스프레 POV, 바니슈트 침대, 스타킹 벗기, 맥주와 흘러내린 티셔츠, 책상에 기댄 니트, 탑다운 엎드림, 호텔 시트·바스로브, 피팅룸 셀카, 니트 벗기, 드레스 지퍼, 넥타이 POV, 무릎 위 POV, 침대 POV, 샤워 유리 실루엣, 노천탕 수건, 가터 고정, 네 발로 다가오기, 고양이 란제리, 발코니 시스루 슬립, 앞치마 뒤태.
+- **v27 암시 장면 라이브러리 (`암시` 태그)**: 한 것 같은데 안 했다고 우길 수 있는 장면, 문이나 커튼으로 가려 안을 모르는 장면, 빛·김·꽃다발·타월로 우연히 가린 알몸, 정체가 모호한 흰 액체가 흐르는 맨발(우유·로션·아이스크림, 정액이라고 쓰지 않는다), 혀를 내밀고 입가에 손가락 고리를 만드는 제스처. 장면 목록: 체인 걸린 호텔 문틈, 숨 죽인 전화, 김 서린 차창, 장지문 실루엣, 옷장 틈, 엘리베이터 립스틱 수습, 야근 사무실 스타킹, 아침 호텔 복도, 후드티와 목 자국, 침대 아래 바닥, 마사지 베드 수건, 앞치마 조리대, 블라인드 빛줄기, 거품 욕조, 긴 머리 가림(긴 머리 캐릭터만), 돌풍 비치타월, 꽃다발, 역광 창가 실루엣, 샤워 커튼, 풀 튜브 햇빛 반사, 시트 걸친 독서, 우유병 맨발, 로션 발바닥, 아이스크림 발등, 손가락 고리, 우유 아이스바(민티 제외), 검지 깨물기, 와인잔 두 개, 문고리에 걸린 브라, 소파 담요와 떨어진 옷, 피팅룸 신발 두 켤레, 거울 앞 어깨 자국, 계단 옷가지.
+
+## 8. 캐릭터 제약 · 금지 패턴
+
+1. **수영복 금지 캐릭터**: `REZE`(레제)와 `MAKIMA`(마키마)에는 수영복(swimsuit, bikini 등)을 쓰지 않는다.
+2. **오리지널 캐릭터(OC) DNA 보존**:
+   - `SERA`, `RIN`, `SENA`, `NOA`, `VERA`, `AO`, `SION`, `MINTY`, `KIRA`의 고정 헤어·눈색·대표 소품·팔레트를 수정하지 않는다.
+   - `MINTY`(민티)의 나이 표기는 `early-20s adult woman`이다.
+   - **카라선화 체형 (v27)**: 어린아이로 오해받지 않도록 성인 체형을 명시한다. `SION`은 `petite`를 쓰지 않고 `curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips`로 쓴다. `MINTY`는 `mature female, with a slender curvy build(frame), full bust and narrow waist`로 쓴다. 카라선화 `others`는 가슴 묘사가 없는 카드에 `a full bust, narrow waist`를 넣는다.
+   - `AO`(아오): 스포츠 금지어(`sprinter`, `athletic`, `track athlete`, `sports bra`, `running shorts`, `relay`, `stadium`) **0건** 유지.
+   - `MINTY`(민티): `tongue` 태그 전체 **정확히 2건** 유지, 앞 5개 카드에는 `tongue|fang` **0건** 유지.
+3. **비효율·미스 패턴 제거 (v22)**: 구도나 의상이 자주 무너지는 `cheerleader`, `qipao`, `windowsill`, `pavilion window`, `dutch angle` 패턴은 새 카드에 쓰지 않는다.
+4. **제목과 본문 일치**: 카드 본문을 바꿀 때는 제목·태그가 같은 장면을 가리키는지 확인한다. 여러 카드의 본문을 일괄 치환하지 않는다.
+
+## 9. 애니 → 반실사(Krea2) 자동 변환 & 매트 피부 규칙 (`src/app.js`)
+
+- `anime` 탭 카드에만 접이식 **`화풍 변환 (반실사 · 예쁜선화)`** 패널을 제공한다.
+- `convertAnimeToSemireal()`은 애니 프롬프트를 Krea2 반실사로 변환할 때 플라스틱·유분기 광택을 유발하는 태그(`luminous skin`, `translucent skin`, `glossy`, `Dazzling rim lighting` 등)를 제거하고 아래 매트 피부 앵커를 고정한다(Krea2 생성 검증 완료):
+
+```text
+natural soft matte skin with delicate organic blush, fine silky hair strands, balanced natural photography lighting, rich cinematic depth of field, no plastic sheen, no oily skin.
+```
+
+## 10. 카탈로그 현황 & CI 테스트 보호 규칙 (`tests/studio.test.mjs`)
+
+코드나 카탈로그를 수정할 때마다 아래 CI 불변 조건을 반드시 검증한다.
+
+- **작품 수 (`WORK_CATALOG`)**: **27개 작품**, 총 **438개 애니 카드** (27번째 작품 `이 멋진 세계에 축복을!` 22컷). 신규 작품 추가 시 `tests/studio.test.mjs`의 `allTargetTitles` 배열을 반드시 동기화한다.
+- **OC 카탈로그 수 (`PROMPT_CATALOG`)**: `semireal` 367컷(`sera` 160 / `sera_training` 50 / `rin` 52 / `sena` 48 / `others` 57), `prettyline` 113컷(`noa` 38 / `vera` 38 / `random` 37), `lineart` 517컷(`ao` 152 / `sion` 141 / `minty` 131 / `kira` 19 / `others` 74), `anime.others` 13컷, `korean` 20컷.
+- **CI 고정 카드 9종 절대 보호** (덮어쓰기 금지):
+  - `장송의 프리렌` (22컷): `FRIEREN01` (`/hexagonal barrier/`), `FRIEREN10` (`/wildflowers/`)
+  - `체인소 맨` (24컷): `REZE01` (`/sugar cube/`), `REZE10` (`/(?:flare|spray)/`)
+  - `젠레스 존 제로` (40컷): `ELLEN01` (`/Frost blooms along her path/`), `ELLEN10` (`/(?:tiny shark|condensation)/`)
+  - `붕괴: 스타레일` (49컷): `FIREFLY01` (`/SAM armor/`), `FIREFLY10` (`/(?:rolled map|dawn)/`)
+  - `Fate/Grand Order` (20컷): `SABER01` (`/artoria pendragon/`)
+- **인덱스·순서 보호**: `rin` 0–2번 `RIN31/33/32`, `sena` 0번 `SENA01`, `prettyline.random` 전신 순서 `['PRETTY03', 'PRETTY05', 'PRETTY08', 'PRETTY10', 'PRETTYA05', 'PRETTYA08', 'PRETTYA10', 'PRETTYA11', 'PRETTYA12', 'PRETTYA13']` 유지.
+- **배포 전 필수 체크**: `node --check src/prompts.js src/app.js tests/studio.test.mjs` 통과, 중복 ID·본문 0건, 438개 애니 카드 전체 헤더·테일 정규식 일치 확인.
