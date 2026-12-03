@@ -73,12 +73,13 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
   ]);
   assert.equal(await page.locator('#prompt-grid').evaluate(el => getComputedStyle(el).display), 'grid');
   assert.equal(await page.locator('#add-prompt-modal').isVisible(), false);
-  assert.equal(await page.locator('#prompt-grid article').count(), 118);
+  assert.equal(await page.locator('#prompt-grid article').count(), 136);
+  assert.equal(await page.locator('[data-convert-toggle]').count(), 0);
   assert.match(await card(page, 'N01').locator('.prompt-box').innerText(), /^NijiSIS, masterpiece, very aesthetic, .*shoulder-length to collarbone-length/);
 
   for (const [style, title, count] of [
-    ['semireal', /RIN/, 33], ['semireal', /Others/, 38], ['korean', /^Others$/, 20], ['lineart', /아오/, 115], ['lineart', /시온/, 106],
-    ['lineart', /민티/, 102], ['lineart', /KIRA/, 12], ['lineart', /Others/, 54]
+    ['semireal', /RIN/, 38], ['semireal', /Others/, 44], ['korean', /^Others$/, 20], ['lineart', /아오/, 133], ['lineart', /시온/, 122],
+    ['lineart', /민티/, 117], ['lineart', /KIRA/, 12], ['lineart', /Others/, 62]
   ]) {
     await selectSection(page, style, title);
     assert.equal(await page.locator('#prompt-grid article').count(), count);
@@ -134,107 +135,91 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
   await page.goto(url);
 
   const works = [
-    ['장송의 프리렌', 'FRIEREN', [/hexagonal barrier/, /wildflowers/], [/broken parapet/, /S-shaped path/]],
-    ['체인소 맨', 'REZE', [/sugar cube/, /(?:flare|spray)/], [/slow, sleepy smile/, /burst of fireworks/]],
-    ['젠레스 존 제로', 'ELLEN', [/Frost blooms along her path/, /(?:tiny shark|condensation)/], [/sliding wave of ice/, /tiny shark in the condensation/]],
-    ['붕괴: 스타레일', 'FIREFLY', [/SAM armor/, /(?:rolled map|dawn)/], [/helm plates/, /stone causeway at dawn/]]
+    ['장송의 프리렌', 'FRIEREN', [/hexagonal barrier/, /wildflowers/]],
+    ['체인소 맨', 'REZE', [/sugar cube/, /(?:flare|spray)/]],
+    ['젠레스 존 제로', 'ELLEN', [/Frost blooms along her path/, /(?:tiny shark|condensation)/]],
+    ['붕괴: 스타레일', 'FIREFLY', [/SAM armor/, /(?:rolled map|dawn)/]]
   ];
   const workTitles = works.map(([title]) => title);
-  const addedWorks = [
-    ['Fate/Grand Order', 25, ['세이버', 10, 'CINE-ALTRIA01', /Excalibur/], ['잔느 얼터', 10, 'CINE-JEANNE01', /Avenger armor/], ['이슈타르', 5, 'CINE-ISHTAR01', /Maanna/]],
-    ['신세기 에반게리온', 20, ['레이', 10, 'CINE-REI01', /Unit-00/], ['아스카', 10, 'CINE-ASUKA01', /Unit-02/]],
-    ['스파이 패밀리', 5, ['요르 포저', 5, 'CINE-YOR01', /Thorn Princess/]],
-    ['원신', 20, ['라이덴 쇼군', 5, 'CINE-RAIDEN01', /Engulfing Lightning/], ['푸리나', 5, 'CINE-FURINA01', /Opera Epiclese/], ['아를레키노', 5, 'CINE-ARLECCHINO01', /crimson moon/], ['스커크', 5, 'CINE-SKIRK01', /abyssal/]],
-    ['달링 인 더 프랑키스', 5, ['제로투', 5, 'CINE-ZEROTWO01', /sakura trees/]],
-    ['귀멸의 칼날', 10, ['코쵸우 시노부', 5, 'CINE-SHINOBU01', /wisteria/], ['칸로지 미츠리', 5, 'CINE-MITSURI01', /nichirin/]],
-    ['바이올렛 에버가든', 5, ['바이올렛 에버가든', 5, 'CINE-VIOLET01', /parasol/]],
-    ['최애의 아이', 10, ['호시노 아이', 5, 'CINE-AI01', /star highlights/], ['쿠로카와 아카네', 5, 'CINE-AKANE01', /spotlight/]],
-    ['진격의 거인', 5, ['미카사 아커만', 5, 'CINE-MIKASA01', /ODM/]],
-    ['공각기동대', 5, ['쿠사나기 모토코', 5, 'CINE-MOTOKO01', /megacity/]],
-    ['약사의 혼잣말', 5, ['마오마오', 5, 'CINE-MAOMAO01', /emerald elixir/]],
-    ['카우보이 비밥', 5, ['페이 발렌타인', 5, 'CINE-FAYE01', /jazz-noir/]],
-    ['주술회전', 10, ['젠인 마키', 5, 'CINE-MAKI01', /Split Soul Katana/], ['쿠기사키 노바라', 5, 'CINE-NOBARA01', /Shibuya/]],
-    ['명일방주', 10, ['텍사스', 5, 'CINE-TEXAS01', /Siracusan/], ['수르트', 5, 'CINE-SURTR01', /Laevateinn/]],
-    ['소드 아트 온라인', 5, ['아스나', 5, 'CINE-SAO_ASUNA01', /Lambent Light/]],
-    ['페르소나 5', 5, ['니지마 마코토', 5, 'CINE-MAKOTO01', /Johanna/]],
-    ['파이널 판타지 VII', 5, ['티파 록하트', 5, 'CINE-TIFA01', /Midgar/]],
-    ['명조: 워더링 웨이브', 15, ['장리', 5, 'CINE-CHANGLI01', /phoenix/], ['음림', 5, 'CINE-YINLIN01', /crimson lightning/], ['젠니', 5, 'CINE-ZANI01', /trench coat/]]
-  ];
-  const addedAnimeTitles = ['Fate/Grand Order', '스파이 패밀리', '원신', '귀멸의 칼날', '최애의 아이', '블루 아카이브', '봇치 더 록!', '그 비스크 돌은 사랑을 한다', '리코리스 리코일', '명조: 워더링 웨이브'];
-  const animeOnlyTitles = ['블루 아카이브', '봇치 더 록!', '그 비스크 돌은 사랑을 한다', '리코리스 리코일'];
-  const addedCineTitles = addedWorks.map(([title]) => title);
   const allTargetTitles = [
     ...workTitles,
     'Fate/Grand Order', '신세기 에반게리온', '스파이 패밀리', '원신', '달링 인 더 프랑키스',
     '귀멸의 칼날', '바이올렛 에버가든', '최애의 아이', '진격의 거인',
-    ...animeOnlyTitles,
+    '블루 아카이브', '봇치 더 록!', '그 비스크 돌은 사랑을 한다', '리코리스 리코일',
     '공각기동대', '약사의 혼잣말', '카우보이 비밥', '주술회전', '명일방주', '소드 아트 온라인', '페르소나 5', '파이널 판타지 VII', '명조: 워더링 웨이브'
   ];
-  for (const [style, ids, prefix, signature] of [
-    ['cinematic', ['CINE01', 'CINE02'], 'CINE-', /^masterpiece, very aesthetic, cinematic semi-realistic anime illustration\..*directional light, dimensional shadows/],
-    ['anime', ['ANIME01', 'ANIME02', 'ANIME03', 'ANIME04', 'ANIME05', 'ANIME06', 'ANIME07', 'ANIME08', 'ANIME09', 'ANIME10', 'ANIME11', 'ANIME12', 'ANIME13'], '', /^masterpiece, best quality, 1girl, solo,.*top-tier 2D anime illustration/]
-  ]) {
-    await selectSection(page, style, /^Others/);
-    const picker = page.getByRole('group', { name: '작품', exact: true });
-    assert.deepEqual(await picker.getByRole('button').allTextContents(),
-      style === 'cinematic' ? ['Others', ...workTitles, ...addedCineTitles] : ['Others', ...workTitles, ...addedAnimeTitles]);
-    assert.equal(await page.locator('#active-section-title').innerText(), 'Others');
-    assert.equal(await page.locator('#prompt-grid article').count(), ids.length);
-    for (const id of ids) {
-      const prompt = await card(page, id).locator('.prompt-box').innerText();
-      assert.match(prompt, /^masterpiece, /);
-      assert.doesNotMatch(prompt, /NijiSIS|SERA|1girl/);
-    }
-    await page.getByRole('button', { name: /새 프롬프트 직접 추가/ }).click();
-    assert.equal(await page.locator('#np-style').inputValue(), style);
-    assert.equal(await page.locator('#np-target').inputValue(), 'others');
-    assert.deepEqual(await page.locator('#np-target option').allTextContents(), ['Others', ...allTargetTitles, '+ 새 작품 등록']);
-    assert.equal(await page.getByLabel('작품명', { exact: true }).isVisible(), false);
-    await page.locator('#add-prompt-modal button').first().click();
 
-    for (const [title, character, animeScenes, cinematicScenes] of works) {
-      await selectSection(page, style, title);
-      assert.equal(await page.locator('#active-section-title').innerText(), title);
-      const bodies = await page.locator('#prompt-grid article .prompt-box p').allTextContents();
-      const expectedCount = style === 'cinematic'
-        ? ({ FRIEREN: 21, REZE: 21, ELLEN: 26, FIREFLY: 20 }[character] ?? 10)
-        : ({ REZE: 15, ELLEN: 25, FIREFLY: 40 }[character] ?? 10);
-      assert.equal(bodies.length, expectedCount);
-      assert.equal(new Set(bodies).size, expectedCount);
-      for (const body of bodies) assert.match(body, signature);
-      const [firstScene, lastScene] = style === 'cinematic' ? cinematicScenes : animeScenes;
-      for (const [number, scene] of [['01', firstScene], ['10', lastScene]]) {
-        const id = `${prefix}${character}${number}`;
-        assert.match(await card(page, id).locator('.prompt-box').innerText(), scene);
-      }
-      if (style === 'cinematic' && character === 'FRIEREN') {
-        assert.match(await card(page, 'CINE-FRIEREN05').locator('.prompt-box').innerText(), /mimic snaps halfway shut/);
-        assert.match(await card(page, 'CINE-FRIEREN06').locator('.prompt-box').innerText(), /extreme low close-up looks up/);
-      }
-      if (style === 'cinematic' && character === 'REZE') {
-        assert.match(await card(page, 'CINE-REZE02').locator('.prompt-box').innerText(), /looks back over one shoulder.*clear umbrella/);
-        assert.match(await card(page, 'CINE-REZE05').locator('.prompt-box').innerText(), /empty night pool/);
-      }
-    }
+  // 시네마틱 반실사는 비워둔 상태 검증
+  await selectSection(page, 'cinematic', /^Others/);
+  const picker = page.getByRole('group', { name: '작품', exact: true });
+  assert.deepEqual(await picker.getByRole('button').allTextContents(), ['Others']);
+  assert.equal(await page.locator('#active-section-title').innerText(), 'Others');
+  assert.equal(await page.locator('#prompt-grid article').count(), 0);
 
-    if (style === 'cinematic') {
-      for (const [title, totalCount, ...actors] of addedWorks) {
-        await selectSection(page, style, title);
-        assert.equal(await page.locator('#prompt-grid article').count(), totalCount);
-        for (const [name, actorCount, id, scene] of actors) {
-          await page.locator('#filter-pills').getByRole('button', { name, exact: true }).click();
-          assert.equal(await page.locator('#prompt-grid article').count(), actorCount);
-          assert.match(await card(page, id).locator('.prompt-box').innerText(), scene);
-        }
-      }
-      await selectSection(page, style, '붕괴: 스타레일');
-    }
-
-    const firstCard = card(page, `${prefix}FIREFLY01`);
-    const body = await firstCard.locator('.prompt-box').innerText();
-    await firstCard.getByRole('button', { name: '복사', exact: true }).click();
-    await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, body);
+  // 애니 일러스트 (Anima) 전체 26개 작품 + Others 13컷 검증
+  const animeSignature = /^masterpiece, best quality, very aesthetic, 1girl, solo,.*top-tier 2D anime illustration/;
+  await selectSection(page, 'anime', /^Others/);
+  assert.deepEqual(await picker.getByRole('button').allTextContents(), ['Others', ...allTargetTitles]);
+  assert.equal(await page.locator('#active-section-title').innerText(), 'Others');
+  const animeOtherIds = ['ANIME01', 'ANIME02', 'ANIME03', 'ANIME04', 'ANIME05', 'ANIME06', 'ANIME07', 'ANIME08', 'ANIME09', 'ANIME10', 'ANIME11', 'ANIME12', 'ANIME13'];
+  assert.equal(await page.locator('#prompt-grid article').count(), animeOtherIds.length);
+  for (const id of animeOtherIds) {
+    const prompt = await card(page, id).locator('.prompt-box').innerText();
+    assert.match(prompt, /^masterpiece, /);
+    assert.doesNotMatch(prompt, /NijiSIS|SERA|1girl/);
   }
+  await page.getByRole('button', { name: /새 프롬프트 직접 추가/ }).click();
+  assert.equal(await page.locator('#np-style').inputValue(), 'anime');
+  assert.equal(await page.locator('#np-target').inputValue(), 'others');
+  assert.deepEqual(await page.locator('#np-target option').allTextContents(), ['Others', ...allTargetTitles, '+ 새 작품 등록']);
+  assert.equal(await page.getByLabel('작품명', { exact: true }).isVisible(), false);
+  await page.locator('#add-prompt-modal button').first().click();
+
+  for (const [title, character, animeScenes] of works) {
+    await selectSection(page, 'anime', title);
+    assert.equal(await page.locator('#active-section-title').innerText(), title);
+    const bodies = await page.locator('#prompt-grid article .prompt-box p').allTextContents();
+    const expectedCount = { FRIEREN: 22, REZE: 24, ELLEN: 39, FIREFLY: 44 }[character] ?? 10;
+    assert.equal(bodies.length, expectedCount);
+    assert.equal(new Set(bodies).size, expectedCount);
+    for (const body of bodies) assert.match(body, animeSignature);
+    const [firstScene, lastScene] = animeScenes;
+    for (const [number, scene] of [['01', firstScene], ['10', lastScene]]) {
+      const id = `${character}${number}`;
+      assert.match(await card(page, id).locator('.prompt-box').innerText(), scene);
+    }
+  }
+
+  // FGO 재작업 15컷 및 제인 도 이식 검증
+  await selectSection(page, 'anime', 'Fate/Grand Order');
+  assert.equal(await page.locator('#prompt-grid article').count(), 18);
+  assert.match(await card(page, 'SABER01').locator('.prompt-box').innerText(), /artoria pendragon/);
+  assert.match(await card(page, 'JALTER01').locator('.prompt-box').innerText(), /jeanne d'arc/);
+  assert.match(await card(page, 'ISHTAR01').locator('.prompt-box').innerText(), /Maanna/);
+
+  // 애니 일러스트 전용 화풍 변환 (반실사 · 예쁜선화) 접이식 패널 검증
+  const jalterCard = card(page, 'JALTER01');
+  const convertBtn = jalterCard.locator('[data-convert-toggle="JALTER01"]');
+  const convertPanel = jalterCard.locator('#convert-panel-JALTER01');
+  assert.equal(await convertBtn.isVisible(), true);
+  assert.equal(await convertPanel.isVisible(), false);
+  await convertBtn.click();
+  assert.equal(await convertPanel.isVisible(), true);
+  const semirealText = await convertPanel.locator('[data-converted="semireal"]').innerText();
+  const prettyText = await convertPanel.locator('[data-converted="prettyline"]').innerText();
+  assert.match(semirealText, /^NijiSIS, masterpiece, very aesthetic, semi-realistic anime editorial illustration/);
+  assert.doesNotMatch(semirealText, /no 3D look|top-tier 2D anime illustration/);
+  assert.match(prettyText, /clean Japanese anime ink lineart illustration.*monochrome fine black ink lineart/);
+  await convertPanel.getByRole('button', { name: '반실사 복사', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, semirealText);
+  await convertPanel.getByRole('button', { name: '예쁜선화 복사', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, prettyText);
+
+  await selectSection(page, 'anime', '붕괴: 스타레일');
+  const firstCard = card(page, 'FIREFLY01');
+  const body = await firstCard.locator('.prompt-box').innerText();
+  await firstCard.getByRole('button', { name: '복사', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, body);
 
   const recipe = await page.locator('#recipe-grid').innerText();
   assert.doesNotMatch(recipe, /노바|Nova/i);
@@ -245,7 +230,6 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
   const negative = 'worst quality, low quality, jpeg artifacts, signature, sepia, fewer digits, extra digits, bad hands, bad anatomy, watermark, censored, score_1, score_2, score_3';
   await page.getByRole('button', { name: '네거티브 복사' }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, negative);
-  const firstCard = card(page, 'FIREFLY01');
   const positive = await firstCard.locator('.prompt-box').innerText();
   await firstCard.getByRole('button', { name: '복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, positive);
@@ -255,7 +239,7 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
     page.getByRole('button', { name: 'TXT 저장' }).click()
   ]);
   const exported = await readFile(await download.path(), 'utf8');
-  assert.match(exported, /^# 애니 일러스트 \(Anima\) - 붕괴: 스타레일 \(40개\)/);
+  assert.match(exported, /^# 애니 일러스트 \(Anima\) - 붕괴: 스타레일 \(44개\)/);
   assert.ok(exported.includes(`## 네거티브 프롬프트\n${negative}\n`));
   assert.ok(exported.includes(positive));
 
@@ -417,8 +401,8 @@ test('예쁜선화의 랜덤 캐릭터에서 현재 조건의 전체 프롬프�
   ]) {
     await selectSection(page, 'prettyline', tabName);
     const tabBodies = await page.locator('#prompt-grid article .prompt-box p').allTextContents();
-    assert.equal(tabBodies.length, 22);
-    assert.equal(new Set(tabBodies).size, 22);
+    assert.equal(tabBodies.length, 26);
+    assert.equal(new Set(tabBodies).size, 26);
     for (const body of tabBodies) {
       assert.match(body, /clean Japanese anime ink lineart illustration.*solid pure white background/);
       assert.match(body, palettePattern);
@@ -531,7 +515,7 @@ test('세나의 다크니스 카드 30컷을 같은 반실사 메뉴에서 찾�
   await page.goto(url);
   await selectSection(page, 'semireal', 'SENA (세나)');
   const cards = page.locator('#prompt-grid article');
-  assert.equal(await cards.count(), 30);
+  assert.equal(await cards.count(), 35);
   assert.equal(await page.locator('#active-style-badge').innerText(), '반실사 (다크니스)');
   assert.match(await page.locator('#recipe-title').innerText(), /Krea 2 다크니스/);
   assert.equal(await page.locator('#recipe-enhance-badge').isVisible(), false);
@@ -550,7 +534,7 @@ test('세나의 다크니스 카드 30컷을 같은 반실사 메뉴에서 찾�
     page.waitForEvent('download'),
     page.getByRole('button', { name: 'TXT 저장' }).click()
   ]);
-  assert.match(await readFile(await download.path(), 'utf8'), /^# 반실사 \(다크니스\) - sena \(30개\)/);
+  assert.match(await readFile(await download.path(), 'utf8'), /^# 반실사 \(다크니스\) - sena \(35개\)/);
   await selectSection(page, 'semireal', /RIN/);
   assert.match(await card(page, 'RIN31').locator('.prompt-box').innerText(), /^NijiSIS,/);
 });
@@ -582,5 +566,5 @@ test('두 탭에서 카드와 체크를 저장하고 새로고침해도 각 변�
   await page.reload();
   assert.match(await page.locator('#active-section-title').innerText(), /민티/);
   assert.equal(await added.getByRole('checkbox').isChecked(), true);
-  assert.equal(await page.locator('#prompt-grid article').count(), 103);
+  assert.equal(await page.locator('#prompt-grid article').count(), 118);
 });

@@ -67,7 +67,7 @@ const SECTIONS = {
     random: { title: "랜덤 캐릭터", summary: "화이트 배경 3색 선화 · 다양한 헤어/포인트 컬러 조합" }
   },
   cinematic: {
-    others: { title: "Others", summary: "시험용 컷과 캐릭터 미확인 컷" }
+    others: { title: "Others", summary: "필요 시 요청용 비워둠 (마스터피스 0.8 / 멜랑콜리 0.7)" }
   },
   anime: {
     others: { title: "Others", summary: "시험용 컷과 캐릭터 미확인 컷" }
@@ -318,6 +318,67 @@ function buildFullPrompt(item) {
     return `NijiSIS, masterpiece, very aesthetic, ${body}`;
   }
   return body;
+}
+
+
+function cleanAnimePromptCore(fullPrompt) {
+  return fullPrompt
+    .replace(/^masterpiece,\s*best quality,\s*very aesthetic,\s*(?:1girl,\s*solo,\s*)?/i, "")
+    .replace(/^masterpiece,\s*/i, "")
+    .replace(/top-tier 2D anime illustration,?/gi, "")
+    .replace(/modern 2025 anime illustration,?/gi, "")
+    .replace(/crisp delicate thin lineart,?/gi, "")
+    .replace(/fine wispy lineart,?/gi, "")
+    .replace(/refined soft cel and airbrush shading,?/gi, "")
+    .replace(/delicate painterly rendering,?/gi, "")
+    .replace(/soft luminous skin,?/gi, "")
+    .replace(/translucent hair highlights,?/gi, "")
+    .replace(/subtle film grain,?/gi, "")
+    .replace(/slight chromatic aberration\.?/gi, "")
+    .replace(/,?\s*no 3D look\.?/gi, "")
+    .replace(/\\\(/g, "(")
+    .replace(/\\\)/g, ")")
+    .replace(/\s*,\s*,+/g, ", ")
+    .replace(/^[,\.\s]+/, "")
+    .replace(/\s{2,}/g, " ")
+    .replace(/\s+([,.])/g, "$1")
+    .trim();
+}
+
+function convertAnimeToSemireal(fullPrompt) {
+  const core = cleanAnimePromptCore(fullPrompt);
+  return `NijiSIS, masterpiece, very aesthetic, semi-realistic anime editorial illustration, luminous translucent skin texture, fine glossy hair strands, rich cinematic depth of field, soft rim lighting. ${core}`;
+}
+
+function convertAnimeToPrettyline(fullPrompt) {
+  const core = cleanAnimePromptCore(fullPrompt)
+    .replace(/Dazzling rim lighting,?\s*/gi, "")
+    .replace(/crisp cool ambient shadows,?\s*/gi, "")
+    .replace(/floating light motes\.?\s*/gi, "")
+    .replace(/[,\.\s]+$/, "");
+  return `${PRETTY_LINEART_STYLE}, monochrome fine black ink lineart illustration, mostly uncolored pure white paper space, minimal delicate pastel accent tint only, crisp thin pen outlines, light ink hatching, zero heavy shading. ${core}, clean airy sketchbook negative space.`;
+}
+
+function toggleConvertPanel(promptId) {
+  const panel = document.getElementById(`convert-panel-${promptId}`);
+  const btn = document.querySelector(`[data-convert-toggle="${promptId}"]`);
+  if (!panel || !btn) return;
+  const isOpening = panel.hidden;
+  panel.hidden = !isOpening;
+  btn.setAttribute("aria-expanded", String(isOpening));
+  const arrow = btn.querySelector(".convert-arrow");
+  if (arrow) arrow.textContent = isOpening ? "▲ 닫기" : "▼ 열기";
+}
+
+function copyConvertedPrompt(promptId, targetStyle) {
+  const item = getCurrentPrompts().find(p => p.id === promptId);
+  if (!item) return;
+  const fullPrompt = buildFullPrompt(item);
+  const converted = targetStyle === "semireal"
+    ? convertAnimeToSemireal(fullPrompt)
+    : convertAnimeToPrettyline(fullPrompt);
+  const label = targetStyle === "semireal" ? "반실사 (니지시스)" : "예쁜선화";
+  copyText(converted, `[${item.id}] ${label} 변환 프롬프트가 복사되었습니다!`);
 }
 
 function renderPicker(id, items, selected, onSelect) {
