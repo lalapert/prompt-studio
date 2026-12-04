@@ -92,7 +92,8 @@ const STORAGE_KEYS = {
   models: "sera_studio_models_v1",
   prompts: "sera_studio_custom_prompts_v3",
   checked: "sera_studio_checked_v2",
-  adult: "sera_studio_adult_v1"
+  adult: "sera_studio_adult_v1",
+  serin: "sera_studio_serin_v1"
 };
 
 const STYLE_RECIPES = {
@@ -181,6 +182,7 @@ const state = {
   style: "semireal",
   section: "sera",
   adult: false,
+  serinOnly: false,
   lastSections: {},
   filter: "all",
   search: "",
@@ -198,7 +200,29 @@ function hasCustomPrompts(style, target, adult = state.adult) {
   return state.customPrompts.some(prompt => prompt.style === style && prompt.target === target && !!prompt.adult === adult);
 }
 
+function getSerinSections(style) {
+  const groups = SERIN_PROMPT_CATALOG[style] ?? {};
+  const characters = SERIN_CHARACTERS[style] ?? {};
+  const total = Object.values(groups).reduce((sum, list) => sum + list.length, 0);
+  const sections = {
+    all: {
+      title: `세린 · ${STYLE_RECIPES[style].label} 전체 (${total})`,
+      summary: "세린이 직접 쓴 성인 카드만 모아 봅니다.",
+      tip: "‘세린’ 토글을 끄면 기존 성인 카탈로그로 돌아갑니다."
+    }
+  };
+  for (const [id, list] of Object.entries(groups)) {
+    const meta = characters[id] ?? {};
+    sections[id] = {
+      title: `${meta.title ?? id} · ${list.length}`,
+      summary: meta.summary ?? ""
+    };
+  }
+  return sections;
+}
+
 function getSections(style, includeOtherStyles = false) {
+  if (state.adult && state.serinOnly && !includeOtherStyles) return getSerinSections(style);
   const adultOnly = state.adult && !includeOtherStyles;
   const base = adultOnly
     ? Object.fromEntries(Object.entries(SECTIONS[style]).filter(([id]) =>
@@ -270,6 +294,7 @@ function loadState() {
   state.customPrompts = readPrompts();
   state.checked = readChecks();
   state.adult = readStored(STORAGE_KEYS.adult) === true;
+  state.serinOnly = state.adult && readStored(STORAGE_KEYS.serin) === true;
 
   const saved = readStored(STORAGE_KEYS.navigation);
   if (!saved || !Object.hasOwn(SECTIONS, saved.style)) return;
@@ -305,6 +330,10 @@ function toggleMobileSidebar(force) {
 }
 
 function getPrompts(style, section) {
+  if (state.adult && state.serinOnly) {
+    const groups = SERIN_PROMPT_CATALOG[style] ?? {};
+    return section === "all" ? Object.values(groups).flat() : groups[section] ?? [];
+  }
   const target = style === "semireal" && !Object.hasOwn(SECTIONS[style], section) ? "sera" : section;
   const userAdded = state.customPrompts.filter(prompt =>
     prompt.style === style && prompt.target === target && !!prompt.adult === state.adult);
@@ -323,16 +352,48 @@ function getActiveRecipe() {
 }
 
 function checkKey(promptId) {
-  return `${state.adult ? "adult:" : ""}${state.section}_${state.style}_${promptId}`;
+  const prefix = state.adult ? (state.serinOnly ? "serin:" : "adult:") : "";
+  return `${prefix}${state.section}_${state.style}_${promptId}`;
 }
 
 function setAdultMode(adult) {
   if (adult === state.adult) return;
   state.adult = adult;
   state.filter = "all";
+  if (!adult && state.serinOnly) {
+    state.serinOnly = false;
+    writeStored(STORAGE_KEYS.serin, false);
+  }
   writeStored(STORAGE_KEYS.adult, adult);
   renderAll();
   showToast(adult ? "성인 프롬프트만 표시합니다." : "일반 프롬프트만 표시합니다.");
+}
+
+function setSerinMode(serin) {
+  if (serin && !state.adult) return;
+  if (serin === state.serinOnly) return;
+  state.serinOnly = serin;
+  state.filter = "all";
+  writeStored(STORAGE_KEYS.serin, serin);
+  if (serin) {
+    if (!SERIN_STYLES.includes(state.style)) state.style = SERIN_STYLES[0];
+    state.section = "all";
+    state.search = "";
+    const search = document.getElementById("search-input");
+    if (search) search.value = "";
+    document.getElementById("clear-search-btn")?.classList.add("hidden");
+  }
+  renderAll();
+  showToast(serin ? "세린 카드만 표시합니다." : "성인 카드 전체를 표시합니다.");
+}
+
+function renderSerinToggle() {
+  const visible = state.adult;
+  for (const button of document.querySelectorAll("[data-serin-toggle]")) {
+    button.classList.toggle("serin-visible", visible);
+    button.setAttribute("aria-checked", String(state.serinOnly));
+    button.querySelector("[data-serin-label]").textContent = state.serinOnly ? "세린 ON" : "세린 OFF";
+  }
 }
 
 function renderAdultToggle() {
@@ -343,6 +404,7 @@ function renderAdultToggle() {
 }
 
 function getVisibleStyles() {
+  if (state.adult && state.serinOnly) return SERIN_STYLES;
   return Object.keys(STYLE_RECIPES).filter(style => !state.adult || Object.keys(getSections(style)).length);
 }
 
@@ -457,7 +519,8 @@ function renderNavigation(sections) {
     targets.push(...state.customModels.map(model => [model.id, model.name]));
   }
   const pickerLabel = document.getElementById("actor-picker-label");
-  if (style === "prettyline") pickerLabel.textContent = "목록";
+  if (state.adult && state.serinOnly) pickerLabel.textContent = "캐릭터";
+  else if (style === "prettyline") pickerLabel.textContent = "목록";
   else pickerLabel.textContent = WORK_STYLES.includes(style) ? "작품" : "배우";
   renderPicker("style-picker", styles, style, selectStyle);
   renderPicker("actor-picker", targets, section, target => selectSection(style, target));
@@ -626,6 +689,7 @@ function renderPrompts() {
               <div>
                 <div class="flex flex-wrap items-center gap-1.5 mb-1">
                   <span class="font-mono text-[11px] font-bold text-slate-400">${escapeHtml(item.id)}</span>
+                  ${item.serin ? `<span class="rounded-md bg-emerald-500/15 border border-emerald-500/30 px-1.5 py-0.5 text-[10px] font-bold text-emerald-300">세린</span>` : ""}
                   ${item.isCustom ? `<span class="rounded bg-fuchsia-500/20 px-1.5 py-0.5 text-[10px] font-bold text-fuchsia-300">직접 추가</span>` : ""}
                   ${shotLabel ? `<span class="rounded-md bg-surface-800 px-1.5 py-0.5 text-[10px] text-slate-300">${shotLabel}</span>` : ""}
                   <span class="rounded-md bg-surface-800 px-1.5 py-0.5 text-[10px] text-slate-400">${escapeHtml(item.ratio)}</span>
@@ -873,6 +937,7 @@ function renderAll() {
   }
   state.lastSections[style] = state.section;
   renderAdultToggle();
+  renderSerinToggle();
   renderNavigation(sections);
   renderHeaderAndRecipe(sections[state.section]);
   renderFilters();
@@ -890,6 +955,11 @@ window.addEventListener("storage", event => {
     renderPrompts();
   } else if (event.key === STORAGE_KEYS.adult) {
     state.adult = readStored(STORAGE_KEYS.adult) === true;
+    if (!state.adult) state.serinOnly = false;
+    state.filter = "all";
+    renderAll();
+  } else if (event.key === STORAGE_KEYS.serin) {
+    state.serinOnly = state.adult && readStored(STORAGE_KEYS.serin) === true;
     state.filter = "all";
     renderAll();
   } else if (event.key === STORAGE_KEYS.prompts || event.key === STORAGE_KEYS.models) {

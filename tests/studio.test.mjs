@@ -69,7 +69,7 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
     nodes => nodes.map(node => node.getAttribute('src') ?? node.getAttribute('href'))
   );
   assert.deepEqual(assets.map(name => name.replace(/\.[a-f0-9]{12}(?=\.)/, '.hash')), [
-    './styles.hash.css', './prompts.hash.js', './prompts-adult.hash.js', './app.hash.js'
+    './styles.hash.css', './prompts.hash.js', './prompts-adult.hash.js', './prompts-serin.hash.js', './app.hash.js'
   ]);
   assert.equal(await page.locator('#prompt-grid').evaluate(el => getComputedStyle(el).display), 'grid');
   assert.equal(await page.locator('#add-prompt-modal').isVisible(), false);
@@ -615,5 +615,115 @@ test('성인 토글을 켜면 성인 카드만, 끄면 일반 카드만 보이�
   assert.notEqual(generalBody, adultBody);
   assert.match(generalBody, /tasteful non-explicit/);
   assert.doesNotMatch(generalBody, /\b(nude|naked|wearing nothing)\b/i);
+  assert.deepEqual(errors, []);
+});
+
+test('세린 카탈로그는 화풍별 100장, 총 300장이며 형식과 중복 규칙을 지킨다', async () => {
+  const files = await readdir(dist);
+  const name = files.find(file => file.startsWith('prompts-serin.') && file.endsWith('.js'));
+  assert.ok(name, 'dist에 prompts-serin 번들이 있어야 한다');
+  const source = await readFile(new URL(name, dist), 'utf8');
+  const { SERIN_PROMPT_CATALOG } = new Function(source + '; return { SERIN_PROMPT_CATALOG };')();
+  const signatures = {
+    lineart: /^masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, .+, limited pop-art palette with explosive [a-z-]+ accents, .+\.$/,
+    prettyline: /^masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, .+, clean ink contours with [a-z-]+ accent shadows, limited monochrome and [a-z-]+ color palette$/,
+    anime: /^masterpiece, best quality, very aesthetic, 1girl, solo, .+, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration\. .+\. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look\.$/
+  };
+  const cards = [];
+  for (const [style, groups] of Object.entries(SERIN_PROMPT_CATALOG)) {
+    assert.equal(Object.values(groups).flat().length, 100, `${style} 100장`);
+    for (const list of Object.values(groups)) {
+      for (const card of list) {
+        cards.push({ style, ...card });
+        assert.equal(card.serin, true);
+        assert.ok(card.tags.includes('세린'));
+        assert.match(card.body, signatures[style], card.id);
+        assert.ok(['upper', 'full', 'closeup', 'wide'].includes(card.shot), card.id);
+      }
+    }
+  }
+  assert.equal(cards.length, 300);
+  assert.equal(new Set(cards.map(card => card.id)).size, 300);
+  assert.equal(new Set(cards.map(card => card.body)).size, 300);
+  for (const card of cards) {
+    assert.doesNotMatch(card.body, /\b(?:nippl|areola|groin|crotch|pubic|genital|penis|vagina|sex|orgasm)\w*/i, card.id);
+    assert.doesNotMatch(card.body, /\b(?:petite|loli|shota|child|underage|schoolgirl)\b/i, card.id);
+    assert.doesNotMatch(card.body, /tasteful non-explicit|with opaque cups|stays in place|held closed/, card.id);
+  }
+  for (const card of cards.filter(card => card.id.startsWith('SR-LA'))) {
+    assert.doesNotMatch(card.body, /\b(?:sprinter|athletic|track athlete|sports bra|running shorts|relay|stadium)\b/i, card.id);
+  }
+  const minty = cards.filter(card => /SR-(?:LM|AM)/.test(card.id));
+  assert.ok(minty.filter(card => /tongue/i.test(card.body)).length <= Math.ceil(minty.length * 0.2));
+  assert.ok(minty.slice(0, 5).every(card => !/tongue|fang/i.test(card.body)));
+});
+
+test('성인 모드의 세린 토글은 성인일 때만 보이고 세린 카드만 100장씩 보여준다', async t => {
+  const context = await openContext(t);
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+
+  const adult = page.locator('#adult-toggle');
+  const serin = page.locator('#serin-toggle');
+  assert.equal(await serin.isVisible(), false);
+  await adult.click();
+  assert.equal(await serin.isVisible(), true);
+  assert.equal(await serin.getAttribute('aria-checked'), 'false');
+  assert.equal(await page.locator('#prompt-grid article').count(), 104);
+
+  await serin.click();
+  assert.equal(await serin.getAttribute('aria-checked'), 'true');
+  assert.match(await page.locator('#active-style-badge').innerText(), /카라선화/);
+  assert.equal(await page.locator('#prompt-grid article').count(), 100);
+  const ids = await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts();
+  assert.equal(new Set(ids).size, 100);
+  assert.ok(ids.every(id => id.startsWith('SR-')));
+  assert.equal(await page.locator('#active-section-title').innerText(), '세린 · 카라선화 전체 (100)');
+  assert.equal(await page.locator('#actor-picker').getByRole('button', { name: /아오/ }).count(), 1);
+
+  for (const [style, pattern] of [['prettyline', /예쁜선화/], ['anime', /애니 일러스트/]]) {
+    await page.locator(`#style-picker button[value="${style}"]`).click();
+    assert.match(await page.locator('#active-style-badge').innerText(), pattern);
+    assert.equal(await page.locator('#prompt-grid article').count(), 100);
+  }
+  assert.equal(await page.locator('[data-convert-toggle]').count(), 100);
+
+  await page.locator('#style-picker button[value="lineart"]').click();
+  await page.locator('#actor-picker').getByRole('button', { name: /아오/ }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 20);
+  await page.locator('#actor-picker').getByRole('button', { name: /전체/ }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 100);
+
+  const first = page.locator('#prompt-grid article').first();
+  const body = await first.locator('.prompt-box').innerText();
+  await first.getByRole('button', { name: '복사', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, body);
+
+  await page.locator('#search-input').fill('SR-LA01');
+  assert.equal(await page.locator('#prompt-grid article').count(), 1);
+  await page.locator('#clear-search-btn').click();
+
+  await page.reload();
+  assert.equal(await adult.getAttribute('aria-checked'), 'true');
+  assert.equal(await serin.getAttribute('aria-checked'), 'true');
+  assert.equal(await page.locator('#prompt-grid article').count(), 100);
+
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.reload();
+  assert.equal(await page.locator('#serin-toggle-mobile').isVisible(), true);
+  assert.equal(await page.locator('#serin-toggle').isVisible(), false);
+
+  await page.setViewportSize({ width: 1366, height: 900 });
+  await adult.click();
+  assert.equal(await serin.isVisible(), false);
+  assert.equal(await page.locator('#prompt-grid article').count(), 160);
+  await page.locator('#style-picker button[value="semireal"]').click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 170);
+
+  await adult.click();
+  assert.equal(await serin.getAttribute('aria-checked'), 'false');
   assert.deepEqual(errors, []);
 });

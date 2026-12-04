@@ -9,3 +9,9 @@ body { background-color: #0a0b0e; color: #f1f5f9; overflow-x: hidden; }
 .prompt-box::-webkit-scrollbar-thumb { background: #2d3345; border-radius: 4px; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+[data-serin-toggle] { display: none; }
+[data-serin-toggle="mobile"].serin-visible { display: inline-flex; }
+@media (min-width: 1024px) {
+  [data-serin-toggle="mobile"].serin-visible { display: none; }
+  [data-serin-toggle="desktop"].serin-visible { display: inline-flex; }
+}
