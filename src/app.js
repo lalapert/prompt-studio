@@ -794,7 +794,8 @@ function exportPrompts() {
   const list = getFilteredPrompts();
   const { label, negative } = getActiveRecipe();
   const work = state.section.startsWith("work:") ? getSections(state.style)[state.section] : undefined;
-  const section = work?.title ?? state.section;
+  const serinSection = state.adult && state.serinOnly ? getSections(state.style)[state.section]?.title : undefined;
+  const section = work?.title ?? serinSection ?? state.section;
   const lines = [`# ${label} - ${section} (${list.length}개)`, ""];
   if (negative) lines.push("## 네거티브 프롬프트", negative, "");
   for (const item of list) {
