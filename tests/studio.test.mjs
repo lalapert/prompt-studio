@@ -618,7 +618,7 @@ test('성인 토글을 켜면 성인 카드만, 끄면 일반 카드만 보이�
   assert.deepEqual(errors, []);
 });
 
-test('세린 카탈로그는 화풍별 100장, 총 300장이며 형식과 중복 규칙을 지킨다', async () => {
+test('세린 카탈로그는 기존 화풍별 100장과 신규 3화풍 각 50장, 총 450장이며 형식과 중복 규칙을 지킨다', async () => {
   const files = await readdir(dist);
   const name = files.find(file => file.startsWith('prompts-serin.') && file.endsWith('.js'));
   assert.ok(name, 'dist에 prompts-serin 번들이 있어야 한다');
@@ -627,11 +627,15 @@ test('세린 카탈로그는 화풍별 100장, 총 300장이며 형식과 중복
   const signatures = {
     lineart: /^masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, .+, limited pop-art palette with explosive [a-z-]+ accents, .+\.$/,
     prettyline: /^masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, .+, clean ink contours with [a-z-]+ accent shadows, limited monochrome and [a-z-]+ color palette$/,
-    anime: /^masterpiece, best quality, very aesthetic, 1girl, solo, .+, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration\. .+\. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look\.$/
+    anime: /^masterpiece, best quality, very aesthetic, 1girl, solo, .+, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration\. .+\. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look\.$/,
+    colorline: /^Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background\. .+\.$/,
+    ukii: /^(?:A|An|From|Shot|Framed) .+, masterpiece, very aesthetic\.$/,
+    t4444: /^(?:A|An|From|Shot|Framed) .+, masterpiece, very aesthetic\.$/
   };
+  const counts = { lineart: 100, prettyline: 100, anime: 100, colorline: 50, ukii: 50, t4444: 50 };
   const cards = [];
   for (const [style, groups] of Object.entries(SERIN_PROMPT_CATALOG)) {
-    assert.equal(Object.values(groups).flat().length, 100, `${style} 100장`);
+    assert.equal(Object.values(groups).flat().length, counts[style], `${style} ${counts[style]}장`);
     for (const list of Object.values(groups)) {
       for (const card of list) {
         cards.push({ style, ...card });
@@ -642,9 +646,9 @@ test('세린 카탈로그는 화풍별 100장, 총 300장이며 형식과 중복
       }
     }
   }
-  assert.equal(cards.length, 300);
-  assert.equal(new Set(cards.map(card => card.id)).size, 300);
-  assert.equal(new Set(cards.map(card => card.body)).size, 300);
+  assert.equal(cards.length, 450);
+  assert.equal(new Set(cards.map(card => card.id)).size, 450);
+  assert.equal(new Set(cards.map(card => card.body)).size, 450);
   for (const card of cards) {
     assert.doesNotMatch(card.body, /\b(?:nippl|areola|groin|crotch|pubic|genital|penis|vagina|sex|orgasm)\w*/i, card.id);
     assert.doesNotMatch(card.body, /\b(?:petite|loli|shota|child|underage|schoolgirl)\b/i, card.id);
@@ -656,6 +660,13 @@ test('세린 카탈로그는 화풍별 100장, 총 300장이며 형식과 중복
   const minty = cards.filter(card => /SR-(?:LM|AM)/.test(card.id));
   assert.ok(minty.filter(card => /tongue/i.test(card.body)).length <= Math.ceil(minty.length * 0.2));
   assert.ok(minty.slice(0, 5).every(card => !/tongue|fang/i.test(card.body)));
+  for (const card of cards.filter(card => card.style === 'colorline')) {
+    assert.ok(card.body.startsWith('Colorful Line Art, '), card.id);
+    assert.match(card.body, /partially colored, color trace, clean white paper background/, card.id);
+  }
+  for (const card of cards.filter(card => card.style === 'ukii' || card.style === 't4444')) {
+    assert.ok(card.body.endsWith('masterpiece, very aesthetic.'), card.id);
+  }
 });
 
 test('성인 모드의 세린 토글은 성인일 때만 보이고 세린 카드만 100장씩 보여준다', async t => {
@@ -725,5 +736,75 @@ test('성인 모드의 세린 토글은 성인일 때만 보이고 세린 카드
 
   await adult.click();
   assert.equal(await serin.getAttribute('aria-checked'), 'false');
+  assert.deepEqual(errors, []);
+});
+
+test('세린 토글에서 신규 3화풍(색연필선화 · UKIi · t4444)을 선택 · 필터 · 복사 · 내보내기한다', async t => {
+  const context = await openContext(t);
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+
+  const stylePicker = page.locator('#style-picker');
+  assert.equal(await stylePicker.getByRole('button', { name: '색연필선화', exact: true }).count(), 0);
+  await page.locator('#adult-toggle').click();
+  await page.locator('#serin-toggle').click();
+
+  const styles = [
+    ['colorline', '색연필선화', 'SR-CL', 'Colorful Line Art', 'Colorful_Line_Art_Krea2', '0.85 ~ 1.00'],
+    ['ukii', 'UKIi작가체', 'SR-UK', 'A ', '44-ukii-krea-2-base-epoch-10', '0.75 ~ 0.90'],
+    ['t4444', 't4444작가체', 'SR-TT', 'A ', 't4444-krea-2-base-epoch-10', '0.75 ~ 0.90']
+  ];
+  for (const [style, label, prefix, start, lora, strength] of styles) {
+    await page.locator(`#style-picker button[value="${style}"]`).click();
+    assert.equal(await page.locator('#active-style-badge').innerText(), label);
+    assert.equal(await page.locator('#active-section-title').innerText(), `세린 · ${label} 전체 (50)`);
+    assert.equal(await page.locator('#prompt-grid article').count(), 50);
+    const ids = await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts();
+    assert.equal(new Set(ids).size, 50);
+    assert.ok(ids.every(id => id.startsWith(prefix)));
+    const bodies = await page.locator('#prompt-grid article .prompt-box').allInnerTexts();
+    assert.ok(bodies.every(body => body.startsWith(start)), style);
+    const recipe = await page.locator('#recipe-grid').innerText();
+    assert.ok(recipe.includes(lora), style);
+    assert.ok(recipe.includes(strength), style);
+    assert.match(recipe, /Clip Skip 2/);
+    assert.equal(await page.locator('#recipe-negative').isVisible(), false);
+
+    await page.locator('#actor-picker button').nth(1).click();
+    assert.equal(await page.locator('#prompt-grid article').count(), 10);
+    const first = page.locator('#prompt-grid article').first();
+    const body = await first.locator('.prompt-box').innerText();
+    await first.getByRole('button', { name: '복사', exact: true }).click();
+    await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, body);
+  }
+
+  await page.locator('#style-picker button[value="colorline"]').click();
+  await page.locator('#actor-picker').getByRole('button', { name: /전체/ }).click();
+  await page.locator('#filter-pills').getByRole('button', { name: '전신', exact: true }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 15);
+  await page.locator('#filter-pills').getByRole('button', { name: /전체/ }).click();
+  await page.locator('#search-input').fill('SR-CL50');
+  assert.equal(await page.locator('#prompt-grid article').count(), 1);
+  await page.locator('#clear-search-btn').click();
+
+  const [download] = await Promise.all([
+    page.waitForEvent('download'),
+    page.getByRole('button', { name: 'TXT 저장' }).click()
+  ]);
+  const exported = await readFile(await download.path(), 'utf8');
+  assert.match(exported, /^# 색연필선화 - 세린 · 색연필선화 전체 \(50\) \(50개\)/);
+  assert.ok(exported.includes('### [SR-CL01]'));
+  assert.ok(!exported.includes('## 네거티브 프롬프트'));
+
+  await page.reload();
+  assert.equal(await page.locator('#style-picker button[value="colorline"]').getAttribute('aria-pressed'), 'true');
+  assert.equal(await page.locator('#prompt-grid article').count(), 50);
+
+  await page.locator('#adult-toggle').click();
+  assert.equal(await page.locator('#style-picker button[value="colorline"]').count(), 0);
+  assert.equal(await page.locator('#style-picker button[value="ukii"]').count(), 0);
   assert.deepEqual(errors, []);
 });

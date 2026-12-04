@@ -75,6 +75,7 @@ const SECTIONS = {
 };
 
 const WORK_STYLES = ["cinematic", "anime"];
+const SERIN_ONLY_STYLES = ["colorline", "ukii", "t4444"];
 const NEW_WORK_TARGET = "new-work";
 const WORKS_BY_ID = Object.fromEntries(WORK_CATALOG.map(work => [workId(work.title), work]));
 const ADULT_WORKS_BY_ID = Object.fromEntries(ADULT_WORK_CATALOG.map(work => [workId(work.title), work]));
@@ -175,6 +176,46 @@ const STYLE_RECIPES = {
     ],
     tip: "호세키 단독(카비스 OFF) + 1티어 2D 일러스트 공식(top-tier 2D anime illustration, thin lineart, subtle film grain, no 3D look)으로 3D 질감 없이 투명하고 극적인 색감이 나옵니다.",
     negative: "worst quality, low quality, jpeg artifacts, signature, sepia, fewer digits, extra digits, bad hands, bad anatomy, watermark, censored, score_1, score_2, score_3"
+  },
+  colorline: {
+    label: "색연필선화",
+    title: "Krea 2 · flyx3 Colorful Line Art 세팅",
+    items: [
+      { k: "확산 모델", v: "애니반실사(Krea2)_공식터보_NVFP4.safetensors (또는 무검열터보)" },
+      { k: "CLIP / VAE", v: "qwen3vl_4b_fp8_scaled · 애니(Anima)전용_색감보정VAE" },
+      { k: "화풍 LoRA", v: "Colorful_Line_Art_Krea2.safetensors (0.85 ~ 1.00)" },
+      { k: "화질미감강화_마스터피스", v: "0.80 ~ 1.00" },
+      { k: "감성색감_멜랑콜리", v: "0.00 ~ 0.40 (여백 강조 시 OFF)" },
+      { k: "스텝 / CFG / 샘플러", v: "8 steps · CFG 1.0 · euler / simple · Clip Skip 2" },
+      { k: "해상도", v: "2:3 (832×1248) · 1.0 MP" }
+    ],
+    tip: "트리거 워드 Colorful Line Art를 맨 앞에 두고, partially colored, color trace, clean white paper background로 여백을 살립니다. 네거티브는 쓰지 않습니다."
+  },
+  ukii: {
+    label: "UKIi작가체",
+    title: "Krea 2 Turbo · 44_UKIi (Shiiro's Styles) 세팅",
+    items: [
+      { k: "확산 모델", v: "애니반실사(Krea2)_공식터보_NVFP4.safetensors (또는 무검열터보)" },
+      { k: "화풍 LoRA", v: "44-ukii-krea-2-base-epoch-10.safetensors (0.75 ~ 0.90)" },
+      { k: "화질미감강화_마스터피스", v: "0.90 ~ 1.10" },
+      { k: "감성색감_멜랑콜리", v: "0.50 ~ 0.70" },
+      { k: "스텝 / CFG / 샘플러", v: "8 steps · CFG 1.0 · euler / simple · Clip Skip 2" },
+      { k: "해상도", v: "2:3 (832×1248) · 1.0 MP" }
+    ],
+    tip: "트리거 워드 없이 카메라 위치부터 쓰는 자연어 서술로, 문장 끝을 masterpiece, very aesthetic.로 맺습니다. 네거티브는 쓰지 않습니다."
+  },
+  t4444: {
+    label: "t4444작가체",
+    title: "Krea 2 Turbo · t4444 (Shiiro's Styles) 세팅",
+    items: [
+      { k: "확산 모델", v: "애니반실사(Krea2)_공식터보_NVFP4.safetensors (또는 무검열터보)" },
+      { k: "화풍 LoRA", v: "t4444-krea-2-base-epoch-10.safetensors (0.75 ~ 0.90)" },
+      { k: "화질미감강화_마스터피스", v: "0.90 ~ 1.10" },
+      { k: "감성색감_멜랑콜리", v: "0.50 ~ 0.70" },
+      { k: "스텝 / CFG / 샘플러", v: "8 steps · CFG 1.0 · euler / simple · Clip Skip 2" },
+      { k: "해상도", v: "2:3 (832×1248) · 1.0 MP" }
+    ],
+    tip: "트리거 워드 없이 카메라부터 쓰는 자연어 서술에 회화적 배경 묘사를 더하고, 문장 끝을 masterpiece, very aesthetic.로 맺습니다. 네거티브는 쓰지 않습니다."
   }
 };
 
@@ -225,9 +266,9 @@ function getSections(style, includeOtherStyles = false) {
   if (state.adult && state.serinOnly && !includeOtherStyles) return getSerinSections(style);
   const adultOnly = state.adult && !includeOtherStyles;
   const base = adultOnly
-    ? Object.fromEntries(Object.entries(SECTIONS[style]).filter(([id]) =>
+    ? Object.fromEntries(Object.entries(SECTIONS[style] ?? {}).filter(([id]) =>
       ADULT_PROMPT_CATALOG[style]?.[id]?.length || hasCustomPrompts(style, id)))
-    : SECTIONS[style];
+    : SECTIONS[style] ?? {};
   if (!WORK_STYLES.includes(style)) return base;
 
   const sections = { ...base };
@@ -297,7 +338,7 @@ function loadState() {
   state.serinOnly = state.adult && readStored(STORAGE_KEYS.serin) === true;
 
   const saved = readStored(STORAGE_KEYS.navigation);
-  if (!saved || !Object.hasOwn(SECTIONS, saved.style)) return;
+  if (!saved || !Object.hasOwn(STYLE_RECIPES, saved.style)) return;
   state.style = saved.style;
   state.section = typeof saved.section === "string" ? saved.section : undefined;
 }
@@ -348,7 +389,7 @@ function getCurrentPrompts() {
 }
 
 function getActiveRecipe() {
-  return SECTIONS[state.style][state.section]?.recipe ?? STYLE_RECIPES[state.style];
+  return SECTIONS[state.style]?.[state.section]?.recipe ?? STYLE_RECIPES[state.style];
 }
 
 function checkKey(promptId) {
@@ -405,7 +446,8 @@ function renderAdultToggle() {
 
 function getVisibleStyles() {
   if (state.adult && state.serinOnly) return SERIN_STYLES;
-  return Object.keys(STYLE_RECIPES).filter(style => !state.adult || Object.keys(getSections(style)).length);
+  return Object.keys(STYLE_RECIPES).filter(style => !SERIN_ONLY_STYLES.includes(style)
+    && (!state.adult || Object.keys(getSections(style)).length));
 }
 
 function buildFullPrompt(item) {

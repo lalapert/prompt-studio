@@ -5585,6 +5585,2859 @@ const SERIN_PROMPT_CATALOG = {
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, silver-white hair, bob cut, blunt bangs, cyan eyes, choker, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Backstage at a concert hall, she stands in the wings with a sheaf of sheet music against her chest and one hand parting the curtain, a black concert dress with a high neck and bare shoulders, the lit stage and a grand piano beyond the gap, hard stage light edging her silhouette, her head turned toward the audience with a held breath. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ]
+  },
+  "colorline": {
+    "ao": [
+      {
+        "id": "SR-CL01",
+        "title": "아오 색연필 01 · 미술관 아트리움 난간 위에서 내려다본 라텍스 지퍼",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "AO",
+          "L4",
+          "유혹구도",
+          "미술관",
+          "난간",
+          "라텍스",
+          "로우앵글"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A steep low angle from the marble floor of a museum atrium looks up past the glass balustrade as Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, leans over the rail with both forearms on the glass and one heel hooked on the lower bar, a glossy black latex zip-front catsuit pulled open to the sternum with the tab hanging, her ponytail falling through the gap, cobalt-blue pencil strokes running down the zipper teeth and the loose ends of her hair while the atrium behind stays in clean white space, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL02",
+        "title": "아오 색연필 02 · 스튜디오 스카이라이트 아래 종이 더미 위 젖은 셔츠",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "AO",
+          "L4",
+          "유혹구도",
+          "스튜디오",
+          "젖은셔츠",
+          "탑다운"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Shot from directly overhead through an open skylight, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, lies back across a drift of loose drawing paper with one arm above her head, a soaked white shirt clinging translucent to her collarbone and ribs and falling open past her waist, water pooling in a thin clear film across the pages under her hip, her eyes half closed and lips parted, cobalt-blue pigment bleeding from her wet ponytail into the paper edge while her skin stays drawn in bare pencil line, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL03",
+        "title": "아오 색연필 03 · 백스테이지 복도 문틀에 기대어 코트를 흘린 와이드",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "AO",
+          "L4",
+          "유혹구도",
+          "백스테이지",
+          "코트",
+          "와이드"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A wide-angle view down a narrow backstage corridor frames a lit doorway as Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, pauses in the frame with one shoulder against the jamb and an oversized black coat sliding off both arms, a lace-trimmed black bodysuit and a garter strap showing where the coat falls away, one heel dangling from her fingers, cobalt-blue accents picked out on the doorway trim and her ear cuffs while the corridor walls remain bare white, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL04",
+        "title": "아오 색연필 04 · 목걸이를 두 손가락으로 당기는 땀방울 클로즈업",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "AO",
+          "L4",
+          "유혹구도",
+          "클로즈업",
+          "목걸이",
+          "땀"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Framed tight from her jaw to her collarbone, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, tips her chin up and hooks two fingers under the thin blue band at her throat, a bead of sweat sliding from her jaw into the hollow of her neck, one strand of dark hair stuck to her cheek, her eyes dropped halfway with a slow sideways look, cobalt-blue washed over her irises and the taut band while her skin and hair stay in pencil line, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL05",
+        "title": "아오 색연필 05 · 고가 거울 앞 등지퍼를 반쯤 올린 드레스",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "AO",
+          "L4",
+          "유혹구도",
+          "거울",
+          "드레스",
+          "지퍼"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Framed from mid-thigh up in an antique standing mirror, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, looks over her shoulder into the glass while her free hand drags a back zipper up to the middle of her spine, a wine-dark slip dress still open in a long V below her shoulder blades, her other forearm pressed across the front to hold the bodice, a single drop of sweat at the small of her back, cobalt-blue traced along the zipper pull and the mirror frame while the room behind her is left as blank paper, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL06",
+        "title": "아오 색연필 06 · 물감 묻은 작업실 바닥에 쪼그려 귀걸이를 줍는",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "AO",
+          "L4",
+          "유혹구도",
+          "작업실",
+          "쪼그려앉기",
+          "스타킹"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A low three-quarter view across a paint-splattered studio floor catches Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, crouched on her heels to pick up a fallen earring, one knee lifting a sheer black stocking tight over her thigh as a garter strap pulls across the back of it, a loose charcoal shirt slipping off one shoulder and a pair of cobalt-blue heeled boots kicked aside, her head tilted down and her eyes lifted to the camera, cobalt-blue pigment pooled in a jar beside her sneaker, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL07",
+        "title": "아오 색연필 07 · 코발트 스파이럴 눈동자와 눈썹 위로 흐른 연필선",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "AO",
+          "L3",
+          "클로즈업",
+          "눈",
+          "연필선"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. An extreme close-up holds one eye of Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, as a single strand of dark hair falls across the iris and her lashes lower in a slow blink, the spiral of her pupil drawn in unbroken cobalt circles while the skin around it is left as bare paper with a few crosshatched shadows, a soft smudge of graphite at the outer corner, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL08",
+        "title": "아오 색연필 08 · 투명 우산 아래 빗속에서 젖어 붙은 흰 셔츠",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "AO",
+          "L4",
+          "유혹구도",
+          "비",
+          "우산",
+          "젖은셔츠"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A long lens from across the wet street frames Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, under a clear vinyl umbrella with one hand on the handle and the other pushing her wet hair back, a white shirt soaked through and stuck to the curve of her chest and waist, a black high-waisted skirt and a thin strap showing at her hip, rain beaded on the umbrella and running down her jaw, cobalt-blue drawn into the puddles and the umbrella ribs while the street stays white, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL09",
+        "title": "아오 색연필 09 · 라텍스 펜슬 스커트 뒷모습과 벽에 짚은 손",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "AO",
+          "L5",
+          "유혹구도",
+          "라텍스",
+          "뒷모습",
+          "스커트"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A low rear three-quarter view places Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, with one palm flat on a white gallery wall and her hips pushed back, a glossy black latex pencil skirt split high at the back over sheer stockings and a garter, a cropped knit shoved up under her arms, her head turned so her profile and one eye catch the light, the long shine of the latex traced in cobalt-blue pencil while the wall and floor are empty paper, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL10",
+        "title": "아오 색연필 10 · 해질녘 옥상 바람에 트렌치코트가 열린 와이드",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "AO",
+          "L4",
+          "유혹구도",
+          "옥상",
+          "바람",
+          "트렌치"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A wide angle from the far corner of a rooftop frames Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, standing at the parapet as the wind throws her trench coat open to the sides, a black lace bodysuit and a thigh strap beneath it, one hand holding the coat collar and the other braced on the concrete, her ponytail streaming sideways, the city skyline reduced to a few cobalt-blue pencil rooftops against blank white sky, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      }
+    ],
+    "sion": [
+      {
+        "id": "SR-CL11",
+        "title": "시온 색연필 11 · 호텔 복도 얼음 기계 앞 실크 로브가 흘러내린",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "SION",
+          "L4",
+          "유혹구도",
+          "호텔",
+          "로브",
+          "로우앵글"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A low angle from the hotel corridor carpet looks up as Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, fills a glass with ice in her room doorway, a silver satin robe slipping off one shoulder and hanging loose to her thigh, one bare foot crossed over the other, her head turned back toward the corridor with a cool unreadable stare, ice-cyan strokes only on the ice bucket and the robe tie while the walls stay paper, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL12",
+        "title": "시온 색연필 12 · 암실 작업대 위 사진 더미에 누운 탑다운",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "SION",
+          "L4",
+          "유혹구도",
+          "암실",
+          "사진",
+          "탑다운"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Shot straight down from above the darkroom bench, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, lies back across a scatter of drying prints with one arm above her head, a black ribbed tank top pulled up to her ribs and a pair of dark shorts, water still beading on her collarbone from the sink, her eyes closed and her mouth soft, ice-cyan lines traced along the photo edges and the hanging clips while her body remains in clean pencil outline, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL13",
+        "title": "시온 색연필 13 · 유리창에 손바닥을 대고 입김을 뿜는 클로즈업",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "SION",
+          "L4",
+          "유혹구도",
+          "유리창",
+          "입김",
+          "클로즈업"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Framed tight on her face and one raised hand, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, presses her palm flat against a cold window and breathes a fog circle across the glass, her reflection ghosting beside her real face, the collar of an oversized shirt falling away from one shoulder, ice-cyan drawn only into the fog ring and the tips of her fingers while the pane stays blank, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL14",
+        "title": "시온 색연필 14 · 욕조 가장자리에 걸터앉아 타월이 흘러내린",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "SION",
+          "L5",
+          "유혹구도",
+          "욕조",
+          "타월",
+          "젖은머리"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A slightly low angle from the bathroom tiles holds Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, perched on the rim of a tub with both knees drawn up, a white towel tucked under one arm and sliding low across her chest, wet silver hair stuck to her cheek and neck, steam curling around the faucet, her chin resting on one knee and her eyes fixed on the camera, ice-cyan only in the steam and the water line while tile and skin stay white pencil, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL15",
+        "title": "시온 색연필 15 · 도서관 사다리 위에서 내려다보는 펜슬 스커트",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "SION",
+          "L4",
+          "유혹구도",
+          "도서관",
+          "사다리",
+          "스커트"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A low angle from the aisle floor looks up a rolling library ladder as Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, stands three rungs up with one hand on the shelf and a book forgotten against her hip, a gray pencil skirt slit high at the side and a white blouse tucked loose, her legs in sheer stockings with one heel hooked behind the rung, she looks down past her shoulder with a flat cool gaze, ice-cyan traced on the ladder rails and the book spine while the shelves fade to white, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL16",
+        "title": "시온 색연필 16 · 한밤중 냉동 코너 퍼퍼 안의 슬립 드레스",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "SION",
+          "L4",
+          "유혹구도",
+          "마트",
+          "퍼퍼",
+          "슬립"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A wide view down an empty supermarket aisle at night frames Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, standing in the open door of a freezer case with a long puffer coat hanging off both shoulders and a black satin slip dress underneath, one hand resting on the fogged glass, cold blue light from the shelves drawing a hard line across her thigh, ice-cyan strokes only on the freezer glow and the frozen packaging while the aisle stays blank paper, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL17",
+        "title": "시온 색연필 17 · 입술에 얼음을 대고 녹은 물이 턱으로 흐르는",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "SION",
+          "L4",
+          "유혹구도",
+          "얼음",
+          "클로즈업",
+          "물방울"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A tight frame from her collarbone to her eyes, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, holds a clear ice cube against her lower lip with two fingers, a thin run of meltwater sliding down her chin and throat, her eyes half lidded and her breath visible, ice-cyan collected in the cube and along the wet trail while her face stays in fine graphite, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL18",
+        "title": "시온 색연필 18 · 아이스링크 벤치에서 스케이트 끈을 묶는",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "SION",
+          "L4",
+          "유혹구도",
+          "아이스링크",
+          "스케이트",
+          "겨울"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A low angle from the rink barrier looks up at Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, bent over the bench lacing a white skate, a short wrap coat open over a black leotard cut high on the hip and sheer tights, the blade catching a hard spark of light, her hair falling forward and her eyes lifting, ice-cyan only in the blade shine and the scratched ice beyond, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL19",
+        "title": "시온 색연필 19 · 하얀 종이 깔린 침대 위 오버셔츠와 허벅지 스타킹",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "SION",
+          "L5",
+          "유혹구도",
+          "침대",
+          "오버셔츠",
+          "스타킹"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A low side view across a bed covered in blank white sheets finds Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, kneeling upright with her weight on one hip, an oversized white shirt hanging off one shoulder and falling to mid-thigh, sheer black thigh-highs and a thin lace garter band showing beneath the hem, one hand pushing her hair from her eyes, the sheet creased in sharp pencil folds around her knees, ice-cyan only on the garter clasp while the rest is bare line, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL20",
+        "title": "시온 색연필 20 · 눈 내리는 발코니 시스루 커튼 역광 실루엣",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "SION",
+          "L5",
+          "유혹구도",
+          "발코니",
+          "눈",
+          "시스루"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A wide shot from inside a dark room frames Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, standing behind a sheer curtain on a snowy balcony with one hand holding the fabric at her waist, her body reading as a soft silhouette through the gauze and one bare leg stepping forward, snow drifting past the rail outside, the winter light drawing her outline in a single dark line while the room is white paper and the snow is dotted ice-cyan, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      }
+    ],
+    "minty": [
+      {
+        "id": "SR-CL21",
+        "title": "민티 색연필 21 · 빈 물놀이장 가장자리 위로 몸을 숙인 로우앵글",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "MINTY",
+          "L4",
+          "유혹구도",
+          "물놀이장",
+          "로우앵글",
+          "비키니"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A worm's-eye view from inside an empty tiled pool looks up as Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, drapes herself over the inflatable rim with both forearms hanging down and one knee hooked over the edge, a mint-green high-waisted bikini and a thin gold chain at her waist, water beading on her stomach and dripping from her buns, her grin upside down to the camera with a small fang showing, mint-green pencil strokes only in the water ring and the bikini while the tiles stay white, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL22",
+        "title": "민티 색연필 22 · 온실 피크닉 매트 위 오버셔츠 탑다운",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "MINTY",
+          "L3",
+          "온실",
+          "피크닉",
+          "탑다운"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Shot from overhead through the glass roof of a greenhouse, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, sprawls on a checked picnic blanket with one arm behind her head and a paper fan resting on her stomach, an oversized striped shirt unbuttoned over a mint camisole and denim shorts, her eyes closed in a lazy smile, the leaves and vines above reduced to a few mint-green pencil outlines while the blanket stays white, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL23",
+        "title": "민티 색연필 23 · 탄산캔을 볼에 대고 웃는 송곳니 클로즈업",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "MINTY",
+          "L3",
+          "클로즈업",
+          "송곳니",
+          "탄산"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A close frame from her shoulders to her eyes catches Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, pressing a cold soda can to one cheek and squinting with a wide grin, one small fang biting her lower lip, condensation running down the can onto her fingers, a loose tank strap sliding off her shoulder, the can and her irises picked out in mint-green pencil while her face is left almost entirely in line, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL24",
+        "title": "민티 색연필 24 · 게임센터 부스 커튼을 반쯤 걷고 내다보는",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "MINTY",
+          "L4",
+          "유혹구도",
+          "게임센터",
+          "부스",
+          "커튼"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A straight-on frame from outside the booth as Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, leans out through a half-drawn curtain with one knee on the bench seat, a cropped knit top riding up and a pleated skirt hiked high, her thigh pressed to the curtain edge and one hand holding it back, a plastic token between her teeth and a mischievous sideways look, mint-green drawn only on the curtain underside and the token, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL25",
+        "title": "민티 색연필 25 · 편의점 계단에 앉아 후드티만 걸친 밤",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "MINTY",
+          "L4",
+          "유혹구도",
+          "편의점",
+          "후드티",
+          "밤"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A low angle from the pavement looks up at Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, sitting on the step outside a convenience store with both knees together and an oversized hoodie pulled down over them, bare thighs disappearing into sheer socks, a melting ice pop held loosely in one hand, the store light behind her making a flat white halo, mint-green only on the ice pop and the door sticker, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL26",
+        "title": "민티 색연필 26 · 빨래방 돌아가는 세탁기 위에 앉아",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "MINTY",
+          "L4",
+          "유혹구도",
+          "빨래방",
+          "세탁기",
+          "와이드"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A wide view down a row of washing machines frames Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, sitting cross-legged on top of a running machine with an oversized tee bunched at her hips and bare legs dangling, one hand braced behind her and the other holding a plastic basket, her head tipped back with a lazy grin, the round doors and spinning drums drawn in mint-green circles while the laundromat walls stay blank, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL27",
+        "title": "민티 색연필 27 · 거울 천장을 올려다보는 탑다운 클로즈업",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "MINTY",
+          "L4",
+          "유혹구도",
+          "거울",
+          "탑다운",
+          "클로즈업"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Looking straight down into a ceiling mirror, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, lies on her back with her head tipped over the edge of the bed and her eyes rolled up to meet her own reflection, a camisole strap slipped down one arm and her collarbone flushed pink, a hand lifted beside her cheek making a small circle with thumb and finger, mint-green only on the sticker and her nails while the reflection stays fine pencil, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL28",
+        "title": "민티 색연필 28 · 침대 위 전구줄에 엉킨 캐미솔 차림",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "MINTY",
+          "L4",
+          "유혹구도",
+          "전구",
+          "침대",
+          "캐미솔"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A slight low angle from the foot of the bed catches Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, tangled in a strand of small fairy lights that loop over one shoulder and across her waist, a black camisole pulled off one shoulder and a loose cardigan falling behind her, her back arched as she reaches up to free the wire, laughing with her lips parted, mint-green drawn into the bulbs and the wire while the bedding stays white, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL29",
+        "title": "민티 색연필 29 · 스케이트파크 크롭탑에 흘러내린 진, 땀",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "MINTY",
+          "L4",
+          "유혹구도",
+          "스케이트파크",
+          "크롭탑",
+          "땀"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A low angle from the lip of a concrete bowl looks up as Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, stands at the coping with a skateboard balanced on her hip and a cropped tank stuck to her back with sweat, low-slung jeans slipping to show one hip bone and the band of a mint thong, her free hand pushing her buns back, a bright challenging grin, mint-green only on the skateboard wheels and the thong band, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL30",
+        "title": "민티 색연필 30 · 옥상 풀 사다리 위 원피스 수영복 지퍼",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "MINTY",
+          "L4",
+          "유혹구도",
+          "옥상",
+          "수영복",
+          "사다리"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A wide angle from across a rooftop pool frames Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, halfway up the pool ladder with one foot on a rung and the other still in the water, a front-zip mint one-piece pulled down to the middle of her chest and a towel over one shoulder, water streaming off her legs onto the coping, her head turned back with a wink, mint-green only in the water and the suit while the sky and deck stay white paper, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      }
+    ],
+    "noa": [
+      {
+        "id": "SR-CL31",
+        "title": "노아 색연필 31 · 리스닝 바 레코드 크레이트 앞 로우앵글",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "NOA",
+          "L4",
+          "유혹구도",
+          "바",
+          "레코드",
+          "로우앵글"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A low angle from the floor of a dim listening bar looks up as Noa, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, crouches over a crate of records with one knee on the floor and an LP held up by its edge, a black leather jacket slipping off both shoulders over a sheer black mesh top and a satin bralette, a low-slung leather skirt splitting over her thigh, her eyes lifted over the sleeve, cobalt-blue only on the record label and the bar glass behind, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL32",
+        "title": "노아 색연필 32 · 검은 새틴 시트 위 블레이저가 벌어진 탑다운",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "NOA",
+          "L5",
+          "유혹구도",
+          "새틴",
+          "블레이저",
+          "탑다운"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Shot from directly above a black satin bed, Noa, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, lies with her hair fanned out across the pillow and one arm thrown above her head, an oversized black blazer fallen open to her waist and a lace bralette beneath, her hip and one long leg exposed where the sheet has slipped, eyes half open and lips parted, cobalt-blue drawn only into the sheen of the satin and her irises while the rest is white paper and line, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL33",
+        "title": "노아 색연필 33 · 유리잔 립스틱 자국과 비친 얼굴 클로즈업",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "NOA",
+          "L4",
+          "유혹구도",
+          "유리잔",
+          "립스틱",
+          "클로즈업"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Framed close across a low table, Noa, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, tips a heavy tumbler to her lips and watches the camera over the rim, a dark plum lip print already drying on the glass, her other hand loose around the base, the neckline of a silk slip fallen off one shoulder, cobalt-blue only in the glass reflection and her eyes while her mouth stays graphite, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL34",
+        "title": "노아 색연필 34 · 재단사 거울 앞 목에 줄자를 두른 셔츠",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "NOA",
+          "L4",
+          "유혹구도",
+          "재단",
+          "거울",
+          "셔츠"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A straight-on view through a tailor's triple mirror repeats Noa, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, with a measuring tape looped around her neck and hanging down between the open halves of a white shirt, one hand pinning the fabric at her waist and the other holding the tape end at her hip, a pencil skirt unzipped at the back, her chin lifted and her eyes on her own reflection, cobalt-blue only on the tape markings and the mirror seam, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL35",
+        "title": "노아 색연필 35 · 비 젖은 골목 슬립 드레스와 스타킹",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "NOA",
+          "L4",
+          "유혹구도",
+          "비",
+          "골목",
+          "슬립"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A low angle from the wet cobbles looks up as Noa, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, walks toward the camera under a black slip dress soaked through and clinging to her thighs, a thin coat held over one shoulder and sheer stockings dark with rain, her wet hair pushed back from her face, puddles breaking the streetlight into cobalt-blue shards while the walls stay blank paper, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL36",
+        "title": "노아 색연필 36 · 텅 빈 영화관 앞좌석에 발을 올린 와이드",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "NOA",
+          "L4",
+          "유혹구도",
+          "영화관",
+          "와이드",
+          "슬립"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A wide view down an empty cinema row frames Noa, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, alone in the middle of the row with both feet propped on the seat ahead, a satin slip dress riding high on her thighs and a jacket pooled behind her shoulders, a paper cup balanced on the armrest and one arm draped over the back, the screen light cutting a flat white band across her, cobalt-blue only on the aisle lights and the screen edge, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL37",
+        "title": "노아 색연필 37 · 은색 체인 귀걸이를 이로 물고 올려다보는",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "NOA",
+          "L4",
+          "유혹구도",
+          "귀걸이",
+          "클로즈업",
+          "체인"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A tight frame from her jaw to her collarbone holds Noa, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, with her head tilted back and a thin silver chain earring caught between her teeth, her hair falling away from her neck, a black lace collar and the open collar of a shirt beneath, one hand lifting the chain's other end, her eyes looking straight down the lens, cobalt-blue only on the chain and the spiral of her iris, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL38",
+        "title": "노아 색연필 38 · 분장실에서 코르셋 끈을 당기는 등",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "NOA",
+          "L5",
+          "유혹구도",
+          "분장실",
+          "코르셋",
+          "등"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Framed from behind at hip height, Noa, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, twists to pull a black corset's laces tight at her waist, her bare back arched and shoulders drawn together, the corset open down the spine, a slip skirt loose at her hips, her face turned so one eye finds the camera over her shoulder, cobalt-blue only on the lace tips and the mirror bulb, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL39",
+        "title": "노아 색연필 39 · 가죽 소파에 무릎 꿇고 등지퍼가 열린",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "NOA",
+          "L5",
+          "유혹구도",
+          "소파",
+          "지퍼",
+          "아치"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A low side view across a worn leather sofa catches Noa, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, kneeling with her back arched and one hand on the sofa back, a black satin dress unzipped from the neck to the base of her spine and sliding off her shoulders, a garter strap and stocking top showing where the fabric parts at her hip, her head dropped back and her lips open, cobalt-blue only on the zipper teeth and the window behind, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL40",
+        "title": "노아 색연필 40 · 자정 풀사이드 젖은 머리와 시스루 커버업",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "NOA",
+          "L4",
+          "유혹구도",
+          "풀사이드",
+          "밤",
+          "시스루"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A wide shot across a midnight pool deck frames Noa, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, standing at the water's edge with a sheer black cover-up clinging wet to her body and dripping at the hem, a swimsuit dark beneath it, one hand wringing water from her hair, the pool surface holding a single cobalt-blue reflection while the loungers and sky stay white, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      }
+    ],
+    "vera": [
+      {
+        "id": "SR-CL41",
+        "title": "베라 색연필 41 · 곡선 계단 꼭대기에서 흘러내린 슬릿 드레스",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "VERA",
+          "L4",
+          "유혹구도",
+          "계단",
+          "드레스",
+          "로우앵글"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A steep low angle from the parquet floor looks up a curved staircase as Vera, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, pauses on the top step with one hand on the banister and a floor-length emerald silk dress split to the thigh, the slit falling open over a bare leg and a strappy heel, her chin high and her gaze cool, emerald-green drawn only into the dress and the hall lamp while the marble stays white, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL42",
+        "title": "베라 색연필 42 · 퍼 러그 위 실크 로브가 벌어진 탑다운",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "VERA",
+          "L6",
+          "유혹구도",
+          "러그",
+          "로브",
+          "탑다운"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Shot from directly overhead onto a pale fur rug, Vera, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, lies on one hip with an emerald silk robe fallen open along her side and a thin gold chain across her waist, her hair spread in a pale fan, one knee drawn up to hide the front of her body while her bare back and shoulder curve toward the camera, her eyes closed and lips softly parted, emerald-green only on the robe and her earrings, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL43",
+        "title": "베라 색연필 43 · 귀에 에메랄드 드롭을 대보는 클로즈업",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "VERA",
+          "L3",
+          "클로즈업",
+          "이어링",
+          "에메랄드"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Framed tight on her profile, Vera, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, lifts an emerald drop earring to her lobe with two fingers, her hair gathered behind her ear and her gaze dropped to the side, the necklace resting in the hollow of her throat, emerald-green only in the gem and her iris while her skin and hair remain line on white, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL44",
+        "title": "베라 색연필 44 · 그랜드피아노 뚜껑에 등을 기댄 백리스 드레스",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "VERA",
+          "L5",
+          "유혹구도",
+          "피아노",
+          "백리스",
+          "아치"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A low angle from the piano bench looks up as Vera, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, leans back against the closed lid with both elbows behind her and her back arched, a black backless dress falling away from her spine and gathering at her waist, her hair spilling over one shoulder, one heel hooked on the bench, emerald-green only on a ring and the sheet music edge, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL45",
+        "title": "베라 색연필 45 · 호텔 창가 도시 불빛 앞 등지퍼가 열린 드레스",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "VERA",
+          "L4",
+          "유혹구도",
+          "호텔",
+          "창가",
+          "지퍼"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A low rear three-quarter view from the hotel carpet frames Vera, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, standing at the window with one hand on the frame, an emerald dress unzipped to the small of her back and hanging open in a long V, a sheer stockinged leg stepping out of the fallen hem, her head turned so her profile is dark against the city, emerald-green only in the dress and the window lights, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL46",
+        "title": "베라 색연필 46 · 온실 고사리 사이 젖은 흰 셔츠와 에메랄드 목걸이",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "VERA",
+          "L4",
+          "유혹구도",
+          "온실",
+          "젖은셔츠",
+          "와이드"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A wide shot through hanging ferns frames Vera, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, standing under a fine mist with a soaked white shirt stuck to her chest and waist and unbuttoned to the navel, a dark green skirt and the emerald pendant resting on her damp skin, one hand holding a watering can and the other pushing wet hair back, emerald-green only in the foliage and the necklace while the glasshouse stays white, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL47",
+        "title": "베라 색연필 47 · 샴페인 잔을 쇄골에 대고 흐르는 한 방울",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "VERA",
+          "L4",
+          "유혹구도",
+          "샴페인",
+          "쇄골",
+          "클로즈업"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A tight frame across her bare shoulder and throat holds Vera, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, pressing the cold rim of a coupe glass to her collarbone, a single drop sliding from the glass onto her skin, the neckline of a black gown fallen off one shoulder, her eyes lowered with a faint smile, emerald-green only in the glass stem and her eyes, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL48",
+        "title": "베라 색연필 48 · 극장 박스석 오페라 장갑과 흘러내린 드레스",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "VERA",
+          "L4",
+          "유혹구도",
+          "극장",
+          "오페라장갑",
+          "박스석"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A low angle from the theatre aisle looks up into a box seat as Vera, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, leans on the velvet rail with one long opera glove pulled to her elbow and the other held loose in her hand, a strapless emerald gown slipping at the bust and pressed to her chest by her forearm, the empty stage glowing beyond, emerald-green only in the gown and the box curtain, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL49",
+        "title": "베라 색연필 49 · 대리석 욕실에서 타월이 흘러내린 젖은 백금발",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "VERA",
+          "L5",
+          "유혹구도",
+          "욕실",
+          "타월",
+          "젖은머리"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A low view across a marble bathroom catches Vera, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, standing with her back to a fogged mirror and a white towel caught at her hip, one hand holding it and the other lifting her wet hair from her shoulder, steam curling around her ankles, her eyes closed and her lips parted in a slow breath, emerald-green only in the pendant at her throat while the marble and steam stay white, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL50",
+        "title": "베라 색연필 50 · 요트 갑판 노을 바람에 랩 드레스가 열린 와이드",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "VERA",
+          "L4",
+          "유혹구도",
+          "요트",
+          "노을",
+          "바람"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A wide shot from the bow frames Vera, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, standing at the rail as the wind pulls her wrap dress open along one thigh, a swimsuit dark beneath, one hand on the rail and the other holding the dress at her waist, her hair streaming sideways, the sea drawn as a single emerald-green band while the deck and sky stay blank paper, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      }
+    ]
+  },
+  "ukii": {
+    "sera": [
+      {
+        "id": "SR-UK01",
+        "title": "세라 UKIi 01 · 호텔 서비스 계단 위에서 내려다보는 목욕가운",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "SERA",
+          "L4",
+          "유혹구도",
+          "호텔",
+          "계단",
+          "탑다운"
+        ],
+        "body": "A steep top-down view from a hotel service stair landing looks down the open well as Sera, a poised early-20s woman with straight pale platinum-blonde hair falling to her collarbone, airy see-through bangs, sharp ruby-red eyes, a thin silver cross pendant at her throat, clear dewy ivory skin, a full bust and narrow waist, leans on the handrail two flights below and looks straight up, a heavy white bathrobe gaping open down the front and tied loosely at her hip, one bare foot on the steel tread and the other crossed behind, her hair falling back from her face, cold stairwell light raking across her collarbone, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK02",
+        "title": "세라 UKIi 02 · 새벽 빨래방 접이식 탁자에 앉아 발을 흔드는",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "SERA",
+          "L4",
+          "유혹구도",
+          "빨래방",
+          "새벽",
+          "로우앵글"
+        ],
+        "body": "A low angle from the linoleum floor of an empty laundromat at two in the morning looks up as Sera, a poised early-20s woman with straight pale platinum-blonde hair falling to her collarbone, airy see-through bangs, sharp ruby-red eyes, a thin silver cross pendant at her throat, clear dewy ivory skin, a full bust and narrow waist, sits on a folding table with both heels swinging and a plastic basket of warm clothes beside her, an oversized gray sweatshirt pushed up to her thighs and nothing else but a pair of white socks, her head tilted with a tired half smile, the drum of a machine spinning a soft blur behind her, fluorescent light flattening everything into clean planes, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK03",
+        "title": "세라 UKIi 03 · 카운터 커피 김 사이로 눈을 든 클로즈업",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "SERA",
+          "L3",
+          "클로즈업",
+          "카페",
+          "커피",
+          "김"
+        ],
+        "body": "A tight frame across a diner counter holds Sera, a poised early-20s woman with straight pale platinum-blonde hair falling to her collarbone, airy see-through bangs, sharp ruby-red eyes, a thin silver cross pendant at her throat, clear dewy ivory skin, a full bust and narrow waist, with both hands wrapped around a chipped mug and her chin hovering over the steam, a loose knit slipping off one shoulder, her eyes lifted slowly to the lens, the morning light catching the fine hairs at her temple, the counter and napkin dispenser melting into warm shadow, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK04",
+        "title": "세라 UKIi 04 · 철제 비상계단에서 바람에 셔츠가 부푼",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "SERA",
+          "L4",
+          "유혹구도",
+          "비상계단",
+          "바람",
+          "셔츠"
+        ],
+        "body": "A low angle from the alley below looks up the fire escape as Sera, a poised early-20s woman with straight pale platinum-blonde hair falling to her collarbone, airy see-through bangs, sharp ruby-red eyes, a thin silver cross pendant at her throat, clear dewy ivory skin, a full bust and narrow waist, stands against the railing with both hands behind her on the bars, a white shirt billowing open over a black lace bralette, the tails snapping in the updraft and her hair whipping across her cheek, one knee bent against the rail, her eyes narrowed against the light and her lips parted, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK05",
+        "title": "세라 UKIi 05 · 지하주차장 붉은 테일램프 앞 전신",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "SERA",
+          "L4",
+          "유혹구도",
+          "주차장",
+          "라이트",
+          "전신"
+        ],
+        "body": "A low angle from the concrete floor of an underground garage frames Sera, a poised early-20s woman with straight pale platinum-blonde hair falling to her collarbone, airy see-through bangs, sharp ruby-red eyes, a thin silver cross pendant at her throat, clear dewy ivory skin, a full bust and narrow waist, leaning back against the trunk of a dark car with one heel on the bumper and both arms folded, a black slip dress and sheer stockings under an unbuttoned men's coat, the red tail lamps washing her legs, her chin turned away and her eyes sliding back to the camera, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK06",
+        "title": "세라 UKIi 06 · 동트는 옥상 물탱크 아래 와이드",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "SERA",
+          "L3",
+          "옥상",
+          "새벽",
+          "와이드"
+        ],
+        "body": "A wide view across a rooftop at first light places Sera, a poised early-20s woman with straight pale platinum-blonde hair falling to her collarbone, airy see-through bangs, sharp ruby-red eyes, a thin silver cross pendant at her throat, clear dewy ivory skin, a full bust and narrow waist, standing barefoot on the gravel beside a rusted water tank with a thin blanket pulled around her shoulders and a mug in one hand, her hair lifted by the dawn wind, the city still hazy and blue behind her, the sky paling from indigo to peach above the rooftops, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK07",
+        "title": "세라 UKIi 07 · 욕실 거울 앞 칫솔을 문 클로즈업",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "SERA",
+          "L3",
+          "클로즈업",
+          "욕실",
+          "거울"
+        ],
+        "body": "A close view into a fogged bathroom mirror finds Sera, a poised early-20s woman with straight pale platinum-blonde hair falling to her collarbone, airy see-through bangs, sharp ruby-red eyes, a thin silver cross pendant at her throat, clear dewy ivory skin, a full bust and narrow waist, with a toothbrush caught between her teeth and her hair twisted up in a loose clip, an oversized shirt hanging open at the neck, one hand wiping a clear stripe through the condensation so her reflection meets her own eyes, a soft sleepy frown, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK08",
+        "title": "세라 UKIi 08 · 택시 뒷좌석 가로등이 지나가는 창가",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "SERA",
+          "L4",
+          "유혹구도",
+          "택시",
+          "밤",
+          "창가"
+        ],
+        "body": "A low angle from the taxi's far door looks across the back seat at Sera, a poised early-20s woman with straight pale platinum-blonde hair falling to her collarbone, airy see-through bangs, sharp ruby-red eyes, a thin silver cross pendant at her throat, clear dewy ivory skin, a full bust and narrow waist, slumped against the window with one knee drawn up, a black evening dress unzipped down the side and a coat pooled on the seat, streetlights sliding across her face in slow bands, her head turned to the glass and her eyes half closed, the city smeared into streaks of gold and red, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK09",
+        "title": "세라 UKIi 09 · 호텔 복도 카트 옆에서 신발을 벗는",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "SERA",
+          "L4",
+          "유혹구도",
+          "호텔",
+          "복도",
+          "카트"
+        ],
+        "body": "A straight-on view down a long hotel corridor frames Sera, a poised early-20s woman with straight pale platinum-blonde hair falling to her collarbone, airy see-through bangs, sharp ruby-red eyes, a thin silver cross pendant at her throat, clear dewy ivory skin, a full bust and narrow waist, hopping on one foot beside a linen cart while she pulls off a heel, the other shoe already in her hand, a short robe over a satin slip and a key card between her teeth, her dress falling open at the thigh, wall sconces marking the corridor in warm repeating pools, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK10",
+        "title": "세라 UKIi 10 · 밤의 실내 수영장 레인 가장자리 와이드",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "SERA",
+          "L4",
+          "유혹구도",
+          "수영장",
+          "밤",
+          "와이드"
+        ],
+        "body": "A wide shot along an empty indoor pool at night catches Sera, a poised early-20s woman with straight pale platinum-blonde hair falling to her collarbone, airy see-through bangs, sharp ruby-red eyes, a thin silver cross pendant at her throat, clear dewy ivory skin, a full bust and narrow waist, sitting on the tiled edge with both legs in the water and a thin white towel around her shoulders, a black one-piece swimsuit with the straps pulled down to her elbows, her hair wet and dark at the ends, the lane ropes and ceiling lights reflected in long wavering lines, masterpiece, very aesthetic."
+      }
+    ],
+    "rin": [
+      {
+        "id": "SR-UK11",
+        "title": "린 UKIi 11 · 정비소 차 본닛에 걸터앉아 담배 연기를 내뿜는",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "RIN",
+          "L4",
+          "유혹구도",
+          "정비소",
+          "차",
+          "연기"
+        ],
+        "body": "A low angle from the workshop floor looks up as Rin, a sharp-tongued early-20s woman with deep-crimson layered hair and choppy bangs, golden eyes, a silver ear piercing, an athletic hourglass figure with a full bust and a defined waist, sits sideways on the hood of a half-stripped car with one boot propped on the bumper, a black tank top and unbuttoned mechanic's overalls hanging at her hips, a cigarette between two fingers and smoke curling through the hanging work light, her head tipped back against the windshield with her eyes on the camera, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK12",
+        "title": "린 UKIi 12 · 타투 체어에 엎드려 등을 보이는 탑다운",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "RIN",
+          "L5",
+          "유혹구도",
+          "타투",
+          "체어",
+          "탑다운"
+        ],
+        "body": "A steep top-down view from above a tattoo chair shows Rin, a sharp-tongued early-20s woman with deep-crimson layered hair and choppy bangs, golden eyes, a silver ear piercing, an athletic hourglass figure with a full bust and a defined waist, lying face down with her cheek on her folded arms and her back bare to the waist, a black bandeau top loosened under her arms and low leather trousers, fresh linework on her shoulder blade still under a sheet of clear film, her eyes closed and lips pressed, the studio lamp drawing a hard circle around her, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK13",
+        "title": "린 UKIi 13 · 라이터 불꽃을 눈높이에 든 클로즈업",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "RIN",
+          "L4",
+          "유혹구도",
+          "라이터",
+          "클로즈업",
+          "불빛"
+        ],
+        "body": "A tight frame across a dark bar table holds Rin, a sharp-tongued early-20s woman with deep-crimson layered hair and choppy bangs, golden eyes, a silver ear piercing, an athletic hourglass figure with a full bust and a defined waist, lifting a flipped-open lighter to eye level and watching the small flame over the rim, the firelight turning her golden eyes molten and catching the silver ring in her ear, a leather jacket open over a thin black top, her lips curved and her gaze fixed past the flame, the bar behind her almost black, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK14",
+        "title": "린 UKIi 14 · 록바 스툴에 다리를 꼬고 앉은",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "RIN",
+          "L4",
+          "유혹구도",
+          "록바",
+          "스툴",
+          "네온"
+        ],
+        "body": "A low three-quarter view from the bar floor frames Rin, a sharp-tongued early-20s woman with deep-crimson layered hair and choppy bangs, golden eyes, a silver ear piercing, an athletic hourglass figure with a full bust and a defined waist, perched on a tall stool with her legs crossed and one elbow on the bar, a torn band tee knotted at her waist and a leather miniskirt splitting over her thigh, a line of small studs glinting up her ear, neon from the stage washing her red hair in streaks of pink, her eyes cutting sideways with a bored smirk, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK15",
+        "title": "린 UKIi 15 · 옥상 철망에 기대 담배를 끄는 전신",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "RIN",
+          "L4",
+          "유혹구도",
+          "옥상",
+          "철망",
+          "해질녘"
+        ],
+        "body": "A low angle from the rooftop gravel looks up as Rin, a sharp-tongued early-20s woman with deep-crimson layered hair and choppy bangs, golden eyes, a silver ear piercing, an athletic hourglass figure with a full bust and a defined waist, leans back against the chain-link with one arm hooked through it and grinds a cigarette out on the frame, a cropped leather jacket open over a black bra top, low-rise jeans slipping on her hips and a belt hanging loose, her head tilted back against the wire, the evening sky a flat amber sheet behind her, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK16",
+        "title": "린 UKIi 16 · 막차 지하철 빈 칸 핸드폰 불빛 와이드",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "RIN",
+          "L3",
+          "지하철",
+          "밤",
+          "와이드"
+        ],
+        "body": "A wide shot down an empty subway car at night frames Rin, a sharp-tongued early-20s woman with deep-crimson layered hair and choppy bangs, golden eyes, a silver ear piercing, an athletic hourglass figure with a full bust and a defined waist, sprawled across two seats with her boots up on the one opposite, a leather jacket bunched behind her back and a tank top riding up, the phone in her hand lighting her face from below, her head lolling toward the window, the fluorescent strip and dark tunnel reflections stretching away, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK17",
+        "title": "린 UKIi 17 · 바 거울에 비친 얼굴과 잔 클로즈업",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "RIN",
+          "L4",
+          "유혹구도",
+          "거울",
+          "바",
+          "클로즈업"
+        ],
+        "body": "A close view into the mirror behind a bar finds Rin, a sharp-tongued early-20s woman with deep-crimson layered hair and choppy bangs, golden eyes, a silver ear piercing, an athletic hourglass figure with a full bust and a defined waist, with a glass held against her lower lip and her eyes fixed on her own reflection rather than the room, a cigarette burning forgotten in the ashtray, her leather jacket fallen off one shoulder, the bottles behind her reduced to dark shapes and small points of light, a thin scar of old ink visible at her collarbone, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK18",
+        "title": "린 UKIi 18 · 타투 스튜디오에서 잉크를 닦는 상반신",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "RIN",
+          "L4",
+          "유혹구도",
+          "타투",
+          "잉크",
+          "스튜디오"
+        ],
+        "body": "A straight-on view across a tattoo studio frames Rin, a sharp-tongued early-20s woman with deep-crimson layered hair and choppy bangs, golden eyes, a silver ear piercing, an athletic hourglass figure with a full bust and a defined waist, sitting on a stool in a black sports-bra style top with a chair back turned in front of her, wiping ink from her forearm with a paper towel, a fresh wrap of film on her other arm, her jeans unbuckled and loose, the buzzing machine and ink caps on the tray beside her, her gaze lifted with an impatient tilt of her chin, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK19",
+        "title": "린 UKIi 19 · 주차장 계단 난간에 한 발을 올린 전신",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "RIN",
+          "L4",
+          "유혹구도",
+          "계단",
+          "주차장",
+          "전신"
+        ],
+        "body": "A low angle from the stairwell landing looks up as Rin, a sharp-tongued early-20s woman with deep-crimson layered hair and choppy bangs, golden eyes, a silver ear piercing, an athletic hourglass figure with a full bust and a defined waist, plants one boot on the handrail and leans her forearm across her knee, a cropped hoodie pushed up and a studded belt loose on her hips, a lighter spinning between her fingers, her red hair falling across one eye, the concrete stairwell behind her striped with hard shadow, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK20",
+        "title": "린 UKIi 20 · 비 오는 밤 셔터 앞 어닝 아래 와이드",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "RIN",
+          "L4",
+          "유혹구도",
+          "비",
+          "셔터",
+          "와이드"
+        ],
+        "body": "A wide shot from across a flooded street frames Rin, a sharp-tongued early-20s woman with deep-crimson layered hair and choppy bangs, golden eyes, a silver ear piercing, an athletic hourglass figure with a full bust and a defined waist, standing under a torn awning with her back to a closed shutter, a soaked white tee stuck to her chest and a leather jacket held over her head by one sleeve, her jeans dark with rain and her boots in the gutter water, a cigarette going out between her lips, the street lamps breaking into long gold streaks on the road, masterpiece, very aesthetic."
+      }
+    ],
+    "sena": [
+      {
+        "id": "SR-UK21",
+        "title": "세나 UKIi 21 · 이른 아침 빵집 진열대 사이에서 뒤돌아보는",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "SENA",
+          "L3",
+          "빵집",
+          "아침",
+          "뒤돌아보기"
+        ],
+        "body": "A low angle from the bakery floor looks up between glass trays as Sena, a soft-spoken early-20s woman with a peach-pink bob and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip, a full bust and narrow waist, turns back over one shoulder with a paper bag hugged to her chest, a pale yellow cardigan slipping off one arm over a white dress with tiny buttons, her skirt brushing the flour-dusted tiles, morning sun through the shop window catching the curl at her cheek, her mouth opened in a small surprised smile, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK22",
+        "title": "세나 UKIi 22 · 레몬색 소파에 누운 탑다운과 흩어진 잡지",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "SENA",
+          "L3",
+          "소파",
+          "탑다운",
+          "잡지"
+        ],
+        "body": "A top-down view from directly above a lemon-yellow sofa finds Sena, a soft-spoken early-20s woman with a peach-pink bob and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip, a full bust and narrow waist, lying on her stomach with her cheek on her folded arms and one leg bent up behind her, a loose white knit slipping off one shoulder and a short cotton skirt, open magazines fanned across the cushions and a glass of iced tea balanced on the floor, her eyes closed in a small contented smile, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK23",
+        "title": "세나 UKIi 23 · 복숭아 한 조각을 볼에 대고 웃는 클로즈업",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "SENA",
+          "L3",
+          "클로즈업",
+          "복숭아",
+          "미소"
+        ],
+        "body": "A tight frame from her shoulders up catches Sena, a soft-spoken early-20s woman with a peach-pink bob and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip, a full bust and narrow waist, holding a slice of peach against her cheek and laughing with her eyes squeezed shut, juice running over her knuckles, the sleeve of an oversized shirt pushed up her forearm, her hair clip catching a small piece of light, a kitchen counter blurred behind her, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK24",
+        "title": "세나 UKIi 24 · 꽃집 냉장고 문을 열고 들어가는 상반신",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "SENA",
+          "L3",
+          "꽃집",
+          "냉장고",
+          "꽃"
+        ],
+        "body": "A straight-on view into an open flower cooler frames Sena, a soft-spoken early-20s woman with a peach-pink bob and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip, a full bust and narrow waist, leaning in among buckets of roses and stock with one arm full of stems, a canvas apron over a thin striped shirt, her breath fogging in the cold, a few petals caught in her hair, her face turned to the camera with a bright open smile, the cooler light cool and even on her skin, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK25",
+        "title": "세나 UKIi 25 · 강변 자전거 위에서 한 발을 내린 전신",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "SENA",
+          "L3",
+          "자전거",
+          "강변",
+          "오후"
+        ],
+        "body": "A low angle from the riverside path looks up as Sena, a soft-spoken early-20s woman with a peach-pink bob and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip, a full bust and narrow waist, stops her bicycle and plants one sneaker on the asphalt, a sundress gathered between her thighs and a light cardigan fluttering off her shoulders, one hand on the handlebar and the other pushing her hair from her eyes, the river a sheet of white glare behind her, her smile small and pleased, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK26",
+        "title": "세나 UKIi 26 · 밤 버스정류장 벤치에 앉은 와이드",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "SENA",
+          "L3",
+          "정류장",
+          "밤",
+          "와이드"
+        ],
+        "body": "A wide shot from across the empty road frames Sena, a soft-spoken early-20s woman with a peach-pink bob and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip, a full bust and narrow waist, waiting alone on a bus stop bench with a tote bag on her knees and her chin propped on it, a cardigan pulled tight and one heel tapping, the lit shelter panel making a pale box around her, the street beyond it black and wet from earlier rain, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK27",
+        "title": "세나 UKIi 27 · 차 안 선바이저 거울로 립글로스를 바르는",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "SENA",
+          "L4",
+          "유혹구도",
+          "차",
+          "거울",
+          "립글로스"
+        ],
+        "body": "A close frame from the passenger seat catches Sena, a soft-spoken early-20s woman with a peach-pink bob and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip, a full bust and narrow waist, with her chin tipped up to the sun visor mirror and the gloss wand held to her lower lip, her mouth slightly open, a thin strap fallen off one shoulder of a sundress, the car parked in a dark lot with one streetlight across the windshield, her eyes sliding toward the lens, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK28",
+        "title": "세나 UKIi 28 · 부엌에서 앞치마 끈을 묶는 상반신",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "SENA",
+          "L4",
+          "유혹구도",
+          "부엌",
+          "앞치마",
+          "아침"
+        ],
+        "body": "A low angle from the kitchen table looks up as Sena, a soft-spoken early-20s woman with a peach-pink bob and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip, a full bust and narrow waist, reaches behind her back to tie an apron with both hands, a thin nightgown still on underneath and the apron strings crossing her bare shoulders, flour on her wrist and a bowl steaming beside her, her brows drawn in concentration and her lips pursed, morning light spilling across the counter, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK29",
+        "title": "세나 UKIi 29 · 모텔 발코니 난간에 팔을 걸친 전신",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "SENA",
+          "L4",
+          "유혹구도",
+          "모텔",
+          "발코니",
+          "밤"
+        ],
+        "body": "A low angle from the parking lot below looks up at a motel balcony where Sena, a soft-spoken early-20s woman with a peach-pink bob and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip, a full bust and narrow waist, leans over the rail with both forearms hanging and a soda can in one hand, a thin robe over a slip and one bare foot hooked on the bar, the neon sign above throwing pink across her face, her hair loose around her cheeks, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK30",
+        "title": "세나 UKIi 30 · 해질녘 온실에서 물뿌리개를 든 와이드",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "SENA",
+          "L3",
+          "온실",
+          "해질녘",
+          "와이드"
+        ],
+        "body": "A wide shot from the greenhouse door frames Sena, a soft-spoken early-20s woman with a peach-pink bob and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip, a full bust and narrow waist, moving between long planters with a watering can in one hand and a hand trowel in the other, a loose shirt tied at her waist and shorts below, soil on her knees, the low sun coming through the glass in long amber bars and the leaves casting lace shadows across her legs, masterpiece, very aesthetic."
+      }
+    ],
+    "vera": [
+      {
+        "id": "SR-UK31",
+        "title": "베라 UKIi 31 · 호텔 로비 대리석 바닥에서 올려다본 전신",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "VERA",
+          "L4",
+          "유혹구도",
+          "호텔",
+          "로비",
+          "로우앵글"
+        ],
+        "body": "A worm's-eye view from polished hotel lobby marble looks up as Vera, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, waits beside a brass luggage cart with one gloved hand on its handle, a long camel coat open over a black column dress with a high slit, one heel resting on the cart's lower rail, the chandelier a soft bloom of light above her, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK32",
+        "title": "베라 UKIi 32 · 흰 침대 위 신문지를 펼친 탑다운",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "VERA",
+          "L3",
+          "침대",
+          "신문",
+          "탑다운"
+        ],
+        "body": "A top-down view from the ceiling light over a white bed shows Vera, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, lying on her side with a broadsheet newspaper spread open across the duvet and a cup of black coffee balanced on the nightstand, a cream silk pajama shirt unbuttoned and slipping off one shoulder, her reading glasses pushed up into her hair, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK33",
+        "title": "베라 UKIi 33 · 진주 목걸이를 입에 물고 시선을 든 클로즈업",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "VERA",
+          "L4",
+          "유혹구도",
+          "진주",
+          "클로즈업",
+          "입술"
+        ],
+        "body": "A tight frame from her lips to her collarbone holds Vera, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, with a strand of pearls caught between her teeth and the rest falling in a slow line into the open neckline of a black gown, one bare shoulder lifted, her chin down and her eyes up, the lamplight making small soft highlights on each pearl, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK34",
+        "title": "베라 UKIi 34 · 서재 사다리에 기대 책을 든 상반신",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "VERA",
+          "L3",
+          "서재",
+          "책",
+          "사다리"
+        ],
+        "body": "A low angle beside a library ladder frames Vera, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, leaning her hip against the rungs with an open book held against her chest and one finger marking the page, a satin dressing gown over a matching slip, her hair over one shoulder, dust turning slowly in the window light, her eyes just lifting from the page, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK35",
+        "title": "베라 UKIi 35 · 비에 젖은 정원에서 드레스 자락을 든 전신",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "VERA",
+          "L4",
+          "유혹구도",
+          "정원",
+          "비",
+          "드레스"
+        ],
+        "body": "A low angle from a rain-soaked garden path frames Vera, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, hurrying barefoot with one hand lifting the hem of a pale dress above the wet grass and the other holding a folded umbrella, the thin fabric soaked and clinging to her legs, her hair damp and stuck to her cheek, the hedges and roses blurred into a dark green wall, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK36",
+        "title": "베라 UKIi 36 · 공연 전 텅 빈 극장 객석 사이 와이드",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "VERA",
+          "L3",
+          "극장",
+          "객석",
+          "와이드"
+        ],
+        "body": "A wide shot from the stage edge looks out over empty red seats to where Vera, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, stands alone in the centre aisle in a long black coat over her costume, examining a folded programme, the house lights half up and the great chandelier dim above her, every row receding into shadow, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK37",
+        "title": "베라 UKIi 37 · 엘리베이터 거울 속 두 개의 시선 클로즈업",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "VERA",
+          "L4",
+          "유혹구도",
+          "엘리베이터",
+          "거울",
+          "클로즈업"
+        ],
+        "body": "A close view into a mirrored elevator wall catches Vera, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, pressing the button panel with one hand while her reflection watches from a step behind, a trench coat open over a lace camisole and a pencil skirt, her lip caught between her teeth, the floor numbers glowing above her head, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK38",
+        "title": "베라 UKIi 38 · 화장대 앞에서 귀걸이를 끼우는 상반신",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "VERA",
+          "L4",
+          "유혹구도",
+          "화장대",
+          "귀걸이",
+          "밤"
+        ],
+        "body": "A low angle from the vanity stool frames Vera, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, leaning toward the mirror to fix an emerald drop to her ear, a silk robe fallen open over a black slip, her hair pinned up loosely and a few strands down her neck, bottles and a brush scattered across the marble top, the warm bulbs ringing her reflection, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK39",
+        "title": "베라 UKIi 39 · 밤 발코니에서 와인잔을 든 전신",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "VERA",
+          "L4",
+          "유혹구도",
+          "발코니",
+          "와인",
+          "밤"
+        ],
+        "body": "A low angle from the suite floor looks out through open balcony doors at Vera, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, standing at the rail with a wine glass held by the stem and a thin shawl slipping from both elbows, a bias-cut dress catching the city light along one hip, her head turned to the skyline and her hair moving in the warm night air, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK40",
+        "title": "베라 UKIi 40 · 미술관 대리석 홀을 걷는 와이드",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "VERA",
+          "L3",
+          "미술관",
+          "와이드",
+          "걷기"
+        ],
+        "body": "A wide shot down a museum's marble hall frames Vera, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, walking alone between tall white columns with a small clutch in one hand, a long dark coat swinging open around a pale dress, her heels the only sound in the empty hall, a single large canvas hanging far ahead, masterpiece, very aesthetic."
+      }
+    ],
+    "ao": [
+      {
+        "id": "SR-UK41",
+        "title": "아오 UKIi 41 · 런웨이 백스테이지에서 스태프를 지나치는 로우앵글",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "AO",
+          "L4",
+          "유혹구도",
+          "런웨이",
+          "백스테이지",
+          "로우앵글"
+        ],
+        "body": "A low angle from the backstage floor looks up as Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, strides past a rack of garments with a robe half off her shoulders and a dresser pinning the waist of a black latex gown, one heel already on, a makeup brush between her teeth, her eyes forward and her jaw set, the mirrored corridor throwing her reflection back, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK42",
+        "title": "아오 UKIi 42 · 옥상 데크체어에 누운 탑다운과 젖은 수영복",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "AO",
+          "L4",
+          "유혹구도",
+          "옥상",
+          "데크체어",
+          "탑다운"
+        ],
+        "body": "A top-down view from directly above a rooftop deck chair finds Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, lying back with one arm over her eyes and the other hanging off the chair, a black one-piece swimsuit with the front zip pulled open to her sternum, water still beaded on her stomach and thighs, a towel bunched at her hip, the sun a hard white circle on the concrete, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK43",
+        "title": "아오 UKIi 43 · 카메라 렌즈에 비친 얼굴 클로즈업",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "AO",
+          "L3",
+          "클로즈업",
+          "카메라",
+          "렌즈"
+        ],
+        "body": "A close frame over a photographer's shoulder catches Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, peering into the lens with her chin lowered and one brow lifted, her reflection curved in the glass and a strand of hair across her cheek, a silk robe hanging off one shoulder, her hand raised to adjust the camera hood, the studio light flaring at the edge of the frame, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK44",
+        "title": "아오 UKIi 44 · 흰 배경지 앞에서 크롭 재킷을 벗는 상반신",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "AO",
+          "L4",
+          "유혹구도",
+          "스튜디오",
+          "재킷",
+          "배경지"
+        ],
+        "body": "A straight-on view across a photo studio frames Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, turning away from the seamless white paper as she slides a cropped leather jacket off one shoulder, a sheer black top and a high-waisted skirt beneath, one strap slipping down her arm, her hair swinging with the turn, the assistant's fan lifting the paper edge behind her, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK45",
+        "title": "아오 UKIi 45 · 밤 주차장 형광등 아래 늘어진 전신",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "AO",
+          "L4",
+          "유혹구도",
+          "주차장",
+          "밤",
+          "형광등"
+        ],
+        "body": "A low angle from the painted parking bay lines frames Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, leaning back on the hood of a car with both palms flat behind her and one leg crossed over the other, a slip dress and a jacket fallen off both shoulders, the fluorescent tubes above drawing a green-white line down the concrete pillars, her gaze level and unimpressed, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK46",
+        "title": "아오 UKIi 46 · 심야 버스 맨 뒷자리 와이드",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "AO",
+          "L3",
+          "버스",
+          "밤",
+          "와이드"
+        ],
+        "body": "A wide shot down the aisle of a late night bus finds Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, alone in the back row with her knees against the seat ahead and her head tipped back, headphones around her neck and a coat open over a thin dress, the ceiling lights running away in a row and the windows black, one strap hanging off her shoulder, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK47",
+        "title": "아오 UKIi 47 · 화장실 거울 앞 립스틱을 고치는 클로즈업",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "AO",
+          "L4",
+          "유혹구도",
+          "거울",
+          "립스틱",
+          "클로즈업"
+        ],
+        "body": "A close view into a club bathroom mirror holds Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, fixing her lipstick with her mouth open and her eyes on the glass, a phone propped against the soap dispenser, her ponytail pulled over one shoulder, a slip strap down her arm, the tiled wall behind her marked with faint handprints of steam, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK48",
+        "title": "아오 UKIi 48 · 피팅룸 커튼 사이로 몸을 반쯤 내민",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "AO",
+          "L4",
+          "유혹구도",
+          "피팅룸",
+          "커튼",
+          "거울"
+        ],
+        "body": "A low angle from the fitting room floor catches Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, leaning out between two curtain panels with one hand holding them together at her chest and the other behind her back on a zipper, a black dress half on and one shoulder bare, a stack of rejected clothes at her feet, her eyes meeting the mirror with a questioning tilt, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK49",
+        "title": "아오 UKIi 49 · 호텔 옥상 풀 가장자리에서 발끝을 담근 전신",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "AO",
+          "L4",
+          "유혹구도",
+          "호텔",
+          "풀",
+          "노을"
+        ],
+        "body": "A low angle across the water of a rooftop pool frames Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, sitting on the infinity edge with her toes in the water and a robe fallen behind her on the deck, a high-cut black swimsuit and a thin gold chain at her waist, her back to the city and her face turned over one shoulder, the sunset flattened into a wide orange band, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-UK50",
+        "title": "아오 UKIi 50 · 밤 시장 골목 네온 아래 와이드",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "UKIi작가체",
+          "AO",
+          "L3",
+          "시장",
+          "네온",
+          "와이드"
+        ],
+        "body": "A wide shot down a night market lane frames Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, pausing under a string of paper lanterns with a paper cone of food in one hand and a camera hanging at her hip, a short jacket over a slip dress and sneakers, the crowd blurred into warm bokeh on both sides, her face lit from below by the stall lamps, masterpiece, very aesthetic."
+      }
+    ]
+  },
+  "t4444": {
+    "noa": [
+      {
+        "id": "SR-TT01",
+        "title": "노아 t4444 01 · 비 젖은 골목에서 차 지붕에 기댄 로우앵글",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "NOA",
+          "L4",
+          "유혹구도",
+          "비",
+          "골목",
+          "로우앵글"
+        ],
+        "body": "A low angle from the flooded gutter of a narrow street frames Noa, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, leaning back against the roof of a parked car with both elbows behind her, a sheer black blouse soaked through and a leather skirt dark with rain, one heel slipping off the bumper, the neon signs above smearing into loose wet brushstrokes of magenta and teal that run down the wet asphalt, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT02",
+        "title": "노아 t4444 02 · 화실 캔버스 바닥에 누운 탑다운",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "NOA",
+          "L4",
+          "유혹구도",
+          "화실",
+          "캔버스",
+          "탑다운"
+        ],
+        "body": "A top-down view from the studio skylight shows Noa, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, lying on her back across a paint-stained drop cloth with one arm above her head, an oversized shirt open down the front and a pair of black briefs, smears of cobalt and ochre on her forearm and thigh, her hair fanned out in wet dark strokes across the canvas, the easels around her reduced to thick painted shadows, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT03",
+        "title": "노아 t4444 03 · 빗줄기 흐르는 창에 이마를 대고",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "NOA",
+          "L4",
+          "유혹구도",
+          "창",
+          "비",
+          "클로즈업"
+        ],
+        "body": "A close frame from inside a dark room holds Noa, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, with her forehead against the cold window and rain running between her face and the glass, her reflection doubled and broken by the streaks, a loose silk robe hanging open at her collarbone, her lips parted on a slow breath, the city outside rendered in soft blurry oil strokes of blue and amber, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT04",
+        "title": "노아 t4444 04 · 재즈바 부스에서 담배 연기 사이로",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "NOA",
+          "L4",
+          "유혹구도",
+          "재즈바",
+          "부스",
+          "연기"
+        ],
+        "body": "A low angle across a jazz bar booth finds Noa, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, leaning into the corner with one arm along the seat back and a drink forgotten in her other hand, a black slip dress and a jacket off both shoulders, smoke from the table's candle curling across her face, the stage behind her painted in loose dark strokes with one warm gold saxophone glow, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT05",
+        "title": "노아 t4444 05 · 지하차도 기둥에 손을 짚고 뒤돌아본 전신",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "NOA",
+          "L5",
+          "유혹구도",
+          "지하차도",
+          "기둥",
+          "뒤돌아보기"
+        ],
+        "body": "A low angle down an empty underpass frames Noa, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, with one palm flat on a concrete pillar and her body turned back over her shoulder, a tight black dress unzipped to the base of her spine and a sheer stockinged leg stepping out of the split, headlights far behind her dragging long painted streaks of white across the damp floor, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT06",
+        "title": "노아 t4444 06 · 모텔 방 커튼 틈으로 새는 빛 와이드",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "NOA",
+          "L5",
+          "유혹구도",
+          "모텔",
+          "커튼",
+          "와이드"
+        ],
+        "body": "A wide shot from the corner of a cheap motel room shows Noa, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, sitting on the edge of the bed with the sheet pulled across her lap and her back to the camera, a thin curtain breathing at the window and cutting a blade of streetlight across her bare shoulder blades, her hair falling down her spine, the wallpaper above the bed painted in muddy florals, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT07",
+        "title": "노아 t4444 07 · 위스키 잔 가장자리와 눈빛 클로즈업",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "NOA",
+          "L4",
+          "유혹구도",
+          "위스키",
+          "클로즈업",
+          "잔"
+        ],
+        "body": "A tight frame across a dark table catches Noa, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, with the rim of a whisky glass resting against her lower lip and her eyes lifted over it, one ice cube catching a small fire of amber light, the neckline of a black shirt open to her sternum and a chain at her throat, the room behind her dissolved into broad dark brushstrokes, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT08",
+        "title": "노아 t4444 08 · 호텔 복도 카펫 위 맨발의 상반신",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "NOA",
+          "L4",
+          "유혹구도",
+          "호텔",
+          "복도",
+          "맨발"
+        ],
+        "body": "A low angle along a hotel corridor frames Noa, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, walking toward the camera barefoot on the patterned carpet with her heels dangling from one hand, a black satin robe tied once at the waist and slipping off one shoulder, her hair moving with her stride, the wall sconces above repeating into soft painted pools of gold, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT09",
+        "title": "노아 t4444 09 · 옥상 물탱크 계단에 걸터앉은 전신",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "NOA",
+          "L4",
+          "유혹구도",
+          "옥상",
+          "물탱크",
+          "밤"
+        ],
+        "body": "A low angle from the rooftop gravel looks up as Noa, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, sits on the steel steps of a water tank with one foot on the rail and a cigarette between her lips, a cropped sweater and a long skirt slit to the hip, her hair pushed to one side, the city skyline behind her painted as a low band of blurred golden windows under a bruised sky, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT10",
+        "title": "노아 t4444 10 · 심야 열차 칸 창가 와이드",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "NOA",
+          "L3",
+          "열차",
+          "밤",
+          "와이드"
+        ],
+        "body": "A wide shot down a night train compartment frames Noa, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, alone by the window with her knees tucked up on the seat and a coat over them, one hand on the glass and her forehead near it, the corridor lights receding in painted dashes, the landscape beyond smeared into long strokes of black and silver, masterpiece, very aesthetic."
+      }
+    ],
+    "minty": [
+      {
+        "id": "SR-TT11",
+        "title": "민티 t4444 11 · 롤러링크 난간에 매달린 로우앵글",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "MINTY",
+          "L4",
+          "유혹구도",
+          "롤러링크",
+          "난간",
+          "로우앵글"
+        ],
+        "body": "A low angle from the rink floor looks up as Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, hangs off the side rail with both hands and one skate lifted behind her, a short pleated skirt flipping up and a cropped sweater riding high, thigh-high socks and a garter strap on one leg, her grin upside down and her buns swinging, the roller rink behind her painted in wide candy stripes of pink and mint, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT12",
+        "title": "민티 t4444 12 · 쿠션 더미 위에 파묻힌 탑다운",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "MINTY",
+          "L4",
+          "유혹구도",
+          "쿠션",
+          "침대",
+          "탑다운"
+        ],
+        "body": "A top-down view from the ceiling shows Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, half buried in a heap of mismatched cushions with one leg thrown up and the other tucked under her, a thin camisole twisted across her body and a pair of shorts, her arms spread wide, eyes closed and mouth open in a laugh, the quilt beneath her a loose painted patchwork of faded colors, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT13",
+        "title": "민티 t4444 13 · 탄산 빨대를 문 채 카메라를 올려다보는",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "MINTY",
+          "L3",
+          "클로즈업",
+          "빨대",
+          "탄산"
+        ],
+        "body": "A close frame from below her chin catches Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, with a striped straw between her teeth and a sweating can in her hand, one eye squinted and a small fang showing in a crooked smile, a thin strap fallen off her shoulder, her buns half undone, the wall behind her a soft painted wash of mint and cream, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT14",
+        "title": "민티 t4444 14 · 코인 노래방 소파에서 마이크를 든 상반신",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "MINTY",
+          "L4",
+          "유혹구도",
+          "노래방",
+          "마이크",
+          "네온"
+        ],
+        "body": "A low angle from the karaoke booth floor frames Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, kneeling up on the vinyl sofa with a microphone at her lips and one arm thrown out, a cropped top and a short skirt, one knee pressed into the cushion and the other leg stretched back, the screen behind her washed into loose neon strokes of green and violet, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT15",
+        "title": "민티 t4444 15 · 옥상 전구줄 아래서 춤추는 전신",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "MINTY",
+          "L4",
+          "유혹구도",
+          "옥상",
+          "전구",
+          "밤"
+        ],
+        "body": "A low angle from the rooftop floor frames Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, spinning barefoot under a sagging line of bulbs with her skirt flaring and her arms out, a thin tank top and a loose cardigan slipping off one shoulder, her buns coming undone, the night city behind her painted as a deep wash of blue with scattered warm dots, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT16",
+        "title": "민티 t4444 16 · 24시간 식당 부스에 혼자 앉은 와이드",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "MINTY",
+          "L3",
+          "식당",
+          "새벽",
+          "와이드"
+        ],
+        "body": "A wide shot from across a twenty-four hour diner frames Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, alone in a corner booth with a plate of pancakes and her chin in her hand, a hoodie slipping off one shoulder and bare legs stretched along the seat, ketchup and a paper napkin scattered around, the diner behind her painted in broad strokes of cream, red vinyl and yellow light, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT17",
+        "title": "민티 t4444 17 · 김이 서린 거울에 손자국을 남기는 클로즈업",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "MINTY",
+          "L4",
+          "유혹구도",
+          "거울",
+          "김",
+          "클로즈업"
+        ],
+        "body": "A close view into a steamed bathroom mirror finds Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, drawing a smiley through the fog with one finger while her reflection grins back half erased, a towel wrapped under her arms and her wet hair sticking to her neck, water beading on her shoulder, the tiles behind painted in soft grey-green washes, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT18",
+        "title": "민티 t4444 18 · 해먹에 누워 발을 흔드는 상반신",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "MINTY",
+          "L3",
+          "해먹",
+          "오후",
+          "느긋"
+        ],
+        "body": "A low angle from the grass beside a hammock frames Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, lying diagonally with one leg hanging out and a book open face down on her stomach, pigtails dangling, a sundress bunched at her thighs, one hand reaching for a glass on the ground, the garden behind her dissolved into loose green and white brushwork, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT19",
+        "title": "민티 t4444 19 · 주차장 계단 난간에 앉아 다리를 흔드는 전신",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "MINTY",
+          "L4",
+          "유혹구도",
+          "주차장",
+          "계단",
+          "밤"
+        ],
+        "body": "A low angle from the landing below looks up as Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, sits sideways on the handrail with both legs swinging over the drop and a phone in one hand, an oversized bomber slipping off one shoulder over a slip dress, her skirt riding up her thigh, the concrete stairwell painted in broad flat shadows with one green emergency light, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT20",
+        "title": "민티 t4444 20 · 밤 강변 자전거길에 서 있는 와이드",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "MINTY",
+          "L3",
+          "강변",
+          "밤",
+          "와이드"
+        ],
+        "body": "A wide shot along a night riverside path frames Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, standing astride a bicycle with one foot on the pedal and the other on the ground, a windbreaker open over a cropped top and shorts, her hair lifting, the river drawn as a long painted sheet of black with the far bank reduced to a thin broken line of lights, masterpiece, very aesthetic."
+      }
+    ],
+    "sion": [
+      {
+        "id": "SR-TT21",
+        "title": "시온 t4444 21 · 실내 수영장 배수로 옆에서 젖은 채 올려다보는",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "SION",
+          "L4",
+          "유혹구도",
+          "수영장",
+          "젖은몸",
+          "로우앵글"
+        ],
+        "body": "A low angle from the pool gutter looks up as Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, climbs out of the water with both hands on the tile and her hair plastered to her cheek, a black swimsuit clinging to her and water sheeting off her shoulders and thighs, her eyes fixed on the camera with no expression, the pool behind her painted in wide wavering bands of icy blue, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT22",
+        "title": "시온 t4444 22 · 흰 이불 위에 누운 탑다운과 젖은 단발",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "SION",
+          "L4",
+          "유혹구도",
+          "이불",
+          "탑다운",
+          "젖은머리"
+        ],
+        "body": "A top-down view from above a white futon shows Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, lying on her side with her damp hair drying in dark streaks across the pillow, an oversized man's shirt buttoned only at the middle and riding up her hip, one bare leg drawn up, her hand tucked under her cheek, the folds of the duvet painted in loose grey and white strokes, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT23",
+        "title": "시온 t4444 23 · 성에 낀 유리에 손끝으로 선을 긋는 클로즈업",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "SION",
+          "L4",
+          "유혹구도",
+          "성에",
+          "유리",
+          "클로즈업"
+        ],
+        "body": "A close frame from the cold side of a window holds Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, dragging one fingertip through the frost in a slow line while her breath fogs the clear patch, the collar of a knit falling off one shoulder, her face half hidden behind the icy bloom, her eyes just visible and steady, the winter morning outside painted as a soft pale wash, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT24",
+        "title": "시온 t4444 24 · 눈 덮인 정류장 유리 뒤에 선 상반신",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "SION",
+          "L3",
+          "눈",
+          "정류장",
+          "겨울"
+        ],
+        "body": "A straight-on view through a snow-streaked bus shelter frames Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, standing behind the glass with a long coat buttoned to the throat and her hands deep in the pockets, a scarf loose at her neck, snow gathering on her shoulders, her breath a small cloud, the street behind her painted in broad white and grey strokes with one amber lamp, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT25",
+        "title": "시온 t4444 25 · 사우나 벤치에 수건을 두른 전신",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "SION",
+          "L5",
+          "유혹구도",
+          "사우나",
+          "수건",
+          "김"
+        ],
+        "body": "A low angle along a wooden saunabench frames Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, sitting with her back against the cedar planks and a small towel folded over her lap, another draped around her shoulders and falling open at the front, sweat running down her throat and chest, her head tipped back against the wall, steam and wood grain painted in warm blurred strokes, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT26",
+        "title": "시온 t4444 26 · 텅 빈 수족관 터널 앞 와이드",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "SION",
+          "L4",
+          "유혹구도",
+          "수족관",
+          "터널",
+          "와이드"
+        ],
+        "body": "A wide shot down an empty aquarium tunnel frames Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, standing alone with one palm on the curved glass and her face lifted to the blue, a short coat open over a slip dress, her reflection overlapping the slow fish beyond, the water painted in deep moving washes of cobalt and black, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT27",
+        "title": "시온 t4444 27 · 은반지를 이로 물고 눈을 드는 클로즈업",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "SION",
+          "L4",
+          "유혹구도",
+          "반지",
+          "클로즈업",
+          "이빨"
+        ],
+        "body": "A tight frame from her lips to her collarbone catches Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, with a thin silver band caught between her front teeth and her head tilted down, her eyes lifting from under her lashes, a black collared shirt open at the neck and one hand resting at her own throat, the low light painted in cold grey-blue strokes behind her, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT28",
+        "title": "시온 t4444 28 · 눈 내리는 호텔 창가에 서 있는 상반신",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "SION",
+          "L4",
+          "유혹구도",
+          "호텔",
+          "창가",
+          "눈"
+        ],
+        "body": "A low angle from the hotel room frames Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, standing at the window with a glass of water in one hand and her forehead almost to the glass, a bathrobe loosely belted and open at the throat, snow falling past the frame in slow painted flecks, the city below dissolved into cold grey washes, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT29",
+        "title": "시온 t4444 29 · 형광등 계단에 앉아 무릎을 안은 전신",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "SION",
+          "L4",
+          "유혹구도",
+          "계단",
+          "형광등",
+          "밤"
+        ],
+        "body": "A low angle from the stairwell landing looks up as Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, sits on a concrete step with both knees drawn up and her arms wrapped around them, a thin slip dress and an unbuttoned shirt over it slipping off her shoulders, her chin on her knees and her eyes on the camera, the fluorescent tube above painted as a hard white smear against grey walls, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT30",
+        "title": "시온 t4444 30 · 얼어붙은 부두 끝에 선 와이드",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "SION",
+          "L3",
+          "부두",
+          "겨울",
+          "와이드"
+        ],
+        "body": "A wide shot down a frozen pier frames Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, standing at the very end with her coat pulled tight and her hands in the pockets, the sea ice breaking into pale slabs around the pilings, wind lifting her hair, the horizon painted as a single thin line under a pearl grey sky, masterpiece, very aesthetic."
+      }
+    ],
+    "rin": [
+      {
+        "id": "SR-TT31",
+        "title": "린 t4444 31 · 공구함 위에 쪼그려 앉은 로우앵글",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "RIN",
+          "L4",
+          "유혹구도",
+          "정비소",
+          "공구",
+          "로우앵글"
+        ],
+        "body": "A low angle from the garage floor looks up as Rin, a sharp-tongued early-20s woman with deep-crimson layered hair and choppy bangs, golden eyes, a silver ear piercing, an athletic hourglass figure with a full bust and a defined waist, crouches on a steel toolbox with her elbows on her knees and a wrench hanging from one hand, a black tank top and unbuttoned overalls peeled to her waist, grease smudged along one forearm and her jaw, her red hair tied back in a loose knot with strands down her neck, the workshop behind her painted in broad rust and shadow, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT32",
+        "title": "린 t4444 32 · 다이브 바 당구대 위에 걸터앉은 탑다운",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "RIN",
+          "L5",
+          "유혹구도",
+          "당구대",
+          "탑다운",
+          "바"
+        ],
+        "body": "A top-down view from the low ceiling of a dive bar shows Rin, a sharp-tongued early-20s woman with deep-crimson layered hair and choppy bangs, golden eyes, a silver ear piercing, an athletic hourglass figure with a full bust and a defined waist, sitting on the edge of a pool table with one knee up and a cue across her lap, a mesh top and a leather jacket fallen off both shoulders, her hair spread dark red across the green felt, chalk dust on her fingers, the lamps above painted as three warm pools on green, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT33",
+        "title": "린 t4444 33 · 성냥을 그어 얼굴에 불빛이 번지는 클로즈업",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "RIN",
+          "L4",
+          "유혹구도",
+          "성냥",
+          "불빛",
+          "클로즈업"
+        ],
+        "body": "A close frame across a dark table catches Rin, a sharp-tongued early-20s woman with deep-crimson layered hair and choppy bangs, golden eyes, a silver ear piercing, an athletic hourglass figure with a full bust and a defined waist, striking a match with her thumbnail and holding the flare just below her face, the flame lighting her golden eyes and the silver stud in her ear, a cigarette waiting between her lips, her brow lowered in concentration, the room behind her melting into warm brown brushstrokes, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT34",
+        "title": "린 t4444 34 · 다이브 바 부스에서 다리를 뻗은 상반신",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "RIN",
+          "L4",
+          "유혹구도",
+          "다이브바",
+          "부스",
+          "밤"
+        ],
+        "body": "A low angle across a dive bar booth frames Rin, a sharp-tongued early-20s woman with deep-crimson layered hair and choppy bangs, golden eyes, a silver ear piercing, an athletic hourglass figure with a full bust and a defined waist, slouched against the vinyl with both legs stretched out under the table and a bottle resting on her stomach, a torn tee knotted above her navel and low jeans, a studded belt hanging loose, her head rolled to one side with a slow smirk, the bar behind her painted in thick strokes of red neon and smoke, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT35",
+        "title": "린 t4444 35 · 철제 비상계단 난간을 밟고 앉은 전신",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "RIN",
+          "L4",
+          "유혹구도",
+          "비상계단",
+          "난간",
+          "해질녘"
+        ],
+        "body": "A low angle from the alley below looks up as Rin, a sharp-tongued early-20s woman with deep-crimson layered hair and choppy bangs, golden eyes, a silver ear piercing, an athletic hourglass figure with a full bust and a defined waist, sits on the outer rail of a fire escape with her feet on the grating and a beer can balanced beside her, a cropped jacket over a black bra top and a short skirt, her hair blowing across her face, the brick wall behind her painted in loose ochre and rust with the last light caught on the metal, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT36",
+        "title": "린 t4444 36 · 네온 골목에서 벽에 손을 짚은 와이드",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "RIN",
+          "L4",
+          "유혹구도",
+          "골목",
+          "네온",
+          "와이드"
+        ],
+        "body": "A wide shot down a narrow alley frames Rin, a sharp-tongued early-20s woman with deep-crimson layered hair and choppy bangs, golden eyes, a silver ear piercing, an athletic hourglass figure with a full bust and a defined waist, with one hand flat on the wall and her hip cocked, looking back down the lane, a leather jacket open over a mesh top and a vinyl skirt, her boots planted wide, the signs above her painted in long dripping strokes of red and blue that bleed onto the wet ground, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT37",
+        "title": "린 t4444 37 · 금 간 거울 앞에서 립스틱을 바르는 클로즈업",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "RIN",
+          "L4",
+          "유혹구도",
+          "거울",
+          "립스틱",
+          "클로즈업"
+        ],
+        "body": "A close view into a cracked bathroom mirror finds Rin, a sharp-tongued early-20s woman with deep-crimson layered hair and choppy bangs, golden eyes, a silver ear piercing, an athletic hourglass figure with a full bust and a defined waist, dragging a dark red lipstick across her mouth with her eyes on her own split reflection, a towel slipping under her arms and her hair damp at the ends, a small tattoo visible at her shoulder, the tiles behind her painted in smeared green and grey, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT38",
+        "title": "린 t4444 38 · 복싱 체육관 로프에 기댄 상반신",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "RIN",
+          "L4",
+          "유혹구도",
+          "체육관",
+          "로프",
+          "땀"
+        ],
+        "body": "A low angle from ringside frames Rin, a sharp-tongued early-20s woman with deep-crimson layered hair and choppy bangs, golden eyes, a silver ear piercing, an athletic hourglass figure with a full bust and a defined waist, leaning her elbows on the top rope with a towel around her neck and both hands taped, sweat shining on her collarbone, a black sports top and shorts, her hair stuck to her temple, her breathing still heavy and her grin crooked, the gym behind her painted in dusty shafts of window light, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT39",
+        "title": "린 t4444 39 · 주차장 오토바이에 걸터앉은 전신",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "RIN",
+          "L4",
+          "유혹구도",
+          "오토바이",
+          "주차장",
+          "밤"
+        ],
+        "body": "A low angle from the parking garage floor looks up as Rin, a sharp-tongued early-20s woman with deep-crimson layered hair and choppy bangs, golden eyes, a silver ear piercing, an athletic hourglass figure with a full bust and a defined waist, sits backward on a motorcycle with one boot on the seat and a helmet resting on the tank, a cropped leather jacket open over a tank top and ripped jeans, her red hair loose over her shoulders, the concrete pillars behind her painted in dark grey with one sodium lamp burning amber, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT40",
+        "title": "린 t4444 40 · 다리 밑 빗속에서 담배를 끄는 와이드",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "RIN",
+          "L4",
+          "유혹구도",
+          "다리밑",
+          "비",
+          "와이드"
+        ],
+        "body": "A wide shot under a road bridge frames Rin, a sharp-tongued early-20s woman with deep-crimson layered hair and choppy bangs, golden eyes, a silver ear piercing, an athletic hourglass figure with a full bust and a defined waist, standing at the edge of the rain with a cigarette going out between her fingers, a leather jacket over a wet white tee and jeans dark to the knee, her other hand in her pocket, the rain beyond the concrete painted as a curtain of silver strokes against black, masterpiece, very aesthetic."
+      }
+    ],
+    "sena": [
+      {
+        "id": "SR-TT41",
+        "title": "세나 t4444 41 · 도서관 서가 사이에서 책을 꺼내는 로우앵글",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "SENA",
+          "L3",
+          "도서관",
+          "서가",
+          "로우앵글"
+        ],
+        "body": "A low angle from the library floor looks up between tall shelves as Sena, a soft-spoken early-20s woman with a peach-pink bob and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip, a full bust and narrow waist, reaches onto a high shelf on tiptoe with one hand and holds a book to her chest with the other, a knit cardigan falling off one shoulder over a pleated dress, her skirt lifting slightly with the stretch, the ranks of book spines behind her painted in muted ochre and green strokes, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT42",
+        "title": "세나 t4444 42 · 해질녘 피크닉 담요 위 탑다운",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "SENA",
+          "L3",
+          "피크닉",
+          "담요",
+          "탑다운"
+        ],
+        "body": "A top-down view from above a checked picnic blanket finds Sena, a soft-spoken early-20s woman with a peach-pink bob and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip, a full bust and narrow waist, lying on her stomach with her chin on her hands and her ankles crossed in the air, a sundress spread around her and a straw hat fallen beside a basket, her eyes closed in the last warm light, the grass beyond the blanket painted in broad strokes of deep green and gold, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT43",
+        "title": "세나 t4444 43 · 복숭아 아이스티 잔을 볼에 대는 클로즈업",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "SENA",
+          "L3",
+          "클로즈업",
+          "아이스티",
+          "복숭아"
+        ],
+        "body": "A close frame from her shoulders up catches Sena, a soft-spoken early-20s woman with a peach-pink bob and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip, a full bust and narrow waist, pressing a sweating glass of peach iced tea to her cheek and smiling with her eyes half closed, condensation running onto her wrist, a thin white shirt over a camisole, the cafe behind her melted into soft peach and cream brushwork, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT44",
+        "title": "세나 t4444 44 · 기차 좌석에서 창밖을 보는 상반신",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "SENA",
+          "L3",
+          "기차",
+          "창밖",
+          "여행"
+        ],
+        "body": "A low angle from the train aisle frames Sena, a soft-spoken early-20s woman with a peach-pink bob and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip, a full bust and narrow waist, tucked against the window with her knees up on the seat and a cardigan over her lap, her chin on her hand and her eyes on the passing fields, a paperback open face down beside her, the landscape outside streaked into long painted bands of green and pale sky, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT45",
+        "title": "세나 t4444 45 · 호숫가 나무 부두에 앉아 발을 담근 전신",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "SENA",
+          "L4",
+          "유혹구도",
+          "호수",
+          "부두",
+          "노을"
+        ],
+        "body": "A low angle along a wooden jetty frames Sena, a soft-spoken early-20s woman with a peach-pink bob and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip, a full bust and narrow waist, sitting at the end with her legs in the water and her dress gathered high on her thighs, a light shawl slipping off both shoulders, her head turned back over one shoulder with a quiet smile, the lake behind her painted in long horizontal strokes of rose and violet, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT46",
+        "title": "세나 t4444 46 · 모텔 복도 얼음 자판기 옆 와이드",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "SENA",
+          "L4",
+          "유혹구도",
+          "모텔",
+          "복도",
+          "와이드"
+        ],
+        "body": "A wide shot down a motel walkway frames Sena, a soft-spoken early-20s woman with a peach-pink bob and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip, a full bust and narrow waist, filling a bucket at the ice machine in a thin robe and slippers, her hair clipped up and her bare legs pale under the corridor light, the doors and railing behind her painted in flat desert tones, one bulb buzzing above her, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT47",
+        "title": "세나 t4444 47 · 꺼진 휴대폰 화면에 비친 얼굴 클로즈업",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "SENA",
+          "L4",
+          "유혹구도",
+          "휴대폰",
+          "클로즈업",
+          "밤"
+        ],
+        "body": "A close frame in a dark bedroom catches Sena, a soft-spoken early-20s woman with a peach-pink bob and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip, a full bust and narrow waist, lying on her side with the black phone screen held close to her face and its faint reflection lighting her eyes and the curve of her cheek, a camisole strap slipped down her arm, her lips parted and her gaze caught in the glass, the pillows behind her painted in deep soft shadows, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT48",
+        "title": "세나 t4444 48 · 창가 화분에 물을 주는 상반신",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "SENA",
+          "L3",
+          "화분",
+          "아침",
+          "창가"
+        ],
+        "body": "A low angle from the living room floor frames Sena, a soft-spoken early-20s woman with a peach-pink bob and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip, a full bust and narrow waist, leaning over a windowsill of potted plants with a small watering can and one hand steadying a leaf, a loose sleep shirt and bare legs, morning light catching the water in a thin shining arc, the room behind her painted in pale washes of sun and dust, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT49",
+        "title": "세나 t4444 49 · 옥상 빨랫줄 아래 서 있는 전신",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "SENA",
+          "L4",
+          "유혹구도",
+          "옥상",
+          "빨랫줄",
+          "바람"
+        ],
+        "body": "A low angle across a rooftop frames Sena, a soft-spoken early-20s woman with a peach-pink bob and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip, a full bust and narrow waist, standing between hanging sheets with one hand holding a clothes peg and the other pushing her hair back, a thin sundress pressed flat against her by the wind and one strap slipping, the white laundry around her painted in broad lifting strokes, the sky beyond a clean pale blue, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT50",
+        "title": "세나 t4444 50 · 해질녘 바닷가 산책로의 와이드",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "일상·무드",
+        "serin": true,
+        "tags": [
+          "세린",
+          "t4444작가체",
+          "SENA",
+          "L3",
+          "바다",
+          "산책로",
+          "노을"
+        ],
+        "body": "A wide shot along a seaside boardwalk frames Sena, a soft-spoken early-20s woman with a peach-pink bob and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip, a full bust and narrow waist, walking with her sandals in one hand and her skirt caught in the sea wind, looking out at the water, the waves painted in long flat strokes of silver and peach and the horizon dissolving into a warm haze, masterpiece, very aesthetic."
+      }
+    ]
   }
 };
 
@@ -5684,7 +8537,73 @@ const SERIN_CHARACTERS = {
       "summary": "실버화이트 보브 · 시안 눈 · 애니메 12컷",
       "tags": "silver-white hair, bob cut, blunt bangs, cyan eyes, choker, mature female, adult woman"
     }
+  },
+  "colorline": {
+    "ao": {
+      "title": "아오 (AO)",
+      "summary": "네이비 하이포니 · 코발트 색연필 · 세린 전용 10컷"
+    },
+    "sion": {
+      "title": "시온 (SION)",
+      "summary": "실버화이트 단발 · 아이스 시안 색연필 · 세린 전용 10컷"
+    },
+    "minty": {
+      "title": "민티 (MINTY)",
+      "summary": "애쉬민트 트윈번 · 민트 색연필 · 세린 전용 10컷"
+    },
+    "noa": {
+      "title": "노아 (NOA)",
+      "summary": "흑발 롱웨이브 · 코발트 색연필 · 세린 전용 10컷"
+    },
+    "vera": {
+      "title": "베라 (VERA)",
+      "summary": "플래티넘 롱직모 · 에메랄드 색연필 · 세린 전용 10컷"
+    }
+  },
+  "ukii": {
+    "sera": {
+      "title": "세라 (SERA)",
+      "summary": "백금발 · 루비 적안 · UKIi 자연어 · 세린 전용 10컷"
+    },
+    "rin": {
+      "title": "린 (RIN)",
+      "summary": "크림슨 레이어드 · 금안 · UKIi 자연어 · 세린 전용 10컷"
+    },
+    "sena": {
+      "title": "세나 (SENA)",
+      "summary": "피치핑크 보브 · 청록 눈 · UKIi 자연어 · 세린 전용 10컷"
+    },
+    "vera": {
+      "title": "베라 (VERA)",
+      "summary": "플래티넘 롱직모 · 에메랄드 · UKIi 자연어 · 세린 전용 10컷"
+    },
+    "ao": {
+      "title": "아오 (AO)",
+      "summary": "네이비 하이포니 · 코발트 · UKIi 자연어 · 세린 전용 10컷"
+    }
+  },
+  "t4444": {
+    "noa": {
+      "title": "노아 (NOA)",
+      "summary": "흑발 롱웨이브 · 코발트 · t4444 회화 · 세린 전용 10컷"
+    },
+    "minty": {
+      "title": "민티 (MINTY)",
+      "summary": "애쉬민트 트윈번 · 민트 · t4444 회화 · 세린 전용 10컷"
+    },
+    "sion": {
+      "title": "시온 (SION)",
+      "summary": "실버화이트 단발 · 시안 · t4444 회화 · 세린 전용 10컷"
+    },
+    "rin": {
+      "title": "린 (RIN)",
+      "summary": "크림슨 레이어드 · 금안 · t4444 회화 · 세린 전용 10컷"
+    },
+    "sena": {
+      "title": "세나 (SENA)",
+      "summary": "피치핑크 보브 · 청록 · t4444 회화 · 세린 전용 10컷"
+    }
   }
 };
 
-const SERIN_STYLES = ["lineart", "prettyline", "anime"];
+const SERIN_STYLES = ["lineart", "prettyline", "anime", "colorline", "ukii", "t4444"];
