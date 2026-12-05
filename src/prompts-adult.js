@@ -11205,6 +11205,46 @@ const ADULT_WORK_CATALOG = [
           "넥타이"
         ],
         "body": "anime illustration of Makima from Chainsaw Man, an adult woman with long red hair in a loose braid over one shoulder and pale yellow eyes with dark rings, sitting on the edge of a dark executive desk in a quiet office late in the evening. Both of her legs are crossed at the ankle with both feet clearly below the desk top and her thighs pressed together, and her right hand rests flat on a closed folder beside her hip, and her left hand loosely holds the end of a black necktie hanging from her neck. Her white dress shirt is unbuttoned and hangs open over a black satin bustier covering her bust, with the tie still knotted at her throat. The camera faces her at chest height from across the desk with a level lens, the window blind's horizontal edge behind her and a desk lamp pooling warm light over the papers. The frame ends at her waist, the desk's front edge low in the picture. Documents lie set square on the desk with a pen resting beside them, and the dark city fills the window behind her. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-MAKIMA-X02",
+        "title": "마키마 X02 · 대저택 계단에 걸터앉아 재킷을 어깨로 흘린 전신 (L5)",
+        "category": "마키마",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "성인",
+          "애니메그림",
+          "마키마",
+          "체인소 맨",
+          "L5",
+          "유혹구도",
+          "계단",
+          "저택",
+          "밤",
+          "샴페인"
+        ],
+        "body": "anime illustration of Makima from Chainsaw Man, an adult woman with long red hair in a loose braid over one shoulder and pale yellow eyes with dark rings, perched halfway up the grand staircase of an old mansion late at night. She rests on a broad carpeted step with both feet set on the step below her, her knees pressed together and angled to one side, her right palm flat on the banister rail and her left hand curled around the stem of a champagne glass standing upright on the step beside her hip. A black tailored dinner jacket is shrugged off both shoulders so it hangs in folds behind her back, and beneath it she wears only a pair of black cross-shaped pasties and matching black satin high-cut briefs, the open jacket framing her bare stomach and the curve of her waist while her upper arms stay close to her sides. The camera waits at the foot of the stairs, three steps below her eye level and tilted gently upward, the carved newel post dark in the foreground and the tall landing window slicing a pale rectangle behind her head. Her whole seated figure fits from the crown of her hair to both heels on the lower step. A single wall sconce above her warms the plaster, and its light falls away into the dark of the upper hall. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-MAKIMA-X03",
+        "title": "마키마 X03 · 복도에서 본 호텔 문 젖은 유리 뒤 실루엣 (L4 · 문안암시)",
+        "category": "마키마",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "tags": [
+          "성인",
+          "애니메그림",
+          "마키마",
+          "체인소 맨",
+          "L4",
+          "행위묘사",
+          "문안암시",
+          "호텔",
+          "문",
+          "실루엣"
+        ],
+        "body": "anime illustration of Makima from Chainsaw Man, an adult woman with long red hair in a loose braid over one shoulder and pale yellow eyes with dark rings, seen from the corridor of a quiet hotel at night through the frosted glass panel of a closed door. Her outline is all the glass gives away: her right palm pressed flat to the glass at shoulder height, her forehead tipped against it, her left hand braced low on the frame, her shoulders squared as her weight leans into the door and the door shifts a fraction in its frame with each slow sway. She is wrapped in a short black silk robe belted at the waist, its collar fallen open at her throat. The camera stands square to the door a step back at eye height, the corridor's carpet stripes running toward the frame and the brass room number catching the sconce light above it. The picture holds the whole door from jamb to handle and the strip of wall below it. A single ceiling light burns down the hallway while the room's warm glow leaks around the edges of the door. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       }
     ]
   },
@@ -12101,6 +12141,46 @@ const ADULT_WORK_CATALOG = [
           "셔츠"
         ],
         "body": "anime illustration of Kafka from Honkai: Star Rail, an adult woman in her late twenties, long wavy purple hair falling past her waist, magenta eyes and a lazy half smile, sitting on the edge of an unmade hotel bed in a warm, dim room at night. Her hips rest at the mattress edge, one knee raised and the other leg stretched along the floor, her right hand braced flat on the mattress behind her and her left hand holding the folded sheet at her hip. A white dress shirt hangs unbuttoned and open over a black satin band covering her bust, and that folded sheet is draped across her lap so her thighs stay covered, her knees held close together. The camera sits low near the foot of the bed and looks gently upward, the rumpled duvet filling the near foreground and the headboard's dark line crossing behind her shoulders. Her whole seated figure fits from the top of her hair down to both feet resting on the carpet. A single lamp on the nightstand throws warm light from one side, her hair is loose and slightly disheveled, and the curtains are half drawn on a city night. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-KAFKA-X02",
+        "title": "카프카 X02 · 야간 열차 침실칸 하단 침대에 앉아 코트를 벗는 상반신 (L4)",
+        "category": "카프카",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "성인",
+          "애니메그림",
+          "카프카",
+          "붕괴: 스타레일",
+          "L4",
+          "유혹구도",
+          "기차",
+          "침실칸",
+          "밤",
+          "코트"
+        ],
+        "body": "anime illustration of Kafka from Honkai: Star Rail, an adult woman in her late twenties with long wavy purple hair falling past her waist, magenta eyes and a faint smile, sitting on the lower berth of a night train's private sleeper compartment. Her hair spills forward over one shoulder, her knees are held together with both legs angled toward the aisle, her right hand rests on the folded blanket beside her thigh and her left hand draws a long charcoal coat down off one arm. Beneath the open coat she wears a wine-red satin balconette bra slipping loose at one shoulder and matching high-cut briefs, a thin gold chain around one ankle. The camera stands in the narrow aisle at her shoulder height with a level lens, the compartment doorframe and the corridor's dim light behind her, and the window's rounded corner cutting the night beyond her knee. The frame ends at mid-thigh, the edge of the berth crossing the bottom of the picture. Warm reading light falls from the lamp above her seat while the countryside streams past in long dark bands. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-KAFKA-X03",
+        "title": "카프카 X03 · 침대 발치 러그에 무릎 꿇고 올려다보는 시선 (L4 · 오랄암시)",
+        "category": "카프카",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "성인",
+          "애니메그림",
+          "카프카",
+          "붕괴: 스타레일",
+          "L4",
+          "행위묘사",
+          "오랄암시",
+          "침대",
+          "벨트",
+          "올려다봄"
+        ],
+        "body": "anime illustration of Kafka from Honkai: Star Rail, an adult woman in her late twenties with long wavy purple hair falling past her waist, magenta eyes with a slow curling smile and her lips parted, kneeling on a dark rug at the foot of a hotel bed at night. Her weight is back on her heels with both feet tucked beneath her and her hair tumbled over her shoulders, and both of her hands are raised to the front of a black leather belt hanging at the very edge of the picture, her right hand curled through the buckle loop and her left hand laid over it, drawing it slightly toward her. She wears a black satin bandeau covering her bust beneath an open black shirt hanging off her shoulders, and matching high-cut briefs. The camera looks down from standing height a step away, the bed's rumpled sheet and the low lamp on the nightstand filling the background. The frame holds her from the crown of her head to her knees on the rug. Warm lamplight comes from one side and leaves the far corner of the room dark. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       }
     ]
   },
@@ -13874,6 +13954,46 @@ const ADULT_WORK_CATALOG = [
           "밤"
         ],
         "body": "anime illustration of Yae Miko from Genshin Impact, an adult woman with long pale pink hair, a pair of pink fox ears, bright purple eyes and a sly smile, kneeling on the wooden boards of a shrine veranda in the mountains at night. Her yukata has slipped down off both shoulders and gathered at her elbows with the front hanging loose, while her thick hair falls in a curtain across her chest covering it, and the hem is draped between her legs with her thighs pressed tight together. Her right hand rests flat on the plank beside her knee, and her left hand holds the loosened collar just below her collarbone. The camera sits low and to one side on the veranda steps looking gently upward, the underside of the shrine roof beam visible high above her and stone lanterns lining the path behind her back. Her whole kneeling figure fits with the dark garden and a strip of boards below her knees. Lantern light reaches her from one side and turns the cedar leaves into dark shapes, with a pale moon over the roof ridge. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-YAE-X02",
+        "title": "야에 X02 · 눈 내리는 다다미방 방석에 무릎 꿇고 유카타가 흘러내린 전신 (L5)",
+        "category": "야에 미코",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "성인",
+          "애니메그림",
+          "야에",
+          "원신",
+          "L5",
+          "유혹구도",
+          "다다미",
+          "눈",
+          "유카타",
+          "겨울"
+        ],
+        "body": "anime illustration of Yae Miko from Genshin Impact, an adult woman with long pale pink hair, a pair of pink fox ears and bright purple eyes steady on the lens, kneeling on a round floor cushion in a tatami room whose sliding shoji stand open onto a snow-covered garden. Her yukata has been pulled down off both shoulders and pooled around her elbows, its front hanging open, and she holds the loosened silk closed across her chest with her right forearm pressed flat to it, while her left hand rests palm-up on her thigh. Both feet are tucked under her on the cushion and her shoulders stay squared against the cold daylight. The camera kneels at floor level a few paces in front of her, level with the cushion, the paper lattice of the shoji running behind her and a low lacquered tray with a teapot set down square at the frame's edge. Her whole kneeling figure fits from the tips of her ears to her folded toes. Grey snow light fills the room while one warm lamp glows at the far corner. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-YAE-X03",
+        "title": "야에 X03 · 달빛 다다미 이불 위 옷자락 아래로 손을 (L5 · 유사성행위)",
+        "category": "야에 미코",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "성인",
+          "애니메그림",
+          "야에",
+          "원신",
+          "L5",
+          "행위묘사",
+          "유사성행위",
+          "다다미",
+          "이불",
+          "달빛"
+        ],
+        "body": "anime illustration of Yae Miko from Genshin Impact, an adult woman with long pale pink hair, her pink fox ears tipped forward, bright purple eyes half closed with her lower lip caught between her teeth, lying on her side on a futon in a moonlit tatami room with her hair spread across the pillow. Her yukata falls open along her thigh, her right hand slipped beneath the fabric at her hip so only her wrist and the back of her hand show at the cloth's edge, and her left hand gripping the corner of the pillow beside her cheek. Her knees draw slowly together and the long line of her waist stays turned to the lens. The camera rests on the tatami at the height of the futon a few paces back, the shoji screen's shadow bars falling across the quilt and a folded paper fan set down square on the mat beyond her feet. Her whole length fills the frame, from ear tips down to her curled toes. Pale blue moonlight crosses the room while a paper lantern glows low and warm at the corner. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       }
     ]
   },
@@ -14786,6 +14906,45 @@ const ADULT_WORK_CATALOG = [
           "뒤태"
         ],
         "body": "anime illustration of Tifa Lockhart from Final Fantasy VII, an adult woman with long dark brown hair falling down her back and deep red-brown eyes, kneeling on a hotel bed with both legs folded beneath her on the mattress, turned three-quarters away from the lens as she looks back over her near shoulder. A white towel is wrapped under her armpits and held closed by her right fist at her front, its hem reaching mid-thigh, while her left hand is braced flat on the headboard. Her bare back and one shoulder are turned to the light, her hair swept to one side, and a sheet is bunched below her knees with her thighs pressed tight together. The camera is close above her near shoulder and tilted gently down, a warm lamp behind her and the tall window's frame crossing the background. The picture stops at the middle of her back, both eyes visible as she looks back. Rain runs down the glass of the city night beyond. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-TIFA-X02",
+        "title": "티파 X02 · 바 지하 창고 나무 상자에 기대 작업 셔츠를 푼 전신 (L4)",
+        "category": "티파 록하트",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "성인",
+          "애니메그림",
+          "티파",
+          "파이널 판타지 VII",
+          "L4",
+          "유혹구도",
+          "지하창고",
+          "상자",
+          "셔츠"
+        ],
+        "body": "anime illustration of Tifa Lockhart from Final Fantasy VII, an adult woman with long dark brown hair, sitting back against a stack of wooden crates in the cellar beneath a bar late at night. Both of her feet are flat on the concrete floor with her knees held together, her right hand resting on the neck of a bottle standing upright on the crate beside her boot, and her left hand pulling the open collar of her shirt straight on her shoulder. She wears an unbuttoned plaid work shirt over a wine-red satin bralette and matching high-cut briefs, the shirt off one shoulder while the bralette settles over her chest. The camera sits low on a second crate across from her, level with her knees and looking slightly upward, a rack of barrels and a hanging bulb behind her and the low ceiling beam crossing above her head. The frame holds her from the top of her hair to both boots on the floor. The bulb throws a single warm pool of light while the corners of the cellar stay dark. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-TIFA-X03",
+        "title": "티파 X03 · 새벽 침대 헤드보드 붙잡은 뒤태, 시트는 허리에 (L5 · 관계암시)",
+        "category": "티파 록하트",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "성인",
+          "애니메그림",
+          "티파",
+          "파이널 판타지 VII",
+          "L5",
+          "행위묘사",
+          "관계암시",
+          "침대",
+          "헤드보드",
+          "새벽"
+        ],
+        "body": "anime illustration of Tifa Lockhart from Final Fantasy VII, an adult woman with long dark brown hair, turned away on a wide bed at dawn, kneeling with her back to the lens, both legs folded beneath her on the mattress and both hands gripping the top rail of the wooden headboard. The sheet has fallen to her waist and is bunched around her hips, her shoulders drawn forward and her spine curving as she leans her weight into the headboard, her head dropped low between her arms so only the side of her jaw shows. The mattress dips behind her knees where the bedding is pressed flat, and a tall shadow stretches across the wall beside hers. The camera stands at the foot of the bed at hip height with a level lens, the pale window and its thin curtain filling the far wall. The picture ends at the sheet across her hips. The grey light of early morning washes the room while the lamp on the nightstand is still on, and the clock beside it reads just past five. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       }
     ]
   },
@@ -15704,6 +15863,46 @@ const ADULT_WORK_CATALOG = [
           "보디슈트"
         ],
         "body": "anime illustration of 2B from NieR:Automata, an adult woman with short white hair ending at her jaw, a straight fringe and pale grey eyes, no long ponytail and no trailing hair ribbons, standing in a ruined concrete room where the broken wall opens onto the night sky and the moon. Her black combat bodysuit is unzipped down to her waist and peeled off her shoulders, the empty sleeves knotted at her hips, with a black satin band covering her bust beneath the open front. Her weight sits on one hip with her thighs pressed tight together, her left hand flat on the broken concrete beside the gap, and her right hand holds the knotted sleeve at her hip. The camera stands a step away at her collarbone height with a level lens, the wall's jagged edge cutting a diagonal behind her and moonlit dust drifting in the air. The crop finishes just above her belt line. Cool blue moonlight rims her shoulder while a faint warm glow rises from the ruin below. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature, -blindfold, -visor"
+      },
+      {
+        "id": "K2-2B-X02",
+        "title": "2B X02 · 폐허 예배당 장미창 아래 등 돌린 상반신 (L6)",
+        "category": "2B",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "성인",
+          "애니메그림",
+          "2B",
+          "니어 오토마타",
+          "L6",
+          "유혹구도",
+          "예배당",
+          "장미창",
+          "뒤태",
+          "밤"
+        ],
+        "body": "anime illustration of 2B from NieR:Automata, an adult woman with short white hair ending at her jaw, a straight fringe and pale grey eyes, no long ponytail and no trailing hair ribbons, standing in the shell of a ruined chapel with her back turned to the lens. Her black combat bodysuit is open down the back and peeled to her hips, its empty sleeves hanging at her elbows, leaving her shoulders and the length of her back open to the moon, and her head is turned just enough to show one cheek and the corner of one eye. Her right hand rests flat on the broken pew beside her and her left hand gathers a fold of the suit at her hip, her weight on one leg with both boots planted on the cracked stone floor. The camera stands behind her at shoulder height with a level lens, the shattered rose window filling the far wall and the aisle running away ahead of her. The picture stops at the small of her back, her front turned away from the lens. Cold blue light pours through the iron tracery while dust hangs in the beams. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-2B-X03",
+        "title": "2B X03 · 폐허 기둥에 상체를 기대고 숨 고르는 모습 (L5 · 관계암시)",
+        "category": "2B",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "성인",
+          "애니메그림",
+          "2B",
+          "니어 오토마타",
+          "L5",
+          "행위묘사",
+          "관계암시",
+          "폐허",
+          "기둥",
+          "밤"
+        ],
+        "body": "anime illustration of 2B from NieR:Automata, an adult woman with short white hair ending at her jaw, a straight fringe and pale grey eyes, no long ponytail and no trailing hair ribbons, standing with both forearms flat on a concrete pillar in a ruined corridor at night. She leans her weight into the pillar with her forehead resting on the backs of her hands, her back arched and her shoulders rising with a slow breath, her knees pressed together and her thighs held close, and the black combat bodysuit peeled down and knotted at her hips with a wide black satin band wrapped across her bust beneath the loose front. Her right foot is braced back and her left knee is bent, both boots planted on the rubble-strewn floor. The camera stands at her side a few paces away and slightly behind, the collapsed ceiling framing a strip of night sky above and a second shadow thrown long across the concrete beside hers. The frame takes in her whole standing figure, hair down to both boots on the rubble. A cold moon comes through the broken roof while a dying red emergency light glows at the far end of the corridor. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       }
     ]
   }

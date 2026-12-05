@@ -325,6 +325,89 @@ test('카라2-애니메 협업 TASK-01 자연어 10장이 작품·캐릭터에 �
   await checkBatch(batch.slice(0, 1));
 });
 
+test('카라2-애니메 협업 TASK-03 성인 10장이 X01 뒤에 붙고 태그·필터·복사가 맞는다', async t => {
+  const files = await readdir(dist);
+  const name = files.find(file => file.startsWith('prompts-adult.') && file.endsWith('.js'));
+  assert.ok(name, 'dist에 prompts-adult 번들이 있어야 한다');
+  const source = await readFile(new URL(name, dist), 'utf8');
+  const { ADULT_WORK_CATALOG } = new Function(source + '; return { ADULT_WORK_CATALOG };')();
+  const k2Signature = /^anime illustration of .+\. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature(?:, -[a-z0-9 ]+)*$/;
+  const batch = [
+    { work: '체인소 맨', category: '마키마', tag: '마키마', prefix: 'K2-MAKIMA-X', dna: /Makima from Chainsaw Man/, x02: 'L5', x03: 'L4' },
+    { work: '붕괴: 스타레일', category: '카프카', tag: '카프카', prefix: 'K2-KAFKA-X', dna: /Kafka from Honkai: Star Rail/, x02: 'L4', x03: 'L4' },
+    { work: '원신', category: '야에 미코', tag: '야에', prefix: 'K2-YAE-X', dna: /Yae Miko from Genshin Impact/, x02: 'L5', x03: 'L5' },
+    { work: '파이널 판타지 VII', category: '티파 록하트', tag: '티파', prefix: 'K2-TIFA-X', dna: /Tifa Lockhart from Final Fantasy VII/, x02: 'L4', x03: 'L5' },
+    { work: '니어 오토마타', category: '2B', tag: '2B', prefix: 'K2-2B-X', dna: /2B from NieR:Automata/, x02: 'L6', x03: 'L5' }
+  ];
+
+  // 작품 목록 전체 수량·중복
+  const allWorkIds = ADULT_WORK_CATALOG.flatMap(work => work.anime.map(item => item.id));
+  assert.equal(ADULT_WORK_CATALOG.length, 17, '성인 작품은 17개 그대로');
+  assert.equal(allWorkIds.length, 337, '성인 작품 카드는 TASK-03 10장이 더해져 337장');
+  assert.equal(new Set(allWorkIds).size, allWorkIds.length, '중복 ID 없음');
+
+  // 데이터 순서·규격
+  for (const { work: workTitle, category, tag, prefix, dna, x02, x03 } of batch) {
+    const work = ADULT_WORK_CATALOG.find(item => item.title === workTitle);
+    assert.ok(work, workTitle);
+    const ids = work.anime.map(item => item.id);
+    const at = ids.indexOf(`${prefix}01`);
+    assert.ok(at >= 0, `${prefix}01`);
+    assert.deepEqual(ids.slice(at, at + 3), [`${prefix}01`, `${prefix}02`, `${prefix}03`], `${workTitle} X01 뒤 X02·X03`);
+    for (const [number, level, kind] of [['02', x02, '유혹구도'], ['03', x03, '행위묘사']]) {
+      const cardData = work.anime[at + Number(number) - 1];
+      assert.equal(cardData.id, `${prefix}${number}`);
+      assert.equal(cardData.category, category, `${cardData.id} 캐릭터 필터`);
+      assert.match(cardData.body, k2Signature, cardData.id);
+      assert.match(cardData.body, dna, cardData.id);
+      assert.doesNotMatch(cardData.body, /^masterpiece|NijiSIS|top-tier 2D anime illustration/, cardData.id);
+      for (const expected of ['성인', '애니메그림', tag, workTitle, level, kind]) {
+        assert.ok(cardData.tags.includes(expected), `${cardData.id} 태그 ${expected}`);
+      }
+      assert.equal(cardData.tags.filter(tag => /^L[456]$/.test(tag)).length, 1, `${cardData.id} 레벨 태그는 하나`);
+      assert.equal(cardData.tags.filter(tag => tag === '유혹구도' || tag === '행위묘사').length, 1, `${cardData.id} 구분 태그는 하나`);
+    }
+  }
+
+  // 화면: 성인 모드에서 X01 바로 뒤에 X02·X03이 서고, 캐릭터 필터·태그 필터·복사가 동작한다
+  const context = await openContext(t);
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+  await page.locator('#adult-toggle').click();
+
+  const pills = page.locator('#filter-pills');
+  for (const { work: workTitle, category, prefix } of batch) {
+    await selectSection(page, 'anime', workTitle);
+    assert.equal(await page.locator('#active-section-title').innerText(), workTitle);
+    await pills.getByRole('button', { name: category, exact: true }).click();
+    const ids = await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts();
+    const at = ids.indexOf(`${prefix}01`);
+    assert.ok(at >= 0, `${workTitle} ${prefix}01`);
+    assert.deepEqual(ids.slice(at, at + 3), [`${prefix}01`, `${prefix}02`, `${prefix}03`], `${workTitle} 화면 순서`);
+
+    for (const [id, kind] of [[`${prefix}02`, '유혹구도'], [`${prefix}03`, '행위묘사']]) {
+      const body = await card(page, id).locator('.prompt-box').innerText();
+      assert.match(await card(page, id).innerText(), new RegExp(kind), `${id} 태그 표시`);
+      assert.match(await card(page, id).innerText(), /애니메그림/, id);
+      await card(page, id).getByRole('button', { name: '복사', exact: true }).click();
+      await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, body);
+    }
+
+    await pills.getByRole('button', { name: /^행위묘사/ }).click();
+    assert.equal(await card(page, `${prefix}03`).count(), 1, `${workTitle} 행위묘사 필터에 X03`);
+    assert.equal(await card(page, `${prefix}02`).count(), 0, `${workTitle} 행위묘사 필터에 X02 없음`);
+    await pills.getByRole('button', { name: /^유혹구도/ }).click();
+    assert.equal(await card(page, `${prefix}02`).count(), 1, `${workTitle} 유혹구도 필터에 X02`);
+    assert.equal(await card(page, `${prefix}03`).count(), 0, `${workTitle} 유혹구도 필터에 X03 없음`);
+    await pills.getByRole('button', { name: /^전체/ }).click();
+    await pills.getByRole('button', { name: /^전체/ }).click();
+  }
+  assert.deepEqual(errors, []);
+});
+
 test('새 작품에 카드를 저장하면 해당 화풍 메뉴에 생기고 다른 화풍에서 재사용할 수 있다', async t => {
   const context = await openContext(t);
   const page = await context.newPage();
