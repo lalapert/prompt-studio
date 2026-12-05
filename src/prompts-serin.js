@@ -15841,7 +15841,7 @@ const SERIN_PROMPT_CATALOG = {
     ],
     "noel": [
       {
-        "id": "SR-RF51",
+        "id": "SR-RF26",
         "title": "노엘 세린 01 · 연습실 · 책상 밑 좁은 틈에서 · 턱을 든 채",
         "shot": "closeup",
         "ratio": "2:3 (832×1248)",
@@ -15860,7 +15860,7 @@ const SERIN_PROMPT_CATALOG = {
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, Shot from floor level in a music practice room, she kneels between a chair and the desk, her shoulder to the leg, lace gloves and a bare back, the floor cools her knees, the backdrop still clipped up, her lips parted, no sound, one lamp burns beside the bed, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
-        "id": "SR-RF52",
+        "id": "SR-RF27",
         "title": "노엘 세린 02 · 호텔 침대 · 이불 속 손이 보이지 않게 · 무릎을 조이고",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
@@ -15879,7 +15879,7 @@ const SERIN_PROMPT_CATALOG = {
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, Shot from floor level on a hotel bed, sheets loose, she lies turned away with her hips tilted and her hand under the cover, a corset unhooked along one side, the fabric darkens under her palm, the sheets dragged loose, her teeth sunk in her lip, the lamp throws long shadows, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
-        "id": "SR-RF53",
+        "id": "SR-RF28",
         "title": "노엘 세린 03 · 흰 시트 침대 · 기승위로 허리를 튼 · 허리가 꺾인 채",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
@@ -15898,7 +15898,7 @@ const SERIN_PROMPT_CATALOG = {
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, The camera lies low on a wide bed with white sheets, she sits up over him with her hands on his chest and her head thrown back, stockings, one garter clasp open, her jaw tightens, a tie over the headboard, a flush from throat to cheek, the window throws her shadow long, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
-        "id": "SR-RF54",
+        "id": "SR-RF29",
         "title": "노엘 세린 04 · 비상계단 · 복도에서 문에 귀를 대고 · 체인이 흔들리고",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
@@ -15917,7 +15917,7 @@ const SERIN_PROMPT_CATALOG = {
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, Shot from floor level on a concrete stairwell landing, she leans on the corridor wall beside the frame, listening, her hand at her collarbone, a bodysuit hanging off one arm, shadows move on the other side, the handrail cold and painted, she watches the lens, unblinking, a bare bulb buzzes above, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
-        "id": "SR-RF55",
+        "id": "SR-RF30",
         "title": "노엘 세린 05 · 차 안 · 콘솔 너머로 기대어 · 눈만 들어 올려",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
@@ -15936,7 +15936,7 @@ const SERIN_PROMPT_CATALOG = {
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, Framed from behind in a reclined car seat, she leans across the console with one hand on the seat and her face lifted, a high-cut bodysuit pulled aside, the windows fog from inside, her bag spilled on the floor, her eyes squeezed shut, a low lamp warms her shoulder, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
-        "id": "SR-RF56",
+        "id": "SR-RF31",
         "title": "노엘 세린 06 · 드레스룸 · 옷걸이 봉을 붙잡고 · 허리가 꺾인 채",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
@@ -15955,7 +15955,7 @@ const SERIN_PROMPT_CATALOG = {
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, Framed from behind in a walk-in closet, she leans on the rail with her hair falling past her cheek, a leather harness over bare shoulders, sweat sheens along her spine, a garment bag open on the floor, her eyes shut, lips parted, led strips glow along the rail, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
-        "id": "SR-RF57",
+        "id": "SR-RF32",
         "title": "노엘 세린 07 · 증기탕 · 사우나 벤치 모서리에 몸을 눌러 · 눈을 감은 채로",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
@@ -15974,7 +15974,7 @@ const SERIN_PROMPT_CATALOG = {
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, Framed from hip height in a steam-filled bath house, she sits on the top bench with her knees tight and her head against the wall, an oversize knit off one shoulder, she presses her face to the pillow, the door glass fogged white, her brows drawn, lashes wet, low light leaves the rest dark, both feet on the floor, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
-        "id": "SR-RF58",
+        "id": "SR-RF33",
         "title": "노엘 세린 08 · 호텔 침실 · 등선을 남기고 돌아서서 · 옷이 흘러내린 채",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
@@ -15991,7 +15991,7 @@ const SERIN_PROMPT_CATALOG = {
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, Framed from behind in a dim hotel room, she pauses with one hand at the nape of her neck and her back exposed, silk stockings and both heels still on, she holds the pose and waits, the clock glowing red, one cheek flat on the surface, warm lamplight rakes across her back, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
-        "id": "SR-RF59",
+        "id": "SR-RF34",
         "title": "노엘 세린 09 · 호텔 침대 · 시트 위에 무릎을 세우고 · 한 끈만 풀린 채",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
@@ -16008,7 +16008,7 @@ const SERIN_PROMPT_CATALOG = {
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, Shot from the base of the bed on a hotel bed, sheets loose, she lies back across the pillows with one arm above her head, a pleated skirt riding high, her elbow rests on her knee, a pillow on the floor, her jaw slack, eyes closed, one lamp burns beside the bed, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
-        "id": "SR-RF60",
+        "id": "SR-RF35",
         "title": "노엘 세린 10 · 호텔 연회장 · 지퍼를 내린 채 뒤돌아 · 거울 앞에서",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
@@ -16025,7 +16025,7 @@ const SERIN_PROMPT_CATALOG = {
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, Shot past her shoulder in an empty hotel ballroom, she turns her back to the lens with the dress open to the waist and her chin over one shoulder, a silk dress gathered at her waist, the fabric slips another inch, her key card on the carpet, her eyes glassy and bright, one chandelier bulb still burns, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
-        "id": "SR-RF61",
+        "id": "SR-RF36",
         "title": "노엘 세린 11 · 호텔 연회장 · 백리스 드레스로 어깨 너머 · 빛만 걸친 채",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
@@ -16042,7 +16042,7 @@ const SERIN_PROMPT_CATALOG = {
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, Shot from a step below in an empty hotel ballroom, she looks back along her bare shoulder with the dress hanging at her hips, an apron tied at her bare back, she holds the pose and waits, a chair pushed over sideways, she bites down on a knuckle, one chandelier bulb still burns, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
-        "id": "SR-RF62",
+        "id": "SR-RF37",
         "title": "노엘 세린 12 · 오두막 · 다리를 포개어 누워 · 어깨만 돌아보며",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
@@ -16059,7 +16059,7 @@ const SERIN_PROMPT_CATALOG = {
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, Framed from hip height in a timber cabin, she drapes herself over the armrest with her hair hanging down, a bodysuit hanging off one arm, the fabric slips another inch, someone's jacket over a chair, her cheek hot against the wood, firelight flickers from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
-        "id": "SR-RF63",
+        "id": "SR-RF38",
         "title": "노엘 세린 13 · 호텔 침실 · 스타킹을 올리며 · 실루엣만 남기고",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
@@ -16076,7 +16076,7 @@ const SERIN_PROMPT_CATALOG = {
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, The camera lies low in a dim hotel room, she draws a stocking up one thigh with her skirt pushed to her hips, a mesh top over a satin bra, a heel lifts off the floor, someone's jacket over a chair, she looks up through her lashes, warm lamplight rakes across her back, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
-        "id": "SR-RF64",
+        "id": "SR-RF39",
         "title": "노엘 세린 14 · 현관 복도 · 코트를 열어 젖힌 채 · 실루엣만 남기고",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
@@ -16093,7 +16093,7 @@ const SERIN_PROMPT_CATALOG = {
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, Framed from hip height in a narrow apartment hallway, she stands with a long coat held open at her sides over lace beneath, a towel slipping below her shoulder, her hair falls across one eye, a bag dropped in the hall, her lips parted, no sound, the room is dim and close, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
-        "id": "SR-RF65",
+        "id": "SR-RF40",
         "title": "노엘 세린 15 · 지하 주차장 · 코트를 열어 젖힌 채 · 한 끈만 풀린 채",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
@@ -16110,7 +16110,7 @@ const SERIN_PROMPT_CATALOG = {
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, Framed from hip height in a concrete parking level, she shrugs the coat off one shoulder and lets it hang from her elbow, a knit dress pulled to her hips, her hip settles to one side, the seatbelt hanging loose, one cheek flat on the surface, a tube light flickers overhead, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
-        "id": "SR-RF66",
+        "id": "SR-RF41",
         "title": "노엘 세린 16 · 호텔 연회장 · 피아노에 기대 몸을 숙이고 · 거울 앞에서",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
@@ -16127,7 +16127,7 @@ const SERIN_PROMPT_CATALOG = {
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, Framed from behind in an empty hotel ballroom, she leans over the piano with her forearms on the lid and her dress falling forward, a thin chain swinging at her throat, she lets the coat fall open, a coat hooked on the door, her eyes squeezed shut, one chandelier bulb still burns, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
-        "id": "SR-RF67",
+        "id": "SR-RF42",
         "title": "노엘 세린 17 · 재단실 · 허리끈을 느슨하게 하고 · 옷이 흘러내린 채",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
@@ -16144,7 +16144,7 @@ const SERIN_PROMPT_CATALOG = {
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, Framed from behind in a tailor's back room, she loosens the lacing with both hands and lets the bodice sag, a fur coat open to the waist, her hip settles to one side, her earrings on the counter, her mouth open around a breath, one lamp burns beside the bed, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
-        "id": "SR-RF68",
+        "id": "SR-RF43",
         "title": "노엘 세린 18 · 호텔 침실 · 체인을 손끝으로 훑으며 · 한 끈만 풀린 채",
         "shot": "closeup",
         "ratio": "2:3 (832×1248)",
@@ -16161,7 +16161,7 @@ const SERIN_PROMPT_CATALOG = {
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, Shot past her shoulder in a dim hotel room, she tilts her head to remove an earring, her neck long in the light, stockings, one garter clasp open, the silk pools at her elbow, a chair pushed over sideways, her chin lifted in defiance, amber lamplight pools on the floor, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
-        "id": "SR-RF69",
+        "id": "SR-RF44",
         "title": "노엘 세린 19 · 오두막 · 현관문을 붙잡은 뒷모습 · 빗장이 걸린 채로",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
@@ -16180,7 +16180,7 @@ const SERIN_PROMPT_CATALOG = {
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, Framed from behind in a timber cabin, she faces the door with both hands on it, her back to the lens and her shoulders raised, a leather harness over bare shoulders, her hand slides down the grain, someone's jacket over a chair, a tired, satisfied half smile, the fire throws orange on her back, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
-        "id": "SR-RF70",
+        "id": "SR-RF45",
         "title": "노엘 세린 20 · 주방 아일랜드 · 책상 모서리에 뺨을 대고 · 허리가 꺾인 채",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
@@ -16199,7 +16199,7 @@ const SERIN_PROMPT_CATALOG = {
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, Framed from hip height at a kitchen island, she leans over the counter with her elbows slipping on the marble, a thin chain swinging at her throat, the lamp throws a shadow high, fruit and a knife on the counter, a tired, satisfied half smile, the range hood light falls on her, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
-        "id": "SR-RF71",
+        "id": "SR-RF46",
         "title": "노엘 세린 21 · 도서관 서가 · 책상 밑 좁은 틈에서 · 턱을 든 채",
         "shot": "closeup",
         "ratio": "2:3 (832×1248)",
@@ -16218,7 +16218,7 @@ const SERIN_PROMPT_CATALOG = {
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, The camera lies low in a closed library aisle, she kneels under the desk with one hand on the drawer and her eyes lifted, a knit dress pulled to her hips, her grip tightens on fabric, the stamp pad still open, she looks up through her lashes, lamplight catches the sweat, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
-        "id": "SR-RF72",
+        "id": "SR-RF47",
         "title": "노엘 세린 22 · 창고 · 건조기 위에 앉아 눈을 감고 · 숨을 죽인 채",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
@@ -16237,7 +16237,7 @@ const SERIN_PROMPT_CATALOG = {
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, Shot from knee height in a dim storage room, she sits on the running washer with both legs wrapped around it and her eyes shut, a dress with the zip half down, she shifts her weight and sighs, a ladder pushed aside, her eyes half open, unfocused, the bathroom bulb hums overhead, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
-        "id": "SR-RF73",
+        "id": "SR-RF48",
         "title": "노엘 세린 23 · 주차장 · 좌석에 걸터앉아 뒤돌아 · 허리가 꺾인 채",
         "shot": "wide",
         "ratio": "2:3 (832×1248)",
@@ -16256,7 +16256,7 @@ const SERIN_PROMPT_CATALOG = {
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, Framed from hip height in a dark parking garage, she kneels on the back seat with one hand on the fogged window and her back arched, a towel slipping below her shoulder, the car rocks on its springs, a handprint on the fogged window, she watches the lens, unblinking, a tube light flickers overhead, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
-        "id": "SR-RF74",
+        "id": "SR-RF49",
         "title": "노엘 세린 24 · 김 서린 욕실 · 물기 어린 유리를 붙잡고 · 체인이 흔들리고",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
@@ -16275,7 +16275,7 @@ const SERIN_PROMPT_CATALOG = {
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, Framed from behind in a steamy bathroom, she presses both palms to the fogged glass, leaving clear streaks down the pane, stockings, one garter clasp open, her fingerprints bloom on the fog, the shower still running, a flush across her chest, the bulb overhead throws harsh light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
-        "id": "SR-RF75",
+        "id": "SR-RF50",
         "title": "노엘 세린 25 · 스키 로지 · 시트를 끌어안고 앉아 · 다리가 풀린 채로",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
