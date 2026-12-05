@@ -11365,6 +11365,86 @@ const ADULT_WORK_CATALOG = [
           "실루엣"
         ],
         "body": "anime illustration of Makima from Chainsaw Man, an adult woman with long red hair in a loose braid over one shoulder and pale yellow eyes with dark rings, seen from the corridor of a quiet hotel at night through the frosted glass panel of a closed door. Her outline is all the glass gives away: her right palm pressed flat to the glass at shoulder height, her forehead tipped against it, her left hand braced low on the frame, her shoulders squared as her weight leans into the door and the door shifts a fraction in its frame with each slow sway. She is wrapped in a short black silk robe belted at the waist, its collar fallen open at her throat. The camera stands square to the door a step back at eye height, the corridor's carpet stripes running toward the frame and the brass room number catching the sconce light above it. The picture holds the whole door from jamb to handle and the strip of wall below it. A single ceiling light burns down the hallway while the room's warm glow leaks around the edges of the door. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-MAKIMA-X04",
+        "title": "마키마 X04 · 미술관 수장고 랙 사이에서 덮개를 걷는 전신 (L4)",
+        "category": "마키마",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "성인",
+          "애니메그림",
+          "마키마",
+          "체인소 맨",
+          "L4",
+          "유혹구도",
+          "미술관",
+          "수장고",
+          "브라렛"
+        ],
+        "caption": "가까이 와. 유리 뒤에선 잘 안 보이니까.",
+        "body": "anime illustration of Makima from Chainsaw Man, an adult woman with long red hair in a loose braid over one shoulder and pale yellow eyes with dark rings, standing between two rolling racks in a museum storage room after closing, a dust sheet lifted in her right hand and a folded condition sheet held down at her left hip. Both heels rest on the sealed concrete with a strip of floor beneath them. A sheer black lace bralette, its fine straps over her shoulders, covers her chest beneath an open black blazer shrugged to her elbows, paired with high-cut black satin briefs and thin black heeled sandals. The camera waits a short way down the concrete, level with her waist, the racked covers hanging in soft folds behind her and a row of numbered plinths running down the room. One work lamp on a trolley throws a hard pool of light across her while the far racks fall away into shadow. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-MAKIMA-X05",
+        "title": "마키마 X05 · 폐관한 편집국 책상에 기댄 상반신 (L5)",
+        "category": "마키마",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "성인",
+          "애니메그림",
+          "마키마",
+          "체인소 맨",
+          "L5",
+          "유혹구도",
+          "신문사",
+          "편집국",
+          "반창고"
+        ],
+        "caption": "여긴 이제 아무도 안 써. 그래서 더 좋아.",
+        "body": "anime illustration of Makima from Chainsaw Man, an adult woman with long red hair in a loose braid over one shoulder and pale yellow eyes with dark rings, leaning back against the long copy desk of a shuttered newspaper office at night, her white dress shirt slipped off both shoulders and gathered at her elbows. Two narrow white adhesive bandage strips sit over the center of her chest, and her left forearm lies across her chest covering her bust while her right hand holds a folded page down at her hip. Her thighs are pressed together against the edge of the desk. The camera looks in from beyond the desk at chest height, the row of green shaded lamps and the dark window filling the background and the desk's edge crossing low in the frame. The picture ends at her waist. A cold cup of coffee and a stack of marked proofs lie squared on the desk beside her hip. One desk lamp burns beside her and throws its light along the papers, while the rest of the floor stays dark. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-REZE-X04",
+        "title": "레제 X06 · 문 닫은 전당포 카운터에 걸터앉은 전신 (L4)",
+        "category": "레제",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "성인",
+          "애니메그림",
+          "레제",
+          "체인소 맨",
+          "L4",
+          "유혹구도",
+          "전당포",
+          "카운터",
+          "브라렛"
+        ],
+        "caption": "이거, 얼마짜리인지 맞혀 봐.",
+        "body": "anime illustration of Reze from Chainsaw Man, an adult woman with dark purple hair gathered in a low bun, deep green eyes and a thin black choker with a small silver pull-pin ring, sitting back on the counter of a closed pawn shop with both legs hanging down and both feet clearly below the counter top, her ankles crossed. Her right palm is braced flat on the glass top and her left hand holds up a small numbered tag by its string. A sheer black lace bralette sits under an open burgundy silk shirt, its lace covering her chest on thin straps, with high-waisted black satin briefs and black ankle boots. The camera stands a step back on the customer side, level at her chest, the wall of numbered trays and the barred window filling the background and the counter's front crossing the lower frame. A single caged bulb hangs above the counter and lays a warm circle of light on the glass while the shop behind her stays in gloom. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-REZE-X05",
+        "title": "레제 X07 · 심야 지하 보도 통로의 뒤태 (L6)",
+        "category": "레제",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "성인",
+          "애니메그림",
+          "레제",
+          "체인소 맨",
+          "L6",
+          "유혹구도",
+          "지하통로",
+          "뒤태",
+          "밤"
+        ],
+        "caption": "뒤는 보지 마. …지금은.",
+        "body": "anime illustration of Reze from Chainsaw Man, an adult woman with dark purple hair gathered in a low bun, deep green eyes and a thin black choker with a small silver pull-pin ring, seen strictly from behind in a tiled underground pedestrian passage late at night, her unbuttoned shirt dropped to her elbows and her back and hips bare to the lens, the curve of her waist turned fully away. Her front is kept from sight by the angle and her thighs are pressed together, both boots on the tiles. Her right hand is flat on the tiled wall beside her and her left hand holds the strap of her bag at her hip. The camera waits a few paces back down the passage, level with her waist, the dead advertisement panels lining the walls and the exit stair cutting a bright wedge at the far end. A single fluorescent tube overhead throws flickering light along the tiles while the rest of the passage falls away into dim grey. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       }
     ]
   },
@@ -11641,6 +11721,46 @@ const ADULT_WORK_CATALOG = [
           "욕실"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jane doe \\(zenless zone zero\\), zenless zone zero, rat girl, small dark animal ears, short dark grey chin-length bob hair ending at her jaw, no long ponytail, no trailing hair ribbons, green eyes, thin dark rat tail, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, over-the-shoulder rear view in a steamy loft bathroom, she stands at the vanity wearing nothing, wiping a small clear patch in the fogged mirror with her palm, the mirror revealing only her eyes while the rest of the glass stays completely fogged so her front is hidden from view, droplets running down her bare back and bare buttocks, her damp bob clinging to her neck, warm vanity bulbs, smug half-lidded eyes meeting the viewer through the wiped patch. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "K2-JANEDOE-X07",
+        "title": "제인 도 X07 · 셔터 내린 지하상가에서 벽에 손을 짚은 전신 (L4)",
+        "category": "제인 도",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "성인",
+          "애니메그림",
+          "제인 도",
+          "젠레스 존 제로",
+          "L4",
+          "유혹구도",
+          "지하상가",
+          "셔터",
+          "브라렛"
+        ],
+        "caption": "셔터 내려간 가게엔, 나밖에 없어.",
+        "body": "anime illustration of Jane Doe from Zenless Zone Zero, an adult woman with long ash-grey hair, a pair of grey animal ears standing up from the top of her head and sharp red eyes, standing in a closed underground shopping arcade at night with one palm flat on a shuttered shop front and her phone held loosely down at her side. Under an open cropped leather jacket she wears a sheer black lace bralette that covers her chest, with high-waisted black satin briefs and thin black boots on the tile. The camera waits a few paces back at hip height, pointing straight down the walkway, the row of metal shutters running away behind her and the dead neon signs hanging overhead. Her whole figure fits with both boots and a strip of tile beneath them, her long grey tail curling low behind one ankle. A single emergency light glows red at the far end while one broken sign still flickers above her shoulder. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-JANEDOE-X08",
+        "title": "제인 도 X08 · 문 닫은 극장 로비 매표 카운터에 기댄 상반신 (L5)",
+        "category": "제인 도",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "성인",
+          "애니메그림",
+          "제인 도",
+          "젠레스 존 제로",
+          "L5",
+          "유혹구도",
+          "극장",
+          "로비",
+          "반창고"
+        ],
+        "caption": "표는 다 팔렸어. 그래도 앉을래?",
+        "body": "anime illustration of Jane Doe from Zenless Zone Zero, an adult woman with long ash-grey hair, a pair of grey animal ears standing up from the top of her head and sharp red eyes, leaning her hip against the marble ticket counter of a shuttered theater lobby at night, both forearms crossed over her chest covering her bust. A narrow white adhesive bandage strip is tucked over each side of her chest just beneath her folded arms, and her chin is tipped down toward them. Her long grey tail curls around the brass rail of the counter. The camera looks in from the side at chest height, the velvet rope and the dark chandelier filling the background and the counter's edge cutting across her hip. The picture ends at her waist. A stack of printed tickets and a closed cash drawer sit squared on the counter beside her elbow. A single wall sconce throws a dim light above the rope while the rest of the lobby stays in shadow. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       }
     ]
   },
@@ -12903,6 +13023,46 @@ const ADULT_WORK_CATALOG = [
           "새벽"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, katsuragi misato, neon genesis evangelion, long purple hair, brown eyes, silver cross necklace, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. low rear view on a small apartment veranda at dawn, she stands on tiptoe pinning a shirt to the laundry pole wearing nothing, her front hidden from view behind a curtain of hanging bedsheets, pale pink sunrise behind the city, warm rim light on her bare back and bare buttocks, a laundry basket at her feet, looking back over her shoulder with a lazy smile. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "K2-MISATO-X09",
+        "title": "미사토 X09 · 아파트 다용도실 벽에 기댄 상반신 (L5)",
+        "category": "미사토",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "성인",
+          "애니메그림",
+          "미사토",
+          "신세기 에반게리온",
+          "L5",
+          "유혹구도",
+          "다용도실",
+          "반창고",
+          "밤"
+        ],
+        "caption": "세탁기는 돌아가는데, 난 왜 이러고 있지.",
+        "body": "anime illustration of Katsuragi Misato from Neon Genesis Evangelion, an adult woman in her late twenties with long purple hair tied loosely at the nape of her neck, warm brown eyes and a small beauty mark beneath one eye, standing in the narrow utility room of her apartment late at night with her back against the wall between the washing machine and a shelf of detergent bottles. Narrow white adhesive bandage strips cover both sides of her chest, and her right forearm is folded across it covering her bust while her left hand holds a folded towel against her hip. Her hair is tied up off her neck and her shoulders are bare above the bandage strips, with soft black shorts and bare feet on the cool floor. The camera stands two steps off at chest height, pointing straight across the narrow room, the machine's round door and the stacked bottles filling the background behind her. The picture ends at her waist. A laundry basket sits squared against the wall below the shelf, and the machine's small display throws a faint blue light up the tiles. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-MISATO-X10",
+        "title": "미사토 X10 · 퇴근 후 빈 브리핑룸 테이블 끝의 뒤태 (L6)",
+        "category": "미사토",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "성인",
+          "애니메그림",
+          "미사토",
+          "신세기 에반게리온",
+          "L6",
+          "유혹구도",
+          "브리핑룸",
+          "뒤태",
+          "밤"
+        ],
+        "caption": "회의는 끝났어. 이제 아무도 안 들어와.",
+        "body": "anime illustration of Katsuragi Misato from Neon Genesis Evangelion, an adult woman in her late twenties with long purple hair tied loosely at the nape of her neck, warm brown eyes and a small beauty mark beneath one eye, seen strictly from behind, standing at the head of the long table in an empty briefing room after hours with both heels on the carpet. Her cropped service jacket has slipped to her elbows and the long line of her back and her bare hips turned to the camera, her front kept from sight beyond the table edge. Her right hand rests flat on the table top and her left hand holds the fallen cuff at her wrist. The camera stands at the far end of the table a few paces back, level with her waist, the rows of empty chairs receding toward the lens and the blank projection screen closing the wall ahead of her. One ceiling panel throws its light straight down the table while the corners of the room stay dark. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       }
     ]
   },

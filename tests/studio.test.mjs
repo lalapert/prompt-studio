@@ -184,7 +184,7 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
       body: node.querySelector('.prompt-box p').textContent
     })));
     const bodies = cards.map(item => item.body);
-    const expectedCount = { FRIEREN: 22, REZE: 24, ELLEN: 31, FIREFLY: 42 }[character] ?? 10;
+    const expectedCount = { FRIEREN: 22, REZE: 30, ELLEN: 31, FIREFLY: 42 }[character] ?? 10;
     assert.equal(bodies.length, expectedCount);
     assert.equal(new Set(bodies).size, expectedCount);
     for (const { id, body } of cards) {
@@ -343,7 +343,7 @@ test('카라2-애니메 협업 TASK-03 성인 10장이 X01 뒤에 붙고 태그�
   // 작품 목록 전체 수량·중복
   const allWorkIds = ADULT_WORK_CATALOG.flatMap(work => work.anime.map(item => item.id));
   assert.equal(ADULT_WORK_CATALOG.length, 17, '성인 작품은 17개 그대로');
-  assert.equal(allWorkIds.length, 337, '성인 작품 카드는 TASK-03 10장이 더해져 337장');
+  assert.equal(allWorkIds.length, 345, '성인 작품 카드는 TASK-03 10장·TASK-09 8장이 더해져 345장');
   assert.equal(new Set(allWorkIds).size, allWorkIds.length, '중복 ID 없음');
 
   // 데이터 순서·규격
@@ -1943,6 +1943,259 @@ test('협업 TASK-08 카라선화 20장이 일반 634장·성인 lineart 322장�
   await adultCard.getByRole('button', { name: '복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, adultBody);
   await page.locator('#clear-search-btn').click();
+  assert.deepEqual(errors, []);
+});
+
+test('협업 TASK-09 애니메 20장이 일반 440장·성인 345장으로 통합되고 캡션·가림·복사가 맞는다', async t => {
+  const files = await readdir(dist);
+  const loadBundle = async (prefix, names) => {
+    const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
+    assert.ok(name, `${prefix} 번들이 있어야 한다`);
+    const source = await readFile(new URL(name, dist), 'utf8');
+    return new Function(source + `; return { ${names.join(', ')} };`)();
+  };
+  const { WORK_CATALOG, PROMPT_CATALOG } = await loadBundle('prompts.', ['WORK_CATALOG', 'PROMPT_CATALOG']);
+  const { ADULT_WORK_CATALOG, ADULT_PROMPT_CATALOG } = await loadBundle('prompts-adult.', ['ADULT_WORK_CATALOG', 'ADULT_PROMPT_CATALOG']);
+  const { SERIN_PROMPT_CATALOG } = await loadBundle('prompts-serin.', ['SERIN_PROMPT_CATALOG']);
+
+  const head = 'anime illustration of ';
+  const tail = 'Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature';
+  const k2Signature = /^anime illustration of .+\. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature$/;
+  const lock = 'tasteful non-explicit framing, every garment stays fully in place and opaque';
+  const dna = {
+    '마키마': 'Makima from Chainsaw Man, an adult woman with long red hair in a loose braid over one shoulder and pale yellow eyes with dark rings',
+    '레제': 'Reze from Chainsaw Man, an adult woman with dark purple hair gathered in a low bun, deep green eyes and a thin black choker with a small silver pull-pin ring',
+    '코쵸우 시노부': 'Shinobu Kocho from Demon Slayer, an adult woman with black hair fading to purple at the tips, a butterfly hair ornament at the back of her head and wide violet eyes',
+    '미사토': 'Katsuragi Misato from Neon Genesis Evangelion, an adult woman in her late twenties with long purple hair tied loosely at the nape of her neck, warm brown eyes and a small beauty mark beneath one eye',
+    '제인 도': 'Jane Doe from Zenless Zone Zero, an adult woman with long ash-grey hair, a pair of grey animal ears standing up from the top of her head and sharp red eyes'
+  };
+  const works = {
+    '마키마': '체인소 맨',
+    '레제': '체인소 맨',
+    '코쵸우 시노부': '귀멸의 칼날',
+    '미사토': '신세기 에반게리온',
+    '제인 도': '젠레스 존 제로'
+  };
+  const captions = {
+    'K2-MAKIMA04': '기다리는 건 익숙해. 다만 네가 늦으면, 그건 좀 다르지.',
+    'K2-MAKIMA05': '장미는 손대지 마. 가시가 너한테 더 얄밉게 굴 거야.',
+    'K2-MAKIMA06': '이 초침, 네가 온 뒤로 조금 빨라진 것 같아.',
+    'K2-REZE04': '한 입만. 진짜 한 입만이야.',
+    'K2-REZE05': '코트 위에서도 공은 잘 들어가. 안 믿겨?',
+    'K2-REZE06': '이 판, 예전에 자주 들었어. …한 번만 더 들어볼래?',
+    'K2-SHINOBU06': '죽이지 않아. 그냥, 조금만 아프게 할 뿐이야.',
+    'K2-SHINOBU07': '이 물은 차가워. 손 담가 볼래?',
+    'K2-SHINOBU08': '약초는 뿌리부터 봐야 해. 사람도 그렇고.',
+    'K2-MISATO02': '해장약이랑 아이스 아메리카노 하나. 이게 아침이야.',
+    'K2-MISATO03': '비켜, 이거 놓치면 다음 열차야!',
+    'K2-MISATO04': '우편함이 이렇게 무거운 날은 오랜만이네.',
+    'K2-MAKIMA-X04': '가까이 와. 유리 뒤에선 잘 안 보이니까.',
+    'K2-MAKIMA-X05': '여긴 이제 아무도 안 써. 그래서 더 좋아.',
+    'K2-REZE-X04': '이거, 얼마짜리인지 맞혀 봐.',
+    'K2-REZE-X05': '뒤는 보지 마. …지금은.',
+    'K2-MISATO-X09': '세탁기는 돌아가는데, 난 왜 이러고 있지.',
+    'K2-MISATO-X10': '회의는 끝났어. 이제 아무도 안 들어와.',
+    'K2-JANEDOE-X07': '셔터 내려간 가게엔, 나밖에 없어.',
+    'K2-JANEDOE-X08': '표는 다 팔렸어. 그래도 앉을래?'
+  };
+  const generalRows = [
+    ['K2-MAKIMA04', '마키마', 'upper', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '마키마', '체인소 맨', '법원', '대기실', '오후']],
+    ['K2-MAKIMA05', '마키마', 'full', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '마키마', '체인소 맨', '장미정원', '산책로', '저녁']],
+    ['K2-MAKIMA06', '마키마', 'closeup', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '마키마', '체인소 맨', '시계점', '카운터', '낮']],
+    ['K2-REZE04', '레제', 'closeup', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '레제', '체인소 맨', '디저트', '카운터', '오후']],
+    ['K2-REZE05', '레제', 'full', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '레제', '체인소 맨', '농구장', '옥상', '해질녘']],
+    ['K2-REZE06', '레제', 'upper', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '레제', '체인소 맨', '레코드가게', '청취부스', '밤']],
+    ['K2-SHINOBU06', '코쵸우 시노부', 'wide', '3:2 (1248×832)', ['일반', '애니메그림', '일상 화보', '시노부', '귀멸의 칼날', '대나무숲', '오솔길', '새벽']],
+    ['K2-SHINOBU07', '코쵸우 시노부', 'upper', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '시노부', '귀멸의 칼날', '우물', '여관', '한낮']],
+    ['K2-SHINOBU08', '코쵸우 시노부', 'full', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '시노부', '귀멸의 칼날', '냇가', '물레방아', '오후']],
+    ['K2-MISATO02', '미사토', 'upper', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '미사토', '신세기 에반게리온', '약국', '아침', '선글라스']],
+    ['K2-MISATO03', '미사토', 'full', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '미사토', '신세기 에반게리온', '역', '개찰구', '저녁']],
+    ['K2-MISATO04', '미사토', 'upper', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '미사토', '신세기 에반게리온', '아파트', '우편함', '아침']]
+  ];
+  const adultRows = [
+    ['K2-MAKIMA-X04', '마키마', 'full', '2:3 (832×1248)', ['성인', '애니메그림', '마키마', '체인소 맨', 'L4', '유혹구도', '미술관', '수장고', '브라렛']],
+    ['K2-MAKIMA-X05', '마키마', 'upper', '2:3 (832×1248)', ['성인', '애니메그림', '마키마', '체인소 맨', 'L5', '유혹구도', '신문사', '편집국', '반창고']],
+    ['K2-REZE-X04', '레제', 'full', '2:3 (832×1248)', ['성인', '애니메그림', '레제', '체인소 맨', 'L4', '유혹구도', '전당포', '카운터', '브라렛']],
+    ['K2-REZE-X05', '레제', 'full', '2:3 (832×1248)', ['성인', '애니메그림', '레제', '체인소 맨', 'L6', '유혹구도', '지하통로', '뒤태', '밤']],
+    ['K2-MISATO-X09', '미사토', 'upper', '2:3 (832×1248)', ['성인', '애니메그림', '미사토', '신세기 에반게리온', 'L5', '유혹구도', '다용도실', '반창고', '밤']],
+    ['K2-MISATO-X10', '미사토', 'full', '2:3 (832×1248)', ['성인', '애니메그림', '미사토', '신세기 에반게리온', 'L6', '유혹구도', '브리핑룸', '뒤태', '밤']],
+    ['K2-JANEDOE-X07', '제인 도', 'full', '2:3 (832×1248)', ['성인', '애니메그림', '제인 도', '젠레스 존 제로', 'L4', '유혹구도', '지하상가', '셔터', '브라렛']],
+    ['K2-JANEDOE-X08', '제인 도', 'upper', '2:3 (832×1248)', ['성인', '애니메그림', '제인 도', '젠레스 존 제로', 'L5', '유혹구도', '극장', '로비', '반창고']]
+  ];
+  const workOf = (catalog, title) => {
+    const work = catalog.find(item => item.title === title);
+    assert.ok(work, `${title} 작품이 있어야 한다`);
+    return work;
+  };
+  const cardOf = (catalog, id) => catalog.flatMap(work => work.anime).find(item => item.id === id);
+
+  // ---- 수량: 일반 428 → 440 · 성인 337 → 345, 작품 수와 세린 카탈로그는 그대로 ----
+  assert.equal(WORK_CATALOG.length, 28, '일반 작품은 28개 그대로');
+  assert.equal(WORK_CATALOG.flatMap(work => work.anime).length, 440, '일반 작품 카드 428 → 440');
+  assert.equal(ADULT_WORK_CATALOG.length, 17, '성인 작품은 17개 그대로');
+  assert.equal(ADULT_WORK_CATALOG.flatMap(work => work.anime).length, 345, '성인 작품 카드 337 → 345');
+  assert.equal(Object.values(SERIN_PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).length, 871, '세린 카탈로그 871장 그대로');
+  assert.equal(workOf(WORK_CATALOG, '젠레스 존 제로').anime.length, 31, '엘렌 조 일반 카드는 늘지 않는다');
+
+  // ---- 배열 끝 순서 ----
+  assert.deepEqual(workOf(WORK_CATALOG, '체인소 맨').anime.slice(-6).map(item => item.id),
+    ['K2-MAKIMA04', 'K2-MAKIMA05', 'K2-MAKIMA06', 'K2-REZE04', 'K2-REZE05', 'K2-REZE06'], '일반 체인소 맨 배열 끝 순서');
+  assert.deepEqual(workOf(WORK_CATALOG, '귀멸의 칼날').anime.slice(-3).map(item => item.id),
+    ['K2-SHINOBU06', 'K2-SHINOBU07', 'K2-SHINOBU08'], '일반 귀멸의 칼날 배열 끝 순서');
+  assert.deepEqual(workOf(WORK_CATALOG, '신세기 에반게리온').anime.slice(-3).map(item => item.id),
+    ['K2-MISATO02', 'K2-MISATO03', 'K2-MISATO04'], '일반 신세기 에반게리온 배열 끝 순서');
+  assert.deepEqual(workOf(ADULT_WORK_CATALOG, '체인소 맨').anime.slice(-4).map(item => item.id),
+    ['K2-MAKIMA-X04', 'K2-MAKIMA-X05', 'K2-REZE-X04', 'K2-REZE-X05'], '성인 체인소 맨 배열 끝 순서');
+  assert.deepEqual(workOf(ADULT_WORK_CATALOG, '신세기 에반게리온').anime.slice(-2).map(item => item.id),
+    ['K2-MISATO-X09', 'K2-MISATO-X10'], '성인 신세기 에반게리온 배열 끝 순서');
+  assert.deepEqual(workOf(ADULT_WORK_CATALOG, '젠레스 존 제로').anime.slice(-2).map(item => item.id),
+    ['K2-JANEDOE-X07', 'K2-JANEDOE-X08'], '성인 젠레스 존 제로 배열 끝 순서');
+
+  // ---- 일반 12장 ----
+  for (const [id, category, shot, ratio, tags] of generalRows) {
+    const item = cardOf(WORK_CATALOG, id);
+    assert.ok(item, `${id} 존재`);
+    assert.equal(item.category, category, `${id} 캐릭터 필터`);
+    assert.equal(item.shot, shot, id);
+    assert.equal(item.ratio, ratio, id);
+    assert.deepEqual(item.tags, tags, `${id} 태그 원문`);
+    assert.deepEqual(item.tags, [...new Set(item.tags)], `${id} 태그 중복 없음`);
+    assert.equal(item.tags[0], '일반', `${id} 태그 첫 항목`);
+    assert.ok(item.tags.includes('일상 화보'), item.id);
+    assert.ok(item.tags.includes(works[category]), `${id} 작품 태그`);
+    assert.equal(item.tags.filter(tag => ['유혹구도', '행위묘사'].includes(tag)).length, 0, `${id} 구분 태그 없음`);
+    assert.equal(item.tags.filter(tag => /^L[456]$/.test(tag)).length, 0, `${id} 일반 카드 레벨 태그 없음`);
+    assert.ok(item.body.startsWith(head + dna[category]), `${id} 헤더·DNA`);
+    assert.equal(item.body.split(dna[category]).length - 1, 1, `${id} DNA 1회`);
+    assert.equal(item.body.split(lock).length - 1, 1, `${id} 잠금 문구 1회`);
+    assert.ok(item.body.endsWith(tail), `${id} 화풍 테일`);
+    assert.match(item.body, k2Signature, id);
+    assert.equal(item.caption, captions[id], `${id} caption 원문`);
+    assert.doesNotMatch(item.body, /\b(?:nude|naked|lingerie|topless|braless|nipples?|areolas?)\b/i, item.id);
+  }
+
+  // ---- 성인 8장 ----
+  for (const [id, category, shot, ratio, tags] of adultRows) {
+    const item = cardOf(ADULT_WORK_CATALOG, id);
+    assert.ok(item, `${id} 존재`);
+    assert.equal(item.category, category, `${id} 캐릭터 필터`);
+    assert.equal(item.shot, shot, id);
+    assert.equal(item.ratio, ratio, id);
+    assert.deepEqual(item.tags, tags, `${id} 태그 원문`);
+    assert.deepEqual(item.tags, [...new Set(item.tags)], `${id} 태그 중복 없음`);
+    assert.equal(item.tags[0], '성인', `${id} 태그 첫 항목`);
+    assert.equal(item.tags.filter(tag => /^L[456]$/.test(tag)).join(','), tags.find(tag => /^L[456]$/.test(tag)), `${id} 레벨 태그 단일`);
+    assert.equal(item.tags.filter(tag => ['유혹구도', '행위묘사'].includes(tag)).join(','), '유혹구도', `${id} 유혹구도 단일`);
+    assert.ok(item.body.startsWith(head + dna[category]), `${id} 헤더·DNA`);
+    assert.equal(item.body.split(dna[category]).length - 1, 1, `${id} DNA 1회`);
+    assert.doesNotMatch(item.body, /tasteful non-explicit|every garment stays fully in place/, `${id} 성인 카드에 잠금 문구 없음`);
+    assert.ok(item.body.endsWith(tail), `${id} 화풍 테일`);
+    assert.match(item.body, k2Signature, id);
+    assert.equal(item.caption, captions[id], `${id} caption 원문`);
+    assert.doesNotMatch(item.body, /\b(?:nipples?|areolas?|pussy|genitals?|genitalia|vulva|crotch|naked|nude|groin|pubic|bottomless)\b/i, item.id);
+    assert.doesNotMatch(item.body, /\b(?:no nipples|without bra|nothing beneath|nothing under it|topless|braless|no bra)\b/i, item.id);
+    assert.doesNotMatch(item.body, /\b(?:pasties|nipple patch|nipple patches|heart-shaped)\b/i, `${item.id} 니플패치·하트 없음`);
+    assert.doesNotMatch(item.body, /hangs from her hips|falling from her hips|pool at her hips|drops to her hips/, `${item.id} 엉덩이 걸침 없음`);
+    assert.doesNotMatch(item.body, /loose cardigan/, `${item.id} loose cardigan 단독 없음`);
+  }
+  const levelCount = level => adultRows.filter(row => row[4].includes(level)).length;
+  assert.deepEqual([levelCount('L4'), levelCount('L5'), levelCount('L6')], [3, 3, 2], '성인 레벨 L4 3 · L5 3 · L6 2');
+
+  // ---- 가림 장치: 시스루 레이스 브라렛 3 · 반창고+팔 3 · 뒤태 2 ----
+  const byId = Object.fromEntries(adultRows.map(row => [row[0], cardOf(ADULT_WORK_CATALOG, row[0])]));
+  for (const id of ['K2-MAKIMA-X04', 'K2-REZE-X04', 'K2-JANEDOE-X07']) {
+    assert.match(byId[id].body, /sheer black lace bralette[^.]*cover(?:s|ing) her chest/, `${id} 시스루 레이스 브라렛`);
+  }
+  for (const id of ['K2-MAKIMA-X05', 'K2-MISATO-X09', 'K2-JANEDOE-X08']) {
+    assert.match(byId[id].body, /narrow white adhesive bandage strip/i, `${id} 반창고 한 줄`);
+    assert.match(byId[id].body, /covering her bust/, `${id} 팔 가림`);
+  }
+  assert.match(byId['K2-MAKIMA-X05'].body, /forearm lies across her chest covering her bust/, 'K2-MAKIMA-X05 왼쪽 팔뚝');
+  assert.match(byId['K2-MISATO-X09'].body, /forearm is folded across it covering her bust/, 'K2-MISATO-X09 오른쪽 팔뚝');
+  assert.match(byId['K2-JANEDOE-X08'].body, /both forearms crossed over her chest covering her bust/, 'K2-JANEDOE-X08 양팔 포갬');
+  for (const id of ['K2-REZE-X05', 'K2-MISATO-X10']) {
+    assert.match(byId[id].body, /seen strictly from behind/, `${id} 뒤태 전용`);
+  }
+  assert.match(byId['K2-REZE-X05'].body, /Her front is kept from sight by the angle/, 'K2-REZE-X05 앞면 미노출');
+  assert.match(byId['K2-MISATO-X10'].body, /her front kept from sight beyond the table edge/, 'K2-MISATO-X10 앞면 미노출');
+
+  // ---- 일반·성인 카탈로그 분리와 전체 ID 유일성 ----
+  const generalWorkCards = WORK_CATALOG.flatMap(work => work.anime);
+  const adultWorkCards = ADULT_WORK_CATALOG.flatMap(work => work.anime);
+  const generalIds = generalRows.map(row => row[0]);
+  const adultIds = adultRows.map(row => row[0]);
+  for (const id of generalIds) {
+    assert.ok(!adultWorkCards.some(item => item.id === id), `${id} 성인 작품 카탈로그에 없다`);
+    assert.ok(!Object.values(ADULT_PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).some(item => item.id === id), `${id} 성인 카탈로그에 없다`);
+  }
+  for (const id of adultIds) {
+    assert.ok(!generalWorkCards.some(item => item.id === id), `${id} 일반 작품 카탈로그에 없다`);
+    assert.ok(!Object.values(PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).some(item => item.id === id), `${id} 일반 카탈로그에 없다`);
+    assert.ok(!Object.values(SERIN_PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).some(item => item.id === id), `${id} 세린 카탈로그에 없다`);
+  }
+  assert.equal(new Set([...generalIds, ...adultIds]).size, 20, 'TASK-09 카드 ID 20장');
+  for (const [catalog, label] of [[WORK_CATALOG, '일반'], [ADULT_WORK_CATALOG, '성인']]) {
+    const ids = catalog.flatMap(work => work.anime).map(item => item.id);
+    assert.equal(new Set(ids).size, ids.length, `${label} 작품 카탈로그 중복 ID 없음`);
+  }
+  assert.equal(new Set([...generalRows, ...adultRows].map(row => cardOf(WORK_CATALOG, row[0])?.body ?? cardOf(ADULT_WORK_CATALOG, row[0]).body)).size, 20, '20장 본문 서로 다름');
+
+  const context = await openContext(t);
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+
+  // 일반 모드: 애니메 체인소 맨 30컷, 새 레제 필터, 배열 끝 6장이 캡션과 함께 보인다
+  await selectSection(page, 'anime', '체인소 맨');
+  assert.equal(await page.locator('#prompt-grid article').count(), 30);
+  assert.deepEqual((await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts()).slice(-6),
+    ['K2-MAKIMA04', 'K2-MAKIMA05', 'K2-MAKIMA06', 'K2-REZE04', 'K2-REZE05', 'K2-REZE06']);
+  const pills = page.locator('#filter-pills');
+  await pills.getByRole('button', { name: '마키마', exact: true }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 9, '마키마 일반 9컷');
+  await pills.getByRole('button', { name: '레제', exact: true }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 3, '레제 신규 필터 3컷');
+  await pills.getByRole('button', { name: /^전체 \(30\)$/ }).click();
+  const generalCard = card(page, 'K2-MAKIMA04');
+  assert.equal(await generalCard.getByText('학습 캡션 초안').count(), 1);
+  assert.equal(await generalCard.getByRole('button', { name: '프롬프트 복사', exact: true }).count(), 1);
+  const generalBody = await generalCard.locator('.prompt-box').innerText();
+  assert.ok(generalBody.includes(lock));
+  await generalCard.getByRole('button', { name: '프롬프트 복사', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, generalBody);
+  await generalCard.getByRole('button', { name: '캡션 복사', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, captions['K2-MAKIMA04']);
+  await selectSection(page, 'anime', '귀멸의 칼날');
+  assert.equal(await page.locator('#prompt-grid article').count(), 14);
+  assert.deepEqual((await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts()).slice(-3), ['K2-SHINOBU06', 'K2-SHINOBU07', 'K2-SHINOBU08']);
+  await selectSection(page, 'anime', '신세기 에반게리온');
+  assert.equal(await page.locator('#prompt-grid article').count(), 22);
+  assert.deepEqual((await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts()).slice(-3), ['K2-MISATO02', 'K2-MISATO03', 'K2-MISATO04']);
+
+  // 성인 모드: 체인소 맨 27 · 신세기 에반게리온 18 · 젠레스 존 제로 20, 배열 끝 카드에 캡션 블록과 복사 라벨
+  await page.locator('#adult-toggle').click();
+  await selectSection(page, 'anime', '체인소 맨');
+  assert.equal(await page.locator('#prompt-grid article').count(), 27);
+  assert.deepEqual((await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts()).slice(-4),
+    ['K2-MAKIMA-X04', 'K2-MAKIMA-X05', 'K2-REZE-X04', 'K2-REZE-X05']);
+  const adultCard = card(page, 'K2-REZE-X05');
+  assert.equal(await adultCard.getByText('학습 캡션 초안').count(), 1);
+  assert.equal(await adultCard.getByRole('button', { name: '프롬프트 복사', exact: true }).count(), 1);
+  const adultBody = await adultCard.locator('.prompt-box').innerText();
+  assert.ok(adultBody.includes('seen strictly from behind'));
+  assert.ok(!adultBody.includes(lock));
+  await adultCard.getByRole('button', { name: '프롬프트 복사', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, adultBody);
+  await adultCard.getByRole('button', { name: '캡션 복사', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, captions['K2-REZE-X05']);
+  await selectSection(page, 'anime', '신세기 에반게리온');
+  assert.equal(await page.locator('#prompt-grid article').count(), 18);
+  assert.deepEqual((await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts()).slice(-2), ['K2-MISATO-X09', 'K2-MISATO-X10']);
+  await selectSection(page, 'anime', '젠레스 존 제로');
+  assert.equal(await page.locator('#prompt-grid article').count(), 20);
+  assert.deepEqual((await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts()).slice(-2), ['K2-JANEDOE-X07', 'K2-JANEDOE-X08']);
   assert.deepEqual(errors, []);
 });
 

@@ -19613,6 +19613,120 @@ const WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, makima \\(chainsaw man\\), chainsaw man, red hair, braided ponytail, yellow ringed eyes, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, arms up, arched back, wearing a figure-hugging black long-sleeve high-neck satin midi dress with silver trim, both arms raised gracefully behind her head arching her torso toward the viewer, calm half-lidded eyes with rosy blush and softly parted lips, bright pure white studio circular spotlight with crisp drop shadow backdrop with clean soft lighting, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+      },
+      {
+        "id": "K2-MAKIMA04",
+        "title": "마키마 07 · 법원 대기실 나무 벤치에서 서류를 읽는 상반신",
+        "category": "마키마",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "마키마",
+          "체인소 맨",
+          "법원",
+          "대기실",
+          "오후"
+        ],
+        "caption": "기다리는 건 익숙해. 다만 네가 늦으면, 그건 좀 다르지.",
+        "body": "anime illustration of Makima from Chainsaw Man, an adult woman with long red hair in a loose braid over one shoulder and pale yellow eyes with dark rings, sitting alone on a worn wooden bench in the waiting room of a city courthouse on a grey weekday afternoon. Her hips are square to the bench and both feet rest flat on the tiled floor with her ankles loosely crossed, her right hand holding a typed page up at reading height and her left hand resting flat on a folded charcoal coat beside her thigh. The camera rests on the facing bench two steps away, set at eye height and pointing straight across, the clerk's window and its brass number plate running level behind her shoulder and the floor joint passing under the bench. The lower edge of the picture sits below her knees. She wears a cream turtleneck under a black tailored trouser suit, small gold studs in both ears and a plain silver watch at her left wrist. A paper number slip leans against her handbag on the bench, and a row of empty seats recedes behind her beneath the ceiling panels. Flat overhead light from the fluorescent panels lays a soft shadow under the bench. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-MAKIMA05",
+        "title": "마키마 08 · 시립 장미정원 산책로에서 장미를 드는 전신",
+        "category": "마키마",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "마키마",
+          "체인소 맨",
+          "장미정원",
+          "산책로",
+          "저녁"
+        ],
+        "caption": "장미는 손대지 마. 가시가 너한테 더 얄밉게 굴 거야.",
+        "body": "anime illustration of Makima from Chainsaw Man, an adult woman with long red hair in a loose braid over one shoulder and pale yellow eyes with dark rings, standing on a raked gravel path in a municipal rose garden in the late afternoon with her weight settled on her back foot. She has just straightened up from a low rose bed: her right hand lifts a single pale rose stem to chest height and her left hand hangs at her side holding a folded paper leaflet. The camera waits three paces back along the path at hip height, pointing straight down the walk, a clipped box hedge holding a level line behind her hips and the park's iron gate closing the far end. Her whole figure stays inside the frame with air above her head and both heels planted on the gravel, a strip of raked stones beneath them. She wears a high-necked black sleeveless silk blouse under an open charcoal blazer and wide black trousers, small gold studs and a thin ring on her right hand. A wooden bench and a watering can sit squared at the path edge, and the beds recede behind her in neat rows. Low golden light comes across the hedges and lifts the dust off the gravel. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-MAKIMA06",
+        "title": "마키마 09 · 시계 수리점 카운터에 팔을 얹은 클로즈업",
+        "category": "마키마",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "마키마",
+          "체인소 맨",
+          "시계점",
+          "카운터",
+          "낮"
+        ],
+        "caption": "이 초침, 네가 온 뒤로 조금 빨라진 것 같아.",
+        "body": "anime illustration of Makima from Chainsaw Man, an adult woman with long red hair in a loose braid over one shoulder and pale yellow eyes with dark rings, leaning over the counter of a narrow watch repair shop in the middle of the day. Her right hand turns a wristwatch face up on the felt pad while her left forearm rests along the glass top, and her braid slides forward over her near shoulder. The camera leans close over the counter, level with her eyes, the rows of small clocks climbing the back wall behind her head and the counter's brass edge cutting the lower frame. The picture ends at her collarbone with both eyes visible as she looks down past the lens. She wears a plain white shirt buttoned to the collar under a black waistcoat, a slim gold watch at her left wrist and small studs in both ears. A loupe and a shallow tray of tiny screws lie squared on the felt beside her fingers. A single bench lamp throws warm light in from the right and leaves the rest of the shop in cool shade. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-REZE04",
+        "title": "레제 13 · 디저트 가게 카운터에 팔을 괸 클로즈업",
+        "category": "레제",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "레제",
+          "체인소 맨",
+          "디저트",
+          "카운터",
+          "오후"
+        ],
+        "caption": "한 입만. 진짜 한 입만이야.",
+        "body": "anime illustration of Reze from Chainsaw Man, an adult woman with dark purple hair gathered in a low bun, deep green eyes and a thin black choker with a small silver pull-pin ring, leaning an elbow on the marble counter of a small dessert shop on a slow afternoon. Her right hand lies flat on the counter beside a tall glass of shaved ice, her left hand holds a long spoon upright in the glass, and her chin rests just above her knuckles. The camera comes in close from the far side of the counter, at the height of her eyes, the pastel menu board and the rim of the glass display case filling the space behind her shoulder. The picture stops at her collarbone with both eyes visible over the rim of the glass. She wears an oversized cream knit over a white collared shirt, her bun loose at the nape of her neck. A folded paper napkin and a small tray sit squared beside the glass. Warm afternoon light falls through the shop window onto the counter while the back of the shop stays dim. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-REZE05",
+        "title": "레제 14 · 옥상 농구장 자유투 라인에 선 전신",
+        "category": "레제",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "레제",
+          "체인소 맨",
+          "농구장",
+          "옥상",
+          "해질녘"
+        ],
+        "caption": "코트 위에서도 공은 잘 들어가. 안 믿겨?",
+        "body": "anime illustration of Reze from Chainsaw Man, an adult woman with dark purple hair gathered in a low bun, deep green eyes and a thin black choker with a small silver pull-pin ring, standing at the free-throw line of a rooftop basketball court at dusk, a basketball tucked against her right hip under her palm and her left hand tucked inside one pocket of her shorts. Her weight rests on her left foot while her right toe turns a little on the painted asphalt. The camera holds a few paces behind the free-throw line at chest height, pointing straight across the court, the chain-link fence running level behind her hips and the first window lights of the city rising past it. Her full height fits in the shot, with both sneakers on the court and a strip of painted asphalt beneath them. She wears a faded navy windbreaker left open over a plain white tee and black shorts, her purple hair in its low bun. A second ball rests against the fence post and a water bottle stands upright beside the bench. The last orange light comes flat across the court while the sky above the fence cools to blue. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-REZE06",
+        "title": "레제 15 · 레코드 가게 청취 부스에서 LP를 고르는 상반신",
+        "category": "레제",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "레제",
+          "체인소 맨",
+          "레코드가게",
+          "청취부스",
+          "밤"
+        ],
+        "caption": "이 판, 예전에 자주 들었어. …한 번만 더 들어볼래?",
+        "body": "anime illustration of Reze from Chainsaw Man, an adult woman with dark purple hair gathered in a low bun, deep green eyes and a thin black choker with a small silver pull-pin ring, standing at a listening booth in a record shop late at night, her right hand holding a record sleeve by its corner at chest height and her left index finger resting on the turntable's start button. The camera looks across the booth from the next stool, its lens at her shoulder, the shelves of sleeves climbing the wall behind her and the booth's felt divider cutting the lower edge. The frame stops at her waist. She wears a cropped black cardigan over a white collared shirt with headphones hanging around her neck, her bun loose at the nape. A second sleeve and a small notepad lie squared on the counter beside the turntable. One booth lamp throws a cone of light onto the spinning record while the aisle behind her stays dim. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       }
     ],
     "cinematic": []
@@ -21248,6 +21362,63 @@ const WORK_CATALOG = [
           "캔커피"
         ],
         "body": "anime illustration of Katsuragi Misato from Neon Genesis Evangelion, an adult woman in her late twenties with long purple hair tied loosely at the nape of her neck, warm brown eyes and a small beauty mark beneath one eye, sitting sideways on a worn grey sofa in a dark apartment well after midnight. She has both legs folded up on the cushion with both feet tucked beside her hip, a chilled coffee can curled in her right hand with the can set square on the low table beside her knee, her left arm draped along the sofa back. The camera is level with her eyes across the low table, and the television glow washes one side of her face while horizontal blind slats draw dark lines along the wall behind. Showing her from the crown of her head down to the waistband of her shorts. She wears an oversized faded red jacket over a plain white tee and grey shorts, one sock half slipped off her heel, and a thin cord necklace. A stack of unopened mail lies squared on the table beside a remote control, and the city beyond the balcony door is a scatter of small lights. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-MISATO02",
+        "title": "미사토 09 · 동네 약국 계산대 앞 상반신",
+        "category": "미사토",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "미사토",
+          "신세기 에반게리온",
+          "약국",
+          "아침",
+          "선글라스"
+        ],
+        "caption": "해장약이랑 아이스 아메리카노 하나. 이게 아침이야.",
+        "body": "anime illustration of Katsuragi Misato from Neon Genesis Evangelion, an adult woman in her late twenties with long purple hair tied loosely at the nape of her neck, warm brown eyes and a small beauty mark beneath one eye, standing at the counter of a neighborhood pharmacy on a Saturday morning with her sunglasses pushed up into her hair. Her right hand holds a small white paper bag of medicine and her left hand lies flat on the counter beside the card reader. The camera stands on the customer side of the counter at chest height, the shelves of white boxes running level behind her shoulders and the counter's front edge cutting across the lower band. The frame closes at her waist. She wears a faded red windbreaker over a grey tee and dark jeans, a thin silver cross at her throat. A basket of discounted goods stands on the counter beside a pen on a chain. Bright morning light comes through the shop glass and flattens across the shelves. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-MISATO03",
+        "title": "미사토 10 · 금요일 저녁 개찰구를 지나는 전신",
+        "category": "미사토",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "미사토",
+          "신세기 에반게리온",
+          "역",
+          "개찰구",
+          "저녁"
+        ],
+        "caption": "비켜, 이거 놓치면 다음 열차야!",
+        "body": "anime illustration of Katsuragi Misato from Neon Genesis Evangelion, an adult woman in her late twenties with long purple hair tied loosely at the nape of her neck, warm brown eyes and a small beauty mark beneath one eye, hurrying through a ticket gate in a busy station concourse on a Friday evening, her right hand holding a transit card flat on the reader and her left hand holding her phone with the screen turned toward her face. Her coat swings open and both shoes are on the concourse tile with her weight moving onto her front foot. The camera waits ahead of her in the concourse, level at chest height, the lit barrier line of the gate running level at her hip and the departure board hanging above the crowd behind her. Her whole figure fits with both shoes and a strip of tiled floor beneath them. She wears a long beige trench over a black turtleneck and dark trousers, a leather tote on her shoulder. Commuters pass at the frame edges as soft blurred shapes. Cool white ceiling strips light the concourse while the shops at the side spill a warm glow across the tile. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-MISATO04",
+        "title": "미사토 11 · 일요일 아침 우편함 앞 상반신",
+        "category": "미사토",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "미사토",
+          "신세기 에반게리온",
+          "아파트",
+          "우편함",
+          "아침"
+        ],
+        "caption": "우편함이 이렇게 무거운 날은 오랜만이네.",
+        "body": "anime illustration of Katsuragi Misato from Neon Genesis Evangelion, an adult woman in her late twenties with long purple hair tied loosely at the nape of her neck, warm brown eyes and a small beauty mark beneath one eye, standing at the mailbox wall of her apartment lobby on a Sunday morning, a small key in her right hand and a stack of envelopes squared in her left, one long envelope still half out of the slot. The camera looks in from the side at the height of her shoulder, the grid of steel mailboxes running level behind her and the lobby tile crossing the bottom of the frame. The crop ends at her waist. She wears an oversized grey cardigan over a white tee and dark lounge trousers, her hair loose and still creased from sleep. A rolled newspaper and a parcel notice lie on the ledge below the boxes. Pale morning light comes through the glass door behind her and lays a long rectangle across the lobby floor. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       }
     ]
   },
@@ -22391,6 +22562,63 @@ const WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kanroji mitsuri, kimetsu no yaiba, braided pink hair with green tips, bright green eyes, mole under eye, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+      },
+      {
+        "id": "K2-SHINOBU06",
+        "title": "코쵸우 시노부 06 · 새벽 대나무 숲 오솔길의 와이드",
+        "category": "코쵸우 시노부",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "시노부",
+          "귀멸의 칼날",
+          "대나무숲",
+          "오솔길",
+          "새벽"
+        ],
+        "caption": "죽이지 않아. 그냥, 조금만 아프게 할 뿐이야.",
+        "body": "anime illustration of Shinobu Kocho from Demon Slayer, an adult woman with black hair fading to purple at the tips, a butterfly hair ornament at the back of her head and wide violet eyes, walking a narrow dirt path through a bamboo grove in the early morning, a cloth-wrapped bundle swinging in her right hand and her left hand brushing the trunk of a bamboo as she passes it. The camera stands far back down the path, low at hip height and level along the walk, the trunks rising straight on both sides and the pale earth running away beneath her sandals. Her figure stays small in the frame, with mist hanging between the trunks and both sandals on the path. She wears a dark haori patterned with pale butterfly wings over a white collared top and a long dark skirt, the butterfly ornament pinned at the back of her head. A stone marker stands at the fork ahead of her and cut stems lie bundled at the path edge. Pale morning light falls through the grove in long soft shafts. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-SHINOBU07",
+        "title": "코쵸우 시노부 07 · 여관 마당 우물가에서 두레박을 내리는 상반신",
+        "category": "코쵸우 시노부",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "시노부",
+          "귀멸의 칼날",
+          "우물",
+          "여관",
+          "한낮"
+        ],
+        "caption": "이 물은 차가워. 손 담가 볼래?",
+        "body": "anime illustration of Shinobu Kocho from Demon Slayer, an adult woman with black hair fading to purple at the tips, a butterfly hair ornament at the back of her head and wide violet eyes, standing at the stone well in the courtyard of a country inn at midday, her right hand closed on the rope of a wooden bucket and her left hand holding a bamboo dipper over the rim. The camera looks across the well from the far rim, at the height of her chest, the inn's tiled roof edge running level behind her shoulders and the stone rim crossing the lower frame. The picture closes at her waist. She wears a light indigo kimono with a narrow obi and a thin white towel folded over one shoulder, her hair pinned with the butterfly ornament. A wooden pail and a folded cloth sit on the stone ledge beside her hand. High midday sun burns on the courtyard stones while the eaves throw one hard band of shade across the well. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-SHINOBU08",
+        "title": "코쵸우 시노부 08 · 물레방아 옆 냇가에 선 전신",
+        "category": "코쵸우 시노부",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "시노부",
+          "귀멸의 칼날",
+          "냇가",
+          "물레방아",
+          "오후"
+        ],
+        "caption": "약초는 뿌리부터 봐야 해. 사람도 그렇고.",
+        "body": "anime illustration of Shinobu Kocho from Demon Slayer, an adult woman with black hair fading to purple at the tips, a butterfly hair ornament at the back of her head and wide violet eyes, standing on the bank of a shallow stream beside an old water mill in the afternoon, one flat stone under her right foot and her left foot on the grass, a lidded basket of cut herbs in her right hand and a folded towel over her left forearm. The camera waits on the far bank a few paces off, level with her waist, the mill wheel and its wooden flume holding the middle distance behind her. Her whole figure fits with both feet and the stream's edge inside the frame. She wears a dark haori over a pale kimono gathered up at the waist with a cord, the butterfly ornament in her hair. A wooden bucket and a bundle of stems lie on the grass beside her. Late sun comes from behind the mill and breaks the water into moving bands of light. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       }
     ]
   },
