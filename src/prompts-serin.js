@@ -15883,6 +15883,46 @@ const SERIN_PROMPT_CATALOG = {
           "모텔"
         ],
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, the camera lies low in a neon-lit motel room, she leans back on the door and lifts her chin toward the lens, a bathrobe sliding off her back, her grip tightens on fabric, a coat hooked on the door, her brows drawn, lashes wet, neon from the street stripes the wall, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+      },
+      {
+        "id": "SR-RF56",
+        "title": "이브 세린 29 · 오페라 박스석 · 난간에 기대 무대를 내려다보며 · 하트 니플패치",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "로판웹툰체",
+          "EVE",
+          "L4",
+          "유혹구도",
+          "오페라",
+          "박스석",
+          "밤",
+          "역바니걸"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, the camera holds her from the waist up inside a private opera box at night, she leans both forearms along the padded velvet rail and looks down into the dark of the house with her chin tipped toward the stage lights, a black reverse bunny suit with a high satin collar and long sleeves covering her back while the front is cut away in a deep oval held by two thin straps at her ribs, a pair of black heart-shaped pasties pressed flat over her chest and matching black satin high-cut briefs at her hips, her burgundy waves swept over one shoulder, the curtain at the side of the box stirring in the draught, the house lights lowered to a red glow that catches the satin of her collar, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+      },
+      {
+        "id": "SR-RF58",
+        "title": "이브 세린 30 · 지하 와인 저장고 · 병 선반에 등을 대고 · 반창고 한 줄",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "로판웹툰체",
+          "EVE",
+          "L5",
+          "유혹구도",
+          "와인 저장고",
+          "지하",
+          "전구",
+          "반창고"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, the camera waits at the foot of a stone stair in a wine cellar at night with the lens level at her collarbone, she stands with her shoulders against a rack of dusty bottles and her weight on one hip, both heels planted on the flagstones, her right hand hanging loose at her side and her left palm flat on the stone beside the rack, a black silk robe pushed off her shoulders and caught at her elbows, a narrow white adhesive bandage strip laid straight across her chest as the only thing covering her bust and a pair of black satin high-cut briefs low at her hips, her head tipped back against the wood and her throat bared to the cold air, a bottle standing upright on the ledge beside her shoulder with its label turned out, one bare bulb glowing above her and dragging her shadow across the vaulted stone, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       }
     ],
     "noel": [
@@ -16338,6 +16378,66 @@ const SERIN_PROMPT_CATALOG = {
           "스키 로지"
         ],
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, framed from hip height in a ski lodge after hours, she leans back against the bed with her knees up and marks along her shoulder, an unbuttoned men's shirt off one shoulder, her toes curl off the floor, her key card on the carpet, her brows drawn, lashes wet, the fire throws orange on her back, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+      },
+      {
+        "id": "SR-RF57",
+        "title": "노엘 세린 28 · 다락방 · 둥근 창가에 서서 · 시스루 레이스 브라렛",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "로판웹툰체",
+          "NOEL",
+          "L4",
+          "유혹구도",
+          "다락방",
+          "창가",
+          "레이스",
+          "비 오는 오후"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, the camera sits low under the slope of an attic roof with the beams crossing above her head, she stands beside a round attic window with her weight on one leg and both heels on the bare boards, her right palm flat on the sill and her left hand holding a thin grey robe loose at her hip, a sheer black lace bralette with only the lace between her skin and the grey light, a long unbuttoned white shirt hanging open over it and black satin high-cut briefs, a dust sheet thrown over a trunk behind her and a candle stub set down square on the sill, rain running down the small panes and washing the room in a cool flat light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+      },
+      {
+        "id": "SR-RF59",
+        "title": "노엘 세린 29 · 별장 응접실 · 병풍 뒤 그림자로 · 손바닥이 종이에 닿은 채",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "로판웹툰체",
+          "NOEL",
+          "L5",
+          "행위묘사",
+          "문안암시",
+          "병풍",
+          "그림자",
+          "별장"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, the camera stands in a dim drawing room where a tall folding screen of pale paper is lit from behind, her whole shape showing through the paper as a soft shadow with the thin silk slip she still wears clinging to it, her right palm pressed flat at the height of her shoulder with the fingers spread and her forehead resting against the paper beside it, her left hand braced low on the screen frame, her back curved and her knees pressed together with her weight even on both feet, the screen trembling a little with each slow shift of her weight, a second shadow rising behind hers with a man's shoulder and a hand laid over her handprint from the far side, a single lamp burning low beyond the paper and the rest of the room left in darkness, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+      },
+      {
+        "id": "SR-RF60",
+        "title": "노엘 세린 30 · 별장 서재 · 창가에 등을 돌리고 · 드레스가 허리로 흘러내린 채",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "로판웹툰체",
+          "NOEL",
+          "L6",
+          "유혹구도",
+          "서재",
+          "창가",
+          "뒤태",
+          "겨울"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, the view is taken from behind her right shoulder, the lens level, with tall bookcases closing in on both sides, she has stopped before a deep window and holds her back to the room, her right hand braced flat on the sill beside her and the silk dress fallen to her hips and bunched in her left fist, her shoulders and the whole length of her spine bare where the winter light reaches her, her left forearm drawn across her front so it stays hidden from the camera, her head tipped down so her face stays out of sight with only her jaw and one ear showing above the fallen collar, snow light off the garden and a low fire behind her throwing her outline up the shelves, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       }
     ]
   }
@@ -16504,13 +16604,13 @@ const SERIN_CHARACTERS = {
     "eve": {
       "title": "이브 (EVE)",
       "tag": "EVE",
-      "summary": "버건디 웨이브 · 아몬드형 황금 눈 · 로판웹툰체 25컷",
+      "summary": "버건디 웨이브 · 아몬드형 황금 눈 · 로판웹툰체 27컷",
       "dna": "Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs"
     },
     "noel": {
       "title": "노엘 (NOEL)",
       "tag": "NOEL",
-      "summary": "플래티넘 실버 컬 · 회록 눈 · 로판웹툰체 25컷",
+      "summary": "플래티넘 실버 컬 · 회록 눈 · 로판웹툰체 28컷",
       "dna": "Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons"
     }
   }

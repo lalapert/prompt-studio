@@ -770,7 +770,7 @@ test('성인 토글을 켜면 성인 카드만, 끄면 일반 카드만 보이�
   assert.deepEqual(errors, []);
 });
 
-test('세린 카탈로그는 화풍별 226·219·208·142·50장 총 845장이며 형식·금지어·태그·중복 규칙을 지킨다', async () => {
+test('세린 카탈로그는 화풍별 226·219·208·142·55장 총 850장이며 형식·금지어·태그·중복 규칙을 지킨다', async () => {
   const files = await readdir(dist);
   const name = files.find(file => file.startsWith('prompts-serin.') && file.endsWith('.js'));
   assert.ok(name, 'dist에 prompts-serin 번들이 있어야 한다');
@@ -785,12 +785,12 @@ test('세린 카탈로그는 화풍별 226·219·208·142·50장 총 845장이�
     colorline: /^Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background\. .+, loose colored pencil contour lines with visible paper grain and soft graphite shading\.$/,
     rofan: /^@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, .+, soft rofan manhwa rendering with .+$/
   };
-  const counts = { semireal: 226, prettyline: 219, anime: 208, colorline: 142, rofan: 50 };
+  const counts = { semireal: 226, prettyline: 219, anime: 208, colorline: 142, rofan: 55 };
   const groupCounts = {
     semireal: { sera: 77, rin: 76, sena: 73 },
     prettyline: { noa: 83, vera: 78, kira: 58 },
     colorline: { hayun: 73, dain: 69 },
-    rofan: { eve: 25, noel: 25 }
+    rofan: { eve: 27, noel: 28 }
   };
   assert.deepEqual(SERIN_STYLES, ['semireal', 'prettyline', 'anime', 'colorline', 'rofan']);
   assert.equal(Object.hasOwn(SERIN_PROMPT_CATALOG, 'lineart'), false, '카라선화는 일반 모드 일상 전용');
@@ -820,9 +820,9 @@ test('세린 카탈로그는 화풍별 226·219·208·142·50장 총 845장이�
       }
     }
   }
-  assert.equal(cards.length, 845);
-  assert.equal(new Set(cards.map(card => card.id)).size, 845);
-  assert.equal(new Set(cards.map(card => card.body)).size, 845);
+  assert.equal(cards.length, 850);
+  assert.equal(new Set(cards.map(card => card.id)).size, 850);
+  assert.equal(new Set(cards.map(card => card.body)).size, 850);
   for (const card of cards) {
     assert.doesNotMatch(card.body, /\b(?:nipples?|areolas?|pussy|genitals?|genitalia|vulva|crotch|naked|nude|penis|vagina|cock)\b/i, card.id);
     assert.doesNotMatch(card.body, /\b(?:petite|loli|shota|child|underage|schoolgirl)\b/i, card.id);
@@ -877,6 +877,7 @@ test('세린 카탈로그는 화풍별 226·219·208·142·50장 총 845장이�
   }
   const rofanAct = cards.filter(card => card.style === 'rofan' && card.tags.includes('행위묘사')).length;
   assert.ok(rofanAct >= 25, `로판 행위묘사 ${rofanAct}장 (25장 이상)`);
+  assert.equal(rofanAct, 29, '로판 행위묘사 29장');
   assert.ok(cards.filter(card => card.tags.includes('행위묘사')).length >= 400, '세린 카탈로그 행위묘사 400장 이상');
   for (const card of cards) {
     if (/tongue/i.test(card.body) && card.style !== 'anime') assert.match(card.body, /natural pink tongue/, card.id);
@@ -958,7 +959,7 @@ test('세린 토글은 일반·성인 두 모드에서 동작하고 모드별로
   assert.equal(await serin.getAttribute('aria-checked'), 'true');
   assert.deepEqual(
     await page.locator('#style-picker button').evaluateAll(nodes => nodes.map(node => node.value)),
-    ['semireal', 'lineart', 'prettyline', 'colorline', 'insta']
+    ['semireal', 'lineart', 'prettyline', 'colorline', 'insta', 'rofan']
   );
   assert.equal(await page.locator('#active-section-title').innerText(), '세린 · 반실사 (NijiSIS) 전체 (3)');
   assert.equal(await page.locator('#prompt-grid article').count(), 3);
@@ -968,7 +969,8 @@ test('세린 토글은 일반·성인 두 모드에서 동작하고 모드별로
   for (const [style, label, count] of [
     ['lineart', '세린 · 카라선화 전체 (75)', 75],
     ['prettyline', '세린 · 예쁜선화 전체 (6)', 6],
-    ['colorline', '세린 · 색연필선화 전체 (3)', 3]
+    ['colorline', '세린 · 색연필선화 전체 (3)', 3],
+    ['rofan', '세린 · 로판웹툰체 전체 (5)', 5]
   ]) {
     await page.locator(`#style-picker button[value="${style}"]`).click();
     assert.equal(await page.locator('#active-section-title').innerText(), label);
@@ -995,7 +997,7 @@ test('세린 토글은 일반·성인 두 모드에서 동작하고 모드별로
   for (const [style, label, count] of [
     ['prettyline', '세린 · 예쁜선화 전체 (219)', 219],
     ['anime', '세린 · 애니메 (Krea 2 Anime-tuned) 전체 (208)', 208],
-    ['rofan', '세린 · 로판웹툰체 전체 (50)', 50]
+    ['rofan', '세린 · 로판웹툰체 전체 (55)', 55]
   ]) {
     await page.locator(`#style-picker button[value="${style}"]`).click();
     assert.equal(await page.locator('#active-section-title').innerText(), label);
@@ -1074,8 +1076,17 @@ test('세린 토글에서 색연필선화 · 로판웹툰체를 선택 · 필터
     movedCount += await page.locator('#prompt-grid article').count();
   }
   assert.equal(movedCount, 3);
-  // 로판웹툰체는 세린 전용이라 일반 모드 메뉴에 없다
-  assert.equal(await page.locator('#style-picker button[value="rofan"]').count(), 0);
+  // 로판웹툰체는 v44(TASK-04)부터 일반 모드에도 일상 5컷(이브 3·노엘 2)이 있다
+  assert.equal(await page.locator('#style-picker button[value="rofan"]').count(), 1);
+  await page.locator('#style-picker button[value="rofan"]').click();
+  assert.equal(await page.locator('#active-style-badge').innerText(), '로판웹툰체');
+  assert.equal(await page.locator('#active-section-title').innerText(), '이브 (EVE)');
+  assert.equal(await page.locator('#prompt-grid article').count(), 3);
+  await page.locator('#actor-picker').getByRole('button', { name: /노엘/ }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 2);
+  const generalRofanBodies = await page.locator('#prompt-grid article .prompt-box').allTextContents();
+  assert.ok(generalRofanBodies.every(body => body.includes('@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, ')));
+  assert.ok(generalRofanBodies.every(body => body.includes('tasteful non-explicit framing, every garment stays fully in place and opaque')));
 
   await page.locator('#adult-toggle').click();
   await page.locator('#serin-toggle').click();
@@ -1108,10 +1119,10 @@ test('세린 토글에서 색연필선화 · 로판웹툰체를 선택 · 필터
   await page.locator('#style-picker button[value="rofan"]').click();
   await page.locator('#actor-picker').getByRole('button', { name: /전체/ }).click();
   assert.equal(await page.locator('#active-style-badge').innerText(), '로판웹툰체');
-  assert.equal(await page.locator('#active-section-title').innerText(), '세린 · 로판웹툰체 전체 (50)');
-  assert.equal(await page.locator('#prompt-grid article').count(), 50);
+  assert.equal(await page.locator('#active-section-title').innerText(), '세린 · 로판웹툰체 전체 (55)');
+  assert.equal(await page.locator('#prompt-grid article').count(), 55);
   const rofanIds = await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts();
-  assert.equal(new Set(rofanIds).size, 50);
+  assert.equal(new Set(rofanIds).size, 55);
   assert.ok(rofanIds.every(id => id.startsWith('SR-RF')));
   const rofanBodies = await page.locator('#prompt-grid article .prompt-box').allInnerTexts();
   assert.ok(rofanBodies.every(body => /^@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, /.test(body)));
@@ -1122,7 +1133,7 @@ test('세린 토글에서 색연필선화 · 로판웹툰체를 선택 · 필터
   assert.ok(rofanRecipe.includes('@irt_5433, irt_5433 style'));
   assert.equal(await page.locator('#recipe-negative').isVisible(), false);
   await page.locator('#actor-picker').getByRole('button', { name: /이브/ }).click();
-  assert.equal(await page.locator('#prompt-grid article').count(), 25);
+  assert.equal(await page.locator('#prompt-grid article').count(), 27);
   const firstRofan = page.locator('#prompt-grid article').first();
   const firstRofanBody = await firstRofan.locator('.prompt-box').innerText();
   await firstRofan.getByRole('button', { name: '복사', exact: true }).click();
@@ -1150,7 +1161,123 @@ test('세린 토글에서 색연필선화 · 로판웹툰체를 선택 · 필터
 
   await page.locator('#adult-toggle').click();
   assert.equal(await page.locator('#style-picker button[value="colorline"]').count(), 1);
-  assert.equal(await page.locator('#style-picker button[value="rofan"]').count(), 0);
+  assert.equal(await page.locator('#style-picker button[value="rofan"]').count(), 1, '일반 모드에도 로판웹툰체 탭이 있다');
+  await page.locator('#adult-toggle').click();
+  await page.locator('#serin-toggle').click();
+  assert.equal(await page.locator('#style-picker button[value="rofan"]').count(), 0, '성인 카탈로그에는 로판웹툰체가 없다');
+  assert.deepEqual(errors, []);
+});
+
+test('협업 TASK-04 로판웹툰체 10장이 일반 5장·세린 55장으로 통합되고 태그·복사가 맞는다', async t => {
+  const files = await readdir(dist);
+  const loadBundle = async (prefix, names) => {
+    const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
+    assert.ok(name, `${prefix} 번들이 있어야 한다`);
+    const source = await readFile(new URL(name, dist), 'utf8');
+    return new Function(source + `; return { ${names.join(', ')} };`)();
+  };
+  const { PROMPT_CATALOG } = await loadBundle('prompts.', ['PROMPT_CATALOG']);
+  const { SERIN_PROMPT_CATALOG, SERIN_CHARACTERS } = await loadBundle('prompts-serin.', ['SERIN_PROMPT_CATALOG', 'SERIN_CHARACTERS']);
+
+  const header = /^@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, /;
+  const tail = /, soft rofan manhwa rendering with warm gradient tones, clean expressive linework$/;
+
+  // 일반 5장: PROMPT_CATALOG.rofan 신설, 이브 51·53·55 / 노엘 52·54 순서
+  assert.deepEqual(Object.keys(PROMPT_CATALOG.rofan), ['eve', 'noel']);
+  assert.deepEqual(PROMPT_CATALOG.rofan.eve.map(card => card.id), ['SR-RF51', 'SR-RF53', 'SR-RF55']);
+  assert.deepEqual(PROMPT_CATALOG.rofan.noel.map(card => card.id), ['SR-RF52', 'SR-RF54']);
+  const general = [...PROMPT_CATALOG.rofan.eve, ...PROMPT_CATALOG.rofan.noel];
+  for (const item of general) {
+    const who = item.tags.includes('EVE') ? 'eve' : 'noel';
+    assert.match(item.body, header, item.id);
+    assert.match(item.body, tail, item.id);
+    assert.ok(item.body.includes(SERIN_CHARACTERS.rofan[who].dna), `${item.id} DNA`);
+    assert.ok(item.body.includes('tasteful non-explicit framing, every garment stays fully in place and opaque'), `${item.id} 잠금 문구`);
+    assert.equal(item.serin, true, item.id);
+    assert.equal(item.category, '일상 화보', item.id);
+    assert.ok(item.tags.includes('일반'), item.id);
+    assert.ok(item.tags.includes('세린'), item.id);
+    assert.ok(item.tags.includes('로판웹툰체'), item.id);
+    assert.ok(item.tags.includes('EVE') || item.tags.includes('NOEL'), item.id);
+    assert.doesNotMatch(item.body, /\b(?:nude|naked|lingerie|topless|braless|nipples?|bikini|swimsuit)\b/i, item.id);
+  }
+  assert.equal(new Set(general.map(item => item.body)).size, 5, '일반 로판 5장 본문 중복 없음');
+  assert.equal(new Set([...general, ...Object.values(SERIN_PROMPT_CATALOG.rofan).flat()].map(item => item.id)).size, 60, 'SR-RF ID 60장 중복 없음');
+
+  // 성인 5장: 이브 56·58 / 노엘 57·59·60이 배열 끝에 순서대로 붙는다
+  assert.equal(SERIN_PROMPT_CATALOG.rofan.eve.length, 27);
+  assert.equal(SERIN_PROMPT_CATALOG.rofan.noel.length, 28);
+  assert.deepEqual(SERIN_PROMPT_CATALOG.rofan.eve.slice(-3).map(card => card.id), ['SR-RF25', 'SR-RF56', 'SR-RF58']);
+  assert.deepEqual(SERIN_PROMPT_CATALOG.rofan.noel.slice(-4).map(card => card.id), ['SR-RF50', 'SR-RF57', 'SR-RF59', 'SR-RF60']);
+  assert.equal(SERIN_CHARACTERS.rofan.eve.summary, '버건디 웨이브 · 아몬드형 황금 눈 · 로판웹툰체 27컷');
+  assert.equal(SERIN_CHARACTERS.rofan.noel.summary, '플래티넘 실버 컬 · 회록 눈 · 로판웹툰체 28컷');
+  const adult = [SERIN_PROMPT_CATALOG.rofan.eve[25], SERIN_PROMPT_CATALOG.rofan.eve[26], ...SERIN_PROMPT_CATALOG.rofan.noel.slice(-3)];
+  const levels = { 'SR-RF56': 'L4', 'SR-RF57': 'L4', 'SR-RF58': 'L5', 'SR-RF59': 'L5', 'SR-RF60': 'L6' };
+  for (const item of adult) {
+    const who = item.tags.includes('EVE') ? 'eve' : 'noel';
+    assert.match(item.body, header, item.id);
+    assert.match(item.body, tail, item.id);
+    assert.ok(item.body.includes(SERIN_CHARACTERS.rofan[who].dna), `${item.id} DNA`);
+    assert.equal(item.serin, true, item.id);
+    assert.ok(item.tags.includes('세린'), item.id);
+    assert.ok(item.tags.includes('로판웹툰체'), item.id);
+    assert.equal(item.tags.filter(tag => ['L4', 'L5', 'L6'].includes(tag)).join(','), levels[item.id], `${item.id} 레벨`);
+    assert.doesNotMatch(item.body, /\b(?:nipples?|areolas?|pussy|genitals?|genitalia|vulva|crotch|naked|nude|penis|vagina|cock)\b/i, item.id);
+    assert.doesNotMatch(item.body, /tasteful non-explicit|with opaque cups|stays in place|held closed/, item.id);
+  }
+  const byId = Object.fromEntries(adult.map(item => [item.id, item]));
+  assert.deepEqual(byId['SR-RF59'].tags.filter(tag => ['행위묘사', '문안암시'].includes(tag)).sort(), ['문안암시', '행위묘사']);
+  for (const id of ['SR-RF56', 'SR-RF57', 'SR-RF58', 'SR-RF60']) {
+    assert.ok(byId[id].tags.includes('유혹구도'), id);
+    assert.ok(!byId[id].tags.includes('행위묘사'), id);
+  }
+  // 가림 장치: 니플패치 · 시스루 레이스 브라렛 · 반창고 한 줄 · 병풍 그림자 · 등 돌리기
+  assert.match(byId['SR-RF56'].body, /black heart-shaped pasties/);
+  assert.match(byId['SR-RF57'].body, /sheer black lace bralette/);
+  assert.match(byId['SR-RF58'].body, /narrow white adhesive bandage strip/);
+  assert.match(byId['SR-RF59'].body, /folding screen|whole shape showing through the paper as a soft shadow/);
+  assert.match(byId['SR-RF60'].body, /taken from behind her right shoulder/);
+  assert.equal(byId['SR-RF59'].shot, 'wide');
+  assert.match(byId['SR-RF59'].ratio, /^3:2/);
+
+  const context = await openContext(t);
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+
+  // 일반 모드: 로판웹툰체 탭에 이브 3 · 노엘 2 = 5장
+  await page.locator('#style-picker button[value="rofan"]').click();
+  assert.equal(await page.locator('#active-section-title').innerText(), '이브 (EVE)');
+  assert.equal(await page.locator('#prompt-grid article').count(), 3);
+  const generalIds = await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts();
+  assert.deepEqual(generalIds, ['SR-RF51', 'SR-RF53', 'SR-RF55']);
+  await page.locator('#actor-picker').getByRole('button', { name: /노엘/ }).click();
+  assert.equal(await page.locator('#active-section-title').innerText(), '노엘 (NOEL)');
+  assert.deepEqual(await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts(), ['SR-RF52', 'SR-RF54']);
+  const recipeText = await page.locator('#recipe-grid').innerText();
+  assert.ok(recipeText.includes('irt_5433 style Krea2 v1 EP8'));
+  assert.ok(recipeText.includes('Shift 6.0'));
+  const generalFirst = page.locator('#prompt-grid article').first();
+  const generalBody = await generalFirst.locator('.prompt-box').innerText();
+  await generalFirst.getByRole('button', { name: '복사', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, generalBody);
+
+  // 성인 + 세린: 로판 55장, 새 카드 SR-RF56~60
+  await page.locator('#adult-toggle').click();
+  await page.locator('#serin-toggle').click();
+  await page.locator('#style-picker button[value="rofan"]').click();
+  await page.locator('#actor-picker').getByRole('button', { name: /전체/ }).click();
+  assert.equal(await page.locator('#active-section-title').innerText(), '세린 · 로판웹툰체 전체 (55)');
+  assert.equal(await page.locator('#prompt-grid article').count(), 55);
+  await page.locator('#search-input').fill('SR-RF60');
+  assert.equal(await page.locator('#prompt-grid article').count(), 1);
+  const adultLast = page.locator('#prompt-grid article').first();
+  const adultLastBody = await adultLast.locator('.prompt-box').innerText();
+  await adultLast.getByRole('button', { name: '복사', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, adultLastBody);
+  await page.locator('#clear-search-btn').click();
   assert.deepEqual(errors, []);
 });
 
@@ -1387,7 +1514,7 @@ test('로판웹툰체 이브는 고양이 귀·과체중 표현 없이 슬림 �
     source + '; return { SERIN_PROMPT_CATALOG, SERIN_CHARACTERS };'
   )();
   const eve = SERIN_PROMPT_CATALOG.rofan.eve;
-  assert.equal(eve.length, 25);
+  assert.equal(eve.length, 27);
   for (const card of eve) {
     assert.match(card.body, /sharp almond-shaped amber eyes/, card.id);
     assert.match(card.body, /a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs/, card.id);

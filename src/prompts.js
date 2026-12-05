@@ -18080,6 +18080,116 @@ const PROMPT_CATALOG = {
         "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she sits cross-legged on a woven mat in a jjimjilbang lounge, both legs folded beneath her with her knees resting on the mat, a folded towel set flat beside her and a plastic cup of sikhye set square on the floor, a baked egg in one hand and her other palm flat on the mat, a loose cotton tee and wide cotton trousers, warm lantern light along the wall, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
       }
     ]
+  },
+  "rofan": {
+    "eve": [
+      {
+        "id": "SR-RF51",
+        "title": "이브 세린 26 · 겨울 온실 · 유리창에 손을 얹고 · 눈을 내려다보며",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "로판웹툰체",
+          "EVE",
+          "온실",
+          "겨울",
+          "눈",
+          "벨벳 원피스",
+          "물뿌리개"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, The camera stands on the gravel walk at her eye height with a level lens, she waits beside the tall glass wall of a winter conservatory with both heels set apart on the stone flags, her right palm smoothed flat on a cold pane above a row of potted camellias and her left hand holding a folded shawl against her hip, a deep green velvet gown with a fitted bodice, long sleeves and a full skirt falling to her ankles, a thin gold chain at her throat with the black velvet choker, her chin turned toward the snow gathering on the outer frame, a small brass watering can resting flat on the ledge beside her elbow with its spout toward the glass, pale winter daylight pressing through the wet panes and doubling her shadow on the flags, tasteful non-explicit framing, every garment stays fully in place and opaque, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+      },
+      {
+        "id": "SR-RF53",
+        "title": "이브 세린 27 · 대저택 식당 · 긴 식탁 끝에 서서 · 촛불을 등지고",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "로판웹툰체",
+          "EVE",
+          "대저택",
+          "식당",
+          "식탁",
+          "촛불",
+          "벨벳 드레스",
+          "와인잔"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, A level lens waits beyond the final chair of the long polished table, its height set at her waist, she pauses at the head of the table with both heels on the parquet, her right hand resting on the carved back of the chair beside her and her left hand smoothing the velvet at her waist, a burgundy velvet gown with a square neckline and a row of small buttons down the bodice, a single strand of pearls over the black velvet choker, a wine glass standing upright on the white cloth within reach of her fingers and left untouched, the candle flames running down the centre of the table and throwing her tall shadow up the panelled wall, her eyes on the lens and her mouth set in a calm unreadable line, tasteful non-explicit framing, every garment stays fully in place and opaque, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+      },
+      {
+        "id": "SR-RF55",
+        "title": "이브 세린 28 · 오페라 극장 로비 · 대리석 계단에 한 손을 얹고 · 막간에",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "로판웹툰체",
+          "EVE",
+          "오페라",
+          "극장",
+          "로비",
+          "계단",
+          "대리석",
+          "샴페인"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, The camera stands a few marble steps below her with the lens level at her knees, she pauses halfway up the grand staircase of an opera house in the interval, her right hand on the stone balustrade and her left hand holding the folded program, her train looped over the same wrist, both heels set on the marble step, a black silk gown with a sweeping skirt and long opera gloves, her burgundy waves pinned low at the nape of her neck, a champagne flute standing upright on the wide rail beside her glove, the chandelier above scattering warm light down the marble and the crowd at the edge of the frame blurred into dark coats, tasteful non-explicit framing, every garment stays fully in place and opaque, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+      }
+    ],
+    "noel": [
+      {
+        "id": "SR-RF52",
+        "title": "노엘 세린 26 · 골목 서점 · 창가 책상에 팔을 얹고 · 빗소리를 들으며",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "로판웹툰체",
+          "NOEL",
+          "서점",
+          "비",
+          "창가",
+          "스웨터",
+          "책",
+          "찻잔"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, The camera holds a level view from the far side of a narrow upstairs bookshop on a rainy afternoon, she leans her forearms along the window desk of the reading nook with her weight on one hip and both feet set together on the worn boards, an open book held in her right hand with her thumb marking the page and her left hand parting the curtain an inch, an oversize smooth fine-gauge cream wool sweater slipping off one shoulder over a long charcoal wool skirt, a cup of tea set down square on the sill beside her elbow with its handle turned toward her, grey daylight coming through the rain-streaked glass and the shelves running away into warm shadow behind her, tasteful non-explicit framing, every garment stays fully in place and opaque, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+      },
+      {
+        "id": "SR-RF54",
+        "title": "노엘 세린 27 · 눈 내린 승강장 · 벤치에 앉아 시계를 올려다보며",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "로판웹툰체",
+          "NOEL",
+          "기차역",
+          "승강장",
+          "눈",
+          "트렌치코트",
+          "머플러",
+          "시계"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, The camera waits on the platform at her seated eye height with the tracks running out behind her, she sits on a slatted wooden bench with both feet flat on the platform and her knees held together, a camel trench coat belted at the waist over a dark high-neck dress, a thick cream scarf wound up to her chin, her right hand turning one leather glove over and her left hand resting flat on the bench beside her hip, her short curls tucked behind one ear with the crescent moon earring catching the station light, her face lifted toward the platform clock above the board, steam drifting off the waiting train and snow settling along the platform edge in a thin white line, tasteful non-explicit framing, every garment stays fully in place and opaque, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+      }
+    ]
   }
 };
 const WORK_CATALOG = [
