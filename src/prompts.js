@@ -4628,6 +4628,63 @@ const PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Rear three-quarter view, kneeling on a bed facing the headboard, one hand resting on its top rail, a completely unbuttoned oversized white shirt hanging wide open and slipping off one shoulder over a fitted opaque peach-pink camisole and soft peach-pink lounge shorts, looking back over her shoulder with a flushed face, half-lidded eyes and a shy smile, tousled hair, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, warm bedside lamp."
+      },
+      {
+        "id": "SR-SN20",
+        "title": "세나 세린 20 · 가게 셔터 앞에 기대 팔짱을 푼",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "반실사",
+          "SENA",
+          "셔터",
+          "가게",
+          "팔짱",
+          "저녁"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, The camera stands on the pavement at chest height, she leans her shoulder on a rolled-down shutter with her arms folded and one ankle crossed over the other, a short jacket over a slip top, the shop's closed sign and a potted plant beside her, the street's evening light coming in low, tasteful non-explicit framing, every garment stays fully in place and opaque."
+      },
+      {
+        "id": "SR-SN31",
+        "title": "세나 세린 31 · 유리잔에 물을 따르는 손목",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "반실사",
+          "SENA",
+          "유리잔",
+          "물",
+          "손목",
+          "클로즈업"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, The camera sits at counter height with the glass in the foreground, a stream pouring from a bottle in her hand, her wrist and yellow nails catching the window light, the sleeve of a cardigan fallen back to her elbow, her face out of frame, tasteful non-explicit framing, every garment stays fully in place and opaque."
+      },
+      {
+        "id": "SR-SN32",
+        "title": "세나 세린 32 · 햇살 아래 소매를 걷어 올린",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "반실사",
+          "SENA",
+          "햇살",
+          "소매",
+          "팔",
+          "클로즈업"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, The camera stands at chest height in a sunlit room, she pushes a sleeve above her elbow while her other hand holds the collar of the shirt close, her head turned toward the window with her eyes shut against the glare, dust turning in the beam, tasteful non-explicit framing, every garment stays fully in place and opaque."
       }
     ],
     "others": [
@@ -11444,6 +11501,50 @@ const PROMPT_CATALOG = {
           "혀 장난"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build. On a sunlit bus window seat in a cream cardigan over a black crew-neck tee and dark ankle-length jeans with earbuds in, she wakes from a nap, rubs one eye with her left hand, notices the viewer and sticks her tongue out with sleepy eyes, her right hand resting on her knee. Bright playful energy, clean readable hands. Use solid seafoam-mint on the bus seat, with the other surfaces in neutral white, gray and charcoal."
+      },
+      {
+        "id": "SR-LM16",
+        "title": "민티 세린 16 · 펫카페 고양이 방석 옆에 앉아",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "MINTY",
+          "펫카페",
+          "고양이",
+          "방석"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, The camera is low among cat trees, she sits cross-legged on a floor cushion with a cat stretched across her lap, a thin ribbed top and a pleated skort, one hand scratching the cat behind its ear and the other holding a feather wand, a cup of tea on the low table beside her, shelves of climbing cats behind, her face tipped down with a soft mischievous smile, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, soft window light with hard little shadows from the cat trees."
+      },
+      {
+        "id": "MN-A08-G",
+        "title": "민티 유혹 08 · 레트로 다이너 웨이트리스 밀크셰이크 경례",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "tags": [
+          "일반",
+          "민티",
+          "카라선화"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, low-angle shot beside a mint vinyl booth in a sunny retro diner, wearing a mint-trimmed white waitress dress with puffed short sleeves and a small white paper cap, a single tall mint milkshake balanced on a tray in her left hand, giving a playful salute with a cheeky wink, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
+      },
+      {
+        "id": "MN-A16-G",
+        "title": "민티 유혹 16 · 다이너 카운터 그릴드 치즈 반으로 찢어 늘어나는 치즈",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "tags": [
+          "일반",
+          "민티",
+          "카라선화"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, leaning on a sunny diner counter in a cropped hoodie, she tears a grilled cheese sandwich in half so gooey melted cheese stretches between the halves right in front of her face, a strawberry milkshake at her elbow, side view, sheepish cross-eyed giggle with a light blush, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
       }
     ],
     "kira": [
@@ -13700,6 +13801,24 @@ const PROMPT_CATALOG = {
           "테일러샵"
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level front upper body portrait inside a tailor shop, she stands before a tall mirror trying on a half-finished cobalt-blue tailored jacket with white basting stitches, buttoned closed over a white crew-neck top, high-waisted black trousers below, both arms slightly raised at her sides as a tape measure hangs from the jacket shoulder, pleased composed expression, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "SR-PN34",
+        "title": "노아 세린 34 · 부채 너머로 마주 보는 눈",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "예쁜선화",
+          "NOA",
+          "부채",
+          "눈",
+          "클로즈업"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, Close on her face with a black folding fan held open across the lower half, only her eyes and brows visible above the fan, one eye narrowed and the other wide, a thin silver ear chain catching the light, her hair falling over the fan edge, the fan ribs casting fine shadow lines across her forehead, tasteful non-explicit framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       }
     ],
     "vera": [
@@ -14368,6 +14487,96 @@ const PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, low-angle three-quarter view on a sunlit rocky shore, walking along the wet sand at the water's edge in an opaque full-coverage white ruffled bikini with light-blue denim mid-thigh shorts, hips and shoulders turned three-quarters away, head turned only slightly back over her near shoulder, both eyes visible, she reaches back with her right hand to smooth the hem of her shorts over her hip, a pair of emerald-green sandals in her left hand, flustered pink cheeks and a pout, sea foam around her ankles, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "SR-PV12",
+        "title": "베라 세린 12 · 거울 앞에서 귀걸이를 바꿔 다는",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "예쁜선화",
+          "VERA",
+          "귀걸이",
+          "거울",
+          "클로즈업"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, Close on her profile beside a hand mirror, she holds one emerald drop earring to her earlobe and studies the reflection, the other earring already in place, a thin gold chain at her neck, her hair swept behind one ear, the fine ink lines of her jaw and throat clean and sharp, tasteful non-explicit framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "SR-PV18",
+        "title": "베라 세린 18 · 손등에 키스하듯 장갑을 고쳐 끼는",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "예쁜선화",
+          "VERA",
+          "장갑",
+          "손등",
+          "클로즈업"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, Close on both hands as she smooths a black satin glove over her knuckles with slow precision, one finger sliding under the cuff, an emerald ring on the outside of the glove, her wrist turned elegantly, the edge of a bare forearm above the glove, tasteful non-explicit framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "SR-PV20",
+        "title": "베라 세린 20 · 긴 소매 드레스의 커프스를 푸는",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "예쁜선화",
+          "VERA",
+          "커프스",
+          "소매",
+          "손목"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, Framed from the chest up, she turns her wrist to unfasten a row of tiny buttons at the cuff of a black velvet sleeve, her other hand steadying it, the high collar open at her throat, her face in three-quarter view and her eyes lowered to the buttons, tasteful non-explicit framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "SR-PV23",
+        "title": "베라 세린 23 · 긴 머리를 한쪽으로 넘기고 목선을 드러낸",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "예쁜선화",
+          "VERA",
+          "목선",
+          "긴머리",
+          "클로즈업"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, Close on her neck and shoulder as she gathers her platinum hair in one hand and lifts it clear, the other hand resting at the base of her throat, a thin gold chain and an emerald earring, her head turned away so only the line of her jaw and one lowered eye are visible, tasteful non-explicit framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "SR-PV29",
+        "title": "베라 세린 29 · 진주를 하나씩 목선에 굴리는",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "예쁜선화",
+          "VERA",
+          "진주",
+          "목선",
+          "클로즈업"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, Close on her throat and collarbone as she rolls a single loose pearl between two fingers along her skin, a strand of pearls already draped around her neck, a black satin neckline below, her lips slightly parted and her eyes on the pearl, tasteful non-explicit framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       }
     ],
     "random": [
@@ -15457,6 +15666,324 @@ const PROMPT_CATALOG = {
           "전신"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial styled like candid 35mm daylight film photography in Seoul Forest Park on a crisp sunny afternoon, level eye-height full body seated shot with the wooden bench edge and sunlit gravel beneath both sneakers clearly visible, a radiant early-20s Korean woman with natural Korean model beauty features, clear dewy warm-ivory skin, subtle natural Korean makeup with soft coral-rose MLBB satin lips and delicate under-eye shimmer, long dark-chestnut hair catching dappled sunlight through green leaves, curvy balanced proportions, wearing a fitted white ribbed cropped polo shirt, short beige tailored shorts, white ankle socks, and clean white sneakers, sitting relaxed with legs neatly angled to one side and one hand resting on the bench, bright effortless smile and warm 35mm Kodak film tones"
+      }
+    ]
+  },
+  "colorline": {
+    "dain": [
+      {
+        "id": "SR-CL28",
+        "title": "다인 (DAIN) 색연필 10 · 시장 좌판 앞에서 항아리를 든",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "색연필선화",
+          "DAIN",
+          "시장",
+          "항아리",
+          "낮",
+          "와이드"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A waist-high view across a market stall frames Dain, a cool-tempered mid-20s ceramicist with a black chin-length undercut bob, ash-grey eyes, a fine silver septum ring and a small mole under one eye, pale olive skin, a tall slender figure with long legs, lifting a glazed jar with both hands to check its rim, a canvas jacket and work trousers, crates and paper wrapping around her, slate-blue strokes on the glaze while the stall roof is left white, tasteful non-explicit framing, every garment stays fully in place and opaque, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL29",
+        "title": "다인 (DAIN) 색연필 11 · 비 오는 날 창가에 앉아",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "색연필선화",
+          "DAIN",
+          "비",
+          "창가",
+          "앉음",
+          "조용"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera sits at seated eye height with rain running down the glass, Dain, a cool-tempered mid-20s ceramicist with a black chin-length undercut bob, ash-grey eyes, a fine silver septum ring and a small mole under one eye, pale olive skin, a tall slender figure with long legs, with her knees up on the sill and a mug balanced on them, a heavy knit pulled over her hands, slate-blue streaks in the rain and white space in the room, tasteful non-explicit framing, every garment stays fully in place and opaque, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL33",
+        "title": "다인 (DAIN) 색연필 15 · 턱을 손등에 얹고 응시",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "색연필선화",
+          "DAIN",
+          "턱",
+          "손등",
+          "클로즈업",
+          "시선"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A close view at eye level, Dain, a cool-tempered mid-20s ceramicist with a black chin-length undercut bob, ash-grey eyes, a fine silver septum ring and a small mole under one eye, pale olive skin, a tall slender figure with long legs, resting her chin on the back of her hand and staring straight into the lens, her sleeve fallen to her elbow, slate-blue shading only under her hand and nothing else in the frame, tasteful non-explicit framing, every garment stays fully in place and opaque, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      }
+    ],
+    "reze": [
+      {
+        "id": "SR-CL42",
+        "title": "레제 색연필 02 · 거리 벤치에 앉아 팔을 늘어뜨린",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "색연필선화",
+          "레제",
+          "벤치",
+          "앉음",
+          "거리",
+          "오후"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A low wide view along a quiet pavement shows Reze, mature female, adult woman, dark purple hair, bob cut, green eyes, choker, sitting with her ankles crossed and both arms spread along the bench back, a thin white shirt and dark skirt, coral-orange shading under the bench while the street is left unfilled, tasteful non-explicit framing, every garment stays fully in place and opaque, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL43",
+        "title": "레제 색연필 03 · 창문에 비친 얼굴",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "색연필선화",
+          "레제",
+          "창문",
+          "반사",
+          "클로즈업",
+          "시선"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Close on her reflection in a dark window at eye level, Reze, mature female, adult woman, dark purple hair, bob cut, green eyes, choker, with her chin tilted and one hand at the glass, the collar of her dress open at the throat, coral-orange marks in the reflection while the night behind stays white, tasteful non-explicit framing, every garment stays fully in place and opaque, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      }
+    ],
+    "jane": [
+      {
+        "id": "SR-CL48",
+        "title": "제인 도 색연필 03 · 장갑 낀 손으로 턱을 받치고",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "색연필선화",
+          "제인도",
+          "장갑",
+          "턱",
+          "클로즈업",
+          "시선"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Close at eye level, Jane Doe, mature female, adult woman, grey hair, long hair, animal ears, red eyes, propping her chin on a gloved knuckle and looking down the lens, the collar of her coat up and her ears forward, coral-orange picked out of her glove against paper, tasteful non-explicit framing, every garment stays fully in place and opaque, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL50",
+        "title": "제인 도 색연필 05 · 카페 창가 자리에서",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "색연필선화",
+          "제인도",
+          "카페",
+          "창가",
+          "낮",
+          "옆얼굴"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera takes the corner seat at her eyeline, Jane Doe, mature female, adult woman, grey hair, long hair, animal ears, red eyes, turning her face to the window with a cup at her lips, a sharp jacket and a thin shirt beneath, coral-orange in the cup and along the frame while the street outside is left white, tasteful non-explicit framing, every garment stays fully in place and opaque, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      }
+    ]
+  },
+  "t4444": {
+    "eve": [
+      {
+        "id": "SR-TT08",
+        "title": "이브 (EVE) t4444 08 · 클럽 계단을 내려오다 멈춘",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "t4444작가체",
+          "EVE",
+          "계단",
+          "클럽",
+          "밤",
+          "와이드"
+        ],
+        "body": "A wide low view up a narrow club staircase, Eve, a 27-year-old lounge singer with deep burgundy waves, cat-like amber eyes, a black velvet choker and a curvy hourglass figure with a full bust and a narrow waist, pauses halfway down with one hand on the rail and a fur stole over one arm, the lit bar below her a wash of amber and deep green in loose brushstrokes, tasteful non-explicit framing, every garment stays fully in place and opaque, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT17",
+        "title": "이브 (EVE) t4444 17 · 호텔 엘리베이터 문이 열린 순간",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "t4444작가체",
+          "EVE",
+          "엘리베이터",
+          "호텔",
+          "밤",
+          "전신"
+        ],
+        "body": "From inside a mirrored elevator as the doors part, Eve, a 27-year-old lounge singer with deep burgundy waves, cat-like amber eyes, a black velvet choker and a curvy hourglass figure with a full bust and a narrow waist, stands with one hand on the frame and a coat over her arm, a short dress and high heels, the lit corridor stretching away in flat warm strokes, tasteful non-explicit framing, every garment stays fully in place and opaque, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT23",
+        "title": "이브 (EVE) t4444 23 · 옥상 난간에 기대 도시를 보며",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "t4444작가체",
+          "EVE",
+          "옥상",
+          "난간",
+          "밤",
+          "와이드"
+        ],
+        "body": "A wide level view along a rooftop parapet at night, Eve, a 27-year-old lounge singer with deep burgundy waves, cat-like amber eyes, a black velvet choker and a curvy hourglass figure with a full bust and a narrow waist, leans on the rail with a glass in one hand and her coat open, the city lights scattered into rough dabs of gold and blue below her, tasteful non-explicit framing, every garment stays fully in place and opaque, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT25",
+        "title": "이브 (EVE) t4444 25 · 유리잔 너머로 미소",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "t4444작가체",
+          "EVE",
+          "유리잔",
+          "미소",
+          "클로즈업",
+          "시선"
+        ],
+        "body": "Framed close on her face with the rim of a glass across the lower frame, Eve, a 27-year-old lounge singer with deep burgundy waves, cat-like amber eyes, a black velvet choker and a curvy hourglass figure with a full bust and a narrow waist, smiling with her eyes over the amber surface, the bar behind painted into a soft blurred haze, tasteful non-explicit framing, every garment stays fully in place and opaque, masterpiece, very aesthetic."
+      }
+    ],
+    "noel": [
+      {
+        "id": "SR-TT34",
+        "title": "노엘 (NOEL) t4444 09 · 귀마개를 끼우며",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "t4444작가체",
+          "NOEL",
+          "귀마개",
+          "귀",
+          "클로즈업",
+          "손"
+        ],
+        "body": "Framed close at her ear from the side, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, fitting a small earplug with one finger, her wrist and the cuff of a sleeve in sharp focus, the rest flowing into grey paint, tasteful non-explicit framing, every garment stays fully in place and opaque, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT37",
+        "title": "노엘 (NOEL) t4444 12 · 손가락으로 건반을 짚은",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "t4444작가체",
+          "NOEL",
+          "건반",
+          "손가락",
+          "클로즈업",
+          "손"
+        ],
+        "body": "Framed close on one hand above the keys, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, with a single finger pressing a note and the sleeve fallen to her elbow, the polished wood and ivory painted with visible brush lines, tasteful non-explicit framing, every garment stays fully in place and opaque, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT38",
+        "title": "노엘 (NOEL) t4444 13 · 비 오는 거리에서 악보를 품에",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "t4444작가체",
+          "NOEL",
+          "거리",
+          "비",
+          "악보",
+          "저녁"
+        ],
+        "body": "From across a wet pavement at hip height, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, runs with a folder of scores hugged to her chest and her coat over her head, the streetlamps breaking into painted pools of amber at her feet, tasteful non-explicit framing, every garment stays fully in place and opaque, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT43",
+        "title": "노엘 (NOEL) t4444 18 · 머그잔에 입술을 대고",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "t4444작가체",
+          "NOEL",
+          "머그잔",
+          "입술",
+          "클로즈업",
+          "아침"
+        ],
+        "body": "Framed close at eye level, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, with her lips at a chipped mug and her eyes on the viewer, steam softening the frame, a blanket around her shoulders and nothing else in focus, tasteful non-explicit framing, every garment stays fully in place and opaque, masterpiece, very aesthetic."
+      },
+      {
+        "id": "SR-TT48",
+        "title": "노엘 (NOEL) t4444 23 · 계단 난간에 기대 악보를 넘기며",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "t4444작가체",
+          "NOEL",
+          "계단",
+          "난간",
+          "악보",
+          "실내"
+        ],
+        "body": "From a step below at shoulder height, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, leans on a stair rail with a score open in one hand and her chin on the other, a coat over a short dress, the stairwell painted in flat pale strokes, tasteful non-explicit framing, every garment stays fully in place and opaque, masterpiece, very aesthetic."
       }
     ]
   }

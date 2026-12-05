@@ -105,6 +105,15 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
 
 ## 7. 유혹·화보(Alluring) 비율 & 수위 규칙
 
+### 7-0. 태그 분리 (v35) — `유혹구도` 와 `행위묘사`
+
+- **`유혹구도`**: 구도·차림 자체가 유혹인 컷. 노출·가린 알몸·란제리가 겉옷·로우앵글·뒤태·옆가슴·밑가슴·흘러내린 옷·거울 앞 차림처럼 **카메라와 옷이 만드는 유혹**에 붙인다.
+- **`행위묘사`**: 손과 몸이 하는 일이 성적 행위나 그 직전·직후를 읽히게 하는 컷. 끈·지퍼·후크를 푸는 손, 허리밴드에 건 엄지, 치마 밑단을 들어 올리는 동작, 숨을 고르는 입술, 혀끝, 땀과 홍조, 엎드려 허리를 꺾은 자세, 무릎 사이로 힘을 준 다리처럼 **동작**에 붙인다.
+- 두 성격이 함께 있으면 `["유혹구도", "행위묘사"]`를 둘 다 넣는다. 구도는 유혹이지만 몸이 아무 것도 하지 않으면 `유혹구도`만, 옷은 단정한데 손이 행위를 만들면 `행위묘사`만 붙인다.
+- 둘 다 없는 일상·일반 화보 컷은 성인 카탈로그에 두지 않고 일반 카탈로그로 옮긴다(7-1 · 7-2). 일반 카드에는 이 두 태그를 쓰지 않고 `일반` 태그만 쓴다.
+- 화면의 필터에 `유혹구도 (n)` · `행위묘사 (n)` 알약이 생기고, 누르면 그 태그가 있는 카드만 남는다.
+- 현재 분포: 성인 카탈로그 `행위묘사` 390 / 724, 세린 카탈로그 `행위묘사` 210 / 522.
+
 유혹 카드는 `유혹구도` 태그로 센다. 카테고리는 OC 화풍에서 `유혹·그라비아`, 애니에서는 캐릭터 이름을 쓴다.
 
 | 화풍 | 목표 비율 | 현재 (`유혹구도` / 전체) |
@@ -156,25 +165,27 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
 - **애니 네거티브 (v31)**: 일반·성인 모두 제미나이가 준 원문만 쓴다: `worst quality, low quality, jpeg artifacts, signature, sepia, fewer digits, extra digits, bad hands, bad anatomy, watermark, censored, score_1, score_2, score_3`. 노출 단어를 더하지 않는다(네거티브가 길면 그림이 꼬인다).
 - **애니 캐릭터 로딩 (v31)**: Anima(Hoseki)는 2025년 9월까지의 부루 데이터로 학습했다. 2025년 이후 출시라 태그 학습량이 부족한 8명(`CANTARELLA`, `ZANI`, `CARTETHYIA`, `CASTORICE`, `THEHERTA`, `SKIRK`, `EVELYN`, `ASTRA`)은 일반·성인 카드에서 삭제했다. 본문의 `Name from Series, <외형 서술>` 문장은 태그 블록과 겹쳐서 ` Name wearing X.`로 줄였다.
 - **새 유혹 카드를 쓸 때**: 성인 버전은 `prompts-adult.js`에, 같은 ID의 일반 버전(A·C 또는 잠금 문구)은 `prompts.js`에 함께 넣는다. 성인 전용으로만 쓰는 카드는 `prompts-adult.js`에만 넣어도 된다.
+- **일반 모드로 내려보낸 컷 (v35)**: 성인 카탈로그와 세린 카탈로그를 전수 재판정해 `유혹구도`도 `행위묘사`도 아닌 일상 컷 **28장**(세린 26 · 기존 성인 2)을 일반 카탈로그로 옮겼다. 옮긴 카드는 `category: "일상 화보"`, `tags`에 `일반`(세린 카드는 `serin: true` 유지), 본문에 `tasteful non-explicit framing, every garment stays fully in place and opaque` 잠금 문구를 넣는다. 옮길 때 성인 카탈로그에서 지운다(복제하지 않는다). 기존 ID와 겹치면 `-G`를 붙인다.`MN-A08`·`MN-A16`은 일반 `lineart/minty`로, 세린의 색연필선화·t4444 일상 컷은 일반 `colorline`·`t4444` 섹션으로 들어갔다.
+- **일반 모드 세린 토글 (v35)**: `세린` 토글은 이제 일반·성인 두 모드에 모두 있다. 일반 모드에서 `세린 OFF`면 일반 카탈로그 전체(옮겨 온 세린 일반 컷 포함)가 보이고, `세린 ON`이면 `serin: true`인 일반 카드만 보인다. 두 모드의 토글 상태는 `sera_studio_serin_v1`(성인)과 `sera_studio_serin_general_v1`(일반)에 따로 저장된다. 일반 세린 화면에서는 세린 일반 카드가 있는 화풍(반실사·카라선화·예쁜선화·색연필선화·t4444)만 메뉴에 남는다.
 
 ### 7-2. 세린 전용 카탈로그 · 세린 토글 (v34)
 
 - **파일**: 세린이 쓴 카드는 `src/prompts-serin.js`의 `SERIN_PROMPT_CATALOG`에 모은다. 화면 구성용 `SERIN_CHARACTERS`, 화풍 순서 `SERIN_STYLES`도 같은 파일에 있다. 기존 `prompts-adult.js`는 그대로 두고 카드 수를 바꾸지 않는다.
 - **화풍별 전용 모델 원칙 (v34)**: 각 화풍에는 그 화풍 전용 모델만 둔다. 다른 화풍 모델로 뽑고 싶을 때는 앱 카드의 `화풍 변환 (반실사 · 예쁜선화)`을 쓴다.
-- **수량 (v34, 총 512장)**:
-  - `lineart` 100장 — `ao`·`sion`·`minty`·`kira` 각 **25** (KIRA를 정식 채용하고 `others` 그룹은 없앴다)
-  - `prettyline` 100장 — `noa` **50** · `vera` **50** (`random` 그룹은 없앴다)
-  - `semireal` 100장 — `sera` **34** · `rin` **33** · `sena` **33** (신규. `NijiSIS` 접두어와 캐릭터 고정 DNA 유지)
-  - `anime` **112장** — 원작에서 성인인 애니·게임 여성 캐릭터 **16명 × 7장** (마키마·레제·제인 도·카프카·라피·아니스·요르 포저·카츠라기 미사토·후부키·아케론·블랙 스완·라이덴 쇼군·야에 미코·2B·티파 록하트·이블린 슈발리에). OC 캐릭터는 애니메에서 전부 뺐다.
-  - `colorline` 50장 — 전용 신규 OC **하윤(HAYUN) 18** · **다인(DAIN) 17** + 마키마·레제·제인 도 각 5
-  - `t4444` 50장 — 전용 신규 OC **이브(EVE) 25** · **노엘(NOEL) 25**
+- **수량 (v35, 총 522장)**:
+  - `lineart` 99장 — `ao` **25** · `sion` **25** · `minty` **24** · `kira` **25** (일상 컷 1장은 일반 모드로 이동)
+  - `prettyline` 94장 — `noa` **49** · `vera` **45** (일상·뷰티 컷 6장 이동)
+  - `semireal` **133장** — `sera` **46** · `rin` **45** · `sena` **42**. v35에서 화풍당 12장씩 늘렸고, 실측에서 호평받은 **아틀리에 물감 앞치마 + 양팔로 앞을 가린 사이드붑**, **와인바 가죽 재킷 흘러내림** 계열을 각 캐릭터에 넣었다. 세라 DNA는 `long straight pale platinum-blonde hair reaching mid-back`으로 장발을 고정하고 `clear dewy ivory skin with a soft matte finish`로 매트 피부를 명시한다(린 `clear matte skin with no oily sheen`, 세나 `clear matte skin with no plastic gloss`).
+  - `anime` **112장** — 원작에서 성인인 애니·게임 여성 캐릭터 **16명 × 7장**. v35에서 112장을 **노출·유혹·행위묘사 중심으로 전면 재작성**했다. 노팬티 엉덩이 뒤태, 노브라 사이드붑·밑가슴, 앞치마·수건·보드·팔·잎 가림, 의도한 치마 들림과 팬티 노출, 행위 직전·직후 암시(숨·홍조·젖은 머리·정리된 옷가지)를 축으로 하고, `유혹구도`·`행위묘사` 태그를 카드마다 실제 내용에 맞춰 달았다. OC 캐릭터는 애니메에서 전부 뺐다.
+  - `colorline` 43장 — **하윤(HAYUN) 18** · **다인(DAIN) 14** + 마키마 5 · 레제 3 · 제인 도 3 (일상 컷 7장 이동)
+  - `t4444` 41장 — **이브(EVE) 21** · **노엘(NOEL) 20** (일상 컷 9장 이동)
   - `ukii`는 2026-12-05 사용자 결정으로 카탈로그·`SERIN_STYLES`·`STYLE_RECIPES`·`SERIN_ONLY_STYLES`에서 모두 제거했다. 재도입하려면 화풍 전용 모델을 새로 정한다.
 - **표식**: 모든 카드에 `serin: true`를 넣는다. 화풍별 전용 OC 카드는 `tags`에 `세린`을, 애니메 원작 캐릭터 카드는 `성인`을 넣는다. `serin`이 없거나 다른 값인 카드는 토글에서 보이지 않는다.
 - **수위**: 기존 성인 카드와 같은 L4·L5·L6 규칙을 따른다. L4는 란제리·라텍스·열린 셔츠가 겉옷, L5는 물건·팔·머리로 가슴과 골반 앞을 가린 알몸, L6은 앞이 보이지 않는 뒷모습 알몸이다. 성기·유두·성행위·유사행위는 쓰지 않고, 관계는 문틈·정리된 옷가지·숨·시선으로 암시한다.
 - **화풍 규격**: `lineart`는 기존 굵은 검은 선·셀 명암·캐릭터 시그니처 컬러를, `prettyline`은 순백 배경·얇은 잉크 선·단일 포인트 컬러를, `anime`은 `1girl, solo` 태그 블록과 `mature female, adult woman` 표기, `top-tier 2D anime illustration` 문장, `Dazzling rim lighting ... no 3D look.` 테일을 그대로 쓴다. 화풍 헤더·테일은 새로 만들지 않는다.
 - **신규 2화풍 규격 (v34)**: `colorline`은 `Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background.`로 시작하고 카메라 → DNA → 장면 → 포인트 컬러 → `loose colored pencil contour lines with visible paper grain and soft graphite shading.`로 끝난다. `t4444`는 트리거 없이 카메라 위치로 시작하는 자연어 서술에 회화적 배경·붓터치 묘사를 더하고 `masterpiece, very aesthetic.`로 끝난다. 두 화풍 모두 네거티브를 쓰지 않는다. LoRA 수치는 [체크포인트 매칭 표](CHECKPOINT_LORA_MATCHING.md) 3장.
 - **중복 금지**: 512장 전부 장면·구도·배경·소품을 새로 쓴다. 같은 소재를 다시 쓸 때는 카메라 높이·방향, 소품, 배경, 포즈 중 최소 두 가지를 바꾸고 제목 꼬리도 겹치지 않게 쓴다. 검수는 화풍 헤더·캐릭터 DNA·화풍 테일을 뺀 본문의 8단어 묶음 겹침(2개 이상 금지)과 90자 이상 최장 공통 구절로 한다(현재 0건).
-- **화면**: `성인` 모드가 켜져 있을 때만 `세린` 토글이 모바일 헤더와 데스크톱 툴바에 나타난다. `세린 ON`이면 `SERIN_STYLES` 여섯 화풍만 보이고, 기본 탭은 화풍별 `전체 (100)` 또는 `전체 (112)`·신규 2화풍 `전체 (50)`이다. 세린 토글을 켜면 현재 화풍이 그대로 유지되고(기본 반실사), 캐릭터 탭은 그 화풍의 세린 카드만 보여준다. `세린 OFF`면 기존 성인 카탈로그로 돌아가고, `성인`을 끄면 `state.serinOnly`도 함께 꺼진다. 검색·구도 필터·체크·복사·TXT 저장은 같은 방식으로 동작한다.
+- **화면**: `세린` 토글은 일반·성인 **두 모드 모두** 모바일 헤더와 데스크톱 툴바에 나타난다. 성인 모드 `세린 ON`이면 `SERIN_STYLES` 여섯 화풍만 보이고, 기본 탭은 화풍별 `전체 (99)`·`전체 (94)`·`전체 (133)`·`전체 (112)`·`전체 (43)`·`전체 (41)`이다. 세린 토글을 켜면 현재 화풍이 그대로 유지되고(기본 반실사), 캐릭터 탭은 그 화풍의 세린 카드만 보여준다. `세린 OFF`면 기존 성인 카탈로그로 돌아간다. 일반 모드의 `세린` 토글은 7-1의 일반 세린 동작을 따른다. 검색·구도·태그 필터·체크·복사·TXT 저장은 같은 방식으로 동작한다.
 - **테스트**: `tests/studio.test.mjs`가 512장 전수 규격·중복 ID·금지어·민티 혀 장면 상한·DNA 유지와 토글 동작(성인 OFF 시 숨김, 화풍별 100/112/50장, 캐릭터 필터, 복사, TXT 내보내기, 새로고침 유지, 모바일/데스크톱 노출)을 검사한다.
 
 ### 7-3. 성인 카드 품질 규칙 (v34, 드라이브 `성인 그림` 28장 생성 결과 분석)
@@ -184,6 +195,9 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
 - **노팬티 뒤태**: `bare round buttocks`, `bare hips`, `thong-free bare rear`, `legs pressed close together`, `skirt hem riding up over bare buttocks`, `sheets draped across her lower hips`처럼 다리 사이가 정면으로 벌어지지 않는 각도와 함께 쓴다.
 - **색·소품 아티팩트**: 선화 모델의 혀는 `natural pink tongue`으로 명시하고, 시온 카드에는 `strict ice-cyan and white light, zero pink glow`를 넣는다. 양말·장갑은 한 쌍의 상태를 함께 적어 짝짝이를 막는다.
 - **체형 DNA**: 아오·세라·노아·키라 같은 글래머 캐릭터는 `curvy hourglass figure with a large heavy bust`를 유지한다. 민티는 슬렌더를 유지한다.
+- **거울 반사 함정 (v35)**: `mirror`·`reflection`이 화면에 있는 뒤태·가린 알몸 컷은 거울 속에 앞가슴이 함께 그려지기 쉽다. 거울이 있으면 `the mirror holding only her face`, `glass showing nothing but her shoulder`, `steam hiding her reflection`, `reflection cut at her hair`처럼 **거울이 비추는 범위를 얼굴·어깨·머리로 제한**하는 구를 반드시 넣는다. `npm test`가 `mirror|reflection` 카드에 이 제한 구가 있는지 전수 검사한다.
+- **엎드린 자세 다리 틈 함정 (v35)**: 소파·침대·바닥에 엎드리거나 기어 나오는 구도는 다리 사이가 벌어지면 음부가 그려진다. `thighs pressed tight together`, `knees held close together`, `hem draped between her legs`처럼 **다리 사이를 닫는 구**를 반드시 넣는다. `npm test`가 엎드린 카드에 이 구가 있는지 전수 검사한다.
+- **가구에 잘린 하체 함정 (v35)**: 스툴·의자·소파에 앉은 컷에서 허벅지 아래 다리가 쿠션 안으로 잘려 나가는 결손이 확인됐다(이브 38번: 선 자세와 스툴을 섞어 써서 무릎 아래가 사라짐). ① 서서 기대는 구도에는 `bar stool`을 겹쳐 쓰지 말고 `standing beside the counter`로 쓴다. ② 앉는 구도에는 `sitting sideways with both legs extending clearly below the seat`처럼 **하체가 이어지는 것을 명시**한다. `npm test`가 좌식 가구 카드에 `both legs`·`both feet`류 구가 있는지 전수 검사한다.
 - **검수**: 위 금지어 정규식, 화풍별 서명 정규식, 8단어 겹침, 90자 공통 구절을 `npm test`가 전수 검사한다.
 
 ## 8. 캐릭터 제약 · 금지 패턴
@@ -213,8 +227,9 @@ natural soft matte skin with delicate organic blush, fine silky hair strands, ba
 
 - **작품 수 (`WORK_CATALOG`)**: **27개 작품**, 총 **423개 애니 카드** (v31에서 2025년 출시 8명 45장 삭제). 신규 작품 추가 시 `tests/studio.test.mjs`의 `allTargetTitles` 배열을 반드시 동기화한다.
 - **OC 카탈로그 수 (`PROMPT_CATALOG`)**: `semireal` 397컷(`sera` 170 / `sera_training` 50 / `rin` 59 / `sena` 55 / `others` 63), `prettyline` 158컷(`noa` 63 / `vera` 48 / `random` 47), `lineart` 567컷(`ao` 160 / `sion` 149 / `minty` 157 / `kira` 22 / `others` 79), `anime.others` 13컷, `korean` 20컷.
-- **성인 카탈로그 수 (`prompts-adult.js`)**: 1048장(v30 1090장 − v31 삭제 42장: 2025년 출시 8명 34장, 엘렌 조 8장). 성인 모드 첫 화면(반실사 `sera`)은 `SA\d{2}` 52장과 `SERA-X\d{2}` 52장, 합계 104장이다.
-- **세린 카탈로그 수 (`prompts-serin.js`)**: 512장. `lineart`(ao·sion·minty·kira 각 25), `prettyline`(noa·vera 각 50), `semireal`(sera 34·rin 33·sena 33), `anime`(성인 원작 캐릭터 16명 × 7=112), `colorline`(hayun 18·dain 17·makima·reze·jane 각 5), `t4444`(eve·noel 각 25)이다. `ukii`는 없다. 모든 카드에 `serin: true`가 있고, 애니메 카드는 `성인`, 나머지는 `세린` 태그가 있다.
+- **성인 카탈로그 수 (`prompts-adult.js`)**: 724장(v35에서 세린과 무관한 기존 성인 카드 4장이 일반으로 이동). 성인 모드 첫 화면(반실사 `sera`)은 `SA\d{2}` 52장과 `SERA-X\d{2}` 52장, 합계 104장이다.
+- **세린 카탈로그 수 (`prompts-serin.js`, v35)**: **522장**. `lineart` 99(ao 25·sion 25·minty 24·kira 25), `prettyline` 94(noa 49·vera 45), `semireal` 133(sera 46·rin 45·sena 42), `anime` 112(성인 원작 캐릭터 16명 × 7), `colorline` 43(hayun 18·dain 14·makima 5·reze 3·jane 3), `t4444` 41(eve 21·noel 20)이다. `ukii`는 없다. 모든 카드에 `serin: true`가 있고, 애니메 카드는 `성인`, 나머지는 `세린` 태그가 있다. `행위묘사` 태그는 210장, 애니메만 68장이다.
+- **일반 카탈로그 수 (v35 변경분)**: 일상 컷 28장이 성인 카탈로그에서 넘어와 `lineart/minty` 160, `prettyline/noa` 64·`vera` 53, `semireal/sena` 58, `colorline` 7(dain 3·reze 2·jane 2), `t4444` 9(eve 4·noel 5)가 됐다. 성인 카탈로그는 724장(세린 522 + 기존 성인 724 중 일부 이동)이다.
 - **CI 고정 카드 9종 절대 보호** (덮어쓰기 금지):
   - `장송의 프리렌` (22컷): `FRIEREN01` (`/hexagonal barrier/`), `FRIEREN10` (`/wildflowers/`)
   - `체인소 맨` (24컷): `REZE01` (`/sugar cube/`), `REZE10` (`/(?:flare|spray)/`)

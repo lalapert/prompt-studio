@@ -1,5 +1,5 @@
 const PRECHECKED_IDS = ["L01", "L02", "L03", "L04", "L05", "L10", "L11", "L12", "M02", "M04", "M05", "M06", "C01", "C03", "C04", "C05", "C06", "C09", "C10", "C13", "C15", "C17", "C20", "C22", "C26", "C27", "C28", "C29", "C32", "C35", "C40", "C47"];
-const SERA_DNA_SHORT_REGEX = /an early 20s cool chic adult woman with (?:medium-long straight pale platinum-blonde hair reaching just below her chest to mid-back|shoulder-length to collarbone-length straight pale platinum-blonde hair)[^,]*,\s*airy(?: see-through)? bangs,\s*sharp(?: slender)? jawline,\s*(?:clear |glistening )?dewy(?: glossy| glowing| luminous| pale| sun-[^,]*)* ivory skin,\s*(?:luminous |piercing )?ruby-red fox-like eyes/i;
+const SERA_DNA_SHORT_REGEX = /an early 20s cool chic adult woman with (?:long straight pale platinum-blonde hair reaching mid-back|medium-long straight pale platinum-blonde hair reaching just below her chest to mid-back|shoulder-length to collarbone-length straight pale platinum-blonde hair)[^,]*,\s*airy(?: see-through)? bangs,\s*sharp(?: slender)? jawline,\s*(?:clear |glistening )?dewy(?: glossy| glowing| luminous| pale| sun-[^,]*)* ivory skin(?: with a soft matte finish)?,\s*(?:luminous |piercing )?ruby-red fox-like eyes/i;
 
 const LINEART_ACTORS = {
   ao: {
@@ -71,11 +71,20 @@ const SECTIONS = {
   },
   anime: {
     others: { title: "Others", summary: "시험용 컷과 캐릭터 미확인 컷" }
+  },
+  colorline: {
+    dain: { title: "다인 (DAIN)", summary: "색연필선화 · 도예 공방 · 일상 화보" },
+    makima: { title: "마키마", summary: "색연필선화 · 사무실 일상" },
+    reze: { title: "레제", summary: "색연필선화 · 거리 일상" },
+    jane: { title: "제인 도", summary: "색연필선화 · 골목 일상" }
+  },
+  t4444: {
+    eve: { title: "이브 (EVE)", summary: "t4444 작가체 · 무대 뒤 일상" },
+    noel: { title: "노엘 (NOEL)", summary: "t4444 작가체 · 연습실 일상" }
   }
 };
 
 const WORK_STYLES = ["cinematic", "anime"];
-const SERIN_ONLY_STYLES = ["colorline", "t4444"];
 const NEW_WORK_TARGET = "new-work";
 const WORKS_BY_ID = Object.fromEntries(WORK_CATALOG.map(work => [workId(work.title), work]));
 const ADULT_WORKS_BY_ID = Object.fromEntries(ADULT_WORK_CATALOG.map(work => [workId(work.title), work]));
@@ -94,7 +103,8 @@ const STORAGE_KEYS = {
   prompts: "sera_studio_custom_prompts_v3",
   checked: "sera_studio_checked_v2",
   adult: "sera_studio_adult_v1",
-  serin: "sera_studio_serin_v1"
+  serin: "sera_studio_serin_v1",
+  serinGeneral: "sera_studio_serin_general_v1"
 };
 
 const STYLE_RECIPES = {
@@ -183,9 +193,9 @@ const STYLE_RECIPES = {
     items: [
       { k: "확산 모델", v: "애니반실사(Krea2)_공식터보_NVFP4.safetensors (또는 무검열터보)" },
       { k: "CLIP / VAE", v: "qwen3vl_4b_fp8_scaled · 애니(Anima)전용_색감보정VAE" },
-      { k: "화풍 LoRA", v: "Colorful_Line_Art_Krea2.safetensors (0.85 ~ 1.00)" },
+      { k: "화풍 LoRA", v: "Colorful_Line_Art_Krea2.safetensors (1.00)" },
       { k: "화질미감강화_마스터피스", v: "0.80 ~ 1.00" },
-      { k: "감성색감_멜랑콜리", v: "0.00 ~ 0.40 (여백 강조 시 OFF)" },
+      { k: "감성색감_멜랑콜리", v: "0.00 ~ 0.30 (0.30 권장 · 여백 극대화 시 OFF)" },
       { k: "스텝 / CFG / 샘플러", v: "8 steps · CFG 1.0 · euler / simple · Clip Skip 2" },
       { k: "해상도", v: "2:3 (832×1248) · 1.0 MP" }
     ],
@@ -196,9 +206,9 @@ const STYLE_RECIPES = {
     title: "Krea 2 Turbo · t4444 (Shiiro's Styles) 세팅",
     items: [
       { k: "확산 모델", v: "애니반실사(Krea2)_공식터보_NVFP4.safetensors (또는 무검열터보)" },
-      { k: "화풍 LoRA", v: "t4444-krea-2-base-epoch-10.safetensors (0.75 ~ 0.90)" },
-      { k: "화질미감강화_마스터피스", v: "0.90 ~ 1.10" },
-      { k: "감성색감_멜랑콜리", v: "0.50 ~ 0.70" },
+      { k: "화풍 LoRA", v: "t4444-krea-2-base-epoch-10.safetensors (1.00)" },
+      { k: "화질미감강화_마스터피스", v: "0.80 ~ 1.00" },
+      { k: "감성색감_멜랑콜리", v: "0.30 ~ 0.50" },
       { k: "스텝 / CFG / 샘플러", v: "8 steps · CFG 1.0 · euler / simple · Clip Skip 2" },
       { k: "해상도", v: "2:3 (832×1248) · 1.0 MP" }
     ],
@@ -249,8 +259,31 @@ function getSerinSections(style) {
   return sections;
 }
 
+function getGeneralSerinSections(style) {
+  const groups = PROMPT_CATALOG[style] ?? {};
+  const all = Object.values(groups).flat().filter(card => card.serin);
+  if (!all.length) return {};
+  const sections = {
+    all: {
+      title: `세린 · ${STYLE_RECIPES[style].label} 전체 (${all.length})`,
+      summary: "세린이 쓴 일반 카드만 모아 봅니다.",
+      tip: "‘세린’ 토글을 끄면 일반 카탈로그 전체로 돌아갑니다."
+    }
+  };
+  for (const [id, list] of Object.entries(groups)) {
+    const filtered = list.filter(card => card.serin);
+    if (!filtered.length) continue;
+    sections[id] = {
+      title: `${SECTIONS[style]?.[id]?.title ?? id} · ${filtered.length}`,
+      summary: SECTIONS[style]?.[id]?.summary ?? ""
+    };
+  }
+  return sections;
+}
+
 function getSections(style, includeOtherStyles = false) {
   if (state.adult && state.serinOnly && !includeOtherStyles) return getSerinSections(style);
+  if (!state.adult && state.serinOnly && !includeOtherStyles) return getGeneralSerinSections(style);
   const adultOnly = state.adult && !includeOtherStyles;
   const base = adultOnly
     ? Object.fromEntries(Object.entries(SECTIONS[style] ?? {}).filter(([id]) =>
@@ -322,7 +355,7 @@ function loadState() {
   state.customPrompts = readPrompts();
   state.checked = readChecks();
   state.adult = readStored(STORAGE_KEYS.adult) === true;
-  state.serinOnly = state.adult && readStored(STORAGE_KEYS.serin) === true;
+  state.serinOnly = readStored(state.adult ? STORAGE_KEYS.serin : STORAGE_KEYS.serinGeneral) === true;
 
   const saved = readStored(STORAGE_KEYS.navigation);
   if (!saved || !Object.hasOwn(STYLE_RECIPES, saved.style)) return;
@@ -362,6 +395,11 @@ function getPrompts(style, section) {
     const groups = SERIN_PROMPT_CATALOG[style] ?? {};
     return section === "all" ? Object.values(groups).flat() : groups[section] ?? [];
   }
+  if (!state.adult && state.serinOnly) {
+    const groups = PROMPT_CATALOG[style] ?? {};
+    const list = section === "all" ? Object.values(groups).flat() : groups[section] ?? [];
+    return list.filter(card => card.serin);
+  }
   const target = style === "semireal" && !Object.hasOwn(SECTIONS[style], section) ? "sera" : section;
   const userAdded = state.customPrompts.filter(prompt =>
     prompt.style === style && prompt.target === target && !!prompt.adult === state.adult);
@@ -380,31 +418,28 @@ function getActiveRecipe() {
 }
 
 function checkKey(promptId) {
-  const prefix = state.adult ? (state.serinOnly ? "serin:" : "adult:") : "";
+  const prefix = state.adult ? (state.serinOnly ? "serin:" : "adult:") : (state.serinOnly ? "gserin:" : "");
   return `${prefix}${state.section}_${state.style}_${promptId}`;
 }
 
 function setAdultMode(adult) {
   if (adult === state.adult) return;
+  writeStored(state.adult ? STORAGE_KEYS.serin : STORAGE_KEYS.serinGeneral, state.serinOnly);
   state.adult = adult;
+  state.serinOnly = readStored(adult ? STORAGE_KEYS.serin : STORAGE_KEYS.serinGeneral) === true;
   state.filter = "all";
-  if (!adult && state.serinOnly) {
-    state.serinOnly = false;
-    writeStored(STORAGE_KEYS.serin, false);
-  }
   writeStored(STORAGE_KEYS.adult, adult);
   renderAll();
   showToast(adult ? "성인 프롬프트만 표시합니다." : "일반 프롬프트만 표시합니다.");
 }
 
 function setSerinMode(serin) {
-  if (serin && !state.adult) return;
   if (serin === state.serinOnly) return;
   state.serinOnly = serin;
   state.filter = "all";
-  writeStored(STORAGE_KEYS.serin, serin);
+  writeStored(state.adult ? STORAGE_KEYS.serin : STORAGE_KEYS.serinGeneral, serin);
   if (serin) {
-    if (!SERIN_STYLES.includes(state.style)) state.style = SERIN_STYLES[0];
+    if (state.adult && !SERIN_STYLES.includes(state.style)) state.style = SERIN_STYLES[0];
     state.section = "all";
     state.search = "";
     const search = document.getElementById("search-input");
@@ -412,13 +447,14 @@ function setSerinMode(serin) {
     document.getElementById("clear-search-btn")?.classList.add("hidden");
   }
   renderAll();
-  showToast(serin ? "세린 카드만 표시합니다." : "성인 카드 전체를 표시합니다.");
+  showToast(serin
+    ? (state.adult ? "세린 카드만 표시합니다." : "일반 세린 카드만 표시합니다.")
+    : (state.adult ? "성인 카드 전체를 표시합니다." : "일반 카드 전체를 표시합니다."));
 }
 
 function renderSerinToggle() {
-  const visible = state.adult;
   for (const button of document.querySelectorAll("[data-serin-toggle]")) {
-    button.classList.toggle("serin-visible", visible);
+    button.classList.add("serin-visible");
     button.setAttribute("aria-checked", String(state.serinOnly));
     button.querySelector("[data-serin-label]").textContent = state.serinOnly ? "세린 ON" : "세린 OFF";
   }
@@ -433,8 +469,7 @@ function renderAdultToggle() {
 
 function getVisibleStyles() {
   if (state.adult && state.serinOnly) return SERIN_STYLES;
-  return Object.keys(STYLE_RECIPES).filter(style => !SERIN_ONLY_STYLES.includes(style)
-    && (!state.adult || Object.keys(getSections(style)).length));
+  return Object.keys(STYLE_RECIPES).filter(style => Object.keys(getSections(style)).length > 0);
 }
 
 function buildFullPrompt(item) {
@@ -548,7 +583,7 @@ function renderNavigation(sections) {
     targets.push(...state.customModels.map(model => [model.id, model.name]));
   }
   const pickerLabel = document.getElementById("actor-picker-label");
-  if (state.adult && state.serinOnly) pickerLabel.textContent = "캐릭터";
+  if (state.serinOnly) pickerLabel.textContent = "캐릭터";
   else if (style === "prettyline") pickerLabel.textContent = "목록";
   else pickerLabel.textContent = WORK_STYLES.includes(style) ? "작품" : "배우";
   renderPicker("style-picker", styles, style, selectStyle);
@@ -596,8 +631,13 @@ function renderFilters() {
   const list = getCurrentPrompts();
   const cats = [...new Set(list.map(i => i.category))];
   const shots = new Set(list.map(item => item.shot));
+  const tagPills = ["유혹구도", "행위묘사"].map(tag => {
+    const count = list.filter(item => (item.tags || []).includes(tag)).length;
+    return count ? { id: "tag:" + tag, label: `${tag} (${count})` } : null;
+  }).filter(Boolean);
   const pills = [
     { id: "all", label: `전체 (${list.length})` },
+    ...tagPills,
     ...Object.entries(SHOT_LABELS).filter(([id]) => shots.has(id)).map(([id, label]) => ({ id, label })),
     ...cats.map(c => ({ id: "cat:" + c, label: c }))
   ];
@@ -624,6 +664,7 @@ function getFilteredPrompts() {
   return list.filter(item => {
     if (Object.hasOwn(SHOT_LABELS, state.filter) && item.shot !== state.filter) return false;
     if (state.filter.startsWith("cat:") && item.category !== state.filter.slice(4)) return false;
+    if (state.filter.startsWith("tag:") && !(item.tags || []).includes(state.filter.slice(4))) return false;
 
     const key = checkKey(item.id);
     if (onlyUnchecked && state.checked[key]) return false;
@@ -823,7 +864,7 @@ function exportPrompts() {
   const list = getFilteredPrompts();
   const { label, negative } = getActiveRecipe();
   const work = state.section.startsWith("work:") ? getSections(state.style)[state.section] : undefined;
-  const serinSection = state.adult && state.serinOnly ? getSections(state.style)[state.section]?.title : undefined;
+  const serinSection = state.serinOnly ? getSections(state.style)[state.section]?.title : undefined;
   const section = work?.title ?? serinSection ?? state.section;
   const lines = [`# ${label} - ${section} (${list.length}개)`, ""];
   if (negative) lines.push("## 네거티브 프롬프트", negative, "");
