@@ -1133,7 +1133,7 @@ test('세린 카탈로그의 오픈 가먼트·벗은 컷에는 물리적 가림
   assert.deepEqual(offenders, [], `가림 장치 없는 카드: ${offenders.join(', ')}`);
 });
 
-test('한국인 실사(인스타) 화풍은 일반 모드에서 일상 30장을 보여준다', async t => {
+test('한국인 실사(인스타) 화풍은 일반 모드에서 일상 40장을 보여준다', async t => {
   const context = await openContext(t);
   const page = await context.newPage();
   const errors = [];
@@ -1142,10 +1142,10 @@ test('한국인 실사(인스타) 화풍은 일반 모드에서 일상 30장을 
   assert.equal(await page.locator('#style-picker button[value="insta"]').innerText(), '한국인 실사(인스타)');
   await page.locator('#style-picker button[value="insta"]').click();
   assert.equal(await page.locator('#active-style-badge').innerText(), '한국인 실사(인스타)');
-  assert.equal(await page.locator('#active-section-title').innerText(), '한국인 실사(인스타) 일상 30');
-  assert.equal(await page.locator('#prompt-grid article').count(), 30);
+  assert.equal(await page.locator('#active-section-title').innerText(), '한국인 실사(인스타) 일상 40');
+  assert.equal(await page.locator('#prompt-grid article').count(), 40);
   const ids = await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts();
-  assert.equal(new Set(ids).size, 30);
+  assert.equal(new Set(ids).size, 40);
   const bodies = await page.locator('#prompt-grid article .prompt-box').allInnerTexts();
   for (const body of bodies) {
     assert.match(body, /^Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with .+, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch\.$/);
@@ -1162,10 +1162,57 @@ test('한국인 실사(인스타) 화풍은 일반 모드에서 일상 30장을 
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, body);
 
   await page.locator('#serin-toggle').click();
-  assert.equal(await page.locator('#prompt-grid article').count(), 30);
-  assert.equal(await page.locator('#active-section-title').innerText(), '세린 · 한국인 실사(인스타) 전체 (30)');
+  assert.equal(await page.locator('#prompt-grid article').count(), 40);
+  assert.equal(await page.locator('#active-section-title').innerText(), '세린 · 한국인 실사(인스타) 전체 (40)');
   await page.locator('#adult-toggle').click();
   assert.equal(await page.locator('#style-picker button[value="insta"]').count(), 0);
+  assert.deepEqual(errors, []);
+});
+
+test('한국인 실사(인스타) 협업 TASK-02 일상 10장이 INSTA30 뒤에 붙고 그대로 복사된다', async t => {
+  const context = await openContext(t);
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+
+  const header = /^Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with .+, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch\.$/;
+  const batch = [
+    ['INSTA31', '코인세탁방', 'full', /coin laundry/],
+    ['INSTA32', '경복궁', 'full', /hanbok/],
+    ['INSTA33', '붕어빵', 'closeup', /fish-shaped pastries/],
+    ['INSTA34', '즉석사진', 'upper', /photo booth/],
+    ['INSTA35', '미술관', 'full', /gallery/],
+    ['INSTA36', '마트', 'full', /supermarket aisle/],
+    ['INSTA37', '옷장', 'upper', /open wardrobe/],
+    ['INSTA38', '야구장', 'full', /baseball game/],
+    ['INSTA39', '부엌', 'upper', /kitchen counter/],
+    ['INSTA40', '찜질방', 'full', /jjimjilbang/]
+  ];
+  const shotLabel = { closeup: '클로즈업', upper: '상반신·무릎', full: '전신' };
+
+  await page.locator('#style-picker button[value="insta"]').click();
+  const ids = await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts();
+  assert.deepEqual(ids.slice(30), batch.map(([id]) => id), 'INSTA31~40은 INSTA30 뒤 배열 끝에 붙는다');
+
+  for (const [id, tag, shot, scene] of batch) {
+    const target = card(page, id);
+    assert.equal(await target.count(), 1, id);
+    const label = await target.innerText();
+    assert.match(label, new RegExp(tag), `${id} 태그 ${tag}`);
+    assert.match(label, new RegExp(`인스타 ${id.slice(5)} `), `${id} 제목 번호`);
+    assert.match(label, /일상 화보/, id);
+    assert.ok(label.includes(shotLabel[shot]), `${id} 구도 배지 ${shot}`);
+    const body = await target.locator('.prompt-box').innerText();
+    assert.match(body, header, id);
+    assert.match(body, scene, id);
+    assert.doesNotMatch(body, /\b(?:nude|naked|lingerie|topless|braless|nipples?|bikini|swimsuit)\b/i, id);
+    await target.getByRole('button', { name: '복사', exact: true }).click();
+    await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, body);
+  }
+  const shots = await page.locator('#prompt-grid article').evaluateAll(nodes => nodes.map(node => node.querySelector('.font-mono.font-bold').textContent.trim()));
+  assert.equal(new Set(shots).size, 40);
   assert.deepEqual(errors, []);
 });
 

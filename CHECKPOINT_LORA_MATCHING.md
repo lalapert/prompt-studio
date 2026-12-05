@@ -75,7 +75,7 @@
 
 ## 4. 실사 AI 인플루언서 — `실사 무검열터포 리얼포토` (2026-12-05 사용자 확정)
 
-인플루언서풍 실사 컷(일상 스냅·거울 셀카·OOTD·밤 플래시)을 뽑는 전용 조합이다. 앱에서는 일반 모드 화풍 **한국인 실사(인스타)**(`insta`)로 열리고, 일상 30장이 이 조합을 쓴다. 위 3장의 세린 전용 화풍(색연필선화·로판웹툰체)과 별개로, 실사 전용 모델·LoRA만 쓴다.
+인플루언서풍 실사 컷(일상 스냅·거울 셀카·OOTD·밤 플래시)을 뽑는 전용 조합이다. 앱에서는 일반 모드 화풍 **한국인 실사(인스타)**(`insta`)로 열리고, 일상 40장이 이 조합을 쓴다. 위 3장의 세린 전용 화풍(색연필선화·로판웹툰체)과 별개로, 실사 전용 모델·LoRA만 쓴다.
 
 - **모델**: `krea2_turbo_1.0.safetensors` (`realistic photography - Krea 2 Turbo`, [Civitai](https://civitai.com/models/3014611/realistic-photography?modelVersionId=3421775))
 - **베이스 · 샘플러**: `Krea 2 Turbo` · CLIP `qwen3vl_4b_fp8_scaled.safetensors` · `steps: 8`, `cfg: 1.0`, `euler` / `simple` · `prompt_enhance: false`

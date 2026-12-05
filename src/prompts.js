@@ -17899,6 +17899,185 @@ const PROMPT_CATALOG = {
           "실내"
         ],
         "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she sits on the edge of a bed in an oversized tee and cotton shorts with her hair loose and her eyes still sleepy, a mug on the nightstand and a phone in her other hand, white sheets and a curtain behind her, soft morning light through the gap, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA31",
+        "title": "인스타 31 · 동네 코인세탁방에서 빨래 바구니를 안고",
+        "shot": "full",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "코인세탁방",
+          "빨래",
+          "실내",
+          "전신",
+          "아이레벨"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she waits in a small coin laundry at dusk, sitting on a plastic chair with both feet flat on the floor, a laundry basket on her lap, one hand on the basket rim, her other thumb on a phone with its screen facing her, a front-loading washer spinning behind her, an oversized grey sweatshirt and black joggers, even fluorescent light across the tiles, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA32",
+        "title": "인스타 32 · 경복궁 담장 아래 한복 산책",
+        "shot": "full",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "경복궁",
+          "한복",
+          "가을",
+          "전신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she walks beside a long palace wall in late autumn, a deep green hanbok skirt and a cream jeogori with a ribbon at the chest, one hand gathering the skirt's side seam and a folded paper fan held closed in the other, ginkgo leaves on the stone path, the tiled roof line behind her, both silk shoes on the gravel, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA33",
+        "title": "인스타 33 · 겨울 붕어빵 노점 앞 클로즈업",
+        "shot": "closeup",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "붕어빵",
+          "겨울",
+          "노점",
+          "클로즈업"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, close on her face at a winter street stall at dusk, a paper bag of fish-shaped pastries held in both hands with its flat base resting on her palms, steam rising between the bag and her chin, a long camel coat and a chunky knit scarf, the steel griddle and a red lamp soft behind her, the frame ending below her collarbone, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA34",
+        "title": "인스타 34 · 즉석사진 부스에서 네컷을 들고",
+        "shot": "upper",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "즉석사진",
+          "네컷",
+          "부스",
+          "상반신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she stands inside a photo booth with the curtain half open at her shoulder, a four-cut photo strip held beside her cheek between thumb and forefinger, her other hand flat on the metal frame, a corduroy jacket over a white tee, the booth's screen glowing behind her with the last frame still on it, the shot ending at her waist, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA35",
+        "title": "인스타 35 · 미술관에서 큰 그림을 올려다보며",
+        "shot": "full",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "미술관",
+          "전시",
+          "전신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she stands in a quiet gallery before a large abstract canvas, her weight on one foot and her head tipped back to look up, one hand on the tote bag's strap and a paper ticket between the fingers of the other, a black blazer over a grey turtleneck and wide trousers, white sneakers on the polished floor, soft gallery light from above, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA36",
+        "title": "인스타 36 · 마트에서 카트를 밀며 장보기",
+        "shot": "full",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "마트",
+          "장보기",
+          "카트",
+          "전신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she pushes a metal cart down a supermarket aisle in the evening, both hands wrapped around the handlebar, a carton of milk and a net bag of oranges set inside the basket, a short puffer over a black sweatshirt and wide jeans, the shelves running back behind her, strip lights drawing lines on the polished floor, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA37",
+        "title": "인스타 37 · 옷장 앞에서 옷을 고르는 아침",
+        "shot": "upper",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "옷장",
+          "아침",
+          "상반신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she stands before an open wardrobe holding a cream knit on a hanger against one shoulder, her other hand on the edge of the wardrobe door, two outfits laid flat on the quilt behind her, a ribbed tank and loose cotton trousers, morning light falling across the clothes, the shot ending at her waist, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA38",
+        "title": "인스타 38 · 야구장에서 응원봉을 들고",
+        "shot": "full",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "야구장",
+          "응원",
+          "밤",
+          "전신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she sits in a stadium seat at a night baseball game with both feet flat on the concrete step below the seat, a team jersey over a white tee, plastic cheering sticks held together in one fist and her other hand on the armrest beside a cup set in the holder, the lit field blurred behind her, stadium lights above, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA39",
+        "title": "인스타 39 · 아침 부엌에서 토스트와 커피",
+        "shot": "upper",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "부엌",
+          "토스트",
+          "아침",
+          "상반신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she stands at her kitchen counter on a bright morning, a slice of toast lifted by its corner in one hand above a plate set square on the counter, her other hand around a mug with its base resting beside the plate, a butter knife flat across the rim, an oversized band tee and cotton shorts, the upper cabinets running behind her head, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA40",
+        "title": "인스타 40 · 찜질방 돗자리에 앉아 계란과 식혜",
+        "shot": "full",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "찜질방",
+          "계란",
+          "식혜",
+          "전신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she sits cross-legged on a woven mat in a jjimjilbang lounge, both legs folded beneath her with her knees resting on the mat, a folded towel set flat beside her and a plastic cup of sikhye set square on the floor, a baked egg in one hand and her other palm flat on the mat, a loose cotton tee and wide cotton trousers, warm lantern light along the wall, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
       }
     ]
   }
