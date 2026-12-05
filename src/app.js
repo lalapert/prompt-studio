@@ -179,18 +179,20 @@ const STYLE_RECIPES = {
   },
   anime: {
     label: "애니메 (Krea 2 Anime-tuned)",
-    title: "Krea 2 Anime-tuned (Turbo v1.0) · ComfyUI 확정 세팅",
+    title: "카라2-애니메 · Krea 2 Anime-tuned (Turbo v1.0) · 9장 테스트 확정 세팅",
     items: [
-      { k: "확산 모델 · 단독 Turbo", v: "krea2_anime_tuned_turbo_fp8_scaled.safetensors (8 steps 권장)" },
+      { k: "확산 모델 · 단독 Turbo", v: "카라2-애니메.safetensors (= krea2_anime_tuned_turbo_fp8_scaled.safetensors) · 8 steps 권장" },
+      { k: "LoRA 1 · 기본", v: "실사(Krea2)전용_화질미감강화_마스터피스 (0.5)" },
+      { k: "LoRA 2 · 기본", v: "실사(Krea2)전용_감성색감_멜랑콜리 (0.3)" },
+      { k: "대안 · 선명한 컷", v: "마스터피스 0.5 단독 (멜랑콜리 OFF · 캐릭터 중심)" },
       { k: "하이브리드 (선택)", v: "raw 0→2 steps · CFG 2.5 → turbo 2→8 steps · CFG 1.0" },
-      { k: "CLIP", v: "qwen3vl_4b_fp8_scaled.safetensors" },
-      { k: "VAE", v: "qwen_image_vae.safetensors" },
+      { k: "CLIP / VAE", v: "qwen3vl_4b_fp8_scaled.safetensors · qwen_image_vae.safetensors" },
       { k: "ModelSamplingFlux", v: "fixed shift 1.15 (base_shift = max_shift = 1.15)" },
       { k: "스텝 / CFG / 샘플러", v: "8GB VRAM 권장 단독 Turbo · 8 steps · CFG 1.0 · euler / simple" },
-      { k: "화풍 LoRA", v: "별도 화풍 LoRA 불필요 (기존 Anima LoRA 세팅 중단)" },
+      { k: "Anima (가끔)", v: "기존 Anima(호세키) 카드·세팅은 보조 옵션으로 유지" },
       { k: "프롬프트 문법", v: "anime illustration of ... 자연어 문장 + -tag 제외 태그 (capgen 포맷)" }
     ],
-    tip: "기존 Anima(호세키) 카드 본문은 단부루 태그 문법이라 Krea 2 Anime-tuned에서 그대로 쓰면 색이 뭉칩니다. anime illustration of ... 문장으로 다시 쓴 카드부터 테스트하세요. 네거티브는 쓰지 않고 -tag 제외 태그로 뺍니다."
+    tip: "2026-12-05 9장 테스트로 마스터피스 0.5 + 멜랑콜리 0.3을 기본으로 확정했습니다. 차분한 색·깨끗한 선이 좋고, 더 선명한 캐릭터 컷은 마스터피스 0.5 단독으로 뽑으세요. 기존 Anima(호세키) 카드는 가끔 쓰는 보조 옵션으로 그대로 남아 있고, 단부루 태그 문법이라 이 모델에서는 색이 뭉칠 수 있습니다. 네거티브는 쓰지 않고 -tag 제외 태그로 뺍니다."
   },
   colorline: {
     label: "색연필선화",

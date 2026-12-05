@@ -229,12 +229,19 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
   assert.match(recipe, /fixed shift 1\.15/);
   assert.match(recipe, /8 steps · CFG 1\.0 · euler \/ simple/);
   assert.match(recipe, /anime illustration of/);
+  assert.match(recipe, /화질미감강화_마스터피스 \(0\.5\)/);
+  assert.match(recipe, /감성색감_멜랑콜리 \(0\.3\)/);
+  assert.match(recipe, /마스터피스 0\.5 단독/);
+  assert.match(recipe, /Anima\(호세키\) 카드·세팅은 보조 옵션으로 유지/);
+  assert.match(recipe, /카라2-애니메\.safetensors/);
   assert.doesNotMatch(recipe, /보석광택_호세키|카비스/);
   assert.match(await page.locator('#recipe-title').innerText(), /Krea 2 Anime-tuned \(Turbo v1\.0\)/);
+  assert.match(await page.locator('#recipe-title').innerText(), /카라2-애니메/);
   assert.equal(await page.locator('#recipe-enhance-badge').isVisible(), true);
   assert.equal(await page.locator('#recipe-negative').isVisible(), false);
   assert.equal(await page.locator('#anime-switch-banner').isVisible(), true);
-  assert.match(await page.locator('#anime-switch-banner').innerText(), /Krea 2 Anime-tuned 전환 테스트 중 \(기존 LoRA 세팅 중단\)/);
+  assert.match(await page.locator('#anime-switch-banner').innerText(), /카라2-애니메\(Krea 2 Anime-tuned\) 확정 세팅/);
+  assert.match(await page.locator('#anime-switch-banner').innerText(), /마스터피스 0\.5 \+ 멜랑콜리 0\.3/);
 
   const positive = await firstCard.locator('.prompt-box').innerText();
   await firstCard.getByRole('button', { name: '복사', exact: true }).click();
@@ -1203,4 +1210,61 @@ test('로판웹툰체 이브는 고양이 귀·과체중 표현 없이 슬림 �
   }
   assert.doesNotMatch(SERIN_CHARACTERS.rofan.eve.dna, /cat-like|voluptuous|curvy|hourglass/i);
   assert.doesNotMatch(SERIN_CHARACTERS.rofan.eve.summary, /고양이/);
+});
+
+test('캐릭터 DNA는 직업명 없이 단발 길이를 못 박는다', async () => {
+  const files = await readdir(dist);
+  const readBundle = async (prefix, variables) => {
+    const name = files.find(file => file.startsWith(prefix + '.') && file.endsWith('.js'));
+    assert.ok(name, `dist에 ${prefix} 번들이 있어야 한다`);
+    const source = await readFile(new URL(name, dist), 'utf8');
+    return new Function(source + '; return {' + variables.join(', ') + '};')();
+  };
+  const { SERIN_PROMPT_CATALOG, SERIN_CHARACTERS } = await readBundle('prompts-serin', ['SERIN_PROMPT_CATALOG', 'SERIN_CHARACTERS']);
+  const { PROMPT_CATALOG } = await readBundle('prompts', ['PROMPT_CATALOG']);
+
+  const occupations = /\b(pianist|lounge singer|ceramicist|illustrator|painter|songwriter|novelist|actress|ballerina|violinist)\b/i;
+  const hairGuard = /no long ponytail, no trailing hair ribbons/;
+
+  for (const style of Object.keys(SERIN_CHARACTERS)) {
+    for (const [group, character] of Object.entries(SERIN_CHARACTERS[style])) {
+      if (!character.dna) continue;
+      assert.doesNotMatch(character.dna, occupations, `${style}.${group} DNA 직업명`);
+    }
+  }
+  for (const style of Object.keys(SERIN_PROMPT_CATALOG)) {
+    for (const [group, cards] of Object.entries(SERIN_PROMPT_CATALOG[style])) {
+      for (const card of cards) {
+        assert.doesNotMatch(card.body, occupations, `${card.id} 직업명`);
+      }
+    }
+  }
+
+  const shortHair = {
+    'colorline.dain': SERIN_CHARACTERS.colorline.dain.dna,
+    'rofan.noel': SERIN_CHARACTERS.rofan.noel.dna,
+    'semireal.sena': SERIN_CHARACTERS.semireal.sena.dna
+  };
+  for (const [key, dna] of Object.entries(shortHair)) {
+    assert.match(dna, /(?:chin-length|ending at her jaw)/, `${key} 단발 길이`);
+    assert.match(dna, hairGuard, `${key} 긴 머리·리본 금지`);
+  }
+  for (const card of SERIN_PROMPT_CATALOG.colorline.dain) assert.match(card.body, /chin-length bob/, card.id);
+  for (const card of SERIN_PROMPT_CATALOG.rofan.noel) assert.match(card.body, /short platinum-silver curls ending at her jaw/, card.id);
+
+  const dainGeneral = PROMPT_CATALOG.colorline.dain;
+  assert.equal(dainGeneral.length, 3);
+  for (const card of dainGeneral) {
+    assert.match(card.body, /in her mid-20s, cool-tempered and quietly self-possessed/, card.id);
+    assert.doesNotMatch(card.body, occupations, card.id);
+  }
+  for (const card of PROMPT_CATALOG.colorline.jane) {
+    assert.match(card.body, /chin-length (?:ash-pink hair|dark grey bob hair) ending at her jaw, no long ponytail, no trailing hair ribbons/, card.id);
+  }
+
+  const rules = await readFile(new URL('../PROMPT_WRITING_RULES.md', import.meta.url), 'utf8');
+  assert.match(rules, /7-9\. 직업 키워드 · 단발 · 소품 가드/);
+  const matching = await readFile(new URL('../CHECKPOINT_LORA_MATCHING.md', import.meta.url), 'utf8');
+  assert.match(matching, /3-2\. 애니메 · `카라2-애니메` LoRA 조합/);
+  assert.match(matching, /\*\*0\.5\*\*[\s\S]{0,80}\*\*0\.3\*\*/);
 });

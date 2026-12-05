@@ -32,7 +32,7 @@ npm run preview
 **새 프롬프트 직접 추가**에서 화풍과 작품을 고릅니다. 처음 등록하는 작품은 **+ 새 작품 등록**을 선택하고 제목을 입력한 뒤 첫 카드를 저장하면 메뉴에 나타납니다. 직접 등록한 작품과 카드는 같은 브라우저 프로필에 저장됩니다. 사이트 기본 카드로 추가할 때는 `src/prompts.js`의 `WORK_CATALOG`에 작품명과 `anime` 또는 `cinematic` 카드 목록을 넣습니다.
 
 - **시네마틱 반실사**는 방향광으로 형태를 잡고 깊은 청회색 그림자에 천·금속·유리마다 다른 반사광을 넣습니다. Krea 2 Turbo에서 스타일 LoRA 시작값은 마스터피스 1.2와 멜랑콜리 0.8입니다. [Krea 2 ComfyUI 가이드](https://docs.comfy.org/tutorials/image/krea/krea-2)
-- **애니메 (Krea 2 Anime-tuned)**에 기존 Anima 카드가 남아 있고, v39에서 새 모델·레시피로 갈아탔습니다. 앱 상단 배너가 전환 테스트 중임을 알립니다. `krea2_anime_tuned_turbo_fp8_scaled.safetensors` · CLIP `qwen3vl_4b_fp8_scaled.safetensors` · VAE `qwen_image_vae.safetensors` · `ModelSamplingFlux` shift `1.15` · `8 steps` · `CFG 1.0` · `euler / simple`, 별도 화풍 LoRA 없음, 프롬프트는 `anime illustration of ...` 자연어 + `-tag` 제외. [Krea 2 ComfyUI 가이드](https://docs.comfy.org/tutorials/image/krea/krea-2) · [기존 Anima 모델 정보](https://civitai.com/models/2695493)
+- **애니메 (Krea 2 Anime-tuned = `카라2-애니메`)**은 v39에서 새 모델로 갈아탔고, v40(2026-12-05)에 9장 테스트로 LoRA 조합을 확정했습니다. `카라2-애니메.safetensors`(`krea2_anime_tuned_turbo_fp8_scaled.safetensors`) · CLIP `qwen3vl_4b_fp8_scaled.safetensors` · VAE `qwen_image_vae.safetensors` · `ModelSamplingFlux` shift `1.15` · `8 steps` · `CFG 1.0` · `euler / simple`, LoRA는 **마스터피스 0.5 + 멜랑콜리 0.3**(선명한 컷은 마스터피스 0.5 단독), 프롬프트는 `anime illustration of ...` 자연어 + `-tag` 제외. 기존 Anima 카드는 가끔 쓰는 보조 옵션으로 남아 있습니다. [Krea 2 ComfyUI 가이드](https://docs.comfy.org/tutorials/image/krea/krea-2) · [기존 Anima 모델 정보](https://civitai.com/models/2695493)
 
 ## 카라선화와 예쁜선화
 

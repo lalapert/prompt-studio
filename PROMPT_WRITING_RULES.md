@@ -244,15 +244,30 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
 - **DNA도 같이 손본다**: 베라 DNA의 `a delicate gold chain necklace`는 `a fine silver chain necklace`로, `clear ivory skin`은 `clear porcelain skin`으로 바꿨다. 본문이 DNA를 그대로 포함하므로 DNA를 고치면 카드 전체에 반영된다.
 - **검사**: `tests/studio.test.mjs`의 **「예쁜선화 노아·베라·키라는 검정·흰색·시그니처 3색만 쓴다」**가 세린 예쁜선화(노아 83·베라 78·키라 58) · 일반 예쁜선화(노아 64·베라 53·키라 22) · 성인 예쁜선화(노아 52·베라 52) · 성인 카라선화 키라 20장까지 **482장 전수**를 검사해 시그니처 밖 색상 단어 0건을 보장한다. 색 단어를 새로 쓰면 이 테스트가 카드 ID와 함께 실패한다.
 
-### 7-8. 애니메 Krea 2 Anime-tuned 전환 (v39)
+### 7-8. 애니메 Krea 2 Anime-tuned = `카라2-애니메` (v39 도입 · v40 0.5/0.3 확정)
 
-v39에서 애니 화풍을 Anima(`Hoseki - LustrousMix`)에서 **Krea 2 Anime-tuned**로 갈아탔다. 기존 Anima LoRA 세팅은 중단 상태이며, 앱 상단에 `🔄 Krea 2 Anime-tuned 전환 테스트 중 (기존 LoRA 세팅 중단)` 배너가 뜨고 레시피 카드가 새 세팅으로 바뀐다.
+v39에서 애니 화풍을 Anima(`Hoseki - LustrousMix`)에서 **Krea 2 Anime-tuned**로 갈아탔고, v40(2026-12-05)에 사용자가 `카라2-애니메` 9장을 직접 보고 LoRA 조합을 확정했다. 기존 Anima 카드와 세팅은 지우지 않고 **가끔 쓰는 보조 옵션**으로 남긴다. 앱 상단 배너는 이제 전환 경고가 아니라 확정 안내(`✅ 카라2-애니메(Krea 2 Anime-tuned) 확정 세팅`)다.
 
-- **세팅**: `krea2_anime_tuned_turbo_fp8_scaled.safetensors`(단독 Turbo) · CLIP `qwen3vl_4b_fp8_scaled.safetensors` · VAE `qwen_image_vae.safetensors` · `ModelSamplingFlux` fixed shift `1.15` · `8 steps` · `CFG 1.0` · `euler / simple` · 별도 화풍 LoRA 없음 · 8GB VRAM은 단독 Turbo를 권장한다.
+- **세팅**: `카라2-애니메.safetensors`(= `krea2_anime_tuned_turbo_fp8_scaled.safetensors`, 단독 Turbo) · CLIP `qwen3vl_4b_fp8_scaled.safetensors` · VAE `qwen_image_vae.safetensors` · `ModelSamplingFlux` fixed shift `1.15` · `8 steps` · `CFG 1.0` · `euler / simple` · 8GB VRAM은 단독 Turbo를 권장한다.
+- **확정 LoRA**: `마스터피스` **0.5** + `멜랑콜리` **0.3**이 기본(Best)이다. 더 선명한 캐릭터 중심 컷은 `마스터피스` **0.5** 단독(멜랑콜리 OFF). 1.0 근처로 올리면 애니 색이 눌리고 선이 뭉개진다.
 - **하이브리드**(선택): `raw` 0→2 steps CFG 2.5 → `turbo` 2→8 steps CFG 1.0.
 - **프롬프트 문법**: `anime illustration of ...`로 시작하는 자연어 문장 + 뺄 것은 `-tag`로 적는다(capgen 학습 포맷). 네거티브 프롬프트는 쓰지 않는다(레시피 카드에서도 뺐다).
-- **아직 남은 일**: 기존 애니 카드 본문(일반 `anime.others` 13컷, 작품 423컷, 세린 애니메 208컷)은 Anima 태그 문법(`masterpiece, best quality, ... 1girl, solo, ... top-tier 2D anime illustration`)이다. 새 모델에서 그대로 쓰면 색과 선이 뭉개므로, 새 문법으로 쓴 카드부터 한 장씩 교체한다.
-- **문서**: LoRA·샘플러 수치는 [체크포인트 매칭 표](CHECKPOINT_LORA_MATCHING.md) 1장·3장에 있다.
+- **아직 남은 일**: 기존 애니 카드 본문(일반 `anime.others` 13컷, 작품 423컷, 세린 애니메 208컷)은 Anima 태그 문법(`masterpiece, best quality, ... 1girl, solo, ... top-tier 2D anime illustration`)이다. 새 모델에서 그대로 쓰면 색과 선이 뭉개므로, 새 문법으로 쓴 카드부터 한 장씩 교체한다(Anima 카드는 지우지 않고 보조 옵션으로 유지).
+- **문서**: LoRA·샘플러 수치는 [체크포인트 매칭 표](CHECKPOINT_LORA_MATCHING.md) 1장·3-2장에 있다.
+
+### 7-9. 직업 키워드 · 단발 · 소품 가드 (v40, 9장·34번 검수)
+
+34번(`Krea2_turbo_00015_.png`)에서 노엘의 DNA `pianist`가 **차 안 대시보드 위에 피아노 건반을 소환**한 사고를 계기로 고정한 규칙이다.
+
+- **직업명 금지 (베이스 DNA)**: 캐릭터 고정 DNA에 직업명을 넣지 않는다. `pianist`, `lounge singer`, `ceramicist`, `illustrator`처럼 작업 공간·도구를 끌고 오는 단어는 장소와 무관하게 소품을 소환한다. 대신 분위기·외형 형용사로 바꾼다(`a 25-year-old pianist` → `a 25-year-old cool, self-contained woman`, `a 27-year-old lounge singer` → `a 27-year-old sultry, self-possessed woman`).
+- **예외**: 그 컷의 장소가 명시적으로 무대·피아노·공방·스튜디오일 때만 **본문(장면 서술)에** 직업·도구를 적는다(예: `in a music practice room beside the upright piano`, `lifting a glazed jar at a pottery stall`). DNA에는 여전히 넣지 않는다.
+- **단발 가드**: 짧은 머리 캐릭터(다인·노엘·세나·일반 모드 제인 도)는 길이를 DNA에서 못 박고, 긴 머리·리본이 뒤로 끌리는 것을 금지한다.
+  - `sleek glossy jet-black chin-length bob with a soft undercut, ... no long ponytail, no trailing hair ribbons` (다인)
+  - `short platinum-silver curls ending at her jaw, ... no long ponytail, no trailing hair ribbons` (노엘)
+  - `short layered peach-pink bob ending at her jaw, ... no long ponytail, no trailing hair ribbons` (세나)
+  - `short dark grey chin-length bob hair ending at her jaw, no long ponytail, no trailing hair ribbons` (일반 모드 제인 도)
+- **엉뚱한 소품 상호작용 금지**: 국자로 붉은 액체를 등에 붓는 식의 장면과 맞지 않는 동작은 쓰지 않는다. 손마다 할 일을 하나로 두고(7-4), 소품은 그 장소 풀에서만 고른다.
+- **검사**: `tests/studio.test.mjs`의 **「캐릭터 DNA는 직업명 없이 단발 길이를 못 박는다」**가 세린 카탈로그 DNA와 일반 카드의 다인·제인 도 본문에서 직업명 0건, 단발 앵커 누락 0건을 확인한다.
 
 ### 7-4. 물리 · 소품 · 인체 오류 방지 규칙 (v37, 68장 검수 결과)
 
@@ -280,6 +295,7 @@ v39에서 애니 화풍을 Anima(`Hoseki - LustrousMix`)에서 **Krea 2 Anime-tu
 1. **수영복 금지 캐릭터**: `REZE`(레제)와 `MAKIMA`(마키마)에는 수영복(swimsuit, bikini 등)을 쓰지 않는다.
 2. **오리지널 캐릭터(OC) DNA 보존**:
    - `SERA`, `RIN`, `SENA`, `NOA`, `VERA`, `AO`, `SION`, `MINTY`, `KIRA`의 고정 헤어·눈색·대표 소품·팔레트를 수정하지 않는다. 화풍 전용 신규 OC `HAYUN`(하윤, 색연필선화)·`DAIN`(다인, 색연필선화)·`EVE`(이브, 로판웹툰체)·`NOEL`(노엘, 로판웹툰체)도 같은 방식으로 고정 DNA를 지킨다. 키라는 v37부터 예쁜선화 전용이다.
+   - **DNA에 직업명 금지 (v40)**: 하윤·다인·이브·노엘의 DNA에서 직업명을 빼고 분위기 형용사로 바꿨다(7-9장). `illustrator`·`ceramicist`·`lounge singer`·`pianist`를 다시 넣으면 `npm test`가 실패한다. 단발 캐릭터(다인·노엘·세나)는 `no long ponytail, no trailing hair ribbons` 가드를 DNA에서 지우지 않는다.
    - `MINTY`(민티)의 나이 표기는 `early-20s adult woman`이다.
    - **카라선화 체형 (v27)**: 어린아이로 오해받지 않도록 성인 체형을 명시한다. `SION`은 `petite`를 쓰지 않고 `curvy voluptuous early-20s woman, mature female, with large breasts, a large heavy bust, narrow waist, wide hips`로 쓴다. `MINTY`는 `mature female, with a slender build`로 쓰고 가슴·골반을 강조하지 않는다(v28, 슬렌더 복원). 카라선화 `others`는 가슴 묘사가 없는 카드에 `a full bust, narrow waist`를 넣는다. v31부터 아오·시온·민티·노아·베라의 일반 카드는 7-1장의 고정 DNA 문자열을 그대로 쓴다.
    - `AO`(아오): 스포츠 금지어(`sprinter`, `athletic`, `track athlete`, `sports bra`, `running shorts`, `relay`, `stadium`) **0건** 유지.
