@@ -11381,7 +11381,7 @@ const ADULT_WORK_CATALOG = [
           "유혹구도",
           "미술관",
           "수장고",
-          "브라렛"
+          "브라"
         ],
         "caption": "가까이 와. 유리 뒤에선 잘 안 보이니까.",
         "body": "anime illustration of Makima from Chainsaw Man, an adult woman with long red hair in a loose braid over one shoulder and pale yellow eyes with dark rings, standing between two rolling racks in a museum storage room after closing, a dust sheet lifted in her right hand and a folded condition sheet held down at her left hip. Both heels rest on the sealed concrete with a strip of floor beneath them. A sheer black lace bra, its fine straps over her shoulders, covers her chest beneath an open black blazer shrugged to her elbows, paired with high-cut black satin briefs and thin black heeled sandals. The camera waits a short way down the concrete, level with her waist, the racked covers hanging in soft folds behind her and a row of numbered plinths running down the room. One work lamp on a trolley throws a hard pool of light across her while the far racks fall away into shadow. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
@@ -11421,7 +11421,7 @@ const ADULT_WORK_CATALOG = [
           "유혹구도",
           "전당포",
           "카운터",
-          "브라렛"
+          "브라"
         ],
         "caption": "이거, 얼마짜리인지 맞혀 봐.",
         "body": "anime illustration of Reze from Chainsaw Man, an adult woman with dark purple hair gathered in a low bun, deep green eyes and a thin black choker with a small silver pull-pin ring, sitting back on the counter of a closed pawn shop with both legs hanging down and both feet clearly below the counter top, her ankles crossed. Her right palm is braced flat on the glass top and her left hand holds up a small numbered tag by its string. A sheer black lace bra sits under an open burgundy silk shirt, its lace covering her chest on thin straps, with high-waisted black satin briefs and black ankle boots. The camera stands a step back on the customer side, level at her chest, the wall of numbered trays and the barred window filling the background and the counter's front crossing the lower frame. A single caged bulb hangs above the counter and lays a warm circle of light on the glass while the shop behind her stays in gloom. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
@@ -11737,7 +11737,7 @@ const ADULT_WORK_CATALOG = [
           "유혹구도",
           "지하상가",
           "셔터",
-          "브라렛"
+          "브라"
         ],
         "caption": "셔터 내려간 가게엔, 나밖에 없어.",
         "body": "anime illustration of Jane Doe from Zenless Zone Zero, an adult woman with long ash-grey hair, a pair of grey animal ears standing up from the top of her head and sharp red eyes, standing in a closed underground shopping arcade at night with one palm flat on a shuttered shop front and her phone held loosely down at her side. Under an open cropped leather jacket she wears a sheer black lace bra that covers her chest, with high-waisted black satin briefs and thin black boots on the tile. The camera waits a few paces back at hip height, pointing straight down the walkway, the row of metal shutters running away behind her and the dead neon signs hanging overhead. Her whole figure fits with both boots and a strip of tile beneath them, her long grey tail curling low behind one ankle. A single emergency light glows red at the far end while one broken sign still flickers above her shoulder. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
