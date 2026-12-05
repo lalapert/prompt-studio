@@ -78,7 +78,7 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
   assert.match(await card(page, 'N01').locator('.prompt-box').innerText(), /^NijiSIS, masterpiece, very aesthetic, .*shoulder-length to collarbone-length/);
 
   for (const [style, title, count] of [
-    ['semireal', /RIN/, 59], ['semireal', /Others/, 63], ['korean', /^Others$/, 20], ['lineart', /아오/, 185], ['lineart', /시온/, 174],
+    ['semireal', /RIN/, 65], ['semireal', /Others/, 63], ['korean', /^Others$/, 20], ['lineart', /아오/, 185], ['lineart', /시온/, 174],
     ['lineart', /민티/, 184], ['lineart', /Others/, 79], ['prettyline', /키라/, 22]
   ]) {
     await selectSection(page, style, title);
@@ -670,7 +670,7 @@ test('세나의 다크니스 카드 30컷을 같은 반실사 메뉴에서 찾�
   await page.goto(url);
   await selectSection(page, 'semireal', 'SENA (세나)');
   const cards = page.locator('#prompt-grid article');
-  assert.equal(await cards.count(), 58);
+  assert.equal(await cards.count(), 64);
   assert.equal(await page.locator('#active-style-badge').innerText(), '반실사 (다크니스)');
   assert.match(await page.locator('#recipe-title').innerText(), /Krea 2 다크니스/);
   assert.equal(await page.locator('#recipe-enhance-badge').isVisible(), false);
@@ -678,7 +678,7 @@ test('세나의 다크니스 카드 30컷을 같은 반실사 메뉴에서 찾�
   for (const body of bodies.filter(text => !text.startsWith('NijiSIS'))) {
     assert.match(body, /^masterpiece, very aesthetic, semi-realistic anime fashion illustration\. Sena is a 24-year-old.*gold sunburst hair clip/);
   }
-  assert.equal(bodies.filter(text => text.startsWith('NijiSIS')).length, 3);
+  assert.equal(bodies.filter(text => text.startsWith('NijiSIS')).length, 9);
   const first = card(page, 'SENA01');
   const positive = await first.locator('.prompt-box').innerText();
   assert.match(positive, /turquoise lemon-soda can.*matching coaster/);
@@ -690,7 +690,7 @@ test('세나의 다크니스 카드 30컷을 같은 반실사 메뉴에서 찾�
     page.waitForEvent('download'),
     page.getByRole('button', { name: 'TXT 저장' }).click()
   ]);
-  assert.match(await readFile(await download.path(), 'utf8'), /^# 반실사 \(다크니스\) - sena \(58개\)/);
+  assert.match(await readFile(await download.path(), 'utf8'), /^# 반실사 \(다크니스\) - sena \(64개\)/);
   await selectSection(page, 'semireal', /RIN/);
   assert.match(await card(page, 'RIN31').locator('.prompt-box').innerText(), /^NijiSIS,/);
 });
@@ -770,7 +770,7 @@ test('성인 토글을 켜면 성인 카드만, 끄면 일반 카드만 보이�
   assert.deepEqual(errors, []);
 });
 
-test('세린 카탈로그는 화풍별 226·224·208·150·55장 총 863장이며 형식·금지어·태그·중복 규칙을 지킨다', async () => {
+test('세린 카탈로그는 화풍별 234·224·208·150·55장 총 871장이며 형식·금지어·태그·중복 규칙을 지킨다', async () => {
   const files = await readdir(dist);
   const name = files.find(file => file.startsWith('prompts-serin.') && file.endsWith('.js'));
   assert.ok(name, 'dist에 prompts-serin 번들이 있어야 한다');
@@ -785,9 +785,9 @@ test('세린 카탈로그는 화풍별 226·224·208·150·55장 총 863장이�
     colorline: /^Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background\. .+, loose colored pencil contour lines with visible paper grain and soft graphite shading\.$/,
     rofan: /^@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, .+, soft rofan manhwa rendering with .+$/
   };
-  const counts = { semireal: 226, prettyline: 224, anime: 208, colorline: 150, rofan: 55 };
+  const counts = { semireal: 234, prettyline: 224, anime: 208, colorline: 150, rofan: 55 };
   const groupCounts = {
-    semireal: { sera: 77, rin: 76, sena: 73 },
+    semireal: { sera: 77, rin: 80, sena: 77 },
     prettyline: { noa: 85, vera: 81, kira: 58 },
     colorline: { hayun: 77, dain: 73 },
     rofan: { eve: 27, noel: 28 }
@@ -820,9 +820,9 @@ test('세린 카탈로그는 화풍별 226·224·208·150·55장 총 863장이�
       }
     }
   }
-  assert.equal(cards.length, 863);
-  assert.equal(new Set(cards.map(card => card.id)).size, 863);
-  assert.equal(new Set(cards.map(card => card.body)).size, 863);
+  assert.equal(cards.length, 871);
+  assert.equal(new Set(cards.map(card => card.id)).size, 871);
+  assert.equal(new Set(cards.map(card => card.body)).size, 871);
   for (const card of cards) {
     assert.doesNotMatch(card.body, /\b(?:nipples?|areolas?|pussy|genitals?|genitalia|vulva|crotch|naked|nude|penis|vagina|cock)\b/i, card.id);
     assert.doesNotMatch(card.body, /\b(?:petite|loli|shota|child|underage|schoolgirl)\b/i, card.id);
@@ -961,10 +961,10 @@ test('세린 토글은 일반·성인 두 모드에서 동작하고 모드별로
     await page.locator('#style-picker button').evaluateAll(nodes => nodes.map(node => node.value)),
     ['semireal', 'lineart', 'prettyline', 'colorline', 'insta', 'rofan']
   );
-  assert.equal(await page.locator('#active-section-title').innerText(), '세린 · 반실사 (NijiSIS) 전체 (3)');
-  assert.equal(await page.locator('#prompt-grid article').count(), 3);
+  assert.equal(await page.locator('#active-section-title').innerText(), '세린 · 반실사 (NijiSIS) 전체 (15)');
+  assert.equal(await page.locator('#prompt-grid article').count(), 15);
   const generalIds = await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts();
-  assert.ok(generalIds.every(id => id.startsWith('SR-')));
+  assert.ok(generalIds.every(id => /^(SR-SN|SENA\d|RIN\d)/.test(id)));
 
   for (const [style, label, count] of [
     ['lineart', '세린 · 카라선화 전체 (75)', 75],
@@ -987,8 +987,8 @@ test('세린 토글은 일반·성인 두 모드에서 동작하고 모드별로
   assert.equal(await serin.getAttribute('aria-checked'), 'false');
   assert.equal(await page.locator('#prompt-grid article').count(), 104);
   await serin.click();
-  assert.equal(await page.locator('#active-section-title').innerText(), '세린 · 반실사 (NijiSIS) 전체 (226)');
-  assert.equal(await page.locator('#prompt-grid article').count(), 226);
+  assert.equal(await page.locator('#active-section-title').innerText(), '세린 · 반실사 (NijiSIS) 전체 (234)');
+  assert.equal(await page.locator('#prompt-grid article').count(), 234);
   assert.deepEqual(
     await page.locator('#style-picker button').evaluateAll(nodes => nodes.map(node => node.value)),
     ['semireal', 'prettyline', 'anime', 'colorline', 'rofan']
@@ -1048,8 +1048,8 @@ test('세린 토글은 일반·성인 두 모드에서 동작하고 모드별로
   await page.setViewportSize({ width: 1366, height: 900 });
   await adult.click();
   assert.equal(await serin.getAttribute('aria-checked'), 'true');
-  assert.equal(await page.locator('#prompt-grid article').count(), 3);
-  assert.equal(await page.locator('#active-section-title').innerText(), '세린 · 반실사 (NijiSIS) 전체 (3)');
+  assert.equal(await page.locator('#prompt-grid article').count(), 15);
+  assert.equal(await page.locator('#active-section-title').innerText(), '세린 · 반실사 (NijiSIS) 전체 (15)');
   await page.locator('#style-picker button[value="lineart"]').click();
   assert.equal(await page.locator('#active-section-title').innerText(), '세린 · 카라선화 전체 (75)');
   assert.equal(await page.locator('#prompt-grid article').count(), 75);
@@ -1565,6 +1565,170 @@ test('협업 TASK-06 색연필선화 20장이 일반 35장·세린 150장으로 
   assert.deepEqual(errors, []);
 });
 
+test('협업 TASK-07 반실사 20장이 일반 412장·세린 234장으로 통합되고 가림·태그·복사가 맞는다', async t => {
+  const files = await readdir(dist);
+  const loadBundle = async (prefix, names) => {
+    const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
+    assert.ok(name, `${prefix} 번들이 있어야 한다`);
+    const source = await readFile(new URL(name, dist), 'utf8');
+    return new Function(source + `; return { ${names.join(', ')} };`)();
+  };
+  const { PROMPT_CATALOG } = await loadBundle('prompts.', ['PROMPT_CATALOG']);
+  const { SERIN_PROMPT_CATALOG, SERIN_CHARACTERS } = await loadBundle('prompts-serin.', ['SERIN_PROMPT_CATALOG', 'SERIN_CHARACTERS']);
+
+  const head = 'NijiSIS, masterpiece, very aesthetic, ';
+  const lock = 'tasteful non-explicit framing, every garment stays fully in place and opaque';
+  const levels = { 'SR-SN77': 'L4', 'SR-SN78': 'L5', 'SR-SN79': 'L5', 'SR-SN80': 'L6', 'SR-SR77': 'L4', 'SR-SR78': 'L4', 'SR-SR79': 'L5', 'SR-SR80': 'L6' };
+  const generalSena = ['SENA31', 'SENA32', 'SENA33', 'SENA34', 'SENA35', 'SENA36'];
+  const generalRin = ['RIN34', 'RIN35', 'RIN36', 'RIN37', 'RIN38', 'RIN39'];
+  const adultSena = ['SR-SN77', 'SR-SN78', 'SR-SN79', 'SR-SN80'];
+  const adultRin = ['SR-SR77', 'SR-SR78', 'SR-SR79', 'SR-SR80'];
+
+  // ---- 일반 12장: 세나 6(31~36) · 린 6(34~39)가 각 배열 끝에 붙는다 ----
+  const generalSenaCards = PROMPT_CATALOG.semireal.sena;
+  const generalRinCards = PROMPT_CATALOG.semireal.rin;
+  assert.equal(generalSenaCards.length, 64, '일반 세나 64장');
+  assert.equal(generalRinCards.length, 65, '일반 린 65장');
+  assert.equal(Object.values(PROMPT_CATALOG.semireal).flat().length, 412, '일반 반실사 412장');
+  assert.equal(Object.values(PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).length, 1338, '일반 카탈로그 1338장');
+  assert.equal(Object.values(PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).filter(card => card.serin).length, 161, '일반 세린 카드 161장');
+  assert.deepEqual(generalSenaCards.slice(-6).map(card => card.id), generalSena, '일반 세나 배열 순서');
+  assert.deepEqual(generalRinCards.slice(-6).map(card => card.id), generalRin, '일반 린 배열 순서');
+  const generalCards = [...generalSenaCards.slice(-6), ...generalRinCards.slice(-6)];
+  for (const item of generalCards) {
+    const who = item.tags.includes('SENA') ? 'sena' : 'rin';
+    assert.ok(item.body.startsWith(head), `${item.id} 헤더`);
+    assert.ok(item.body.includes(SERIN_CHARACTERS.semireal[who].dna), `${item.id} DNA`);
+    assert.ok(item.body.endsWith(`, ${lock}.`), `${item.id} 잠금 문구 테일`);
+    assert.equal(item.body.split(lock).length - 1, 1, `${item.id} 잠금 문구 1회`);
+    assert.equal(item.serin, true, item.id);
+    assert.equal(item.category, '일상 화보', item.id);
+    assert.deepEqual(item.tags, [...new Set(item.tags)], `${item.id} 태그 중복 없음`);
+    assert.equal(item.tags[0], '일반', `${item.id} 태그 첫 항목`);
+    assert.equal(item.tags.filter(tag => ['SENA', 'RIN'].includes(tag)).length, 1, `${item.id} 캐릭터 태그 1개`);
+    assert.equal(item.tags.filter(tag => /^L[456]$/.test(tag)).length, 0, `${item.id} 일반 카드 레벨 태그 없음`);
+    assert.ok(item.tags.includes('세린'), item.id);
+    assert.ok(item.tags.includes('반실사'), item.id);
+    assert.ok(['upper', 'full', 'closeup', 'wide'].includes(item.shot), item.id);
+    assert.match(item.ratio, /^2:3/, item.id);
+    assert.doesNotMatch(item.body, /\b(?:nude|naked|lingerie|topless|braless|nipples?|areolas?|bikini|swimsuit)\b/i, item.id);
+  }
+
+  // ---- 성인 8장: 세나 4(77~80) · 린 4(77~80)가 각 배열 끝에 붙는다 ----
+  assert.equal(SERIN_PROMPT_CATALOG.semireal.sena.length, 77, '세린 세나 77장');
+  assert.equal(SERIN_PROMPT_CATALOG.semireal.rin.length, 80, '세린 린 80장');
+  assert.equal(Object.values(SERIN_PROMPT_CATALOG.semireal).flat().length, 234, '세린 반실사 234장');
+  assert.equal(Object.values(SERIN_PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).length, 871, '세린 총 871장');
+  assert.deepEqual(SERIN_PROMPT_CATALOG.semireal.sena.slice(-4).map(card => card.id), adultSena, '세린 세나 배열 순서');
+  assert.deepEqual(SERIN_PROMPT_CATALOG.semireal.rin.slice(-4).map(card => card.id), adultRin, '세린 린 배열 순서');
+  assert.match(SERIN_CHARACTERS.semireal.sena.summary, /반실사 77컷/, '세나 요약 77컷');
+  assert.match(SERIN_CHARACTERS.semireal.rin.summary, /반실사 80컷/, '린 요약 80컷');
+  const adultCards = [...SERIN_PROMPT_CATALOG.semireal.sena.slice(-4), ...SERIN_PROMPT_CATALOG.semireal.rin.slice(-4)];
+  for (const item of adultCards) {
+    const who = item.tags.includes('SENA') ? 'sena' : 'rin';
+    assert.ok(item.body.startsWith(head), `${item.id} 헤더`);
+    assert.ok(item.body.includes(SERIN_CHARACTERS.semireal[who].dna), `${item.id} DNA`);
+    assert.ok(item.body.endsWith('.'), `${item.id} 마침표 테일`);
+    assert.doesNotMatch(item.body, /tasteful non-explicit|every garment stays fully in place/, `${item.id} 성인 카드에 잠금 문구 없음`);
+    assert.equal(item.serin, true, item.id);
+    assert.equal(item.category, '유혹·그라비아', item.id);
+    assert.deepEqual(item.tags, [...new Set(item.tags)], `${item.id} 태그 중복 없음`);
+    assert.equal(item.tags[0], '세린', item.id);
+    assert.equal(item.tags.filter(tag => ['SENA', 'RIN'].includes(tag)).length, 1, `${item.id} 캐릭터 태그 1개`);
+    assert.equal(item.tags.filter(tag => ['L4', 'L5', 'L6'].includes(tag)).join(','), levels[item.id], `${item.id} 레벨 태그 1개`);
+    assert.ok(item.tags.includes('유혹구도'), item.id);
+    assert.ok(!item.tags.includes('행위묘사'), item.id);
+    assert.doesNotMatch(item.body, /\b(?:nipples?|areolas?|pussy|genitals?|genitalia|vulva|crotch|naked|nude)\b/i, item.id);
+    assert.doesNotMatch(item.body, /\b(?:pasties|nipple patch|heart-shaped)\b/i, `${item.id} 니플패치·하트 없음`);
+    assert.doesNotMatch(item.body, /hangs from her hips|falling from her hips|pool at her hips|drops to her hips/, `${item.id} 엉덩이 걸침 없음`);
+    assert.doesNotMatch(item.body, /loose cardigan/, `${item.id} loose cardigan 단독 없음`);
+  }
+
+  // 가림 장치: 레이스 브라렛 2 · 새틴 버스티어 1 · 반창고 3 · 뒤태 2 · 캔버스 천 1
+  const byId = Object.fromEntries(adultCards.map(card => [card.id, card]));
+  for (const id of ['SR-SN77', 'SR-SR77']) assert.match(byId[id].body, /lace bralette/, `${id} 시스루 레이스 브라렛`);
+  assert.match(byId['SR-SN77'].body, /the lace covering her chest/, 'SR-SN77 가슴 가림');
+  assert.match(byId['SR-SR77'].body, /lace bralette covering her chest/, 'SR-SR77 가슴 가림');
+  assert.match(byId['SR-SR78'].body, /satin bustier covering her bust/, 'SR-SR78 새틴 버스티어');
+  for (const id of ['SR-SN78', 'SR-SN79', 'SR-SR79']) assert.match(byId[id].body, /narrow white adhesive bandage strip/, `${id} 반창고 한 줄`);
+  assert.match(byId['SR-SN78'].body, /both forearms folded high over it/, 'SR-SN78 양팔 포갬');
+  assert.match(byId['SR-SN79'].body, /folded canvas drop cloth laid over her lap and hips/, 'SR-SN79 캔버스 천');
+  assert.match(byId['SR-SR79'].body, /both forearms crossed high over her chest/, 'SR-SR79 양팔 교차');
+  assert.match(byId['SR-SN80'].body, /a rear view from the doorway of an empty engine shed/i, 'SR-SN80 뒤태');
+  assert.match(byId['SR-SR80'].body, /a rear view from inside an empty aircraft hangar/i, 'SR-SR80 뒤태');
+  for (const id of ['SR-SN80', 'SR-SR80']) assert.match(byId[id].body, /both (?:forearms|palms|arms)/, `${id} 앞면 차단`);
+
+  // ---- 단발·장발 가드: 세나 10장 단발 앵커 · 린 10장 장발 DNA ----
+  for (const item of [...generalSenaCards.slice(-6), ...adultSena]) {
+    const body = typeof item === 'string' ? byId[item].body : item.body;
+    const id = typeof item === 'string' ? item : item.id;
+    assert.match(body, /short layered peach-pink bob ending at her jaw/, `${id} 세나 단발 앵커`);
+    assert.match(body, /no long ponytail, no trailing hair ribbons/, `${id} 세나 긴 머리 금지`);
+  }
+  for (const item of [...generalRinCards.slice(-6), ...adultRin]) {
+    const body = typeof item === 'string' ? byId[item].body : item.body;
+    const id = typeof item === 'string' ? item : item.id;
+    assert.match(body, /layered deep-crimson hair/, `${id} 린 장발 DNA`);
+    assert.doesNotMatch(body, /chin-length|ending at her jaw/, `${id} 린 단발 혼입 없음`);
+  }
+
+  // ---- 일반·성인 카탈로그 분리 ----
+  const generalBodies = new Set(Object.values(PROMPT_CATALOG.semireal).flat().map(card => card.body));
+  const adultBodies = new Set(Object.values(SERIN_PROMPT_CATALOG.semireal).flat().map(card => card.body));
+  for (const id of adultSena.concat(adultRin)) {
+    assert.ok(!Object.values(PROMPT_CATALOG.semireal).flat().some(card => card.id === id), `${id} 일반 카탈로그에 없다`);
+  }
+  for (const id of generalSena.concat(generalRin)) {
+    assert.ok(!Object.values(SERIN_PROMPT_CATALOG.semireal).flat().some(card => card.id === id), `${id} 성인 카탈로그에 없다`);
+  }
+  for (const body of adultBodies) assert.ok(!generalBodies.has(body), '일반·성인 본문 중복 없음');
+  assert.equal(new Set([...generalSena, ...generalRin, ...adultSena, ...adultRin]).size, 20, 'TASK-07 카드 ID 20장');
+
+  const context = await openContext(t);
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+
+  // 일반 모드: 세나 64 · 린 65, 배열 끝에 새 카드가 보이고 복사된다
+  await selectSection(page, 'semireal', 'SENA (세나)');
+  assert.equal(await page.locator('#prompt-grid article').count(), 64);
+  assert.deepEqual((await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts()).slice(-6), generalSena);
+  const generalCard = page.locator('#prompt-grid article').last();
+  const generalBody = await generalCard.locator('.prompt-box').innerText();
+  assert.ok(generalBody.includes(lock));
+  await generalCard.getByRole('button', { name: '복사', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, generalBody);
+  await selectSection(page, 'semireal', 'RIN (린)');
+  assert.equal(await page.locator('#prompt-grid article').count(), 65);
+  assert.deepEqual((await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts()).slice(-6), generalRin);
+
+  // 성인 + 세린: 반실사 전체 234, 세나 77 · 린 80 끝에 붙고 복사된다
+  await page.locator('#adult-toggle').click();
+  await page.locator('#serin-toggle').click();
+  await page.locator('#style-picker button[value="semireal"]').click();
+  await page.locator('#actor-picker').getByRole('button', { name: /전체/ }).click();
+  assert.equal(await page.locator('#active-section-title').innerText(), '세린 · 반실사 (NijiSIS) 전체 (234)');
+  assert.equal(await page.locator('#prompt-grid article').count(), 234);
+  await page.locator('#actor-picker').getByRole('button', { name: /^세나 \(SENA\)/ }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 77);
+  assert.deepEqual((await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts()).slice(-4), adultSena);
+  await page.locator('#actor-picker').getByRole('button', { name: /^린 \(RIN\)/ }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 80);
+  assert.deepEqual((await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts()).slice(-4), adultRin);
+  await page.locator('#search-input').fill('SR-SR78');
+  assert.equal(await page.locator('#prompt-grid article').count(), 1);
+  const adultCard = page.locator('#prompt-grid article').first();
+  const adultBody = await adultCard.locator('.prompt-box').innerText();
+  assert.ok(adultBody.includes('satin bustier covering her bust'));
+  assert.ok(!adultBody.includes(lock));
+  await adultCard.getByRole('button', { name: '복사', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, adultBody);
+  await page.locator('#clear-search-btn').click();
+  assert.deepEqual(errors, []);
+});
+
 test('유혹구도·행위묘사 태그 필터로 성인 카드를 골라 본다', async t => {
   const context = await openContext(t);
   const page = await context.newPage();
@@ -1593,7 +1757,7 @@ test('유혹구도·행위묘사 태그 필터로 성인 카드를 골라 본다
   assert.ok(allureCount > actionTags.length);
 
   await pills.getByRole('button', { name: /전체/ }).click();
-  assert.equal(await page.locator('#prompt-grid article').count(), 226);
+  assert.equal(await page.locator('#prompt-grid article').count(), 234);
   assert.deepEqual(errors, []);
 });
 

@@ -3867,6 +3867,120 @@ const PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "NijiSIS, semi-realistic anime fashion editorial. An early-20s adult woman with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, from above, she lies back on a bed in a completely unbuttoned oversized white shirt hanging wide open over a fitted opaque black camisole and soft black lounge shorts, a thick hardcover book resting across her lap, one arm raised behind her head, the other gloved hand resting on the book, sleepy unimpressed gaze, candlelight, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Crisp natural light, masterpiece, very aesthetic, zidiusArt."
+      },
+      {
+        "id": "RIN34",
+        "title": "린 34 · 주유소 · 노즐을 건 채",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "반실사",
+          "RIN",
+          "주유소",
+          "노즐",
+          "전신",
+          "블루아워"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, a full view from the far side of a self-service fuel station at blue hour, the lens at hip height with the canopy pillars framing both edges, she stands beside a matte-black car with both boots on the stained concrete, the nozzle locked into the filler in her right hand and her left hand hooked in her jacket pocket, the pump's display glowing green above her shoulder and a stack of window-washer buckets squared beside the pillar, the price board lit behind her and her hair lifting in the draft off the road, cool canopy light washing the forecourt, tasteful non-explicit framing, every garment stays fully in place and opaque."
+      },
+      {
+        "id": "RIN35",
+        "title": "린 35 · 복싱 체육관 · 글러브를 대고",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "반실사",
+          "RIN",
+          "복싱",
+          "샌드백",
+          "상반신",
+          "오후"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, a chest-height view from the corner of a bare boxing gym, the lens close enough to catch the tape across her knuckles, she stands with her right hand flat on the heavy bag, the glove taped at the wrist, and her left hand hooking the bag's strap to steady it, the bag hanging on its chain over a scuffed canvas mat, a speed rope coiled on a nail behind her and the ring ropes running level past her shoulder, dust turning in the air from the high windows, her breath still moving her shoulders, hard daylight from the panes cutting across the leather, tasteful non-explicit framing, every garment stays fully in place and opaque."
+      },
+      {
+        "id": "RIN36",
+        "title": "린 36 · 볼더링장 · 초크를 묻히는",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "반실사",
+          "RIN",
+          "볼더링",
+          "초크",
+          "전신",
+          "실내"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, a low view from the crash mat of a bouldering gym, the lens near knee height and tipped up so the wall climbs out of frame above her, she stands with both climbing shoes set on the mat and chalks her hands over the bag at her waist, her right palm open above the chalk and her left hand loose at her side, the holds scattered up the grey wall in bright plastic, a brush and a water bottle set down on the mat by her heel, her neck arched back as she reads the line of the route, even daylight from the skylights, tasteful non-explicit framing, every garment stays fully in place and opaque."
+      },
+      {
+        "id": "RIN37",
+        "title": "린 37 · 폐차장 · 문짝에 손을 얹고",
+        "shot": "wide",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "반실사",
+          "RIN",
+          "폐차장",
+          "고철",
+          "와이드",
+          "흐림"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, a wide view down the aisle of a wrecking yard, the lens at chest height with crushed cars stacked three deep on either side, she stands with both boots apart on the gravel and rests her right hand on the door of a stripped sedan, a red rag hanging from her left hand, the door swung out on its lower hinge, engine blocks laid in a row behind her and the claw of a crane hanging still above the stacks, her shoulders easy and her chin turned toward the lens, flat overcast light lying grey across the gravel, tasteful non-explicit framing, every garment stays fully in place and opaque."
+      },
+      {
+        "id": "RIN38",
+        "title": "린 38 · 플리마켓 · 놋쇠 램프를 들어",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "반실사",
+          "RIN",
+          "플리마켓",
+          "램프",
+          "상반신",
+          "아침"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, a waist-up view across a folding table at a weekend flea market, the lens at her shoulder height with a striped awning casting one soft band of shade, she lifts a brass table lamp to eye level and tips its base toward the light, her right hand at the shade and her left hand flat under the base, a wooden crate of records and a tin of cutlery squared on the table, a handwritten price card tucked into the crate, her eyes narrowed at the maker's stamp, thin morning sun reaching under the awning, tasteful non-explicit framing, every garment stays fully in place and opaque."
+      },
+      {
+        "id": "RIN39",
+        "title": "린 39 · 타격 연습장 · 배트를 세우고",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "반실사",
+          "RIN",
+          "타격연습장",
+          "배트",
+          "상반신",
+          "실내"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, a three-quarter view from inside a batting cage, the lens behind the net at her chest height, she stands with a bat cocked over her right shoulder, both hands closed on its handle, the pitching machine humming at the far end of the tunnel and a wire basket of balls beside the plate, netting and steel posts crossing the frame behind her, a paper cup of tokens set on the bench at her knee and a scuffed helmet resting beside it, her weight already rocking back onto her rear foot, hard daylight through the mesh and a long shadow of the net laid down the mat, tasteful non-explicit framing, every garment stays fully in place and opaque."
       }
     ],
     "sena": [
@@ -4685,6 +4799,120 @@ const PROMPT_CATALOG = {
           "클로즈업"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons, The camera stands at chest height in a sunlit room, she pushes a sleeve above her elbow while her other hand holds the collar of the shirt close, her head turned toward the window with her eyes shut against the glare, dust turning in the beam, tasteful non-explicit framing, every garment stays fully in place and opaque."
+      },
+      {
+        "id": "SENA31",
+        "title": "세나 31 · 악기점 · 기타를 내리는",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "반실사",
+          "SENA",
+          "악기점",
+          "기타",
+          "상반신",
+          "낮"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons, a three-quarter view taken from the far side of a narrow music shop, the lens level with her collar and a step back among the floor stands, she lifts a sunburst acoustic guitar down from a wall hook, her right hand closed around its neck below the headstock and her left palm cupped under the body, a frayed strap swinging loose from the tail pin, electric guitars hung in a dark row along the wall behind her and a small practice amp squared on the counter, her chin dipped toward the strings while her eyes come up to the lens, flat daylight through the shop window sliding along the frets, tasteful non-explicit framing, every garment stays fully in place and opaque."
+      },
+      {
+        "id": "SENA32",
+        "title": "세나 32 · 철물점 · 페인트 견본을 드는",
+        "shot": "wide",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "반실사",
+          "SENA",
+          "철물점",
+          "페인트",
+          "와이드",
+          "낮"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons, a wide view down the paint aisle of an old hardware store, the lens set low at hip height with the shelves running level to either side, she stands with both sneakers planted apart on the worn floorboards and holds two colour cards up side by side at chest height, her right thumb pinning one corner and her left hand tilting the other toward the light, a wire basket set down by her feet with a roll of masking tape inside it, tins of paint stacked in tiers behind her and a wall of small drawers with brass pulls, her head cocked as she weighs the two greens, cool daylight from the open front door reaching the aisle, tasteful non-explicit framing, every garment stays fully in place and opaque."
+      },
+      {
+        "id": "SENA33",
+        "title": "세나 33 · 구두 수선점 · 뒤축을 살피는",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "반실사",
+          "SENA",
+          "구두수선",
+          "가죽",
+          "클로즈업",
+          "손끝"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons, a tight view across a shoe repair counter, the lens near the height of her chin and close enough to read the grain of the leather, she turns a scuffed ankle boot over in both hands to study its worn heel, her right thumb pressed into the seam of the sole and her left hand spread inside the shaft, wooden shoe lasts and a tin of neutral polish set square on the counter between them, a rack of heel tips and a brass key machine blurred past her shoulder, the gold clip at her temple taking a thin edge of light, her lips pressed in judgement, warm daylight from the shopfront lying across the counter, tasteful non-explicit framing, every garment stays fully in place and opaque."
+      },
+      {
+        "id": "SENA34",
+        "title": "세나 34 · 카메라 가게 · 뷰파인더에 눈을 대고",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "반실사",
+          "SENA",
+          "카메라가게",
+          "카메라",
+          "상반신",
+          "유리장"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons, a waist-up view inside a secondhand camera shop, the lens just across the glass case at her chest height, she brings a small silver rangefinder up to her eye and frames the shopfront through it, her right index finger resting on the shutter and her left hand cradling the base plate, a leather strap looped twice around her wrist, rows of old cameras laid out on felt behind the glass and a drawer of lenses left open at her elbow, her lashes low over the viewfinder, soft window light bending through the shop glass and across the metal, tasteful non-explicit framing, every garment stays fully in place and opaque."
+      },
+      {
+        "id": "SENA35",
+        "title": "세나 35 · 빈티지 옷가게 · 옷걸이를 가르는",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "반실사",
+          "SENA",
+          "빈티지숍",
+          "옷걸이",
+          "전신",
+          "오후"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons, a full standing view from the middle of a crowded vintage clothing shop, the lens at waist height with the rails closing in on both sides, she stands with both lace-up shoes visible on the bare boards and parts a rank of heavy coats with her right hand, a wide-brimmed felt hat held against her hip in her left hand, the hangers clicking back into line behind her, a dress form wearing a checked blouse and a crate of folded knitwear squared at her knee, dust turning slowly in the light from the shop door, her shoulders loose and her eyes on the lens, tasteful non-explicit framing, every garment stays fully in place and opaque."
+      },
+      {
+        "id": "SENA36",
+        "title": "세나 36 · 문구점 · 잉크병 뚜껑을 여는",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "반실사",
+          "SENA",
+          "문구점",
+          "잉크",
+          "상반신",
+          "낮"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons, a close waist-up view over a stationery counter, the lens set at her shoulder with paper shelves stacked to the ceiling behind her, she prises the cap off a glass bottle of ink with her right hand, the dip pen levelled above the blotter in her left hand, a sheet of cream paper squared under the nib and a paper bag folded shut beside the till, her tongue at the corner of her mouth in concentration, thin daylight from the shop window glinting off the shoulders of the bottles, tasteful non-explicit framing, every garment stays fully in place and opaque."
       }
     ],
     "others": [

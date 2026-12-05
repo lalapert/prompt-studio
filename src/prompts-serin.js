@@ -2977,6 +2977,82 @@ const SERIN_PROMPT_CATALOG = {
           "차 안"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, framed from behind in a reclined car seat, she bends low over the back seat with her hair swinging forward, an apron tied at her bare back, the belt buckle clicks once, the keys still in the ignition, her cheek hot against the wood, a low lamp warms her shoulder."
+      },
+      {
+        "id": "SR-SR77",
+        "title": "린 세린 77 · 빈 볼링장 · 볼을 든 채",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "반실사",
+          "RIN",
+          "L4",
+          "볼링장",
+          "레이스브라렛",
+          "볼",
+          "유혹구도"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, a full view from the ball return of an empty bowling alley, the lens low at knee height with the lane lights running away behind her, she stands at the foul line with both bowling shoes on the polished approach, a sheer black lace bralette covering her chest, matching high-cut black briefs, and a cropped denim jacket hanging open over her shoulders, a house ball held at her waist in both hands with her right thumb finding the middle hole, the scoreboard burning green above the last lane and a rack of spare balls squared on its frame, her weight already rocked back and her eyes level with the lens, cold white light laid along the varnish."
+      },
+      {
+        "id": "SR-SR78",
+        "title": "린 세린 78 · 빈 아이스링크 · 보드에 손을 짚고",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "반실사",
+          "RIN",
+          "L4",
+          "아이스링크",
+          "새틴버스티어",
+          "스케이트",
+          "유혹구도"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, a full view across the scuffed ice of an empty rink, the lens at hip height just beyond the blue line, she stands at the gate in black figure skates with both blades set on the ice, a black satin bustier covering her bust, high-cut black briefs and a padded stadium jacket hanging open over her shoulders, her right hand braced on the top rail of the boards and her left hand holding a pair of skate guards by their strap, a stack of cones squared against the dasher and the rink clock hanging still above the far end, her chin lifted and her eyes on the lens, cold white light from the roof panels flattening across the ice."
+      },
+      {
+        "id": "SR-SR79",
+        "title": "린 세린 79 · 셀프 스토리지 복도 · 문에 기대",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "반실사",
+          "RIN",
+          "L5",
+          "스토리지",
+          "반창고",
+          "이삿짐",
+          "유혹구도"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, a waist-up view in the corridor of a self-storage building, the lens at her shoulder with the numbered unit doors receding past her, she leans her shoulder blades against the corrugated door of unit 214 with a narrow white adhesive bandage strip taped level beneath her collarbones and both forearms crossed high over her chest, her leather jacket shed from both arms and caught at her elbows behind her, a hand truck parked against the wall beside her and a stack of moving boxes squared at her hip with one flap hanging open over a bundled quilt, cold strip light running the length of the ceiling, her eyes level with the lens."
+      },
+      {
+        "id": "SR-SR80",
+        "title": "린 세린 80 · 빈 격납고 · 등을 보인 채",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "반실사",
+          "RIN",
+          "L6",
+          "격납고",
+          "뒤태",
+          "경비행기",
+          "유혹구도"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, a rear view from inside an empty aircraft hangar, the lens at hip height on the bare concrete floor, she stands with both bare feet apart and her bare back, waist and hips turned whole to the lens, her arms wrapped across her front, both palms closing on the opposite elbows, her layered deep-crimson hair gathered forward over one shoulder so the broad plane of her back stays bare, a small propeller plane under a canvas tarp kept in faint outline far ahead of her, the hangar doors open behind the camera and their white light laid flat across the floor, her head turned only enough to show one ear."
       }
     ],
     "sena": [
@@ -4392,6 +4468,82 @@ const SERIN_PROMPT_CATALOG = {
           "욕조"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons, shot from above, tilted down at the edge of a bathtub, she sits on the tub edge with one foot on the rim and her hand underwater, a lace camisole pulled off both shoulders, her fingers tighten and release, a wet footprint at the edge, she laughs without sound, candles throw soft unsteady shadows."
+      },
+      {
+        "id": "SR-SN77",
+        "title": "세나 세린 77 · 활판 인쇄소 · 인쇄기를 당기는",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "반실사",
+          "SENA",
+          "L4",
+          "활판인쇄소",
+          "레이스브라렛",
+          "인쇄기",
+          "유혹구도"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons, a full view down a narrow letterpress workshop, the lens set at waist height between two type cabinets, she stands at the iron printing press with both bare feet on the bare boards, a sheer black lace bralette whose thin straps cross her shoulders, the lace covering her chest, with briefs cut high on the hip, her right hand bringing the heavy lever down while her left hand lifts a printed sheet clear of the platen, drawers of metal type stacked behind her and tins of ink squared on the bench, her shoulder dipped into the pull and her eyes cutting up to the lens, daylight through the workshop window laid along the rails of the press."
+      },
+      {
+        "id": "SR-SN78",
+        "title": "세나 세린 78 · 새벽 꽃시장 · 두 팔을 가슴 위로",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "반실사",
+          "SENA",
+          "L5",
+          "꽃시장",
+          "반창고",
+          "새벽",
+          "유혹구도"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons, a waist-up view between the flower buckets of a wholesale market before dawn, the lens level with her chest and the bare bulbs strung overhead, she stands with a narrow white adhesive bandage strip drawn straight across her bust and both forearms folded high over it, each hand closing on the opposite elbow so nothing shows past her arms, a bunch of pale stock tucked in the crook of her left arm and its kraft paper folded around the stems, buckets of flowers crowded at her knees and a stack of paper squared on a crate beside her, her head tipped low and her eyes coming up to the lens, cold dawn light spilling through the loading door."
+      },
+      {
+        "id": "SR-SN79",
+        "title": "세나 세린 79 · 빈 곡물 사일로 · 천을 무릎에 두르고",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "반실사",
+          "SENA",
+          "L5",
+          "사일로",
+          "반창고",
+          "캔버스천",
+          "유혹구도"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons, a full view inside an empty grain silo, the lens set low on the concrete and looking up the curve of the wall, she sits on a low wooden crate with both feet flat on the dust, a narrow white adhesive bandage strip set square over her bust, her right forearm laid across her chest above it, a folded canvas drop cloth laid over her lap and hips, her left hand keeping the cloth at her thigh, a shaft of daylight falling from the open hatch and grain dust hanging in it, a coil of rope squared on the floor at her heel and the hatch ladder climbing the far wall, her shoulders rolled forward and her eyes steady on the lens."
+      },
+      {
+        "id": "SR-SN80",
+        "title": "세나 세린 80 · 빈 철도 차량기지 · 등을 보인 채",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "반실사",
+          "SENA",
+          "L6",
+          "차량기지",
+          "뒤태",
+          "선로",
+          "유혹구도"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons, a rear view from the doorway of an empty engine shed, the lens at hip height with the rails running away from her, she stands with both bare feet set apart on the sleepers and her back, waist and hips offered entire to the lens, both forearms folded across her front, each hand clasped on the opposite elbow, so nothing of her chest or lap shows past the curve of her ribs, a signal lamp set down square beside the rail and a maintenance trolley parked in the dark beyond, white daylight from the shed doors making one long stripe across the ballast, her head turned only until her jawline shows at the edge of the frame."
       }
     ]
   },
@@ -16689,19 +16841,19 @@ const SERIN_CHARACTERS = {
     "sera": {
       "title": "세라 (SERA)",
       "tag": "SERA",
-      "summary": "백금발 장발 · 루비 적안 · NijiSIS 반실사 46컷",
+      "summary": "백금발 장발 · 루비 적안 · NijiSIS 반실사 77컷",
       "dna": "semi-realistic anime fashion editorial of an early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist"
     },
     "rin": {
       "title": "린 (RIN)",
       "tag": "RIN",
-      "summary": "크림슨 레이어드 컷 · 금안 · NijiSIS 반실사 45컷",
+      "summary": "크림슨 레이어드 컷 · 금안 · NijiSIS 반실사 80컷",
       "dna": "semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist"
     },
     "sena": {
       "title": "세나 (SENA)",
       "tag": "SENA",
-      "summary": "피치핑크 보브 · 청록 눈 · NijiSIS 반실사 42컷",
+      "summary": "피치핑크 보브 · 청록 눈 · NijiSIS 반실사 77컷",
       "dna": "semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons"
     }
   },

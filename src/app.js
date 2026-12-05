@@ -31,6 +31,8 @@ const SECTIONS = {
     sena: {
       title: "SENA (세나)",
       summary: "피치핑크 보브 · 청록 눈 · 금빛 해 모양 핀",
+      // 배지·레시피는 세나 성공 컷의 `반실사 (다크니스)` 표기를 그대로 둔다(2026-12-05 사용자 결정).
+      // 카드 본문은 v35 이관 3장과 v47 협업 TASK-07 6장 모두 `NijiSIS, masterpiece, very aesthetic, ` 문법이다.
       recipe: {
         label: "반실사 (다크니스)",
         title: "세나 · Krea 2 다크니스",
