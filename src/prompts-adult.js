@@ -77,7 +77,7 @@ const ADULT_PROMPT_CATALOG = {
       },
       {
         "id": "SA01",
-        "title": "세라 유혹 01 · 비에 젖어 활짝 열린 화이트 셔츠 & 새틴 브라렛 끈 흘러내림",
+        "title": "세라 유혹 01 · 비에 젖어 활짝 열린 화이트 셔츠 & 새틴 브라 끈 흘러내림",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -177,7 +177,7 @@ const ADULT_PROMPT_CATALOG = {
       },
       {
         "id": "SA12",
-        "title": "세라 유혹 12 · 하이앵글 머리끈 물고 묶는 끈 내려간 코튼 브라렛 & 브리프",
+        "title": "세라 유혹 12 · 하이앵글 머리끈 물고 묶는 끈 내려간 코튼 브라 & 브리프",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -843,7 +843,7 @@ const ADULT_PROMPT_CATALOG = {
       },
       {
         "id": "SERA-X06",
-        "title": "세라 성인 06 · 세탁기 위 어깨에서 흘러내린 남자 셔츠 & 민트 브라렛",
+        "title": "세라 성인 06 · 세탁기 위 어깨에서 흘러내린 남자 셔츠 & 민트 브라",
         "shot": "full",
         "ratio": "9:16",
         "category": "성인 L4",
@@ -1600,7 +1600,7 @@ const ADULT_PROMPT_CATALOG = {
     "rin": [
       {
         "id": "RINA02",
-        "title": "린 유혹 02 · 하이앵글 머리끈 물고 포니테일 묶는 화이트 새틴 브라렛",
+        "title": "린 유혹 02 · 하이앵글 머리끈 물고 포니테일 묶는 화이트 새틴 브라",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -1643,7 +1643,7 @@ const ADULT_PROMPT_CATALOG = {
       },
       {
         "id": "RINA01",
-        "title": "린 유혹 01 · 정비소 탱크탑 벗어 목에 건 블랙 새틴 브라렛 하이앵글",
+        "title": "린 유혹 01 · 정비소 탱크탑 벗어 목에 건 블랙 새틴 브라 하이앵글",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -1984,7 +1984,7 @@ const ADULT_PROMPT_CATALOG = {
       },
       {
         "id": "RIN-X01",
-        "title": "린 성인 01 · 소나기 귀가 현관 젖은 셔츠 벌어진 크림슨 새틴 브라렛",
+        "title": "린 성인 01 · 소나기 귀가 현관 젖은 셔츠 벌어진 크림슨 새틴 브라",
         "shot": "upper",
         "ratio": "9:16",
         "category": "성인 L4",
@@ -2830,7 +2830,7 @@ const ADULT_PROMPT_CATALOG = {
       },
       {
         "id": "SENA-X06",
-        "title": "세나 성인 06 · 옥상 텃밭 여름비 젖어 풀어헤친 레몬 셔츠 & 터콰이즈 새틴 브라렛",
+        "title": "세나 성인 06 · 옥상 텃밭 여름비 젖어 풀어헤친 레몬 셔츠 & 터콰이즈 새틴 브라",
         "shot": "upper",
         "ratio": "9:16",
         "category": "성인 L4",
@@ -3206,7 +3206,7 @@ const ADULT_PROMPT_CATALOG = {
       },
       {
         "id": "SOA01",
-        "title": "반실사 유혹 01 · 비에 젖어 풀어헤친 셔츠 & 블랙 새틴 브라렛",
+        "title": "반실사 유혹 01 · 비에 젖어 풀어헤친 셔츠 & 블랙 새틴 브라",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -3599,7 +3599,7 @@ const ADULT_PROMPT_CATALOG = {
       },
       {
         "id": "SO-X08",
-        "title": "반실사 성인 08 · 비 오는 창가 안락의자 흘러내린 니트 카디건 & 새틴 브라렛",
+        "title": "반실사 성인 08 · 비 오는 창가 안락의자 흘러내린 니트 카디건 & 새틴 브라",
         "shot": "full",
         "ratio": "9:16",
         "category": "성인 L4",
@@ -4085,7 +4085,7 @@ const ADULT_PROMPT_CATALOG = {
       },
       {
         "id": "AO-A01",
-        "title": "아오 유혹 01 · 하이앵글 셔츠 흘러내린 새틴 브라렛",
+        "title": "아오 유혹 01 · 하이앵글 셔츠 흘러내린 새틴 브라",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -4420,7 +4420,7 @@ const ADULT_PROMPT_CATALOG = {
       },
       {
         "id": "AO-A39",
-        "title": "아오 유혹 39 · 골목 그라피티 벽 앞 데님 재킷 흘러내린 새틴 브라렛 곁눈",
+        "title": "아오 유혹 39 · 골목 그라피티 벽 앞 데님 재킷 흘러내린 새틴 브라 곁눈",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -5295,7 +5295,7 @@ const ADULT_PROMPT_CATALOG = {
       },
       {
         "id": "SI-A01",
-        "title": "시온 유혹 01 · 카페 카운터 팔꿈치 괸 흘러내린 하늘색 셔츠 새틴 브라렛",
+        "title": "시온 유혹 01 · 카페 카운터 팔꿈치 괸 흘러내린 하늘색 셔츠 새틴 브라",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -5365,7 +5365,7 @@ const ADULT_PROMPT_CATALOG = {
       },
       {
         "id": "SI-A11",
-        "title": "시온 유혹 11 · 빨래 널린 발코니 스크런치 물고 머리 묶는 새틴 브라렛",
+        "title": "시온 유혹 11 · 빨래 널린 발코니 스크런치 물고 머리 묶는 새틴 브라",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -5772,7 +5772,7 @@ const ADULT_PROMPT_CATALOG = {
       },
       {
         "id": "SI-A37",
-        "title": "시온 유혹 37 · 피치 배경 쿠션 위 후크 풀린 새틴 브라렛 가슴에 누르기",
+        "title": "시온 유혹 37 · 피치 배경 쿠션 위 후크 풀린 새틴 브라 가슴에 누르기",
         "shot": "full",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -7094,7 +7094,7 @@ const ADULT_PROMPT_CATALOG = {
       },
       {
         "id": "MN-X06",
-        "title": "민티 성인 06 · 온실 다육이 분무기 멜빵 한쪽 내린 브라렛",
+        "title": "민티 성인 06 · 온실 다육이 분무기 멜빵 한쪽 내린 브라",
         "shot": "upper",
         "ratio": "9:16",
         "category": "성인 L4",
@@ -8286,7 +8286,7 @@ const ADULT_PROMPT_CATALOG = {
       },
       {
         "id": "LO-X06",
-        "title": "선화 성인 06 · 심야 버스정류장 풀어헤친 젖은 셔츠 & 틸 새틴 브라렛",
+        "title": "선화 성인 06 · 심야 버스정류장 풀어헤친 젖은 셔츠 & 틸 새틴 브라",
         "shot": "upper",
         "ratio": "9:16",
         "category": "성인 L4",
@@ -8598,7 +8598,7 @@ const ADULT_PROMPT_CATALOG = {
       },
       {
         "id": "NOAA01",
-        "title": "노아 유혹 01 · 턱 괸 옆모습 흘러내린 옥스퍼드 셔츠 & 넥타이 새틴 브라렛",
+        "title": "노아 유혹 01 · 턱 괸 옆모습 흘러내린 옥스퍼드 셔츠 & 넥타이 새틴 브라",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -8988,7 +8988,7 @@ const ADULT_PROMPT_CATALOG = {
       },
       {
         "id": "NOA-X03",
-        "title": "노아 성인 03 · 침대 끝 거꾸로 누워 영상통화 끈 흘러내린 브라렛",
+        "title": "노아 성인 03 · 침대 끝 거꾸로 누워 영상통화 끈 흘러내린 브라",
         "shot": "upper",
         "ratio": "9:16",
         "category": "성인 L4",
@@ -9388,7 +9388,7 @@ const ADULT_PROMPT_CATALOG = {
       },
       {
         "id": "VERAA01",
-        "title": "베라 유혹 01 · 로우앵글 서재 어깨 흘러내린 옥스퍼드 셔츠 & 넥타이 새틴 브라렛",
+        "title": "베라 유혹 01 · 로우앵글 서재 어깨 흘러내린 옥스퍼드 셔츠 & 넥타이 새틴 브라",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -9550,7 +9550,7 @@ const ADULT_PROMPT_CATALOG = {
       },
       {
         "id": "VERAA13",
-        "title": "베라 유혹 13 · 소파 흘러내린 크림 니트 새틴 브라렛 휴대폰으로 자국 확인",
+        "title": "베라 유혹 13 · 소파 흘러내린 크림 니트 새틴 브라 휴대폰으로 자국 확인",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -11007,7 +11007,7 @@ const ADULT_WORK_CATALOG = [
     "anime": [
       {
         "id": "REZE12",
-        "title": "레제 12 · 갑작스런 소나기 젖어 풀어헤친 화이트 셔츠 & 블랙 새틴 브라렛",
+        "title": "레제 12 · 갑작스런 소나기 젖어 풀어헤친 화이트 셔츠 & 블랙 새틴 브라",
         "shot": "upper",
         "ratio": "9:16",
         "category": "카페",
@@ -11114,7 +11114,7 @@ const ADULT_WORK_CATALOG = [
       },
       {
         "id": "REZE09",
-        "title": "레제 09 · 카페 창가 턱 괴고 풀어헤친 셔츠 & 새틴 브라렛 가터 곁눈질",
+        "title": "레제 09 · 카페 창가 턱 괴고 풀어헤친 셔츠 & 새틴 브라 가터 곁눈질",
         "category": "카페",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
@@ -11144,7 +11144,7 @@ const ADULT_WORK_CATALOG = [
       },
       {
         "id": "REZE11",
-        "title": "레제 11 · 다락방 채광창 아래 엎드린 라벤더 새틴 브라렛 & 흘러내린 가디건",
+        "title": "레제 11 · 다락방 채광창 아래 엎드린 라벤더 새틴 브라 & 흘러내린 가디건",
         "shot": "upper",
         "ratio": "9:16",
         "category": "카페",
@@ -13390,7 +13390,7 @@ const ADULT_WORK_CATALOG = [
       },
       {
         "id": "RAIDEN03",
-        "title": "라이덴 쇼군 03 · 다다미방 찻상 벗겨진 셔츠 퍼플 새틴 브라렛",
+        "title": "라이덴 쇼군 03 · 다다미방 찻상 벗겨진 셔츠 퍼플 새틴 브라",
         "category": "라이덴 쇼군",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
@@ -13909,7 +13909,7 @@ const ADULT_WORK_CATALOG = [
       },
       {
         "id": "ARLECCHINO-X03",
-        "title": "아를레키노 성인 03 · 새벽 펜싱장 벤치 풀린 브라렛 팔로 누르기",
+        "title": "아를레키노 성인 03 · 새벽 펜싱장 벤치 풀린 브라 팔로 누르기",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "category": "아를레키노",
@@ -15086,7 +15086,7 @@ const ADULT_WORK_CATALOG = [
       },
       {
         "id": "TIFA-X01",
-        "title": "티파 록하트 성인 01 · 폐관 체육관 링 가장자리 풀린 브라렛 팔로 누르며 붕대 풀기",
+        "title": "티파 록하트 성인 01 · 폐관 체육관 링 가장자리 풀린 브라 팔로 누르며 붕대 풀기",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "category": "티파 록하트",
