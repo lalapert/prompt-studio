@@ -346,7 +346,7 @@ natural soft matte skin with delicate organic blush, fine silky hair strands, ba
 - **인덱스·순서 보호**: `rin` 0–2번 `RIN31/33/32`, `sena` 0번 `SENA01`, `prettyline.random` 전신 순서 `['PRETTY03', 'PRETTY05', 'PRETTY08', 'PRETTY10', 'PRETTYA05', 'PRETTYA08', 'PRETTYA10', 'PRETTYA11', 'PRETTYA12', 'PRETTYA13', 'PRETTYA18', 'PRETTYA19', 'PRETTYA23']`(13장) 유지.
 - **배포 전 필수 체크**: `node --check src/prompts.js src/app.js tests/studio.test.mjs` 통과, 중복 ID·본문 0건, 440개 애니 카드 전체 헤더·테일 정규식 일치 확인.
 
-- **v52 실측 규칙 카드 반영 (2026-12-05)**: `collab/tag-bible.md` §15의 실측 36장(A1~D3)에서 확정된 7개 작성 규칙을 카드 본문에 반영했다. 카드 **137장**(일반·성인·세린·작품 카탈로그 전체)의 `body`만 고쳤고 `id`·`title`·`tags`·`ratio`·`shot`·`category`·`caption`은 0건 변경이다. 카탈로그 총량은 3,758장(일반 프롬프트 1,362 · 일반 작품 440 · 성인 프롬프트 732 · 성인 작품 345 · 세린 879) 그대로다. 규칙별 수정 카드 수는 동작 2개 22 · 자세 하위 조건 23 · 겉옷 이너 43 · 수건·슬립 끝 위치 26 · 클로즈업 손 5 · 전신·와이드 발 9 · 손 역할·크롭 불일치 11이고, 두 규칙에 함께 걸린 2장(`RIN13`·`SR-CL186`)을 빼면 실제 수정 카드는 **137장**이다. 아래 §11에 규칙 본문과 남은 예외, v53으로 넘긴 발 묘사 미보강 459장 목록(`v52-rule6-backlog.csv`: 카드 ID·파일·화풍·shot·작품/그룹·현재 의상 단서)을 정리했다. `npm test`에 대표 카드 5종을 검사하는 「v52 실측 규칙(동작 1개·이너·수건·손·발)이 대표 카드 본문에 반영된다」를 추가했고, 기존 기대 문구는 `MN-X37` 한 곳(양팔 포갬 문구 뒤에 손 위치 절이 붙음)만 갱신했다.
+- **v52 실측 규칙 카드 반영 (2026-12-05)**: `collab/tag-bible.md` §15의 실측 36장(A1~D3)에서 확정된 7개 작성 규칙을 카드 본문에 반영했다. 카드 **138장**(일반·성인·세린·작품 카탈로그 전체)의 `body`만 고쳤고 `id`·`title`·`tags`·`ratio`·`shot`·`category`·`caption`은 0건 변경이다. 카탈로그 총량은 3,758장(일반 프롬프트 1,362 · 일반 작품 440 · 성인 프롬프트 732 · 성인 작품 345 · 세린 879) 그대로다. 규칙별 수정 카드 수는 동작 2개 22 · 자세 하위 조건 23 · 겉옷 이너 43 · 수건·슬립 끝 위치 26 · 클로즈업 손 6 · 전신·와이드 발 9 · 손 역할·크롭 불일치 11이고, 두 규칙에 함께 걸린 2장(`RIN13`·`SR-CL186`)을 빼면 실제 수정 카드는 **138장**이다. 아래 §11에 규칙 본문과 남은 예외, v53으로 넘긴 발 묘사 미보강 459장 목록(`v52-rule6-backlog.csv`: 카드 ID·파일·화풍·shot·작품/그룹·현재 의상 단서)을 정리했다. `npm test`에 대표 카드 5종을 검사하는 「v52 실측 규칙(동작 1개·이너·수건·손·발)이 대표 카드 본문에 반영된다」를 추가했고, 기존 기대 문구는 `MN-X37` 한 곳(양팔 포갬 문구 뒤에 손 위치 절이 붙음)만 갱신했다.
 
 ## 11. 실측 반영 규칙 (2026-12-05, v52)
 
@@ -379,7 +379,7 @@ natural soft matte skin with delicate organic blush, fine silky hair strands, ba
 ### 11-5. 손이 프레임에 들어오는 클로즈업은 손 포즈를 단순화
 
 - **규칙**: 클로즈업에서 얼굴·쇄골 근처로 올린 손은 손가락이 뭉친다(`both hands raised to her collarbone` → 실측 D1 부분 실패, `five fingers` 문구로도 안 잡힘). 손은 **아래에 두거나(무릎·벤치에 손바닥 아래로) 한 손만** 쓰고, 손이 필요 없는 컷은 `hands out of frame`으로 정리한다.
-- **적용**: `MN-A11` `both hands resting flat on the charcoal bench either side of her hips, palms down` / `MN22` `flashing a single relaxed peace sign with her right hand at chin height …, her left hand resting flat on the sticker-photo machine's frame` / `VERA15` 찻잔을 `near her chin` → `at chest height`
+- **적용**: `MN-A11` `both hands resting flat on the charcoal bench either side of her hips, palms down` / `MN22` `flashing a single relaxed peace sign with her right hand at chin height …, her left hand resting flat on the sticker-photo machine's frame` / `VERA15` 찻잔을 `near her chin` → `at chest height` / `RIO04` `both arms raised overhead with her hands out of frame above the top edge`
 - **예외(의도적으로 유지)**: 성인 카드에서 **가슴을 가리는 손**(`SR-ANIS12`·`SR-RF29` 등)은 절대 빼지 않는다. 소품을 쥔 손(`AO-NEW53` 종이봉투·`SR-CL176` 점토·`MN-NEW18` 카운터)과 뒤로 짚은 손(`SR-SR68`·`SR-PN60`·`SR-N2B09`)도 D3에서 성공한 유형이라 유지했다.
 
 ### 11-6. 전신·와이드 컷에는 발 묘사를 넣는다
@@ -396,6 +396,6 @@ natural soft matte skin with delicate organic blush, fine silky hair strands, ba
 
 ### 11-8. v52 검증
 
-- 카드 수·ID 불변: HEAD(`1e34794`) 대비 총 3,758장, 사라진 ID 0 · 새 ID 0, `title`·`tags`·`ratio`·`shot`·`category`·`caption` 변경 0, `body` 변경 137장.
+- 카드 수·ID 불변: HEAD(`1e34794`) 대비 총 3,758장, 사라진 ID 0 · 새 ID 0, `title`·`tags`·`ratio`·`shot`·`category`·`caption` 변경 0, `body` 변경 138장.
 - 금지어(`bralette`·`bustier`·`bandeau`·`harness`)와 `loose cardigan`·`hangs from her hips` 신규 0건.
 - `npm run build && npm test` **31/31 통과**. 기존 기대 문구 갱신은 `MN-X37` 1곳(문구 사이에 손 위치 절 삽입), 신설 테스트 1개(대표 카드 5종).
