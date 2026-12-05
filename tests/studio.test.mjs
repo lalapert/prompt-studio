@@ -629,7 +629,7 @@ test('세린 카탈로그는 화풍별 226·219·208·142·50장 총 845장이�
     source + '; return { SERIN_PROMPT_CATALOG, SERIN_CHARACTERS, SERIN_STYLES };'
   )();
   const signatures = {
-    prettyline: /^masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, .+, clean ink contours with [a-z-]+ accent shadows, limited monochrome and [a-z-]+ color palette$/,
+    prettyline: /^masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, [a-z-]+, .+, clean ink contours with [a-z-]+ accent shadows, limited monochrome and [a-z-]+ color palette$/,
     semireal: /^NijiSIS, masterpiece, very aesthetic, semi-realistic anime (?:fashion editorial of|fashion illustration of).+, .+\.$/,
     anime: /^masterpiece, best quality, very aesthetic, 1girl, solo, .+, mature female, adult woman, .+, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration\. .+\. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look\.$/,
     colorline: /^Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background\. .+, loose colored pencil contour lines with visible paper grain and soft graphite shading\.$/,
@@ -639,7 +639,7 @@ test('세린 카탈로그는 화풍별 226·219·208·142·50장 총 845장이�
   const groupCounts = {
     semireal: { sera: 77, rin: 76, sena: 73 },
     prettyline: { noa: 83, vera: 78, kira: 58 },
-    colorline: { hayun: 48, dain: 44, makima: 18, reze: 16, jane: 16 },
+    colorline: { hayun: 73, dain: 69 },
     rofan: { eve: 25, noel: 25 }
   };
   assert.deepEqual(SERIN_STYLES, ['semireal', 'prettyline', 'anime', 'colorline', 'rofan']);
@@ -706,6 +706,11 @@ test('세린 카탈로그는 화풍별 226·219·208·142·50장 총 845장이�
       assert.doesNotMatch(card.body.replace('clean bare skin, no tattoos, no skin markings', ''), /\btattoo/i, `${card.id} 타투 묘사 금지`);
     }
   }
+  assert.deepEqual(Object.keys(SERIN_PROMPT_CATALOG.colorline).sort(), ['dain', 'hayun'], '색연필선화는 오리지널 캐릭터만');
+  for (const group of ['hayun', 'dain']) assert.ok(SERIN_PROMPT_CATALOG.colorline[group].length >= 50, `${group} 50장 이상`);
+  for (const card of cards.filter(item => item.style === 'colorline')) {
+    assert.doesNotMatch(card.body + card.title, /makima|reze|jane doe/i, `${card.id} 기성 애니 캐릭터 제외`);
+  }
   const levels = ['L4', 'L5', 'L6'];
   const actTags = ['문안암시', '오랄암시', '관계암시', '유사성행위'];
   for (const card of cards.filter(card => card.tags.includes('행위묘사'))) {
@@ -753,7 +758,7 @@ test('세린 카탈로그는 화풍별 226·219·208·142·50장 총 845장이�
     const dna = SERIN_CHARACTERS[card.style]?.[card.group]?.dna;
     if (dna && text.includes(dna)) text = text.replace(dna, ' ');
     if (card.style === 'prettyline') {
-      text = text.replace(/^masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, /, '')
+      text = text.replace(/^masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, [a-z-]+, /, '')
         .replace(/, clean ink contours with .+$/, '');
     }
     if (card.style === 'semireal') text = text.replace(/^NijiSIS, masterpiece, very aesthetic, /, '');
@@ -803,7 +808,7 @@ test('세린 토글은 일반·성인 두 모드에서 동작하고 모드별로
   assert.equal(await serin.getAttribute('aria-checked'), 'true');
   assert.deepEqual(
     await page.locator('#style-picker button').evaluateAll(nodes => nodes.map(node => node.value)),
-    ['semireal', 'lineart', 'prettyline', 'colorline']
+    ['semireal', 'lineart', 'prettyline', 'colorline', 'insta']
   );
   assert.equal(await page.locator('#active-section-title').innerText(), '세린 · 반실사 (NijiSIS) 전체 (3)');
   assert.equal(await page.locator('#prompt-grid article').count(), 3);
@@ -813,7 +818,7 @@ test('세린 토글은 일반·성인 두 모드에서 동작하고 모드별로
   for (const [style, label, count] of [
     ['lineart', '세린 · 카라선화 전체 (75)', 75],
     ['prettyline', '세린 · 예쁜선화 전체 (6)', 6],
-    ['colorline', '세린 · 색연필선화 전체 (7)', 7]
+    ['colorline', '세린 · 색연필선화 전체 (3)', 3]
   ]) {
     await page.locator(`#style-picker button[value="${style}"]`).click();
     assert.equal(await page.locator('#active-section-title').innerText(), label);
@@ -897,7 +902,7 @@ test('세린 토글은 일반·성인 두 모드에서 동작하고 모드별로
   assert.equal(await page.locator('#active-section-title').innerText(), '세린 · 카라선화 전체 (75)');
   assert.equal(await page.locator('#prompt-grid article').count(), 75);
   await page.locator('#style-picker button[value="colorline"]').click();
-  assert.equal(await page.locator('#prompt-grid article').count(), 7);
+  assert.equal(await page.locator('#prompt-grid article').count(), 3);
   assert.deepEqual(errors, []);
 });
 
@@ -914,11 +919,11 @@ test('세린 토글에서 색연필선화 · 로판웹툰체를 선택 · 필터
   assert.equal(await stylePicker.getByRole('button', { name: '색연필선화', exact: true }).count(), 1);
   await page.locator('#style-picker button[value="colorline"]').click();
   let movedCount = 0;
-  for (const name of [/다인/, /레제/, /제인 도/]) {
+  for (const name of [/다인/]) {
     await page.locator('#actor-picker').getByRole('button', { name }).click();
     movedCount += await page.locator('#prompt-grid article').count();
   }
-  assert.equal(movedCount, 7);
+  assert.equal(movedCount, 3);
   // 로판웹툰체는 세린 전용이라 일반 모드 메뉴에 없다
   assert.equal(await page.locator('#style-picker button[value="rofan"]').count(), 0);
 
@@ -944,7 +949,7 @@ test('세린 토글에서 색연필선화 · 로판웹툰체를 선택 · 필터
   assert.match(colorRecipe, /Clip Skip 2/);
   assert.equal(await page.locator('#recipe-negative').isVisible(), false);
   await page.locator('#actor-picker').getByRole('button', { name: /하윤/ }).click();
-  assert.equal(await page.locator('#prompt-grid article').count(), 48);
+  assert.equal(await page.locator('#prompt-grid article').count(), 73);
   const firstColor = page.locator('#prompt-grid article').first();
   const firstColorBody = await firstColor.locator('.prompt-box').innerText();
   await firstColor.getByRole('button', { name: '복사', exact: true }).click();
@@ -1028,5 +1033,71 @@ test('유혹구도·행위묘사 태그 필터로 성인 카드를 골라 본다
 
   await pills.getByRole('button', { name: /전체/ }).click();
   assert.equal(await page.locator('#prompt-grid article').count(), 226);
+  assert.deepEqual(errors, []);
+});
+
+test('세린 카탈로그의 오픈 가먼트·벗은 컷에는 물리적 가림 장치가 있다', async () => {
+  const files = await readdir(dist);
+  const name = files.find(file => file.startsWith('prompts-serin.') && file.endsWith('.js'));
+  const source = await readFile(new URL(name, dist), 'utf8');
+  const { SERIN_PROMPT_CATALOG } = new Function(source + '; return { SERIN_PROMPT_CATALOG };')();
+  const INNER = /\b(bralette|bra|camisole|bodysuit|bandeau|tank top|tanks?|sports bra|briefs?|underwear|bikini|swimsuit|one-piece|babydoll|chemise|tube top|bustier|teddy|crop top|lace top|band covering|band across|satin slip|slip dress|high-neck top|lace (?:bodysuit|camisole|bralette|top))\b/i;
+  const COVER = /(forearm|arms? (?:crossed|folded)|arm folded|across her chest|over her chest|covering her (?:bust|chest|front|lap|hips)|covers her (?:bust|chest|front|lap|hips)|front still covering|chest stays covered|knees (?:pulled|drawn) high|hugging her knees|thighs cover|submerged|up to her collarbone|thick hair (?:cascading|falling|spilling|draped|tumbling) (?:over|across) her (?:chest|bust)|hair (?:cascading|falling|spilling|draped|tumbling) (?:over|across) her (?:chest|bust)|band (?:securely )?covering|band across her bust|hides? her (?:chest|bust|hips|lap)|hiding her (?:chest|bust|hips|lap)|pressed flat against|chest pressed (?:flat )?against|from behind|back to the lens|back turned|turned away from the lens|turned from the lens|rear view|sideboob|side curve only|only her (?:side|shoulder|back)|chin over her shoulder|towel wrapped|sheet drawn|sheet draped|blanket wrapped|duvet (?:drawn|pulled|across)|buttoned (?:to|below|at)|high-neck)/i;
+  const OPEN = /(?:shirt|blouse|jacket|blazer|cardigan|corset|bodice|dress|robe|coat|trench|knit|jersey|waistcoat|apron|vest|hoodie|kimono|yukata|sarong)\b[^,.]{0,70}?\b(?:open|unbuttoned|unzipped|loosened|fallen open|falling open|hanging open|hangs open|sliding open|pulled open)\b[^,.]*/gi;
+  const BARE = /\b(topless|braless|bare chest|bare bust|bare breasts|nothing (?:under|beneath)(?: it)?|over bare skin)\b/i;
+  const BACK = /(down (?:the |her )?back|down her spine|at the back|bare shoulder blades|back open|open down the back)/i;
+  const offenders = [];
+  for (const groups of Object.values(SERIN_PROMPT_CATALOG)) {
+    for (const list of Object.values(groups)) {
+      for (const card of list) {
+        if (COVER.test(card.body)) continue;
+        let risky = BARE.test(card.body);
+        if (!risky) {
+          for (const match of card.body.matchAll(OPEN)) {
+            if (BACK.test(match[0]) || INNER.test(match[0])) continue;
+            risky = true;
+            break;
+          }
+        }
+        if (risky) offenders.push(card.id);
+      }
+    }
+  }
+  assert.deepEqual(offenders, [], `가림 장치 없는 카드: ${offenders.join(', ')}`);
+});
+
+test('한국인 실사(인스타) 화풍은 일반 모드에서 일상 30장을 보여준다', async t => {
+  const context = await openContext(t);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+  assert.equal(await page.locator('#style-picker button[value="insta"]').innerText(), '한국인 실사(인스타)');
+  await page.locator('#style-picker button[value="insta"]').click();
+  assert.equal(await page.locator('#active-style-badge').innerText(), '한국인 실사(인스타)');
+  assert.equal(await page.locator('#active-section-title').innerText(), '한국인 실사(인스타) 일상 30');
+  assert.equal(await page.locator('#prompt-grid article').count(), 30);
+  const ids = await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts();
+  assert.equal(new Set(ids).size, 30);
+  const bodies = await page.locator('#prompt-grid article .prompt-box').allInnerTexts();
+  for (const body of bodies) {
+    assert.match(body, /^Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with .+, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch\.$/);
+    assert.doesNotMatch(body, /\b(?:nude|naked|lingerie|topless|braless|nipples?|bikini|swimsuit)\b/i);
+  }
+  const recipe = await page.locator('#recipe-grid').innerText();
+  assert.match(recipe, /krea2_turbo_1\.0\.safetensors/);
+  assert.match(recipe, /RawGirl \[Krea2\] v3\.0/);
+  assert.equal(await page.locator('#recipe-negative').isVisible(), false);
+  const first = page.locator('#prompt-grid article').first();
+  const body = await first.locator('.prompt-box').innerText();
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  await first.getByRole('button', { name: '복사', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, body);
+
+  await page.locator('#serin-toggle').click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 30);
+  assert.equal(await page.locator('#active-section-title').innerText(), '세린 · 한국인 실사(인스타) 전체 (30)');
+  await page.locator('#adult-toggle').click();
+  assert.equal(await page.locator('#style-picker button[value="insta"]').count(), 0);
   assert.deepEqual(errors, []);
 });

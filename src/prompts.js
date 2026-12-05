@@ -1,4 +1,4 @@
-const PRETTY_LINEART_STYLE = "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines";
+const PRETTY_LINEART_STYLE = "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color";
 const PROMPT_CATALOG = {
   "semireal": {
     "sera": [
@@ -13858,7 +13858,7 @@ const PROMPT_CATALOG = {
           "로우앵글",
           "데님"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, slight low-angle three-quarter knee-up shot looking up at her poised figure, wearing a cropped cobalt-blue washed denim jacket over a fitted smooth white crew-neck crop top and a black pleated mini skirt, one hand tucking a loose wavy strand behind her ear, the other hand resting on her hip, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, slight low-angle three-quarter knee-up shot looking up at her poised figure, wearing a cropped cobalt-blue washed denim jacket over a fitted smooth white crew-neck crop top and a black pleated mini skirt, one hand tucking a loose wavy strand behind her ear, the other hand resting on her hip, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA02",
@@ -13870,7 +13870,7 @@ const PROMPT_CATALOG = {
           "NOA",
           "예쁜선화"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, high-angle upper body portrait with both arms raised tying her hair into a ponytail while holding a thin cobalt-blue hair tie between her lips, wearing a smooth fine-gauge white crew-neck knit with no rib or cable pattern tucked into high-waisted cobalt-blue wide-leg trousers, calm sideways glance, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, high-angle upper body portrait with both arms raised tying her hair into a ponytail while holding a thin cobalt-blue hair tie between her lips, wearing a smooth fine-gauge white crew-neck knit with no rib or cable pattern tucked into high-waisted cobalt-blue wide-leg trousers, calm sideways glance, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA22",
@@ -13884,7 +13884,7 @@ const PROMPT_CATALOG = {
           "전신",
           "미니멀"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, clean eye-level full body editorial pose standing squarely facing forward, wearing a long crisp white tunic shirt buttoned to the collar and cinched at the waist with a wide cobalt-blue obi belt over a black knee-length pencil skirt, sheer black tights and glossy black pointed heels, both feet planted hip-width apart, arms relaxed at her sides, poised runway posture, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, clean eye-level full body editorial pose standing squarely facing forward, wearing a long crisp white tunic shirt buttoned to the collar and cinched at the waist with a wide cobalt-blue obi belt over a black knee-length pencil skirt, sheer black tights and glossy black pointed heels, both feet planted hip-width apart, arms relaxed at her sides, poised runway posture, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA12",
@@ -13898,7 +13898,7 @@ const PROMPT_CATALOG = {
           "선글라스",
           "하이패션"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, editorial upper-chest close-up portrait lowering slim cobalt-blue tinted sunglasses slightly down her nose with one hand to look directly over the rims, wearing a structured black high-neck sleeveless top, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, editorial upper-chest close-up portrait lowering slim cobalt-blue tinted sunglasses slightly down her nose with one hand to look directly over the rims, wearing a structured black high-neck sleeveless top, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA08",
@@ -13912,7 +13912,7 @@ const PROMPT_CATALOG = {
           "측면",
           "바람"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, clean side-profile close-up portrait at eye level with long hair strands sweeping dynamically across the pure white background, the high stand collar of a cobalt-blue silk blouse at her neck, sharp jawline and luminous eye glancing slightly toward the camera, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, clean side-profile close-up portrait at eye level with long hair strands sweeping dynamically across the pure white background, the high stand collar of a cobalt-blue silk blouse at her neck, sharp jawline and luminous eye glancing slightly toward the camera, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA02",
@@ -13926,7 +13926,7 @@ const PROMPT_CATALOG = {
           "전신",
           "로우앵글"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, slight low-angle full body editorial standing pose from head to boots, wearing a sharp cropped black blazer over a fitted smooth white crew-neck top, a cobalt-blue pleated mini skirt and sleek black knee-high boots, both feet planted apart, confident stance with one hand on her hip and the other hand relaxed at her side, hair sweeping lightly to one side, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, slight low-angle full body editorial standing pose from head to boots, wearing a sharp cropped black blazer over a fitted smooth white crew-neck top, a cobalt-blue pleated mini skirt and sleek black knee-high boots, both feet planted apart, confident stance with one hand on her hip and the other hand relaxed at her side, hair sweeping lightly to one side, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA06",
@@ -13940,7 +13940,7 @@ const PROMPT_CATALOG = {
           "전신",
           "앉은자세"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, full body studio fashion illustration sitting gracefully on a solid cobalt-blue round stool, both legs clearly in front of the cobalt-blue stool, crossed at the ankle, feet on the floor, both hands resting on her knee, wearing a fitted smooth white crew-neck top, high-waisted black tailored knee-length shorts, a cropped black cardigan worn on both shoulders and black pointed heels, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, full body studio fashion illustration sitting gracefully on a solid cobalt-blue round stool, both legs clearly in front of the cobalt-blue stool, crossed at the ankle, feet on the floor, both hands resting on her knee, wearing a fitted smooth white crew-neck top, high-waisted black tailored knee-length shorts, a cropped black cardigan worn on both shoulders and black pointed heels, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA18",
@@ -13954,7 +13954,7 @@ const PROMPT_CATALOG = {
           "베레모",
           "겨울"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level upper body portrait wearing a tilted cobalt-blue wool beret, a smooth fine-gauge white turtleneck knit with no rib or cable pattern, high-waisted black wide-leg trousers and thin silver rings, resting her chin lightly on one palm, other arm folded at her waist, with a soft mysterious smile, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level upper body portrait wearing a tilted cobalt-blue wool beret, a smooth fine-gauge white turtleneck knit with no rib or cable pattern, high-waisted black wide-leg trousers and thin silver rings, resting her chin lightly on one palm, other arm folded at her waist, with a soft mysterious smile, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA09",
@@ -13968,7 +13968,7 @@ const PROMPT_CATALOG = {
           "전신",
           "우산"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body standing illustration holding a minimalist clear umbrella edged with cobalt-blue trim in her right hand, resting over her shoulder, wearing a short black hooded raincoat open over a fitted black sleeveless knee-length dress and sleek ankle boots, left hand in her raincoat pocket, both feet planted side by side, crisp hand-drawn diagonal rain accent lines on the pure white background, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body standing illustration holding a minimalist clear umbrella edged with cobalt-blue trim in her right hand, resting over her shoulder, wearing a short black hooded raincoat open over a fitted black sleeveless knee-length dress and sleek ankle boots, left hand in her raincoat pocket, both feet planted side by side, crisp hand-drawn diagonal rain accent lines on the pure white background, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA14",
@@ -13982,7 +13982,7 @@ const PROMPT_CATALOG = {
           "전신",
           "스커트"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body standing illustration from head to sneakers, wearing a cropped black cardigan worn open over a fitted smooth white crew-neck top, a crisp cobalt-blue pleated tennis skirt falling to mid-thigh, white crew socks and sleek monochrome sneakers, both feet planted with weight on one leg, hands in her cardigan pockets, relaxed confident pose, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body standing illustration from head to sneakers, wearing a cropped black cardigan worn open over a fitted smooth white crew-neck top, a crisp cobalt-blue pleated tennis skirt falling to mid-thigh, white crew socks and sleek monochrome sneakers, both feet planted with weight on one leg, hands in her cardigan pockets, relaxed confident pose, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA07",
@@ -13996,7 +13996,7 @@ const PROMPT_CATALOG = {
           "스트릿",
           "헤드폰"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, three-quarter upper body street fashion pose, wearing sleek cobalt-blue over-ear headphones resting around her neck, a cropped black zip-up hoodie worn open over a fitted smooth white crew-neck top and high-waisted black cargo trousers, fingers of one hand hooked lightly into her hoodie pocket, the other hand at her side, composed direct gaze, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, three-quarter upper body street fashion pose, wearing sleek cobalt-blue over-ear headphones resting around her neck, a cropped black zip-up hoodie worn open over a fitted smooth white crew-neck top and high-waisted black cargo trousers, fingers of one hand hooked lightly into her hoodie pocket, the other hand at her side, composed direct gaze, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA19",
@@ -14010,7 +14010,7 @@ const PROMPT_CATALOG = {
           "뒤돌아보기",
           "드레스"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body rear three-quarter standing pose, hips and shoulders turned three-quarters away, head turned only slightly back over her near shoulder, both eyes visible, calm expression, wearing a sleek cobalt-blue satin high-neck sleeveless midi dress and black pointed stiletto heels, both feet planted with one slightly ahead, one hand resting lightly at her waist, her hair parted gracefully to one side, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body rear three-quarter standing pose, hips and shoulders turned three-quarters away, head turned only slightly back over her near shoulder, both eyes visible, calm expression, wearing a sleek cobalt-blue satin high-neck sleeveless midi dress and black pointed stiletto heels, both feet planted with one slightly ahead, one hand resting lightly at her waist, her hair parted gracefully to one side, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA04",
@@ -14023,7 +14023,7 @@ const PROMPT_CATALOG = {
           "예쁜선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, intimate upper body portrait on a sunny white beach deck, wearing a white button-up shirt worn completely open on both shoulders over a fitted opaque black high-neck one-piece swimsuit and a knee-length cobalt-blue sarong skirt tied at her hip, one hand holding her shirt collar, the other hand resting on the deck railing, alluring half-lidded eyes and warm sunlight, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, intimate upper body portrait on a sunny white beach deck, wearing a white button-up shirt worn completely open on both shoulders over a fitted opaque black high-neck one-piece swimsuit and a knee-length cobalt-blue sarong skirt tied at her hip, one hand holding her shirt collar, the other hand resting on the deck railing, alluring half-lidded eyes and warm sunlight, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA20",
@@ -14037,7 +14037,7 @@ const PROMPT_CATALOG = {
           "나비",
           "클로즈업"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, editorial shoulder-up close-up portrait gazing quietly at a single minimalist cobalt-blue butterfly drawn in crisp ink hovering near her raised fingertips, wearing a smooth fine-gauge black crew-neck knit with no rib or cable pattern, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, editorial shoulder-up close-up portrait gazing quietly at a single minimalist cobalt-blue butterfly drawn in crisp ink hovering near her raised fingertips, wearing a smooth fine-gauge black crew-neck knit with no rib or cable pattern, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA16",
@@ -14051,7 +14051,7 @@ const PROMPT_CATALOG = {
           "레코드",
           "스트릿"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level three-quarter knee-up portrait holding a minimalist cobalt-blue vinyl record sleeve casually at her side against her hip, wearing an oversized white button-up shirt worn completely open on both shoulders over a fitted opaque black high-neck sleeveless top and high-waisted dark-wash straight jeans, other hand tucked in her jeans pocket, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level three-quarter knee-up portrait holding a minimalist cobalt-blue vinyl record sleeve casually at her side against her hip, wearing an oversized white button-up shirt worn completely open on both shoulders over a fitted opaque black high-neck sleeveless top and high-waisted dark-wash straight jeans, other hand tucked in her jeans pocket, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA01",
@@ -14065,7 +14065,7 @@ const PROMPT_CATALOG = {
           "정면",
           "셔츠"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level upper body portrait facing forward with a calm poised gaze, wearing a crisp white collared shirt with only the top button undone and buttoned below the collar, a loosened cobalt-blue silk tie and a pleated black mini skirt, one hand lightly touching her collarbone, the other hand resting at her waist, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level upper body portrait facing forward with a calm poised gaze, wearing a crisp white collared shirt with only the top button undone and buttoned below the collar, a loosened cobalt-blue silk tie and a pleated black mini skirt, one hand lightly touching her collarbone, the other hand resting at her waist, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA17",
@@ -14079,7 +14079,7 @@ const PROMPT_CATALOG = {
           "로우앵글",
           "전신"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, slight low-angle full body street fashion pose looking slightly up at her poised stance, wearing a cropped black leather moto jacket with cobalt-blue stitching, a fitted smooth white crew-neck crop top, a black mini skirt and heeled ankle boots, a cobalt-accented mini chain bag held at her side in one hand, the other hand on her hip, both feet planted apart, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, slight low-angle full body street fashion pose looking slightly up at her poised stance, wearing a cropped black leather moto jacket with cobalt-blue stitching, a fitted smooth white crew-neck crop top, a black mini skirt and heeled ankle boots, a cobalt-accented mini chain bag held at her side in one hand, the other hand on her hip, both feet planted apart, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA21",
@@ -14093,7 +14093,7 @@ const PROMPT_CATALOG = {
           "앉은자세",
           "후드"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level three-quarter seated portrait perched on solid light-grey concrete steps, both feet on the step below, knees together, one forearm resting on her knee and the other hand flat on the step beside her, wearing a cropped cobalt-blue hoodie over a fitted smooth white crew-neck top and high-waisted black wide-leg trousers, relaxed cool gaze, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level three-quarter seated portrait perched on solid light-grey concrete steps, both feet on the step below, knees together, one forearm resting on her knee and the other hand flat on the step beside her, wearing a cropped cobalt-blue hoodie over a fitted smooth white crew-neck top and high-waisted black wide-leg trousers, relaxed cool gaze, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA03",
@@ -14107,7 +14107,7 @@ const PROMPT_CATALOG = {
           "뒤돌아보기",
           "니트"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, three-quarter rear-angle upper body view, hips and shoulders turned three-quarters away, head turned only slightly back over her near shoulder, both eyes visible, a subtle cool smirk at the viewer, wearing a smooth fine-gauge cobalt-blue crew-neck knit with no rib or cable pattern and black high-waisted wide-leg trousers, one hand resting on her hip, long waves cascading down her back, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, three-quarter rear-angle upper body view, hips and shoulders turned three-quarters away, head turned only slightly back over her near shoulder, both eyes visible, a subtle cool smirk at the viewer, wearing a smooth fine-gauge cobalt-blue crew-neck knit with no rib or cable pattern and black high-waisted wide-leg trousers, one hand resting on her hip, long waves cascading down her back, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA05",
@@ -14121,7 +14121,7 @@ const PROMPT_CATALOG = {
           "전신",
           "워킹"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, dynamic eye-level full body walking stride toward the camera, both feet visible mid-step, wearing a tailored cobalt-blue trench coat worn open over a fitted black sleeveless turtleneck top tucked into high-waisted black cigarette trousers and glossy black pointed heels, one hand in her coat pocket, the other arm swinging naturally, coat hem and hair flowing cleanly in motion, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, dynamic eye-level full body walking stride toward the camera, both feet visible mid-step, wearing a tailored cobalt-blue trench coat worn open over a fitted black sleeveless turtleneck top tucked into high-waisted black cigarette trousers and glossy black pointed heels, one hand in her coat pocket, the other arm swinging naturally, coat hem and hair flowing cleanly in motion, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA10",
@@ -14135,7 +14135,7 @@ const PROMPT_CATALOG = {
           "카페",
           "일상"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level three-quarter seated portrait on a solid cobalt-blue cafe chair, both legs in front of the chair crossed at the knee, leaning one elbow on a solid black round cafe table, a single iced coffee glass standing on the table by her right hand, wearing a smooth fine-gauge black crew-neck knit with no rib or cable pattern and high-waisted light-grey trousers, calm inviting half-smile, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level three-quarter seated portrait on a solid cobalt-blue cafe chair, both legs in front of the chair crossed at the knee, leaning one elbow on a solid black round cafe table, a single iced coffee glass standing on the table by her right hand, wearing a smooth fine-gauge black crew-neck knit with no rib or cable pattern and high-waisted light-grey trousers, calm inviting half-smile, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA13",
@@ -14149,7 +14149,7 @@ const PROMPT_CATALOG = {
           "블라우스",
           "신규"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level upper body portrait facing the camera directly with a serene expression, wearing a crisp white puff-sleeve blouse with a flowing cobalt-blue satin bow tied neatly at the collar and a black high-waisted mini skirt, hands clasped loosely at her waist, delicate ink folds, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level upper body portrait facing the camera directly with a serene expression, wearing a crisp white puff-sleeve blouse with a flowing cobalt-blue satin bow tied neatly at the collar and a black high-waisted mini skirt, hands clasped loosely at her waist, delicate ink folds, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA01",
@@ -14162,7 +14162,7 @@ const PROMPT_CATALOG = {
           "예쁜선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, from above, high-angle upper body portrait turning sideways with her chin on her raised right hand, left hand resting on the table edge, wearing a pale-blue oxford shirt with the top two buttons undone showing collarbone and a shallow hint of cleavage, buttoned below the chest over a smooth opaque black high-coverage top, reading glasses hooked in its pocket, a loose cobalt-blue necktie and high-waisted charcoal trousers, rosy blush and alluring upward gaze, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, from above, high-angle upper body portrait turning sideways with her chin on her raised right hand, left hand resting on the table edge, wearing a pale-blue oxford shirt with the top two buttons undone showing collarbone and a shallow hint of cleavage, buttoned below the chest over a smooth opaque black high-coverage top, reading glasses hooked in its pocket, a loose cobalt-blue necktie and high-waisted charcoal trousers, rosy blush and alluring upward gaze, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA04",
@@ -14176,7 +14176,7 @@ const PROMPT_CATALOG = {
           "클로즈업",
           "얼굴"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, intimate eye-level close-up portrait, resting her chin lightly on her folded hands near a single sleek cobalt-blue glass cup with condensation lines standing on the table in front of her, crisp ink eyelashes, eyes catching clean white specular highlights, a black high-neck sleeveless top at her shoulders, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, intimate eye-level close-up portrait, resting her chin lightly on her folded hands near a single sleek cobalt-blue glass cup with condensation lines standing on the table in front of her, crisp ink eyelashes, eyes catching clean white specular highlights, a black high-neck sleeveless top at her shoulders, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA15",
@@ -14190,7 +14190,7 @@ const PROMPT_CATALOG = {
           "클로즈업",
           "손포즈"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, intimate eye-level close-up portrait brushing a long lock behind her ear with her fingers, a thin cobalt-blue ring on that hand, eyes focused straight ahead, a black high-neck sleeveless top, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, intimate eye-level close-up portrait brushing a long lock behind her ear with her fingers, a thin cobalt-blue ring on that hand, eyes focused straight ahead, a black high-neck sleeveless top, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA03",
@@ -14203,7 +14203,7 @@ const PROMPT_CATALOG = {
           "예쁜선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, low rear three-quarter knee-up angle, hips and shoulders turned three-quarters away, head turned only slightly back over her near shoulder, both eyes visible, wearing a fitted black long-sleeve pleated dress falling just above the knee with a cobalt-blue hair ribbon, sheer black stockings and black loafers, both feet planted together, one hand lightly smoothing her skirt hem down, the other hand at her side, faint rosy blush, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, low rear three-quarter knee-up angle, hips and shoulders turned three-quarters away, head turned only slightly back over her near shoulder, both eyes visible, wearing a fitted black long-sleeve pleated dress falling just above the knee with a cobalt-blue hair ribbon, sheer black stockings and black loafers, both feet planted together, one hand lightly smoothing her skirt hem down, the other hand at her side, faint rosy blush, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA05",
@@ -14215,7 +14215,7 @@ const PROMPT_CATALOG = {
           "NOA",
           "예쁜선화"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, seated on a solid cobalt-blue bar stool at a white cafe window bar on a rainy afternoon, both legs in front of the stool with feet on its footrest, cheek resting on her folded arms on the counter, wearing a loose smooth fine-gauge dove-grey crew-neck knit with no rib or cable pattern and high-waisted black jeans, a single latte cup standing by her right elbow beside an open notebook, drowsy half-lidded eyes and a faint pout, overcast window light, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, seated on a solid cobalt-blue bar stool at a white cafe window bar on a rainy afternoon, both legs in front of the stool with feet on its footrest, cheek resting on her folded arms on the counter, wearing a loose smooth fine-gauge dove-grey crew-neck knit with no rib or cable pattern and high-waisted black jeans, a single latte cup standing by her right elbow beside an open notebook, drowsy half-lidded eyes and a faint pout, overcast window light, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA06",
@@ -14227,7 +14227,7 @@ const PROMPT_CATALOG = {
           "NOA",
           "예쁜선화"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, standing in a sunny laundry room beside a cobalt-blue washing machine, she playfully tugs the collar of her smooth fine-gauge white turtleneck knit with no rib or cable pattern up over her nose with both hands, one eye peeking out above it, the knit tucked into high-waisted light-wash straight jeans, side angle, bright window light, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, standing in a sunny laundry room beside a cobalt-blue washing machine, she playfully tugs the collar of her smooth fine-gauge white turtleneck knit with no rib or cable pattern up over her nose with both hands, one eye peeking out above it, the knit tucked into high-waisted light-wash straight jeans, side angle, bright window light, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA07",
@@ -14241,7 +14241,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, viewed through a half-open walk-in closet door, a silk scarf slung over the closet handle, she sits on a solid cobalt-blue velvet bench among fallen hangers, both legs in front of the bench crossed at the ankle, feet on the floor, wearing a fully buttoned cream silk blouse and a black knee-length pleated skirt, one hand gripping the bench edge, the other holding a hanger at her side, tousled hair, eyes darting toward the gap in surprise, a strip of cool moonlight across the floor, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, viewed through a half-open walk-in closet door, a silk scarf slung over the closet handle, she sits on a solid cobalt-blue velvet bench among fallen hangers, both legs in front of the bench crossed at the ankle, feet on the floor, wearing a fully buttoned cream silk blouse and a black knee-length pleated skirt, one hand gripping the bench edge, the other holding a hanger at her side, tousled hair, eyes darting toward the gap in surprise, a strip of cool moonlight across the floor, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA08",
@@ -14255,7 +14255,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, on a windswept seaside boardwalk pier, wearing a fully buttoned white linen shirt tucked into high-waisted cobalt-blue wide-leg linen trousers and white sneakers, both feet planted mid-step on the boards, she reaches back with one hand as a gust sends her sun hat tumbling away behind her, the other hand holding her hair from her face, low side angle, flustered pout, hazy golden sunset, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, on a windswept seaside boardwalk pier, wearing a fully buttoned white linen shirt tucked into high-waisted cobalt-blue wide-leg linen trousers and white sneakers, both feet planted mid-step on the boards, she reaches back with one hand as a gust sends her sun hat tumbling away behind her, the other hand holding her hair from her face, low side angle, flustered pout, hazy golden sunset, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA09",
@@ -14268,7 +14268,7 @@ const PROMPT_CATALOG = {
           "예쁜선화",
           "일상"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, an empty glass-walled meeting room at dusk, she stands beside the long table in a fully buttoned white blouse and a black knee-length pencil skirt, both feet together in black pumps, smoothing her skirt with one hand while the other fixes a dangling earring, a cobalt-blue ID lanyard around her neck, a tired relieved end-of-day smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, an empty glass-walled meeting room at dusk, she stands beside the long table in a fully buttoned white blouse and a black knee-length pencil skirt, both feet together in black pumps, smoothing her skirt with one hand while the other fixes a dangling earring, a cobalt-blue ID lanyard around her neck, a tired relieved end-of-day smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA10",
@@ -14282,7 +14282,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, high corner angle, a supply closet door ajar, she steps out sideways with her back to the door frame, wearing a white office shirt worn completely open on both shoulders over a fitted opaque cobalt-blue high-neck sleeveless top and a fitted black knee-length pencil skirt, a box of printer paper held at her hip in one hand, the other hand on the door frame, both feet in black pumps on the threshold, flushed face with a startled innocent blink at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, high corner angle, a supply closet door ajar, she steps out sideways with her back to the door frame, wearing a white office shirt worn completely open on both shoulders over a fitted opaque cobalt-blue high-neck sleeveless top and a fitted black knee-length pencil skirt, a box of printer paper held at her hip in one hand, the other hand on the door frame, both feet in black pumps on the threshold, flushed face with a startled innocent blink at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA11",
@@ -14296,7 +14296,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, sitting sideways on a solid cobalt-blue upholstered bench framed against a glowing paper shoji panel so her figure reads as a smooth dark silhouette, knees drawn up with both feet flat on the bench, arms wrapped around her shins, wearing a buttoned smooth fine-gauge charcoal cardigan with no rib or cable pattern over a black crew-neck top and black wide-leg trousers, seen from a high angle across the room, chin on her knees, head turned slightly toward the viewer with a quiet smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, sitting sideways on a solid cobalt-blue upholstered bench framed against a glowing paper shoji panel so her figure reads as a smooth dark silhouette, knees drawn up with both feet flat on the bench, arms wrapped around her shins, wearing a buttoned smooth fine-gauge charcoal cardigan with no rib or cable pattern over a black crew-neck top and black wide-leg trousers, seen from a high angle across the room, chin on her knees, head turned slightly toward the viewer with a quiet smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA12",
@@ -14309,7 +14309,7 @@ const PROMPT_CATALOG = {
           "예쁜선화",
           "일상"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, seen from outside the rain-streaked rear window of a taxi under pink and cobalt-blue neon signs, she leans close to the fogged glass from inside with both palms flat on it, wearing a crisp white button-up shirt buttoned to the collar under a cobalt-blue blazer and high-waisted black trousers, cheek near the glass and her breath clouding it, rosy cheeks, bright curious eyes and a soft smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, seen from outside the rain-streaked rear window of a taxi under pink and cobalt-blue neon signs, she leans close to the fogged glass from inside with both palms flat on it, wearing a crisp white button-up shirt buttoned to the collar under a cobalt-blue blazer and high-waisted black trousers, cheek near the glass and her breath clouding it, rosy cheeks, bright curious eyes and a soft smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA13",
@@ -14323,7 +14323,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, standing in the doorway of a dark room wearing an oversized white button-up shirt worn completely open on both shoulders over a fitted opaque white high-neck sleeveless top and high-waisted white wide-leg linen trousers, both feet planted on the threshold, backlit by a brilliant shaft of golden sunset light, the intense halo glow and lens flare turning her figure into a bright silhouette, one hand resting on the cobalt-blue door frame, the other at her side, head tilted with a soft dreamy smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, standing in the doorway of a dark room wearing an oversized white button-up shirt worn completely open on both shoulders over a fitted opaque white high-neck sleeveless top and high-waisted white wide-leg linen trousers, both feet planted on the threshold, backlit by a brilliant shaft of golden sunset light, the intense halo glow and lens flare turning her figure into a bright silhouette, one hand resting on the cobalt-blue door frame, the other at her side, head tilted with a soft dreamy smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA14",
@@ -14337,7 +14337,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, peeking around a hotel room door left ajar, one hand holding the door edge and the other holding a cobalt-blue key card at her side, wearing a white collared blouse with the top two buttons undone showing collarbone and a shallow hint of cleavage over a smooth opaque white high-coverage top, tucked into high-waisted black trousers, warm golden corridor light, one eyebrow raised and lips pursed in a teasing scolding look at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, peeking around a hotel room door left ajar, one hand holding the door edge and the other holding a cobalt-blue key card at her side, wearing a white collared blouse with the top two buttons undone showing collarbone and a shallow hint of cleavage over a smooth opaque white high-coverage top, tucked into high-waisted black trousers, warm golden corridor light, one eyebrow raised and lips pursed in a teasing scolding look at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA15",
@@ -14351,7 +14351,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, a rolling cobalt-blue suitcase with a trench coat draped over it in a hotel hallway beside an open door, high-angle view, she leans her shoulder in the doorway, wearing a cream button-front shirt dress falling to mid-calf with the top two buttons undone showing collarbone and a shallow hint of cleavage over a smooth opaque cream high-coverage top, both legs crossed at the ankles in black loafers, one hand resting at her collar, the other on the door frame, flushed cheeks and a playful giggle, cool morning light, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, a rolling cobalt-blue suitcase with a trench coat draped over it in a hotel hallway beside an open door, high-angle view, she leans her shoulder in the doorway, wearing a cream button-front shirt dress falling to mid-calf with the top two buttons undone showing collarbone and a shallow hint of cleavage over a smooth opaque cream high-coverage top, both legs crossed at the ankles in black loafers, one hand resting at her collar, the other on the door frame, flushed cheeks and a playful giggle, cool morning light, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA16",
@@ -14365,7 +14365,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, reclining on her side on a tatami floor in the afternoon, propped on one elbow on a solid cobalt-blue floor cushion, wearing a fitted white crew-neck long-sleeve tee and high-waisted black wide-leg trousers, both legs extended along the tatami and crossed at the ankle, hips and shoulders turned three-quarters away, head turned only slightly back over her near shoulder, both eyes visible, sleepy flushed eyes, a closed paper fan and a small teapot on a low table beside her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, reclining on her side on a tatami floor in the afternoon, propped on one elbow on a solid cobalt-blue floor cushion, wearing a fitted white crew-neck long-sleeve tee and high-waisted black wide-leg trousers, both legs extended along the tatami and crossed at the ankle, hips and shoulders turned three-quarters away, head turned only slightly back over her near shoulder, both eyes visible, sleepy flushed eyes, a closed paper fan and a small teapot on a low table beside her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA17",
@@ -14378,7 +14378,7 @@ const PROMPT_CATALOG = {
           "예쁜선화",
           "일상"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, low-angle side view on a narrow balcony with a cobalt-blue railing, she leans on the railing with both hands, wearing a loose smooth fine-gauge oatmeal crew-neck knit with no rib or cable pattern and high-waisted charcoal wide-leg trousers, hips and shoulders turned three-quarters away, head turned only slightly back over her near shoulder, both eyes visible, sleepy half-closed eyes, rosy cheeks, a soft smile and wind-tousled strands across her face, a pale dawn sky behind her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, low-angle side view on a narrow balcony with a cobalt-blue railing, she leans on the railing with both hands, wearing a loose smooth fine-gauge oatmeal crew-neck knit with no rib or cable pattern and high-waisted charcoal wide-leg trousers, hips and shoulders turned three-quarters away, head turned only slightly back over her near shoulder, both eyes visible, sleepy half-closed eyes, rosy cheeks, a soft smile and wind-tousled strands across her face, a pale dawn sky behind her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA18",
@@ -14392,7 +14392,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, worm's-eye POV from a reclined exam chair without extreme foreshortening, she leans in over the viewer in a pastel pink knee-length nurse cosplay dress zipped up to the collar with a heart-shaped zipper pull, a white nurse cap pinned askew, a cobalt-blue stethoscope around her neck, lace-trimmed white stockings, a clipboard held at her hip in one hand, the other hand resting on the chair arm, beaming down with a sweet teasing smile and flushed cheeks, a round overhead exam lamp glowing behind her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, worm's-eye POV from a reclined exam chair without extreme foreshortening, she leans in over the viewer in a pastel pink knee-length nurse cosplay dress zipped up to the collar with a heart-shaped zipper pull, a white nurse cap pinned askew, a cobalt-blue stethoscope around her neck, lace-trimmed white stockings, a clipboard held at her hip in one hand, the other hand resting on the chair arm, beaming down with a sweet teasing smile and flushed cheeks, a round overhead exam lamp glowing behind her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA19",
@@ -14405,7 +14405,7 @@ const PROMPT_CATALOG = {
           "예쁜선화",
           "일상"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, sitting on a fluffy white rug beside a cobalt-blue floor cushion, both legs bent to one side with both feet visible beside her, a giant plush teddy bear sitting next to her with one arm around its shoulders, her cheek leaning against the bear's head with a shy sideways smile, wearing a buttoned smooth fine-gauge white cardigan with no rib or cable pattern over a cobalt-blue crew-neck tee and high-waisted light-wash jeans, other hand resting on her knee, soft afternoon glow, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, sitting on a fluffy white rug beside a cobalt-blue floor cushion, both legs bent to one side with both feet visible beside her, a giant plush teddy bear sitting next to her with one arm around its shoulders, her cheek leaning against the bear's head with a shy sideways smile, wearing a buttoned smooth fine-gauge white cardigan with no rib or cable pattern over a cobalt-blue crew-neck tee and high-waisted light-wash jeans, other hand resting on her knee, soft afternoon glow, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA20",
@@ -14419,7 +14419,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, over-the-shoulder view as she kneels on a solid white sofa seat with both knees on the cushion and her forearms resting along the cobalt-blue sofa backrest, hips and shoulders turned three-quarters away, head turned only slightly back over her near shoulder, both eyes visible, wearing a smooth fine-gauge pale-pink crew-neck knit with no rib or cable pattern and high-waisted grey wide-leg trousers, eyes half-closed in a sleepy yawn, rosy cheeks, messy strands across her neck, soft grey morning light through the window, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, over-the-shoulder view as she kneels on a solid white sofa seat with both knees on the cushion and her forearms resting along the cobalt-blue sofa backrest, hips and shoulders turned three-quarters away, head turned only slightly back over her near shoulder, both eyes visible, wearing a smooth fine-gauge pale-pink crew-neck knit with no rib or cable pattern and high-waisted grey wide-leg trousers, eyes half-closed in a sleepy yawn, rosy cheeks, messy strands across her neck, soft grey morning light through the window, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA21",
@@ -14433,7 +14433,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, seen from above, sitting on a solid cobalt-blue bench beside a fairground duck-fishing game booth, both legs in front of the bench crossed at the ankle, feet in white sneakers on the ground, wearing a fully buttoned white short-sleeve shirt and a black knee-length pleated skirt, a single yellow rubber duck prize perched on her knee under one hand, the other hand resting on the bench, giggling at the viewer, string lights overhead, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, seen from above, sitting on a solid cobalt-blue bench beside a fairground duck-fishing game booth, both legs in front of the bench crossed at the ankle, feet in white sneakers on the ground, wearing a fully buttoned white short-sleeve shirt and a black knee-length pleated skirt, a single yellow rubber duck prize perched on her knee under one hand, the other hand resting on the bench, giggling at the viewer, string lights overhead, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA22",
@@ -14447,7 +14447,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, POV as she perches on the edge of a dark walnut desk facing the viewer, both legs in front of the desk edge crossed at the knee, one heel touching the floor, looping a loosened cobalt-blue necktie around her left wrist, wearing a smooth fine-gauge cream turtleneck knit with no rib or cable pattern and a black knee-length pencil skirt under a long camel coat draped over her shoulders, a single white coffee mug in her right hand, sly amused smile, soft overcast window light, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, POV as she perches on the edge of a dark walnut desk facing the viewer, both legs in front of the desk edge crossed at the knee, one heel touching the floor, looping a loosened cobalt-blue necktie around her left wrist, wearing a smooth fine-gauge cream turtleneck knit with no rib or cable pattern and a black knee-length pencil skirt under a long camel coat draped over her shoulders, a single white coffee mug in her right hand, sly amused smile, soft overcast window light, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA23",
@@ -14460,7 +14460,7 @@ const PROMPT_CATALOG = {
           "예쁜선화",
           "일상"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, high-angle view over a glass reception counter at closing time, she leans forward on her elbows with her cheek against a stack of cobalt-blue folders and the fingers of one hand tangled in a fallen phone cord, the other hand resting flat on the counter, thin-rimmed glasses hanging from one ear, a fully buttoned silk blouse and a black knee-length pencil skirt, rosy cheeks, sleepy half-lidded eyes and a tired little smile, business cards and a pen stand scattered beside her elbow, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, high-angle view over a glass reception counter at closing time, she leans forward on her elbows with her cheek against a stack of cobalt-blue folders and the fingers of one hand tangled in a fallen phone cord, the other hand resting flat on the counter, thin-rimmed glasses hanging from one ear, a fully buttoned silk blouse and a black knee-length pencil skirt, rosy cheeks, sleepy half-lidded eyes and a tired little smile, business cards and a pen stand scattered beside her elbow, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA24",
@@ -14473,7 +14473,7 @@ const PROMPT_CATALOG = {
           "예쁜선화",
           "일상"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, from a low angle beside a rain-streaked window, she presses her forearm to the cool glass and rests her forehead against it, her breath fogging the pane, a faint wistful smile, dreamy faraway eyes, a loose strand across her cheek, wearing a smooth fine-gauge white turtleneck knit with no rib or cable pattern and high-waisted cobalt-blue wide-leg trousers, other hand resting at her waist, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, from a low angle beside a rain-streaked window, she presses her forearm to the cool glass and rests her forehead against it, her breath fogging the pane, a faint wistful smile, dreamy faraway eyes, a loose strand across her cheek, wearing a smooth fine-gauge white turtleneck knit with no rib or cable pattern and high-waisted cobalt-blue wide-leg trousers, other hand resting at her waist, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA25",
@@ -14487,7 +14487,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, side view at dusk in the maple garden of a mountain inn, she stands at a low stone wall with one forearm resting along its top and her cheek on her other hand, wearing a cobalt-blue haori jacket over a fully closed white crew-neck top and high-waisted grey wide-leg trousers, both feet planted on the gravel path, half-lidded eyes with a teasing smile, red maple leaves drifting through the air, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, side view at dusk in the maple garden of a mountain inn, she stands at a low stone wall with one forearm resting along its top and her cheek on her other hand, wearing a cobalt-blue haori jacket over a fully closed white crew-neck top and high-waisted grey wide-leg trousers, both feet planted on the gravel path, half-lidded eyes with a teasing smile, red maple leaves drifting through the air, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA26",
@@ -14500,7 +14500,7 @@ const PROMPT_CATALOG = {
           "예쁜선화",
           "공부"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, waist-up three-quarter side view, leaning her left elbow on a stack of books to her left, she lays a sideways peace sign across her forehead with her right hand and a winking tongue-out grin, wearing a buttoned smooth fine-gauge cobalt-blue crew-neck cardigan with no rib or cable pattern and a high-waisted beige knee-length pleated skirt, a pencil tucked behind her right ear, mischievous study-break energy, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, waist-up three-quarter side view, leaning her left elbow on a stack of books to her left, she lays a sideways peace sign across her forehead with her right hand and a winking tongue-out grin, wearing a buttoned smooth fine-gauge cobalt-blue crew-neck cardigan with no rib or cable pattern and a high-waisted beige knee-length pleated skirt, a pencil tucked behind her right ear, mischievous study-break energy, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA-D01",
@@ -14516,7 +14516,7 @@ const PROMPT_CATALOG = {
           "일상",
           "서점"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level three-quarter upper body portrait in a quiet independent bookstore, she pulls a cobalt-blue hardcover from a tall wooden shelf with her right hand while her left hand holds a small stack of paperbacks at her side, wearing a smooth fine-gauge cream crew-neck knit with no rib or cable pattern and high-waisted black wide-leg trousers, absorbed calm expression, soft warm shop light, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level three-quarter upper body portrait in a quiet independent bookstore, she pulls a cobalt-blue hardcover from a tall wooden shelf with her right hand while her left hand holds a small stack of paperbacks at her side, wearing a smooth fine-gauge cream crew-neck knit with no rib or cable pattern and high-waisted black wide-leg trousers, absorbed calm expression, soft warm shop light, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA-D02",
@@ -14532,7 +14532,7 @@ const PROMPT_CATALOG = {
           "일상",
           "횡단보도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body street shot on a rainy city crosswalk, she walks across the white stripes holding a cobalt-blue umbrella upright in her right hand above her head, left hand holding a tote bag at her side, wearing a belted beige trench coat closed to the collar over black straight-leg trousers and black rain boots, both feet visible mid-stride on the wet stripes, crisp diagonal rain accent lines, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body street shot on a rainy city crosswalk, she walks across the white stripes holding a cobalt-blue umbrella upright in her right hand above her head, left hand holding a tote bag at her side, wearing a belted beige trench coat closed to the collar over black straight-leg trousers and black rain boots, both feet visible mid-stride on the wet stripes, crisp diagonal rain accent lines, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA-D03",
@@ -14548,7 +14548,7 @@ const PROMPT_CATALOG = {
           "일상",
           "레코드샵"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level upper body portrait in a small record shop, she flips through a crate of vinyl albums with both hands, one cobalt-blue record sleeve lifted slightly from the row, wearing a black denim jacket over a fitted white crew-neck tee and high-waisted blue jeans, over-ear headphones resting around her neck, small focused smile, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level upper body portrait in a small record shop, she flips through a crate of vinyl albums with both hands, one cobalt-blue record sleeve lifted slightly from the row, wearing a black denim jacket over a fitted white crew-neck tee and high-waisted blue jeans, over-ear headphones resting around her neck, small focused smile, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA-D04",
@@ -14564,7 +14564,7 @@ const PROMPT_CATALOG = {
           "일상",
           "페리"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body shot on the open deck of a ferry, she stands at the white railing with both hands resting on it, wearing a cobalt-blue fully zipped windbreaker over a white crew-neck top, high-waisted cream wide-leg trousers and white sneakers, both feet planted on the deck, hair lifted by the sea breeze, gulls and a distant harbor behind her, relaxed squint into the wind, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body shot on the open deck of a ferry, she stands at the white railing with both hands resting on it, wearing a cobalt-blue fully zipped windbreaker over a white crew-neck top, high-waisted cream wide-leg trousers and white sneakers, both feet planted on the deck, hair lifted by the sea breeze, gulls and a distant harbor behind her, relaxed squint into the wind, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA-D05",
@@ -14580,7 +14580,7 @@ const PROMPT_CATALOG = {
           "일상",
           "꽃시장"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level three-quarter upper body portrait at an early-morning flower market, she cradles a bundle of cobalt-blue hydrangeas in her left arm at her side and touches a petal with her right fingertips, wearing a fully buttoned white linen shirt and high-waisted olive knee-length skirt, buckets of tulips and eucalyptus around her, gentle pleased smile, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level three-quarter upper body portrait at an early-morning flower market, she cradles a bundle of cobalt-blue hydrangeas in her left arm at her side and touches a petal with her right fingertips, wearing a fully buttoned white linen shirt and high-waisted olive knee-length skirt, buckets of tulips and eucalyptus around her, gentle pleased smile, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA-D06",
@@ -14596,7 +14596,7 @@ const PROMPT_CATALOG = {
           "일상",
           "옥상"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body shot on a sunny apartment rooftop, she pins a cobalt-blue striped pillowcase to a laundry line with both hands raised to shoulder height, a wicker basket on the ground beside her feet, wearing a smooth fine-gauge white crew-neck knit with no rib or cable pattern, high-waisted light-wash straight jeans and canvas sneakers, both feet planted on the rooftop tiles, breezy clear sky, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body shot on a sunny apartment rooftop, she pins a cobalt-blue striped pillowcase to a laundry line with both hands raised to shoulder height, a wicker basket on the ground beside her feet, wearing a smooth fine-gauge white crew-neck knit with no rib or cable pattern, high-waisted light-wash straight jeans and canvas sneakers, both feet planted on the rooftop tiles, breezy clear sky, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA-D07",
@@ -14612,7 +14612,7 @@ const PROMPT_CATALOG = {
           "일상",
           "갤러리"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body shot in a minimal white art gallery, she stands a few steps back from a large abstract cobalt-blue painting, hands clasped loosely behind her back, wearing a tailored black blazer buttoned over a white crew-neck top and a black ankle-length pleated skirt with black loafers, both feet together on the polished floor, quiet thoughtful profile, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body shot in a minimal white art gallery, she stands a few steps back from a large abstract cobalt-blue painting, hands clasped loosely behind her back, wearing a tailored black blazer buttoned over a white crew-neck top and a black ankle-length pleated skirt with black loafers, both feet together on the polished floor, quiet thoughtful profile, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA-D08",
@@ -14628,7 +14628,7 @@ const PROMPT_CATALOG = {
           "일상",
           "플랫폼"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body shot on a train platform, she stands beside a small cobalt-blue rolling suitcase with her right hand on its handle and her left hand holding a paper ticket, wearing a camel wool coat buttoned closed over a black turtleneck top and black straight-leg trousers with ankle boots, both feet planted behind the yellow safety line, checking the departure board above with a calm look, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body shot on a train platform, she stands beside a small cobalt-blue rolling suitcase with her right hand on its handle and her left hand holding a paper ticket, wearing a camel wool coat buttoned closed over a black turtleneck top and black straight-leg trousers with ankle boots, both feet planted behind the yellow safety line, checking the departure board above with a calm look, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA-D09",
@@ -14644,7 +14644,7 @@ const PROMPT_CATALOG = {
           "일상",
           "베이커리"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level upper body portrait inside a cozy bakery, she holds a paper bag with a baguette poking out in her left arm and points at a pastry in the glass showcase with her right hand, wearing a cobalt-blue cardigan buttoned closed over a white crew-neck tee and high-waisted black jeans, warm bread-scented light and a cheerful curious smile, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level upper body portrait inside a cozy bakery, she holds a paper bag with a baguette poking out in her left arm and points at a pastry in the glass showcase with her right hand, wearing a cobalt-blue cardigan buttoned closed over a white crew-neck tee and high-waisted black jeans, warm bread-scented light and a cheerful curious smile, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA-D10",
@@ -14660,7 +14660,7 @@ const PROMPT_CATALOG = {
           "일상",
           "작업실"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level front upper body portrait at a tidy studio desk, she sits on a solid black desk chair, both legs under the desk with feet on the floor, sketching on a pad with a pencil in her right hand while her left hand steadies the paper, a cobalt-blue desk lamp angled over the page, wearing a fully buttoned light-grey work shirt and high-waisted navy trousers, focused calm eyes looking up at the viewer, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level front upper body portrait at a tidy studio desk, she sits on a solid black desk chair, both legs under the desk with feet on the floor, sketching on a pad with a pencil in her right hand while her left hand steadies the paper, a cobalt-blue desk lamp angled over the page, wearing a fully buttoned light-grey work shirt and high-waisted navy trousers, focused calm eyes looking up at the viewer, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA-D11",
@@ -14676,7 +14676,7 @@ const PROMPT_CATALOG = {
           "일상",
           "가을공원"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body shot on a park path covered in fallen ginkgo leaves, she walks toward the camera with a cobalt-blue wool scarf wrapped around her neck, hands tucked in the pockets of a buttoned charcoal wool coat, over a black knee-length pleated skirt, black tights and brown loafers, both feet visible mid-step among the leaves, soft autumn light, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body shot on a park path covered in fallen ginkgo leaves, she walks toward the camera with a cobalt-blue wool scarf wrapped around her neck, hands tucked in the pockets of a buttoned charcoal wool coat, over a black knee-length pleated skirt, black tights and brown loafers, both feet visible mid-step among the leaves, soft autumn light, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA-D12",
@@ -14692,7 +14692,7 @@ const PROMPT_CATALOG = {
           "일상",
           "편의점"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level three-quarter upper body portrait in a brightly lit convenience store at night, she stands at the open drink cooler holding a single cobalt-blue bottle of sparkling water in her right hand, left hand resting on the cooler door, wearing an oversized black zip-up hoodie zipped to the chest over a white crew-neck tee and grey jogger trousers, thoughtful pout, cool fluorescent glow, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level three-quarter upper body portrait in a brightly lit convenience store at night, she stands at the open drink cooler holding a single cobalt-blue bottle of sparkling water in her right hand, left hand resting on the cooler door, wearing an oversized black zip-up hoodie zipped to the chest over a white crew-neck tee and grey jogger trousers, thoughtful pout, cool fluorescent glow, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA-D13",
@@ -14708,7 +14708,7 @@ const PROMPT_CATALOG = {
           "일상",
           "계단"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body shot seated on pale grey marble museum stairs, both feet on the step below, knees together, a closed cobalt-blue exhibition catalogue resting on her lap under her right hand, left hand flat on the step beside her, wearing a fully buttoned black wool coat over a white crew-neck top and dark straight-leg trousers with black loafers, relaxed soft smile at the viewer, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body shot seated on pale grey marble museum stairs, both feet on the step below, knees together, a closed cobalt-blue exhibition catalogue resting on her lap under her right hand, left hand flat on the step beside her, wearing a fully buttoned black wool coat over a white crew-neck top and dark straight-leg trousers with black loafers, relaxed soft smile at the viewer, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA-D14",
@@ -14724,7 +14724,7 @@ const PROMPT_CATALOG = {
           "일상",
           "자전거"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body shot on a riverside path, she walks beside a cobalt-blue city bicycle, right hand on its handlebar and left hand holding a small handbag at her side, the bicycle beside her not in front of her body, wearing a fully buttoned white oxford shirt, high-waisted khaki wide-leg trousers and white sneakers, both feet visible mid-step, breezy afternoon light, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body shot on a riverside path, she walks beside a cobalt-blue city bicycle, right hand on its handlebar and left hand holding a small handbag at her side, the bicycle beside her not in front of her body, wearing a fully buttoned white oxford shirt, high-waisted khaki wide-leg trousers and white sneakers, both feet visible mid-step, breezy afternoon light, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA-D15",
@@ -14740,7 +14740,7 @@ const PROMPT_CATALOG = {
           "일상",
           "테일러샵"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level front upper body portrait inside a tailor shop, she stands before a tall mirror trying on a half-finished cobalt-blue tailored jacket with white basting stitches, buttoned closed over a white crew-neck top, high-waisted black trousers below, both arms slightly raised at her sides as a tape measure hangs from the jacket shoulder, pleased composed expression, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level front upper body portrait inside a tailor shop, she stands before a tall mirror trying on a half-finished cobalt-blue tailored jacket with white basting stitches, buttoned closed over a white crew-neck top, high-waisted black trousers below, both arms slightly raised at her sides as a tape measure hangs from the jacket shoulder, pleased composed expression, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "SR-PN34",
@@ -14758,7 +14758,7 @@ const PROMPT_CATALOG = {
           "눈",
           "클로즈업"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, Close on her face with a black folding fan held open across the lower half, only her eyes and brows visible above the fan, one eye narrowed and the other wide, a thin silver ear chain catching the light, her hair falling over the fan edge, the fan ribs casting fine shadow lines across her forehead, tasteful non-explicit framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, Close on her face with a black folding fan held open across the lower half, only her eyes and brows visible above the fan, one eye narrowed and the other wide, a thin silver ear chain catching the light, her hair falling over the fan edge, the fan ribs casting fine shadow lines across her forehead, tasteful non-explicit framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       }
     ],
     "vera": [
@@ -14774,7 +14774,7 @@ const PROMPT_CATALOG = {
           "전신",
           "앉은자세"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, full body editorial illustration sitting gracefully on a solid emerald-green modern acrylic chair, both legs clearly in front of the chair, crossed at the knee, feet on the floor, hands resting lightly on her top knee, wearing a smooth fine-gauge ivory crew-neck knit with no rib or cable pattern, a black tailored mid-thigh mini skirt and black pointed heels, serene direct gaze, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, full body editorial illustration sitting gracefully on a solid emerald-green modern acrylic chair, both legs clearly in front of the chair, crossed at the knee, feet on the floor, hands resting lightly on her top knee, wearing a smooth fine-gauge ivory crew-neck knit with no rib or cable pattern, a black tailored mid-thigh mini skirt and black pointed heels, serene direct gaze, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERA04",
@@ -14788,7 +14788,7 @@ const PROMPT_CATALOG = {
           "클로즈업",
           "주얼리"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, intimate eye-level beauty close-up portrait tilting her head slightly so her earrings catch crisp white highlights, delicate ink lashes, soft poised half-smile, clean black halter neckline, a thin emerald-green accent line sweeping behind her, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, intimate eye-level beauty close-up portrait tilting her head slightly so her earrings catch crisp white highlights, delicate ink lashes, soft poised half-smile, clean black halter neckline, a thin emerald-green accent line sweeping behind her, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERA03",
@@ -14802,7 +14802,7 @@ const PROMPT_CATALOG = {
           "뒤돌아보기",
           "드레스"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, three-quarter rear-angle upper body view, hips and shoulders turned three-quarters away, head turned only slightly back over her near shoulder, both eyes visible, looking gracefully at the camera, wearing a sleek black satin midi dress with a high closed back, cap sleeves and an emerald-green satin sash at the waist, her hair falling smoothly over her far shoulder, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, three-quarter rear-angle upper body view, hips and shoulders turned three-quarters away, head turned only slightly back over her near shoulder, both eyes visible, looking gracefully at the camera, wearing a sleek black satin midi dress with a high closed back, cap sleeves and an emerald-green satin sash at the waist, her hair falling smoothly over her far shoulder, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERA05",
@@ -14816,7 +14816,7 @@ const PROMPT_CATALOG = {
           "전신",
           "워킹"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, eye-level full body walking pose stepping smoothly forward, left foot forward and right heel lifting behind, wearing a sleeveless smooth fine-gauge black turtleneck knit with no rib or cable pattern tucked into a crisp emerald-green pleated mini skirt, sheer black tights and glossy black heels, a slim black leather handbag held at her side in her left hand, right arm swinging naturally, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body walking pose stepping smoothly forward, left foot forward and right heel lifting behind, wearing a sleeveless smooth fine-gauge black turtleneck knit with no rib or cable pattern tucked into a crisp emerald-green pleated mini skirt, sheer black tights and glossy black heels, a slim black leather handbag held at her side in her left hand, right arm swinging naturally, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERA20",
@@ -14830,7 +14830,7 @@ const PROMPT_CATALOG = {
           "선글라스",
           "클로즈업"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, editorial shoulder-up close-up portrait resting slim black cat-eye sunglasses with emerald-green tinted lenses lightly on the bridge of her nose with her right fingertips while peeking over the frames, her earrings gleaming against pure white negative space, black high crew-neck top, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, editorial shoulder-up close-up portrait resting slim black cat-eye sunglasses with emerald-green tinted lenses lightly on the bridge of her nose with her right fingertips while peeking over the frames, her earrings gleaming against pure white negative space, black high crew-neck top, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERA14",
@@ -14844,7 +14844,7 @@ const PROMPT_CATALOG = {
           "전신",
           "케이프"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, eye-level full body high-fashion illustration standing tall from head to boots, feet planted slightly apart, wearing a structured emerald-green cropped cape coat over a fitted long-sleeve black turtleneck mini dress and sleek white heeled ankle boots, both hands resting at her sides, clean architectural ink lines, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body high-fashion illustration standing tall from head to boots, feet planted slightly apart, wearing a structured emerald-green cropped cape coat over a fitted long-sleeve black turtleneck mini dress and sleek white heeled ankle boots, both hands resting at her sides, clean architectural ink lines, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERA16",
@@ -14858,7 +14858,7 @@ const PROMPT_CATALOG = {
           "베스트",
           "무릎샷"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, eye-level three-quarter standing portrait wearing a crisp white collared shirt fully buttoned under a fitted cropped emerald-green tailored twill vest and a black pleated mini skirt, holding a slim hardcover book at her side in her right hand, left hand resting at her waist, refined poised expression, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level three-quarter standing portrait wearing a crisp white collared shirt fully buttoned under a fitted cropped emerald-green tailored twill vest and a black pleated mini skirt, holding a slim hardcover book at her side in her right hand, left hand resting at her waist, refined poised expression, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERA22",
@@ -14872,7 +14872,7 @@ const PROMPT_CATALOG = {
           "전신",
           "점프슈트"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, clean eye-level full body fashion editorial standing pose facing forward, feet planted slightly apart, wearing a sleek fitted black halter-neck jumpsuit with mid-thigh shorts, a crisp emerald-green waist belt and emerald-green stiletto heels, one hand on her hip and the other relaxed at her side, effortless poised silhouette, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, clean eye-level full body fashion editorial standing pose facing forward, feet planted slightly apart, wearing a sleek fitted black halter-neck jumpsuit with mid-thigh shorts, a crisp emerald-green waist belt and emerald-green stiletto heels, one hand on her hip and the other relaxed at her side, effortless poised silhouette, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA04",
@@ -14885,7 +14885,7 @@ const PROMPT_CATALOG = {
           "예쁜선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, upper body shot from a low side angle beside a white lifeguard tower on a sunny beach, wearing a pale-green linen shirt worn fully open and knotted loosely at the waist, resting on both shoulders, over a fitted opaque emerald-green high-neck one-piece swimsuit with light-blue denim mid-thigh shorts, one hand resting on the tower railing and the other at her side, head tilted back with eyes closed as the sea breeze lifts her hair, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, upper body shot from a low side angle beside a white lifeguard tower on a sunny beach, wearing a pale-green linen shirt worn fully open and knotted loosely at the waist, resting on both shoulders, over a fitted opaque emerald-green high-neck one-piece swimsuit with light-blue denim mid-thigh shorts, one hand resting on the tower railing and the other at her side, head tilted back with eyes closed as the sea breeze lifts her hair, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERA19",
@@ -14899,7 +14899,7 @@ const PROMPT_CATALOG = {
           "뒤돌아보기",
           "전신"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, eye-level full body rear three-quarter walking pose, hips and shoulders turned three-quarters away, head turned only slightly back over her near shoulder, both eyes visible, left foot stepping forward, wearing a flowing belted ivory trench coat with emerald-green lapel lining over slim black ankle trousers and black heels, carrying a structured emerald-green leather mini bag in her right hand at her side, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body rear three-quarter walking pose, hips and shoulders turned three-quarters away, head turned only slightly back over her near shoulder, both eyes visible, left foot stepping forward, wearing a flowing belted ivory trench coat with emerald-green lapel lining over slim black ankle trousers and black heels, carrying a structured emerald-green leather mini bag in her right hand at her side, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERA21",
@@ -14913,7 +14913,7 @@ const PROMPT_CATALOG = {
           "앉은자세",
           "수트"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, eye-level three-quarter seated portrait perched gracefully on a solid emerald-green stool, both legs clearly in front of the stool, crossed at the knee, feet on the floor, wearing a sharp tailored cropped white blazer on both shoulders over a fitted opaque emerald high-neck sleeveless top with wide shoulders and high-waisted black tailored mid-thigh shorts, hands resting on her knee, composed direct gaze, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level three-quarter seated portrait perched gracefully on a solid emerald-green stool, both legs clearly in front of the stool, crossed at the knee, feet on the floor, wearing a sharp tailored cropped white blazer on both shoulders over a fitted opaque emerald high-neck sleeveless top with wide shoulders and high-waisted black tailored mid-thigh shorts, hands resting on her knee, composed direct gaze, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERA02",
@@ -14927,7 +14927,7 @@ const PROMPT_CATALOG = {
           "전신",
           "로우앵글"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, slight low-angle full body high-fashion standing pose from head to heels, feet planted apart in a runway stance, wearing a tailored cropped white blazer on both shoulders over a fitted emerald-green halter top, sharp white tailored mid-thigh shorts and emerald-green pointed-toe stiletto heels, hands relaxed at her sides, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, slight low-angle full body high-fashion standing pose from head to heels, feet planted apart in a runway stance, wearing a tailored cropped white blazer on both shoulders over a fitted emerald-green halter top, sharp white tailored mid-thigh shorts and emerald-green pointed-toe stiletto heels, hands relaxed at her sides, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERA08",
@@ -14941,7 +14941,7 @@ const PROMPT_CATALOG = {
           "측면",
           "보태니컬"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, clean side-profile close-up portrait framed by minimal hand-drawn emerald-green botanical leaf line accents on the pure white background, her hair swept smoothly behind her ear to show her earring, black crew-neck top, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, clean side-profile close-up portrait framed by minimal hand-drawn emerald-green botanical leaf line accents on the pure white background, her hair swept smoothly behind her ear to show her earring, black crew-neck top, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERA07",
@@ -14955,7 +14955,7 @@ const PROMPT_CATALOG = {
           "스카프",
           "일상"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, eye-level upper body portrait wearing a crisp fitted white button-down shirt with an emerald-green silk neck scarf tied neatly at the collar, tucked into high-waisted black wide-leg trousers, a single white ceramic espresso cup in her right hand at shoulder height, left hand at her side, calm refined expression, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level upper body portrait wearing a crisp fitted white button-down shirt with an emerald-green silk neck scarf tied neatly at the collar, tucked into high-waisted black wide-leg trousers, a single white ceramic espresso cup in her right hand at shoulder height, left hand at her side, calm refined expression, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERA11",
@@ -14969,7 +14969,7 @@ const PROMPT_CATALOG = {
           "로우앵글",
           "하이넥"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, slight low-angle three-quarter shot looking gently up at her confident stance, wearing a crisp white linen shirt worn fully open and resting on both shoulders over a fitted opaque emerald high-neck sleeveless top with wide shoulders, and a black tailored mini skirt, one hand on her hip and the other at her side, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, slight low-angle three-quarter shot looking gently up at her confident stance, wearing a crisp white linen shirt worn fully open and resting on both shoulders over a fitted opaque emerald high-neck sleeveless top with wide shoulders, and a black tailored mini skirt, one hand on her hip and the other at her side, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA01",
@@ -14982,7 +14982,7 @@ const PROMPT_CATALOG = {
           "예쁜선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, low-angle waist-up portrait leaning back against a sunlit bookshelf, wearing a pale blue oxford shirt with only the top button undone showing her collarbone, fully buttoned below and tucked into a high-waisted charcoal pencil skirt, tugging a loosened emerald-green necktie with one finger, other hand resting on the shelf, cool composed half-smile down at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, low-angle waist-up portrait leaning back against a sunlit bookshelf, wearing a pale blue oxford shirt with only the top button undone showing her collarbone, fully buttoned below and tucked into a high-waisted charcoal pencil skirt, tugging a loosened emerald-green necktie with one finger, other hand resting on the shelf, cool composed half-smile down at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERA15",
@@ -14996,7 +14996,7 @@ const PROMPT_CATALOG = {
           "클로즈업",
           "찻잔"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, intimate eye-level close-up portrait holding a single delicate emerald-green porcelain teacup in her right hand near her chin, calm gaze at the viewer, crisp white collared blouse, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, intimate eye-level close-up portrait holding a single delicate emerald-green porcelain teacup in her right hand near her chin, calm gaze at the viewer, crisp white collared blouse, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA03",
@@ -15009,7 +15009,7 @@ const PROMPT_CATALOG = {
           "예쁜선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, low side angle as she climbs a spiral staircase and turns toward the viewer, wearing a fitted emerald satin midi dress with a modest closed neckline and opaque black tights, one hand on the banister and the other smoothing the back of her hem, with a composed sidelong smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, low side angle as she climbs a spiral staircase and turns toward the viewer, wearing a fitted emerald satin midi dress with a modest closed neckline and opaque black tights, one hand on the banister and the other smoothing the back of her hem, with a composed sidelong smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERA18",
@@ -15023,7 +15023,7 @@ const PROMPT_CATALOG = {
           "베레모",
           "스웨터"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, eye-level upper body portrait wearing a minimalist ivory beret tilted gently over her hair, a smooth fine-gauge emerald-green turtleneck knit with no rib or cable pattern tucked into high-waisted black wide-leg trousers, gentle composed half-smile, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level upper body portrait wearing a minimalist ivory beret tilted gently over her hair, a smooth fine-gauge emerald-green turtleneck knit with no rib or cable pattern tucked into high-waisted black wide-leg trousers, gentle composed half-smile, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERA17",
@@ -15037,7 +15037,7 @@ const PROMPT_CATALOG = {
           "로우앵글",
           "전신"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, slight low-angle full body editorial standing pose from head to heels, feet planted slightly apart, wearing a sleek emerald-green silk mini dress with a modest closed crew neckline and cap sleeves, paired with black satin opera gloves and black pointed stiletto heels, one hand resting lightly on her hip, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, slight low-angle full body editorial standing pose from head to heels, feet planted slightly apart, wearing a sleek emerald-green silk mini dress with a modest closed crew neckline and cap sleeves, paired with black satin opera gloves and black pointed stiletto heels, one hand resting lightly on her hip, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERA10",
@@ -15051,7 +15051,7 @@ const PROMPT_CATALOG = {
           "무릎샷",
           "갤러리"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, eye-level three-quarter portrait standing beside subtle hand-drawn rectangular gallery frame lines on the white background, wearing a sleeveless smooth fine-gauge ivory turtleneck knit with no rib or cable pattern and high-waisted emerald-green tailored mid-thigh shorts, hands relaxed at her sides, cool poised gaze, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level three-quarter portrait standing beside subtle hand-drawn rectangular gallery frame lines on the white background, wearing a sleeveless smooth fine-gauge ivory turtleneck knit with no rib or cable pattern and high-waisted emerald-green tailored mid-thigh shorts, hands relaxed at her sides, cool poised gaze, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERA13",
@@ -15065,7 +15065,7 @@ const PROMPT_CATALOG = {
           "벨벳",
           "신규"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, eye-level upper body portrait facing directly forward with quiet elegance, wearing a cropped emerald-green velvet jacket on both shoulders over a smooth fine-gauge ivory crew-neck knit with no rib or cable pattern, tucked into high-waisted black wide-leg trousers, hands resting at her waist, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level upper body portrait facing directly forward with quiet elegance, wearing a cropped emerald-green velvet jacket on both shoulders over a smooth fine-gauge ivory crew-neck knit with no rib or cable pattern, tucked into high-waisted black wide-leg trousers, hands resting at her waist, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA02",
@@ -15078,7 +15078,7 @@ const PROMPT_CATALOG = {
           "예쁜선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, low-angle upper body portrait twisting to the side with both arms raised as she gathers her hair into a high ponytail, an emerald silk scrunchie looped on her wrist, wearing a fitted white halter crop top and low-rise light-blue jeans, eyes closed with a relaxed content smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, low-angle upper body portrait twisting to the side with both arms raised as she gathers her hair into a high ponytail, an emerald silk scrunchie looped on her wrist, wearing a fitted white halter crop top and low-rise light-blue jeans, eyes closed with a relaxed content smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERA09",
@@ -15092,7 +15092,7 @@ const PROMPT_CATALOG = {
           "전신",
           "코트"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, eye-level full body standing illustration, feet planted slightly apart, wearing a sleek belted emerald-green trench coat worn open over a smooth fine-gauge white crew-neck knit with no rib or cable pattern, a black mid-thigh mini skirt and tall black leather heeled boots, right hand tucked into her coat pocket, left hand at her side, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body standing illustration, feet planted slightly apart, wearing a sleek belted emerald-green trench coat worn open over a smooth fine-gauge white crew-neck knit with no rib or cable pattern, a black mid-thigh mini skirt and tall black leather heeled boots, right hand tucked into her coat pocket, left hand at her side, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERA01",
@@ -15106,7 +15106,7 @@ const PROMPT_CATALOG = {
           "정면",
           "셔츠"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, eye-level upper body portrait facing forward with an elegant composed expression, wearing a sleek fitted emerald-green satin blouse buttoned to the collar with clean crisp folds and a high-waisted black pencil mini skirt, one hand resting gently near her collarbone, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level upper body portrait facing forward with an elegant composed expression, wearing a sleek fitted emerald-green satin blouse buttoned to the collar with clean crisp folds and a high-waisted black pencil mini skirt, one hand resting gently near her collarbone, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERA12",
@@ -15120,7 +15120,7 @@ const PROMPT_CATALOG = {
           "클로즈업",
           "리본"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, eye-level shoulder-up portrait with her hair loosely half-tied with a crisp emerald-green satin ribbon, fingertips of her right hand brushing a strand near her cheek, gentle warm smile, ivory crew-neck blouse, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level shoulder-up portrait with her hair loosely half-tied with a crisp emerald-green satin ribbon, fingertips of her right hand brushing a strand near her cheek, gentle warm smile, ivory crew-neck blouse, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA05",
@@ -15133,7 +15133,7 @@ const PROMPT_CATALOG = {
           "예쁜선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, rear three-quarter view at a hotel vanity, she sits on a solid emerald velvet stool, both legs together in front of the stool, feet on the floor, lifting her long hair with one hand while the other rests on the vanity, the loose back laces of a long-sleeve silk corset gown hang untied over its fully closed opaque back panel, meeting the viewer's eyes in the vanity mirror with a soft expectant smile, inviting the viewer to tie the laces, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, rear three-quarter view at a hotel vanity, she sits on a solid emerald velvet stool, both legs together in front of the stool, feet on the floor, lifting her long hair with one hand while the other rests on the vanity, the loose back laces of a long-sleeve silk corset gown hang untied over its fully closed opaque back panel, meeting the viewer's eyes in the vanity mirror with a soft expectant smile, inviting the viewer to tie the laces, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA06",
@@ -15146,7 +15146,7 @@ const PROMPT_CATALOG = {
           "예쁜선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, low-angle view in a dim vintage dressing salon, reclining against the backrest of a solid emerald-green velvet chaise longue, left leg extended along the cushion, right knee bent with that foot flat on the cushion as both hands fasten the buckle of an ivory heel, wearing a white satin blouse with only the top button undone, fully buttoned below, high-waisted ivory satin wide-leg trousers and long satin gloves, watching the viewer over her raised knee with a knowing half-smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, low-angle view in a dim vintage dressing salon, reclining against the backrest of a solid emerald-green velvet chaise longue, left leg extended along the cushion, right knee bent with that foot flat on the cushion as both hands fasten the buckle of an ivory heel, wearing a white satin blouse with only the top button undone, fully buttoned below, high-waisted ivory satin wide-leg trousers and long satin gloves, watching the viewer over her raised knee with a knowing half-smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA07",
@@ -15160,7 +15160,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, low morning angle in a breakfast nook, sitting on a solid emerald-green cushioned bench, both legs clearly in front of the bench, crossed at the ankle, feet on the floor, wearing a white linen shirt buttoned up with the top button open, high-waisted black cropped trousers and a long black linen bistro apron tied at the back, a stack of honey-drizzled pancakes on the table, a honey dipper in her right hand over them, left hand resting on the table, coy smile at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, low morning angle in a breakfast nook, sitting on a solid emerald-green cushioned bench, both legs clearly in front of the bench, crossed at the ankle, feet on the floor, wearing a white linen shirt buttoned up with the top button open, high-waisted black cropped trousers and a long black linen bistro apron tied at the back, a stack of honey-drizzled pancakes on the table, a honey dipper in her right hand over them, left hand resting on the table, coy smile at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA08",
@@ -15174,7 +15174,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, close-up from a low angle on a breezy sunny balcony with emerald-green potted plants, wearing a fitted opaque short-sleeved white linen knee-length sundress, a single glass of iced lemonade raised in her right hand, condensation beading on it, left hand on the railing, eyes lifted to the viewer with a demure sidelong look and a rosy blush, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, close-up from a low angle on a breezy sunny balcony with emerald-green potted plants, wearing a fitted opaque short-sleeved white linen knee-length sundress, a single glass of iced lemonade raised in her right hand, condensation beading on it, left hand on the railing, eyes lifted to the viewer with a demure sidelong look and a rosy blush, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA09",
@@ -15188,7 +15188,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, sitting sideways on a solid emerald-green cushioned reading bench beside a tall bookshelf, knees bent with both feet flat on the cushion, a paperback resting against her knees and held open with both hands, wearing a smooth fine-gauge cream crew-neck knit with no rib or cable pattern and high-waisted charcoal wide-leg trousers, soft morning light, peering over the pages with a sly playful look, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, sitting sideways on a solid emerald-green cushioned reading bench beside a tall bookshelf, knees bent with both feet flat on the cushion, a paperback resting against her knees and held open with both hands, wearing a smooth fine-gauge cream crew-neck knit with no rib or cable pattern and high-waisted charcoal wide-leg trousers, soft morning light, peering over the pages with a sly playful look, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA10",
@@ -15202,7 +15202,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, sitting on a solid emerald velvet ottoman in a bright nail-salon lounge, left foot flat on the floor and right leg extended to the side with her heel resting on a low white cushion, wearing an ivory satin button-up blouse fully buttoned and black cropped wide-leg trousers, a nail-polish bottle tipped over on the side table, a fingertip of her right hand pressed to her lips with a mock-guilty smile, left hand on the ottoman, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, sitting on a solid emerald velvet ottoman in a bright nail-salon lounge, left foot flat on the floor and right leg extended to the side with her heel resting on a low white cushion, wearing an ivory satin button-up blouse fully buttoned and black cropped wide-leg trousers, a nail-polish bottle tipped over on the side table, a fingertip of her right hand pressed to her lips with a mock-guilty smile, left hand on the ottoman, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA11",
@@ -15216,7 +15216,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, sitting on the edge of a seaside boardwalk in a short-sleeved knee-length striped sundress, legs dangling over the sand with her ankles crossed, a single emerald-green soda bottle tipped over beside her and fizzing onto the boards, wide side view, startled giggle with flushed cheeks, a napkin in her left hand and her right hand braced on the boardwalk edge, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, sitting on the edge of a seaside boardwalk in a short-sleeved knee-length striped sundress, legs dangling over the sand with her ankles crossed, a single emerald-green soda bottle tipped over beside her and fizzing onto the boards, wide side view, startled giggle with flushed cheeks, a napkin in her left hand and her right hand braced on the boardwalk edge, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA12",
@@ -15230,7 +15230,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, lying on her stomach on a white fur rug, propped up on both elbows, a large open art book with an emerald-green ribbon bookmark flat on the rug in front of her, both lower legs bent up behind her with ankles crossed, wearing a smooth fine-gauge cream crew-neck knit cardigan with no rib or cable pattern, fully buttoned, and high-waisted ivory wide-leg trousers, her hair fanned over one shoulder, glancing up from the pages with a timid smile, soft overcast light, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, lying on her stomach on a white fur rug, propped up on both elbows, a large open art book with an emerald-green ribbon bookmark flat on the rug in front of her, both lower legs bent up behind her with ankles crossed, wearing a smooth fine-gauge cream crew-neck knit cardigan with no rib or cable pattern, fully buttoned, and high-waisted ivory wide-leg trousers, her hair fanned over one shoulder, glancing up from the pages with a timid smile, soft overcast light, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA13",
@@ -15244,7 +15244,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, on a bright living-room sofa, sitting upright on a solid charcoal-grey sofa, both legs clearly in front of the sofa, crossed at the knee, feet on the rug, wearing a smooth fine-gauge cream crew-neck knit with no rib or cable pattern, sleeves past her fingertips, and high-waisted emerald-green wide-leg trousers, holding her phone up in her right hand to frame a selfie, left hand tugging her sleeve, embarrassed tight-lipped smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, on a bright living-room sofa, sitting upright on a solid charcoal-grey sofa, both legs clearly in front of the sofa, crossed at the knee, feet on the rug, wearing a smooth fine-gauge cream crew-neck knit with no rib or cable pattern, sleeves past her fingertips, and high-waisted emerald-green wide-leg trousers, holding her phone up in her right hand to frame a selfie, left hand tugging her sleeve, embarrassed tight-lipped smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA14",
@@ -15258,7 +15258,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, at a hallway full-length mirror before heading out, pinning a small emerald brooch to the lapel of her fitted black blazer with both hands, the blazer buttoned over a crisp white crew-neck top, high-waisted emerald-green wide-leg trousers, a hairband clenched between her lips, spotting the viewer in the reflection with a startled flushed glance, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, at a hallway full-length mirror before heading out, pinning a small emerald brooch to the lapel of her fitted black blazer with both hands, the blazer buttoned over a crisp white crew-neck top, high-waisted emerald-green wide-leg trousers, a hairband clenched between her lips, spotting the viewer in the reflection with a startled flushed glance, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA15",
@@ -15272,7 +15272,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, tiptoeing barefoot along a quiet marble hotel corridor after an evening gala, left foot planted and right heel lifted, black pointed heels dangling from two fingers of her right hand, left hand at her side, wearing an emerald satin knee-length dress with a modest closed neckline and cap sleeves under a cropped ivory cardigan buttoned up to the chest, pausing to look back, hips and shoulders turned three-quarters away, head turned only slightly back over her near shoulder, both eyes visible, a hushed playful smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, tiptoeing barefoot along a quiet marble hotel corridor after an evening gala, left foot planted and right heel lifted, black pointed heels dangling from two fingers of her right hand, left hand at her side, wearing an emerald satin knee-length dress with a modest closed neckline and cap sleeves under a cropped ivory cardigan buttoned up to the chest, pausing to look back, hips and shoulders turned three-quarters away, head turned only slightly back over her near shoulder, both eyes visible, a hushed playful smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA16",
@@ -15286,7 +15286,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, a backstage fitting-room door barely ajar with a fitting-in-progress tag swinging from the handle, she leans her flushed cheek against its edge, her left hand gripping the door edge and her right hand fussing with the collar of her fully buttoned white dress shirt, tucked into high-waisted black wide-leg trousers, a rail of garments and an emerald-green garment bag behind her, soft light falling through the gap, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, a backstage fitting-room door barely ajar with a fitting-in-progress tag swinging from the handle, she leans her flushed cheek against its edge, her left hand gripping the door edge and her right hand fussing with the collar of her fully buttoned white dress shirt, tucked into high-waisted black wide-leg trousers, a rail of garments and an emerald-green garment bag behind her, soft light falling through the gap, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA17",
@@ -15300,7 +15300,7 @@ const PROMPT_CATALOG = {
           "드레스룸",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, low angle, standing beside a full-length mirror in a walk-in closet, hips and shoulders turned three-quarters away, head turned only slightly back over her near shoulder, both eyes visible, in an emerald silk button-up blouse with only the top button undone, fully buttoned below, tucked into high-waisted ivory satin wide-leg trousers, she fastens the side button of her trousers with her right thumb while her left hand rests on the mirror frame, coy faint smile at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, low angle, standing beside a full-length mirror in a walk-in closet, hips and shoulders turned three-quarters away, head turned only slightly back over her near shoulder, both eyes visible, in an emerald silk button-up blouse with only the top button undone, fully buttoned below, tucked into high-waisted ivory satin wide-leg trousers, she fastens the side button of her trousers with her right thumb while her left hand rests on the mirror frame, coy faint smile at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA18",
@@ -15314,7 +15314,7 @@ const PROMPT_CATALOG = {
           "라운지웨어",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, full body front view seated on the floor against a plain charcoal-grey wall beside an emerald-green floor cushion, both legs bent and folded together to her left side, feet visible, wearing a fitted black long-sleeve crew-neck cotton top and matching high-waisted black cotton wide-leg trousers, leaning back on her right hand while her left hand tucks hair behind her ear, calm steady gaze at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, full body front view seated on the floor against a plain charcoal-grey wall beside an emerald-green floor cushion, both legs bent and folded together to her left side, feet visible, wearing a fitted black long-sleeve crew-neck cotton top and matching high-waisted black cotton wide-leg trousers, leaning back on her right hand while her left hand tucks hair behind her ear, calm steady gaze at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA19",
@@ -15328,7 +15328,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, low three-quarter view in a home office, she leans back against a wooden desk gripping its edge with both hands, wearing an emerald silk blouse fully buttoned with a soft bow at the collar, tucked into a fitted black knee-length pencil skirt, a flustered sidelong glance, biting her lower lip, rosy blush, a neat stack of papers and a single fountain pen on the desk, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, low three-quarter view in a home office, she leans back against a wooden desk gripping its edge with both hands, wearing an emerald silk blouse fully buttoned with a soft bow at the collar, tucked into a fitted black knee-length pencil skirt, a flustered sidelong glance, biting her lower lip, rosy blush, a neat stack of papers and a single fountain pen on the desk, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA20",
@@ -15342,7 +15342,7 @@ const PROMPT_CATALOG = {
           "수영복",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, sitting on the edge of a solid white poolside lounger, both legs in front of it, feet on the deck, in a white linen shirt worn open and resting on both shoulders over a fitted opaque emerald-green high-neck one-piece swimsuit with light-blue denim mid-thigh shorts, tying the drawstring bow at the waist of her shorts between finger and thumb of both hands, chin tilted down with a coy upward gaze, sketched palm leaf shadows, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, sitting on the edge of a solid white poolside lounger, both legs in front of it, feet on the deck, in a white linen shirt worn open and resting on both shoulders over a fitted opaque emerald-green high-neck one-piece swimsuit with light-blue denim mid-thigh shorts, tying the drawstring bow at the waist of her shorts between finger and thumb of both hands, chin tilted down with a coy upward gaze, sketched palm leaf shadows, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA21",
@@ -15356,7 +15356,7 @@ const PROMPT_CATALOG = {
           "아틀리에",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, standing beside a tall mirror in a tailor's atelier, in an emerald satin shirt worn fully open and resting on both shoulders over a fitted opaque emerald high-neck sleeveless top with wide shoulders and a fitted black knee-length pencil skirt, adjusting the thin belt at her hip with her right hand, viewed from a low three-quarter angle, hips and shoulders turned three-quarters away, head turned only slightly back over her near shoulder, both eyes visible, knowing glance at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, standing beside a tall mirror in a tailor's atelier, in an emerald satin shirt worn fully open and resting on both shoulders over a fitted opaque emerald high-neck sleeveless top with wide shoulders and a fitted black knee-length pencil skirt, adjusting the thin belt at her hip with her right hand, viewed from a low three-quarter angle, hips and shoulders turned three-quarters away, head turned only slightly back over her near shoulder, both eyes visible, knowing glance at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA22",
@@ -15370,7 +15370,7 @@ const PROMPT_CATALOG = {
           "캔디",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, three-quarter close-up from slightly below, head tilted back, she rests a long twisted rainbow candy stick on the tip of her tongue, holding it with two fingers of her right hand, one eye winking, an emerald-green candy wrapper tucked behind her left ear, wearing a smooth fine-gauge pastel-pink crew-neck knit with no rib or cable pattern, playful sugary mood, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, three-quarter close-up from slightly below, head tilted back, she rests a long twisted rainbow candy stick on the tip of her tongue, holding it with two fingers of her right hand, one eye winking, an emerald-green candy wrapper tucked behind her left ear, wearing a smooth fine-gauge pastel-pink crew-neck knit with no rib or cable pattern, playful sugary mood, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA23",
@@ -15384,7 +15384,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, low rear three-quarter view in a jewelry boutique, standing upright with both hands resting on the edge of a white marble counter, wearing an emerald satin long-sleeve blouse fully buttoned and tucked into a fitted black knee-length pencil skirt, meeting the viewer's eyes in the tall display mirror with rosy cheeks, sleepy half-lidded eyes and a soft smile, soft display lights glowing, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, low rear three-quarter view in a jewelry boutique, standing upright with both hands resting on the edge of a white marble counter, wearing an emerald satin long-sleeve blouse fully buttoned and tucked into a fitted black knee-length pencil skirt, meeting the viewer's eyes in the tall display mirror with rosy cheeks, sleepy half-lidded eyes and a soft smile, soft display lights glowing, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA24",
@@ -15398,7 +15398,7 @@ const PROMPT_CATALOG = {
           "발코니",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, leaning on a sunlit marble balcony railing in a white linen shirt worn fully open and resting on both shoulders over a fitted opaque emerald high-neck sleeveless top with wide shoulders, with light-blue denim knee-length shorts, twisting the loose shirt cuff around the fingertip of her right hand, left forearm on the railing, low angle from below, playful half-lidded gaze, lemon trees and a coastal town behind her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, leaning on a sunlit marble balcony railing in a white linen shirt worn fully open and resting on both shoulders over a fitted opaque emerald high-neck sleeveless top with wide shoulders, with light-blue denim knee-length shorts, twisting the loose shirt cuff around the fingertip of her right hand, left forearm on the railing, low angle from below, playful half-lidded gaze, lemon trees and a coastal town behind her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA25",
@@ -15412,7 +15412,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, front view, sitting back in a solid cognac-brown leather armchair beside an emerald-green reading lamp, both legs clearly in front of the chair, crossed at the knee, feet on the rug, wearing an ivory silk button-up shirt fully buttoned and matching ivory silk wide-leg trousers, a folded newspaper spread across her lap held by both hands, reading glasses perched on her nose, aloof sideways glance, soft lamplight, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, front view, sitting back in a solid cognac-brown leather armchair beside an emerald-green reading lamp, both legs clearly in front of the chair, crossed at the knee, feet on the rug, wearing an ivory silk button-up shirt fully buttoned and matching ivory silk wide-leg trousers, a folded newspaper spread across her lap held by both hands, reading glasses perched on her nose, aloof sideways glance, soft lamplight, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "VERAA26",
@@ -15426,7 +15426,7 @@ const PROMPT_CATALOG = {
           "수영복",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, low-angle three-quarter view on a sunlit rocky shore, walking along the wet sand at the water's edge in an opaque full-coverage white ruffled bikini with light-blue denim mid-thigh shorts, hips and shoulders turned three-quarters away, head turned only slightly back over her near shoulder, both eyes visible, she reaches back with her right hand to smooth the hem of her shorts over her hip, a pair of emerald-green sandals in her left hand, flustered pink cheeks and a pout, sea foam around her ankles, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, low-angle three-quarter view on a sunlit rocky shore, walking along the wet sand at the water's edge in an opaque full-coverage white ruffled bikini with light-blue denim mid-thigh shorts, hips and shoulders turned three-quarters away, head turned only slightly back over her near shoulder, both eyes visible, she reaches back with her right hand to smooth the hem of her shorts over her hip, a pair of emerald-green sandals in her left hand, flustered pink cheeks and a pout, sea foam around her ankles, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "SR-PV12",
@@ -15444,7 +15444,7 @@ const PROMPT_CATALOG = {
           "거울",
           "클로즈업"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, Close on her profile beside a hand mirror, she holds one emerald drop earring to her earlobe and studies the reflection, the other earring already in place, a thin gold chain at her neck, her hair swept behind one ear, the fine ink lines of her jaw and throat clean and sharp, tasteful non-explicit framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, Close on her profile beside a hand mirror, she holds one emerald drop earring to her earlobe and studies the reflection, the other earring already in place, a thin gold chain at her neck, her hair swept behind one ear, the fine ink lines of her jaw and throat clean and sharp, tasteful non-explicit framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "SR-PV18",
@@ -15462,7 +15462,7 @@ const PROMPT_CATALOG = {
           "손등",
           "클로즈업"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, Close on both hands as she smooths a black satin glove over her knuckles with slow precision, one finger sliding under the cuff, an emerald ring on the outside of the glove, her wrist turned elegantly, the edge of a bare forearm above the glove, tasteful non-explicit framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, Close on both hands as she smooths a black satin glove over her knuckles with slow precision, one finger sliding under the cuff, an emerald ring on the outside of the glove, her wrist turned elegantly, the edge of a bare forearm above the glove, tasteful non-explicit framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "SR-PV20",
@@ -15480,7 +15480,7 @@ const PROMPT_CATALOG = {
           "소매",
           "손목"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, Framed from the chest up, she turns her wrist to unfasten a row of tiny buttons at the cuff of a black velvet sleeve, her other hand steadying it, the high collar open at her throat, her face in three-quarter view and her eyes lowered to the buttons, tasteful non-explicit framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, Framed from the chest up, she turns her wrist to unfasten a row of tiny buttons at the cuff of a black velvet sleeve, her other hand steadying it, the high collar open at her throat, her face in three-quarter view and her eyes lowered to the buttons, tasteful non-explicit framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "SR-PV23",
@@ -15498,7 +15498,7 @@ const PROMPT_CATALOG = {
           "긴머리",
           "클로즈업"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, Close on her neck and shoulder as she gathers her platinum hair in one hand and lifts it clear, the other hand resting at the base of her throat, a thin gold chain and an emerald earring, her head turned away so only the line of her jaw and one lowered eye are visible, tasteful non-explicit framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, Close on her neck and shoulder as she gathers her platinum hair in one hand and lifts it clear, the other hand resting at the base of her throat, a thin gold chain and an emerald earring, her head turned away so only the line of her jaw and one lowered eye are visible, tasteful non-explicit framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "SR-PV29",
@@ -15516,7 +15516,7 @@ const PROMPT_CATALOG = {
           "목선",
           "클로즈업"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, Close on her throat and collarbone as she rolls a single loose pearl between two fingers along her skin, a strand of pearls already draped around her neck, a black satin neckline below, her lips slightly parted and her eyes on the pearl, tasteful non-explicit framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, Close on her throat and collarbone as she rolls a single loose pearl between two fingers along her skin, a strand of pearls already draped around her neck, a black satin neckline below, her lips slightly parted and her eyes on the pearl, tasteful non-explicit framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       }
     ],
     "random": [
@@ -15531,7 +15531,7 @@ const PROMPT_CATALOG = {
           "시안",
           "전신"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a petite curvy early-20s woman with layered silver-white bob hair, airy bangs, luminous electric-cyan eyes, thin black choker, slight low-angle full body street fashion pose from head to boots, wearing an unzipped black cropped bomber jacket over a tight white ribbed crop top, electric-cyan pleated mini skirt, and black platform boots, confident stance, limited monochrome and electric-cyan color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a petite curvy early-20s woman with layered silver-white bob hair, airy bangs, luminous electric-cyan eyes, thin black choker, slight low-angle full body street fashion pose from head to boots, wearing an unzipped black cropped bomber jacket over a tight white ribbed crop top, electric-cyan pleated mini skirt, and black platform boots, confident stance, limited monochrome and electric-cyan color palette"
       },
       {
         "id": "PRETTY07",
@@ -15544,7 +15544,7 @@ const PROMPT_CATALOG = {
           "네온민트",
           "클로즈업"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a petite curvy early-20s woman with ash-mint twin low buns and playful wispy bangs, bright neon-mint eyes, clear bright skin, eye-level close-up portrait giving a bright mischievous wink, resting her chin lightly on her knuckles, wearing a white collared shirt with a neon-mint ribbon tie and tiny star hairpins, limited monochrome and neon-mint color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a petite curvy early-20s woman with ash-mint twin low buns and playful wispy bangs, bright neon-mint eyes, clear bright skin, eye-level close-up portrait giving a bright mischievous wink, resting her chin lightly on her knuckles, wearing a white collared shirt with a neon-mint ribbon tie and tiny star hairpins, limited monochrome and neon-mint color palette"
       },
       {
         "id": "PRETTY13",
@@ -15557,7 +15557,7 @@ const PROMPT_CATALOG = {
           "로열블루",
           "상반신"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with sleek ash-blonde chin-length bob hair, wispy bangs, clear royal-blue eyes, porcelain skin, eye-level upper body portrait facing forward with a relaxed confident gaze, wearing a crisp oversized royal-blue striped shirt worn off one shoulder over a fitted white ribbed tank top and thin silver necklace, limited monochrome and royal-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with sleek ash-blonde chin-length bob hair, wispy bangs, clear royal-blue eyes, porcelain skin, eye-level upper body portrait facing forward with a relaxed confident gaze, wearing a crisp oversized royal-blue striped shirt worn off one shoulder over a fitted white ribbed tank top and thin silver necklace, limited monochrome and royal-blue color palette"
       },
       {
         "id": "PRETTY12",
@@ -15570,7 +15570,7 @@ const PROMPT_CATALOG = {
           "마젠타핑크",
           "클로즈업"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with glossy jet-black half-up wavy hair, wispy bangs, luminous magenta-pink eyes, editorial shoulder-up close-up portrait holding a single minimalist line-drawn rose accented in magenta-pink near her cheek, crisp ink lineart, wearing a sleek black strapless top and silver drop earrings, limited monochrome and vivid magenta-pink color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with glossy jet-black half-up wavy hair, wispy bangs, luminous magenta-pink eyes, editorial shoulder-up close-up portrait holding a single minimalist line-drawn rose accented in magenta-pink near her cheek, crisp ink lineart, wearing a sleek black strapless top and silver drop earrings, limited monochrome and vivid magenta-pink color palette"
       },
       {
         "id": "PRETTY06",
@@ -15583,7 +15583,7 @@ const PROMPT_CATALOG = {
           "오렌지",
           "무릎샷"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with high glossy black ponytail, wispy side locks, bright vermilion-orange eyes, minimalist silver studs, eye-level three-quarter standing pose glancing back over her shoulder with bright energy, wearing a fitted vermilion-orange cropped zip-up knit top and dark tailored mini skirt, sleek headphones resting on her collar, limited monochrome and vermilion-orange color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with high glossy black ponytail, wispy side locks, bright vermilion-orange eyes, minimalist silver studs, eye-level three-quarter standing pose glancing back over her shoulder with bright energy, wearing a fitted vermilion-orange cropped zip-up knit top and dark tailored mini skirt, sleek headphones resting on her collar, limited monochrome and vermilion-orange color palette"
       },
       {
         "id": "PRETTYA03",
@@ -15595,7 +15595,7 @@ const PROMPT_CATALOG = {
           "예쁜선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with glossy chestnut bob hair, delicate bangs, and warm rose-pink eyes, over-the-shoulder view at a sunny balcony railing as she peeks back with a giggle, wearing a ruffled tiered knee-length sundress and white knee-high socks with ribbon bows, the skirt fluttering at the knee in the breeze as both hands hold it down, with pink flustered cheeks, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with rose-pink accent shadows, limited monochrome and rose-pink color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with glossy chestnut bob hair, delicate bangs, and warm rose-pink eyes, over-the-shoulder view at a sunny balcony railing as she peeks back with a giggle, wearing a ruffled tiered knee-length sundress and white knee-high socks with ribbon bows, the skirt fluttering at the knee in the breeze as both hands hold it down, with pink flustered cheeks, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with rose-pink accent shadows, limited monochrome and rose-pink color palette"
       },
       {
         "id": "PRETTY18",
@@ -15608,7 +15608,7 @@ const PROMPT_CATALOG = {
           "크림슨레드",
           "클로즈업"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy early-20s woman with waist-length straight jet-black hime-cut hair, sharp crimson-red eyes, porcelain skin, eye-level shoulder-up close-up portrait holding a minimalist crimson-red folding fan partially near her chin, sharp crimson eyes looking directly at the camera, wearing a sleek black high-collar sleeveless top, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised curvy early-20s woman with waist-length straight jet-black hime-cut hair, sharp crimson-red eyes, porcelain skin, eye-level shoulder-up close-up portrait holding a minimalist crimson-red folding fan partially near her chin, sharp crimson eyes looking directly at the camera, wearing a sleek black high-collar sleeveless top, limited monochrome and crimson-red color palette"
       },
       {
         "id": "PRETTY22",
@@ -15621,7 +15621,7 @@ const PROMPT_CATALOG = {
           "에메랄드틸",
           "갤러리"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy mid-20s woman with glossy jet-black hair tied in a neat low bun with loose side strands, clear emerald-teal eyes, eye-level upper body portrait turning three-quarters toward the viewer beside subtle hand-drawn rectangular wall frame lines, wearing a sleek emerald-teal satin blouse and delicate gold drop earrings, calm composed gaze, limited monochrome and emerald-teal color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised curvy mid-20s woman with glossy jet-black hair tied in a neat low bun with loose side strands, clear emerald-teal eyes, eye-level upper body portrait turning three-quarters toward the viewer beside subtle hand-drawn rectangular wall frame lines, wearing a sleek emerald-teal satin blouse and delicate gold drop earrings, calm composed gaze, limited monochrome and emerald-teal color palette"
       },
       {
         "id": "PRETTY19",
@@ -15634,7 +15634,7 @@ const PROMPT_CATALOG = {
           "시안",
           "헤드폰"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with layered snow-white pixie-bob hair, airy bangs, piercing electric-cyan eyes, silver ear cuffs, eye-level upper body street fashion illustration wearing sleek electric-cyan wireless headphones over her ears, and a cropped white jacket worn completely unbuttoned and open over a fitted opaque black sleeveless turtleneck crop top, cool half-smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited monochrome and electric-cyan color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with layered snow-white pixie-bob hair, airy bangs, piercing electric-cyan eyes, silver ear cuffs, eye-level upper body street fashion illustration wearing sleek electric-cyan wireless headphones over her ears, and a cropped white jacket worn completely unbuttoned and open over a fitted opaque black sleeveless turtleneck crop top, cool half-smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited monochrome and electric-cyan color palette"
       },
       {
         "id": "PRETTY11",
@@ -15647,7 +15647,7 @@ const PROMPT_CATALOG = {
           "터콰이즈",
           "스트릿"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with layered platinum-blonde wolf-cut hair, sharp turquoise eyes, minimalist silver rings, slight low-angle three-quarter street shot with cool attitude, wearing an oversized open white work shirt over a fitted turquoise ribbed tank top and black cargo mini skirt, one hand adjusting her silver chain, limited monochrome and vivid turquoise color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with layered platinum-blonde wolf-cut hair, sharp turquoise eyes, minimalist silver rings, slight low-angle three-quarter street shot with cool attitude, wearing an oversized open white work shirt over a fitted turquoise ribbed tank top and black cargo mini skirt, one hand adjusting her silver chain, limited monochrome and vivid turquoise color palette"
       },
       {
         "id": "PRETTY15",
@@ -15660,7 +15660,7 @@ const PROMPT_CATALOG = {
           "아이스민트",
           "클로즈업"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long flowing silver-white wavy hair, airy see-through bangs, clear ice-mint eyes, pearl studs, intimate eye-level beauty close-up portrait holding an ice-mint glass prism lightly beside her cheek, luminous ice-mint eyes with delicate ink lashes, fitted white mock-neck collar, limited monochrome and ice-mint color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with long flowing silver-white wavy hair, airy see-through bangs, clear ice-mint eyes, pearl studs, intimate eye-level beauty close-up portrait holding an ice-mint glass prism lightly beside her cheek, luminous ice-mint eyes with delicate ink lashes, fitted white mock-neck collar, limited monochrome and ice-mint color palette"
       },
       {
         "id": "PRETTY04",
@@ -15673,7 +15673,7 @@ const PROMPT_CATALOG = {
           "바이올렛",
           "클로즈업"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long flowing pale lavender-silver hair, soft see-through bangs, vivid violet eyes, clear ivory skin, intimate eye-level close-up portrait looking calmly at the camera with one fingertip resting lightly near her lower lip, wearing a sleek black halter neck top and violet crystal drop earrings, limited monochrome and deep violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with long flowing pale lavender-silver hair, soft see-through bangs, vivid violet eyes, clear porcelain skin, intimate eye-level close-up portrait looking calmly at the camera with one fingertip resting lightly near her lower lip, wearing a sleek black halter neck top and violet crystal drop earrings, limited monochrome and deep violet color palette"
       },
       {
         "id": "PRETTY21",
@@ -15686,7 +15686,7 @@ const PROMPT_CATALOG = {
           "핫핑크",
           "클로즈업"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with soft wavy pale peach-blonde hair, wispy bangs, bright magenta-pink eyes, editorial shoulder-up close-up portrait adjusting slim hot-pink tinted sunglasses with one slender hand, lively confident smirk, wearing a fitted black halter crop top and silver chain necklace, limited monochrome and hot-pink color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with soft wavy pale peach-blonde hair, wispy bangs, bright magenta-pink eyes, editorial shoulder-up close-up portrait adjusting slim hot-pink tinted sunglasses with one slender hand, lively confident smirk, wearing a fitted black halter crop top and silver chain necklace, limited monochrome and hot-pink color palette"
       },
       {
         "id": "PRETTY05",
@@ -15700,7 +15700,7 @@ const PROMPT_CATALOG = {
           "전신",
           "수트"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised curvy early-20s woman with long straight snow-white hair, airy bangs, ruby-crimson eyes, thin silver cross pendant, eye-level full body runway pose stepping forward smoothly, wearing a sharp tailored white cropped blazer over a crimson-red corset top, high-waisted black shorts, and crimson stiletto heels, crisp ink silhouette, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised curvy early-20s woman with long straight snow-white hair, airy bangs, ruby-crimson eyes, thin silver cross pendant, eye-level full body runway pose stepping forward smoothly, wearing a sharp tailored white cropped blazer over a crimson-red corset top, high-waisted black shorts, and crimson stiletto heels, crisp ink silhouette, limited monochrome and crimson-red color palette"
       },
       {
         "id": "PRETTY14",
@@ -15713,7 +15713,7 @@ const PROMPT_CATALOG = {
           "체리레드",
           "스트릿"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a petite curvy early-20s woman with glossy jet-black low twin-tails, blunt bangs, bright cherry-red eyes, clear skin, eye-level three-quarter street portrait winking playfully toward the lens, wearing an unzipped cherry-red cropped zip-up hoodie over a tight black ribbed camisole and pleated black mini skirt, silver hoop earrings, limited monochrome and cherry-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a petite curvy early-20s woman with glossy jet-black low twin-tails, blunt bangs, bright cherry-red eyes, clear skin, eye-level three-quarter street portrait winking playfully toward the lens, wearing an unzipped cherry-red cropped zip-up hoodie over a tight black ribbed camisole and pleated black mini skirt, silver hoop earrings, limited monochrome and cherry-red color palette"
       },
       {
         "id": "PRETTY08",
@@ -15726,7 +15726,7 @@ const PROMPT_CATALOG = {
           "사파이어블루",
           "전신"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a tall curvy early-20s woman with waist-length straight jet-black hair, blunt hime-cut bangs, clear sapphire-blue eyes, eye-level full body fashion editorial standing pose holding a slim sapphire-blue trimmed clear umbrella, wearing a fitted white sleeveless turtleneck, black mini skirt, and glossy black ankle boots, limited monochrome and sapphire-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a tall curvy early-20s woman with waist-length straight jet-black hair, blunt hime-cut bangs, clear sapphire-blue eyes, eye-level full body fashion editorial standing pose holding a slim sapphire-blue trimmed clear umbrella, wearing a fitted white sleeveless turtleneck, black mini skirt, and glossy black ankle boots, limited monochrome and sapphire-blue color palette"
       },
       {
         "id": "PRETTYA02",
@@ -15738,7 +15738,7 @@ const PROMPT_CATALOG = {
           "예쁜선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender-black hair, airy bangs, and luminous violet eyes, eye-level side-view upper body portrait leaning back against a wall with both arms raised clipping her hair up with a claw clip, loose strands falling over her face, wearing a fitted black off-shoulder long-sleeve crop top, glancing sideways with a sleepy calm look, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with violet-purple accent shadows, limited monochrome and violet-purple color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with long wavy lavender-black hair, airy bangs, and luminous violet eyes, eye-level side-view upper body portrait leaning back against a wall with both arms raised clipping her hair up with a claw clip, loose strands falling over her face, wearing a fitted black off-shoulder long-sleeve crop top, glancing sideways with a sleepy calm look, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with violet-purple accent shadows, limited monochrome and violet-purple color palette"
       },
       {
         "id": "PRETTYA04",
@@ -15750,7 +15750,7 @@ const PROMPT_CATALOG = {
           "예쁜선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long platinum-blonde hair in a loose ponytail and bright sky-blue eyes, waist-up three-quarter side view, tugging at the hem of a damp oversized pale-blue chambray shirt, completely unbuttoned and knotted at her waist over a fitted opaque white high-neck one-piece swimsuit with denim shorts, sunglasses pushed up on her head, wet strands stuck to her cheek, ink water droplets on her shoulders and a bright laughing smile, tasteful non-explicit fashion framing, the shirt, swimsuit and shorts stay fully in place and opaque, clean ink contours with sky-blue accent shadows, limited monochrome and sky-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with long platinum-blonde hair in a loose ponytail and bright sky-blue eyes, waist-up three-quarter side view, tugging at the hem of a damp oversized pale-blue chambray shirt, completely unbuttoned and knotted at her waist over a fitted opaque white high-neck one-piece swimsuit with denim shorts, sunglasses pushed up on her head, wet strands stuck to her cheek, ink water droplets on her shoulders and a bright laughing smile, tasteful non-explicit fashion framing, the shirt, swimsuit and shorts stay fully in place and opaque, clean ink contours with sky-blue accent shadows, limited monochrome and sky-blue color palette"
       },
       {
         "id": "PRETTY10",
@@ -15763,7 +15763,7 @@ const PROMPT_CATALOG = {
           "옐로우",
           "전신"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with sleek dark-navy chin-length bob hair, sharp golden-yellow eyes, silver ear cuffs, full body studio fashion illustration perched effortlessly on a minimalist tall bar stool with long legs crossed, wearing a fitted black sleeveless mock-neck bodysuit, electric-yellow cropped moto jacket, and black heeled boots, limited monochrome and electric-yellow color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with sleek dark-navy chin-length bob hair, sharp golden-yellow eyes, silver ear cuffs, full body studio fashion illustration perched effortlessly on a minimalist tall bar stool with long legs crossed, wearing a fitted black sleeveless mock-neck bodysuit, electric-yellow cropped moto jacket, and black heeled boots, limited monochrome and electric-yellow color palette"
       },
       {
         "id": "PRETTY02",
@@ -15776,7 +15776,7 @@ const PROMPT_CATALOG = {
           "레몬옐로우",
           "상반신"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with glossy jet-black chin-length bob hair, blunt bangs, bright amber-yellow eyes, silver hoop earrings, eye-level three-quarter portrait tilting her head with a playful half-smile, wearing a fitted lemon-yellow cropped cardigan over a white ribbed camisole and black pleated mini skirt, holding a yellow iced drink cup, limited monochrome and vivid lemon-yellow color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with glossy jet-black chin-length bob hair, blunt bangs, bright amber-yellow eyes, silver hoop earrings, eye-level three-quarter portrait tilting her head with a playful half-smile, wearing a fitted lemon-yellow cropped cardigan over a white ribbed camisole and black pleated mini skirt, holding a yellow iced drink cup, limited monochrome and vivid lemon-yellow color palette"
       },
       {
         "id": "PRETTY01",
@@ -15789,7 +15789,7 @@ const PROMPT_CATALOG = {
           "크림슨레드",
           "상반신"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with shoulder-length straight silver-white hair, wispy bangs, piercing crimson-red eyes, clear porcelain skin, eye-level upper body portrait facing forward with a cool poised gaze, wearing a tight black off-shoulder ribbed knit top and crimson-red choker ribbon, delicate ink eyelashes and crimson accent highlights, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with shoulder-length straight silver-white hair, wispy bangs, piercing crimson-red eyes, clear porcelain skin, eye-level upper body portrait facing forward with a cool poised gaze, wearing a tight black off-shoulder ribbed knit top and crimson-red choker ribbon, delicate ink eyelashes and crimson accent highlights, limited monochrome and crimson-red color palette"
       },
       {
         "id": "PRETTY16",
@@ -15802,7 +15802,7 @@ const PROMPT_CATALOG = {
           "오렌지",
           "카페"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with glossy dark-brown layered bob hair, soft wispy bangs, warm amber-orange eyes, eye-level upper body seated portrait resting her cheek lightly on one hand beside a tangerine-orange ceramic cup, wearing a fitted black square-neck knit top and delicate gold chain necklace, warm calm smile, limited monochrome and vivid tangerine-orange color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with glossy dark-brown layered bob hair, soft wispy bangs, warm amber-orange eyes, eye-level upper body seated portrait resting her cheek lightly on one hand beside a tangerine-orange ceramic cup, wearing a fitted black square-neck knit top and delicate gold chain necklace, warm calm smile, limited monochrome and vivid tangerine-orange color palette"
       },
       {
         "id": "PRETTY09",
@@ -15815,7 +15815,7 @@ const PROMPT_CATALOG = {
           "코랄핑크",
           "상반신"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with soft wavy pale rose-gold hair, airy bangs, warm coral-pink eyes, pearl stud earrings, eye-level upper body portrait sitting at a minimalist line-drawn table with a coral-pink macaron plate, wearing a soft ivory off-shoulder knit and delicate gold chain necklace, gentle warm smile, limited monochrome and coral-pink color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with soft wavy pale rose-gold hair, airy bangs, warm coral-pink eyes, pearl stud earrings, eye-level upper body portrait sitting at a minimalist line-drawn table with a coral-pink macaron plate, wearing a soft ivory off-shoulder knit and delicate gold chain necklace, gentle warm smile, limited monochrome and coral-pink color palette"
       },
       {
         "id": "PRETTYA01",
@@ -15827,7 +15827,7 @@ const PROMPT_CATALOG = {
           "예쁜선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with shoulder-length silver-white hair, wispy bangs, and piercing crimson-red eyes, side-angle waist-up portrait sitting on a windowsill at dusk, wearing an oversized black silk shirt with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque crimson lace-trim camisole, and soft black lounge shorts, knees drawn up and hugging a cushion, a soft sleepy glance over her shoulder at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with shoulder-length silver-white hair, wispy bangs, and piercing crimson-red eyes, side-angle waist-up portrait sitting on a windowsill at dusk, wearing an oversized black silk shirt with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque crimson lace-trim camisole, and soft black lounge shorts, knees drawn up and hugging a cushion, a soft sleepy glance over her shoulder at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
       },
       {
         "id": "PRETTY20",
@@ -15840,7 +15840,7 @@ const PROMPT_CATALOG = {
           "골든옐로우",
           "우산"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long straight midnight-navy hair, soft see-through bangs, bright golden-yellow eyes, eye-level three-quarter portrait resting a minimalist golden-yellow trimmed clear umbrella over one shoulder, wearing a crisp fitted white blouse with a black ribbon tie and dark pleated skirt, subtle hand-drawn rain lines, limited monochrome and golden-yellow color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with long straight midnight-navy hair, soft see-through bangs, bright golden-yellow eyes, eye-level three-quarter portrait resting a minimalist golden-yellow trimmed clear umbrella over one shoulder, wearing a crisp fitted white blouse with a black ribbon tie and dark pleated skirt, subtle hand-drawn rain lines, limited monochrome and golden-yellow color palette"
       },
       {
         "id": "PRETTY17",
@@ -15853,7 +15853,7 @@ const PROMPT_CATALOG = {
           "라일락",
           "무릎샷"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with high straight platinum-blonde ponytail, wispy side locks, clear lilac-violet eyes, slight low-angle three-quarter standing pose glancing back over her shoulder with cool poise, wearing a fitted lilac-purple off-shoulder ribbed sweater and high-waisted black tailored mini skirt, silver bar earrings, limited monochrome and lilac-purple color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with high straight platinum-blonde ponytail, wispy side locks, clear lilac-violet eyes, slight low-angle three-quarter standing pose glancing back over her shoulder with cool poise, wearing a fitted lilac-purple off-shoulder ribbed sweater and high-waisted black tailored mini skirt, silver bar earrings, limited monochrome and lilac-purple color palette"
       },
       {
         "id": "PRETTYA05",
@@ -15865,7 +15865,7 @@ const PROMPT_CATALOG = {
           "예쁜선화",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, standing in a small kitchen at breakfast time, barefoot in an oversized men's striped pajama shirt completely unbuttoned and hanging open over a fitted opaque violet camisole and soft white lounge shorts, sleeves rolled up and hem brushing her thighs, flipping a pancake in a pan while looking back with a sleepy happy grin, tasteful non-explicit fashion framing, the pajama shirt, camisole and lounge shorts stay fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, standing in a small kitchen at breakfast time, barefoot in an oversized men's striped pajama shirt completely unbuttoned and hanging open over a fitted opaque violet camisole and soft white lounge shorts, sleeves rolled up and hem brushing her thighs, flipping a pancake in a pan while looking back with a sleepy happy grin, tasteful non-explicit fashion framing, the pajama shirt, camisole and lounge shorts stay fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA06",
@@ -15878,7 +15878,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, close shot from slightly above, she nibbles the tip of her thumb with a glossy lower lip, peering up at the viewer through long lashes with a rosy blush, an oversized opaque knit sweater with one sleeve slipping off her shoulder over a fitted opaque violet camisole, warm golden afternoon window light, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, close shot from slightly above, she nibbles the tip of her thumb with a glossy lower lip, peering up at the viewer through long lashes with a rosy blush, an oversized opaque knit sweater with one sleeve slipping off her shoulder over a fitted opaque violet camisole, warm golden afternoon window light, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA07",
@@ -15891,7 +15891,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, the day after in a small studio apartment, a man's suit jacket draped over the desk chair and two breakfast plates on the floor, she lies on her stomach across the bed with her chest pressed flat into the mattress so her breasts and nipples stay hidden beneath her, a thick opaque white duvet wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, kicking her feet and texting with a giddy secret smile, tasteful non-explicit framing, both breasts and nipples completely hidden under the duvet, the duvet stays tucked firmly in place, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, the day after in a small studio apartment, a man's suit jacket draped over the desk chair and two breakfast plates on the floor, she lies on her stomach across the bed with her chest pressed flat into the mattress so her breasts and nipples stay hidden beneath her, a thick opaque white duvet wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, kicking her feet and texting with a giddy secret smile, tasteful non-explicit framing, both breasts and nipples completely hidden under the duvet, the duvet stays tucked firmly in place, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA08",
@@ -15904,7 +15904,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, from a low front angle, stretched out on a hot white sun lounger beside the pool, intense noon sunlight bouncing off chrome rails and her sun-glossed skin, wearing a completely unbuttoned white linen shirt hanging wide open and slipping off one shoulder over a fitted opaque violet high-neck one-piece swimsuit with denim shorts, a wide straw hat tipped over one knee, drowsy satisfied smile, tasteful non-explicit fashion framing, the shirt, swimsuit and shorts stay fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, from a low front angle, stretched out on a hot white sun lounger beside the pool, intense noon sunlight bouncing off chrome rails and her sun-glossed skin, wearing a completely unbuttoned white linen shirt hanging wide open and slipping off one shoulder over a fitted opaque violet high-neck one-piece swimsuit with denim shorts, a wide straw hat tipped over one knee, drowsy satisfied smile, tasteful non-explicit fashion framing, the shirt, swimsuit and shorts stay fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA09",
@@ -15917,7 +15917,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, a close side-profile portrait in a misty garden greenhouse, she wears a completely unbuttoned white linen shirt slipping off one shoulder over a fitted opaque white camisole and high-waisted white linen shorts and cradles a tall armful of lavender sprigs and white lilies against her body from collarbone to hips, one bare shoulder, a few stems tucked behind her ear, eyes lowered with a soft dreamy smile, tasteful non-explicit fashion framing, the shirt, camisole and shorts stay fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, a close side-profile portrait in a misty garden greenhouse, she wears a completely unbuttoned white linen shirt slipping off one shoulder over a fitted opaque white camisole and high-waisted white linen shorts and cradles a tall armful of lavender sprigs and white lilies against her body from collarbone to hips, one bare shoulder, a few stems tucked behind her ear, eyes lowered with a soft dreamy smile, tasteful non-explicit fashion framing, the shirt, camisole and shorts stay fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA10",
@@ -15930,7 +15930,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, sitting cross-legged in a dim home-theater recliner during a late horror movie, a thick opaque fluffy duvet wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, its top edge clutched up to her nose with only her eyes and bare shoulders showing, a cardigan and scarf draped over the next seat beside a tipped soda cup, side view from the aisle, startled teary-eyed look at the viewer, flickering projector light, tasteful non-explicit framing, both breasts and nipples completely hidden under the duvet, the duvet stays tucked firmly in place, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, sitting cross-legged in a dim home-theater recliner during a late horror movie, a thick opaque fluffy duvet wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, its top edge clutched up to her nose with only her eyes and bare shoulders showing, a cardigan and scarf draped over the next seat beside a tipped soda cup, side view from the aisle, startled teary-eyed look at the viewer, flickering projector light, tasteful non-explicit framing, both breasts and nipples completely hidden under the duvet, the duvet stays tucked firmly in place, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA11",
@@ -15943,7 +15943,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, a quiet temple-inn corridor at dusk, a hanging white noren curtain lit from behind by a paper floor lamp shows the faint outline of her figure in a properly tied cotton yukata with a completely loosened outer haori slipping off one shoulder over it, while she parts the cloth with two fingers and peeks out one eye and a bare collarbone at the viewer from a low angle, wooden sandals kicked off on the polished floor, tasteful non-explicit fashion framing, the yukata stays properly tied, fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, a quiet temple-inn corridor at dusk, a hanging white noren curtain lit from behind by a paper floor lamp shows the faint outline of her figure in a properly tied cotton yukata with a completely loosened outer haori slipping off one shoulder over it, while she parts the cloth with two fingers and peeks out one eye and a bare collarbone at the viewer from a low angle, wooden sandals kicked off on the polished floor, tasteful non-explicit fashion framing, the yukata stays properly tied, fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA12",
@@ -15956,7 +15956,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, standing on tiptoe on a small stepladder in a pantry, a tipped bottle on the shelf above dripping clear, thin liquid in thin streams onto her bare feet and between her toes, wearing a short apron over an oversized sweater and soft lounge shorts, both hands reaching up to catch the bottle, startled blush and a wide-eyed look down at the viewer, wet glistening toes in the foreground, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, standing on tiptoe on a small stepladder in a pantry, a tipped bottle on the shelf above dripping clear, thin liquid in thin streams onto her bare feet and between her toes, wearing a short apron over an oversized sweater and soft lounge shorts, both hands reaching up to catch the bottle, startled blush and a wide-eyed look down at the viewer, wet glistening toes in the foreground, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA13",
@@ -15969,7 +15969,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, slumped against the foot of a sofa on a living room rug, a thick opaque knit throw blanket wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, legs stretched out with one bare foot crossed over the other, a cushion knocked onto the floor, messy hair across her cheek, head tipped back with half-closed eyes and a dreamy contented smile, high angle, tasteful non-explicit framing, both breasts and nipples completely hidden under the knit throw blanket, the knit throw blanket stays tucked firmly in place, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, slumped against the foot of a sofa on a living room rug, a thick opaque knit throw blanket wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, legs stretched out with one bare foot crossed over the other, a cushion knocked onto the floor, messy hair across her cheek, head tipped back with half-closed eyes and a dreamy contented smile, high angle, tasteful non-explicit framing, both breasts and nipples completely hidden under the knit throw blanket, the knit throw blanket stays tucked firmly in place, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA14",
@@ -15982,7 +15982,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, curled up on a hotel bed at dawn with the blackout curtain cracked open, she cradles a phone between ear and shoulder, a thick opaque white duvet wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, gripping its edge to her chest with both hands, lips pressed tight in a hush, wide guilty eyes flicking toward the dented pillow beside her as if someone just slipped out of frame, tasteful non-explicit framing, both breasts and nipples completely hidden under the duvet, the duvet stays tucked firmly in place, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, curled up on a hotel bed at dawn with the blackout curtain cracked open, she cradles a phone between ear and shoulder, a thick opaque white duvet wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, gripping its edge to her chest with both hands, lips pressed tight in a hush, wide guilty eyes flicking toward the dented pillow beside her as if someone just slipped out of frame, tasteful non-explicit framing, both breasts and nipples completely hidden under the duvet, the duvet stays tucked firmly in place, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA15",
@@ -15995,7 +15995,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, upper body front view wearing a fitted opaque cream knit sweater, leaning toward the viewer with elbows on a cafe table, chin resting on laced fingers, biting the tip of her index finger with half-lidded teasing eyes, a milkshake straw resting near her lips, coy dimpled smirk, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, upper body front view wearing a fitted opaque cream knit sweater, leaning toward the viewer with elbows on a cafe table, chin resting on laced fingers, biting the tip of her index finger with half-lidded teasing eyes, a milkshake straw resting near her lips, coy dimpled smirk, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA16",
@@ -16008,7 +16008,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, over-the-shoulder view inside a narrow hotel elevator, she leans back against the mirrored wall gripping the brass handrail, flushed face, softly parted lips, dazed half-lidded eyes, lipstick smudged at the corner of her lips, a cocktail dress with one thin strap slipped off her shoulder while its fitted opaque bodice stays fully closed over her chest, a tiny clutch dangling from her wrist, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, over-the-shoulder view inside a narrow hotel elevator, she leans back against the mirrored wall gripping the brass handrail, flushed face, softly parted lips, dazed half-lidded eyes, lipstick smudged at the corner of her lips, a cocktail dress with one thin strap slipped off her shoulder while its fitted opaque bodice stays fully closed over her chest, a tiny clutch dangling from her wrist, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA17",
@@ -16021,7 +16021,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, lying on her stomach across the bed with her chest pressed flat into the mattress, wearing a completely unbuttoned oversized white shirt over a fitted opaque white camisole and soft violet lounge shorts, the duvet kicked down to the foot of the bed as she hugs a pillow against her chest, one bare shoulder peeking out, lips pushed out in a sulky pout over her shoulder at the viewer, morning sun on the sheets, tasteful non-explicit fashion framing, the shirt, camisole and lounge shorts stay fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, lying on her stomach across the bed with her chest pressed flat into the mattress, wearing a completely unbuttoned oversized white shirt over a fitted opaque white camisole and soft violet lounge shorts, the duvet kicked down to the foot of the bed as she hugs a pillow against her chest, one bare shoulder peeking out, lips pushed out in a sulky pout over her shoulder at the viewer, morning sun on the sheets, tasteful non-explicit fashion framing, the shirt, camisole and lounge shorts stay fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA18",
@@ -16034,7 +16034,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, at a sunny poolside, she kneels on the tiled deck in a completely unbuttoned white linen shirt hanging open over a fitted opaque pink high-neck one-piece swimsuit with denim shorts, hugging a giant inflatable flamingo float to her body, bare thighs peeking around it, heart-shaped sunglasses pushed up in her hair, a finger to her lips in a shushing gesture, a teasing look past the flamingo's neck, tasteful non-explicit fashion framing, the shirt, swimsuit and shorts stay fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, at a sunny poolside, she kneels on the tiled deck in a completely unbuttoned white linen shirt hanging open over a fitted opaque pink high-neck one-piece swimsuit with denim shorts, hugging a giant inflatable flamingo float to her body, bare thighs peeking around it, heart-shaped sunglasses pushed up in her hair, a finger to her lips in a shushing gesture, a teasing look past the flamingo's neck, tasteful non-explicit fashion framing, the shirt, swimsuit and shorts stay fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA19",
@@ -16047,7 +16047,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, just slipped into a boutique fitting room to change, wearing a completely unbuttoned white shirt slipping off one shoulder over a fitted opaque lavender camisole and high-waisted white denim shorts, the curtain yanked half open as she clutches a bundled sundress against her front, legs tightly crossed, back turned partly away, looking over her shoulder with a shocked gasp and bright red cheeks, tasteful non-explicit fashion framing, the shirt, camisole and shorts stay fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, just slipped into a boutique fitting room to change, wearing a completely unbuttoned white shirt slipping off one shoulder over a fitted opaque lavender camisole and high-waisted white denim shorts, the curtain yanked half open as she clutches a bundled sundress against her front, legs tightly crossed, back turned partly away, looking over her shoulder with a shocked gasp and bright red cheeks, tasteful non-explicit fashion framing, the shirt, camisole and shorts stay fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA20",
@@ -16060,7 +16060,7 @@ const PROMPT_CATALOG = {
           "속옷",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, upper body, seated at a vanity mirror, wearing a lilac satin blouse with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque lilac lace-trim camisole, she toys with the thin lace strap on her shoulder between two fingers, a silky robe draped over her elbows, winking at the viewer through the mirror reflection with a soft coy giggle, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, upper body, seated at a vanity mirror, wearing a lilac satin blouse with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque lilac lace-trim camisole, she toys with the thin lace strap on her shoulder between two fingers, a silky robe draped over her elbows, winking at the viewer through the mirror reflection with a soft coy giggle, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA21",
@@ -16073,7 +16073,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, seen from the other side of a frameless glass balcony railing panel, she leans toward it with both palms flat on the glass, wearing a lilac satin blouse with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque camisole, and high-waisted wide-leg trousers, breath fogging the glass, flushed cheeks, hazy half-lidded eyes and parted lips, leaning lightly against the railing, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, seen from the other side of a frameless glass balcony railing panel, she leans toward it with both palms flat on the glass, wearing a lilac satin blouse with the top two buttons undone showing collarbone and subtle cleavage, buttoned below the chest over a fitted opaque camisole, and high-waisted wide-leg trousers, breath fogging the glass, flushed cheeks, hazy half-lidded eyes and parted lips, leaning lightly against the railing, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA22",
@@ -16086,7 +16086,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, close shot of her face pressed into the crook of her own elbow on a desk, teeth lightly catching her lower lip in a flustered pout, fingers clenched around a crumpled sheet of paper by her cheek, glossy eyes peeking sideways at the viewer, loose strands clinging to her flushed temple, wearing a fitted opaque knit sweater, a desk lamp glowing beside her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, close shot of her face pressed into the crook of her own elbow on a desk, teeth lightly catching her lower lip in a flustered pout, fingers clenched around a crumpled sheet of paper by her cheek, glossy eyes peeking sideways at the viewer, loose strands clinging to her flushed temple, wearing a fitted opaque knit sweater, a desk lamp glowing beside her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA23",
@@ -16099,7 +16099,7 @@ const PROMPT_CATALOG = {
           "속옷",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, three-quarter back view seated on the edge of a hotel bed, wearing a completely unbuttoned oversized white shirt hanging open and slipping off one shoulder over a fitted opaque white camisole and soft high-waisted lounge shorts, she twists to snap the elastic waistband of her shorts at her hip, the shorts staying high and snug at her waist, catching the viewer's eye in a handheld compact mirror with a sly smile, morning light on rumpled sheets, tasteful non-explicit fashion framing, the shirt, camisole and lounge shorts stay fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, three-quarter back view seated on the edge of a hotel bed, wearing a completely unbuttoned oversized white shirt hanging open and slipping off one shoulder over a fitted opaque white camisole and soft high-waisted lounge shorts, she twists to snap the elastic waistband of her shorts at her hip, the shorts staying high and snug at her waist, catching the viewer's eye in a handheld compact mirror with a sly smile, morning light on rumpled sheets, tasteful non-explicit fashion framing, the shirt, camisole and lounge shorts stay fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA24",
@@ -16112,7 +16112,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, in a snowy mountain open-air bath at dusk, a thick opaque white bath towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, she rests her chin on her folded arms atop the wooden tub edge with the milky water up to her shoulders, snowflakes settling on her hair, a stone lantern glowing beside her, high-angle view, drowsy half-lidded gaze with flushed cheeks and damp strands stuck to her neck, tasteful non-explicit framing, both breasts and nipples completely hidden under the bath towel, the bath towel stays tucked firmly in place, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, in a snowy mountain open-air bath at dusk, a thick opaque white bath towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, she rests her chin on her folded arms atop the wooden tub edge with the milky water up to her shoulders, snowflakes settling on her hair, a stone lantern glowing beside her, high-angle view, drowsy half-lidded gaze with flushed cheeks and damp strands stuck to her neck, tasteful non-explicit framing, both breasts and nipples completely hidden under the bath towel, the bath towel stays tucked firmly in place, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       },
       {
         "id": "PRETTYA25",
@@ -16125,7 +16125,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, tilted POV from below, she sinks back into a pile of fluffy cushions on a window bench, nibbling the cuff of her sweater sleeve with a shy smile, eyes glistening and half closed, deep pink blush, the satin ribbon at her sweater collar loosened while the sweater stays fully closed, her knees drawn up under a soft throw blanket, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, tilted POV from below, she sinks back into a pile of fluffy cushions on a window bench, nibbling the cuff of her sweater sleeve with a shy smile, eyes glistening and half closed, deep pink blush, the satin ribbon at her sweater collar loosened while the sweater stays fully closed, her knees drawn up under a soft throw blanket, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       }
     ],
     "kira": [
@@ -16143,7 +16143,7 @@ const PROMPT_CATALOG = {
           "카페",
           "예쁜선화"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, wearing a tight black off-shoulder ribbed knit top accentuating her curvy bust, holding a crimson-red iced drink at a sunlit modern cafe window, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, wearing a tight black off-shoulder ribbed knit top accentuating her curvy bust, holding a crimson-red iced drink at a sunlit modern cafe window, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
       },
       {
         "id": "KL02",
@@ -16159,7 +16159,7 @@ const PROMPT_CATALOG = {
           "S라인",
           "예쁜선화"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, bare long legs, wearing a tight white cropped halter top, ultra-short black leather shorts, and heeled ankle boots, standing confidently beside a glowing cobalt-blue neon storefront with cobalt-blue painted nails, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, bare long legs, wearing a tight white cropped halter top, ultra-short black leather shorts, and heeled ankle boots, standing confidently beside a glowing cobalt-blue neon storefront with cobalt-blue painted nails, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "KL03",
@@ -16175,7 +16175,7 @@ const PROMPT_CATALOG = {
           "걸크러시",
           "예쁜선화"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, confident half-smirk, wearing an unzipped black moto jacket over a fitted low-cut white tank top, holding translucent acid-lime sunglasses near her lips with neon-lime nails, clean ink contours with acid-lime accent shadows, limited monochrome and acid-lime color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, confident half-smirk, wearing an unzipped black moto jacket over a fitted low-cut white tank top, holding translucent acid-lime sunglasses near her lips with neon-lime nails, clean ink contours with acid-lime accent shadows, limited monochrome and acid-lime color palette"
       },
       {
         "id": "KL04",
@@ -16191,7 +16191,7 @@ const PROMPT_CATALOG = {
           "팜므파탈",
           "예쁜선화"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, red matte lipstick, wearing a sleek fitted black satin slip dress with a deep sweetheart neckline and silver drop earrings, seated at a minimalist bar counter holding a ruby-red cocktail glass, clean ink contours with ruby-red accent shadows, limited monochrome and ruby-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, red matte lipstick, wearing a sleek fitted black satin slip dress with a deep sweetheart neckline and silver drop earrings, seated at a minimalist bar counter holding a ruby-red cocktail glass, clean ink contours with ruby-red accent shadows, limited monochrome and ruby-red color palette"
       },
       {
         "id": "KL05",
@@ -16207,7 +16207,7 @@ const PROMPT_CATALOG = {
           "전신",
           "예쁜선화"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, bare long legs, wearing a cropped black leather racing jacket over a tight white ribbed bralette and high-waisted black mini skirt, leaning back against a matte-black sports car with bright yellow brake calipers, clean ink contours with electric-yellow accent shadows, limited monochrome and electric-yellow color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, bare long legs, wearing a cropped black leather racing jacket over a tight white ribbed bralette and high-waisted black mini skirt, leaning back against a matte-black sports car with bright yellow brake calipers, clean ink contours with electric-yellow accent shadows, limited monochrome and electric-yellow color palette"
       },
       {
         "id": "KL06",
@@ -16223,7 +16223,7 @@ const PROMPT_CATALOG = {
           "상반신",
           "예쁜선화"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, hair blowing lightly in the breeze, wearing a fitted sleeveless charcoal turtleneck crop top and black pleated mini skirt, leaning against a penthouse glass railing with neon-magenta city signs blurred below, clean ink contours with neon-magenta accent shadows, limited monochrome and neon-magenta color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, hair blowing lightly in the breeze, wearing a fitted sleeveless charcoal turtleneck crop top and black pleated mini skirt, leaning against a penthouse glass railing with neon-magenta city signs blurred below, clean ink contours with neon-magenta accent shadows, limited monochrome and neon-magenta color palette"
       },
       {
         "id": "KL07",
@@ -16239,7 +16239,7 @@ const PROMPT_CATALOG = {
           "비치",
           "예쁜선화"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, wearing a completely unbuttoned white linen shirt hanging open over a fitted opaque matte-black halter camisole, and frayed denim shorts, standing along a sunlit white coastal boardwalk overlooking bright cyan ocean water, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with electric-cyan accent shadows, limited monochrome and electric-cyan color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, wearing a completely unbuttoned white linen shirt hanging open over a fitted opaque matte-black halter camisole, and frayed denim shorts, standing along a sunlit white coastal boardwalk overlooking bright cyan ocean water, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with electric-cyan accent shadows, limited monochrome and electric-cyan color palette"
       },
       {
         "id": "KL08",
@@ -16255,7 +16255,7 @@ const PROMPT_CATALOG = {
           "프로필",
           "예쁜선화"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, showcasing her delicate nose bridge, sharp jawline, silver ear piercings, and curvy silhouette in a tight white ribbed sleeveless turtleneck, vivid neon-orange sky gradient strip behind her, clean ink contours with neon-orange accent shadows, limited monochrome and neon-orange color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, showcasing her delicate nose bridge, sharp jawline, silver ear piercings, and curvy silhouette in a tight white ribbed sleeveless turtleneck, vivid neon-orange sky gradient strip behind her, clean ink contours with neon-orange accent shadows, limited monochrome and neon-orange color palette"
       },
       {
         "id": "KL09",
@@ -16271,7 +16271,7 @@ const PROMPT_CATALOG = {
           "셔츠",
           "예쁜선화"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, wearing a crisp white button-down shirt with the top two buttons undone showing collarbone, buttoned below the chest over a black lace-trim camisole, and a high-waisted black pencil skirt, holding emerald-green framed glasses by a sunlit office window, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, wearing a crisp white button-down shirt with the top two buttons undone showing collarbone, buttoned below the chest over a black lace-trim camisole, and a high-waisted black pencil skirt, holding emerald-green framed glasses by a sunlit office window, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "KL10",
@@ -16287,7 +16287,7 @@ const PROMPT_CATALOG = {
           "레코드",
           "예쁜선화"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, legs crossed gracefully, wearing a sleek black off-shoulder bodysuit and sheer black tights, lounging on a white leather sofa holding a neon-violet vinyl record sleeve, clean ink contours with neon-violet accent shadows, limited monochrome and neon-violet color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, legs crossed gracefully, wearing a sleek black off-shoulder bodysuit and sheer black tights, lounging on a white leather sofa holding a neon-violet vinyl record sleeve, clean ink contours with neon-violet accent shadows, limited monochrome and neon-violet color palette"
       },
       {
         "id": "KL11",
@@ -16303,7 +16303,7 @@ const PROMPT_CATALOG = {
           "드레스",
           "예쁜선화"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, glancing smoothly over her shoulder at the viewer, wearing a sleek backless black halter mini dress and metallic gold heels in a stark white gallery, limited pop-art color palette with luminous gold-amber accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, glancing smoothly over her shoulder at the viewer, wearing a sleek backless black halter mini dress and metallic gold heels in a stark white gallery, limited pop-art color palette with luminous gold-amber accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
       },
       {
         "id": "KL12",
@@ -16319,7 +16319,7 @@ const PROMPT_CATALOG = {
           "스튜디오",
           "예쁜선화"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, cool alluring gaze with a subtle smirk, wearing a fitted black sweetheart-neck corset top and silver cross pendant, stark white studio background with a bold hot-pink graphic stripe, clean ink contours with hot-pink accent shadows, limited monochrome and hot-pink color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, cool alluring gaze with a subtle smirk, wearing a fitted black sweetheart-neck corset top and silver cross pendant, stark white studio background with a bold hot-pink graphic stripe, clean ink contours with hot-pink accent shadows, limited monochrome and hot-pink color palette"
       },
       {
         "id": "KL-A01",
@@ -16333,7 +16333,7 @@ const PROMPT_CATALOG = {
           "유혹구도",
           "예쁜선화"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, devil cosplay at a sunny outdoor Halloween street festival, red latex halter mini dress with its hem resting at mid-thigh, tiny black horns, small bat wings, fishnet tights and knee-high boots, one boot planted on a stack of carved pumpkins, leaning on a long pitchfork prop with a playful grin at the viewer, orange paper lanterns and bunting overhead, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, devil cosplay at a sunny outdoor Halloween street festival, red latex halter mini dress with its hem resting at mid-thigh, tiny black horns, small bat wings, fishnet tights and knee-high boots, one boot planted on a stack of carved pumpkins, leaning on a long pitchfork prop with a playful grin at the viewer, orange paper lanterns and bunting overhead, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
       },
       {
         "id": "KL-A02",
@@ -16347,7 +16347,7 @@ const PROMPT_CATALOG = {
           "유혹구도",
           "예쁜선화"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, a university lecturer alone in her sunlit faculty office after hours, sitting on the edge of a cluttered desk piled with graded papers with her legs tightly crossed, a fitted burgundy silk blouse with only the top button undone and buttoned below the collarbone, a hint of an opaque lace-trim camisole edge at the neckline, grey high-waisted pencil skirt, tortoiseshell glasses pushed up into her hair, tapping a red pen against her chin, sly knowing smile at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, a university lecturer alone in her sunlit faculty office after hours, sitting on the edge of a cluttered desk piled with graded papers with her legs tightly crossed, a fitted burgundy silk blouse with only the top button undone and buttoned below the collarbone, a hint of an opaque lace-trim camisole edge at the neckline, grey high-waisted pencil skirt, tortoiseshell glasses pushed up into her hair, tapping a red pen against her chin, sly knowing smile at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
       },
       {
         "id": "KL-A03",
@@ -16361,7 +16361,7 @@ const PROMPT_CATALOG = {
           "유혹구도",
           "예쁜선화"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, high three-quarter angle on a sunlit rooftop picnic blanket, she prowls toward the viewer on hands and knees like a cat in an oversized black knit cardigan slipping off one shoulder over a fitted opaque black high-neck camisole and soft black lounge shorts, a tipped wicker basket of strawberries beside her right knee facing the camera, chin lowered with a sly feline smirk, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, high three-quarter angle on a sunlit rooftop picnic blanket, she prowls toward the viewer on hands and knees like a cat in an oversized black knit cardigan slipping off one shoulder over a fitted opaque black high-neck camisole and soft black lounge shorts, a tipped wicker basket of strawberries beside her right knee facing the camera, chin lowered with a sly feline smirk, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
       },
       {
         "id": "KL-A04",
@@ -16375,7 +16375,7 @@ const PROMPT_CATALOG = {
           "유혹구도",
           "예쁜선화"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, behind the frosted glass partition of a sunlit bathroom, wearing a thick opaque crimson bath towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, steam softening her silhouette as she draws a small heart in the fog with one fingertip, her eyes and lips peeking through the cleared heart, damp hair clipped up, giving the viewer a playful wink, tasteful non-explicit framing, both breasts and nipples completely hidden under the bath towel, the bath towel stays tucked firmly in place, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, behind the frosted glass partition of a sunlit bathroom, wearing a thick opaque crimson bath towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, steam softening her silhouette as she draws a small heart in the fog with one fingertip, her eyes and lips peeking through the cleared heart, damp hair clipped up, giving the viewer a playful wink, tasteful non-explicit framing, both breasts and nipples completely hidden under the bath towel, the bath towel stays tucked firmly in place, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
       },
       {
         "id": "KL-A05",
@@ -16390,7 +16390,7 @@ const PROMPT_CATALOG = {
           "유혹구도",
           "예쁜선화"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, her heels kicked off by the door and a leather jacket tossed over a chair in a sunlit loft, she lounges over the armrest of a sofa in an oversized white shirt hanging completely unbuttoned and slipping off one shoulder over a fitted opaque crimson camisole and soft black lounge shorts, legs dangling, a flushed playful grin at the viewer, bright midday sun, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, her heels kicked off by the door and a leather jacket tossed over a chair in a sunlit loft, she lounges over the armrest of a sofa in an oversized white shirt hanging completely unbuttoned and slipping off one shoulder over a fitted opaque crimson camisole and soft black lounge shorts, legs dangling, a flushed playful grin at the viewer, bright midday sun, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
       },
       {
         "id": "KL-A06",
@@ -16405,7 +16405,7 @@ const PROMPT_CATALOG = {
           "유혹구도",
           "예쁜선화"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, seen from the foot of a sunny staircase, her stiletto heels kicked off on the bottom step, a door left ajar at the top, she stands half-hidden in the doorway in a loose men's shirt hanging completely unbuttoned over a fitted opaque black camisole and soft crimson lounge shorts, flushed with mussed hair, biting her lip with a caught look, bright morning light, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, seen from the foot of a sunny staircase, her stiletto heels kicked off on the bottom step, a door left ajar at the top, she stands half-hidden in the doorway in a loose men's shirt hanging completely unbuttoned over a fitted opaque black camisole and soft crimson lounge shorts, flushed with mussed hair, biting her lip with a caught look, bright morning light, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
       },
       {
         "id": "KL-A07",
@@ -16420,7 +16420,7 @@ const PROMPT_CATALOG = {
           "유혹구도",
           "예쁜선화"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, stepping out of a taxi at a sunny curb in front of her apartment building, last night's sequined mini dress with both straps in place, an oversized men's blazer draped over her shoulders, sunglasses hiding tired eyes and a takeaway coffee in hand, low-angle full-length shot, sly guilty grin at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, stepping out of a taxi at a sunny curb in front of her apartment building, last night's sequined mini dress with both straps in place, an oversized men's blazer draped over her shoulders, sunglasses hiding tired eyes and a takeaway coffee in hand, low-angle full-length shot, sly guilty grin at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
       },
       {
         "id": "KL-A08",
@@ -16435,7 +16435,7 @@ const PROMPT_CATALOG = {
           "유혹구도",
           "예쁜선화"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, climbing out of a sunlit rooftop hot tub onto the wooden deck, wearing a fitted opaque crimson high-neck one-piece swimsuit, thick drifts of white foam clinging over it, one knee on the deck edge, droplets glittering on her legs, blowing a puff of foam off her palm toward the viewer with a grin, tasteful non-explicit fashion framing, the swimsuit stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, climbing out of a sunlit rooftop hot tub onto the wooden deck, wearing a fitted opaque crimson high-neck one-piece swimsuit, thick drifts of white foam clinging over it, one knee on the deck edge, droplets glittering on her legs, blowing a puff of foam off her palm toward the viewer with a grin, tasteful non-explicit fashion framing, the swimsuit stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
       },
       {
         "id": "KL-A09",
@@ -16450,7 +16450,7 @@ const PROMPT_CATALOG = {
           "유혹구도",
           "예쁜선화"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, side view in a sunlit walk-in closet, she balances on one foot while slipping a red stiletto heel onto her raised foot, wearing a fitted long-sleeve red satin sheath dress with a high neckline and a knee-length hem, glancing sideways at the viewer over her shoulder with a teasing pout, a row of hanging dresses behind her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, side view in a sunlit walk-in closet, she balances on one foot while slipping a red stiletto heel onto her raised foot, wearing a fitted long-sleeve red satin sheath dress with a high neckline and a knee-length hem, glancing sideways at the viewer over her shoulder with a teasing pout, a row of hanging dresses behind her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
       },
       {
         "id": "KL-A10",
@@ -16465,7 +16465,7 @@ const PROMPT_CATALOG = {
           "유혹구도",
           "예쁜선화"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, seen from slightly above, chest-deep in a sun-dappled forest river wearing a fitted opaque crimson high-neck one-piece swimsuit, arms crossed over her chest, wet hair slicked back, glistening droplets on her shoulders, smooth river stones and ferns around her, a sly wink and a playful smirk, bright midday glints on the ripples, tasteful non-explicit fashion framing, the swimsuit stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, seen from slightly above, chest-deep in a sun-dappled forest river wearing a fitted opaque crimson high-neck one-piece swimsuit, arms crossed over her chest, wet hair slicked back, glistening droplets on her shoulders, smooth river stones and ferns around her, a sly wink and a playful smirk, bright midday glints on the ripples, tasteful non-explicit fashion framing, the swimsuit stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
       }
     ]
   },
@@ -17008,85 +17008,548 @@ const PROMPT_CATALOG = {
         ],
         "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A close view at eye level, Dain, a cool-tempered mid-20s ceramicist with a black chin-length undercut bob, ash-grey eyes, a fine silver septum ring and a small mole under one eye, pale olive skin, a tall slender figure with long legs, resting her chin on the back of her hand and staring straight into the lens, her sleeve fallen to her elbow, slate-blue shading only under her hand and nothing else in the frame, tasteful non-explicit framing, every garment stays fully in place and opaque, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       }
-    ],
-    "reze": [
+    ]
+  },  "insta": {
+    "daily": [
       {
-        "id": "SR-CL42",
-        "title": "레제 색연필 02 · 거리 벤치에 앉아 팔을 늘어뜨린",
-        "shot": "full",
         "ratio": "2:3 (832×1248)",
         "category": "일상 화보",
         "serin": true,
-        "tags": [
-          "일반",
-          "세린",
-          "색연필선화",
-          "레제",
-          "벤치",
-          "앉음",
-          "거리",
-          "오후"
-        ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A low wide view along a quiet pavement shows Reze, mature female, adult woman, dark purple hair, bob cut, green eyes, choker, sitting with her ankles crossed and both arms spread along the bench back, a thin white shirt and dark skirt, coral-orange shading under the bench while the street is left unfilled, tasteful non-explicit framing, every garment stays fully in place and opaque, loose colored pencil contour lines with visible paper grain and soft graphite shading."
-      },
-      {
-        "id": "SR-CL43",
-        "title": "레제 색연필 03 · 창문에 비친 얼굴",
-        "shot": "closeup",
-        "ratio": "2:3 (832×1248)",
-        "category": "일상 화보",
-        "serin": true,
-        "tags": [
-          "일반",
-          "세린",
-          "색연필선화",
-          "레제",
-          "창문",
-          "반사",
-          "클로즈업",
-          "시선"
-        ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Close on her reflection in a dark window at eye level, Reze, mature female, adult woman, dark purple hair, bob cut, green eyes, choker, with her chin tilted and one hand at the glass, the collar of her dress open at the throat, coral-orange marks in the reflection while the night behind stays white, tasteful non-explicit framing, every garment stays fully in place and opaque, loose colored pencil contour lines with visible paper grain and soft graphite shading."
-      }
-    ],
-    "jane": [
-      {
-        "id": "SR-CL48",
-        "title": "제인 도 색연필 03 · 장갑 낀 손으로 턱을 받치고",
-        "shot": "closeup",
-        "ratio": "2:3 (832×1248)",
-        "category": "일상 화보",
-        "serin": true,
-        "tags": [
-          "일반",
-          "세린",
-          "색연필선화",
-          "제인도",
-          "장갑",
-          "턱",
-          "클로즈업",
-          "시선"
-        ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Close at eye level, Jane Doe, mature female, adult woman, grey hair, long hair, animal ears, red eyes, propping her chin on a gloved knuckle and looking down the lens, the collar of her coat up and her ears forward, coral-orange picked out of her glove against paper, tasteful non-explicit framing, every garment stays fully in place and opaque, loose colored pencil contour lines with visible paper grain and soft graphite shading."
-      },
-      {
-        "id": "SR-CL50",
-        "title": "제인 도 색연필 05 · 카페 창가 자리에서",
+        "id": "INSTA01",
+        "title": "인스타 01 · 카페 창가 아이스 아메리카노",
         "shot": "upper",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "카페",
+          "아이스아메리카노",
+          "창가",
+          "아이레벨"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she sits at a window bar with a plastic iced americano sweating beside her elbow, chin propped on one hand, a thin cardigan over a plain white tee, looking out at the street with a faint smile, morning light flat and even across the table, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
         "ratio": "2:3 (832×1248)",
         "category": "일상 화보",
         "serin": true,
+        "id": "INSTA02",
+        "title": "인스타 02 · 밤거리 플래시 직광 셀카",
+        "shot": "full",
         "tags": [
           "일반",
-          "세린",
-          "색연필선화",
-          "제인도",
-          "카페",
-          "창가",
-          "낮",
-          "옆얼굴"
+          "한국인실사",
+          "인스타",
+          "밤거리",
+          "플래시",
+          "직광",
+          "전신"
         ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera takes the corner seat at her eyeline, Jane Doe, mature female, adult woman, grey hair, long hair, animal ears, red eyes, turning her face to the window with a cup at her lips, a sharp jacket and a thin shirt beneath, coral-orange in the cup and along the frame while the street outside is left white, tasteful non-explicit framing, every garment stays fully in place and opaque, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she stands on a quiet street at night with the phone flash hitting her straight on, a black leather jacket open over a grey knit and wide jeans, one hand in her pocket, the closed shopfronts behind her going black past the flash, small silver hoops catching the light, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA03",
+        "title": "인스타 03 · 검은 아이폰 거울 셀카",
+        "shot": "upper",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "거울셀카",
+          "아이폰",
+          "실내",
+          "상반신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she takes a mirror selfie with a black iPhone held at chest level, a tucked-in white shirt and high-waisted trousers, a thin bracelet at her wrist, the bathroom mirror showing her from the chest up and the tiled wall behind her, flash bouncing off the glass, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA04",
+        "title": "인스타 04 · 0.5배 광각 하이앵글 셀카",
+        "shot": "upper",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "광각",
+          "하이앵글",
+          "셀카",
+          "거리"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she holds the phone high above her head at zero point five zoom so the lens looks down steeply, her face filling the top of the frame and her sneakers visible far below, a sleeveless top and cargo pants, the pavement and her shadow stretching under her, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA05",
+        "title": "인스타 05 · 지하철 창가에 기대",
+        "shot": "upper",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "지하철",
+          "창가",
+          "이동",
+          "상반신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she leans her shoulder on a subway window with a tote bag on her lap, a light trench over a striped tee, wired earphones in, the tunnel sliding past as a grey streak, her reflection faint in the glass beside her face, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA06",
+        "title": "인스타 06 · 편의점 앞 컵라면",
+        "shot": "full",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "편의점",
+          "컵라면",
+          "저녁",
+          "전신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she stands outside a convenience store at dusk with a cup noodle in one hand and chopsticks in the other, an oversized hoodie and shorts, the lit shelves glowing through the glass behind her, steam rising past her chin, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA07",
+        "title": "인스타 07 · 한강 산책로",
+        "shot": "full",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "한강",
+          "산책",
+          "노을",
+          "전신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she walks along the riverside path with a windbreaker tied at her waist, a small crossbody bag and a paper cup of coffee, the water and the far bridge line behind her, late afternoon sun low and warm on her face, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA08",
+        "title": "인스타 08 · 옷가게 피팅룸 앞",
+        "shot": "upper",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "옷가게",
+          "피팅룸",
+          "쇼핑",
+          "상반신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she stands outside a fitting room in a shop with a hanger of clothes over one arm, a plain tee and jeans, checking her phone with a small frown, the curtain half open and the mirror strip beside her, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA09",
+        "title": "인스타 09 · 비 오는 날 우산",
+        "shot": "full",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "비",
+          "우산",
+          "거리",
+          "전신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she walks under a clear umbrella on a wet street, a beige trench buttoned to the neck and ankle boots, rain beading on the plastic canopy, the crossings and shop signs blurred into soft grey behind her, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA10",
+        "title": "인스타 10 · 서점에서 책을 고르는",
+        "shot": "upper",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "서점",
+          "책",
+          "실내",
+          "상반신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she pulls a paperback halfway off a shelf and reads the back, a thick knit and a canvas tote at her feet, the aisle of spines running away behind her, one hand tucked in her sleeve, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA11",
+        "title": "인스타 11 · 헬스장 로비에서 물병을 든",
+        "shot": "full",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "헬스장",
+          "운동",
+          "물병",
+          "전신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she stands in a gym lobby in leggings and a loose tee with a steel bottle in one hand and a towel over her shoulder, the counter and the mirrored wall behind her, her hair tied back with a few strands loose at her temple, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA12",
+        "title": "인스타 12 · 공원 벤치에 앉아",
+        "shot": "full",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "공원",
+          "벤치",
+          "낮",
+          "전신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she sits on a park bench with one leg crossed and a takeaway coffee beside her, a cardigan over a white top and a long skirt, trees and a fenced path behind her, sunlight through the leaves making small shadows on the bench, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA13",
+        "title": "인스타 13 · 옥상에서 해 질 무렵",
+        "shot": "upper",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "옥상",
+          "노을",
+          "도시",
+          "상반신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she leans on a rooftop railing with the city low behind her, a denim jacket over a black top, hair moving in the wind, the sky pale orange at the edge, one hand shading her eyes from the last light, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA14",
+        "title": "인스타 14 · 카페 테라스에서 노트북",
+        "shot": "upper",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "카페",
+          "테라스",
+          "노트북",
+          "상반신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she sits at an outdoor cafe table with a laptop open and an iced latte at her elbow, a light shirt over a tank, sunglasses pushed up into her hair, the empty chairs and a planter behind her, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA15",
+        "title": "인스타 15 · 심야 라면 클로즈업",
+        "shot": "closeup",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "심야",
+          "라면",
+          "클로즈업",
+          "실내"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, close on her face as she lifts noodles with chopsticks, steam fogging the frame edge, a pot and a folded mat on the table, her hair tied back and her cheeks slightly flushed from the heat, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA16",
+        "title": "인스타 16 · 버스 정류장에서",
+        "shot": "full",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "버스",
+          "정류장",
+          "기다림",
+          "전신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she waits at a bus stop with her hands in her pockets and a long coat belted at the waist, a bus approaching as a lit rectangle behind her, the timetable and a wire bin at the edge of the frame, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA17",
+        "title": "인스타 17 · 미용실 앞에서 거울 셀카",
+        "shot": "upper",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "미용실",
+          "거울셀카",
+          "상반신",
+          "실내"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she takes a quick mirror photo in a salon with a cape still around her shoulders over her clothes, her hair freshly blown out, the stylist chair and product shelf behind her, the mirror edge cutting the frame, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA18",
+        "title": "인스타 18 · 꽃집 앞에서",
+        "shot": "upper",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "꽃집",
+          "꽃다발",
+          "낮",
+          "상반신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she holds a wrapped bunch of tulips against her chest with both arms, a light jacket over a white dress, buckets of flowers crowding the shop entrance behind her, her chin resting on the paper wrapper, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA19",
+        "title": "인스타 19 · 야시장에서",
+        "shot": "full",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "야시장",
+          "먹거리",
+          "밤",
+          "전신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she walks through a night market with a paper tray of food in one hand, a hoodie and jeans, string lights and steaming stalls strung along the street behind her, her eyes on the food with a small grin, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA20",
+        "title": "인스타 20 · 호텔 로비에서 기다리며",
+        "shot": "full",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "호텔",
+          "로비",
+          "기다림",
+          "전신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she sits on a lobby sofa with both legs crossed and a weekender bag at her feet, a simple black dress with a cardigan over it, the tall windows and reception desk behind her, her phone face up on her knee, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA21",
+        "title": "인스타 21 · 계단에 걸터앉아",
+        "shot": "full",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "계단",
+          "야외",
+          "앉음",
+          "전신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she sits halfway up an outdoor staircase with both feet on separate steps, a bucket hat and a loose shirt over shorts, a paper cup beside her, the wall and a handrail running up behind her, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA22",
+        "title": "인스타 22 · 주차장에서 차 문에 기대",
+        "shot": "upper",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "주차장",
+          "차",
+          "밤",
+          "상반신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she leans on the door of a parked car with her arms folded on the roof, a cropped jacket over a tee, the empty parking rows and a pillar behind her, the flash lighting her evenly against the concrete, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA23",
+        "title": "인스타 23 · 놀이공원 입구에서",
+        "shot": "full",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "놀이공원",
+          "티켓",
+          "낮",
+          "전신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she stands at an amusement park gate holding a ticket in one hand, a hoodie under a denim jacket and a small backpack, the ferris wheel drawn small in the distance behind her, her face turned up toward it, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA24",
+        "title": "인스타 24 · 영화관 앞에서 팝콘을 든",
+        "shot": "upper",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "영화관",
+          "팝콘",
+          "실내",
+          "상반신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she stands in a cinema lobby with a popcorn bucket tucked under one arm and a ticket between two fingers, a dark jacket and a scarf, the poster wall lit behind her, her chin lifted toward the showtime board, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA25",
+        "title": "인스타 25 · 바닷가에서",
+        "shot": "full",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "바다",
+          "해변",
+          "낮",
+          "전신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she stands on wet sand with her shoes in one hand and her trousers rolled to the ankle, a striped shirt loose over a swim top, the flat sea and a low cloud line behind her, wind pulling her hair across her face, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA26",
+        "title": "인스타 26 · 숲 산책로에서",
+        "shot": "full",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "산책로",
+          "숲",
+          "낮",
+          "전신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she walks a shaded trail with a light backpack and a water bottle in the side pocket, a windbreaker zipped to the chin, tall trees and soft green light behind her, the path narrowing into the distance, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA27",
+        "title": "인스타 27 · 빵집에서 크루아상",
+        "shot": "closeup",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "빵집",
+          "크루아상",
+          "클로즈업",
+          "실내"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, close on her hands and face as she breaks a croissant over a paper bag, crumbs on the table, a flat white beside it, the bakery case soft behind her, her eyes on the pastry, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA28",
+        "title": "인스타 28 · 옥상에서 친구들과",
+        "shot": "full",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "옥상",
+          "모임",
+          "밤",
+          "전신"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she sits on a low wall at a rooftop gathering with a paper cup in her hand, a light knit and wide trousers, string lights and folding chairs behind her, her head turned mid-laugh toward someone out of frame, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA29",
+        "title": "인스타 29 · 비 오는 창가에서",
+        "shot": "closeup",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "비",
+          "창가",
+          "클로즈업",
+          "카페"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, close on her profile as she watches rain run down a cafe window, her chin on her knuckles, a cooling latte in front of her, the street outside smeared into grey and the window frame cutting the top of the shot, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
+      },
+      {
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "id": "INSTA30",
+        "title": "인스타 30 · 아침 침대 옆에서",
+        "shot": "upper",
+        "tags": [
+          "일반",
+          "한국인실사",
+          "인스타",
+          "아침",
+          "침실",
+          "상반신",
+          "실내"
+        ],
+        "body": "Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, a small silver ear stud and a thin silver necklace, natural minimal makeup, slim balanced figure, she sits on the edge of a bed in an oversized tee and cotton shorts with her hair loose and her eyes still sleepy, a mug on the nightstand and a phone in her other hand, white sheets and a curtain behind her, soft morning light through the gap, tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch."
       }
     ]
   }

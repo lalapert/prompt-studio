@@ -73,10 +73,10 @@ const SECTIONS = {
     others: { title: "Others", summary: "시험용 컷과 캐릭터 미확인 컷" }
   },
   colorline: {
-    dain: { title: "다인 (DAIN)", summary: "색연필선화 · 도예 공방 · 일상 화보" },
-    makima: { title: "마키마", summary: "색연필선화 · 사무실 일상" },
-    reze: { title: "레제", summary: "색연필선화 · 거리 일상" },
-    jane: { title: "제인 도", summary: "색연필선화 · 골목 일상" }
+    dain: { title: "다인 (DAIN)", summary: "색연필선화 · 도예 공방 · 일상 화보" }
+  },
+  insta: {
+    daily: { title: "한국인 실사(인스타) 일상 30", summary: "한국인 20대 여성 · 아이스 아메리카노·밤거리 플래시·거울 셀카·0.5배 하이앵글 · 인스타 업로드용" }
   },
 };
 
@@ -196,6 +196,19 @@ const STYLE_RECIPES = {
       { k: "해상도", v: "2:3 (832×1248) · 1.0 MP" }
     ],
     tip: "트리거 워드 Colorful Line Art를 맨 앞에 두고, partially colored, color trace, clean white paper background로 여백을 살립니다. 네거티브는 쓰지 않습니다."
+  },
+  insta: {
+    label: "한국인 실사(인스타)",
+    title: "실사 무검열터보 리얼포토 · Krea 2 Turbo + RawGirl v3.0",
+    items: [
+      { k: "베이스 모델", v: "krea2_turbo_1.0.safetensors (realistic photography)" },
+      { k: "CLIP / 스텝", v: "qwen3vl_4b_fp8_scaled · 8 steps · CFG 1.0 · euler / simple" },
+      { k: "LoRA 1 (메인)", v: "RawGirl [Krea2] v3.0 (0.70)" },
+      { k: "LoRA 2 (질감)", v: "Real Skin | Pores (0.50 ~ 0.70 · r3alsk1n)" },
+      { k: "LoRA 3 (폰카)", v: "Casual Smartphone Realism (0.70 ~ 1.00 · casualphone_x7)" },
+      { k: "해상도 / 옵션", v: "2:3 (832×1248) · prompt_enhance: false" }
+    ],
+    tip: "가짜 보케·스튜디오 조명·뷰티 리터치를 넣지 않고 렌즈·플래시·피부 질감을 자연어로 적습니다. 거울 셀카는 거울에 비치는 범위를 프레임 안에서 정합니다."
   },
   rofan: {
     label: "로판웹툰체",
@@ -588,7 +601,7 @@ function renderNavigation(sections) {
 }
 
 function renderHeaderAndRecipe(section) {
-  const isSemi = state.style === "semireal" || state.style === "korean";
+  const isSemi = state.style === "semireal" || state.style === "korean" || state.style === "insta";
   const recipe = getActiveRecipe();
   const badge = document.getElementById("active-style-badge");
   badge.textContent = recipe.label;

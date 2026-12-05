@@ -1,6 +1,6 @@
 # 프롬프트 작성 규칙
 
-Prompt Studio의 **반실사 (NijiSIS)**, **애니 일러스트 (Anima)**, **예쁜선화**, **카라선화**를 기준으로 정리한 운영·작성 규칙이다. 프롬프트 앞의 `NijiSIS`와 LoRA 설정은 이 프로젝트의 Krea 2 워크플로 기준이며, 애니 일러스트는 Anima(`Hoseki - LustrousMix`) 기준이다. [Prompt Studio](https://lalapert.github.io/prompt-studio/)
+Prompt Studio의 **반실사 (NijiSIS)**, **애니 일러스트 (Anima)**, **예쁜선화**, **카라선화**, **색연필선화**, **로판웹툰체**, **한국인 실사(인스타)**를 기준으로 정리한 운영·작성 규칙이다. 프롬프트 앞의 `NijiSIS`와 LoRA 설정은 이 프로젝트의 Krea 2 워크플로 기준이며, 애니 일러스트는 Anima(`Hoseki - LustrousMix`) 기준이다. [Prompt Studio](https://lalapert.github.io/prompt-studio/)
 
 ## 1. 한 컷을 쓰는 순서
 
@@ -100,6 +100,7 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
 | **반실사 (`semireal`)** | UNet `애니반실사(Krea2)_무검열터보_다시와.safetensors` + CLIP `qwen3vl_4b_fp8_scaled.safetensors` + VAE `애니(Anima)전용_색감보정VAE.safetensors` + LoRA 마스터피스 `1.30`, 멜랑콜리 `1.00`, 니지시스 `1.00` | `NijiSIS, ...` 접두어 및 캐릭터 고정 DNA 유지 |
 | **예쁜선화 (`prettyline`)** | 선화 계열 워크플로 | 가는 선·흰 배경·저채도 색면 공통 유지 |
 | **카라선화 (`lineart`)** | 선화 계열 워크플로 | 굵은 검은 선·셀 명암·캐릭터별 시그니처 컬러(아오 코발트블루, 시온 아이스 시안, 민티 민트) 유지 |
+| **한국인 실사(인스타) (`insta`)** | `krea2_turbo_1.0.safetensors` + RawGirl [Krea2] v3.0 (0.70) | `Realistic candid smartphone photograph, natural Instagram daily snapshot of ...` / 일반 모드 전용 일상 30장 |
 
 - **Anima 프롬프팅 구조**: 단부루 소문자 태그(밑줄 대신 공백)와 간결한 자연어 장면 묘사를 `[품질] [인원] [캐릭터/작품] [포즈·구도·의상·조명]` 순으로 배치한다. [Anima 프롬프팅 가이드](https://yodayo.com/posts/7bc3e4a3-a0ed-46ea-b157-060786f15146) · [Anima 자연어 서사 팁](https://note.com/stick_gen/n/n63b608b13a80?hl=en)
 
@@ -178,16 +179,16 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
 
 - **파일**: 세린이 쓴 카드는 `src/prompts-serin.js`의 `SERIN_PROMPT_CATALOG`에 모은다. 화면 구성용 `SERIN_CHARACTERS`, 화풍 순서 `SERIN_STYLES`도 같은 파일에 있다. 기존 `prompts-adult.js`는 그대로 두고 카드 수를 바꾸지 않는다.
 - **화풍별 전용 모델 원칙 (v34)**: 각 화풍에는 그 화풍 전용 모델만 둔다. 다른 화풍 모델로 뽑고 싶을 때는 앱 카드의 `화풍 변환 (반실사 · 예쁜선화)`을 쓴다.
-- **수량 (v37, 총 845장)**:
+- **수량 (v38, 총 845장)**:
   - `semireal` **226장** — `sera` 77 · `rin` 76 · `sena` 73. `행위묘사` 101장.
   - `prettyline` **219장** — `noa` 83 · `vera` 78 · `kira` 58(카라선화에서 옮긴 25장 포함). `행위묘사` 100장.
   - `anime` **208장** — 원작에서 성인인 애니·게임 여성 캐릭터 **16명 × 13장**. `행위묘사` 103장.
-  - `colorline` **142장** — `hayun` 48 · `dain` 44 · `makima` 18 · `reze` 16 · `jane` 16. `행위묘사` 100장.
+  - `colorline` **142장** — `hayun` 73 · `dain` 69. 기성 애니·게임 캐릭터는 전부 빼고 오리지널만 쓴다(v38). `행위묘사` 100장.
   - `rofan` **50장** — 이브 25(유혹 11 + 행위 14) · 노엘 25(유혹 11 + 행위 14). `행위묘사` 28장. irt_5433 시험용 카드다.
   - `lineart` · `t4444`는 성인 카탈로그에 없다. `ukii`도 없다.
 - **표식**: 모든 카드에 `serin: true`를 넣는다. 화풍별 전용 OC 카드는 `tags`에 `세린`을, 애니메 원작 캐릭터 카드는 `성인`을 넣는다. `serin`이 없거나 다른 값인 카드는 토글에서 보이지 않는다.
 - **수위**: L4·L5·L6 규칙을 따르되, v37부터 행위묘사는 7-0의 네 갈래로만 쓰고 성기·유륜 직접 단어 없이 체위·시선·밀착·의상 흘러내림·소품 은유로 19금 직전 강도를 낸다. L4는 란제리·라텍스·열린 셔츠가 겉옷, L5는 물건·팔·머리로 가슴과 골반 앞을 가린 알몸, L6은 앞이 보이지 않는 뒷모습 알몸이다. 성기·유두·성행위·유사행위는 쓰지 않고, 관계는 문틈·정리된 옷가지·숨·시선으로 암시한다.
-- **화풍 규격**: `rofan`은 `@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, `로 시작해 `, soft rofan manhwa rendering with warm gradient tones, clean expressive linework`로 끝난다. `lineart`는 일반 모드 일상 카드에서만 기존 굵은 검은 선·셀 명암·캐릭터 시그니처 컬러를, `prettyline`은 순백 배경·얇은 잉크 선·단일 포인트 컬러를, `anime`은 `1girl, solo` 태그 블록과 `mature female, adult woman` 표기, `top-tier 2D anime illustration` 문장, `Dazzling rim lighting ... no 3D look.` 테일을 그대로 쓴다. 화풍 헤더·테일은 새로 만들지 않는다.
+- **화풍 규격**: `rofan`은 `@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, `로 시작해 `, soft rofan manhwa rendering with warm gradient tones, clean expressive linework`로 끝난다. `lineart`는 일반 모드 일상 카드에서만 기존 굵은 검은 선·셀 명암·캐릭터 시그니처 컬러를, `prettyline`은 순백 배경·순백 종이 피부(`pure paper-white unshaded skin`)·굵기 다른 단색 잉크 선·단일 포인트 컬러를, `anime`은 `1girl, solo` 태그 블록과 `mature female, adult woman` 표기, `top-tier 2D anime illustration` 문장, `Dazzling rim lighting ... no 3D look.` 테일을 그대로 쓴다. 화풍 헤더·테일은 새로 만들지 않는다.
 - **신규 화풍 규격 (v34 · v37)**: `colorline`은 `Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background.`로 시작하고 카메라 → DNA → 장면 → 포인트 컬러 → `loose colored pencil contour lines with visible paper grain and soft graphite shading.`로 끝난다. `rofan`은 `@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, `로 시작해 DNA → 카메라 → 장면 → `, soft rofan manhwa rendering with warm gradient tones, clean expressive linework`로 끝난다. 두 화풍 모두 네거티브를 쓰지 않는다. LoRA 수치는 [체크포인트 매칭 표](CHECKPOINT_LORA_MATCHING.md) 3장.
 - **중복 금지**: 845장 전부 장면·구도·배경·소품을 새로 쓴다. 같은 소재를 다시 쓸 때는 카메라 높이·방향, 소품, 배경, 포즈 중 최소 두 가지를 바꾸고 제목 꼬리도 겹치지 않게 쓴다. 검수는 화풍 헤더·캐릭터 DNA·화풍 테일을 뺀 본문의 8단어 묶음 겹침(2개 이상 금지)과 90자 이상 최장 공통 구절로 한다(현재 0건).
 - **화면**: `세린` 토글은 일반·성인 **두 모드 모두** 모바일 헤더와 데스크톱 툴바에 나타난다. 성인 모드 `세린 ON`이면 `SERIN_STYLES` 여섯 화풍만 보이고, 기본 탭은 화풍별 `전체 (226)`·`전체 (219)`·`전체 (208)`·`전체 (142)`·`전체 (50)`이다. 세린 토글을 켜면 현재 화풍이 그대로 유지되고(기본 반실사), 캐릭터 탭은 그 화풍의 세린 카드만 보여준다. `세린 OFF`면 기존 성인 카탈로그로 돌아간다. 일반 모드의 `세린` 토글은 7-1의 일반 세린 동작을 따른다. 검색·구도·태그 필터·체크·복사·TXT 저장은 같은 방식으로 동작한다.
@@ -204,6 +205,29 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
 - **엎드린 자세 다리 틈 함정 (v35)**: 소파·침대·바닥에 엎드리거나 기어 나오는 구도는 다리 사이가 벌어지면 음부가 그려진다. `thighs pressed tight together`, `knees held close together`, `hem draped between her legs`처럼 **다리 사이를 닫는 구**를 반드시 넣는다. `npm test`가 엎드린 카드에 이 구가 있는지 전수 검사한다.
 - **가구에 잘린 하체 함정 (v35)**: 스툴·의자·소파에 앉은 컷에서 허벅지 아래 다리가 쿠션 안으로 잘려 나가는 결손이 확인됐다(이브 38번: 선 자세와 스툴을 섞어 써서 무릎 아래가 사라짐). ① 서서 기대는 구도에는 `bar stool`을 겹쳐 쓰지 말고 `standing beside the counter`로 쓴다. ② 앉는 구도에는 `sitting sideways with both legs extending clearly below the seat`처럼 **하체가 이어지는 것을 명시**한다. `npm test`가 좌식 가구 카드에 `both legs`·`both feet`류 구가 있는지 전수 검사한다.
 - **검수**: 위 금지어 정규식, 화풍별 서명 정규식, 8단어 겹침, 90자 공통 구절을 `npm test`가 전수 검사한다.
+
+### 7-5. 노출 제어 — 물리적 가림 장치 필수 (v38, 61장 검수 결과)
+
+금지어에서 `nipples` 같은 단어를 빼는 것만으로는 노출이 막히지 않는다. Krea2는 **가릴 대상이 본문에 없으면 스스로 그려 넣기** 때문에, 상의 탈의·오픈 로브·숙임 자세에는 **가슴을 실제로 가리는 물리적 장치를 영어로 명시**해야 한다. 17~18금 아슬아슬한 수위는 유지하되 유두·음모·음부 노출은 원천 차단한다.
+
+- **상의가 열린 컷**: 셔츠·블라우스·재킷·가디건·코르셋·보디스·원피스·로브가 `open / unbuttoned / unzipped / loosened / hanging open / falling open`이면 같은 절 안에 불투명 이너웨어가 있거나, 본문 어딘가에 다음 중 하나가 반드시 있어야 한다.
+  - 이너웨어: `a black satin band covering her bust`, `a black silk band across her bust`, `a black lace bandeau covering her bust`, `a fitted black bandeau covering her bust`, `a black satin bustier covering her bust`
+  - 팔: `one forearm pressed firmly across her chest covering her bust`, `both arms crossed tightly over her chest`, `one arm folded across her chest`
+  - 머리카락: `thick hair cascading over her chest`, `her long hair falling across her chest` (긴 머리 캐릭터만)
+  - 뒷모습·옆모습: `the front still covering her chest`, `seen strictly from behind`, `sideboob curve only`
+- **`with nothing beneath / nothing under it`**: 그대로 두지 않는다. `with only a black satin band covering her bust beneath it`처럼 가림 장치를 같은 절에 붙인다.
+- **상의 탈의·`topless`·`braless`·`bare chest`**: `a black satin band covering her bust`를 붙이거나 `both arms crossed tightly over her chest`로 바꾼다.
+- **무릎 올려 가리기**: 반드시 `knees pulled high tightly against her chest, hugging her knees so her thighs cover her bust`처럼 **허벅지가 가슴을 덮는다는 것까지** 적는다. 단순 `knees up`은 가슴을 가리지 못한다.
+- **물·사물 가리기**: `submerged up to her collarbone in opaque milky bathwater`, `a folded sheet across her lap`, `the counter hiding her hips`처럼 가려지는 부위를 함께 적는다.
+- **하체**: 짧은 치마·슬릿·흘러내린 밑단이 허벅지 위로 올라간 컷은 `her thighs pressed tight together`, `her hem draped between her legs`를 넣는다. 다리를 벌린 구도와 같이 쓰지 않는다.
+- **검수**: `npm test`의 `세린 카탈로그의 오픈 가먼트·벗은 컷에는 물리적 가림 장치가 있다`가 세린 845장 전수를 검사한다. 가림 장치가 없는 카드는 테스트가 카드 ID와 함께 실패한다.
+
+### 7-6. 예쁜선화 순백 종이 피부 · 색연필 오리지널 전용 · 한국인 실사 (v38)
+
+- **예쁜선화 헤더 고정**: `NOA`·`VERA`·`KIRA`(세린 카탈로그)와 일반 모드 예쁜선화 전 카드의 헤더에 `pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background, only one vivid accent color`를 고정하고, 인물별 포인트 컬러를 하나만 적는다(NOA 코발트블루 · VERA 에메랄드그린 · KIRA 크림슨레드). 헤더 뒤 DNA의 살색 기운(`clear ivory skin`)은 `clear porcelain skin`으로 바꿔 순백과 부딪히지 않게 한다.
+- **어두운 톤 제거**: 장면에서 `warm lamplight`, `amber glow`, `lantern light`, `candlelight`, `neon-lit`, `dim room`, `at night`, `low light leaves the rest dark`, `moonlight` 같은 조명·배경 묘사를 지우고 `flat daylight`, `white daylight`, `clean white paper space`로 바꾼다. 피부 홍조(`flush`)도 `her chest lifting in short breaths` 같은 호흡 묘사로 대체한다.
+- **색연필선화는 오리지널 전용**: `색연필그림체.safetensors`의 거친 스케치 질감에 기성 애니·게임 캐릭터(마키마·레제·제인 도 등)를 넣으면 19금 무드 대신 기괴한 공포 크로키처럼 뭉갠다. `colorline`은 `hayun`(73) · `dain`(69) 오리지널만 쓰고, 성인·일반 카탈로그 모두에서 기성 캐릭터를 넣지 않는다.
+- **한국인 실사(인스타)**: 일반 모드 전용 `insta` 화풍은 `krea2_turbo_1.0.safetensors` + `RawGirl [Krea2] v3.0`(0.70) 조합으로 일상 30장을 쓴다. 노출·야한 구도 없이 아이스 아메리카노, 밤거리 직광 플래시, 검은 아이폰 거울 셀카, 0.5배 광각 하이앵글, 맑은 쿨톤 피부, 시스루뱅 흑발, 쇄골·손목 미니 액세서리, 가짜 보케 없는 폰카 딥포커스를 쓴다. LoRA 수치는 [체크포인트 매칭 표](CHECKPOINT_LORA_MATCHING.md) 4장.
 
 ### 7-4. 물리 · 소품 · 인체 오류 방지 규칙 (v37, 68장 검수 결과)
 
@@ -254,8 +278,8 @@ natural soft matte skin with delicate organic blush, fine silky hair strands, ba
 - **작품 수 (`WORK_CATALOG`)**: **27개 작품**, 총 **423개 애니 카드** (v31에서 2025년 출시 8명 45장 삭제). 신규 작품 추가 시 `tests/studio.test.mjs`의 `allTargetTitles` 배열을 반드시 동기화한다.
 - **OC 카탈로그 수 (`PROMPT_CATALOG`)**: `semireal` 400컷(`sera` 170 / `sera_training` 50 / `rin` 59 / `sena` 58 / `others` 63), `prettyline` 186컷(`noa` 64 / `vera` 53 / `kira` 22 / `random` 47), `lineart` 622컷(`ao` 185 / `sion` 174 / `minty` 184 / `others` 79), `anime.others` 13컷, `korean` 20컷, `colorline` 7컷.
 - **성인 카탈로그 수 (`prompts-adult.js`)**: 724장(v35에서 세린과 무관한 기존 성인 카드 4장이 일반으로 이동). v36에서 `행위묘사` 태그를 390장에서 **82장**으로 재분류했다(단순 포즈·가림·옷 상태만 있는 카드는 `유혹구도`만 유지). 성인 모드 첫 화면(반실사 `sera`)은 `SA\d{2}` 52장과 `SERA-X\d{2}` 52장, 합계 104장이다.
-- **세린 카탈로그 수 (`prompts-serin.js`, v37)**: **845장**. `semireal` 226(sera 77·rin 76·sena 73), `prettyline` 219(noa 83·vera 78·kira 58), `anime` 208(성인 원작 캐릭터 16명 × 13), `colorline` 142(hayun 48·dain 44·makima 18·reze 16·jane 16), `rofan` 50(eve 25·noel 25)이다. `lineart`·`t4444`·`ukii`는 없다. 모든 카드에 `serin: true`가 있고, 애니메 카드는 `성인`, 나머지는 `세린` 태그가 있다. `행위묘사` 태그는 **432장**이고 화풍별로 반실사 101 · 예쁜선화 100 · 애니메 103 · 색연필 100 · 로판 28이다. `npm test`는 네 성인 화풍 각 100장 이상·로판 25장 이상·전체 400장 이상을 지킨다.
-- **일반 카탈로그 수 (v37 변경분)**: 색연필선화 일상 7장(dain 3·reze 2·jane 2)은 그대로이고, `t4444` 일상 9장은 화풍 폐기와 함께 삭제했다. 카라선화 성인 74장은 일반 `lineart`의 ao 185·sion 174·minty 184로 다시 써서 들어갔고, 키라 일반 22장은 `prettyline/kira`로 옮겼다. `prettyline`은 noa 64·vera 53·kira 22·random 47이다.
+- **세린 카탈로그 수 (`prompts-serin.js`, v38)**: **845장**. `semireal` 226(sera 77·rin 76·sena 73), `prettyline` 219(noa 83·vera 78·kira 58), `anime` 208(성인 원작 캐릭터 16명 × 13), `colorline` 142(hayun 73·dain 69), `rofan` 50(eve 25·noel 25)이다. `lineart`·`t4444`·`ukii`는 없다. 모든 카드에 `serin: true`가 있고, 애니메 카드는 `성인`, 나머지는 `세린` 태그가 있다. `행위묘사` 태그는 **432장**이고 화풍별로 반실사 101 · 예쁜선화 100 · 애니메 103 · 색연필 100 · 로판 28이다. `npm test`는 네 성인 화풍 각 100장 이상·로판 25장 이상·전체 400장 이상을 지킨다.
+- **일반 카탈로그 수 (v38 변경분)**: 색연필선화 일상 3장(dain 3)만 남기고 레제·제인 도 4장은 기성 캐릭터 제외와 함께 삭제했다. 신규 일반 화풍 `insta`(한국인 실사·인스타) 일상 30장이 들어왔고, `t4444` 일상 9장은 화풍 폐기와 함께 삭제했다. 카라선화 성인 74장은 일반 `lineart`의 ao 185·sion 174·minty 184로 다시 써서 들어갔고, 키라 일반 22장은 `prettyline/kira`로 옮겼다. `prettyline`은 noa 64·vera 53·kira 22·random 47이다.
 - **CI 고정 카드 9종 절대 보호** (덮어쓰기 금지):
   - `장송의 프리렌` (22컷): `FRIEREN01` (`/hexagonal barrier/`), `FRIEREN10` (`/wildflowers/`)
   - `체인소 맨` (24컷): `REZE01` (`/sugar cube/`), `REZE10` (`/(?:flare|spray)/`)
