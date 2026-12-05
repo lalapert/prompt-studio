@@ -38,8 +38,7 @@ const SERIN_PROMPT_CATALOG = {
           "사무실",
           "의자",
           "뒤돌아보기",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, The camera sits low behind an empty desk, looking slightly up across the chair, she leans both forearms on the backrest and twists her torso away so her hips stay behind the chair while her head turns back over one shoulder, a white silk blouse unbuttoned to the waist and falling open over a black satin balconette with one strap slipped down her arm, a pencil skirt hitched high on her thigh where she perches on the armrest, the monitor glow and the striped shadows of half-closed blinds crossing the wall behind her, a tired teasing smile, both legs extending below the seat, limited pop-art palette with explosive cobalt-blue accents, cool late-evening office light with long crisp window shadows."
       },
@@ -134,8 +133,7 @@ const SERIN_PROMPT_CATALOG = {
           "모터사이클",
           "재킷",
           "지퍼",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, The camera is low beside the front wheel of a parked motorcycle, looking up as she leans her hip against the tank with one boot on the kickstand peg, a black leather racing jacket unzipped to her navel and pushed open over a bare chest held by a narrow band of black tape, matching leather trousers hanging open at the waist, a helmet tucked under one arm, the garage shutter and hanging work lamp framing her from below, sweat on her throat and a crooked grin, limited pop-art palette with explosive cobalt-blue accents, orange sodium garage light with deep black shadows."
       },
@@ -154,8 +152,7 @@ const SERIN_PROMPT_CATALOG = {
           "옥상",
           "바람",
           "젖은셔츠",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, A wide shot from the far corner of a rooftop, a rusted water tank and a row of ventilation pipes filling the left side, she stands at the parapet with her back half turned, a soaked white shirt pressed flat against her back by the wind, her body turned fully away with both forearms crossed tightly over her front, one hand pinning the hem to her thigh, her skirt whipping sideways, the grey city skyline a hard band behind her, hair across her face and a breathless laugh, limited pop-art palette with explosive cobalt-blue accents, pale overcast sky flattened into clean graphic shapes."
       },
@@ -174,8 +171,7 @@ const SERIN_PROMPT_CATALOG = {
           "세탁실",
           "드라이어",
           "젖은티",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, The camera looks up from the laundry basket level as she sits on top of a running dryer with her knees drawn up and both heels braced on the door, a soaked white tee clinging translucent down her back, her knees drawn up against her front with the camera low and behind her, grey sweatpants pushed low on her hips, one hand flattening the wet fabric over her ribs while the other holds a dryer sheet to her nose, round portholes and a detergent shelf behind her, the vibration blurring her outline, a sleepy satisfied smile, limited pop-art palette with explosive cobalt-blue accents, green fluorescent tubes with hard specular streaks on the metal."
       },
@@ -194,8 +190,7 @@ const SERIN_PROMPT_CATALOG = {
           "주차장",
           "뒷모습",
           "코트",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, Shot from behind and slightly to the side in an underground parking garage, she stands with her hips angled away and her shoulders turned three-quarters back, a long wool coat slipping off both shoulders to her elbows and leaving her bare back and bare buttocks exposed, one hand catching the coat at her hip and the other pressed flat to the concrete pillar, her head turned just enough to show one eye over her shoulder, a car headlight sweeping the floor behind her, a thin chain of sweat down her spine, limited pop-art palette with explosive cobalt-blue accents, cold fluorescent strips with hard shadow bars across the concrete."
       },
@@ -214,8 +209,7 @@ const SERIN_PROMPT_CATALOG = {
           "회전목마",
           "원피스",
           "야간",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, The camera stands below the carousel platform looking up, she sits sideways on a painted horse with one leg hooked over its neck and the other dangling in a strappy heel, a sheer black organza dress caught between her thighs and pulled off one shoulder, a satin bandeau visible through the fabric, one hand gripping the brass pole above her head and the other holding a paper cone of candy floss, the striped canopy and a ring of bulbs spinning behind her, a bold downward stare, limited pop-art palette with explosive cobalt-blue accents, warm carnival bulbs with hard coloured shadows on the painted horse."
       },
@@ -354,7 +348,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-LA19",
-        "title": "아오 세린 19 · 보닛 위에 누워 크롭탑을 끌어올린 밤",
+        "title": "아오 세린 19 · 보닛 위에 누워 크롭탑을 끌어올린 밤 · 풀린 허리와 밤 숨",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -370,7 +364,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "행위묘사"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, The camera stands at the front fender looking down the hood, she lies back on the warm metal with one knee up and one arm behind her head, a ribbed crop top dragged up under her arms to bare her stomach and the underside of her chest, low-rise jeans unbuttoned, a discarded jacket under her back, the streetlamp halo behind her head and the windscreen reflecting a red traffic light, her natural pink tongue caught between her teeth in a grin, limited pop-art palette with explosive cobalt-blue accents, a single streetlamp with hard black shadows and a warm hood reflection."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, The camera stands at the front fender looking down the hood, she lies back on the warm metal with one knee up and one arm behind her head, a ribbed crop top dragged up under her arms to bare her stomach and the underside of her chest, low-rise jeans unbuttoned, a discarded jacket under her back, the streetlamp halo behind her head and the windscreen reflecting a red traffic light, her natural pink tongue caught between her teeth in a grin, her breath fogging in the cold night air, one hand still flat on her own stomach, limited pop-art palette with explosive cobalt-blue accents, a single streetlamp with hard black shadows and a warm hood reflection."
       },
       {
         "id": "SR-LA20",
@@ -427,8 +421,7 @@ const SERIN_PROMPT_CATALOG = {
           "카운터",
           "노브라",
           "옆가슴",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, The camera rests on the bar top at the far end of the counter, a row of bottle necks catching light in front of the lens, she leans over the polished wood on one elbow with her body angled three quarters away, a cropped black tuxedo jacket hanging open with no shirt beneath, one forearm laid across her chest so only the curve of her sideboob shows past her elbow, a low glass of amber liquid sweating beside her hand, the bass player's silhouette and a red stage curtain blurred behind her, her chin tipped down with a lazy knowing look, limited pop-art palette with explosive cobalt-blue accents, warm amber spotlights with hard rim highlights on the bottles."
       },
@@ -509,8 +502,7 @@ const SERIN_PROMPT_CATALOG = {
           "아이스링크",
           "스케이트",
           "로우앵글",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, The camera sits on the ice at boot level, looking up as she glides to the barrier and stops with one skate turned sideways and the other toe pick biting the surface, a long camel coat hanging open over a sheer black bodysuit with a deep scoop back, one gloved hand on the barrier and the other holding the coat closed at her waist, the scratched ice and the dark stands stretching behind her, her breath fogging the air, a quiet sideways look, limited pop-art palette with explosive electric-cyan accents, cold white rink floodlights with hard blue shadows on the ice."
       },
@@ -529,8 +521,7 @@ const SERIN_PROMPT_CATALOG = {
           "플라네타리움",
           "탑다운",
           "셔츠",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, The lens hangs straight above a reclined planetarium seat, she lies back with one arm folded under her head and one knee dropped open against the armrest, a pale grey shirt unbuttoned to the waist and spread wide over a black lace-trimmed satin bra, her hips slid down in the seat so the shirt hem rides at her thighs, a small star map booklet open on her stomach, projected constellations crawling over the dark dome behind her, her eyes fixed up past the camera, thighs kept close together, limited pop-art palette with explosive electric-cyan accents, faint star-projector glow with hard little points across her skin."
       },
@@ -588,8 +579,7 @@ const SERIN_PROMPT_CATALOG = {
           "승강장",
           "트렌치",
           "새벽",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, A wide shot down an empty platform, she stands at the yellow line with her hands in her coat pockets and the trench blown open, revealing a black satin corset and matching high-cut briefs with stockings, one heel hooked over the platform edge, a station clock and a row of cold lamps behind her, the tracks vanishing into fog, her hair lifted across her cheek and her eyes half-closed against the wind, limited pop-art palette with explosive electric-cyan accents, pale blue dawn with hard platform-edge lines."
       },
@@ -627,8 +617,7 @@ const SERIN_PROMPT_CATALOG = {
           "케이블카",
           "유리바닥",
           "무릎",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, The camera is set on the glass floor of a mountain cable car pointing up, she kneels above it with her knees apart and one hand on the handrail, a charcoal cashmere coat open over a black vinyl bralette and a short leather skirt, the valley floor hundreds of meters below her knees, the cables and a passing gondola framed in the windows, her reflection doubled under the glass, a calm downward gaze, limited pop-art palette with explosive electric-cyan accents, cool mountain daylight with hard reflections on the glass floor."
       },
@@ -800,8 +789,7 @@ const SERIN_PROMPT_CATALOG = {
           "도예",
           "진흙",
           "민소매",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, The camera is set on the wheel head, looking up across a spinning clay bowl at her forearms and chest, she wears a thin grey tank top soaked dark at the neck and chest with water, clay smeared on her collarbone and one cheek, both hands shaping the bowl, a stool and a row of drying pots behind her, the wheel spatter on her stomach, her lower lip caught between her teeth in concentration, knees pressed tight beneath the skirt, limited pop-art palette with explosive electric-cyan accents, warm studio lamp with hard clay dust in the beam."
       },
@@ -903,7 +891,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-LS22",
-        "title": "시온 세린 22 · 바 카운터에 엎드려 스커트가 올라간 옆가슴",
+        "title": "시온 세린 22 · 바 카운터에 엎드려 스커트가 올라간 옆가슴 · 카운터에 짚은 손",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -920,7 +908,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "행위묘사"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, The camera sits low behind a bar stool looking up at a steep side-rear angle, she leans forward onto the dark counter with both elbows braced and her hips lifted off the stool, a loose unzipped track jacket hanging open with no bra beneath with her forearm crossed tightly over her front so only the sideboob curve shows, a short pleated skirt riding high over bare hips and black thigh-high stockings, liquor bottles ranked in soft haze behind her, her head turned back over her shoulder with a small smirk and her lips slightly parted, both legs stretching well below the frame, limited pop-art palette with explosive electric-cyan accents, strict ice-cyan and white light, zero pink glow anywhere in the frame."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, The camera sits low behind a bar stool looking up at a steep side-rear angle, she leans forward onto the dark counter with both elbows braced and her hips lifted off the stool, a loose unzipped track jacket hanging open with no bra beneath with her forearm crossed tightly over her front so only the sideboob curve shows, a short pleated skirt riding high over bare hips and black thigh-high stockings, liquor bottles ranked in soft haze behind her, her head turned back over her shoulder with a small smirk and her lips slightly parted, both legs stretching well below the frame, her breath uneven against the counter, one hand braced on the stool behind her, limited pop-art palette with explosive electric-cyan accents, strict ice-cyan and white light, zero pink glow anywhere in the frame."
       },
       {
         "id": "SR-LS23",
@@ -938,8 +926,7 @@ const SERIN_PROMPT_CATALOG = {
           "얼음",
           "어깨",
           "클로즈업",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, The camera crowds her from the side at chest height in a dark wine cellar, an open door of frosted glass breathing cold air across the frame, she lifts a single ice cube along her collarbone with two fingers while her other arm folds across her chest and holds a thin grey shirt shut at the sternum, one bare shoulder and the long line of her neck exposed, wine racks vanishing into shadow behind her, her eyes half closed and her mouth soft, limited pop-art palette with explosive electric-cyan accents, icy blue backlight with a thin white edge along her shoulder."
       },
@@ -965,7 +952,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-LS25",
-        "title": "시온 세린 25 · 사우나 탈의실 라커 앞 수건 두른 채 뒤돌아본",
+        "title": "시온 세린 25 · 사우나 탈의실 라커 앞 수건 두른 채 뒤돌아본 · 수건 매듭 풀린 어깨",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -982,7 +969,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "행위묘사"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, The camera sits on a wooden bench inside a sauna changing room at hip height, looking slightly up at her as she stands at a steel locker with the door hanging open, a thin white towel wrapped and knotted under her arm and a second towel held loosely against her front, her bare shoulders and back flushed from the heat, steam and a wooden bucket at the frame edge, her chin turned toward the lens with a flat unreadable stare, both feet planted below the seat, limited pop-art palette with explosive electric-cyan accents, weak amber ceiling lamp glowing through steam with soft grey shadows."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, The camera sits on a wooden bench inside a sauna changing room at hip height, looking slightly up at her as she stands at a steel locker with the door hanging open, a thin white towel wrapped and knotted under her arm and a second towel held loosely against her front, her bare shoulders and back flushed from the heat, steam and a wooden bucket at the frame edge, her chin turned toward the lens with a flat unreadable stare, both feet planted below the seat, her shoulders rising on a slow breath, the knot of the towel slipping at her chest, limited pop-art palette with explosive electric-cyan accents, weak amber ceiling lamp glowing through steam with soft grey shadows."
       }
     ],
     "minty": [
@@ -1001,8 +988,7 @@ const SERIN_PROMPT_CATALOG = {
           "오락실",
           "인형뽑기",
           "반사",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, Shot through the glass of a claw machine at chest height, she leans over the control panel with one hand on the joystick and the other flat on the glass, a cropped mint hoodie riding up over a black lace bralette and low-rise shorts, the glass throwing her reflection over a pile of plush prizes, her cheek pressed near the pane, one eye squinting at the claw, neon ticket signs stacked behind her, the glass keeping nothing of her front, limited pop-art palette with explosive seafoam-mint accents, hard arcade tubes with magenta and mint reflections on the glass."
       },
@@ -1059,8 +1045,7 @@ const SERIN_PROMPT_CATALOG = {
           "편의점",
           "냉장고",
           "쪼그려",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, The camera is low beside a convenience store drinks fridge, she crouches on her heels with one knee against the glass and a can in each hand, a thin tank top pulled tight and a pair of cut-off shorts riding up, a basket hooked over her elbow, the fridge shelves striping her thighs in cold white light, a clerk counter and a stack of cup noodles behind her, her lower lip caught between her teeth in mock indecision, limited pop-art palette with explosive seafoam-mint accents, cold white fridge light with hard shelf lines across her knees."
       },
@@ -1098,7 +1083,7 @@ const SERIN_PROMPT_CATALOG = {
           "아이스크림",
           "트럭",
           "여름",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, A low shot beside an ice cream truck, she leans one hip into the serving window and licks a melting cone, a cropped seafoam tank knotted under her chest and denim cut-offs frayed at the hem, one sandal dangling from her toes, the truck awning casting a hard stripe over her stomach, a queue of kids blurred far behind, the server handing out a second cone, her eyes closed in exaggerated bliss, limited pop-art palette with explosive seafoam-mint accents, hard summer sun with a bright awning stripe across her body."
       },
@@ -1136,8 +1121,7 @@ const SERIN_PROMPT_CATALOG = {
           "코인노래방",
           "의자",
           "마이크",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, The camera sits on the floor of a tiny coin karaoke room looking up, she sits on a plastic chair with one leg crossed high and a microphone dangling from one hand, a cropped cardigan open over a satin camisole and a short skirt, one heel hooked on the chair rung, the lyric screen and a wall of song lists behind her, a can of soda on the floor beside her foot, her head tipped back mid-laugh, both legs dangling below the seat, limited pop-art palette with explosive seafoam-mint accents, single overhead bulb with hard shadow under the chair."
       },
@@ -1175,8 +1159,7 @@ const SERIN_PROMPT_CATALOG = {
           "에스컬레이터",
           "하이앵글",
           "민소매",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, The camera stands on the step below and looks up the escalator, she leans back against the handrail with both elbows hooked over it, a loose white tank falling open at the armholes to show a black bralette, a short denim skirt and one knee bent, a shopping bag hanging from her wrist, the glass balustrade and floor numbers receding above her, her head rolled to one side with a lazy grin, limited pop-art palette with explosive seafoam-mint accents, cold mall downlights with hard steel step edges."
       },
@@ -1195,7 +1178,7 @@ const SERIN_PROMPT_CATALOG = {
           "범퍼카",
           "핸들",
           "클로즈업",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, The camera is wedged beside her in a bumper car, close on her hands and chest as she grips the wheel, a thin mint top damp at the collar and a low neckline, one knee up on the seat and the other foot jammed on the pedal, the metal ceiling grid throwing sparks of reflected fair light, a striped scarf and a paper wristband on the dash, her face half out of frame with a wild grin, her reflection holding only her shoulder, limited pop-art palette with explosive seafoam-mint accents, coloured fair lights with hard sparks along the ceiling grid."
       },
@@ -1214,8 +1197,7 @@ const SERIN_PROMPT_CATALOG = {
           "관람차",
           "셀카",
           "야경",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, Inside the top car of a ferris wheel at night, she leans into the corner with one arm stretched toward the lens and the other holding the safety bar, a mint satin bomber open over a black lace top and high-waisted shorts, the city spread in hard pinpoints below the glass, the wheel strut crossing the window behind her, the tip of her natural pink tongue out and one eye squeezed shut, limited pop-art palette with explosive seafoam-mint accents, city lights below with a hard flash on her face."
       },
@@ -1234,8 +1216,7 @@ const SERIN_PROMPT_CATALOG = {
           "수영장",
           "튜브",
           "선글라스",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, The camera floats at water level, she sits inside a huge flamingo ring with her arms draped over the sides and her legs in the water, a cropped white tee soaked and clinging down her back, her shoulders turned away with her legs pressed together in the water, sunglasses pushed down her nose, the ring hiding her from the waist down, a pool float and a drink on the coping behind her, caustic light dancing over her shoulders, her mouth curled at one corner, limited pop-art palette with explosive seafoam-mint accents, hard midday sun with sharp water caustics."
       },
@@ -1330,8 +1311,7 @@ const SERIN_PROMPT_CATALOG = {
           "초밥집",
           "카운터",
           "젓가락",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, The camera sits on the conveyor belt looking across the counter, she leans forward on her elbows with a plate in one hand and chopsticks in the other, a mint satin shirt unbuttoned low and tied at the waist, a short skirt, the belt carrying plates past her elbow, a chef blurred behind the counter, her cheeks puffed with rice, the tip of her natural pink tongue flicking out to catch a grain, limited pop-art palette with explosive seafoam-mint accents, warm counter lamps with hard highlights on the conveyor cover."
       },
@@ -1370,8 +1350,7 @@ const SERIN_PROMPT_CATALOG = {
           "골프",
           "니트",
           "허리",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, The camera kneels on the artificial turf at knee height a few steps behind her, she bends over a putting line with both hands on the club and her hips square to the hole, a cropped ash-mint knit riding up to show the small of her back and a tiny pleated white skirt flipped up at the hem, one sock slipping down her calf, a plastic cup and a rooftop water tower behind her, her head snapped back over her shoulder with a caught-out grin, limited pop-art palette with explosive seafoam-mint accents, bright late-afternoon sun with hard short shadows on the turf."
       },
@@ -1391,8 +1370,7 @@ const SERIN_PROMPT_CATALOG = {
           "창가",
           "후드티",
           "야간",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, The camera stands outside on the dark pavement looking in through the glass at chest height, she leans her forehead against a shelf post with one knee bent and a canned drink pressed to her cheek, an oversized ash-mint hoodie hanging to her thighs and one bare leg hooked over the other, the store's fluorescent interior flattening the whole frame and a cat sitting outside on the sill, her eyes dropped halfway with a sleepy smirk, limited pop-art palette with explosive seafoam-mint accents, green-white store light from the inside with a cold blue street behind."
       },
@@ -1412,14 +1390,13 @@ const SERIN_PROMPT_CATALOG = {
           "부스",
           "커튼",
           "다리",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, The camera lies on the carpet of a tiny comic-cafe booth, the lens almost at the level of the seat cushion, looking through a gap in a heavy curtain at her, she has one leg drawn up on the seat with a sock half off and the other pushed out through the curtain, a giant mint hoodie bunched around her waist and a thin strap of a camisole visible at her shoulder, shelves of comics and a small lamp behind her, her face pressed to the curtain edge with a mischievous look, limited pop-art palette with explosive seafoam-mint accents, warm booth lamp light spilling through the curtain gap with deep shadow beyond."
       },
       {
         "id": "SR-LM24",
-        "title": "민티 세린 24 · 노래방 소파 등받이를 넘어 뒤돌아본 맨 어깨",
+        "title": "민티 세린 24 · 노래방 소파 등받이를 넘어 뒤돌아본 맨 어깨 · 등받이를 쥔 손",
         "shot": "full",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -1436,7 +1413,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "행위묘사"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, The camera stays low on the far side of a sticky karaoke sofa, the screen throwing coloured bars across the room, she drapes her upper body over the backrest with her hips still on the cushion, a thin white shirt slipping down both arms so her shoulders and upper back are bare with the backrest at her chest line and her body seen strictly from behind, a microphone dangling from one hand, a tambourine on the floor and a tangle of cables behind her, her face tilted toward the lens upside-down with her natural pink tongue just at the corner of her mouth, limited pop-art palette with explosive seafoam-mint accents, coloured screen light strobing across the walls with hard magenta and mint bars."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, The camera stays low on the far side of a sticky karaoke sofa, the screen throwing coloured bars across the room, she drapes her upper body over the backrest with her hips still on the cushion, a thin white shirt slipping down both arms so her shoulders and upper back are bare with the backrest at her chest line and her body seen strictly from behind, a microphone dangling from one hand, a tambourine on the floor and a tangle of cables behind her, her face tilted toward the lens upside-down with her natural pink tongue just at the corner of her mouth, her breath short against the seat back, one hand gripping the cushion edge out of sight, limited pop-art palette with explosive seafoam-mint accents, coloured screen light strobing across the walls with hard magenta and mint bars."
       },
       {
         "id": "SR-LM25",
@@ -1454,8 +1431,7 @@ const SERIN_PROMPT_CATALOG = {
           "의자",
           "백리스",
           "야경",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, The camera stands back at the rooftop parapet looking down the length of the deck, string lights sagging overhead, she sits sideways in a clear inflatable chair with her legs crossed and one arm hooked over the back, a backless slip dress with thin ties crossing her spine, a paper cup balanced on the armrest, her twin buns silhouetted against the lit city and one sandal swinging from her toe, her chin up and her eyes on the lens, both legs reaching below the seat, limited pop-art palette with explosive seafoam-mint accents, warm string-light glow against a deep blue evening sky."
       }
@@ -1514,8 +1490,7 @@ const SERIN_PROMPT_CATALOG = {
           "복싱",
           "링",
           "글러브",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, The camera is outside the ropes looking through them, she leans back against the top rope with both arms spread along it, a crimson sports bra and high-cut shorts under an open silk robe, one boxing glove hanging from her hand and the other pushed against the turnbuckle, tape wrapped around her wrists, empty bleachers disappearing into darkness, sweat shining on her stomach, a cut lip and a defiant smile, legs pressed snug together, limited pop-art palette with explosive crimson-red accents, hard overhead ring light with a black hall beyond."
       },
@@ -1554,8 +1529,7 @@ const SERIN_PROMPT_CATALOG = {
           "와인저장고",
           "선반",
           "병",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, A low shot down a narrow wine cellar aisle, she reaches overhead for a bottle with one arm stretched and her body arched, a black backless knit dress clinging to her hips and riding high, the other hand holding a glass by the stem, brick arches and dusty racks receding behind her, a hard bulb above throwing her shadow long across the floor, her head turned down toward the lens, limited pop-art palette with explosive crimson-red accents, warm cellar bulbs with hard bottle-glass shadows."
       },
@@ -1764,8 +1738,7 @@ const SERIN_PROMPT_CATALOG = {
           "성당",
           "계단",
           "베일",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, A low shot up a wide stone cathedral staircase, she stands near the top with one hand lifting a black lace veil from her hair and the other holding a patent clutch, a black wool coat open over a crimson slip dress and a cross pendant, a carved door and a gargoyle behind her, wet steps shining below, her breath in the cold air, a daring glance down the stairs, limited pop-art palette with explosive crimson-red accents, cold overcast light with hard stone edges."
       },
@@ -1822,8 +1795,7 @@ const SERIN_PROMPT_CATALOG = {
           "클래식카",
           "보닛",
           "밤",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, The camera stands at the fender looking across a long black hood, she lies back on it with one arm under her head and one knee raised, a sheer black wrap dress spread open over a crimson bralette and high-cut briefs, the other hand dangling a set of keys over the grille, a drive-in screen glowing far behind her, crickets and a single lamp post, her eyes on the stars, limited pop-art palette with explosive crimson-red accents, hard moonlight with a warm dashboard glow."
       },
@@ -1928,7 +1900,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-LK25",
-        "title": "키라 세린 25 · 서재 벨벳 소파에 엎드려 뒤돌아본 맨 어깨",
+        "title": "키라 세린 25 · 서재 벨벳 소파에 엎드려 뒤돌아본 맨 어깨 · 로브를 쥔 손",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -1945,7 +1917,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "행위묘사"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, The camera sits low at the end of a leather chesterfield, looking along the length of it toward her, she lies face down across the cushions with one arm folded under her chin and the other trailing to the floor, an open silk robe pooled around her waist so her back and shoulders are bare while the cushions press across her chest, a dying fire and a wall of old books behind her, her face turned to the lens with a slow heavy-lidded look, knees pressed close together, limited pop-art palette with explosive crimson-red accents, firelight low from the left with deep warm shadow on the far side."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, The camera sits low at the end of a leather chesterfield, looking along the length of it toward her, she lies face down across the cushions with one arm folded under her chin and the other trailing to the floor, an open silk robe pooled around her waist so her back and shoulders are bare while the cushions press across her chest, a dying fire and a wall of old books behind her, her face turned to the lens with a slow heavy-lidded look, knees pressed close together, her cheek pressed into the velvet, a slow warm breath against the cushion, one hand still twisted in the robe at her waist, limited pop-art palette with explosive crimson-red accents, firelight low from the left with deep warm shadow on the far side."
       }
     ]
   },
@@ -1966,14 +1938,13 @@ const SERIN_PROMPT_CATALOG = {
           "진주",
           "클로즈업",
           "코르셋",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, Framed tight from her lips to her collarbone, she bites the end of a long pearl strand and pulls it slowly through her teeth, the other end disappearing into a black satin corset top with the front laces loose, one bare shoulder lifted, a single pearl resting in the hollow of her throat, her chin tipped down so her eyes look straight into the lens from under her lashes, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "SR-PN02",
-        "title": "노아 세린 02 · 허리 꺾어 머리 묶는 중인 코르셋 백",
+        "title": "노아 세린 02 · 허리 꺾어 머리 묶는 중인 코르셋 백 · 코르셋을 채우다 만 숨",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -1989,7 +1960,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "행위묘사"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, Framed from mid-thigh up, she arches her back with both arms raised behind her head and a black ribbon held between her lips, a deep scoop-back corset hooked only at the waist and a pair of high-cut black briefs, her ribs and the long line of her stomach stretched into an S-curve, a fallen ribbon spool at her feet, her eyes closed and brows drawn together in effort, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, Framed from mid-thigh up, she arches her back with both arms raised behind her head and a black ribbon held between her lips, a deep scoop-back corset hooked only at the waist and a pair of high-cut black briefs, her ribs and the long line of her stomach stretched into an S-curve, a fallen ribbon spool at her feet, her eyes closed and brows drawn together in effort, the corset still hanging open along her ribs, her breath caught between her teeth, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "SR-PN03",
@@ -2025,8 +1996,7 @@ const SERIN_PROMPT_CATALOG = {
           "의자",
           "셔츠",
           "뒤로타기",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, She sits backwards on a plain wooden chair with her chest against the backrest and both arms folded over the top, a white dress shirt unbuttoned and hanging open over a black lace balconette bra, one leg on either side of the seat, her chin resting on her wrist, the shirt cuffs loose around her hands, a single earring on the chair seat, a lazy sideways smile, both calves dropping well below the frame, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
@@ -2178,8 +2148,7 @@ const SERIN_PROMPT_CATALOG = {
           "코르셋",
           "끈",
           "허리",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, A full-length rear view with her torso twisted toward the lens, both hands reaching back to pull the laces of a black satin corset tight at her waist, her bare shoulders and the long hollow of her spine above the lacing, a matching high-cut brief, her elbows drawn back and her head dropped forward, the strain visible in her ribs, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
@@ -2217,7 +2186,7 @@ const SERIN_PROMPT_CATALOG = {
           "체리",
           "입술",
           "시선",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, Close on her mouth and jaw, she holds a dark red cherry between her teeth by the stem, the fruit resting against her lower lip, one hand lifting her hair clear of her neck, a thin black choker, her eyes rolled up to the camera with a defiant spark, a faint sheen on her lips, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
@@ -2315,8 +2284,7 @@ const SERIN_PROMPT_CATALOG = {
           "책",
           "다리꼬기",
           "셔츠",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, She sits with her legs crossed high and an open book resting against her knee, a white shirt unbuttoned to the navel and hanging open over a black lace bralette, one hand holding the page and the other marking her place with a finger, her head tilted toward the book but her eyes lifted to the camera, glasses pushed down her nose, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
@@ -2399,7 +2367,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-PN24",
-        "title": "노아 세린 24 · 무릎 꿇고 드레스가 발치에 고인",
+        "title": "노아 세린 24 · 무릎 꿇고 드레스가 발치에 고인 · 무릎에 고인 드레스",
         "shot": "full",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -2415,7 +2383,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "행위묘사"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, She kneels on the floor with both arms crossed over her chest and her thighs pressed together, a black satin dress pooled around her knees and her bare shoulders above it, her chin down and her eyes up, her hair falling over one arm, the dress a dark ring on the white ground, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, She kneels on the floor with both arms crossed over her chest and her thighs pressed together, a black satin dress pooled around her knees and her bare shoulders above it, her chin down and her eyes up, her hair falling over one arm, the dress a dark ring on the white ground, the dress still caught around her knees, her breath shallow, one hand pressed to her own collarbone, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "SR-PN25",
@@ -2458,7 +2426,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-PN27",
-        "title": "노아 세린 27 · 긴 의자에 기대 부채를 펼친",
+        "title": "노아 세린 27 · 긴 의자에 기대 부채를 펼친 · 부채 뒤의 느린 숨",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -2474,7 +2442,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "행위묘사"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, She reclines against a low chaise with one leg stretched along it and the other foot on the floor, a black silk robe fallen open over a lace bodysuit, one hand holding a folded paper fan against her chest and the other behind her head, her knees loosely crossed, a half-lidded look over the fan, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, She reclines against a low chaise with one leg stretched along it and the other foot on the floor, a black silk robe fallen open over a lace bodysuit, one hand holding a folded paper fan against her chest and the other behind her head, her knees loosely crossed, a half-lidded look over the fan, her knees parting beneath the robe, a slow breath behind the fan, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "SR-PN28",
@@ -2643,8 +2611,7 @@ const SERIN_PROMPT_CATALOG = {
           "머리카락",
           "목선",
           "클로즈업",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, The camera stares straight at the back of her neck from a step behind, both her hands gathering a thick wave of black hair up off her shoulders, a few strands caught between her teeth, the open back of a black satin slip showing the ridge of her spine, the pale nape and the line of her ear the only things lit, everything else falling into white, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
@@ -2663,8 +2630,7 @@ const SERIN_PROMPT_CATALOG = {
           "의자",
           "무릎",
           "맨등",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, The camera is set low and to the side of a plain wooden chair, she kneels on the seat with her body turned three quarters away and both forearms folded on the top rail, a silky shirt hanging open down her back with nothing under it and her hips still in a thin skirt, one bare foot hooked over the chair's edge, her chin resting on her wrists and her eyes sliding toward the lens, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
@@ -2760,8 +2726,7 @@ const SERIN_PROMPT_CATALOG = {
           "책",
           "턱",
           "앞가림",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, The camera faces her at eye level, a hardcover held upright against her chest with both hands and her chin resting on its top edge, a black slip dress with the straps fallen to her upper arms, her shoulders bare and her collarbones picked out, the book's blank cover filling the centre of the frame, her eyes above the pages half-lidded, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
@@ -2960,7 +2925,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-PV04",
-        "title": "베라 세린 04 · 목욕 가운이 한쪽 어깨에서 흘러내린",
+        "title": "베라 세린 04 · 목욕 가운이 한쪽 어깨에서 흘러내린 · 로브 다시 흘러내린 어깨",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -2976,7 +2941,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "행위묘사"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, She stands with one hand lifting a heavy white bathrobe back onto her shoulder and the other holding a small cup, the robe fallen open down one side to her waist and the bare line of her chest turned partly away from the lens, her hair still damp at the ends, her eyes soft and unfocused as if just woken, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, She stands with one hand lifting a heavy white bathrobe back onto her shoulder and the other holding a small cup, the robe fallen open down one side to her waist and the bare line of her chest turned partly away from the lens, her hair still damp at the ends, her eyes soft and unfocused as if just woken, the robe slipping down her arm again, a faint mark fading on her shoulder, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "SR-PV05",
@@ -3229,7 +3194,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-PV21",
-        "title": "베라 세린 21 · 난간에 기대 팔짱을 푼 채",
+        "title": "베라 세린 21 · 난간에 기대 팔짱을 푼 채 · 마지막 단추가 풀린 블라우스",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",
@@ -3245,7 +3210,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "행위묘사"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, She leans her lower back against a thin white rail with both hands resting on it behind her, an emerald satin blouse unbuttoned low and a black pencil skirt, one knee bent and crossed in front of the other, her shoulders relaxed and her head turned with a faint smile, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, She leans her lower back against a thin white rail with both hands resting on it behind her, an emerald satin blouse unbuttoned low and a black pencil skirt, one knee bent and crossed in front of the other, her shoulders relaxed and her head turned with a faint smile, the blouse pulling open at the last button, her head tipped back on a long breath, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "SR-PV22",
@@ -3434,8 +3399,7 @@ const SERIN_PROMPT_CATALOG = {
           "베일",
           "입",
           "클로즈업",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a delicate gold chain necklace, clear ivory skin, curvy figure with a full bust and narrow waist, Close on her face through a fall of black lace, one fingertip pressed to her lower lip, her eyes bright behind the veil, an emerald drop earring visible through the mesh, her hair smooth against her cheek, the lace pattern printing fine shadows across her skin, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
@@ -3889,7 +3853,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-MAKIMA07",
-        "title": "마키마 애니 07 · 엘리베이터 벽에 몸을 밀착한 채 돌아본",
+        "title": "마키마 애니 07 · 엘리베이터 벽에 몸을 밀착한 채 돌아본 · 벽에 짚은 손과 젖은 등",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "category": "마키마",
@@ -3905,7 +3869,7 @@ const SERIN_PROMPT_CATALOG = {
           "엘리베이터",
           "밀착"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, makima \\(chainsaw man\\), chainsaw man, red hair, braided ponytail, yellow ringed eyes, mature female, adult woman, white dress shirt, black necktie, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Inside a narrow mirrored lift, the camera is tight at her shoulder as she presses her chest and palms flat to the steel wall with her shirt open down the front, her head turned so one ringed eye finds the lens, the mirror panel beside her catching only the back of her head while she pushes her hips back with her thighs held together. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, makima \\(chainsaw man\\), chainsaw man, red hair, braided ponytail, yellow ringed eyes, mature female, adult woman, white dress shirt, black necktie, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Inside a narrow mirrored lift, the camera is tight at her shoulder as she presses her chest and palms flat to the steel wall with her shirt open down the front, her head turned so one ringed eye finds the lens, the mirror panel beside her catching only the back of her head while she pushes her hips back with her thighs held together, her knuckles pale against the steel, hips rocked back into the empty space behind her, a bead of sweat sliding down her spine. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ],
     "reze": [
@@ -3982,7 +3946,6 @@ const SERIN_PROMPT_CATALOG = {
           "레제",
           "체인소 맨",
           "L4",
-          "행위묘사",
           "유혹구도",
           "옥상",
           "밑단"
@@ -4088,8 +4051,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "계단",
           "뒤태",
-          "다리",
-          "행위묘사"
+          "다리"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jane doe \\(zenless zone zero\\), zenless zone zero, grey hair, long hair, animal ears, red eyes, mature female, adult woman, black bodysuit, dark coat, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. A low rear view up a service stair, she leans back into the rail with both elbows hooked over it, the bodysuit peeled to her waist so her bare back and buttocks show against the steel, one thigh lifted onto the step with her knees held close, tail flicking, the grey city wall falling away behind her. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
@@ -4175,7 +4137,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-JANE07",
-        "title": "제인 도 애니 07 · 바 카운터에 엎드려 잔을 굴리는 옆모습",
+        "title": "제인 도 애니 07 · 바 카운터에 엎드려 잔을 굴리는 옆모습 · 팔에 입술을 댄 채",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "category": "제인 도",
@@ -4191,7 +4153,7 @@ const SERIN_PROMPT_CATALOG = {
           "바",
           "옆모습"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jane doe \\(zenless zone zero\\), zenless zone zero, grey hair, long hair, animal ears, red eyes, mature female, adult woman, black bodysuit, dark coat, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The camera lies along the bar top at her eye level, her cheek resting on her folded arm while she rolls a glass in slow circles with her other hand, the bodysuit unzipped to the waist and her coat fallen behind her stool, one leg dangling with the other crossed over it, low amber light catching the rim of the glass. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jane doe \\(zenless zone zero\\), zenless zone zero, grey hair, long hair, animal ears, red eyes, mature female, adult woman, black bodysuit, dark coat, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The camera lies along the bar top at her eye level, her cheek resting on her folded arm while she rolls a glass in slow circles with her other hand, the bodysuit unzipped to the waist and her coat fallen behind her stool, one leg dangling with the other crossed over it, low amber light catching the rim of the glass, her lips parted against her forearm, a slow breath fogging the varnish, her glass forgotten, one heel slipping off the stool rung. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ],
     "kafka": [
@@ -4237,7 +4199,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-KAFKA03",
-        "title": "카프카 애니 03 · 작전 콘솔에 손을 얹고 허리를 숙인",
+        "title": "카프카 애니 03 · 작전 콘솔에 손을 얹고 허리를 숙인 · 콘솔을 짚은 채 짧아진 숨",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "category": "카프카",
@@ -4253,7 +4215,7 @@ const SERIN_PROMPT_CATALOG = {
           "콘솔",
           "숙임"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kafka \\(honkai: star rail\\), honkai: star rail, purple hair, wavy hair, magenta eyes, mature female, adult woman, white shirt, black tie, black gloves, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The lens sits low behind a bank of consoles as she bends over the desk with both palms on the keys, the shirt hem lifted away from her waist and the tie swinging free, holographic panels spilling cyan light up her front, her face turned to the camera with one eyebrow raised. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kafka \\(honkai: star rail\\), honkai: star rail, purple hair, wavy hair, magenta eyes, mature female, adult woman, white shirt, black tie, black gloves, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The lens sits low behind a bank of consoles as she bends over the desk with both palms on the keys, the shirt hem lifted away from her waist and the tie swinging free, holographic panels spilling cyan light up her front, her face turned to the camera with one eyebrow raised, her breath coming short over the keys, one gloved finger crooked in her own collar, one heel lifted off the floor. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "SR-KAFKA04",
@@ -4308,7 +4270,6 @@ const SERIN_PROMPT_CATALOG = {
           "카프카",
           "붕괴: 스타레일",
           "L4",
-          "행위묘사",
           "유혹구도",
           "총",
           "허벅지"
@@ -4393,8 +4354,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "복도",
           "수건",
-          "물방울",
-          "행위묘사"
+          "물방울"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, rapi \\(nikke\\), goddess of victory: nikke, brown hair, long hair, red eyes, mature female, adult woman, white towel, black gloves, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. A close view in a tiled corridor outside the showers, she turns her head over her shoulder with a white towel wrapped from her chest to her hips and one arm pressed across the top edge of it, wet hair slicked back, droplets running down her spine, the fogged glass door glinting behind her. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
@@ -4454,8 +4414,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "병실",
           "침대",
-          "환자복",
-          "행위묘사"
+          "환자복"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, rapi \\(nikke\\), goddess of victory: nikke, brown hair, long hair, red eyes, mature female, adult woman, white hospital gown, black gloves, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. She perches on the edge of a hospital cot with both legs extending clearly below the mattress and holds the loose gown shut with one fist at her collarbone, the other hand tugging the hem down over her thigh, a curtain half drawn and cold monitor light washing the wall. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
@@ -4544,7 +4503,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-ANIS04",
-        "title": "아니스 애니 04 · 차 안에서 치마를 들어올린 발과 시트",
+        "title": "아니스 애니 04 · 차 안에서 치마를 들어올린 발과 시트 · 넥타이를 감은 손",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
         "category": "아니스",
@@ -4560,7 +4519,7 @@ const SERIN_PROMPT_CATALOG = {
           "차",
           "치마"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, anis \\(nikke\\), goddess of victory: nikke, pink hair, twintails, blue eyes, mature female, adult woman, white shirt, black skirt, red tie, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The camera sits low in the passenger footwell as she leans back in the seat with one knee up and her skirt gathered at her hip, one shoe off and her bare foot propped on the dash, the tie draped over her shoulder and streetlight sliding through the windshield. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, anis \\(nikke\\), goddess of victory: nikke, pink hair, twintails, blue eyes, mature female, adult woman, white shirt, black skirt, red tie, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The camera sits low in the passenger footwell as she leans back in the seat with one knee up and her skirt gathered at her hip, one shoe off and her bare foot propped on the dash, the tie draped over her shoulder and streetlight sliding through the windshield, her breath fogging the window, the tie wound twice around her knuckles. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "SR-ANIS05",
@@ -4575,7 +4534,6 @@ const SERIN_PROMPT_CATALOG = {
           "아니스",
           "승리의 여신: 니케",
           "L4",
-          "행위묘사",
           "유혹구도",
           "수영장",
           "비키니"
@@ -4626,7 +4584,7 @@ const SERIN_PROMPT_CATALOG = {
     "yor": [
       {
         "id": "SR-YOR01",
-        "title": "요르 포저 애니 01 · 아파트 부엌에서 앞치마만 두른 채 설거지하는 뒤태",
+        "title": "요르 포저 애니 01 · 아파트 부엌에서 앞치마만 두른 채 설거지하는 뒤태 · 풀린 앞치마 끈",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
         "category": "요르 포저",
@@ -4643,7 +4601,7 @@ const SERIN_PROMPT_CATALOG = {
           "뒤태",
           "행위묘사"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yor forger, spy x family, black hair, long hair, red eyes, mature female, adult woman, black apron, black sweater dress, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Behind her at counter height in a small kitchen, she stands at the sink in a plain apron tied at the waist with nothing but the dress slip at her hips, the apron ties crossing her bare back, bare shoulders and the curve of her hips under the string, tepid evening light and steam from the basin. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yor forger, spy x family, black hair, long hair, red eyes, mature female, adult woman, black apron, black sweater dress, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Behind her at counter height in a small kitchen, she stands at the sink in a plain apron tied at the waist with nothing but the dress slip at her hips, the apron ties crossing her bare back, bare shoulders and the curve of her hips under the string, tepid evening light and steam from the basin, the apron ties hanging loose at her hips, her shoulder blades shifting with each uneven breath. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "SR-YOR02",
@@ -4707,7 +4665,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-YOR05",
-        "title": "요르 포저 애니 05 · 베란다 난간에 팔을 얹고 등진 채 바람 맞는",
+        "title": "요르 포저 애니 05 · 베란다 난간에 팔을 얹고 등진 채 바람 맞는 · 붉어진 어깨",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
         "category": "요르 포저",
@@ -4724,11 +4682,11 @@ const SERIN_PROMPT_CATALOG = {
           "맨등",
           "행위묘사"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yor forger, spy x family, black hair, long hair, red eyes, mature female, adult woman, black sweater dress, white apron, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. From behind on a narrow balcony at night, she leans her elbows on the rail with the dress unfastened down her spine and the apron a loose line at her hips, bare back narrowing to her bare hips, thighs together, the city glow frosting the railing and her hair lifting off her shoulders. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yor forger, spy x family, black hair, long hair, red eyes, mature female, adult woman, black sweater dress, white apron, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. From behind on a narrow balcony at night, she leans her elbows on the rail with the dress unfastened down her spine and the apron a loose line at her hips, bare back narrowing to her bare hips, thighs together, the city glow frosting the railing and her hair lifting off her shoulders, her shoulders flushed despite the cold, the dress still slipping through her fingers. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "SR-YOR06",
-        "title": "요르 포저 애니 06 · 거실 러그 위 무릎 꿇고 옷가지를 정리하는",
+        "title": "요르 포저 애니 06 · 거실 러그 위 무릎 꿇고 옷가지를 정리하는 · 무릎에 떨어진 셔츠",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "category": "요르 포저",
@@ -4744,7 +4702,7 @@ const SERIN_PROMPT_CATALOG = {
           "거실",
           "무릎"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yor forger, spy x family, black hair, long hair, red eyes, mature female, adult woman, black sweater dress, white apron, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. A low view across a rug where she kneels with her weight back on her heels and folds a shirt against her chest, the dress slipping off both shoulders and the apron fallen to her lap, a basket of laundry beside her, her eyes lifting from the fabric straight into the camera. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yor forger, spy x family, black hair, long hair, red eyes, mature female, adult woman, black sweater dress, white apron, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. A low view across a rug where she kneels with her weight back on her heels and folds a shirt against her chest, the dress slipping off both shoulders and the apron fallen to her lap, a basket of laundry beside her, her eyes lifting from the fabric straight into the camera, the folded shirt slipping from her lap, her weight settling back on her heels, a slow breath moving her shoulders. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "SR-YOR07",
@@ -4770,7 +4728,7 @@ const SERIN_PROMPT_CATALOG = {
     "misato": [
       {
         "id": "SR-MISATO01",
-        "title": "카츠라기 미사토 애니 01 · 작전실 의자에 기대 재킷을 벗어 건",
+        "title": "카츠라기 미사토 애니 01 · 작전실 의자에 기대 재킷을 벗어 건 · 발목을 건 의자",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "category": "카츠라기 미사토",
@@ -4787,7 +4745,7 @@ const SERIN_PROMPT_CATALOG = {
           "의자",
           "행위묘사"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, katsuragi misato, neon genesis evangelion, purple hair, long hair, brown eyes, mature female, adult woman, red jacket, black dress, silver pendant, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. She leans back in the command chair with her ankles crossed and both legs extending clearly below the seat, the red jacket shrugged off over her shoulders and the black dress strap lowered on one side, a can of beer balanced on her knee, monitor glow painting her face cold blue. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, katsuragi misato, neon genesis evangelion, purple hair, long hair, brown eyes, mature female, adult woman, red jacket, black dress, silver pendant, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. She leans back in the command chair with her ankles crossed and both legs extending clearly below the seat, the red jacket shrugged off over her shoulders and the black dress strap lowered on one side, a can of beer balanced on her knee, monitor glow painting her face cold blue, one heel hooked on the edge of the chair, the lowered strap still caught in her fingers, a tired catch in her breath. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "SR-MISATO02",
@@ -4832,7 +4790,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-MISATO04",
-        "title": "카츠라기 미사토 애니 04 · 소파 등받이에 다리를 걸치고 캔을 든 채",
+        "title": "카츠라기 미사토 애니 04 · 소파 등받이에 다리를 걸치고 캔을 든 채 · 등받이에 젖힌 목",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "category": "카츠라기 미사토",
@@ -4848,7 +4806,7 @@ const SERIN_PROMPT_CATALOG = {
           "소파",
           "다리"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, katsuragi misato, neon genesis evangelion, purple hair, long hair, brown eyes, mature female, adult woman, black dress, red jacket, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. A low side view of a living room sofa, she lies back with one knee hooked over the armrest and the dress bunched at her hips, a can tipped against her mouth with the other hand flung out, one bare thigh crossed over the other and mail scattered on the floor beneath her. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, katsuragi misato, neon genesis evangelion, purple hair, long hair, brown eyes, mature female, adult woman, black dress, red jacket, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. A low side view of a living room sofa, she lies back with one knee hooked over the armrest and the dress bunched at her hips, a can tipped against her mouth with the other hand flung out, one bare thigh crossed over the other and mail scattered on the floor beneath her, her head tipped back over the armrest, breath dragging, a flushed line along her throat. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "SR-MISATO05",
@@ -4934,7 +4892,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-FUBUKI02",
-        "title": "후부키 애니 02 · 침실 창가에서 드레스 지퍼를 내린 뒤태",
+        "title": "후부키 애니 02 · 침실 창가에서 드레스 지퍼를 내린 뒤태 · 아직 정리 안 된 침대",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
         "category": "후부키",
@@ -4950,7 +4908,7 @@ const SERIN_PROMPT_CATALOG = {
           "창가",
           "지퍼"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, fubuki \\(one punch man\\), one punch man, green hair, short hair, green eyes, mature female, adult woman, black dress, white fur coat, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Behind her at waist height by a bedroom window, the dress unzipped to the base of her spine and falling open down her back so her bare shoulders, spine and hips show in one line, her thighs held together, the fur coat dropped on the sill and curtains lifting in the draft. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, fubuki \\(one punch man\\), one punch man, green hair, short hair, green eyes, mature female, adult woman, black dress, white fur coat, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Behind her at waist height by a bedroom window, the dress unzipped to the base of her spine and falling open down her back so her bare shoulders, spine and hips show in one line, her thighs held together, the fur coat dropped on the sill and curtains lifting in the draft, the bed behind her still unmade, her breath visible in the cold air, one hand braced on the frame. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "SR-FUBUKI03",
@@ -5014,7 +4972,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-FUBUKI06",
-        "title": "후부키 애니 06 · 호텔 복도 카트에 기대 구두를 벗는",
+        "title": "후부키 애니 06 · 호텔 복도 카트에 기대 구두를 벗는 · 입에 문 룸키",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
         "category": "후부키",
@@ -5030,7 +4988,7 @@ const SERIN_PROMPT_CATALOG = {
           "호텔",
           "구두"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, fubuki \\(one punch man\\), one punch man, green hair, short hair, green eyes, mature female, adult woman, black dress, white fur coat, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. In a hushed hotel corridor, she leans her hip on a service cart and lifts one foot to work a heel off, the dress slit riding up her thigh, the coat sliding down her back, a single untouched champagne glass rattling on the cart. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, fubuki \\(one punch man\\), one punch man, green hair, short hair, green eyes, mature female, adult woman, black dress, white fur coat, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. In a hushed hotel corridor, she leans her hip on a service cart and lifts one foot to work a heel off, the dress slit riding up her thigh, the coat sliding down her back, a single untouched champagne glass rattling on the cart, one stocking already rolled to her ankle, a hotel key clenched between her teeth. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "SR-FUBUKI07",
@@ -5116,7 +5074,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-ACHERON04",
-        "title": "아케론 애니 04 · 찻상 앞에 무릎 꿇고 소매를 걷어 올린",
+        "title": "아케론 애니 04 · 찻상 앞에 무릎 꿇고 소매를 걷어 올린 · 다다미에 떨어진 띠",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "category": "아케론",
@@ -5132,7 +5090,7 @@ const SERIN_PROMPT_CATALOG = {
           "다다미",
           "소매"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, acheron \\(honkai: star rail\\), honkai: star rail, purple hair, long hair, purple eyes, mature female, adult woman, black kimono, purple sash, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. She kneels on tatami with her weight back on her heels and rolls one sleeve up past her elbow, the collar of the kimono pulled open at her throat and falling away from one shoulder, a tea bowl steaming beside her knee, the paper screen behind her glowing warm. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, acheron \\(honkai: star rail\\), honkai: star rail, purple hair, long hair, purple eyes, mature female, adult woman, black kimono, purple sash, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. She kneels on tatami with her weight back on her heels and rolls one sleeve up past her elbow, the collar of the kimono pulled open at her throat and falling away from one shoulder, a tea bowl steaming beside her knee, the paper screen behind her glowing warm, the sash trailing from her fingers onto the tatami, her breath shallow behind her teeth. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "SR-ACHERON05",
@@ -5176,7 +5134,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-ACHERON07",
-        "title": "아케론 애니 07 · 폐허 다리 위에서 젖은 옷을 비틀어 짜는",
+        "title": "아케론 애니 07 · 폐허 다리 위에서 젖은 옷을 비틀어 짜는 · 어깨로 내려간 젖은 깃",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "category": "아케론",
@@ -5192,7 +5150,7 @@ const SERIN_PROMPT_CATALOG = {
           "폐허",
           "젖은옷"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, acheron \\(honkai: star rail\\), honkai: star rail, purple hair, long hair, purple eyes, mature female, adult woman, black kimono, purple sash, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. On a broken bridge in the rain, she twists water out of the kimono sleeve with both hands, the soaked fabric clinging to her chest and one bare shoulder exposed, her skirt hem plastered to her thighs, mist boiling up from the gorge below. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, acheron \\(honkai: star rail\\), honkai: star rail, purple hair, long hair, purple eyes, mature female, adult woman, black kimono, purple sash, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. On a broken bridge in the rain, she twists water out of the kimono sleeve with both hands, the soaked fabric clinging to her chest and one bare shoulder exposed, her skirt hem plastered to her thighs, mist boiling up from the gorge below, the soaked fabric dragged down one shoulder, her lips parted as she catches her breath. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ],
     "swan": [
@@ -5238,7 +5196,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-SWAN03",
-        "title": "블랙 스완 애니 03 · 점술 테이블 위에 상체를 기대 카드를 펼친",
+        "title": "블랙 스완 애니 03 · 점술 테이블 위에 상체를 기대 카드를 펼친 · 카드 위로 번진 숨",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "category": "블랙 스완",
@@ -5254,11 +5212,11 @@ const SERIN_PROMPT_CATALOG = {
           "테이블",
           "카드"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, black swan \\(honkai: star rail\\), honkai: star rail, grey hair, long hair, purple eyes, mature female, adult woman, purple dress, black gloves, lace veil, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The camera is low across a round table covered in tarot cards, she leans over it on her forearms with the neckline falling away from her chest, one gloved finger turning a card face up, candle flames doubling in the glass behind her. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, black swan \\(honkai: star rail\\), honkai: star rail, grey hair, long hair, purple eyes, mature female, adult woman, purple dress, black gloves, lace veil, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The camera is low across a round table covered in tarot cards, she leans over it on her forearms with the neckline falling away from her chest, one gloved finger turning a card face up, candle flames doubling in the glass behind her, her cheek resting on the felt, a slow warm breath across the spread cards. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "SR-SWAN04",
-        "title": "블랙 스완 애니 04 · 호텔 복도 거울 앞에서 베일을 벗는",
+        "title": "블랙 스완 애니 04 · 호텔 복도 거울 앞에서 베일을 벗는 · 어깨에 남은 장갑 자국",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "category": "블랙 스완",
@@ -5274,7 +5232,7 @@ const SERIN_PROMPT_CATALOG = {
           "복도",
           "베일"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, black swan \\(honkai: star rail\\), honkai: star rail, grey hair, long hair, purple eyes, mature female, adult woman, purple dress, black gloves, lace veil, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. She pauses in a long hotel corridor and lifts the veil off with both hands, the gown hanging open at the front from shoulder to waist, the tall mirror beside her clouded so only the pale shape of her face shows in it, wall sconces gilding the carpet. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, black swan \\(honkai: star rail\\), honkai: star rail, grey hair, long hair, purple eyes, mature female, adult woman, purple dress, black gloves, lace veil, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. She pauses in a long hotel corridor and lifts the veil off with both hands, the gown hanging open at the front from shoulder to waist, the tall mirror beside her clouded so only the pale shape of her face shows in it, wall sconces gilding the carpet, the veil still twisted in her hands, her chest rising quickly, a glove print fading on her bare shoulder. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "SR-SWAN05",
@@ -5298,7 +5256,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-SWAN06",
-        "title": "블랙 스완 애니 06 · 창가에서 시스루 케이프 아래 어깨선",
+        "title": "블랙 스완 애니 06 · 창가에서 시스루 케이프 아래 어깨선 · 창에 번진 숨",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "category": "블랙 스완",
@@ -5315,7 +5273,7 @@ const SERIN_PROMPT_CATALOG = {
           "옆가슴",
           "행위묘사"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, black swan \\(honkai: star rail\\), honkai: star rail, grey hair, long hair, purple eyes, mature female, adult woman, purple dress, sheer cape, black gloves, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. A tall arched window at midnight, she stands in profile with a sheer cape falling from her shoulders over a low-backed gown, the side curve of her chest visible through the gauze, one gloved hand drawing the curtain aside. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, black swan \\(honkai: star rail\\), honkai: star rail, grey hair, long hair, purple eyes, mature female, adult woman, purple dress, sheer cape, black gloves, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. A tall arched window at midnight, she stands in profile with a sheer cape falling from her shoulders over a low-backed gown, the side curve of her chest visible through the gauze, one gloved hand drawing the curtain aside, her breath fogging the glass, the cape slipping from one shoulder. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "SR-SWAN07",
@@ -5524,7 +5482,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-YAE03",
-        "title": "야에 미코 애니 03 · 제단 앞에 무릎 꿇고 소매를 흘리는",
+        "title": "야에 미코 애니 03 · 제단 앞에 무릎 꿇고 소매를 흘리는 · 제단에 떨어진 띠",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "category": "야에 미코",
@@ -5540,7 +5498,7 @@ const SERIN_PROMPT_CATALOG = {
           "제단",
           "무릎"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yae miko, genshin impact, pink hair, long hair, fox ears, purple eyes, mature female, adult woman, white kimono, red hakama, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. A low view at the offering altar, she kneels with her weight on her heels and lets one sleeve slide off her arm, the kimono open at her throat and falling away from one shoulder, incense smoke crossing her face and paper lanterns glowing warm above. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yae miko, genshin impact, pink hair, long hair, fox ears, purple eyes, mature female, adult woman, white kimono, red hakama, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. A low view at the offering altar, she kneels with her weight on her heels and lets one sleeve slide off her arm, the kimono open at her throat and falling away from one shoulder, incense smoke crossing her face and paper lanterns glowing warm above, her sleeves pooling around her knees, a slow breath through parted lips, the sash dropped beside her. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "SR-YAE04",
@@ -5584,7 +5542,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-YAE06",
-        "title": "야에 미코 애니 06 · 숲길에서 기모노를 걷어 올리고 젖은 발",
+        "title": "야에 미코 애니 06 · 숲길에서 기모노를 걷어 올리고 젖은 발 · 입을 막은 손",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
         "category": "야에 미코",
@@ -5600,7 +5558,7 @@ const SERIN_PROMPT_CATALOG = {
           "숲길",
           "발"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yae miko, genshin impact, pink hair, long hair, fox ears, purple eyes, mature female, adult woman, white kimono, red hakama, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The camera waits at ankle height on a wet forest path where she lifts her hem clear of the mud, the kimono pulled high so her bare legs show from the thigh down, one sandal dangling from her fingers, mist between the trunks behind her. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yae miko, genshin impact, pink hair, long hair, fox ears, purple eyes, mature female, adult woman, white kimono, red hakama, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The camera waits at ankle height on a wet forest path where she lifts her hem clear of the mud, the kimono pulled high so her bare legs show from the thigh down, one sandal dangling from her fingers, mist between the trunks behind her, her other hand pressed to her mouth, breath ragged, the kimono already loose at one shoulder. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "SR-YAE07",
@@ -5727,7 +5685,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-N2B06",
-        "title": "2B 애니 06 · 벙커 침대에 앉아 드레스를 허리까지 걷어",
+        "title": "2B 애니 06 · 벙커 침대에 앉아 드레스를 허리까지 걷어 · 시트를 쥔 손",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "category": "2B",
@@ -5743,11 +5701,11 @@ const SERIN_PROMPT_CATALOG = {
           "벙커",
           "침대"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, 2b \\(nier:automata\\), nier:automata, short hair, white hair, blindfold, mature female, adult woman, black dress, blindfold, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. She sits on the edge of a metal bunk with the dress gathered at her waist and her knees pressed together, one gloved hand on the frame, the other lifting the blindfold slightly off one eye, a single bulb swinging above her. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, 2b \\(nier:automata\\), nier:automata, short hair, white hair, blindfold, mature female, adult woman, black dress, blindfold, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. She sits on the edge of a metal bunk with the dress gathered at her waist and her knees pressed together, one gloved hand on the frame, the other lifting the blindfold slightly off one eye, a single bulb swinging above her, her breath uneven in the dark, the bunk blanket twisted in her free hand. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "SR-N2B07",
-        "title": "2B 애니 07 · 절벽 끝에서 바람에 드레스가 들린",
+        "title": "2B 애니 07 · 절벽 끝에서 바람에 드레스가 들린 · 치맛자락을 쥔 손",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
         "category": "2B",
@@ -5764,13 +5722,13 @@ const SERIN_PROMPT_CATALOG = {
           "드레스",
           "행위묘사"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, 2b \\(nier:automata\\), nier:automata, short hair, white hair, blindfold, mature female, adult woman, black dress, blindfold, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. A wide view at the edge of a cliff where the wind lifts her skirt high and the dress strains open at the front, her hair whipping across the blindfold, the sea a white haze far below and the grass bending all one way. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, 2b \\(nier:automata\\), nier:automata, short hair, white hair, blindfold, mature female, adult woman, black dress, blindfold, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. A wide view at the edge of a cliff where the wind lifts her skirt high and the dress strains open at the front, her hair whipping across the blindfold, the sea a white haze far below and the grass bending all one way, her hands still gripping the fabric at her thighs, her breath caught at the top of the cliff. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ],
     "tifa": [
       {
         "id": "SR-TIFA01",
-        "title": "티파 록하트 애니 01 · 바 카운터 뒤에서 탱크톱을 끌어올린",
+        "title": "티파 록하트 애니 01 · 바 카운터 뒤에서 탱크톱을 끌어올린 · 목에 새로 남은 자국",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "category": "티파 록하트",
@@ -5786,11 +5744,11 @@ const SERIN_PROMPT_CATALOG = {
           "바",
           "탱크톱"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, tifa lockhart, final fantasy vii, black hair, long hair, red eyes, mature female, adult woman, white tank top, black skirt, suspenders, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Behind the bar, she pulls the hem of her tank top up to wipe condensation off her neck, exposing her whole waist above the skirt, suspenders hanging loose at her hips, bottles glinting amber behind her and a half-poured glass in her other hand. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, tifa lockhart, final fantasy vii, black hair, long hair, red eyes, mature female, adult woman, white tank top, black skirt, suspenders, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Behind the bar, she pulls the hem of her tank top up to wipe condensation off her neck, exposing her whole waist above the skirt, suspenders hanging loose at her hips, bottles glinting amber behind her and a half-poured glass in her other hand, the tank still bunched under her chin, her breath slowing, a fresh mark at her throat. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "SR-TIFA02",
-        "title": "티파 록하트 애니 02 · 계단 난간에 다리를 걸치고 등을 보인",
+        "title": "티파 록하트 애니 02 · 계단 난간에 다리를 걸치고 등을 보인 · 난간에 기댄 허리",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
         "category": "티파 록하트",
@@ -5807,7 +5765,7 @@ const SERIN_PROMPT_CATALOG = {
           "다리",
           "행위묘사"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, tifa lockhart, final fantasy vii, black hair, long hair, red eyes, mature female, adult woman, white tank top, black skirt, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. From behind at the landing, she leans her hips into the rail with one leg hooked over it, the skirt pushed up to her waist so her bare hips and buttocks show above her thighs pressed together, the tank top riding high on her back. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, tifa lockhart, final fantasy vii, black hair, long hair, red eyes, mature female, adult woman, white tank top, black skirt, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. From behind at the landing, she leans her hips into the rail with one leg hooked over it, the skirt pushed up to her waist so her bare hips and buttocks show above her thighs pressed together, the tank top riding high on her back, her hips tilted back against the rail, breath short, one hand fisted in her tank. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "SR-TIFA03",
@@ -5831,7 +5789,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-TIFA04",
-        "title": "티파 록하트 애니 04 · 새벽 주방에서 수건을 목에 두르고 물을 마시는",
+        "title": "티파 록하트 애니 04 · 새벽 주방에서 수건을 목에 두르고 물을 마시는 · 수건으로 닦은 입가",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "category": "티파 록하트",
@@ -5847,7 +5805,7 @@ const SERIN_PROMPT_CATALOG = {
           "부엌",
           "수건"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, tifa lockhart, final fantasy vii, black hair, long hair, red eyes, mature female, adult woman, white tank top, black shorts, white towel, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. In the pre-dawn kitchen she tips a glass back with her head dropped, sweat still sheening her collarbone, a towel draped around her neck and her tank top damp and clinging, the fridge light cutting cold across her front. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, tifa lockhart, final fantasy vii, black hair, long hair, red eyes, mature female, adult woman, white tank top, black shorts, white towel, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. In the pre-dawn kitchen she tips a glass back with her head dropped, sweat still sheening her collarbone, a towel draped around her neck and her tank top damp and clinging, the fridge light cutting cold across her front, her throat working as she swallows, sweat still on her collarbone, the towel dragged across her mouth. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "SR-TIFA05",
@@ -5993,7 +5951,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-EVELYN05",
-        "title": "이블린 슈발리에 애니 05 · 욕실 대리석 위에 한 다리를 올리고",
+        "title": "이블린 슈발리에 애니 05 · 욕실 대리석 위에 한 다리를 올리고 · 거울에 번진 숨",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "category": "이블린 슈발리에",
@@ -6010,7 +5968,7 @@ const SERIN_PROMPT_CATALOG = {
           "다리",
           "행위묘사"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, evelyn chevalier, zenless zone zero, black hair, long hair, red eyes, mature female, adult woman, white towel, red earrings, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. She stands at a marble vanity with one foot on the ledge and a towel held up across her chest by one hand, the other tracing a line of water down her thigh, the long mirror before her wiped clear in a narrow streak at her face. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, evelyn chevalier, zenless zone zero, black hair, long hair, red eyes, mature female, adult woman, white towel, red earrings, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. She stands at a marble vanity with one foot on the ledge and a towel held up across her chest by one hand, the other tracing a line of water down her thigh, the long mirror before her wiped clear in a narrow streak at her face, her breath fogging the edge of the mirror, the towel slipping from her fist. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "SR-EVELYN06",
@@ -6092,8 +6050,7 @@ const SERIN_PROMPT_CATALOG = {
           "창가",
           "연필",
           "집중",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera waits one table away at her eyeline and frames Hayun, a 22-year-old illustrator with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, a small coral tattoo on her inner wrist and thin gold hoop earrings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, leaning her chin on one fist with a pencil between her teeth, a sketchbook open under her forearm and a cardigan slipping off one shoulder, the window light flattening the page to white while coral strokes pick out her pencil and the rim of her cup, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
@@ -6119,7 +6076,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-CL04",
-        "title": "하윤 (HAYUN) 색연필 04 · 작업실 창가에서 앞치마를 풀며",
+        "title": "하윤 (HAYUN) 색연필 04 · 작업실 창가에서 앞치마를 풀며 · 앞치마 내린 채 잦아든 숨",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
         "category": "유혹·그라비아",
@@ -6136,7 +6093,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "행위묘사"
         ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera stands behind her in a small sunlit studio and looks slightly down, Hayun, a 22-year-old illustrator with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, a small coral tattoo on her inner wrist and thin gold hoop earrings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, pulls a paint-stained apron over her head so the bare line of her back shows above her jeans, easels and stacked canvases framing the white space, coral-orange traces following the apron strings and the edge of her shoulder blade, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera stands behind her in a small sunlit studio and looks slightly down, Hayun, a 22-year-old illustrator with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, a small coral tattoo on her inner wrist and thin gold hoop earrings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, pulls a paint-stained apron over her head so the bare line of her back shows above her jeans, easels and stacked canvases framing the white space, coral-orange traces following the apron strings and the edge of her shoulder blade, the apron falling to her elbows, her breath still quick from the work, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
       {
         "id": "SR-CL05",
@@ -6214,8 +6171,7 @@ const SERIN_PROMPT_CATALOG = {
           "머리카락",
           "클로즈업",
           "옆얼굴",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A close profile at eye level against blank paper, Hayun, a 22-year-old illustrator with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, a small coral tattoo on her inner wrist and thin gold hoop earrings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, tucks a strand behind her ear with one finger, the collar of an oversized shirt open and one hoop catching the light, a single coral line tracing the curve of her jaw, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
@@ -6255,8 +6211,7 @@ const SERIN_PROMPT_CATALOG = {
           "비",
           "어깨",
           "밤",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera looks up from below the rim of a clear umbrella at night, Hayun, a 22-year-old illustrator with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, a small coral tattoo on her inner wrist and thin gold hoop earrings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, holding the stem with both hands and her shoulder pressed to the wet fabric, a short coat and bare legs under it, coral-orange reflections breaking in the puddles while the street behind stays empty white, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
@@ -6302,7 +6257,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-CL13",
-        "title": "하윤 (HAYUN) 색연필 13 · 작업대에 엎드려 팔에 얼굴을",
+        "title": "하윤 (HAYUN) 색연필 13 · 작업대에 엎드려 팔에 얼굴을 · 팔에 기댄 채 풀린 연필",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "category": "유혹·그라비아",
@@ -6319,7 +6274,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "행위묘사"
         ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera looks along a studio table at her shoulder height, Hayun, a 22-year-old illustrator with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, a small coral tattoo on her inner wrist and thin gold hoop earrings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, rests her cheek on her folded arms with her back arched and one shoulder bare above a low tank, a pencil still in her hand, coral-orange shadow collecting under her arm while the table and wall fall away into white, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera looks along a studio table at her shoulder height, Hayun, a 22-year-old illustrator with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, a small coral tattoo on her inner wrist and thin gold hoop earrings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, rests her cheek on her folded arms with her back arched and one shoulder bare above a low tank, a pencil still in her hand, coral-orange shadow collecting under her arm while the table and wall fall away into white, her breath damp against her own forearm, the pencil slack in her fingers, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
       {
         "id": "SR-CL14",
@@ -6439,8 +6394,7 @@ const SERIN_PROMPT_CATALOG = {
           "도자기",
           "앉음",
           "작업실",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A low angle from the studio floor looks up at Dain, a cool-tempered mid-20s ceramicist with a black chin-length undercut bob, ash-grey eyes, a fine silver septum ring and a small mole under one eye, pale olive skin, a tall slender figure with long legs, as she sits on a stool beside a kiln with clay to her elbows, a tank top and a work apron with one strap down, slate-blue strokes tracing the kiln door and her forearm while the rest of the studio is left white, both legs extending past the seat edge, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
@@ -6466,7 +6420,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-CL21",
-        "title": "다인 (DAIN) 색연필 03 · 가마 열기를 등지고 고개를 돌린",
+        "title": "다인 (DAIN) 색연필 03 · 가마 열기를 등지고 고개를 돌린 · 가마 열기에 흐트러진 숨",
         "shot": "closeup",
         "ratio": "2:3 (832×1248)",
         "category": "유혹·그라비아",
@@ -6483,7 +6437,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "행위묘사"
         ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A tight profile in the glow of an open kiln, Dain, a cool-tempered mid-20s ceramicist with a black chin-length undercut bob, ash-grey eyes, a fine silver septum ring and a small mole under one eye, pale olive skin, a tall slender figure with long legs, turns her head with her eyes half shut and one hand pushing her hair back, sweat at her temple and a bare shoulder out of the apron, slate-blue strokes catching the heat shimmer while the wall behind stays blank, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A tight profile in the glow of an open kiln, Dain, a cool-tempered mid-20s ceramicist with a black chin-length undercut bob, ash-grey eyes, a fine silver septum ring and a small mole under one eye, pale olive skin, a tall slender figure with long legs, turns her head with her eyes half shut and one hand pushing her hair back, sweat at her temple and a bare shoulder out of the apron, slate-blue strokes catching the heat shimmer while the wall behind stays blank, her breath unsteady in the heat, a strand of hair stuck to her cheek, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
       {
         "id": "SR-CL22",
@@ -6541,7 +6495,7 @@ const SERIN_PROMPT_CATALOG = {
           "흙",
           "클로즈업",
           "손",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Close on her open palm, Dain, a cool-tempered mid-20s ceramicist with a black chin-length undercut bob, ash-grey eyes, a fine silver septum ring and a small mole under one eye, pale olive skin, a tall slender figure with long legs, showing the fine grey dust across her skin, her other hand turning her wrist, a cuff pushed up her forearm, slate-blue lines tracing the creases of her hand against blank paper, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
@@ -6701,8 +6655,7 @@ const SERIN_PROMPT_CATALOG = {
           "장갑",
           "뒤돌아보기",
           "열기",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera stands behind her at shoulder height while the kiln mouth glows, Dain, a cool-tempered mid-20s ceramicist with a black chin-length undercut bob, ash-grey eyes, a fine silver septum ring and a small mole under one eye, pale olive skin, a tall slender figure with long legs, peeling a heat glove off one hand with her chin turned back over her shoulder, the open kiln throwing light across her neck, slate-blue contours on the glove and the door while the studio stays paper white, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       }
@@ -6765,8 +6718,7 @@ const SERIN_PROMPT_CATALOG = {
           "손끝",
           "클로즈업",
           "시선",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Close at eye level, Makima, mature female, adult woman, red hair, braided ponytail, yellow ringed eyes, with her fingers at her chin and a flat unreadable stare, the collar of her shirt open one button and her braid over her shoulder, coral-orange tracing the line of her jaw against blank paper, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
@@ -6828,8 +6780,7 @@ const SERIN_PROMPT_CATALOG = {
           "진열대",
           "낮",
           "미소",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera sits across the counter at chest height as Reze, mature female, adult woman, dark purple hair, bob cut, green eyes, choker, leans over the display with tongs in one hand and a paper bag in the other, a dark dress under a shop apron, coral-orange strokes in the paper bag and warm white space behind the shelves, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
@@ -7022,7 +6973,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-TT05",
-        "title": "이브 (EVE) t4444 05 · 호텔 복도 창가에 등을 보인",
+        "title": "이브 (EVE) t4444 05 · 호텔 복도 창가에 등을 보인 · 유리에 번진 숨",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
         "category": "유혹·그라비아",
@@ -7038,7 +6989,7 @@ const SERIN_PROMPT_CATALOG = {
           "새벽",
           "행위묘사"
         ],
-        "body": "From the far end of a hotel corridor at first light, Eve, a 27-year-old lounge singer with deep burgundy waves, cat-like amber eyes, a black velvet choker and a curvy hourglass figure with a full bust and a narrow waist, stands at the window with her back to the viewer and one hand parting the curtain, the dress unzipped down her spine, the grey city brushed in flat pale strokes beyond the glass, masterpiece, very aesthetic."
+        "body": "From the far end of a hotel corridor at first light, Eve, a 27-year-old lounge singer with deep burgundy waves, cat-like amber eyes, a black velvet choker and a curvy hourglass figure with a full bust and a narrow waist, stands at the window with her back to the viewer and one hand parting the curtain, the dress unzipped down her spine, the grey city brushed in flat pale strokes beyond the glass, her breath fogging a small circle on the pane, the dress already off her shoulders, masterpiece, very aesthetic."
       },
       {
         "id": "SR-TT06",
@@ -7076,8 +7027,7 @@ const SERIN_PROMPT_CATALOG = {
           "목",
           "클로즈업",
           "시선",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "Framed close on her throat at a slight low angle, Eve, a 27-year-old lounge singer with deep burgundy waves, cat-like amber eyes, a black velvet choker and a curvy hourglass figure with a full bust and a narrow waist, unhooking a strand of pearls with both hands and holding them loose against her collarbone, the choker below them, the room behind rendered as a few warm smears, masterpiece, very aesthetic."
       },
@@ -7177,8 +7127,7 @@ const SERIN_PROMPT_CATALOG = {
           "귀",
           "클로즈업",
           "옆얼굴",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "Framed close in profile at eye level, Eve, a 27-year-old lounge singer with deep burgundy waves, cat-like amber eyes, a black velvet choker and a curvy hourglass figure with a full bust and a narrow waist, with a phone pressed to her ear and her eyes lowered, the collar of a man's shirt open at her neck and her hair loose, the dark room brushing past behind her, masterpiece, very aesthetic."
       },
@@ -7420,7 +7369,7 @@ const SERIN_PROMPT_CATALOG = {
           "입",
           "클로즈업",
           "집중",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "Framed close at eye level, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, with a pencil caught between her teeth and her brows drawn together, the collar of an oversized shirt open and one earring catching the light, the background a flat wash of grey, masterpiece, very aesthetic."
       },
@@ -7486,7 +7435,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-TT32",
-        "title": "노엘 (NOEL) t4444 07 · 피아노 의자에 앉아 등을 보인",
+        "title": "노엘 (NOEL) t4444 07 · 피아노 의자에 앉아 등을 보인 · 어깨로 흘러내린 드레스",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
         "category": "유혹·그라비아",
@@ -7502,7 +7451,7 @@ const SERIN_PROMPT_CATALOG = {
           "새벽",
           "행위묘사"
         ],
-        "body": "From directly behind a grand piano stool at dawn, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, sits with her back to the viewer and the dress unzipped down to her waist, her hands resting flat on the closed lid, the first grey light painted across the floor, both feet planted fully under the seat, masterpiece, very aesthetic."
+        "body": "From directly behind a grand piano stool at dawn, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, sits with her back to the viewer and the dress unzipped down to her waist, her hands resting flat on the closed lid, the first grey light painted across the floor, both feet planted fully under the seat, the dress pooled at her elbows, her shoulders rising on a slow breath, masterpiece, very aesthetic."
       },
       {
         "id": "SR-TT33",
@@ -7586,7 +7535,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-TT40",
-        "title": "노엘 (NOEL) t4444 15 · 목덜미의 땀을 닦으며",
+        "title": "노엘 (NOEL) t4444 15 · 목덜미의 땀을 닦으며 · 목덜미의 땀과 붉은 기",
         "shot": "closeup",
         "ratio": "2:3 (832×1248)",
         "category": "유혹·그라비아",
@@ -7603,7 +7552,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "행위묘사"
         ],
-        "body": "Framed close on her neck at shoulder height, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, dragging a small towel across her nape with one hand, hair damp and chin lifted, the backstage dark painted into a single soft tone, masterpiece, very aesthetic."
+        "body": "Framed close on her neck at shoulder height, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, dragging a small towel across her nape with one hand, hair damp and chin lifted, the backstage dark painted into a single soft tone, her chest rising and falling, a flush along her neck, masterpiece, very aesthetic."
       },
       {
         "id": "SR-TT41",
@@ -7793,7 +7742,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-SE02",
-        "title": "세라 세린 02 · 바 스툴에 기대 팔로 가슴을 가린 노브라 재킷",
+        "title": "세라 세린 02 · 바 스툴에 기대 팔로 가슴을 가린 노브라 재킷 · 목덜미에 남은 자국",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "category": "유혹·그라비아",
@@ -7810,7 +7759,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "행위묘사"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of an early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, The camera stands at the far end of a dark hotel bar at her shoulder height, a row of amber bottle necks catching the light in the foreground, she leans her hip on a leather stool and turns her body three quarters away with her chin over her shoulder, a black satin blazer hanging open over bare skin while her forearm lies across her chest so only the side curve shows past her elbow, a low coupe glass sweating on the bar top, her hair falling loose from one pin."
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of an early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, The camera stands at the far end of a dark hotel bar at her shoulder height, a row of amber bottle necks catching the light in the foreground, she leans her hip on a leather stool and turns her body three quarters away with her chin over her shoulder, a black satin blazer hanging open over bare skin while her forearm lies across her chest so only the side curve shows past her elbow, a low coupe glass sweating on the bar top, her chest still lifting in short uneven breaths, a dark mark blooming at the base of her throat, her hair falling loose from one pin."
       },
       {
         "id": "SR-SE03",
@@ -7828,7 +7777,7 @@ const SERIN_PROMPT_CATALOG = {
           "창문",
           "손바닥",
           "어깨",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of an early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, The camera stands inside a dark hotel room looking past her to the rain-streaked window at chest height, she presses one palm flat to the cold glass with her forehead beside it, a thin white shirt soaked at the shoulders and clinging down her spine, the city breaking into bokeh through the water, her reflection ghosting over the street below, her eyes closed and her breath fogging a patch of glass Mirror holding nothing past her neck."
       },
@@ -7888,8 +7837,7 @@ const SERIN_PROMPT_CATALOG = {
           "앞치마",
           "엎드림",
           "뒤태",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of an early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, The camera stands behind a cluttered art studio table at her hip height, she lies across it on her forearms with her back arched and her hips up, a plain canvas apron tied at her waist and open down the back with nothing beneath it, paint tubes and a jar of brushes in the foreground, a skylight throwing a hard white parallelogram across her back, her chin on her wrist and her eyes sliding toward the lens."
       },
@@ -8029,14 +7977,13 @@ const SERIN_PROMPT_CATALOG = {
           "건조기",
           "다리",
           "앉음",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of an early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, The camera stands low in a narrow laundromat aisle looking up at her, she sits on a stacked dryer with one ankle hooked behind the other and a palm planted on the machine beside her, a faded oversized tee slipping off one shoulder and a pair of shorts pushed up her thigh, the round portholes glowing behind her, a basket of folded towels at her feet, her chin lifted with a tired half-smile."
       },
       {
         "id": "SR-SE14",
-        "title": "세라 세린 14 · 폐수영장 바닥에 서서 원피스 밑단을 든",
+        "title": "세라 세린 14 · 폐수영장 바닥에 서서 원피스 밑단을 든 · 빈 수영장의 얕은 숨",
         "shot": "wide",
         "ratio": "3:2 (1248×832)",
         "category": "유혹·그라비아",
@@ -8053,7 +8000,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "행위묘사"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of an early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, The camera stands on the dry floor of an empty drained pool looking up at the deep end wall, she stands in the middle of the tiled basin with the hem of a long dress held up above her knees, the dress unbuttoned down the back with her shoulders bare, cracked tiles and faded lane markers running away from her, one sandal left on the edge above."
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of an early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, The camera stands on the dry floor of an empty drained pool looking up at the deep end wall, she stands in the middle of the tiled basin with the hem of a long dress held up above her knees, the dress unbuttoned down the back with her shoulders bare, cracked tiles and faded lane markers running away from her, her breath shallow in the empty basin, the dress already off one shoulder, one sandal left on the edge above."
       },
       {
         "id": "SR-SE15",
@@ -8218,7 +8165,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-SE23",
-        "title": "세라 세린 23 · 피팅룸 커튼을 반쯤 열고 뒤돌아본",
+        "title": "세라 세린 23 · 피팅룸 커튼을 반쯤 열고 뒤돌아본 · 스타킹 내린 채 커튼을 쥔 손",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
         "category": "유혹·그라비아",
@@ -8235,7 +8182,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "행위묘사"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of an early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, The camera stands inside a fitting room facing a heavy curtain, she pulls it open a hand's width with one arm across her chest and looks back over her shoulder, the back of an unzipped dress hanging open to her waist and a bare heel lifted off the floor, price tags dangling from the curtain edge, her eyes caught between apology and amusement."
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of an early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, The camera stands inside a fitting room facing a heavy curtain, she pulls it open a hand's width with one arm across her chest and looks back over her shoulder, the back of an unzipped dress hanging open to her waist and a bare heel lifted off the floor, price tags dangling from the curtain edge, the curtain crushed in her fist, her breath still uneven, one stocking already rolled to her ankle, her eyes caught between apology and amusement."
       },
       {
         "id": "SR-SE24",
@@ -8374,8 +8321,7 @@ const SERIN_PROMPT_CATALOG = {
           "백리스",
           "뒤돌아보기",
           "홀",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of an early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, The camera stands behind her in an empty banquet hall at shoulder height, both her palms flat on a marble column and her body arched away, a backless black gown falling from her shoulders to the floor with the train spread out, her head turned back with her hair across her cheek, the chandeliers above her unlit."
       },
@@ -8415,8 +8361,7 @@ const SERIN_PROMPT_CATALOG = {
           "난간",
           "등",
           "리조트",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of an early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, The camera stands inside a resort room looking out through open doors, she leans both forearms on the balcony rail with her back to the lens and one foot hooked behind the other, a sheer white cover-up slipping down her back to her waist, palms and a long lawn below, the sea a flat line at the horizon."
       },
@@ -8443,7 +8388,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-SE34",
-        "title": "세라 세린 34 · 빈 극장 객석에 홀로 앉아 다리를 올린",
+        "title": "세라 세린 34 · 빈 극장 객석에 홀로 앉아 다리를 올린 · 코트 흘러내린 객석의 숨",
         "shot": "wide",
         "ratio": "2:3 (832×1248)",
         "category": "유혹·그라비아",
@@ -8460,7 +8405,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "행위묘사"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of an early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, The camera stands in the aisle of an empty theatre at seat height, she sits alone in the middle of a row with one leg drawn up on the seat and her arm along the backrest, an unbuttoned coat over a thin dress, the red upholstery repeating away into the dark, the stage a pale rectangle in the distance, her face tipped toward the lens."
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of an early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, The camera stands in the aisle of an empty theatre at seat height, she sits alone in the middle of a row with one leg drawn up on the seat and her arm along the backrest, an unbuttoned coat over a thin dress, the red upholstery repeating away into the dark, the stage a pale rectangle in the distance, her coat already sliding off one shoulder, her lips parted on a held breath, the seat beside her empty and still warm, her face tipped toward the lens."
       },
       {
         "id": "SR-SE35",
@@ -8483,7 +8428,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-SE36",
-        "title": "와인바 카운터에서 가죽 재킷이 한쪽 어깨로 흘러내린",
+        "title": "세라 세린 36 · 와인바 카운터에서 가죽 재킷이 한쪽 어깨로 흘러내린 · 재킷 벗겨진 어깨와 느린 숨",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "category": "유혹·그라비아",
@@ -8498,7 +8443,7 @@ const SERIN_PROMPT_CATALOG = {
           "와인바",
           "재킷"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of an early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, She stands beside the counter with a glass of red at her lips and a leather jacket sliding off one shoulder down her arm, nothing but a thin black camisole beneath, her hip against the zinc top and both feet on the floor, the cellar shelves and a chalkboard menu blurred warm behind her."
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of an early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, She stands beside the counter with a glass of red at her lips and a leather jacket sliding off one shoulder down her arm, nothing but a thin black camisole beneath, her hip against the zinc top and both feet on the floor, her free hand closed around the loosened neckline of her camisole, her breath catching as she lowers the glass, the cellar shelves and a chalkboard menu blurred warm behind her."
       },
       {
         "id": "SR-SE37",
@@ -8626,7 +8571,6 @@ const SERIN_PROMPT_CATALOG = {
           "반실사",
           "SERA",
           "L4",
-          "행위묘사",
           "유혹구도",
           "주차장",
           "하이힐"
@@ -8714,7 +8658,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-SR02",
-        "title": "린 세린 02 · 낡은 모텔 창가에 앉아 담배 연기를 내뿜는",
+        "title": "린 세린 02 · 낡은 모텔 창가에 앉아 담배 연기를 내뿜는 · 시트에 걸친 채 식은 담배",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "category": "유혹·그라비아",
@@ -8730,7 +8674,7 @@ const SERIN_PROMPT_CATALOG = {
           "연기",
           "행위묘사"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, The camera stands at the far side of a cheap motel room at seated eye height, she sits on the sill with one knee up and her arm hooked on the frame, an open leather jacket over a thin white tank, a cigarette held between two fingers with smoke drifting across the venetian blinds, the neon sign outside bleeding red across her shoulder, her eyes half closed and her mouth turned down."
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, The camera stands at the far side of a cheap motel room at seated eye height, she sits on the sill with one knee up and her arm hooked on the frame, an open leather jacket over a thin white tank, a cigarette held between two fingers with smoke drifting across the venetian blinds, the neon sign outside bleeding red across her shoulder, the sheet tangled across her hips, a spent cigarette balanced on the sill beside a second glass, her eyes half closed and her mouth turned down."
       },
       {
         "id": "SR-SR03",
@@ -8788,8 +8732,7 @@ const SERIN_PROMPT_CATALOG = {
           "부스",
           "재킷",
           "어깨",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, The camera sits across a diner booth at chest height, she leans back against the red vinyl with one arm along the backrest, her jacket shrugged off to her elbows and a black tank top beneath, a coffee cup and a ketchup bottle between them, the window beside her full of a wet parking lot, her jaw set and her eyes on the lens."
       },
@@ -8815,7 +8758,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-SR07",
-        "title": "린 세린 07 · 얼음물 잔을 뺨에 대고 숨을 고르는",
+        "title": "린 세린 07 · 얼음물 잔을 뺨에 대고 숨을 고르는 · 얼음물 잔에 기댄 거친 숨",
         "shot": "closeup",
         "ratio": "2:3 (832×1248)",
         "category": "유혹·그라비아",
@@ -8832,11 +8775,11 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "행위묘사"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, The camera holds her face at eye level with a tall glass of ice water pressed to her cheek, condensation running over her fingers and down her wrist, a torn tank strap slipping off her shoulder, the dark interior of a dive bar behind her in soft focus, her eyes closed and her brows drawn together."
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, The camera holds her face at eye level with a tall glass of ice water pressed to her cheek, condensation running over her fingers and down her wrist, a torn tank strap slipping off her shoulder, the dark interior of a dive bar behind her in soft focus, her shoulders lifting with a long uneven breath, the glass trembling against her cheek, a flush along her neck, her eyes closed and her brows drawn together."
       },
       {
         "id": "SR-SR08",
-        "title": "린 세린 08 · 차 문에 팔을 얹고 몸을 숙인",
+        "title": "린 세린 08 · 차 문에 팔을 얹고 몸을 숙인 · 허리밴드에 건 엄지",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "category": "유혹·그라비아",
@@ -8853,7 +8796,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "행위묘사"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, The camera stands at window height across a gravel lot, she leans into the open driver's door with both forearms on the frame and her chin on her wrist, a black bralette just visible under an unzipped jacket that hangs open down her sternum, the door glass reflecting a sodium lamp, her gaze flat and steady."
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, The camera stands at window height across a gravel lot, she leans into the open driver's door with both forearms on the frame and her chin on her wrist, a black bralette just visible under an unzipped jacket that hangs open down her sternum, the door glass reflecting a sodium lamp, the jacket sliding down one shoulder, her thumb hooked in the waistband of her jeans, her breath misting the glass, her gaze flat and steady."
       },
       {
         "id": "SR-SR09",
@@ -8892,8 +8835,7 @@ const SERIN_PROMPT_CATALOG = {
           "골목",
           "재킷",
           "어깨",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, The camera stands in the rain a few paces away at shoulder height, she runs with her jacket held over her head and her other arm across her chest, a soaked tank top clinging to her back and shoulder blades, the alley's brick walls running into darkness, puddles breaking under her boots, her laugh caught between her teeth."
       },
@@ -8919,7 +8861,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-SR12",
-        "title": "린 세린 12 · 차 뒷좌석에 무릎을 세우고 앉은",
+        "title": "린 세린 12 · 차 뒷좌석에 무릎을 세우고 앉은 · 성에 낀 창과 쇄골의 자국",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "category": "유혹·그라비아",
@@ -8936,11 +8878,11 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "행위묘사"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, The camera sits in the front seat turned around at chest height, she sits in the back with one knee drawn up on the seat and her back against the door, a thin shirt unbuttoned and slipping off both shoulders while her arm rests across her chest, the streetlight through the rear window striping her ribs, her head tipped to one side."
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, The camera sits in the front seat turned around at chest height, she sits in the back with one knee drawn up on the seat and her back against the door, a thin shirt unbuttoned and slipping off both shoulders while her arm rests across her chest, the streetlight through the rear window striping her ribs, her breath fogging the glass beside her, the shirt pulled down to her elbows, a fresh red mark on her collarbone, her head tipped to one side."
       },
       {
         "id": "SR-SR13",
-        "title": "린 세린 13 · 오토바이 옆에 서서 헬멧을 벗는 뒤태",
+        "title": "린 세린 13 · 오토바이 옆에 서서 헬멧을 벗는 뒤태 · 벗겨진 어깨의 하얀 숨",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
         "category": "유혹·그라비아",
@@ -8956,7 +8898,7 @@ const SERIN_PROMPT_CATALOG = {
           "밤",
           "행위묘사"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, The camera stands behind a parked motorcycle on a wet quay at midnight, she pulls her helmet off with both hands so her crimson hair spills down her back, a fitted black suit unzipped down to the base of her spine with nothing beneath it, the bike's tail light glowing red across the water, her hips shifted to one side."
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, The camera stands behind a parked motorcycle on a wet quay at midnight, she pulls her helmet off with both hands so her crimson hair spills down her back, a fitted black suit unzipped down to the base of her spine with nothing beneath it, the bike's tail light glowing red across the water, the suit already peeled from her shoulders, the helmet hanging from one hand, her breath fogging in the cold air, her hips shifted to one side."
       },
       {
         "id": "SR-SR14",
@@ -8974,8 +8916,7 @@ const SERIN_PROMPT_CATALOG = {
           "차밑",
           "상체",
           "기름",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, The camera lies on a creeper board at floor level looking at her from a shallow angle, she slides out from under a car on her elbows with a rag in one hand, a tank top smeared with grease and pulled up above her waist, the car's undercarriage filling the top of the frame, her grin crooked and her hair flattened on one side."
       },
@@ -9015,8 +8956,7 @@ const SERIN_PROMPT_CATALOG = {
           "철망",
           "뒤돌아보기",
           "공장",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, The camera stands on the far side of a chain-link fence at shoulder height, her fingers hooked through the mesh and her face turned back over her shoulder, a sleeveless black top cut low at the back with her whole spine bare, the lit factory yard stretching behind her, one boot toe hooked in the fence."
       },
@@ -9217,14 +9157,13 @@ const SERIN_PROMPT_CATALOG = {
           "벽",
           "셔츠",
           "등",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, The camera faces her at chest height in the corner of a workshop, her back flat to the pegboard wall and one knee bent, a work shirt gathered at the sternum in one fist while both shoulders stay bare, a wrench still hooked in her belt, the shop's shutter half open behind her with daylight coming in low."
       },
       {
         "id": "SR-SR27",
-        "title": "린 세린 27 · 샤워실 문가에서 등진 채 타월을 든",
+        "title": "린 세린 27 · 샤워실 문가에서 등진 채 타월을 든 · 수건 풀린 채 식은 숨",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
         "category": "유혹·그라비아",
@@ -9241,7 +9180,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "행위묘사"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, The camera stands in a tiled locker room looking at her from behind, she pauses in the doorway with a towel over one shoulder held by a hooked thumb, the whole line of her back and hips bare, steam rolling off her shoulders, lockers and a wooden bench behind her in the haze."
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, The camera stands in a tiled locker room looking at her from behind, she pauses in the doorway with a towel over one shoulder held by a hooked thumb, the whole line of her back and hips bare, steam rolling off her shoulders, a slow breath moving her shoulders, the towel slipping from her thumb, wet hair stuck to her nape, lockers and a wooden bench behind her in the haze."
       },
       {
         "id": "SR-SR28",
@@ -9299,8 +9238,7 @@ const SERIN_PROMPT_CATALOG = {
           "기어나오기",
           "무릎",
           "공구",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, The camera is at floor level under a steel bench, she crawls out toward the lens on her hands and knees with a torch still lit in one fist, a tank top hanging loose under her ribs and jeans low on her hips, screws and a rag scattered across the concrete, her eyes lifted and her mouth open to speak."
       },
@@ -9320,8 +9258,7 @@ const SERIN_PROMPT_CATALOG = {
           "손끝",
           "클로즈업",
           "피부",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, The camera holds the back of her neck at very close range, her own fingertips resting there as she lifts her hair off the skin, a thin chain lying across the nape, the collar of an unbuttoned shirt below, a shaft of window light cutting across the frame."
       },
@@ -9362,7 +9299,7 @@ const SERIN_PROMPT_CATALOG = {
           "마당",
           "뒤태",
           "석양",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, The camera stands at the open gate of a repair yard at hip height, she stands with her back to it and her hands in her pockets, a boiler suit unzipped to the base of her spine and tied at the waist, the car shells and drums around her rimmed in sunset, one shoulder turned just enough to show her profile."
       },
@@ -9380,7 +9317,8 @@ const SERIN_PROMPT_CATALOG = {
           "L5",
           "결과",
           "정비소",
-          "작업대"
+          "작업대",
+          "유혹구도"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, She lies back across a workbench with her elbows propped and one boot flat on the floor, a grease-marked tank stripped up over her chest so the bare line of her side shows, a wrench still in her fist, the hood of a half-repaired car raised behind her in the dark."
       },
@@ -9404,7 +9342,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-SR36",
-        "title": "지하 클럽 화장실 세면대에 기대 옆모습",
+        "title": "린 세린 36 · 지하 클럽 화장실 세면대에 기대 옆모습 · 붉은 입가의 잦아든 숨",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "category": "유혹·그라비아",
@@ -9419,7 +9357,7 @@ const SERIN_PROMPT_CATALOG = {
           "클럽",
           "세면대"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, A tiled bathroom smelling of smoke and lime, she leans her hip into the sink with a cigarette between two fingers and the strap of her top slid down her arm, her head tipped back to blow smoke at the ceiling, bass bleeding through the wall in a dim pulse."
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, A tiled bathroom smelling of smoke and lime, she leans her hip into the sink with a cigarette between two fingers and the strap of her top slid down her arm, her head tipped back to blow smoke at the ceiling, her breath uneven, the strap of her top still down her arm and a smear of red at her mouth, bass bleeding through the wall in a dim pulse."
       },
       {
         "id": "SR-SR37",
@@ -9452,7 +9390,6 @@ const SERIN_PROMPT_CATALOG = {
           "반실사",
           "RIN",
           "L4",
-          "행위묘사",
           "유혹구도",
           "모터사이클",
           "재킷"
@@ -9471,7 +9408,6 @@ const SERIN_PROMPT_CATALOG = {
           "반실사",
           "RIN",
           "L4",
-          "행위묘사",
           "유혹구도",
           "창고",
           "선반"
@@ -9509,7 +9445,6 @@ const SERIN_PROMPT_CATALOG = {
           "반실사",
           "RIN",
           "L4",
-          "행위묘사",
           "유혹구도",
           "계단참",
           "머리묶기"
@@ -9566,7 +9501,6 @@ const SERIN_PROMPT_CATALOG = {
           "반실사",
           "RIN",
           "L4",
-          "행위묘사",
           "유혹구도",
           "차고",
           "부츠"
@@ -9616,7 +9550,7 @@ const SERIN_PROMPT_CATALOG = {
       },
       {
         "id": "SR-SN02",
-        "title": "세나 세린 02 · 카페 창가 자리에 앉아 다리를 꼰",
+        "title": "세나 세린 02 · 카페 창가 자리에 앉아 다리를 꼰 · 밑단을 쥔 손",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
         "category": "유혹·그라비아",
@@ -9633,7 +9567,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "행위묘사"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, The camera sits at the next table at seated eye height, she crosses her legs and leans back with one arm along the window frame, a short lemon-yellow cardigan over a slip dress that has ridden up her thigh, a half-finished iced drink sweating on the table, the street outside moving past her shoulder, her chin tipped up toward the light."
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, The camera sits at the next table at seated eye height, she crosses her legs and leans back with one arm along the window frame, a short lemon-yellow cardigan over a slip dress that has ridden up her thigh, a half-finished iced drink sweating on the table, the street outside moving past her shoulder, the slip dress still riding high, her fingers curled around the hem, a slow breath lifting her chest, her chin tipped up toward the light."
       },
       {
         "id": "SR-SN03",
@@ -9691,8 +9625,7 @@ const SERIN_PROMPT_CATALOG = {
           "카운터",
           "팔",
           "기대기",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, The camera is placed on the counter at chest height with a bowl of lemons in the foreground, she leans both forearms on the marble with her body angled and her hip cocked, a chef's shirt unbuttoned down the sternum and knotted at her waist, steel shelves and hanging pans behind her, her eyes on the lens and her mouth amused."
       },
@@ -9852,8 +9785,7 @@ const SERIN_PROMPT_CATALOG = {
           "문가",
           "뒤태",
           "김",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, The camera stands in a hallway looking into a steamed bathroom, she stands with her back to the lens and a towel hanging from one hand at her hip, the whole line of her back bare and damp, the mirror fogged to a soft grey, water still running somewhere behind her."
       },
@@ -9973,7 +9905,7 @@ const SERIN_PROMPT_CATALOG = {
           "입",
           "클로즈업",
           "시선",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, The camera faces her at eye level, a thin lemon slice caught between her teeth and her eyes narrowed at the sourness, her fingers still at her mouth, a glass and a knife on the table below the frame, the window light flat and bright on her skin."
       },
@@ -10073,13 +10005,13 @@ const SERIN_PROMPT_CATALOG = {
           "손가락",
           "클로즈업",
           "입",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, The camera is very close at mouth height, two sugar-dusted fingertips at her lips and her natural pink tongue just touching them, a dusting of sugar on her chin, a mixing bowl and a whisk in the blurred foreground."
       },
       {
         "id": "SR-SN26",
-        "title": "세나 세린 26 · 부엌 문틀에 기대 셔츠를 여민",
+        "title": "세나 세린 26 · 부엌 문틀에 기대 셔츠를 여민 · 셔츠 움켜쥔 채 문을 막은 발",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "category": "유혹·그라비아",
@@ -10096,7 +10028,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "행위묘사"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, The camera stands in a dim hallway looking through a kitchen doorway at chest height, she leans in the frame with one foot hooked over the other, a man's shirt gathered at the chest in one hand with both shoulders bare, the oven light behind her the only source, her eyes on the lens."
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, The camera stands in a dim hallway looking through a kitchen doorway at chest height, she leans in the frame with one foot hooked over the other, a man's shirt gathered at the chest in one hand with both shoulders bare, the oven light behind her the only source, the shirt bunched in her fist against her chest, her breath shallow, the kitchen door held shut with her heel, her eyes on the lens."
       },
       {
         "id": "SR-SN27",
@@ -10114,8 +10046,7 @@ const SERIN_PROMPT_CATALOG = {
           "난간",
           "다리",
           "노을",
-          "유혹구도",
-          "행위묘사"
+          "유혹구도"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, The camera stands behind her on a coastal walkway at hip height, she sits on the rail with one leg hooked over and the other swinging, a light dress pulled up over her knees, the sea flat and pink beyond her, her hair lifting in the wind."
       },
@@ -10211,7 +10142,6 @@ const SERIN_PROMPT_CATALOG = {
           "반실사",
           "SENA",
           "L4",
-          "행위묘사",
           "유혹구도",
           "과수원",
           "앞치마"
@@ -10249,7 +10179,6 @@ const SERIN_PROMPT_CATALOG = {
           "반실사",
           "SENA",
           "L4",
-          "행위묘사",
           "유혹구도",
           "수영장",
           "비키니"
@@ -10287,7 +10216,6 @@ const SERIN_PROMPT_CATALOG = {
           "반실사",
           "SENA",
           "L4",
-          "행위묘사",
           "유혹구도",
           "가게",
           "목걸이"
@@ -10325,7 +10253,6 @@ const SERIN_PROMPT_CATALOG = {
           "반실사",
           "SENA",
           "L4",
-          "행위묘사",
           "유혹구도",
           "트럭",
           "모자"
@@ -10382,7 +10309,6 @@ const SERIN_PROMPT_CATALOG = {
           "반실사",
           "SENA",
           "L5",
-          "행위묘사",
           "유혹구도",
           "부엌",
           "앞치마"
@@ -10401,7 +10327,6 @@ const SERIN_PROMPT_CATALOG = {
           "반실사",
           "SENA",
           "L4",
-          "행위묘사",
           "유혹구도",
           "방파제",
           "샌들"

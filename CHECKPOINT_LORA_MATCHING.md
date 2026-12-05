@@ -44,7 +44,26 @@
   - **t4444**: 마스터피스 `0.8 ~ 1.0`, 멜랑콜리 `0.3 ~ 0.5`, t4444 LoRA `1.0`. `t4444`를 `1.3` 이상 올리면 피부가 기름지고 플라스틱 광택이 과해진다.
 - **주의**: 두 화풍 모두 8스텝 Turbo 기준이라 LoRA 합산 강도가 2.6을 넘으면 선이 뭉개지고 색이 탄다. 색연필선화에서 여백이 흐려지면 멜랑콜리를 먼저 끄고, 그래도 안 되면 마스터피스를 0.80까지 내린다.
 
-## 4. ComfyUI 로컬 경로 & 품질 체크
+## 4. 실사 AI 인플루언서 — `실사 무검열터포 리얼포토` (2026-12-05 사용자 확정)
+
+인플루언서풍 실사 컷(일상 스냅·거울 셀카·OOTD·밤 플래시)을 뽑는 전용 조합이다. 위 3장의 2화풍(색연필선화·t4444)과 별개로, 실사 전용 모델·LoRA만 쓴다.
+
+- **모델**: `krea2_turbo_1.0.safetensors` (`realistic photography - Krea 2 Turbo`, [Civitai](https://civitai.com/models/3014611/realistic-photography?modelVersionId=3421775))
+- **베이스 · 샘플러**: `Krea 2 Turbo` · CLIP `qwen3vl_4b_fp8_scaled.safetensors` · `steps: 8`, `cfg: 1.0`, `euler` / `simple` · `prompt_enhance: false`
+- **LoRA 체인**
+
+| 순서 | LoRA | 강도 | 트리거 · 메모 |
+| :--- | :--- | :--- | :--- |
+| 1 (메인 스타일) | **`RawGirl [Krea2] v3.0`** ([Civitai](https://civitai.com/models/2762732/rawgirl-krea2)) | **0.70** | 트리거 없음. 가짜 보케 없는 폰카 딥포커스·밤 플래시·거울 셀카·OOTD·NSFW LoRA 호환 |
+| 2 (대체 스타일) | `SEEDRAAI REAL - Natural Photography V2` | 0.80 ~ 1.10 | 트리거 없음. RawGirl 대신 쓸 때만 (같이 걸지 않음) |
+| 3 (질감) | `Real Skin \| Pores, Freckles, Uneven Tone (SeedraAI)` | 0.50 ~ 0.70 | 트리거 `r3alsk1n`. 모공·피부 결 보강. 캐릭터 LoRA와 병용할 때는 `0.70` |
+| 4 (폰카 질감, 선택) | `Casual Smartphone Realism` | 0.70 ~ 1.00 | 트리거 `casualphone_x7`. 셀카·일상 스냅에만 |
+| 5 (인물) | 자체 학습 캐릭터 LoRA (`vnrhea` 등) | 0.70 ~ 0.80 | 캐릭터 고정용. RawGirl과 합산 `2.2` 넘기지 않음 |
+
+- **타깃 바이브**: `yeonseo040.zip` · `eun.ha_04` 결 — 쿨톤 백옥 피부, 시스루뱅 흑발, 쇄골·옆구리 미니 타투, 밤 플래시 직광, 0.5배 하이앵글/거울 셀카, 일상 속 아슬아슬한 노출.
+- **주의**: 8스텝 Turbo라 스타일 LoRA(RawGirl 또는 SEEDRAAI)와 캐릭터 LoRA를 둘 다 1.0 근처로 올리면 피부가 뭉개지고 얼굴이 굳는다. `fake bokeh`, `studio lighting`, `beauty retouch` 같은 문구는 넣지 않고, 렌즈·플래시·피부 질감을 자연어로 적는다. 거울 셀카는 거울에 비치는 범위를 프레임 안에서 정한다.
+
+## 5. ComfyUI 로컬 경로 & 품질 체크
 
 - **LoRA 설치 경로**: `C:\Users\qw264\AppData\Local\Comfy-Desktop\ComfyUI-Shared\models\loras`
 - **SERA 학습 데이터셋(1024px)**: `C:\SERA_train\SERA_dataset_1024`

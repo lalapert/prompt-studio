@@ -695,7 +695,7 @@ test('세린 카탈로그는 화풍별 99·94·133·112·43·41장 총 522장이
     assert.ok(card.tags.includes('유혹구도') || card.tags.includes('행위묘사'), `${card.id} 유혹·행위 태그`);
   }
   assert.ok(cards.filter(card => card.style === 'anime' && card.tags.includes('행위묘사')).length >= 60, '애니 행위묘사 60장 이상');
-  assert.ok(cards.filter(card => card.tags.includes('행위묘사')).length >= 180, '세린 카탈로그 행위묘사 180장 이상');
+  assert.ok(cards.filter(card => card.tags.includes('행위묘사')).length >= 125, '세린 카탈로그 행위묘사 125장 이상');
   for (const card of cards) {
     const body = card.body;
     if (/\b(mirror|reflection|reflected)\b/i.test(body)) {
