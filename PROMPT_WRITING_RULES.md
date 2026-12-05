@@ -252,7 +252,7 @@ v39에서 애니 화풍을 Anima(`Hoseki - LustrousMix`)에서 **Krea 2 Anime-tu
 - **확정 LoRA**: `마스터피스` **0.5** + `멜랑콜리` **0.3**이 기본(Best)이다. 더 선명한 캐릭터 중심 컷은 `마스터피스` **0.5** 단독(멜랑콜리 OFF). 1.0 근처로 올리면 애니 색이 눌리고 선이 뭉개진다.
 - **하이브리드**(선택): `raw` 0→2 steps CFG 2.5 → `turbo` 2→8 steps CFG 1.0.
 - **프롬프트 문법**: `anime illustration of ...`로 시작하는 자연어 문장 + 뺄 것은 `-tag`로 적는다(capgen 학습 포맷). 네거티브 프롬프트는 쓰지 않는다(레시피 카드에서도 뺐다).
-- **아직 남은 일**: 기존 애니 카드 본문(일반 `anime.others` 13컷, 작품 423컷, 세린 애니메 208컷)은 Anima 태그 문법(`masterpiece, best quality, ... 1girl, solo, ... top-tier 2D anime illustration`)이다. 새 모델에서 그대로 쓰면 색과 선이 뭉개므로, 새 문법으로 쓴 카드부터 한 장씩 교체한다(Anima 카드는 지우지 않고 보조 옵션으로 유지).
+- **아직 남은 일**: 기존 애니 카드 본문(일반 `anime.others` 13컷, 작품 424컷, 세린 애니메 208컷)은 Anima 태그 문법(`masterpiece, best quality, ... 1girl, solo, ... top-tier 2D anime illustration`)이다. 새 모델에서 그대로 쓰면 색과 선이 뭉개므로, 새 문법으로 쓴 카드부터 한 장씩 교체한다(Anima 카드는 지우지 않고 보조 옵션으로 유지). 2026-12-05 김화수 님 협업 `TASK-01` 배치로 `K2-` 자연어 카드 10장이 처음 들어왔고, 이 10장은 이미 새 문법이라 교체 대상에서 빠진다(10장).
 - **문서**: LoRA·샘플러 수치는 [체크포인트 매칭 표](CHECKPOINT_LORA_MATCHING.md) 1장·3-2장에 있다.
 
 ### 7-9. 직업 키워드 · 단발 · 소품 가드 (v40, 9장·34번 검수)
@@ -316,9 +316,10 @@ natural soft matte skin with delicate organic blush, fine silky hair strands, ba
 
 코드나 카탈로그를 수정할 때마다 아래 CI 불변 조건을 반드시 검증한다.
 
-- **작품 수 (`WORK_CATALOG`)**: **27개 작품**, 총 **423개 애니 카드** (v31에서 2025년 출시 8명 45장 삭제). 신규 작품 추가 시 `tests/studio.test.mjs`의 `allTargetTitles` 배열을 반드시 동기화한다.
+- **작품 수 (`WORK_CATALOG`)**: **28개 작품**, 총 **428개 애니 카드** (v31에서 2025년 출시 8명 45장 삭제, v41에서 원펀맨 1장 추가). 신규 작품 추가 시 `tests/studio.test.mjs`의 `allTargetTitles` 배열을 반드시 동기화한다.
+- **협업 TASK-01 배치 (v41, 2026-12-05)**: 김화수 님(@kimhwasu7) 비서가 보낸 `카라2-애니메` 자연어 10장을 처음으로 받았다. 일반 5장(`K2-YOR01` 스파이 패밀리 · `K2-FUBUKI01` 원펀맨(신규 작품) · `K2-RAIDEN01` 원신 · `K2-MISATO01` 신세기 에반게리온 · `K2-JANE01` 젠레스 존 제로)은 `src/prompts.js`, 성인 유혹구도 5장(`K2-KAFKA-X01` · `K2-MAKIMA-X01` · `K2-YAE-X01` · `K2-2B-X01` 니어 오토마타(성인 신규 작품) · `K2-TIFA-X01`)은 `src/prompts-adult.js`의 작품 목록에 넣었다. `K2-` ID는 본문이 이미 `anime illustration of ...` + `-tag` 완성 프롬프트라 `buildFullPrompt()`가 머리말을 붙이지 않는다. 작품 필터(`category`)는 기존 캐릭터 이름에 맞춰 `미사토`(카츠라기 미사토 → 기존 필터명)로 넣었고, `야에 미코`·`후부키`·`2B`는 새 캐릭터·작품 칸이 생긴다. `npm test`의 `k2Signature`가 이 문법을, 나머지 카드는 기존 Anima 문법을 각각 검사한다. 신규 작품 추가 시 `tests/studio.test.mjs`의 `allTargetTitles` 배열을 반드시 동기화한다.
 - **OC 카탈로그 수 (`PROMPT_CATALOG`)**: `semireal` 400컷(`sera` 170 / `sera_training` 50 / `rin` 59 / `sena` 58 / `others` 63), `prettyline` 186컷(`noa` 64 / `vera` 53 / `kira` 22 / `random` 47), `lineart` 622컷(`ao` 185 / `sion` 174 / `minty` 184 / `others` 79), `anime.others` 13컷, `korean` 20컷, `colorline` 23컷(`dain` 3 + `makima`·`reze`·`shiroko`·`jane` 각 5).
-- **성인 카탈로그 수 (`prompts-adult.js`)**: 724장(v35에서 세린과 무관한 기존 성인 카드 4장이 일반으로 이동). v36에서 `행위묘사` 태그를 390장에서 **82장**으로 재분류했다(단순 포즈·가림·옷 상태만 있는 카드는 `유혹구도`만 유지). 성인 모드 첫 화면(반실사 `sera`)은 `SA\d{2}` 52장과 `SERA-X\d{2}` 52장, 합계 104장이다.
+- **성인 카탈로그 수 (`prompts-adult.js`)**: 724장(v35에서 세린과 무관한 기존 성인 카드 4장이 일반으로 이동). 성인 작품 목록(`ADULT_WORK_CATALOG`)은 **17개 작품 · 327장**(v41 니어 오토마타 1장 추가). v36에서 `행위묘사` 태그를 390장에서 **82장**으로 재분류했다(단순 포즈·가림·옷 상태만 있는 카드는 `유혹구도`만 유지). 성인 모드 첫 화면(반실사 `sera`)은 `SA\d{2}` 52장과 `SERA-X\d{2}` 52장, 합계 104장이다.
 - **세린 카탈로그 수 (`prompts-serin.js`, v38)**: **845장**. `semireal` 226(sera 77·rin 76·sena 73), `prettyline` 219(noa 83·vera 78·kira 58), `anime` 208(성인 원작 캐릭터 16명 × 13), `colorline` 142(hayun 73·dain 69), `rofan` 50(eve 25·noel 25)이다. `lineart`·`t4444`·`ukii`는 없다. 모든 카드에 `serin: true`가 있고, 애니메 카드는 `성인`, 나머지는 `세린` 태그가 있다. `행위묘사` 태그는 **432장**이고 화풍별로 반실사 101 · 예쁜선화 100 · 애니메 103 · 색연필 100 · 로판 28이다. `npm test`는 네 성인 화풍 각 100장 이상·로판 25장 이상·전체 400장 이상을 지킨다.
 - **일반 카탈로그 수 (v38 변경분)**: 색연필선화 일상 3장(dain 3)만 남기고 레제·제인 도 4장은 기성 캐릭터 제외와 함께 삭제했다. 신규 일반 화풍 `insta`(한국인 실사·인스타) 일상 30장이 들어왔고, `t4444` 일상 9장은 화풍 폐기와 함께 삭제했다. 카라선화 성인 74장은 일반 `lineart`의 ao 185·sion 174·minty 184로 다시 써서 들어갔고, 키라 일반 22장은 `prettyline/kira`로 옮겼다. `prettyline`은 noa 64·vera 53·kira 22·random 47이다.
 - **CI 고정 카드 9종 절대 보호** (덮어쓰기 금지):

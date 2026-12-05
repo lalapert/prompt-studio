@@ -146,7 +146,7 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
     'Fate/Grand Order', '신세기 에반게리온', '스파이 패밀리', '원신', '달링 인 더 프랑키스',
     '귀멸의 칼날', '바이올렛 에버가든', '최애의 아이', '진격의 거인',
     '블루 아카이브', '봇치 더 록!', '그 비스크 돌은 사랑을 한다', '리코리스 리코일',
-    '공각기동대', '약사의 혼잣말', '카우보이 비밥', '주술회전', '명일방주', '소드 아트 온라인', '페르소나 5', '파이널 판타지 VII', '명조: 워더링 웨이브', '이 멋진 세계에 축복을!'
+    '공각기동대', '약사의 혼잣말', '카우보이 비밥', '주술회전', '명일방주', '소드 아트 온라인', '페르소나 5', '파이널 판타지 VII', '명조: 워더링 웨이브', '이 멋진 세계에 축복을!', '원펀맨'
   ];
 
   // 시네마틱 반실사는 비워둔 상태 검증
@@ -156,8 +156,9 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
   assert.equal(await page.locator('#active-section-title').innerText(), 'Others');
   assert.equal(await page.locator('#prompt-grid article').count(), 0);
 
-  // 애니 일러스트 (Anima) 전체 27개 작품 + Others 13컷 검증
+  // 애니 일러스트 (Anima) 전체 28개 작품 + Others 13컷 검증
   const animeSignature = /^masterpiece, best quality, very aesthetic, 1girl, solo,.*top-tier 2D anime illustration/;
+  const k2Signature = /^anime illustration of .+\. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature(?:, -[a-z0-9 ]+)*$/;
   await selectSection(page, 'anime', /^Others/);
   assert.deepEqual(await picker.getByRole('button').allTextContents(), ['Others', ...allTargetTitles]);
   assert.equal(await page.locator('#active-section-title').innerText(), 'Others');
@@ -178,11 +179,18 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
   for (const [title, character, animeScenes] of works) {
     await selectSection(page, 'anime', title);
     assert.equal(await page.locator('#active-section-title').innerText(), title);
-    const bodies = await page.locator('#prompt-grid article .prompt-box p').allTextContents();
-    const expectedCount = { FRIEREN: 22, REZE: 24, ELLEN: 30, FIREFLY: 42 }[character] ?? 10;
+    const cards = await page.locator('#prompt-grid article').evaluateAll(nodes => nodes.map(node => ({
+      id: node.querySelector('.font-mono.font-bold').textContent.trim(),
+      body: node.querySelector('.prompt-box p').textContent
+    })));
+    const bodies = cards.map(item => item.body);
+    const expectedCount = { FRIEREN: 22, REZE: 24, ELLEN: 31, FIREFLY: 42 }[character] ?? 10;
     assert.equal(bodies.length, expectedCount);
     assert.equal(new Set(bodies).size, expectedCount);
-    for (const body of bodies) assert.match(body, animeSignature);
+    for (const { id, body } of cards) {
+      if (id.startsWith('K2-')) assert.match(body, k2Signature, id);
+      else assert.match(body, animeSignature, id);
+    }
     const [firstScene, lastScene] = animeScenes;
     for (const [number, scene] of [['01', firstScene], ['10', lastScene]]) {
       const id = `${character}${number}`;
@@ -268,6 +276,53 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
   assert.match(await page.locator('#recipe-grid').innerText(), /공식터보_NVFP4/);
   await page.locator('#style-picker button[value="prettyline"]').click();
   assert.equal(await page.locator('#actor-picker button[aria-pressed="true"]').innerText(), '키라 (KIRA)');
+});
+
+test('카라2-애니메 협업 TASK-01 자연어 10장이 작품·캐릭터에 붙고 그대로 복사된다', async t => {
+  const context = await openContext(t);
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  const page = await context.newPage();
+  await page.goto(url);
+  const k2Signature = /^anime illustration of .+\. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature(?:, -[a-z0-9 ]+)*$/;
+  const batch = [
+    ['스파이 패밀리', '요르 포저', 'K2-YOR01', /Yor Forger from Spy x Family/],
+    ['원펀맨', '후부키', 'K2-FUBUKI01', /Fubuki from One Punch Man/],
+    ['원신', '라이덴 쇼군', 'K2-RAIDEN01', /Raiden Shogun from Genshin Impact/],
+    ['신세기 에반게리온', '미사토', 'K2-MISATO01', /Katsuragi Misato from Neon Genesis Evangelion/],
+    ['젠레스 존 제로', '제인 도', 'K2-JANE01', /Jane Doe from Zenless Zone Zero/],
+    ['붕괴: 스타레일', '카프카', 'K2-KAFKA-X01', /Kafka from Honkai: Star Rail/],
+    ['체인소 맨', '마키마', 'K2-MAKIMA-X01', /Makima from Chainsaw Man/],
+    ['원신', '야에 미코', 'K2-YAE-X01', /Yae Miko from Genshin Impact/],
+    ['니어 오토마타', '2B', 'K2-2B-X01', /2B from NieR:Automata/],
+    ['파이널 판타지 VII', '티파 록하트', 'K2-TIFA-X01', /Tifa Lockhart from Final Fantasy VII/]
+  ];
+
+  const checkBatch = async list => {
+    for (const [work, category, id, dna] of list) {
+      await selectSection(page, 'anime', work);
+      assert.equal(await page.locator('#active-section-title').innerText(), work);
+      const pill = page.locator('#filter-pills').getByRole('button', { name: category, exact: true });
+      assert.equal(await pill.count(), 1, `${work} · ${category} 캐릭터 필터`);
+      await pill.click();
+      assert.equal(await card(page, id).count(), 1, id);
+      const body = await card(page, id).locator('.prompt-box').innerText();
+      assert.match(body, k2Signature, id);
+      assert.match(body, dna, id);
+      assert.doesNotMatch(body, /^masterpiece|NijiSIS|top-tier 2D anime illustration/, id);
+      assert.match(await card(page, id).innerText(), /애니메그림/);
+      await card(page, id).getByRole('button', { name: '복사', exact: true }).click();
+      await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, body);
+      await page.locator('#filter-pills').getByRole('button', { name: /^전체/ }).click();
+    }
+  };
+
+  await checkBatch(batch.slice(0, 5));
+
+  await page.locator('#adult-toggle').click();
+  await checkBatch(batch.slice(5));
+  assert.equal(await page.locator('#actor-picker').getByRole('button', { name: '원펀맨', exact: true }).count(), 0);
+  await page.locator('#adult-toggle').click();
+  await checkBatch(batch.slice(0, 1));
 });
 
 test('새 작품에 카드를 저장하면 해당 화풍 메뉴에 생기고 다른 화풍에서 재사용할 수 있다', async t => {

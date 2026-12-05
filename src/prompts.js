@@ -19000,6 +19000,24 @@ const WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jane doe \\(zenless zone zero\\), zenless zone zero, rat girl, small dark animal ears, short dark grey chin-length bob hair ending at her jaw, no long ponytail, no trailing hair ribbons, green eyes, thin dark rat tail, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. From a low angle beside a dim detective's desk at midnight, she sprawls forward with her cheek against a scattered case file and one hand resting on the base of a green banker's lamp, tinted glasses knocked crooked, collared shirt fully buttoned with a loosened dangling necktie, flushed face, drowsy half-lidded eyes and a tired faint smile, evidence photos and a coffee mug knocked aside, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+      },
+      {
+        "id": "K2-JANE01",
+        "title": "제인 도 01 · 네온 골목 벽에 손을 짚고 어깨 너머로 돌아보는 클로즈업",
+        "category": "제인 도",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "제인도",
+          "젠레스 존 제로",
+          "네온",
+          "골목",
+          "밤",
+          "동물귀"
+        ],
+        "body": "anime illustration of Jane Doe from Zenless Zone Zero, an adult woman with long ash-grey hair, a pair of grey animal ears standing up from the top of her head and sharp red eyes, turning her head back over her shoulder toward the lens in a narrow neon alley at night. Her right hand is pressed flat against the damp brick beside her and her left hand hangs loose at her side. The camera is close over her near shoulder at her own height, the alley wall running away in perspective behind her and a vending machine's glow breaking into soft bokeh past her hair. Her ears and both eyes stay inside a close crop that ends at the collarbone. She wears a dark cropped leather jacket over a high-neck black top and a thin chain necklace, with drops of rain still beaded on one shoulder. Cold blue neon rims the side of her face while a warm red sign burns behind her head. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       }
     ],
     "cinematic": []
@@ -20169,6 +20187,24 @@ const WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, katsuragi misato, neon genesis evangelion, long purple hair, brown eyes, silver cross necklace, mature female, adult woman, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Upper body, she flashes a peace sign beside one eye, winks and sticks her tongue out playfully, a loose off-shoulder knit top sitting securely in place over a fitted opaque camisole, bright playful energy, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+      },
+      {
+        "id": "K2-MISATO01",
+        "title": "미사토 01 · 새벽 거실 소파, TV 불빛 아래 캔커피",
+        "category": "미사토",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "미사토",
+          "에반게리온",
+          "밤",
+          "거실",
+          "소파",
+          "캔커피"
+        ],
+        "body": "anime illustration of Katsuragi Misato from Neon Genesis Evangelion, an adult woman in her late twenties with long purple hair tied loosely at the nape of her neck, warm brown eyes and a small beauty mark beneath one eye, sitting sideways on a worn grey sofa in a dark apartment well after midnight. She has both legs folded up on the cushion with both feet tucked beside her hip, a chilled coffee can curled in her right hand with the can set square on the low table beside her knee, her left arm draped along the sofa back. The camera is level with her eyes across the low table, and the television glow washes one side of her face while horizontal blind slats draw dark lines along the wall behind. Showing her from the crown of her head down to the waistband of her shorts. She wears an oversized faded red jacket over a plain white tee and grey shorts, one sock half slipped off her heel, and a thin cord necklace. A stack of unopened mail lies squared on the table beside a remote control, and the city beyond the balcony door is a scatter of small lights. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       }
     ]
   },
@@ -20313,6 +20349,23 @@ const WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, yor forger, spy x family, long straight black hair, red eyes, gold hairband, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Stepping out of a wooden barrel bath in a snowy cabin, a thick opaque white bath towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, thick white suds clinging to her shoulders and arms, one hand on the barrel rim, long hair wet and loose, smiling shyly as she brushes suds off her shoulder, tasteful non-explicit framing, both breasts and nipples completely hidden under the towel, the towel stays tucked firmly in place. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "K2-YOR01",
+        "title": "요르 01 · 아침 부엌 카운터에서 머그를 든 채 돌아보는 상반신",
+        "category": "요르 포저",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "요르",
+          "스파이 패밀리",
+          "아침",
+          "부엌",
+          "앞치마"
+        ],
+        "body": "anime illustration of Yor Forger from Spy x Family, a graceful adult woman in her late twenties, her long straight black hair falling past her shoulder blades, soft side-swept bangs and deep red eyes, standing at a kitchen counter early on a bright morning. She has turned away from the cutting board, holding a plain white ceramic mug in her right hand with her fingers wrapped around it and its base level, while her left hand rests flat on the counter beside the board. The camera sits just across the counter at her chest height with a level lens, and the pale tiled backsplash runs horizontally behind her at shoulder height. The picture ends at her waist, with the front edge of the counter crossing the bottom of the frame. She wears a soft oatmeal cardigan over a light grey long-sleeve tee, a cream linen apron tied at her waist, and a thin gold bracelet at one wrist. A small radio is set square on the windowsill behind her, and steam curls up from the mug into the low sunlight. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       }
     ]
   },
@@ -21025,6 +21078,24 @@ const WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ganyu \\(genshin impact\\), genshin impact, long pale blue hair, curved red-black horns, violet-gold eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Seated sideways on a wooden bathhouse bench wearing a light pale blue cotton bath robe hanging open and slipping off one shoulder over a fitted opaque pale blue camisole and loose knee-length pale blue lounge shorts, sitting with her legs tightly crossed, a large round paper parasol tilted across her front from chest to knees, one bare shoulder and her calves visible from a low side angle, peeking around the parasol rim with a bashful smile, misty evening lantern light, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+      },
+      {
+        "id": "K2-RAIDEN01",
+        "title": "라이덴 01 · 늦은 오후 다다미 처마 끝에 앉은 와이드 (찻잔)",
+        "category": "라이덴 쇼군",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "라이덴",
+          "원신",
+          "다다미",
+          "정원",
+          "차",
+          "오후"
+        ],
+        "body": "anime illustration of Raiden Shogun from Genshin Impact, a poised adult woman with long violet hair gathered into a single braid over one shoulder and calm purple eyes, wearing a pale lavender kimono with a dark obi, sitting on the wooden edge of a veranda in a quiet Japanese room in late afternoon. Both of her legs hang over the edge with both feet resting on the step stone, her right hand curved over the rim of a porcelain teacup set down square on a lacquered tray beside her knee, and her left hand lying flat on the warm boards. The camera waits low in the garden a few paces away, level with the veranda floor and looking gently upward, the dark eave beam running horizontally above her and paper shoji panels lining the wall behind her back. The veranda boards, her seated figure and the mossy stones below her feet all sit inside the frame, with maple leaves soft at the frame edges. Sunlight comes through the leaves in a low amber band across the boards while the room behind her stays cool and dim. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       }
     ]
   },
@@ -24061,6 +24132,30 @@ const WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, aqua \\(konosuba\\), kono subarashii sekai ni shukufuku wo!, long blue hair, half updo, loop hair ornament, blue eyes, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Low angle, perched on a cushioned window seat at twilight, in a loose sky-blue pajama shirt fully buttoned up and frilled cotton pajama shorts, sitting with her legs tightly crossed, stretching a hair scrunchie out with both thumbs as if about to let it snap, puffed-cheek pout and smug sideways glance at the viewer, soft blue twilight glow, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+      }
+    ]
+  },
+  {
+    "title": "원펀맨",
+    "cinematic": [],
+    "anime": [
+      {
+        "id": "K2-FUBUKI01",
+        "title": "후부키 01 · 비 내리는 골목 처마 밑, 접은 우산을 짚은 전신",
+        "category": "후부키",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "후부키",
+          "원펀맨",
+          "비",
+          "골목",
+          "저녁",
+          "코트"
+        ],
+        "body": "anime illustration of Fubuki from One Punch Man, a composed adult woman in her late twenties with a short dark-green bob ending at her jaw, straight-cut bangs and sharp green eyes, no long ponytail and no trailing hair ribbons, standing under a narrow shop awning on a rain-soaked lane at dusk. She holds a folded clear vinyl umbrella gripped at the handle in her right hand, its tip resting on the wet pavement beside her boot, and her left hand pushed into the pocket of her coat. The camera stands across the narrow lane at her eye height with a level lens, the awning's metal edge running horizontally above her head and the shop window's frame level behind her shoulders. Her whole standing figure fits, with open space above her hair and both boots and a strip of wet pavement beneath them. She wears a long black wool coat left open over a charcoal high-neck knit and slim dark trousers, with a small silver stud in one ear. Across the lane a coin laundry window spills warm light across the asphalt, and rain threads through the glow of a streetlamp behind her. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       }
     ]
   }
