@@ -345,3 +345,57 @@ natural soft matte skin with delicate organic blush, fine silky hair strands, ba
   - `Fate/Grand Order` (22컷): `SABER01` (`/artoria pendragon/`)
 - **인덱스·순서 보호**: `rin` 0–2번 `RIN31/33/32`, `sena` 0번 `SENA01`, `prettyline.random` 전신 순서 `['PRETTY03', 'PRETTY05', 'PRETTY08', 'PRETTY10', 'PRETTYA05', 'PRETTYA08', 'PRETTYA10', 'PRETTYA11', 'PRETTYA12', 'PRETTYA13', 'PRETTYA18', 'PRETTYA19', 'PRETTYA23']`(13장) 유지.
 - **배포 전 필수 체크**: `node --check src/prompts.js src/app.js tests/studio.test.mjs` 통과, 중복 ID·본문 0건, 440개 애니 카드 전체 헤더·테일 정규식 일치 확인.
+
+- **v52 실측 규칙 카드 반영 (2026-12-05)**: `collab/tag-bible.md` §15의 실측 36장(A1~D3)에서 확정된 7개 작성 규칙을 카드 본문에 반영했다. 카드 **137장**(일반·성인·세린·작품 카탈로그 전체)의 `body`만 고쳤고 `id`·`title`·`tags`·`ratio`·`shot`·`category`·`caption`은 0건 변경이다. 카탈로그 총량은 3,758장(일반 프롬프트 1,362 · 일반 작품 440 · 성인 프롬프트 732 · 성인 작품 345 · 세린 879) 그대로다. 규칙별 수정 카드 수는 동작 2개 22 · 자세 하위 조건 23 · 겉옷 이너 43 · 수건·슬립 끝 위치 26 · 클로즈업 손 5 · 전신·와이드 발 9 · 손 역할·크롭 불일치 11이고, 두 규칙에 함께 걸린 2장(`RIN13`·`SR-CL186`)을 빼면 실제 수정 카드는 **137장**이다. 아래 §11에 규칙 본문과 남은 예외, v53으로 넘긴 발 묘사 미보강 459장 목록(`v52-rule6-backlog.csv`: 카드 ID·파일·화풍·shot·작품/그룹·현재 의상 단서)을 정리했다. `npm test`에 대표 카드 5종을 검사하는 「v52 실측 규칙(동작 1개·이너·수건·손·발)이 대표 카드 본문에 반영된다」를 추가했고, 기존 기대 문구는 `MN-X37` 한 곳(양팔 포갬 문구 뒤에 손 위치 절이 붙음)만 갱신했다.
+
+## 11. 실측 반영 규칙 (2026-12-05, v52)
+
+근거는 같은 날 `다인 색연필 · Krea 2 Anime-tuned`로 36장을 뽑은 실측표(`collab/tag-bible.md` §15)다. 변수 하나만 바꾼 A1~D3 실험에서 **검증됨**으로 확정된 것만 카드 규칙으로 옮겼고, 추정에 머문 항목은 넣지 않았다.
+
+### 11-1. 동작은 한 문장에 하나
+
+- **규칙**: 한 절에 몸 동작이 둘 붙으면 모델은 하나만 고른다(`walking away … and looking back over her shoulder` → 걷기 또는 뒤돌기 중 하나만 나옴). 두 번째 동작은 `and + 동사`가 아니라 **자세·상태 절(분사구)** 로 분리한다.
+- **적용**: `SI-NEW06` `she stands at the outdoor counter of a corner shop, her right hand setting a single drink can down and her left resting in her jeans pocket.` / `RIN01` `She stands upright with her hips turned three quarters, one hand resting lightly on the car, her chin level and her eyes toward a streetlight across the deck.`
+- **적용하지 않은 것**: 옷을 입고 벗는 동작(`slipping off one shoulder`), 소품을 쥔 손(`holding a mug`), 손이 물건을 받치는 자세는 두 동작으로 세지 않는다. 이번 판정에서 후보 85건 중 **22장만** 실제 위반으로 남았다.
+
+### 11-2. 자세의 하위 조건(다리·발)은 별도 절로
+
+- **규칙**: `sitting on the bench with both feet flat on the ground and her hands folded on one knee`처럼 다리·발 위치가 손이나 다른 동작과 한 절에 섞이면 드리프트한다(4/8만 정확). 다리·발은 **쉼표로 끊은 독립 절**로 둔다.
+- **적용**: `SR-SE47` `she sits on the mattress edge, her knees together, one hand pressed low over the fabric,` / `SR-CL23` `leaning her shoulder on the shelf, her ankles crossed, a handmade cup in both hands,`
+- **판정 기준**: 같은 절 안에 `both feet flat on the ground`·`legs crossed`·`knees together` 같은 위치 어구와 손·시선·소품 동작이 함께 있으면 위반. 이미 쉼표로 분리된 카드(`…, both feet flat on the pavement, she holds …`)는 그대로 둔다.
+
+### 11-3. 겉옷에는 반드시 이너를 명시
+
+- **규칙**: `a grey wool coat`처럼 겉옷만 쓰면 모델이 안에 입은 것을 자동 생성한다(실측 A1에서 흰 이너가 임의로 생김). 겉옷 명사 뒤에 `over a white tee`처럼 **이너 한 겹**을 붙인다.
+- **적용**: `sera_010` `wearing washed denim jacket over a plain white tee` / `RIN19` `wears a wine-red blazer over a black camisole`
+- **예외**: 이미 이너가 있는 카드, 지퍼·단추로 **완전히 닫힌** 겉옷(`zipped closed`·`buttoned up` — 안이 보이지 않으므로 생성될 것도 없음), 원작 고정 의상(프리렌 마법사 코트·호두타 코트·노바라 교복 재킷 등), 겉옷을 벗어 든 소품 컷은 건드리지 않았다. 이번에 이너를 넣은 카드는 **43장**이다.
+
+### 11-4. 수건·슬립은 끝 위치를 부위로 지정
+
+- **규칙**: `wrapped in a towel`만 쓰면 수건이 긴 원피스로 변형된다(실측 C3 실패). `from under her armpits to mid-thigh`처럼 **어디서 어디까지** 오는지 부위·수치로 못 박는다. 같은 이유로 슬립 원피스도 `ends at mid-thigh`처럼 밑단 위치를 준다.
+- **적용**: `SR-PN11` `a white towel wrapped under her arms and tucked at her chest, the hem falling to mid-thigh` / `SR-SE25` `a bath towel wrapped low at her hips and hanging to mid-calf`
+- **적용 범위**: 몸에 두른 수건(목욕·사우나·온천)과 밑단이 없던 슬립 원피스 **26장**. 머리 타월·바닥에 놓인 수건·벗어서 든 의상은 대상이 아니다.
+
+### 11-5. 손이 프레임에 들어오는 클로즈업은 손 포즈를 단순화
+
+- **규칙**: 클로즈업에서 얼굴·쇄골 근처로 올린 손은 손가락이 뭉친다(`both hands raised to her collarbone` → 실측 D1 부분 실패, `five fingers` 문구로도 안 잡힘). 손은 **아래에 두거나(무릎·벤치에 손바닥 아래로) 한 손만** 쓰고, 손이 필요 없는 컷은 `hands out of frame`으로 정리한다.
+- **적용**: `MN-A11` `both hands resting flat on the charcoal bench either side of her hips, palms down` / `MN22` `flashing a single relaxed peace sign with her right hand at chin height …, her left hand resting flat on the sticker-photo machine's frame` / `VERA15` 찻잔을 `near her chin` → `at chest height`
+- **예외(의도적으로 유지)**: 성인 카드에서 **가슴을 가리는 손**(`SR-ANIS12`·`SR-RF29` 등)은 절대 빼지 않는다. 소품을 쥔 손(`AO-NEW53` 종이봉투·`SR-CL176` 점토·`MN-NEW18` 카운터)과 뒤로 짚은 손(`SR-SR68`·`SR-PN60`·`SR-N2B09`)도 D3에서 성공한 유형이라 유지했다.
+
+### 11-6. 전신·와이드 컷에는 발 묘사를 넣는다
+
+- **규칙**: 전신인데 발·신발 언급이 없으면 발가락이 뭉개져도 판정할 수 없다. 맨발이면 `both feet fully visible with five toes on each foot`(실측 D2 성공), 신발이면 신발 종류·색을 명시한다.
+- **적용**: `K2-YAE-X01` `her bare feet folded behind her with five toes on each foot` / `INSTA40` `her bare feet tucked at her crossed ankles with the toes showing` / `SR-RF64` `a pair of dark leather boots set square on the snow-dusted boards` / 실루엣 컷 `K2-MAKIMA-X03`은 `both bare feet`의 **그림자**로 처리.
+- **남은 것**: 저장소 전체 full·wide 중 발·신발 단어가 없는 카드는 아직 **459장**(anime 241 · semireal 158 · colorline 42 · insta 10 · rofan 8 등)이다. 같은 8단어·90자 문구를 기계적으로 복사하면 `npm test`의 장면 중복 검사에 걸리므로, 카드별로 의상·자세에 맞는 문구를 새로 써야 한다. 목록과 현재 의상 단서는 `v52-rule6-backlog.csv`로 따로 넘겼고 **v53 후보**다.
+
+### 11-7. 손 누락·크롭 불일치 카드 정리
+
+- **규칙**: ① 손이 두 역할을 하거나(루페를 낀 눈 + 드라이버를 쥔 손) 아예 할 일이 없으면 한 절로 명확히 한다. ② 상반신 크롭인데 `both feet below the desk`·`both boots planted`처럼 프레임 밖을 단정하면 `out of frame`으로 표시한다. ③ 한 짝만 신은 양말·글러브 같은 단수 서술은 양쪽으로 맞춘다.
+- **적용**: `K2-MISATO01` 캔 이중 위치 정리 + `one sock half slipped off her heel` 삭제 / `SR-PV85` `a slim silver loupe clipped over her right eye`로 손에서 루페를 떼고 왼손=회중시계, 오른손=드라이버로 분리 / `SR-CL216` 왼손이 실패를 잡도록 / `RIN35` `both gloves taped at the wrists` / `K2-MAKIMA-X01`·`K2-2B-X02` `out of frame`·`below the frame` / `K2-JANEDOE-X08`·`SR-SR79`·`MN-X37`·`SR-CL205` 가슴을 가린 채 손 위치까지 명시.
+- **예외**: 손목·손끝만 보이는 의도된 컷(`K2-YAE-X03`, `SR-RF61`)은 손가락 대신 **손목 단면**을 검수하는 카드라 그대로 둔다.
+
+### 11-8. v52 검증
+
+- 카드 수·ID 불변: HEAD(`1e34794`) 대비 총 3,758장, 사라진 ID 0 · 새 ID 0, `title`·`tags`·`ratio`·`shot`·`category`·`caption` 변경 0, `body` 변경 137장.
+- 금지어(`bralette`·`bustier`·`bandeau`·`harness`)와 `loose cardigan`·`hangs from her hips` 신규 0건.
+- `npm run build && npm test` **31/31 통과**. 기존 기대 문구 갱신은 `MN-X37` 1곳(문구 사이에 손 위치 절 삽입), 신설 테스트 1개(대표 카드 5종).

@@ -2734,3 +2734,57 @@ test('캐릭터 DNA는 직업명 없이 단발 길이를 못 박는다', async (
   assert.match(matching, /3-2\. 애니메 · `카라2-애니메` LoRA 조합/);
   assert.match(matching, /\*\*0\.5\*\*[\s\S]{0,80}\*\*0\.3\*\*/);
 });
+
+test('v52 실측 규칙(동작 1개·이너·수건·손·발)이 대표 카드 본문에 반영된다', async () => {
+  const files = await readdir(dist);
+  const loadBundle = async (prefix, names) => {
+    const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
+    assert.ok(name, `${prefix} 번들이 있어야 한다`);
+    const source = await readFile(new URL(name, dist), 'utf8');
+    return new Function(source + `; return { ${names.join(', ')} };`)();
+  };
+  const { PROMPT_CATALOG, WORK_CATALOG } = await loadBundle('prompts.', ['PROMPT_CATALOG', 'WORK_CATALOG']);
+  const { ADULT_PROMPT_CATALOG, ADULT_WORK_CATALOG } = await loadBundle('prompts-adult.', ['ADULT_PROMPT_CATALOG', 'ADULT_WORK_CATALOG']);
+  const { SERIN_PROMPT_CATALOG } = await loadBundle('prompts-serin.', ['SERIN_PROMPT_CATALOG']);
+  const groups = catalog => Object.values(catalog).flatMap(group => Object.values(group).flat());
+  const works = list => list.flatMap(work => Object.values(work).filter(Array.isArray).flat());
+  const general = groups(PROMPT_CATALOG);
+  const adult = groups(ADULT_PROMPT_CATALOG);
+  const serin = groups(SERIN_PROMPT_CATALOG);
+  const generalWorks = works(WORK_CATALOG);
+  const adultWorks = works(ADULT_WORK_CATALOG);
+  const find = (list, id) => {
+    const card = list.find(item => item.id === id);
+    assert.ok(card, `${id} 카드가 있어야 한다`);
+    return card.body;
+  };
+
+  // 규칙 1 · 몸 동작은 하나만 (동작은 자세 절로 분리)
+  assert.match(find(general, 'SI-NEW06'), /she stands at the outdoor counter of a corner shop, her right hand setting a single drink can down and her left resting in her jeans pocket/);
+  assert.doesNotMatch(find(general, 'SI-NEW06'), /and sets a single drink can down/);
+  assert.doesNotMatch(find(general, 'RIN01'), /rests one hand lightly on the car/);
+
+  // 규칙 3 · 겉옷에는 이너 명시
+  assert.match(find(general, 'sera_010'), /washed denim jacket over a plain white tee/);
+  assert.match(find(general, 'RIN19'), /wine-red blazer over a black camisole/);
+
+  // 규칙 4 · 수건·슬립은 끝 위치 지정
+  assert.match(find(serin, 'SR-PN11'), /tucked at her chest, the hem falling to mid-thigh/);
+  assert.match(find(serin, 'SR-SE25'), /wrapped low at her hips and hanging to mid-calf/);
+
+  // 규칙 5 · 클로즈업 손은 단순화
+  assert.match(find(general, 'MN-A11'), /both hands resting flat on the charcoal bench either side of her hips, palms down/);
+  assert.match(find(general, 'VERA15'), /teacup in her right hand at chest height/);
+  assert.doesNotMatch(find(general, 'VERA15'), /near her chin/);
+
+  // 규칙 6 · 전신·와이드 발 묘사
+  assert.match(find(general, 'INSTA40'), /her bare feet tucked at her crossed ankles with the toes showing/);
+  assert.match(find(general, 'SR-RF64'), /dark leather boots set square on the snow-dusted boards/);
+  assert.match(find(adultWorks, 'K2-YAE-X01'), /her bare feet folded behind her with five toes on each foot/);
+
+  // 규칙 7 · 손 역할·크롭 서술 일치
+  assert.match(find(general, 'SR-CL216'), /her left hand steadying the spool of linen thread upright on the table/);
+  assert.match(find(adultWorks, 'K2-MAKIMA-X01'), /crossed at the ankle below the desk top, out of frame/);
+  assert.match(find(adultWorks, 'K2-2B-X02'), /both boots set apart below the frame/);
+  assert.match(find(generalWorks, 'K2-MISATO01'), /a chilled coffee can standing square on the low table/);
+});
