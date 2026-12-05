@@ -53,7 +53,7 @@
             </div>
             <div>
               <h1 class="text-base font-bold tracking-tight text-white leading-tight">Prompt Studio</h1>
-              <p class="text-[11px] text-slate-400">Krea 2 · 원옵세션 (Anima)</p>
+              <p class="text-[11px] text-slate-400">Krea 2 · Anime-tuned · 반실사</p>
             </div>
           </div>
           <button onclick="toggleMobileSidebar()" class="lg:hidden text-slate-400 hover:text-white text-lg">&times;</button>
@@ -91,6 +91,11 @@
 
     <!-- Main Content -->
     <main class="flex-1 min-w-0 px-4 sm:px-6 lg:px-8 py-5 space-y-5 max-w-6xl mx-auto">
+
+      <!-- Anime-tuned 전환 안내 -->
+      <div id="anime-switch-banner" hidden class="rounded-2xl border border-amber-400/40 bg-amber-500/10 px-4 py-3 text-xs font-semibold leading-relaxed text-amber-200">
+        🔄 <span class="font-bold">Krea 2 Anime-tuned 전환 테스트 중</span> (기존 LoRA 세팅 중단) · 지금 보이는 애니 카드 본문은 Anima 태그 문법이라 새 모델에서 결과가 다를 수 있습니다. <span class="font-normal text-amber-100/80">레시피 카드의 새 세팅과 <code class="rounded bg-black/30 px-1">anime illustration of ...</code> 문법으로 다시 쓴 카드부터 확인하세요.</span>
+      </div>
 
       <!-- Header Banner + Search -->
       <section id="studio-search" class="flex flex-col xl:flex-row xl:items-center justify-between gap-3 rounded-2xl border border-white/10 bg-surface-900/80 p-4">
@@ -233,7 +238,7 @@
               <option value="lineart">카라선화</option>
               <option value="prettyline">예쁜선화</option>
               <option value="cinematic">시네마틱 반실사</option>
-              <option value="anime">애니 일러스트 (보류)</option>
+              <option value="anime">애니메 (Krea 2 Anime-tuned)</option>
               <option value="colorline">색연필선화</option>
             </select>
           </div>

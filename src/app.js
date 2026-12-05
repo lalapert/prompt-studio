@@ -73,7 +73,15 @@ const SECTIONS = {
     others: { title: "Others", summary: "시험용 컷과 캐릭터 미확인 컷" }
   },
   colorline: {
-    dain: { title: "다인 (DAIN)", summary: "색연필선화 · 도예 공방 · 일상 화보" }
+    dain: { title: "다인 (DAIN)", summary: "색연필선화 · 도예 공방 · 일상 화보" },
+    makima: {
+      title: "마키마 (MAKIMA)",
+      summary: "붉은 브레이드 · 고리 눈 · 일상 5컷",
+      tip: "기성 애니·게임 캐릭터는 일반 모드 전용입니다. 성인 카탈로그에는 넣지 않습니다."
+    },
+    reze: { title: "레제 (REZE)", summary: "보랏빛 보브 · 초록 눈 · 일상 5컷" },
+    shiroko: { title: "시로코 (SHIROKO)", summary: "은발 · 늑대 귀 · 일상 5컷" },
+    jane: { title: "제인 도 (JANE DOE)", summary: "애쉬핑크 보브 · 금안 · 일상 5컷" }
   },
   insta: {
     daily: { title: "한국인 실사(인스타) 일상 30", summary: "한국인 20대 여성 · 아이스 아메리카노·밤거리 플래시·거울 셀카·0.5배 하이앵글 · 인스타 업로드용" }
@@ -170,18 +178,19 @@ const STYLE_RECIPES = {
     tip: "작품 카드는 단일 물리 광원과 동적 구도, 재질별 반사광을 사용합니다. SERA LoRA를 끄고 본문 전체를 Positive에 붙이세요."
   },
   anime: {
-    label: "애니 일러스트 (Anima)",
-    title: "Hoseki - LustrousMix [Anima v1.0] · ComfyUI 확정 세팅",
+    label: "애니메 (Krea 2 Anime-tuned)",
+    title: "Krea 2 Anime-tuned (Turbo v1.0) · ComfyUI 확정 세팅",
     items: [
-      { k: "확산 모델", v: "애니(Anima)_보석광택_호세키.safetensors" },
-      { k: "CLIP · stable_diffusion", v: "qwen_3_06b_base.safetensors" },
-      { k: "VAE", v: "애니(Anima)전용_색감보정VAE.safetensors" },
-      { k: "추천 LoRA", v: "기본 OFF 권장(호세키 단독) · 강한 대비 필요 시만 애니대비강화_카비스_밸런스.safetensors (0.25~0.35)" },
-      { k: "스텝 / CFG / 샘플러", v: "24 steps · CFG 4.5 · ER SDE 또는 Euler a" },
-      { k: "기본 해상도 / 업스케일", v: "832×1248 · 4배 애니샤프 + ADetailer 권장" }
+      { k: "확산 모델 · 단독 Turbo", v: "krea2_anime_tuned_turbo_fp8_scaled.safetensors (8 steps 권장)" },
+      { k: "하이브리드 (선택)", v: "raw 0→2 steps · CFG 2.5 → turbo 2→8 steps · CFG 1.0" },
+      { k: "CLIP", v: "qwen3vl_4b_fp8_scaled.safetensors" },
+      { k: "VAE", v: "qwen_image_vae.safetensors" },
+      { k: "ModelSamplingFlux", v: "fixed shift 1.15 (base_shift = max_shift = 1.15)" },
+      { k: "스텝 / CFG / 샘플러", v: "8GB VRAM 권장 단독 Turbo · 8 steps · CFG 1.0 · euler / simple" },
+      { k: "화풍 LoRA", v: "별도 화풍 LoRA 불필요 (기존 Anima LoRA 세팅 중단)" },
+      { k: "프롬프트 문법", v: "anime illustration of ... 자연어 문장 + -tag 제외 태그 (capgen 포맷)" }
     ],
-    tip: "호세키 단독(카비스 OFF) + 1티어 2D 일러스트 공식(top-tier 2D anime illustration, thin lineart, subtle film grain, no 3D look)으로 3D 질감 없이 투명하고 극적인 색감이 나옵니다.",
-    negative: "worst quality, low quality, jpeg artifacts, signature, sepia, fewer digits, extra digits, bad hands, bad anatomy, watermark, censored, score_1, score_2, score_3"
+    tip: "기존 Anima(호세키) 카드 본문은 단부루 태그 문법이라 Krea 2 Anime-tuned에서 그대로 쓰면 색이 뭉칩니다. anime illustration of ... 문장으로 다시 쓴 카드부터 테스트하세요. 네거티브는 쓰지 않고 -tag 제외 태그로 뺍니다."
   },
   colorline: {
     label: "색연필선화",
@@ -195,7 +204,7 @@ const STYLE_RECIPES = {
       { k: "스텝 / CFG / 샘플러", v: "8 steps · CFG 1.0 · euler / simple · Clip Skip 2" },
       { k: "해상도", v: "2:3 (832×1248) · 1.0 MP" }
     ],
-    tip: "트리거 워드 Colorful Line Art를 맨 앞에 두고, partially colored, color trace, clean white paper background로 여백을 살립니다. 네거티브는 쓰지 않습니다."
+    tip: "트리거 워드 Colorful Line Art를 맨 앞에 두고, partially colored, color trace, clean white paper background로 여백을 살립니다. 네거티브는 쓰지 않습니다. 기성 애니·게임 캐릭터(마키마·레제·시로코·제인 도)는 일반 모드 전용 일상 컷으로만 넣고, 오리지널 하윤·다인만 성인 카탈로그에 둡니다."
   },
   insta: {
     label: "한국인 실사(인스타)",
@@ -620,7 +629,9 @@ function renderHeaderAndRecipe(section) {
   document.getElementById("mobile-active-label").textContent = `${recipe.label} · ${title}`;
 
   const enhanceBadge = document.getElementById("recipe-enhance-badge");
-  enhanceBadge.hidden = state.style === "anime" || state.section === "sena";
+  enhanceBadge.hidden = state.section === "sena";
+  const switchBanner = document.getElementById("anime-switch-banner");
+  if (switchBanner) switchBanner.hidden = state.style !== "anime";
   enhanceBadge.textContent = state.style === "cinematic" ? "prompt_enhance: false" : "prompt_enhance: false 필수";
   const dotColor = isSemi ? "bg-rose-500" : "bg-indigo-500";
   document.getElementById("recipe-title").innerHTML = `<span class="h-2 w-2 rounded-full ${dotColor}"></span> ${recipe.title}`;
