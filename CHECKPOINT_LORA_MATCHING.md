@@ -25,9 +25,9 @@
 | **`1500` step** | 매우 높음 | 보통 | `0.50 ~ 0.60` | Raw 모델 또는 단일 LoRA 정면/상반신 선명한 화보용 |
 | **`1750` step** | 과적합 경계 | 낮음 (정면 굳음) | `0.45 ~ 0.55` (Turbo 비추천) | Raw 모델 단독 사용 시에만 권장. Turbo + 타 LoRA 중첩 시 눈 밑 번짐·피부 얼룩 발생 |
 
-## 3. 신규 3화풍 LoRA 조합 수치 (Krea 2)
+## 3. 신규 2화풍 LoRA 조합 수치 (Krea 2)
 
-세린 전용 카탈로그의 `colorline` · `ukii` · `t4444`는 아래 공통 베이스 위에서 2~3개 LoRA만 조합한다. 아무 조합에서나 `prompt_enhance: false`를 유지한다.
+세린 전용 카탈로그의 `colorline` · `t4444`는 아래 공통 베이스 위에서 2~3개 LoRA만 조합한다. (2026-12-05 사용자 결정으로 `ukii`/`44_UKIi` LoRA와 보너스 믹스는 쓰지 않는다.) 아무 조합에서나 `prompt_enhance: false`를 유지한다.
 
 - **공통 베이스**: `애니반실사(Krea2)_공식터보_NVFP4.safetensors` (또는 `애니반실사(Krea2)_무검열터보_다시와.safetensors`)
 - **CLIP / VAE**: `qwen3vl_4b_fp8_scaled.safetensors` · `애니(Anima)전용_색감보정VAE.safetensors`
@@ -36,12 +36,10 @@
 
 | 화풍 | LoRA 조합 (적용 순서) | 강도 | 프롬프트 규격 |
 | :--- | :--- | :--- | :--- |
-| **색연필선화 (`colorline`)** | 1. `Colorful_Line_Art_Krea2.safetensors`<br>2. `화질미감강화_마스터피스`<br>3. `감성색감_멜랑콜리` | **0.85 ~ 1.00**<br>**0.80 ~ 1.00**<br>**0.00 ~ 0.40** (여백 강조 시 OFF) | 트리거 워드 `Colorful Line Art`를 맨 앞에, `partially colored, color trace, clean white paper background`로 여백 유지. 네거티브 없음 |
-| **UKIi 작가체 (`ukii`)** | 1. `44-ukii-krea-2-base-epoch-10.safetensors`<br>2. `화질미감강화_마스터피스`<br>3. `감성색감_멜랑콜리` | **0.75 ~ 0.90**<br>**0.90 ~ 1.10**<br>**0.50 ~ 0.70** | 트리거 없음. 카메라 위치부터 쓰는 자연어 서술, `masterpiece, very aesthetic.`로 마무리. 네거티브 없음 |
-| **t4444 작가체 (`t4444`)** | 1. `t4444-krea-2-base-epoch-10.safetensors`<br>2. `화질미감강화_마스터피스`<br>3. `감성색감_멜랑콜리` | **0.75 ~ 0.90**<br>**0.90 ~ 1.10**<br>**0.50 ~ 0.70** | 트리거 없음. 카메라 퍼스트 + 회화적 배경/무드 묘사, `masterpiece, very aesthetic.`로 마무리. 네거티브 없음 |
-| **보너스 믹스 (UKIi + t4444)** | 1. `44-ukii-krea-2-base-epoch-10.safetensors`<br>2. `t4444-krea-2-base-epoch-10.safetensors`<br>3. `화질미감강화_마스터피스` | **0.55**<br>**0.55**<br>**0.90** | 두 작가체의 선·색을 반반 섞는 시험용. `감성색감_멜랑콜리`는 0.5부터 올려 비교 |
+| **색연필선화 (`colorline`)** — 하윤·다인 + 마키마·레제·제인 도 | 1. `Colorful_Line_Art_Krea2.safetensors`<br>2. `화질미감강화_마스터피스`<br>3. `감성색감_멜랑콜리` | **0.85 ~ 1.00**<br>**0.80 ~ 1.00**<br>**0.00 ~ 0.40** (여백 강조 시 OFF) | 트리거 워드 `Colorful Line Art`를 맨 앞에, `partially colored, color trace, clean white paper background`로 여백 유지. 네거티브 없음 |
+| **t4444 작가체 (`t4444`)** — 이브·노엘 전용 | 1. `t4444-krea-2-base-epoch-10.safetensors`<br>2. `화질미감강화_마스터피스`<br>3. `감성색감_멜랑콜리` | **0.75 ~ 0.90**<br>**0.90 ~ 1.10**<br>**0.50 ~ 0.70** | 트리거 없음. 카메라 퍼스트 + 회화적 배경/무드 묘사, `masterpiece, very aesthetic.`로 마무리. 네거티브 없음 |
 
-- **주의**: 세 화풍 모두 8스텝 Turbo 기준이라 LoRA 합산 강도가 2.6을 넘으면 선이 뭉개지고 색이 탄다. 색연필선화에서 여백이 흐려지면 멜랑콜리를 먼저 끄고, 그래도 안 되면 마스터피스를 0.80까지 내린다.
+- **주의**: 두 화풍 모두 8스텝 Turbo 기준이라 LoRA 합산 강도가 2.6을 넘으면 선이 뭉개지고 색이 탄다. 색연필선화에서 여백이 흐려지면 멜랑콜리를 먼저 끄고, 그래도 안 되면 마스터피스를 0.80까지 내린다.
 
 ## 4. ComfyUI 로컬 경로 & 품질 체크
 

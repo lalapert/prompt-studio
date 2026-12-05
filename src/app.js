@@ -75,7 +75,7 @@ const SECTIONS = {
 };
 
 const WORK_STYLES = ["cinematic", "anime"];
-const SERIN_ONLY_STYLES = ["colorline", "ukii", "t4444"];
+const SERIN_ONLY_STYLES = ["colorline", "t4444"];
 const NEW_WORK_TARGET = "new-work";
 const WORKS_BY_ID = Object.fromEntries(WORK_CATALOG.map(work => [workId(work.title), work]));
 const ADULT_WORKS_BY_ID = Object.fromEntries(ADULT_WORK_CATALOG.map(work => [workId(work.title), work]));
@@ -190,19 +190,6 @@ const STYLE_RECIPES = {
       { k: "해상도", v: "2:3 (832×1248) · 1.0 MP" }
     ],
     tip: "트리거 워드 Colorful Line Art를 맨 앞에 두고, partially colored, color trace, clean white paper background로 여백을 살립니다. 네거티브는 쓰지 않습니다."
-  },
-  ukii: {
-    label: "UKIi작가체",
-    title: "Krea 2 Turbo · 44_UKIi (Shiiro's Styles) 세팅",
-    items: [
-      { k: "확산 모델", v: "애니반실사(Krea2)_공식터보_NVFP4.safetensors (또는 무검열터보)" },
-      { k: "화풍 LoRA", v: "44-ukii-krea-2-base-epoch-10.safetensors (0.75 ~ 0.90)" },
-      { k: "화질미감강화_마스터피스", v: "0.90 ~ 1.10" },
-      { k: "감성색감_멜랑콜리", v: "0.50 ~ 0.70" },
-      { k: "스텝 / CFG / 샘플러", v: "8 steps · CFG 1.0 · euler / simple · Clip Skip 2" },
-      { k: "해상도", v: "2:3 (832×1248) · 1.0 MP" }
-    ],
-    tip: "트리거 워드 없이 카메라 위치부터 쓰는 자연어 서술로, 문장 끝을 masterpiece, very aesthetic.로 맺습니다. 네거티브는 쓰지 않습니다."
   },
   t4444: {
     label: "t4444작가체",
