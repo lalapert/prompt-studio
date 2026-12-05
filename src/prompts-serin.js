@@ -2991,7 +2991,7 @@ const SERIN_PROMPT_CATALOG = {
           "RIN",
           "L4",
           "볼링장",
-          "레이스브라렛",
+          "레이스브라",
           "볼",
           "유혹구도"
         ],
@@ -4482,7 +4482,7 @@ const SERIN_PROMPT_CATALOG = {
           "SENA",
           "L4",
           "활판인쇄소",
-          "레이스브라렛",
+          "레이스브라",
           "인쇄기",
           "유혹구도"
         ],
@@ -6139,7 +6139,7 @@ const SERIN_PROMPT_CATALOG = {
           "NOA",
           "L4",
           "녹음실",
-          "레이스브라렛",
+          "레이스브라",
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, Full body inside a small recording booth, she sits on a low padded bench with both legs hanging free of the seat edge and both feet on the floor, a sheer black lace bra with thin straps covering her chest and matching high-cut black briefs beneath an unbuttoned black shirt hanging open from both shoulders, black headphones resting around her neck, a black towel folded on the bench beside her hip, her right hand pulling a black hair tie from the end of her long hair while her left hand rests flat on the bench edge, her chin lowered and her eyes coming up to the lens from under her lashes, a boom microphone and a wall of black foam panels behind her, the camera level with her shoulder at three-quarters, white daylight from the booth door lying across the bench, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
@@ -14324,7 +14324,7 @@ const SERIN_PROMPT_CATALOG = {
           "HAYUN",
           "L4",
           "요가스튜디오",
-          "레이스브라렛",
+          "레이스브라",
           "거울",
           "유혹구도"
         ],
@@ -15759,7 +15759,7 @@ const SERIN_PROMPT_CATALOG = {
           "L4",
           "세탁소",
           "다림질",
-          "레이스브라렛",
+          "레이스브라",
           "유혹구도"
         ],
         "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera stands at chest height across a padded pressing table in a dry cleaner's back room, Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons, she works beside the long table with both bare feet on the tile and one hip cocked, wearing a sheer black lace bra covering her chest with fine straps over her shoulders, high-cut black briefs to match, and a white work shirt unbuttoned and pushed off both arms so it hangs open behind her, her right hand running a steam iron flat along the cuff of a folded shirt while her left hand holds its collar taut, a rail of plastic-wrapped hangers drawn in clean lines behind her and folded linen squared at the table's end, her head tipped toward the sleeve yet her gaze on the lens, white daylight from a high window lying along the pressing table, slate-blue sitting in the base plate of the iron and the hanger hooks, loose colored pencil contour lines with visible paper grain and soft graphite shading."
@@ -15816,7 +15816,7 @@ const SERIN_PROMPT_CATALOG = {
           "L4",
           "가죽공방",
           "가죽앞치마",
-          "레이스브라렛",
+          "레이스브라",
           "유혹구도"
         ],
         "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A chest-height view along a leather workshop bench, Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons, she stands at the bench with both bare feet on the concrete and her weight on one hip, a sheer black lace bra covering her chest, high-cut black briefs, and a leather apron hung from her neck with its bib covering her front down to her thigh, her right hand pressing a hole punch through a strap while her left hand holds the strap flat against a cutting mat, awls and wooden mallets laid in a row on the pegboard behind her and a stack of hides squared on the shelf, her head down on the strap but her eyes flicking up to the lens, white daylight from the workshop window falling along the bench, slate-blue in the apron's stitched edge and the punch's steel shaft, loose colored pencil contour lines with visible paper grain and soft graphite shading."
