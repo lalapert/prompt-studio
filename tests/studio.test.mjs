@@ -1232,9 +1232,9 @@ test('협업 TASK-04 로판웹툰체 10장이 일반 5장·세린 55장으로 �
     assert.ok(byId[id].tags.includes('유혹구도'), id);
     assert.ok(!byId[id].tags.includes('행위묘사'), id);
   }
-  // 가림 장치: 니플패치 · 시스루 레이스 브라렛 · 반창고 한 줄 · 병풍 그림자 · 등 돌리기
+  // 가림 장치: 니플패치 · 시스루 레이스 브라 · 반창고 한 줄 · 병풍 그림자 · 등 돌리기
   assert.match(byId['SR-RF56'].body, /black heart-shaped pasties/);
-  assert.match(byId['SR-RF57'].body, /sheer black lace bralette/);
+  assert.match(byId['SR-RF57'].body, /sheer black lace bra/);
   assert.match(byId['SR-RF58'].body, /narrow white adhesive bandage strip/);
   assert.match(byId['SR-RF59'].body, /folding screen|whole shape showing through the paper as a soft shadow/);
   assert.match(byId['SR-RF60'].body, /taken from behind her right shoulder/);
@@ -1489,10 +1489,10 @@ test('협업 TASK-06 색연필선화 20장이 일반 35장·세린 150장으로 
     assert.doesNotMatch(item.body, /hangs from her hips|falling from her hips|pool at her hips|drops to her hips/, `${item.id} 엉덩이 걸침 없음`);
     assert.doesNotMatch(item.body, /loose cardigan/, `${item.id} loose cardigan 단독 없음`);
   }
-  // 가림 장치: 레이스 브라렛 커버 3 · 반창고 3 · 무릎·담요 2 · 뒤태 2 · 가죽 앞치마 1
+  // 가림 장치: 레이스 브라 커버 3 · 반창고 3 · 무릎·담요 2 · 뒤태 2 · 가죽 앞치마 1
   const byId = Object.fromEntries(adultCards.map(card => [card.id, card]));
   for (const id of ['SR-CL200', 'SR-CL203', 'SR-CL204']) {
-    assert.match(byId[id].body, /lace bralette covering her chest/, `${id} 시스루 레이스 브라렛 커버`);
+    assert.match(byId[id].body, /lace bra covering her chest/, `${id} 시스루 레이스 브라 커버`);
   }
   for (const id of ['SR-CL201', 'SR-CL205', 'SR-CL206']) {
     assert.match(byId[id].body, /narrow white adhesive bandage strip/, `${id} 반창고 한 줄`);
@@ -1644,12 +1644,12 @@ test('협업 TASK-07 반실사 20장이 일반 412장·세린 234장으로 통�
     assert.doesNotMatch(item.body, /loose cardigan/, `${item.id} loose cardigan 단독 없음`);
   }
 
-  // 가림 장치: 레이스 브라렛 2 · 새틴 버스티어 1 · 반창고 3 · 뒤태 2 · 캔버스 천 1
+  // 가림 장치: 레이스 브라 2 · 새틴 브라 1 · 반창고 3 · 뒤태 2 · 캔버스 천 1
   const byId = Object.fromEntries(adultCards.map(card => [card.id, card]));
-  for (const id of ['SR-SN77', 'SR-SR77']) assert.match(byId[id].body, /lace bralette/, `${id} 시스루 레이스 브라렛`);
+  for (const id of ['SR-SN77', 'SR-SR77']) assert.match(byId[id].body, /lace bra/, `${id} 시스루 레이스 브라`);
   assert.match(byId['SR-SN77'].body, /the lace covering her chest/, 'SR-SN77 가슴 가림');
-  assert.match(byId['SR-SR77'].body, /lace bralette covering her chest/, 'SR-SR77 가슴 가림');
-  assert.match(byId['SR-SR78'].body, /satin bustier covering her bust/, 'SR-SR78 새틴 버스티어');
+  assert.match(byId['SR-SR77'].body, /lace bra covering her chest/, 'SR-SR77 가슴 가림');
+  assert.match(byId['SR-SR78'].body, /satin bra covering her bust/, 'SR-SR78 새틴 브라');
   for (const id of ['SR-SN78', 'SR-SN79', 'SR-SR79']) assert.match(byId[id].body, /narrow white adhesive bandage strip/, `${id} 반창고 한 줄`);
   assert.match(byId['SR-SN78'].body, /both forearms folded high over it/, 'SR-SN78 양팔 포갬');
   assert.match(byId['SR-SN79'].body, /folded canvas drop cloth laid over her lap and hips/, 'SR-SN79 캔버스 천');
@@ -1721,7 +1721,7 @@ test('협업 TASK-07 반실사 20장이 일반 412장·세린 234장으로 통�
   assert.equal(await page.locator('#prompt-grid article').count(), 1);
   const adultCard = page.locator('#prompt-grid article').first();
   const adultBody = await adultCard.locator('.prompt-box').innerText();
-  assert.ok(adultBody.includes('satin bustier covering her bust'));
+  assert.ok(adultBody.includes('satin bra covering her bust'));
   assert.ok(!adultBody.includes(lock));
   await adultCard.getByRole('button', { name: '복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, adultBody);
@@ -1840,12 +1840,12 @@ test('협업 TASK-08 카라선화 20장이 일반 634장·성인 lineart 322장�
     assert.doesNotMatch(item.body, /loose cardigan/, `${item.id} loose cardigan 단독 없음`);
   }
 
-  // ---- 가림 장치: 시스루 레이스 브라렛 2 · 새틴 버스티어 1 · 반창고+팔/앞치마 3 · 뒤태 2 ----
+  // ---- 가림 장치: 시스루 레이스 브라 2 · 새틴 브라 1 · 반창고+팔/앞치마 3 · 뒤태 2 ----
   const byId = Object.fromEntries(adultCards.map(card => [card.id, card]));
   for (const id of ['AO-X46', 'MN-X36']) {
-    assert.match(byId[id].body, /sheer (?:black|mint) lace bralette covering her chest/, `${id} 시스루 레이스 브라렛`);
+    assert.match(byId[id].body, /sheer (?:black|mint) lace bra covering her chest/, `${id} 시스루 레이스 브라`);
   }
-  assert.match(byId['SI-X44'].body, /black satin bustier covering her bust/, 'SI-X44 새틴 버스티어');
+  assert.match(byId['SI-X44'].body, /black satin bra covering her bust/, 'SI-X44 새틴 브라');
   for (const id of ['AO-X47', 'SI-X45', 'MN-X37']) assert.match(byId[id].body, /narrow white adhesive bandage strip/, `${id} 반창고 한 줄`);
   assert.match(byId['AO-X47'].body, /one forearm laid across her chest covering her bust/, 'AO-X47 팔뚝 가림');
   assert.match(byId['SI-X45'].body, /rubber apron laced over it with its bib covering her chest/, 'SI-X45 고무 앞치마');
@@ -1938,7 +1938,7 @@ test('협업 TASK-08 카라선화 20장이 일반 634장·성인 lineart 322장�
   assert.equal(await page.locator('#prompt-grid article').count(), 1);
   const adultCard = page.locator('#prompt-grid article').first();
   const adultBody = await adultCard.locator('.prompt-box').innerText();
-  assert.ok(adultBody.includes('lace bralette covering her chest'));
+  assert.ok(adultBody.includes('lace bra covering her chest'));
   assert.ok(!adultBody.includes(lock));
   await adultCard.getByRole('button', { name: '복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, adultBody);
@@ -2101,10 +2101,10 @@ test('협업 TASK-09 애니메 20장이 일반 440장·성인 345장으로 통�
   const levelCount = level => adultRows.filter(row => row[4].includes(level)).length;
   assert.deepEqual([levelCount('L4'), levelCount('L5'), levelCount('L6')], [3, 3, 2], '성인 레벨 L4 3 · L5 3 · L6 2');
 
-  // ---- 가림 장치: 시스루 레이스 브라렛 3 · 반창고+팔 3 · 뒤태 2 ----
+  // ---- 가림 장치: 시스루 레이스 브라 3 · 반창고+팔 3 · 뒤태 2 ----
   const byId = Object.fromEntries(adultRows.map(row => [row[0], cardOf(ADULT_WORK_CATALOG, row[0])]));
   for (const id of ['K2-MAKIMA-X04', 'K2-REZE-X04', 'K2-JANEDOE-X07']) {
-    assert.match(byId[id].body, /sheer black lace bralette[^.]*cover(?:s|ing) her chest/, `${id} 시스루 레이스 브라렛`);
+    assert.match(byId[id].body, /sheer black lace bra[^.]*cover(?:s|ing) her chest/, `${id} 시스루 레이스 브라`);
   }
   for (const id of ['K2-MAKIMA-X05', 'K2-MISATO-X09', 'K2-JANEDOE-X08']) {
     assert.match(byId[id].body, /narrow white adhesive bandage strip/i, `${id} 반창고 한 줄`);
@@ -2236,7 +2236,7 @@ test('세린 카탈로그의 오픈 가먼트·벗은 컷에는 물리적 가림
   const name = files.find(file => file.startsWith('prompts-serin.') && file.endsWith('.js'));
   const source = await readFile(new URL(name, dist), 'utf8');
   const { SERIN_PROMPT_CATALOG } = new Function(source + '; return { SERIN_PROMPT_CATALOG };')();
-  const INNER = /\b(bralette|bra|camisole|bodysuit|bandeau|tank top|tanks?|sports bra|briefs?|underwear|bikini|swimsuit|one-piece|babydoll|chemise|tube top|bustier|teddy|crop top|lace top|band covering|band across|satin slip|slip dress|high-neck top|lace (?:bodysuit|camisole|bralette|top))\b/i;
+  const INNER = /\b(bra|strapless bra|camisole|bodysuit|tank top|tanks?|sports bra|briefs?|underwear|bikini|swimsuit|one-piece|babydoll|chemise|tube top|teddy|crop top|lace top|band covering|band across|satin slip|slip dress|high-neck top|lace (?:bodysuit|camisole|bra|top))\b/i;
   const COVER = /(forearm|arms? (?:crossed|folded)|arm folded|across her chest|over her chest|covering her (?:bust|chest|front|lap|hips)|covers her (?:bust|chest|front|lap|hips)|front still covering|chest stays covered|knees (?:pulled|drawn) high|hugging her knees|thighs cover|submerged|up to her collarbone|thick hair (?:cascading|falling|spilling|draped|tumbling) (?:over|across) her (?:chest|bust)|hair (?:cascading|falling|spilling|draped|tumbling) (?:over|across) her (?:chest|bust)|band (?:securely )?covering|band across her bust|hides? her (?:chest|bust|hips|lap)|hiding her (?:chest|bust|hips|lap)|pressed flat against|chest pressed (?:flat )?against|from behind|back to the lens|back turned|turned away from the lens|turned from the lens|rear view|sideboob|side curve only|only her (?:side|shoulder|back)|chin over her shoulder|towel wrapped|sheet drawn|sheet draped|blanket wrapped|duvet (?:drawn|pulled|across)|buttoned (?:to|below|at)|high-neck)/i;
   const OPEN = /(?:shirt|blouse|jacket|blazer|cardigan|corset|bodice|dress|robe|coat|trench|knit|jersey|waistcoat|apron|vest|hoodie|kimono|yukata|sarong)\b[^,.]{0,70}?\b(?:open|unbuttoned|unzipped|loosened|fallen open|falling open|hanging open|hangs open|sliding open|pulled open)\b[^,.]*/gi;
   const BARE = /\b(topless|braless|bare chest|bare bust|bare breasts|nothing (?:under|beneath)(?: it)?|over bare skin)\b/i;
