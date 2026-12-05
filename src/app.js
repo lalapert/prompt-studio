@@ -74,6 +74,7 @@ const SECTIONS = {
   },
   colorline: {
     dain: { title: "다인 (DAIN)", summary: "색연필선화 · 도예 공방 · 일상 화보" },
+    hayun: { title: "하윤 (HAYUN)", summary: "색연필선화 · 연한 밀색 롱헤어 · 코랄 포인트 일상 화보" },
     makima: {
       title: "마키마 (MAKIMA)",
       summary: "붉은 브레이드 · 고리 눈 · 일상 5컷",

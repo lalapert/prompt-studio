@@ -14158,6 +14158,82 @@ const SERIN_PROMPT_CATALOG = {
           "새벽"
         ],
         "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera waits by the shop window at chest height with Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, she stands at the counter in an oversized hoodie with the hood down, chopsticks lifted to her lips and a cup noodle steaming in her other hand, her eyes on the lens over the rim, a receipt and a can of soda on the sill, the shelf rows behind her drawn in clean outline and left mostly white, coral-orange warms the noodle cup and the soda tab, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL204",
+        "title": "하윤 세린 74 · 요가 스튜디오 · 매트 위에서 어깨를 늦추고",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "HAYUN",
+          "L4",
+          "요가스튜디오",
+          "레이스브라렛",
+          "거울",
+          "유혹구도"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A chest-height view from a rolled mat across an empty yoga studio, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, she stands at the centre of a pale mat with both bare feet planted wide and her weight even, a sheer coral lace bralette covering her chest, high-cut briefs to match, and a zip jacket pooled at her elbows, her right hand lifting a folded blanket from the low wooden barre while her left hand rests flat on her hip, the long studio mirror behind her holding only her shoulder and the edge of her jaw, a stack of blocks squared against the wall and a hanging rope drawn in clean lines, her chin tucked low and her gaze coming up to meet the lens, the camera level with her collarbone a few paces off, white daylight from the tall windows lying along the mat, coral-orange in the trim of the bralette and on the barre, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL205",
+        "title": "하윤 세린 75 · 빈 강당 무대 · 무릎을 안고",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "HAYUN",
+          "L5",
+          "강당",
+          "무대",
+          "반창고",
+          "유혹구도"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera looks up from the front row of an empty auditorium, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, she sits on the bare stage boards with her knees pulled high tightly against her chest and both arms wrapped around them so her thighs cover her bust, a narrow white adhesive bandage strip just visible across her bust above her knees, her back rounded against the tall crimson curtain and her toes curled on the boards, her head tipped forward so her forehead nearly touches her knees while her eyes come up to meet the lens, a single work light set square at the stage edge, white light from the fly rail falling down the curtain, coral-orange warming the lit edge of the curtain and the frame of the work light, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL206",
+        "title": "하윤 세린 76 · 빈 찻집 마루 · 무릎을 세우고",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "HAYUN",
+          "L5",
+          "찻집",
+          "마루",
+          "반창고",
+          "유혹구도"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera sits low on the floor of a closed tea house, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, she waits on a floor cushion with her knees drawn up and a thin cotton blanket tucked over her lap, a narrow white adhesive bandage strip set straight across her bust with both arms folded high over it, a low table beside her with a brass teapot set square on it and one cup turned handle-out, paper screens and a hanging scroll drawn in clean outline while the room stays white, her chin resting on her knees and her eyes on the lens, white daylight through the screen falling in panels across the floorboards, coral-orange along the teapot's lid and the rim of the cup, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL207",
+        "title": "하윤 세린 77 · 빈 운동장 스탠드 · 등을 보인 채",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "HAYUN",
+          "L6",
+          "운동장",
+          "스탠드",
+          "뒤태",
+          "유혹구도"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A rear view from the top of the empty bleachers, with the camera set low on the track below, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, she stands with both bare feet apart on the concrete tier and her bare back, waist and hips given whole to the lens, one arm crossed high over her chest and the other folded in beneath it, both hands each closing on the opposite elbow so her front stays hidden past the curve of her shoulder, her long wheat-blonde hair gathered forward over one shoulder so the whole of her back shows, the tiers of empty seats stepping away beneath her and a painted lane marker squared on the track, her head turned just until her profile thins to a line at the edge of the frame, white daylight lying across the concrete, coral-orange warming the lane marker and the top rail, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       }
     ],
     "dain": [
@@ -15516,6 +15592,82 @@ const SERIN_PROMPT_CATALOG = {
           "오랄암시"
         ],
         "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera sits across a low table at Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a fine silver septum ring and a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons, she sits on the floor cushion beside a brass teapot with one leg tucked under her and the other knee up, a soft blouse over a long skirt, her teacup raised halfway and her eyes on the steam, the bamboo screen behind her drawn as a few lines, the room left white, her fingers curled around the warm cup and her eyes lifting over it, slate-blue touches the teapot lid and the cup rim, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL200",
+        "title": "다인 세린 70 · 세탁소 다림질대 · 소매를 다리는",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "DAIN",
+          "L4",
+          "세탁소",
+          "다림질",
+          "레이스브라렛",
+          "유혹구도"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera stands at chest height across a padded pressing table in a dry cleaner's back room, Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a fine silver septum ring and a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons, she works beside the long table with both bare feet on the tile and one hip cocked, wearing a sheer black lace bralette covering her chest with fine straps over her shoulders, high-cut black briefs to match, and a white work shirt unbuttoned and pushed off both arms so it hangs open behind her, her right hand running a steam iron flat along the cuff of a folded shirt while her left hand holds its collar taut, a rail of plastic-wrapped hangers drawn in clean lines behind her and folded linen squared at the table's end, her head tipped toward the sleeve yet her gaze on the lens, white daylight from a high window lying along the pressing table, slate-blue sitting in the base plate of the iron and the hanger hooks, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL201",
+        "title": "다인 세린 71 · 골동품 창고 · 안락의자에 기대 앉아",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "DAIN",
+          "L5",
+          "골동품창고",
+          "안락의자",
+          "반창고",
+          "유혹구도"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera rests at knee height between stacked crates in an antique furniture warehouse, Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a fine silver septum ring and a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons, she sits far back in a worn leather armchair with her calves hanging clear of the cushion and both feet flat on the floor, a narrow white adhesive bandage strip drawn level across her bust, her forearms laid one over the other across her chest above it, and a folded quilt laid over her lap and hips, her shoulders against the high back of the chair and her head tipped to one side, brass lamps, stacked picture frames and a rolled carpet sketched in bare outline around her, her right hand loose on the armrest and her left hand keeping the edge of the quilt at her thigh, white daylight from a high window falling in one band across the floor, slate-blue edging the quilt fold and the studs of the chair, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL202",
+        "title": "다인 세린 72 · 항만 컨테이너 야적장 · 등을 보인 채",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "DAIN",
+          "L6",
+          "항만",
+          "컨테이너",
+          "뒤태",
+          "유혹구도"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A rear view from a camera set low behind her between stacked shipping containers in a quiet port yard, Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a fine silver septum ring and a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons, her body is turned away with the bare line of her back, waist and hips filling the frame, both arms folded across her front so her chest and the front of her hips stay hidden past the curve of her ribs, both bare feet set apart on the wet asphalt, her hands resting on opposite elbows, the container walls drawn as flat panels ahead of her and a coil of rope squared on the ground at her heel, her head turned just enough to show one ear and the edge of her jaw, white daylight lying along the ground, slate-blue filling the ridges of the containers and the rope coil, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "SR-CL203",
+        "title": "다인 세린 73 · 가죽 공방 · 구멍을 뚫는",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "색연필선화",
+          "DAIN",
+          "L4",
+          "가죽공방",
+          "가죽앞치마",
+          "레이스브라렛",
+          "유혹구도"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A chest-height view along a leather workshop bench, Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a fine silver septum ring and a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons, she stands at the bench with both bare feet on the concrete and her weight on one hip, a sheer black lace bralette covering her chest, high-cut black briefs, and a leather apron hung from her neck with its bib covering her front down to her thigh, her right hand pressing a hole punch through a strap while her left hand holds the strap flat against a cutting mat, awls and wooden mallets laid in a row on the pegboard behind her and a stack of hides squared on the shelf, her head down on the strap but her eyes flicking up to the lens, white daylight from the workshop window falling along the bench, slate-blue in the apron's stitched edge and the punch's steel shaft, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       }
     ]
   },
@@ -16678,14 +16830,14 @@ const SERIN_CHARACTERS = {
     "hayun": {
       "title": "하윤 (HAYUN)",
       "tag": "HAYUN",
-      "summary": "연한 밀색 롱헤어 · 코랄 색연필 · 세린 전용",
+      "summary": "연한 밀색 롱헤어 · 코랄 색연필 · 세린 전용 77컷",
       "dna": "Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist",
       "accent": "coral-orange"
     },
     "dain": {
       "title": "다인 (DAIN)",
       "tag": "DAIN",
-      "summary": "흑발 단발 보브 · 슬레이트 색연필 · 세린 전용",
+      "summary": "흑발 단발 보브 · 슬레이트 색연필 · 세린 전용 73컷",
       "dna": "Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a fine silver septum ring and a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons",
       "accent": "slate-blue"
     }

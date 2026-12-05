@@ -770,7 +770,7 @@ test('성인 토글을 켜면 성인 카드만, 끄면 일반 카드만 보이�
   assert.deepEqual(errors, []);
 });
 
-test('세린 카탈로그는 화풍별 226·224·208·142·55장 총 855장이며 형식·금지어·태그·중복 규칙을 지킨다', async () => {
+test('세린 카탈로그는 화풍별 226·224·208·150·55장 총 863장이며 형식·금지어·태그·중복 규칙을 지킨다', async () => {
   const files = await readdir(dist);
   const name = files.find(file => file.startsWith('prompts-serin.') && file.endsWith('.js'));
   assert.ok(name, 'dist에 prompts-serin 번들이 있어야 한다');
@@ -785,11 +785,11 @@ test('세린 카탈로그는 화풍별 226·224·208·142·55장 총 855장이�
     colorline: /^Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background\. .+, loose colored pencil contour lines with visible paper grain and soft graphite shading\.$/,
     rofan: /^@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, .+, soft rofan manhwa rendering with .+$/
   };
-  const counts = { semireal: 226, prettyline: 224, anime: 208, colorline: 142, rofan: 55 };
+  const counts = { semireal: 226, prettyline: 224, anime: 208, colorline: 150, rofan: 55 };
   const groupCounts = {
     semireal: { sera: 77, rin: 76, sena: 73 },
     prettyline: { noa: 85, vera: 81, kira: 58 },
-    colorline: { hayun: 73, dain: 69 },
+    colorline: { hayun: 77, dain: 73 },
     rofan: { eve: 27, noel: 28 }
   };
   assert.deepEqual(SERIN_STYLES, ['semireal', 'prettyline', 'anime', 'colorline', 'rofan']);
@@ -820,9 +820,9 @@ test('세린 카탈로그는 화풍별 226·224·208·142·55장 총 855장이�
       }
     }
   }
-  assert.equal(cards.length, 855);
-  assert.equal(new Set(cards.map(card => card.id)).size, 855);
-  assert.equal(new Set(cards.map(card => card.body)).size, 855);
+  assert.equal(cards.length, 863);
+  assert.equal(new Set(cards.map(card => card.id)).size, 863);
+  assert.equal(new Set(cards.map(card => card.body)).size, 863);
   for (const card of cards) {
     assert.doesNotMatch(card.body, /\b(?:nipples?|areolas?|pussy|genitals?|genitalia|vulva|crotch|naked|nude|penis|vagina|cock)\b/i, card.id);
     assert.doesNotMatch(card.body, /\b(?:petite|loli|shota|child|underage|schoolgirl)\b/i, card.id);
@@ -969,7 +969,7 @@ test('세린 토글은 일반·성인 두 모드에서 동작하고 모드별로
   for (const [style, label, count] of [
     ['lineart', '세린 · 카라선화 전체 (75)', 75],
     ['prettyline', '세린 · 예쁜선화 전체 (11)', 11],
-    ['colorline', '세린 · 색연필선화 전체 (3)', 3],
+    ['colorline', '세린 · 색연필선화 전체 (15)', 15],
     ['rofan', '세린 · 로판웹툰체 전체 (5)', 5]
   ]) {
     await page.locator(`#style-picker button[value="${style}"]`).click();
@@ -1054,7 +1054,7 @@ test('세린 토글은 일반·성인 두 모드에서 동작하고 모드별로
   assert.equal(await page.locator('#active-section-title').innerText(), '세린 · 카라선화 전체 (75)');
   assert.equal(await page.locator('#prompt-grid article').count(), 75);
   await page.locator('#style-picker button[value="colorline"]').click();
-  assert.equal(await page.locator('#prompt-grid article').count(), 3);
+  assert.equal(await page.locator('#prompt-grid article').count(), 15);
   assert.deepEqual(errors, []);
 });
 
@@ -1071,11 +1071,12 @@ test('세린 토글에서 색연필선화 · 로판웹툰체를 선택 · 필터
   assert.equal(await stylePicker.getByRole('button', { name: '색연필선화', exact: true }).count(), 1);
   await page.locator('#style-picker button[value="colorline"]').click();
   let movedCount = 0;
-  for (const name of [/다인/]) {
+  for (const [name, count] of [[/다인/, 9], [/하윤/, 6]]) {
     await page.locator('#actor-picker').getByRole('button', { name }).click();
+    assert.equal(await page.locator('#prompt-grid article').count(), count, `${name} 일반 색연필`);
     movedCount += await page.locator('#prompt-grid article').count();
   }
-  assert.equal(movedCount, 3);
+  assert.equal(movedCount, 15);
   // 로판웹툰체는 v44(TASK-04)부터 일반 모드에도 일상 5컷(이브 3·노엘 2)이 있다
   assert.equal(await page.locator('#style-picker button[value="rofan"]').count(), 1);
   await page.locator('#style-picker button[value="rofan"]').click();
@@ -1095,10 +1096,10 @@ test('세린 토글에서 색연필선화 · 로판웹툰체를 선택 · 필터
   await page.locator('#style-picker button[value="colorline"]').click();
   await page.locator('#actor-picker').getByRole('button', { name: /전체/ }).click();
   assert.equal(await page.locator('#active-style-badge').innerText(), '색연필선화');
-  assert.equal(await page.locator('#active-section-title').innerText(), '세린 · 색연필선화 전체 (142)');
-  assert.equal(await page.locator('#prompt-grid article').count(), 142);
+  assert.equal(await page.locator('#active-section-title').innerText(), '세린 · 색연필선화 전체 (150)');
+  assert.equal(await page.locator('#prompt-grid article').count(), 150);
   const colorIds = await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts();
-  assert.equal(new Set(colorIds).size, 142);
+  assert.equal(new Set(colorIds).size, 150);
   assert.ok(colorIds.every(id => id.startsWith('SR-CL')));
   const colorBodies = await page.locator('#prompt-grid article .prompt-box').allInnerTexts();
   assert.ok(colorBodies.every(body => /^Colorful Line Art, /.test(body)));
@@ -1110,7 +1111,7 @@ test('세린 토글에서 색연필선화 · 로판웹툰체를 선택 · 필터
   assert.match(colorRecipe, /Clip Skip 2/);
   assert.equal(await page.locator('#recipe-negative').isVisible(), false);
   await page.locator('#actor-picker').getByRole('button', { name: /하윤/ }).click();
-  assert.equal(await page.locator('#prompt-grid article').count(), 73);
+  assert.equal(await page.locator('#prompt-grid article').count(), 77);
   const firstColor = page.locator('#prompt-grid article').first();
   const firstColorBody = await firstColor.locator('.prompt-box').innerText();
   await firstColor.getByRole('button', { name: '복사', exact: true }).click();
@@ -1141,7 +1142,7 @@ test('세린 토글에서 색연필선화 · 로판웹툰체를 선택 · 필터
 
   await page.locator('#style-picker button[value="colorline"]').click();
   await page.locator('#actor-picker').getByRole('button', { name: /전체/ }).click();
-  assert.equal(await page.locator('#prompt-grid article').count(), 142);
+  assert.equal(await page.locator('#prompt-grid article').count(), 150);
   await page.locator('#search-input').fill('SR-CL01');
   assert.equal(await page.locator('#prompt-grid article').count(), 1);
   await page.locator('#clear-search-btn').click();
@@ -1151,13 +1152,13 @@ test('세린 토글에서 색연필선화 · 로판웹툰체를 선택 · 필터
     page.getByRole('button', { name: 'TXT 저장' }).click()
   ]);
   const exported = await readFile(await download.path(), 'utf8');
-  assert.match(exported, /^# 색연필선화 - 세린 · 색연필선화 전체 \(142\) \(142개\)/);
+  assert.match(exported, /^# 색연필선화 - 세린 · 색연필선화 전체 \(150\) \(150개\)/);
   assert.ok(exported.includes('### [SR-CL01]'));
   assert.ok(!exported.includes('## 네거티브 프롬프트'));
 
   await page.reload();
   assert.equal(await page.locator('#style-picker button[value="colorline"]').getAttribute('aria-pressed'), 'true');
-  assert.equal(await page.locator('#prompt-grid article').count(), 142);
+  assert.equal(await page.locator('#prompt-grid article').count(), 150);
 
   await page.locator('#adult-toggle').click();
   assert.equal(await page.locator('#style-picker button[value="colorline"]').count(), 1);
@@ -1406,6 +1407,164 @@ test('협업 TASK-05 예쁜선화 10장이 일반 5장·세린 224장으로 통�
   assert.deepEqual(errors, []);
 });
 
+test('협업 TASK-06 색연필선화 20장이 일반 35장·세린 150장으로 통합되고 가림·태그·복사가 맞는다', async t => {
+  const files = await readdir(dist);
+  const loadBundle = async (prefix, names) => {
+    const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
+    assert.ok(name, `${prefix} 번들이 있어야 한다`);
+    const source = await readFile(new URL(name, dist), 'utf8');
+    return new Function(source + `; return { ${names.join(', ')} };`)();
+  };
+  const { PROMPT_CATALOG } = await loadBundle('prompts.', ['PROMPT_CATALOG']);
+  const { SERIN_PROMPT_CATALOG, SERIN_CHARACTERS } = await loadBundle('prompts-serin.', ['SERIN_PROMPT_CATALOG', 'SERIN_CHARACTERS']);
+
+  const head = 'Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. ';
+  const tail = 'loose colored pencil contour lines with visible paper grain and soft graphite shading.';
+  const lock = 'tasteful non-explicit framing, every garment stays fully in place and opaque';
+  const levels = { 'SR-CL200': 'L4', 'SR-CL201': 'L5', 'SR-CL202': 'L6', 'SR-CL203': 'L4', 'SR-CL204': 'L4', 'SR-CL205': 'L5', 'SR-CL206': 'L5', 'SR-CL207': 'L6' };
+  const generalIds = ['SR-CL208', 'SR-CL209', 'SR-CL210', 'SR-CL211', 'SR-CL212', 'SR-CL213', 'SR-CL214', 'SR-CL215', 'SR-CL216', 'SR-CL217', 'SR-CL218', 'SR-CL219'];
+  const adultIds = ['SR-CL200', 'SR-CL201', 'SR-CL202', 'SR-CL203', 'SR-CL204', 'SR-CL205', 'SR-CL206', 'SR-CL207'];
+
+  // ---- 일반 12장: dain 6(208~213) + hayun 신규 6(214~219) ----
+  const generalDain = PROMPT_CATALOG.colorline.dain;
+  const generalHayun = PROMPT_CATALOG.colorline.hayun;
+  assert.equal(generalDain.length, 9, '일반 다인 9장');
+  assert.equal(generalHayun.length, 6, '일반 하윤 6장');
+  assert.deepEqual(generalDain.slice(-6).map(card => card.id), generalIds.slice(0, 6), '일반 다인 배열 순서');
+  assert.deepEqual(generalHayun.map(card => card.id), generalIds.slice(6), '일반 하윤 배열 순서');
+  assert.equal(Object.values(PROMPT_CATALOG.colorline).flat().length, 35, '일반 색연필 35장');
+  const generalCards = [...generalDain.slice(-6), ...generalHayun];
+  for (const item of generalCards) {
+    const who = item.tags.includes('HAYUN') ? 'hayun' : 'dain';
+    assert.ok(item.body.startsWith(head), `${item.id} 헤더`);
+    assert.ok(item.body.endsWith(`, ${lock}, ${tail}`), `${item.id} 테일·잠금 문구`);
+    assert.ok(item.body.includes(who === 'hayun' ? 'coral-orange' : 'slate-blue'), `${item.id} 포인트 컬러`);
+    assert.ok(item.body.includes(SERIN_CHARACTERS.colorline[who].dna), `${item.id} DNA`);
+    assert.equal(item.body.split('loose colored pencil contour lines').length - 1, 1, `${item.id} 테일 1회`);
+    assert.equal(item.body.split(lock).length - 1, 1, `${item.id} 잠금 문구 1회`);
+    assert.equal(item.serin, true, item.id);
+    assert.equal(item.category, '일상 화보', item.id);
+    assert.deepEqual(item.tags, [...new Set(item.tags)], `${item.id} 태그 중복 없음`);
+    assert.equal(item.tags[0], '일반', `${item.id} 태그 첫 항목`);
+    assert.equal(item.tags.filter(tag => ['DAIN', 'HAYUN'].includes(tag)).length, 1, `${item.id} 캐릭터 태그 1개`);
+    assert.equal(item.tags.filter(tag => /^L[456]$/.test(tag)).length, 0, `${item.id} 일반 카드 레벨 태그 없음`);
+    assert.ok(item.tags.includes('세린'), item.id);
+    assert.ok(item.tags.includes('색연필선화'), item.id);
+    assert.ok(['upper', 'full', 'closeup', 'wide'].includes(item.shot), item.id);
+    assert.match(item.ratio, /^2:3/, item.id);
+    assert.doesNotMatch(item.body, /\b(?:nude|naked|lingerie|topless|braless|nipples?|bikini|swimsuit)\b/i, item.id);
+  }
+  for (const item of generalCards.filter(card => card.tags.includes('DAIN'))) {
+    assert.match(item.body, /sleek glossy jet-black chin-length bob with a soft undercut/, `${item.id} 다인 단발 앵커`);
+  }
+  for (const item of generalCards.filter(card => card.tags.includes('HAYUN'))) {
+    assert.match(item.body, /long light wheat-blonde hair and airy curtain bangs/, `${item.id} 하윤 장발 DNA`);
+    assert.doesNotMatch(item.body, /chin-length/, `${item.id} 하윤 단발 혼입 없음`);
+  }
+
+  // ---- 성인 8장: dain 4(200~203) + hayun 4(204~207) ----
+  assert.equal(SERIN_PROMPT_CATALOG.colorline.dain.length, 73, '세린 다인 73장');
+  assert.equal(SERIN_PROMPT_CATALOG.colorline.hayun.length, 77, '세린 하윤 77장');
+  assert.deepEqual(SERIN_PROMPT_CATALOG.colorline.dain.slice(-4).map(card => card.id), adultIds.slice(0, 4), '세린 다인 배열 순서');
+  assert.deepEqual(SERIN_PROMPT_CATALOG.colorline.hayun.slice(-4).map(card => card.id), adultIds.slice(4), '세린 하윤 배열 순서');
+  assert.equal(SERIN_CHARACTERS.colorline.hayun.summary, '연한 밀색 롱헤어 · 코랄 색연필 · 세린 전용 77컷');
+  assert.equal(SERIN_CHARACTERS.colorline.dain.summary, '흑발 단발 보브 · 슬레이트 색연필 · 세린 전용 73컷');
+  const adultCards = [...SERIN_PROMPT_CATALOG.colorline.dain.slice(-4), ...SERIN_PROMPT_CATALOG.colorline.hayun.slice(-4)];
+  for (const item of adultCards) {
+    const who = item.tags.includes('HAYUN') ? 'hayun' : 'dain';
+    assert.ok(item.body.startsWith(head), `${item.id} 헤더`);
+    assert.ok(item.body.endsWith(`, ${tail}`), `${item.id} 테일`);
+    assert.ok(item.body.includes(SERIN_CHARACTERS.colorline[who].dna), `${item.id} DNA`);
+    assert.equal(item.serin, true, item.id);
+    assert.equal(item.category, '유혹·그라비아', item.id);
+    assert.deepEqual(item.tags, [...new Set(item.tags)], `${item.id} 태그 중복 없음`);
+    assert.equal(item.tags[0], '세린', item.id);
+    assert.equal(item.tags.filter(tag => ['DAIN', 'HAYUN'].includes(tag)).length, 1, `${item.id} 캐릭터 태그 1개`);
+    assert.equal(item.tags.filter(tag => ['L4', 'L5', 'L6'].includes(tag)).join(','), levels[item.id], `${item.id} 레벨 태그 1개`);
+    assert.ok(item.tags.includes('유혹구도'), item.id);
+    assert.ok(!item.tags.includes('행위묘사'), item.id);
+    assert.doesNotMatch(item.body, /tasteful non-explicit|with opaque cups|stays in place|held closed/, item.id);
+    assert.doesNotMatch(item.body, /\b(?:nipples?|areolas?|pussy|genitals?|genitalia|vulva|crotch|naked|nude)\b/i, item.id);
+    assert.doesNotMatch(item.body, /\b(?:pasties|nipple patch|heart-shaped)\b/i, `${item.id} 니플패치·하트 없음`);
+    assert.doesNotMatch(item.body, /hangs from her hips|falling from her hips|pool at her hips|drops to her hips/, `${item.id} 엉덩이 걸침 없음`);
+    assert.doesNotMatch(item.body, /loose cardigan/, `${item.id} loose cardigan 단독 없음`);
+  }
+  // 가림 장치: 레이스 브라렛 커버 3 · 반창고 3 · 무릎·담요 2 · 뒤태 2 · 가죽 앞치마 1
+  const byId = Object.fromEntries(adultCards.map(card => [card.id, card]));
+  for (const id of ['SR-CL200', 'SR-CL203', 'SR-CL204']) {
+    assert.match(byId[id].body, /lace bralette covering her chest/, `${id} 시스루 레이스 브라렛 커버`);
+  }
+  for (const id of ['SR-CL201', 'SR-CL205', 'SR-CL206']) {
+    assert.match(byId[id].body, /narrow white adhesive bandage strip/, `${id} 반창고 한 줄`);
+  }
+  assert.match(byId['SR-CL202'].body, /A rear view from a camera set low behind her/, 'SR-CL202 뒤태');
+  assert.match(byId['SR-CL207'].body, /A rear view from the top of the empty bleachers/, 'SR-CL207 뒤태');
+  assert.match(byId['SR-CL201'].body, /folded quilt laid over her lap and hips/, 'SR-CL201 무릎 담요');
+  assert.match(byId['SR-CL205'].body, /her thighs cover her bust/, 'SR-CL205 허벅지 가림');
+  assert.match(byId['SR-CL203'].body, /leather apron hung from her neck with its bib covering her front/, 'SR-CL203 가죽 앞치마');
+  for (const item of adultCards.filter(card => card.tags.includes('DAIN'))) {
+    assert.match(item.body, /sleek glossy jet-black chin-length bob with a soft undercut/, `${item.id} 다인 단발 앵커`);
+  }
+
+  // ---- 일반·성인 카탈로그 분리 ----
+  const generalBodies = new Set(Object.values(PROMPT_CATALOG.colorline).flat().map(card => card.body));
+  const adultBodies = new Set(Object.values(SERIN_PROMPT_CATALOG.colorline).flat().map(card => card.body));
+  for (const id of adultIds) {
+    assert.ok(!Object.values(PROMPT_CATALOG.colorline).flat().some(card => card.id === id), `${id} 일반 카탈로그에 없다`);
+  }
+  for (const id of generalIds) {
+    assert.ok(!Object.values(SERIN_PROMPT_CATALOG.colorline).flat().some(card => card.id === id), `${id} 성인 카탈로그에 없다`);
+  }
+  for (const body of adultBodies) assert.ok(!generalBodies.has(body), '일반·성인 본문 중복 없음');
+  assert.equal(new Set([...generalIds, ...adultIds]).size, 20, 'TASK-06 카드 ID 20장');
+
+  const context = await openContext(t);
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+
+  // 일반 모드: 다인 9 · 하윤 신규 6, 배열 끝에 새 카드가 보인다
+  await page.locator('#style-picker button[value="colorline"]').click();
+  await page.locator('#actor-picker').getByRole('button', { name: /다인/ }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 9);
+  assert.deepEqual((await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts()).slice(-6), generalIds.slice(0, 6));
+  await page.locator('#actor-picker').getByRole('button', { name: /하윤/ }).click();
+  assert.equal(await page.locator('#active-section-title').innerText(), '하윤 (HAYUN)');
+  assert.equal(await page.locator('#prompt-grid article').count(), 6);
+  assert.deepEqual(await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts(), generalIds.slice(6));
+  const generalCard = page.locator('#prompt-grid article').last();
+  const generalBody = await generalCard.locator('.prompt-box').innerText();
+  assert.ok(generalBody.includes('A close view across an optician'));
+  assert.ok(generalBody.includes(lock));
+  await generalCard.getByRole('button', { name: '복사', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, generalBody);
+
+  // 성인 + 세린: 색연필선화 전체 150, 하윤 77, 신규 카드 복사
+  await page.locator('#adult-toggle').click();
+  await page.locator('#serin-toggle').click();
+  await page.locator('#style-picker button[value="colorline"]').click();
+  await page.locator('#actor-picker').getByRole('button', { name: /전체/ }).click();
+  assert.equal(await page.locator('#active-section-title').innerText(), '세린 · 색연필선화 전체 (150)');
+  assert.equal(await page.locator('#prompt-grid article').count(), 150);
+  await page.locator('#actor-picker').getByRole('button', { name: /다인/ }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 73);
+  assert.deepEqual((await page.locator('#prompt-grid article').evaluateAll(nodes => nodes.map(node => node.innerText))).length, 73);
+  await page.locator('#actor-picker').getByRole('button', { name: /하윤/ }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 77);
+  await page.locator('#search-input').fill('SR-CL206');
+  assert.equal(await page.locator('#prompt-grid article').count(), 1);
+  const adultCard = page.locator('#prompt-grid article').first();
+  const adultBody = await adultCard.locator('.prompt-box').innerText();
+  assert.ok(adultBody.includes('narrow white adhesive bandage strip set straight across her bust'));
+  assert.ok(!adultBody.includes(lock));
+  await adultCard.getByRole('button', { name: '복사', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, adultBody);
+  await page.locator('#clear-search-btn').click();
+  assert.deepEqual(errors, []);
+});
+
 test('유혹구도·행위묘사 태그 필터로 성인 카드를 골라 본다', async t => {
   const context = await openContext(t);
   const page = await context.newPage();
@@ -1605,8 +1764,9 @@ test('색연필선화 일반 모드에 애니·게임 캐릭터 4명 20장이 �
   const { PROMPT_CATALOG } = await loadBundle('prompts.', ['PROMPT_CATALOG']);
   const { SERIN_PROMPT_CATALOG } = await loadBundle('prompts-serin.', ['SERIN_PROMPT_CATALOG']);
   const colorline = PROMPT_CATALOG.colorline;
-  assert.deepEqual(Object.keys(colorline), ['dain', 'makima', 'reze', 'shiroko', 'jane']);
-  assert.equal(colorline.dain.length, 3);
+  assert.deepEqual(Object.keys(colorline), ['dain', 'hayun', 'makima', 'reze', 'shiroko', 'jane']);
+  assert.equal(colorline.dain.length, 9);
+  assert.equal(colorline.hayun.length, 6);
   const header = /^Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background\. /;
   const tail = /tasteful non-explicit framing, every garment stays fully in place and opaque, loose colored pencil contour lines with visible paper grain and soft graphite shading\.$/;
   for (const character of ['makima', 'reze', 'shiroko', 'jane']) {
@@ -1621,7 +1781,7 @@ test('색연필선화 일반 모드에 애니·게임 캐릭터 4명 20장이 �
       assert.doesNotMatch(card.body, /\b(?:nude|naked|lingerie|topless|braless|nipples?|bikini|swimsuit)\b/i, card.id);
     }
   }
-  assert.equal(new Set(Object.values(colorline).flat().map(card => card.body)).size, 23, '색연필 일반 23장 본문 중복 없음');
+  assert.equal(new Set(Object.values(colorline).flat().map(card => card.body)).size, 35, '색연필 일반 35장 본문 중복 없음');
   // 성인 카탈로그의 색연필선화는 여전히 오리지널(하윤·다인)만 쓴다.
   assert.deepEqual(Object.keys(SERIN_PROMPT_CATALOG.colorline).sort(), ['dain', 'hayun']);
   const dainDna = SERIN_PROMPT_CATALOG.colorline.dain[0].body;
@@ -1690,7 +1850,7 @@ test('캐릭터 DNA는 직업명 없이 단발 길이를 못 박는다', async (
   for (const card of SERIN_PROMPT_CATALOG.rofan.noel) assert.match(card.body, /short platinum-silver curls ending at her jaw/, card.id);
 
   const dainGeneral = PROMPT_CATALOG.colorline.dain;
-  assert.equal(dainGeneral.length, 3);
+  assert.equal(dainGeneral.length, 9);
   for (const card of dainGeneral) {
     assert.match(card.body, /in her mid-20s, cool-tempered and quietly self-possessed/, card.id);
     assert.doesNotMatch(card.body, occupations, card.id);
