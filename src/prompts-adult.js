@@ -5203,6 +5203,51 @@ const ADULT_PROMPT_CATALOG = {
           "행위묘사"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, from behind, she sits nude on the edge of a hotel bed with her back to the camera, bare back and the curve of her bare buttocks on the sheets visible, her front hidden from view facing the window, a phone pressed to her ear as a man's voice talks on the line, a loosened necktie and cufflinks on the pillow, looking back over her shoulder biting her lip, cobalt dusk light through the window, limited pop-art palette with explosive cobalt-blue accents and cool dusk shadows"
+      },
+      {
+        "id": "AO-X46",
+        "title": "아오 성인 46 · 닫힌 스카이바 유리창 · 란제리 위 연미복 셔츠",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "아오",
+          "카라선화",
+          "L4",
+          "유혹구도",
+          "스카이바"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, At the closed rooftop sky bar of a high-rise hotel, the lens sits at table height across the empty lounge, she stands at the floor-to-ceiling glass with both heels planted apart on the marble, an unbuttoned black tuxedo shirt slipping off one shoulder over a sheer black lace bralette covering her chest and high-cut black satin briefs, her right palm flat on the glass at shoulder height and her left hand holding a coupe glass level by its stem, the city spread far below in cobalt and white pinpoints, she looks back over her shoulder with a slow sideways smirk, limited pop-art palette with explosive cobalt-blue accents and cold tower light raking across the glass"
+      },
+      {
+        "id": "AO-X47",
+        "title": "아오 성인 47 · 물을 뺀 저수조 · 곡면 벽 아래 앉아",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "아오",
+          "카라선화",
+          "L5",
+          "유혹구도",
+          "저수조"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, Inside a drained concrete reservoir, the lens sits low on the dry floor and tilts up, she sits at the foot of the curved wall with both legs folded to one side and both bare feet on the concrete, dressed only in a narrow white adhesive bandage strip stuck level beneath her collarbones and a black satin brief, one forearm laid across her chest covering her bust and her other hand holding a flashlight pointed up, the beam washing the concrete ribs far above, she glances up after the light with parted lips, limited pop-art palette with explosive cobalt-blue accents and a hard flashlight beam climbing the curved wall"
+      },
+      {
+        "id": "AO-X48",
+        "title": "아오 성인 48 · 조선소 드라이독 · 선체 앞 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "아오",
+          "카라선화",
+          "L6",
+          "유혹구도",
+          "드라이독"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, At the bottom of a drained dry dock, the lens waits far behind her at hip height, she stands alone on the dock floor with her weight even on both bare feet, the broad plane of her back and her rounded buttocks given to the lens and her front kept from sight behind the steel hull, her right hand holding a coiled rope low at her thigh and her left hand pressed flat on the riveted plate, her ponytail lifted off her nape by the harbor wind, scaffolding and block supports receding into the dark around her, she turns her head just enough to meet the lens with a cool challenge, limited pop-art palette with explosive cobalt-blue accents and cold work-lamp shadows"
       }
     ],
     "sion": [
@@ -6479,6 +6524,51 @@ const ADULT_PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, home bar at midnight, straight rear view, sitting nude on a leather bar stool with her bare back and the curve of her bare buttocks toward the camera, her front turned to the counter, phone pressed to her ear on a call, glancing back over her shoulder with one finger to her lips, a cyan-lit shelf of frosted bottles in front of her, both feet planted clear of the cushion, limited pop-art palette with explosive electric-cyan accents, moody low bar light with cyan backlit shelves"
+      },
+      {
+        "id": "SI-X44",
+        "title": "시온 성인 44 · 언덕 기상관측소 · 계기 탁자에 걸터앉아",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "시온",
+          "카라선화",
+          "L4",
+          "유혹구도",
+          "기상관측소"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, In a hilltop weather station after midnight, the lens sits at desk height across the instrument room, she perches on the edge of the steel desk with both legs extending clearly below the desk edge and both feet in black heels on the floor, an open white lab coat slipping off one shoulder over a black satin bustier covering her bust and matching high-cut briefs, her right hand flat on the anemometer housing and her left hand turning a clipboard toward the console, electric-cyan numbers glowing along the dark console behind her, she looks up with a faint expectant tilt of her chin, limited pop-art palette with explosive electric-cyan accents and cold instrument light in a dark room"
+      },
+      {
+        "id": "SI-X45",
+        "title": "시온 성인 45 · 새벽 활어 시장 · 고무 앞치마 두르고",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "시온",
+          "카라선화",
+          "L5",
+          "유혹구도",
+          "활어 시장"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, Behind a stainless counter at a dawn fish market, the lens sits at counter height across the ice trays, she stands with both rubber boots on the wet concrete wearing a narrow white adhesive bandage strip taped high under her collarbones above a black satin brief, a heavy rubber apron laced over it with its bib covering her chest and its wide hem reaching her boots, her right hand resting on a steel tray of crushed ice and her left hand holding a short hose nozzle shut, she looks off to the side with a flat calm stare, limited pop-art palette with explosive electric-cyan accents and hard market lamps glinting on wet concrete"
+      },
+      {
+        "id": "SI-X46",
+        "title": "시온 성인 46 · 수문 관리동 · 창가에 등 돌리고",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "시온",
+          "카라선화",
+          "L6",
+          "유혹구도",
+          "수문"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, In a concrete sluice control room above the canal, the lens stands directly behind her at hip height, she stands at the wide window with both bare feet set apart on the iron floor, her bare back and bare buttocks turned squarely to the lens and her front facing the canal gates, her right hand on the crank wheel and her left hand flat on the window sill, a single electric-cyan lamp above the dead control panel, black water sliding under the raised gates beyond the glass, her head turned only far enough to show one ear, limited pop-art palette with explosive electric-cyan accents and one cyan lamp against the night"
       }
     ],
     "minty": [
@@ -7454,6 +7544,36 @@ const ADULT_PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, walled backyard garden in warm summer rain, seen from behind, standing nude on the wet grass with her face tilted up to the rain and her arms folded in front of her chest, bare back and bare buttocks streaked with raindrops, her front never visible, glancing back over her shoulder with a breathless laugh, a mint umbrella abandoned on the lawn, limited pop-art palette with explosive seafoam-mint accents, silvery overcast rain light"
+      },
+      {
+        "id": "MN-X36",
+        "title": "민티 성인 36 · 문 닫은 장난감 가게 · 카운터에 앉아",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "민티",
+          "카라선화",
+          "L4",
+          "유혹구도",
+          "장난감 가게"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, In a locked toy shop after closing, the lens sits at counter height across the register, she sits on the counter with both legs swinging clear below the edge and both sneakers braced on a display cabinet, a sheer mint lace bralette covering her chest and high-cut mint briefs under an open short-sleeve camp shirt slipping off both shoulders, her right hand stacking a tin robot and her left hand holding a pinwheel upright, shelves of plush toys looming behind her, she tips her head with a sly little grin, limited pop-art palette with explosive seafoam-mint accents and one seafoam novelty lamp in the dark shop"
+      },
+      {
+        "id": "MN-X37",
+        "title": "민티 성인 37 · 멈춘 사탕 공장 컨베이어 · 벨트 위에 누워",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "민티",
+          "카라선화",
+          "L5",
+          "유혹구도",
+          "사탕 공장"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, On the stopped conveyor of a candy factory, the lens sits at belt height across the line, she lies back along the wide stainless belt with both legs stretched together along it and both sneakers braced on the far edge, wearing just a narrow white adhesive bandage strip laid diagonally across her chest and a mint satin brief, both arms folded over her chest covering her bust, her head tipped back among scattered mint candies, she laughs up at the lens with a bright teasing grin, limited pop-art palette with explosive seafoam-mint accents and long rows of fluorescent tubes overhead"
       }
     ],
     "kira": [

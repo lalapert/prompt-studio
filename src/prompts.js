@@ -8261,6 +8261,74 @@ const PROMPT_CATALOG = {
           "멘헤라"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, Shot across the street on a long lens in a cramped convenience store, she shakes rain off under the awning, a mesh long-sleeve under a tank top, stacked silver ear piercings, wired headphones around her neck, her eyes bright behind the flash, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, harsh fluorescent light from above."
+      },
+      {
+        "id": "SR-LA26",
+        "title": "아오 세린 26 · 폐극장 상영관 · 앞줄 등받이에 기대어",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "폐극장 상영관",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, Deep inside a boarded-up movie theater, the lens rests at armrest height in the front row and faces her squarely, she leans her shoulder blades on a split velvet seat with both boots planted wide on the littered floor, a cropped leather jacket over a ribbed charcoal tank and glossy black wide-leg trousers, her right hand turning a paper straw between two fingers and her left hand flicking a dead phone torch off at her thigh, the projector behind her throws a dusty beam over the empty screen, she tips her chin up with a tired smirk, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, stale haze catching the beam."
+      },
+      {
+        "id": "SR-LA27",
+        "title": "아오 세린 27 · 새벽 고속도로 휴게소 · 식탁에 팔을 얹고",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "고속도로 휴게소",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, At a highway rest stop just before dawn, the lens sits level across a scratched laminate table, she stands at the table and leans both forearms on the tabletop with a paper cup of instant coffee set down square between her elbows, a navy bomber jacket slipping off one shoulder over a mesh top, her right hand stirring the coffee with a wooden stick and her left hand holding up her cheek, a cobalt vending machine hums behind her under a row of buzzing fluorescent tubes, her gaze slides past the lens with a flat sleepless stare, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, hard fluorescent light from above."
+      },
+      {
+        "id": "SR-LA28",
+        "title": "아오 세린 28 · 컨테이너 야적장 · 바람 맞으며 서서",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "컨테이너 야적장",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, A wide lens looks down the alley between stacked freight containers, she stands alone on the gravel with both boots planted apart and her right hand flat on the rusted door of a cobalt container, her left hand holding a rolled poster tube against her hip, a long black coat blown open over a turtleneck, harbor wind pulling her ponytail sideways and gulls circling above the overcast sky, she narrows her eyes into the lens with a cool appraising look, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, flat overcast harbor light."
+      },
+      {
+        "id": "SR-LA29",
+        "title": "아오 세린 29 · 시계탑 계단 · 난간에 손을 얹고",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "시계탑",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, Halfway up the spiral stairs inside a clock tower, the lens waits two steps below her at hip height, she pauses with both boots on the wooden treads and her right hand wrapped around the iron handrail, her left hand holding the edge of her coat open, a fitted black knit dress under a long wool coat, a huge brass gear turning in the wall beside her shoulder, dusty daylight falling through the narrow clock slot, she looks down at the lens over one shoulder with a small bored smile, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, one shaft of dusty light behind her."
       }
     ],
     "sion": [
@@ -10594,6 +10662,74 @@ const PROMPT_CATALOG = {
           "멘헤라"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, Shot from hip height with a slight tilt on a bridge over the tracks, she backs against the shutter with her chin lifted, a sheer blouse over a black bralette, stacked silver ear piercings, a small hand mirror, she bites the straw and looks up, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, a single bulb over the door."
+      },
+      {
+        "id": "SR-LS26",
+        "title": "시온 세린 26 · 폐 제지 공장 · 롤러 위 철제 통로에 서서",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "제지 공장",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, On the steel catwalk above a silent paper machine, the lens sits at hip height on the far walkway, she stands with both boots on the perforated grating and her right hand resting flat on the cold rail, her left hand holding a folded newspaper down at her side, a long charcoal coat over a high-neck knit and straight trousers, idle rollers and white paper dust below her, pale daylight dropping in long bars from the broken roof, she meets the lens with a level unreadable gaze, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, cold skylight bars across the machine."
+      },
+      {
+        "id": "SR-LS27",
+        "title": "시온 세린 27 · 성당 종탑 · 종루 난간에 기대어",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "성당 종탑",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, At the open louvre of a church bell tower, the lens stands just outside at chest height, she leans her shoulder on the stone jamb with both hands cupped around a tin cup of tea, a black wool coat buttoned to the collar and a narrow grey scarf, the thick bell rope coiled and tied off beside her hip, the town's rooftops floating in cold dusk below, she looks just past the lens, silent, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, cold electric-cyan dusk light through the louvre slats."
+      },
+      {
+        "id": "SR-LS28",
+        "title": "시온 세린 28 · 눈 덮인 산장 · 긴 의자에 앉아",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "산장",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, Inside a snowbound mountain hut, the lens sits at table height across a plank table, she sits on a low wooden bench with both legs extending clear below the seat and both boots flat on the floorboards, a puffer jacket zipped to the chin and a knit beanie with her bob tucked behind her ears, her right hand wrapped around a tin mug set down square on the table and her left hand smoothing a paper map flat, a lantern hissing on the shelf and blue snow light at the small window, she lifts her eyes to the lens with a quiet steady look, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, lantern warmth against the blue snow."
+      },
+      {
+        "id": "SR-LS29",
+        "title": "시온 세린 29 · 문서 보관소 서고 · 색인 카드를 넘기며",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "문서 보관소",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, In the cramped aisle of a municipal records archive after closing, the lens is close and level at her collarbone, she stands between tall rolling shelf stacks with her right hand holding a file card by one corner and her left hand resting on a shelf handle, a sleeveless long vest over a turtleneck with a lanyard tucked into her pocket, dust hanging in the still air, only her jaw and the card sharp in frame, she glances sideways at the lens with cool patience, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, the single electric-cyan exit sign glow."
       }
     ],
     "minty": [
@@ -13031,6 +13167,74 @@ const PROMPT_CATALOG = {
           "멘헤라"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, Framed from the side in a vintage clothing store, she folds her arms and cocks one hip, a blazer thrown over a band tee, a row of helix studs, a lollipop between her fingers, her eyes bright behind the flash, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, a neon sign washing her red."
+      },
+      {
+        "id": "SR-LM26",
+        "title": "민티 세린 26 · 폐장한 놀이공원 회전목마 · 말에 걸터앉아",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "MINTY",
+          "회전목마",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, At a shuttered amusement park, the lens sits level with the carousel platform, she sits sideways on a painted wooden horse with both legs hanging clear of its flank and both sneakers braced on the platform boards, a mint varsity jacket over a striped tee and a short pleated skirt, her right hand on the brass pole and her left hand holding an ice-cream cone upright, the ride's bulbs dark except one seafoam bulb blinking over the canopy, she throws her head back with a sharp grin, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, a single warm bulb against the dark rides."
+      },
+      {
+        "id": "SR-LM27",
+        "title": "민티 세린 27 · 수제 맥주 양조장 · 발효조에 기대어",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "MINTY",
+          "양조장",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, In a small craft brewery after hours, the lens sits at the height of a fermentation tank's sight glass, she leans her shoulder on the brushed steel with her right forearm braced on the tank lid and a tasting glass set down square beside her elbow, her left hand tapping the pressure gauge above her, a denim overall over a long-sleeve tee and a seafoam bandana at her throat, pipes and valves crowding the tight room, she squints at the lens with a crooked smirk, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, warm tank-room bulbs with the gauges glowing seafoam."
+      },
+      {
+        "id": "SR-LM28",
+        "title": "민티 세린 28 · 만화카페 칸 · 만화책을 펴고",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "MINTY",
+          "만화카페",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, In a late-night comic cafe, the lens sits low across a narrow booth table, she sits cross-legged on the padded bench with both feet tucked into the cushion and a stack of comics squared beside her hip, a hoodie over a tee, her right hand turning a page and her left hand holding a straw cup set down square on the table, she looks up over the page with one eyebrow raised, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, a seafoam reading lamp clipped above her head."
+      },
+      {
+        "id": "SR-LM29",
+        "title": "민티 세린 29 · 케이블카 정류장 · 난간에 두 팔을 얹고",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "MINTY",
+          "케이블카 정류장",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, At a hillside cable car station, the lens stands back near the ticket gate at waist height, she leans both forearms on the boarding rail with both sneakers on the platform and a paper ticket tucked into her jacket pocket, a windbreaker tied at her waist over a tee and shorts, a gondola swaying in over the valley behind her, she watches the cabin come in with a pleased little smile, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, cold seafoam dawn light through the glass roof."
       }
     ],
     "others": [
