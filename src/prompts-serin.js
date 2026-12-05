@@ -5973,6 +5973,42 @@ const SERIN_PROMPT_CATALOG = {
           "현관 복도"
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, shot from floor level in a narrow apartment hallway, she stands outside the door with one palm flat on it and her cheek close to the panel, a leather corset open at the front, a shoe scrapes out of sight, the chain hanging loose, she looks up through her lashes, bright light leaves the rest white, a narrow black band covering her bust, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "SR-PN88",
+        "title": "노아 세린 87 · 녹음 부스 · 머리끈을 푸는",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "예쁜선화",
+          "NOA",
+          "L4",
+          "녹음실",
+          "레이스브라렛",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, Full body inside a small recording booth, she sits on a low padded bench with both legs hanging free of the seat edge and both feet on the floor, a sheer black lace bralette with thin straps covering her chest and matching high-cut black briefs beneath an unbuttoned black shirt hanging open from both shoulders, black headphones resting around her neck, a black towel folded on the bench beside her hip, her right hand pulling a black hair tie from the end of her long hair while her left hand rests flat on the bench edge, her chin lowered and her eyes coming up to the lens from under her lashes, a boom microphone and a wall of black foam panels behind her, the camera level with her shoulder at three-quarters, white daylight from the booth door lying across the bench, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "SR-PN89",
+        "title": "노아 세린 88 · 비행기 기내 · 무릎을 꿇고 올려다보는",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "예쁜선화",
+          "NOA",
+          "L5",
+          "기내",
+          "반창고",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, Kneeling on the wide seat of an empty first-class cabin and framed from her folded calves to her chin, both knees on the cushion with her weight back on her heels as she faces the camera obliquely, a folded white airline blanket laid across her lap and hips, a narrow white adhesive bandage strip running flat across her bust, her right forearm pressed over her chest above it while her left hand grips the seat back beside her shoulder, her long black hair sliding over one shoulder, seat rows and the aisle receding in thin ink lines behind her with a closed tray table squared on the seat opposite, the camera level with her collarbone from the aisle, white daylight through the oval windows lying in soft bands across the seat, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       }
     ],
     "vera": [
@@ -7457,6 +7493,60 @@ const SERIN_PROMPT_CATALOG = {
           "지하 주차장"
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, The lens sits on the floor in a concrete parking level, she leans on the concrete wall of the stairwell with one knee raised, an oversize knit off one shoulder, her head drops back, rain drawing lines on the glass, her face turned from the lens, a tube light flickers overhead, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "SR-PV86",
+        "title": "베라 세린 81 · 모자 가게 작업실 · 모자 블록을 놓는",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "예쁜선화",
+          "VERA",
+          "L4",
+          "모자공방",
+          "새틴슬립",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, Full body in a milliner's workroom, she stands beside a long work table with both bare feet on the floor and her weight on one hip, a black satin slip with lace-trimmed edges clinging across her chest with one strap slipped off her shoulder, the hem resting at her hip, her right hand setting a white hat block down on the table while her left hand lifts a length of black ribbon from a spool, three more white blocks set square along the shelf behind her, a single emerald-green ribbon drawn across the table's edge, her head turned down to the ribbon in three-quarter profile, the camera at eye height a few paces back with the shelf line running level behind her, white daylight from a tall window softening the paper patterns pinned to the wall, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "SR-PV87",
+        "title": "베라 세린 82 · 오르간 연주대 · 의자에 기대 앉아",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "예쁜선화",
+          "VERA",
+          "L5",
+          "오르간",
+          "반창고",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, Sitting on the organ bench of an empty concert hall, both legs extending clearly below the seat with one bare foot flat on the floor, her shoulders leaning back against the console, a narrow white adhesive bandage strip laid level across her bust with both forearms folded over her chest above it and a white terry towel wrapped across her lap and hips, her right hand closing on the edge of the console and her left hand holding the towel's edge at her thigh, tall white organ pipes climbing the wall behind her and a black score book squared on the music stand, her head tipped back and her eyes resting on the camera, the camera level with her knees a step away, white daylight from the hall's high windows lying along the bench, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "SR-PV88",
+        "title": "베라 세린 83 · 실내 승마장 · 등을 보인 채",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "serin": true,
+        "tags": [
+          "세린",
+          "예쁜선화",
+          "VERA",
+          "L6",
+          "승마장",
+          "뒤태",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, Seen strictly from behind inside the riding arena of an empty equestrian club, she stands with both bare feet on the raked pale sand and her full bare back, waist and hips to the camera, her front turned away beyond the curve of her body with both arms folded across it so only her shoulders and the line of her spine show, her long platinum hair falling down the middle of her back, a black rail fence running level across the frame beyond her with a black leather saddle resting on it, tall windows above the rail letting white daylight lie in long bands across the sand, her head turned a little to the left so only her ear and the edge of her jaw show, the camera level with the middle of her back several paces behind, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       }
     ],
     "kira": [
@@ -16467,14 +16557,14 @@ const SERIN_CHARACTERS = {
     "noa": {
       "title": "노아 (NOA)",
       "tag": "NOA",
-      "summary": "흑발 롱웨이브 · 코발트 선화 · 세린 전용 50컷",
+      "summary": "흑발 롱웨이브 · 코발트 선화 · 세린 전용 85컷",
       "dna": "a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist",
       "accent": "cobalt-blue"
     },
     "vera": {
       "title": "베라 (VERA)",
       "tag": "VERA",
-      "summary": "플래티넘 롱직모 · 에메랄드 선화 · 세린 전용 50컷",
+      "summary": "플래티넘 롱직모 · 에메랄드 선화 · 세린 전용 81컷",
       "dna": "a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist",
       "accent": "emerald-green"
     },

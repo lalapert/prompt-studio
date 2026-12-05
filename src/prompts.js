@@ -14759,6 +14759,62 @@ const PROMPT_CATALOG = {
           "클로즈업"
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, Close on her face with a black folding fan held open across the lower half, only her eyes and brows visible above the fan, one eye narrowed and the other wide, a thin silver ear chain catching the light, her hair falling over the fan edge, the fan ribs casting fine shadow lines across her forehead, tasteful non-explicit framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "SR-PN85",
+        "title": "노아 세린 84 · 활자 인쇄소 · 활자를 집어 드는 손끝",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "예쁜선화",
+          "NOA",
+          "인쇄소",
+          "활자",
+          "잉크",
+          "클로즈업"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, Framed from her jaw down to her wrists, both hands hover above a shallow steel type tray set flat on a solid worktable, her right thumb and forefinger lifting one raised letter from its slot while her left palm lies flat under the tray to steady it, a smudge of black ink across her right wrist and a fresh thumbprint on the white paper proof pinned beside the tray, steel type cases lining the wall behind her and a black ink roller resting on its cradle, a black linen shirt with the cuffs pushed to her elbows, the camera level with her hands a short step away, white daylight from a tall studio window falling flat across the tray, tasteful non-explicit framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "SR-PN86",
+        "title": "노아 세린 85 · 빙상장 · 스케이트 끈을 조이는",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "예쁜선화",
+          "NOA",
+          "빙상장",
+          "스케이트",
+          "전신",
+          "겨울"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, Full body at the edge of a white ice rink, she sits on a low bench with both legs held clear of the seat and both black skates planted on the floor, lacing one boot with both hands, the loose lace pulled taut between her fingers, a pair of cobalt-blue blade guards lying beside her hip and a white knit scarf looped twice at her neck, her torso leaning forward over the skate and her chin tipped down toward the laces, the rink boards running level behind her shoulder, the camera a few paces back at eye height with clear space above her hair, white daylight from the rink skylights filling the space, tasteful non-explicit framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "SR-PN87",
+        "title": "노아 세린 86 · 실내 양궁장 · 활시위를 당기는",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "예쁜선화",
+          "NOA",
+          "양궁장",
+          "활",
+          "상반신"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, Framed from her waist up at a long indoor archery range, she draws a black recurve bow with her right hand hooked at the string beside her cheek and her left hand closed on the grip, the arrow nocked and level, a white target face standing at the far end of the lane, a black quiver and a folded arm guard set square on the low bench at her hip, tall white lane dividers running away on either side, her shoulders squared and her eyes fixed past the arrow, the camera level with her shoulder from the side, flat white daylight from the ceiling panels falling the length of the lane, tasteful non-explicit framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       }
     ],
     "vera": [
@@ -15517,6 +15573,42 @@ const PROMPT_CATALOG = {
           "클로즈업"
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, Close on her throat and collarbone as she rolls a single loose pearl between two fingers along her skin, a strand of pearls already draped around her neck, a black satin neckline below, her lips slightly parted and her eyes on the pearl, tasteful non-explicit framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "SR-PV84",
+        "title": "베라 세린 79 · 표본 보관실 · 고사리 표본을 고르는",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "예쁜선화",
+          "VERA",
+          "표본실",
+          "고사리",
+          "상반신"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, Framed from the waist up at a long white specimen table in a herbarium, she lays a pressed fern onto a white sheet with slim silver forceps in her right hand while her left hand smooths the sheet's corner flat, a stack of white folders squared at the edge of the table, a roll of white cotton tape and a small glass jar set square beside them, an emerald-green cloth-bound folio lying open at her elbow, narrow steel shelves of white boxes rising behind her, her head tilted down over the frond, the camera level with her chest a step away, flat white daylight from a high window lying across the table, tasteful non-explicit framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "SR-PV85",
+        "title": "베라 세린 80 · 시계 공방 · 루페로 회중시계를 살피는",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "예쁜선화",
+          "VERA",
+          "시계공방",
+          "루페",
+          "클로즈업"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, Close on her face and hands above a dark felt mat, she fits a slim silver loupe to her right eye and turns a small silver pocket watch in the fingers of her left hand with the case open, while her right hand touches a fine screwdriver to one exposed gear, three loose gears resting on an emerald-green velvet cushion set square on the bench beside the mat and a black cloth folded under her wrists, her mouth closed and her brows drawn in concentration, the camera at eye height one short step away, white daylight from a side window laying a clean edge along the watch case, tasteful non-explicit framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       }
     ],
     "random": [
