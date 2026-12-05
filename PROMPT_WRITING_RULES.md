@@ -348,6 +348,8 @@ natural soft matte skin with delicate organic blush, fine silky hair strands, ba
 
 - **v52 실측 규칙 카드 반영 (2026-12-05)**: `collab/tag-bible.md` §15의 실측 36장(A1~D3)에서 확정된 7개 작성 규칙을 카드 본문에 반영했다. 카드 **138장**(일반·성인·세린·작품 카탈로그 전체)의 `body`만 고쳤고 `id`·`title`·`tags`·`ratio`·`shot`·`category`·`caption`은 0건 변경이다. 카탈로그 총량은 3,758장(일반 프롬프트 1,362 · 일반 작품 440 · 성인 프롬프트 732 · 성인 작품 345 · 세린 879) 그대로다. 규칙별 수정 카드 수는 동작 2개 22 · 자세 하위 조건 23 · 겉옷 이너 43 · 수건·슬립 끝 위치 26 · 클로즈업 손 6 · 전신·와이드 발 9 · 손 역할·크롭 불일치 11이고, 두 규칙에 함께 걸린 2장(`RIN13`·`SR-CL186`)을 빼면 실제 수정 카드는 **138장**이다. 아래 §11에 규칙 본문과 남은 예외, v53으로 넘긴 발 묘사 미보강 459장 목록(`v52-rule6-backlog.csv`: 카드 ID·파일·화풍·shot·작품/그룹·현재 의상 단서)을 정리했다. `npm test`에 대표 카드 5종을 검사하는 「v52 실측 규칙(동작 1개·이너·수건·손·발)이 대표 카드 본문에 반영된다」를 추가했고, 기존 기대 문구는 `MN-X37` 한 곳(양팔 포갬 문구 뒤에 손 위치 절이 붙음)만 갱신했다.
 
+- **v53 전신·와이드 발 묘사 보강 (2026-12-05)**: v52에서 `v52-rule6-backlog.csv`로 넘긴 **459행**을 처리했다. 56개 ID가 일반(`src/prompts.js`)·성인(`src/prompts-adult.js`) 카탈로그에 같은 이름으로 한 장씩 있어, 목록을 (파일, ID)로 풀어 459장을 모두 다른 카드로 다뤘다. 그중 발이 화면에 안 나오는 구도를 명시한 4장(`ELLEN01`·`ELLEN05`·`REZE10` `Waist-up three-quarter`, `SR-ANIS02` `Both calves dropping well below the frame`)은 예외로 남기고 **455장**의 `body`만 고쳐 발 절을 넣었다(anime 237 · semireal 158 · colorline 42 · rofan 8 · insta 10, 맨발 351 · 신발 104, 삭제 455줄 = 추가 455줄). 카탈로그 총량 3,758장(일반 1,362 + 일반 작품 440 + 성인 732 + 성인 작품 345 + 세린 879)과 `id`·`title`·`tags`·`ratio`·`shot`·`category`·`caption`은 그대로이고, 금지어·`loose cardigan`·`hangs from her hips` 신규 0건, 세린 카탈로그 8단어 겹침 0쌍 · 90자 공통 구절 0건이다. 문구 규칙·적용·예외·중복 주의는 §11-9, 수치 검증은 §11-10에 정리했다. `npm test`에 「v53 전신·와이드 카드에 발·신발 묘사가 있고 프레임 예외 카드에는 없다」를 추가해 대표 카드 5장(`ISHTAR-X05`·`SR-TIFA08`·`INSTA02`·`SABER02`·`SA18`)의 발 절과 예외 4장의 발·신발 단어 0을 검사한다(총 32개 통과).
+
 ## 11. 실측 반영 규칙 (2026-12-05, v52)
 
 근거는 같은 날 `다인 색연필 · Krea 2 Anime-tuned`로 36장을 뽑은 실측표(`collab/tag-bible.md` §15)다. 변수 하나만 바꾼 A1~D3 실험에서 **검증됨**으로 확정된 것만 카드 규칙으로 옮겼고, 추정에 머문 항목은 넣지 않았다.
@@ -386,7 +388,7 @@ natural soft matte skin with delicate organic blush, fine silky hair strands, ba
 
 - **규칙**: 전신인데 발·신발 언급이 없으면 발가락이 뭉개져도 판정할 수 없다. 맨발이면 `both feet fully visible with five toes on each foot`(실측 D2 성공), 신발이면 신발 종류·색을 명시한다.
 - **적용**: `K2-YAE-X01` `her bare feet folded behind her with five toes on each foot` / `INSTA40` `her bare feet tucked at her crossed ankles with the toes showing` / `SR-RF64` `a pair of dark leather boots set square on the snow-dusted boards` / 실루엣 컷 `K2-MAKIMA-X03`은 `both bare feet`의 **그림자**로 처리.
-- **남은 것**: 저장소 전체 full·wide 중 발·신발 단어가 없는 카드는 아직 **459장**(anime 241 · semireal 158 · colorline 42 · insta 10 · rofan 8 등)이다. 같은 8단어·90자 문구를 기계적으로 복사하면 `npm test`의 장면 중복 검사에 걸리므로, 카드별로 의상·자세에 맞는 문구를 새로 써야 한다. 목록과 현재 의상 단서는 `v52-rule6-backlog.csv`로 따로 넘겼고 **v53 후보**다.
+- **남은 것(해소)**: v52에서 미처리로 남긴 **459행(카드 459장)**은 §11-9의 v53에서 455장을 보강하고 4장을 프레임 예외로 확정했다. 같은 8단어·90자 문구를 기계적으로 복사하면 `npm test`의 장면 중복 검사에 걸리므로, 카드별로 의상·자세·바닥에 맞는 문구를 새로 써야 한다(상세는 §11-9).
 
 ### 11-7. 손 누락·크롭 불일치 카드 정리
 
@@ -399,3 +401,20 @@ natural soft matte skin with delicate organic blush, fine silky hair strands, ba
 - 카드 수·ID 불변: HEAD(`1e34794`) 대비 총 3,758장, 사라진 ID 0 · 새 ID 0, `title`·`tags`·`ratio`·`shot`·`category`·`caption` 변경 0, `body` 변경 138장.
 - 금지어(`bralette`·`bustier`·`bandeau`·`harness`)와 `loose cardigan`·`hangs from her hips` 신규 0건.
 - `npm run build && npm test` **31/31 통과**. 기존 기대 문구 갱신은 `MN-X37` 1곳(문구 사이에 손 위치 절 삽입), 신설 테스트 1개(대표 카드 5종).
+
+### 11-9. 전신·와이드 발 묘사(v53)
+
+- **규칙**: §11-6을 이어받아, `shot`이 `full`·`wide`인데 발·신발 단어가 없던 카드에 **발 절 하나**를 붙인다. ① 맨발 컷은 `five toes on each foot`(한 발만 보이면 `five toes on that foot`)로 발가락을 못 박는다. ② 신발 컷은 **종류·색**을 구체로 쓰고 바닥 접지를 함께 적는다(`black leather oxfords on the wet cobblestones`). ③ 자세별로 접지 방식을 달리한다 — 선 컷은 `planted/set/braced`, 앉은 컷은 `on the bench edge`·`below the seat`·`on the floor`, 누운 컷은 `turned up/raised/tangled`, 무릎 꿇은 컷은 `knees and toes`·`folded under`, 물·거품 속은 `just breaking the surface`. ④ 위치는 **장면 서술 끝, 화풍 마무리 블록 앞**(`Dazzling rim lighting…`·`crisp natural rim lighting`·`soft rofan manhwa rendering…` 등). 장면 없이 DNA로 끝나는 카드는 독립 문장으로 넣는다.
+- **적용**: `ISHTAR-X05` `her bare feet flat on the sun-warmed sandstone, five toes on each foot` / `SABER02` `her black leather oxfords on the wet cobblestones` / `SR-SN52` `her bare feet on the yacht's cabin sole, five toes on each foot` / `SR-SR73` `her bare toes spread on the yacht cabin's narrow floor, five toes on each foot` / `MIKASA04` `her boots braced on the shattered stone` / `SOA05` `her black pumps set square apart on the floor` / 앉은 컷 `SERA-X19` `her bare feet on the sauna's lower boards, five toes on each foot`.
+- **예외(발이 화면에 안 나오는 컷)**: 본문이 발·발목 위에서 프레임이 끊긴다고 명시한 카드는 건드리지 않는다 — `ELLEN01`·`ELLEN05`·`REZE10`(`Waist-up three-quarter`), `SR-ANIS02`(`Both calves dropping well below the frame`). 이 4장은 발·신발 단어가 0인 상태를 테스트로 고정했다.
+- **중복 주의**: 같은 화풍 안에서 8단어 묶음 2개 이상이 겹치면 `npm test`가 실패한다. 특히 기존 카드가 공유하던 마무리 문장(`amber lamplight pools on the floor`, `water light ripples on her skin`) 뒤에 `her bare feet on the …`를 붙이면 그 8단어 창이 새로 겹친다. 이번에 `SR-SE53`(`her bare toes pressed into the hotel room's carpet`)·`SR-SR73`(`her bare toes spread on the yacht cabin's narrow floor`)를 그 이유로 고쳐 겹침 0을 맞췄다.
+- **의상·동작 서술 보존**: 성인 카드의 가림 장치·포즈·시선은 그대로 두고 발 절만 덧붙인다. `id`·`title`·`tags`·`ratio`·`shot`·`category`·`caption`·DNA·헤더·테일은 변경 0.
+
+### 11-10. v53 검증
+
+- 입력: `collab/prompt-studio-v52-rule6-backlog.csv` **459행**. 그중 56개 ID가 일반 카탈로그(`src/prompts.js`)와 성인 카탈로그(`src/prompts-adult.js`)에 **같은 ID로 한 장씩** 있어(예: `ISHTAR07`·`SOA05`·`SA18`) 파일 기준으로 풀면 **459장 전부 다른 카드**다. 그래서 작업 목록은 ID가 아니라 (파일, ID)로 관리했다.
+- 결과: `body`만 **455장** 수정 — anime 237 · semireal 158 · colorline 42 · rofan 8 · insta 10. 맨발 351장, 신발 104장(부츠 56 · 힐 20 · 스니커즈 13 · 구두·로퍼·옥스퍼드 10 · 샌들·슬리퍼·펌프스 5). 프레임 예외 4장.
+- 카드 수·ID 불변: 총 **3,758장**(일반 프롬프트 1,362 · 일반 작품 440 · 성인 프롬프트 732 · 성인 작품 345 · 세린 879), 사라진 ID 0 · 새 ID 0, `body` 외 필드 변경 0(변경 455줄 = 삭제 455줄).
+- 금지어(`bralette`·`bustier`·`bandeau`·`harness`)와 `loose cardigan`·`hangs from her hips` 신규 0건(남은 `harness`는 진격의 거인 ODM 기어 5장 그대로).
+- 세린 카탈로그 재검사: 8단어 묶음 겹침 2개 이상 **0쌍** · 90자 공통 구절 **0건**.
+- `npm run build && npm test` **32/32 통과**. 신설 테스트 「v53 전신·와이드 카드에 발·신발 묘사가 있고 프레임 예외 카드에는 없다」가 대표 카드 5장(`ISHTAR-X05`·`SR-TIFA08`·`INSTA02`·`SABER02`·`SA18`)의 발 절, 요트 선실 두 장의 문구 차이, 예외 4장의 발·신발 단어 0을 검사한다.

@@ -2788,3 +2788,48 @@ test('v52 실측 규칙(동작 1개·이너·수건·손·발)이 대표 카드 
   assert.match(find(adultWorks, 'K2-2B-X02'), /both boots set apart below the frame/);
   assert.match(find(generalWorks, 'K2-MISATO01'), /a chilled coffee can standing square on the low table/);
 });
+
+test('v53 전신·와이드 카드에 발·신발 묘사가 있고 프레임 예외 카드에는 없다', async () => {
+  const files = await readdir(dist);
+  const loadBundle = async (prefix, names) => {
+    const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
+    assert.ok(name, `${prefix} 번들이 있어야 한다`);
+    const source = await readFile(new URL(name, dist), 'utf8');
+    return new Function(source + `; return { ${names.join(', ')} };`)();
+  };
+  const { PROMPT_CATALOG, WORK_CATALOG } = await loadBundle('prompts.', ['PROMPT_CATALOG', 'WORK_CATALOG']);
+  const { ADULT_PROMPT_CATALOG, ADULT_WORK_CATALOG } = await loadBundle('prompts-adult.', ['ADULT_PROMPT_CATALOG', 'ADULT_WORK_CATALOG']);
+  const { SERIN_PROMPT_CATALOG } = await loadBundle('prompts-serin.', ['SERIN_PROMPT_CATALOG']);
+  const groups = catalog => Object.values(catalog).flatMap(group => Object.values(group).filter(Array.isArray).flat());
+  const works = list => Object.values(list).flatMap(work => Object.values(work).filter(Array.isArray).flat());
+  const general = groups(PROMPT_CATALOG);
+  const adult = groups(ADULT_PROMPT_CATALOG);
+  const serin = groups(SERIN_PROMPT_CATALOG);
+  const generalWorks = works(WORK_CATALOG);
+  const adultWorks = works(ADULT_WORK_CATALOG);
+  const find = (list, id) => {
+    const card = list.find(item => item.id === id);
+    assert.ok(card, `${id} 카드가 있어야 한다`);
+    return card.body;
+  };
+  const FEET = /\b(?:bare feet|bare foot|bare toes|bare heels?|bare soles?|five toes|sneakers?|boots?|heels?|sandals?|loafers?|oxfords?|shoes?|slippers?|pumps|trainers)\b/i;
+
+  // 대표 카드 5장 — 성인 작품·세린 애니·일반 인스타·일반 작품·성인 프롬프트
+  assert.match(find(adultWorks, 'ISHTAR-X05'), /her bare feet flat on the sun-warmed sandstone, five toes on each foot/);
+  assert.match(find(serin, 'SR-TIFA08'), /her bare feet on the wet poolside deck, five toes on each foot/);
+  assert.match(find(general, 'INSTA02'), /her sneakers on the dark street's asphalt/);
+  assert.match(find(generalWorks, 'SABER02'), /her black leather oxfords on the wet cobblestones/);
+  assert.match(find(adult, 'SA18'), /her bare feet on the studio floor at the pooled bodysuit, five toes on each foot/);
+
+  // 같은 화풍 카드가 문구를 복사하지 않는다 (요트 선실 두 장의 발 절이 서로 다름)
+  assert.match(find(serin, 'SR-SN52'), /her bare feet on the yacht's cabin sole, five toes on each foot/);
+  assert.match(find(serin, 'SR-SR73'), /her bare toes spread on the yacht cabin's narrow floor, five toes on each foot/);
+
+  // 프레임 예외 카드 — 발이 화면 밖인 구도를 명시한 카드는 발·신발 단어가 없어야 한다
+  for (const body of [find(generalWorks, 'ELLEN01'), find(generalWorks, 'ELLEN05'), find(generalWorks, 'REZE10')]) {
+    assert.match(body, /waist-up/i);
+    assert.doesNotMatch(body, FEET, '웨이스트업 카드에는 발 절을 넣지 않는다');
+  }
+  assert.match(find(serin, 'SR-ANIS02'), /Both calves dropping well below the frame/);
+  assert.doesNotMatch(find(serin, 'SR-ANIS02'), FEET, '프레임 아래로 잘린 카드에는 발 묘사를 넣지 않는다');
+});
