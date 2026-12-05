@@ -2385,6 +2385,7 @@ test('협업 TASK-10 로판웹툰체 20장이 일반 17장·세린 63장으로 �
   // 일반 모드: 로판웹툰체 탭 이브 9 · 노엘 8, 새 카드에 캡션 블록·복사 라벨
   await page.locator('#style-picker button[value="rofan"]').click();
   assert.equal(await page.locator('#active-section-title').innerText(), '이브 (EVE)');
+  assert.equal(await page.locator('#active-section-desc').innerText(), '버건디 웨이브 · 아몬드형 황금 눈 · 로판웹툰체 일상 9컷');
   assert.equal(await page.locator('#prompt-grid article').count(), 9);
   assert.deepEqual(await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts(),
     ['SR-RF51', 'SR-RF53', 'SR-RF55', 'SR-RF61', 'SR-RF63', 'SR-RF65', 'SR-RF67', 'SR-RF69', 'SR-RF71']);
@@ -2402,6 +2403,7 @@ test('협업 TASK-10 로판웹툰체 20장이 일반 17장·세린 63장으로 �
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, captions['SR-RF61']);
   await page.locator('#clear-search-btn').click();
   await page.locator('#actor-picker').getByRole('button', { name: /노엘/ }).click();
+  assert.equal(await page.locator('#active-section-desc').innerText(), '플래티넘 실버 컬 · 회록 눈 · 로판웹툰체 일상 8컷');
   assert.equal(await page.locator('#prompt-grid article').count(), 8);
   assert.deepEqual((await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts()).slice(-6),
     ['SR-RF62', 'SR-RF64', 'SR-RF66', 'SR-RF68', 'SR-RF70', 'SR-RF72']);
