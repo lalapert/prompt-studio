@@ -7608,6 +7608,431 @@ const PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic cobalt-blue spiral eyes, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, low angle from the floor, upper-body shot as she sits slumped on a solid cobalt rug with both legs stretched out in front of her and ankles crossed, leaning sideways against the arm of a cream velvet sofa, a denim shirt buttoned fully to the collar and tucked into full-length dark jeans, eyes half closed with a long tired sigh, flushed cheeks, her right arm resting a throw cushion against her hip, a few sofa cushions scattered on the rug, harsh afternoon sun striping through window blinds, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents and crisp bright sunlight shadows"
+      },
+      {
+        "id": "SR-LA01",
+        "title": "아오 세린 01 · 보행 육교 · 턱을 들고 한 눈을 감고",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "보행 육교",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, A fisheye lens close in on a pedestrian overpass, she lifts her chin and closes one eye, a beanie pulled low with a long coat, a single lip ring, a plastic cup of iced coffee, her eyes bright behind the flash, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, morning light flat and grey."
+      },
+      {
+        "id": "SR-LA02",
+        "title": "아오 세린 02 · 조용한 주택가 · 손등에 턱을 괴고",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "조용한 주택가",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, The flash fires from the lens on a quiet residential street, she props her chin on her knuckles, a sheer blouse over a black bralette, double lobe hoops, a shopping bag on her wrist, she narrows her eyes at the lens, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, morning light flat and grey."
+      },
+      {
+        "id": "SR-LA03",
+        "title": "아오 세린 03 · 지하 바 입구 · 네온에 기대 두 손을 주머니에",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "지하 바 입구",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, The flash fires from the lens at a basement bar entrance, she leans into the neon with both hands in pockets, a graphic sweatshirt and pleated shorts, stacked silver ear piercings, a shopping bag on her wrist, a bored pout, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, hard flash with deep black falloff."
+      },
+      {
+        "id": "SR-LA04",
+        "title": "아오 세린 04 · 빈티지 옷가게 · 팔짱을 끼고 골반을 틀고",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "빈티지 옷가게",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, Shot from hip height with a slight tilt in a vintage clothing store, she folds her arms and cocks one hip, a biker jacket over a long slip, a row of helix studs, a plush charm hanging from her bag, she bites the straw and looks up, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, sodium lamps turning everything amber."
+      },
+      {
+        "id": "SR-LA05",
+        "title": "아오 세린 05 · 철로 위 다리 · 문가에서 한 팔을 위로 뻗고",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "철로 위 다리",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, A fisheye lens close in on a bridge over the tracks, she stretches one arm overhead in the doorway, a plaid skirt and ribbed knee socks, a single lip ring, a plastic lighter flicked open, a small crooked smile, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, morning light flat and grey."
+      },
+      {
+        "id": "SR-LA06",
+        "title": "아오 세린 06 · 철로 위 다리 · 볼 옆에 브이를 들고",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "철로 위 다리",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, Shot from slightly below her chin on a bridge over the tracks, she holds up two fingers beside her cheek, a trench coat and a bucket hat, a single lip ring, a cardigan slipping off its hanger, her brows drawn and mouth pressed, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, streetlight coming through rain."
+      },
+      {
+        "id": "SR-LA07",
+        "title": "아오 세린 07 · 길가 식당 카운터 · 자판기 옆에 쪼그려 앉아",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "길가 식당 카운터",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, Shot across the street on a long lens at a roadside diner counter, she crouches beside the vending machine, a mesh long-sleeve under a tank top, a brow barbell, a shopping bag on her wrist, a bored pout, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, hard flash with deep black falloff."
+      },
+      {
+        "id": "SR-LA08",
+        "title": "아오 세린 08 · 노래방 복도 · 차가운 유리에 뺨을 대고",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "노래방 복도",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, Shot across the street on a long lens in a karaoke hallway, she presses her cheek to the cold window, a mesh long-sleeve under a tank top, a single lip ring, a cold can of soda, she winks at the camera, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, the arcade's blue glow."
+      },
+      {
+        "id": "SR-LA09",
+        "title": "아오 세린 09 · 즉석 사진 부스 · 한 팔로 문을 잡고 서서",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "즉석 사진 부스",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, Shot from hip height with a slight tilt in a photo booth, she holds the door open with one arm, a denim jacket covered in enamel pins, a single lip ring, a folding paper fan, a lazy half-lidded stare, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, morning light flat and grey."
+      },
+      {
+        "id": "SR-LA10",
+        "title": "아오 세린 10 · 네온 골목 · 볼 옆에 브이를 들고",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "네온 골목",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, Shot across the street on a long lens on a neon-lit back street, she holds up two fingers beside her cheek, a corset top and wide trousers, a row of helix studs, a shopping bag on her wrist, she stares straight into the lens, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, headlights sweeping past."
+      },
+      {
+        "id": "SR-LA11",
+        "title": "아오 세린 11 · 비상계단 난간 · 무릎에 팔꿈치를 얹고 쪼그려",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "비상계단 난간",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, Framed at arm's length on a fire escape, she crouches low with both elbows on her knees, a mesh long-sleeve under a tank top, a brow barbell, a cardigan slipping off its hanger, a faint sneer at one corner, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, a vending machine's white light."
+      },
+      {
+        "id": "SR-LA12",
+        "title": "아오 세린 12 · 야시장 노점 · 종이봉투를 가슴에 안고",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "야시장 노점",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, Framed at arm's length at a night market stall, she hugs a paper bag against her chest, a knit dress with a chain belt, stacked silver ear piercings, wired headphones around her neck, she bites the straw and looks up, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, a single bulb over the door."
+      },
+      {
+        "id": "SR-LA13",
+        "title": "아오 세린 13 · 비상계단 난간 · 종이봉투를 가슴에 안고",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "비상계단 난간",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, Shot from a low crouch on a fire escape, she hugs a paper bag against her chest, a leather jacket hung with silver chains, double lobe hoops, a film camera strap across her chest, her cheeks flushed from the cold, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, a neon sign washing her red."
+      },
+      {
+        "id": "SR-LA14",
+        "title": "아오 세린 14 · 보행 육교 · 문가에서 한 팔을 위로 뻗고",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "보행 육교",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, Shot from slightly below her chin on a pedestrian overpass, she stretches one arm overhead in the doorway, a slip dress layered over a white tee, a single lip ring, a lollipop between her fingers, her eyes flat and unamused, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, the arcade's blue glow."
+      },
+      {
+        "id": "SR-LA15",
+        "title": "아오 세린 15 · 지하 바 입구 · 종이봉투를 가슴에 안고",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "지하 바 입구",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, Framed at arm's length at a basement bar entrance, she hugs a paper bag against her chest, a pinafore dress with a ribbon tie, a small septum ring, a plastic lighter flicked open, she narrows her eyes at the lens, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, screen glow on her face."
+      },
+      {
+        "id": "SR-LA16",
+        "title": "아오 세린 16 · 24시 빨래방 · 네온에 기대 두 손을 주머니에",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "24시 빨래방",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, Shot from a low crouch in a 24-hour laundromat, she leans into the neon with both hands in pockets, a puffer jacket and a short skirt, a brow barbell, a lollipop between her fingers, a bored pout, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, the arcade's blue glow."
+      },
+      {
+        "id": "SR-LA17",
+        "title": "아오 세린 17 · 편의점 안 · 무릎에 팔꿈치를 얹고 쪼그려",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "편의점 안",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, The lens waits at the corner in a cramped convenience store, she crouches low with both elbows on her knees, a mesh long-sleeve under a tank top, a single lip ring, earphones looped over one ear, her brows drawn and mouth pressed, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, a single bulb over the door."
+      },
+      {
+        "id": "SR-LA18",
+        "title": "아오 세린 18 · 조용한 주택가 · 쪼그려 앉아 부츠 끈을 다시 묶고",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "조용한 주택가",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, The flash fires from the lens on a quiet residential street, she crouches to retie a boot, a puffer jacket and a short skirt, a brow barbell, a vintage 35mm camera, she bites the straw and looks up, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, headlights sweeping past."
+      },
+      {
+        "id": "SR-LA19",
+        "title": "아오 세린 19 · 철로 위 다리 · 볼 옆에 브이를 들고",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "철로 위 다리",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, Shot across the street on a long lens on a bridge over the tracks, she holds up two fingers beside her cheek, a knit dress with a chain belt, double lobe hoops, a small hand mirror, her eyes flat and unamused, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, the arcade's blue glow."
+      },
+      {
+        "id": "SR-LA20",
+        "title": "아오 세린 20 · 안테나 늘어선 옥상 · 자판기 옆에 쪼그려 앉아",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "안테나 늘어선 옥상",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, Shot from above on the stairs on a rooftop with dish antennas, she crouches beside the vending machine, a corset top and wide trousers, a row of helix studs, a small hand mirror, she laughs with her head back, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, headlights sweeping past."
+      },
+      {
+        "id": "SR-LA21",
+        "title": "아오 세린 21 · 지하 바 입구 · 오락기 위로 몸을 숙이고",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "지하 바 입구",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, Shot from above on the stairs at a basement bar entrance, she leans over the arcade cabinet, a trench coat and a bucket hat, stacked silver ear piercings, earphones looped over one ear, her expression blank and soft, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, headlights sweeping past."
+      },
+      {
+        "id": "SR-LA22",
+        "title": "아오 세린 22 · 보행 육교 · 벤치에 비스듬히 앉아 두 발을 올리고",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "보행 육교",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, Shot from hip height with a slight tilt on a pedestrian overpass, she sits sideways on the bench with both feet up, a tracksuit with chunky sneakers, double lobe hoops, a flattened paper straw, she bites the straw and looks up, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, a neon sign washing her red."
+      },
+      {
+        "id": "SR-LA23",
+        "title": "아오 세린 23 · 야시장 노점 · 유리문에 머리를 기대고",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "야시장 노점",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, Shot from slightly below her chin at a night market stall, she tips her head back against the glass door, a biker jacket over a long slip, a single lip ring, a bag of convenience store snacks, her gaze slid off to the side, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, the arcade's blue glow."
+      },
+      {
+        "id": "SR-LA24",
+        "title": "아오 세린 24 · 보행 육교 · 턱을 들고 한 눈을 감고",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "보행 육교",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, Framed from the side on a pedestrian overpass, she lifts her chin and closes one eye, a biker jacket over a long slip, a small septum ring, a small hand mirror, a faint sneer at one corner, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, a single bulb over the door."
+      },
+      {
+        "id": "SR-LA25",
+        "title": "아오 세린 25 · 편의점 안 · 차양 아래서 빗물을 털며",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "AO",
+          "편의점 안",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, Shot across the street on a long lens in a cramped convenience store, she shakes rain off under the awning, a mesh long-sleeve under a tank top, stacked silver ear piercings, wired headphones around her neck, her eyes bright behind the flash, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive cobalt-blue accents, harsh fluorescent light from above."
       }
     ],
     "sion": [
@@ -9516,6 +9941,431 @@ const PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, hypnotic ice-cyan spiral eyes, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, seen from the street through a fogged café window on a cold sunny morning, she wipes a clear circle in the condensation with her right palm and peeks through it, her left hand resting on the table inside, wearing a cyan wool coat worn open on both shoulders over a white blouse with the top two buttons open showing her collarbone and a shallow hint of cleavage, tucked into a black knee-length pleated skirt, her breath fogging the glass beside the cleared patch, flushed face and a playful shy smile, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, crisp bright sunlight"
+      },
+      {
+        "id": "SR-LS01",
+        "title": "시온 세린 01 · 안테나 늘어선 옥상 · 벤치에 비스듬히 앉아 두 발을 올리고",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "안테나 늘어선 옥상",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, Shot from above on the stairs on a rooftop with dish antennas, she sits sideways on the bench with both feet up, a mesh long-sleeve under a tank top, a single lip ring, a compact camera with a flash, a faint sneer at one corner, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, a neon sign washing her red."
+      },
+      {
+        "id": "SR-LS02",
+        "title": "시온 세린 02 · 지하 바 입구 · 손등에 턱을 괴고",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "지하 바 입구",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, The flash fires from the lens at a basement bar entrance, she props her chin on her knuckles, a denim jacket covered in enamel pins, a row of helix studs, a bag of convenience store snacks, her eyes flat and unamused, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, headlights sweeping past."
+      },
+      {
+        "id": "SR-LS03",
+        "title": "시온 세린 03 · 안테나 늘어선 옥상 · 문가에서 한 팔을 위로 뻗고",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "안테나 늘어선 옥상",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, Shot from above on the stairs on a rooftop with dish antennas, she stretches one arm overhead in the doorway, a denim jacket covered in enamel pins, a small septum ring, a paper ticket between two fingers, a lazy half-lidded stare, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, a single bulb over the door."
+      },
+      {
+        "id": "SR-LS04",
+        "title": "시온 세린 04 · 밤 지하철 승강장 · 유리문에 머리를 기대고",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "밤 지하철 승강장",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, The lens waits at the corner on a subway platform at night, she tips her head back against the glass door, a graphic sweatshirt and pleated shorts, a small septum ring, a compact camera with a flash, she bites the straw and looks up, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, sodium lamps turning everything amber."
+      },
+      {
+        "id": "SR-LS05",
+        "title": "시온 세린 05 · 24시 빨래방 · 볼 옆에 브이를 들고",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "24시 빨래방",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, Shot from a low crouch in a 24-hour laundromat, she holds up two fingers beside her cheek, a slip dress layered over a white tee, a single lip ring, a folding paper fan, she winks at the camera, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, screen glow on her face."
+      },
+      {
+        "id": "SR-LS06",
+        "title": "시온 세린 06 · 밤 지하철 승강장 · 유리문에 머리를 기대고",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "밤 지하철 승강장",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, Shot from a low crouch on a subway platform at night, she tips her head back against the glass door, a denim jacket covered in enamel pins, double lobe hoops, a folding paper fan, her expression blank and soft, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, hard flash with deep black falloff."
+      },
+      {
+        "id": "SR-LS07",
+        "title": "시온 세린 07 · 조용한 주택가 · 걸음 중에 한 다리를 앞으로",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "조용한 주택가",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, Shot from a low crouch on a quiet residential street, she kicks one leg forward mid-step, a corset top and wide trousers, double lobe hoops, a cardigan slipping off its hanger, her cheeks flushed from the cold, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, a vending machine's white light."
+      },
+      {
+        "id": "SR-LS08",
+        "title": "시온 세린 08 · 코인락커 앞 · 걸음 중에 한 다리를 앞으로",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "코인락커 앞",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, Framed at arm's length at a coin locker row, she kicks one leg forward mid-step, a graphic sweatshirt and pleated shorts, a row of helix studs, a small hand mirror, she narrows her eyes at the lens, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, sodium lamps turning everything amber."
+      },
+      {
+        "id": "SR-LS09",
+        "title": "시온 세린 09 · 24시 빨래방 · 무릎에 팔꿈치를 얹고 쪼그려",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "24시 빨래방",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, Shot from above on the stairs in a 24-hour laundromat, she crouches low with both elbows on her knees, a denim jacket covered in enamel pins, stacked silver ear piercings, a folding paper fan, her eyes flat and unamused, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, cold flash light against the dark."
+      },
+      {
+        "id": "SR-LS10",
+        "title": "시온 세린 10 · 빈티지 옷가게 · 타일 벽에 발을 걸치고",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "빈티지 옷가게",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, Shot across the street on a long lens in a vintage clothing store, she leans on the tiled wall with one foot up, a graphic sweatshirt and pleated shorts, a single lip ring, wired headphones around her neck, her chin tucked and her eyes up, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, a vending machine's white light."
+      },
+      {
+        "id": "SR-LS11",
+        "title": "시온 세린 11 · 가게 뒤 골목 · 종이봉투를 가슴에 안고",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "가게 뒤 골목",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, Framed from the side in a narrow alley behind the shop, she hugs a paper bag against her chest, a hoodie under a puffer vest, a small septum ring, a folded umbrella still dripping, she laughs with her head back, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, a single bulb over the door."
+      },
+      {
+        "id": "SR-LS12",
+        "title": "시온 세린 12 · 안테나 늘어선 옥상 · 유리문에 머리를 기대고",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "안테나 늘어선 옥상",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, The lens waits at the corner on a rooftop with dish antennas, she tips her head back against the glass door, a beanie pulled low with a long coat, a single lip ring, a compact camera with a flash, a small crooked smile, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, cold flash light against the dark."
+      },
+      {
+        "id": "SR-LS13",
+        "title": "시온 세린 13 · 레코드숍 진열대 · 네온에 기대 두 손을 주머니에",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "레코드숍 진열대",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, Shot from slightly below her chin in a record shop aisle, she leans into the neon with both hands in pockets, a slip dress layered over a white tee, a small septum ring, wired headphones around her neck, her expression blank and soft, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, a vending machine's white light."
+      },
+      {
+        "id": "SR-LS14",
+        "title": "시온 세린 14 · 해질녘 강변길 · 차가운 유리에 뺨을 대고",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "해질녘 강변길",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, Shot from above on the stairs on a riverside path at dusk, she presses her cheek to the cold window, a sheer blouse over a black bralette, a single lip ring, a plastic cup of iced coffee, her eyes bright behind the flash, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, a neon sign washing her red."
+      },
+      {
+        "id": "SR-LS15",
+        "title": "시온 세린 15 · 비상계단 난간 · 자판기 옆에 쪼그려 앉아",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "비상계단 난간",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, Shot from slightly below her chin on a fire escape, she crouches beside the vending machine, a sailor-collar blouse tucked into pleats, a single lip ring, a lollipop between her fingers, her eyes bright behind the flash, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, a vending machine's white light."
+      },
+      {
+        "id": "SR-LS16",
+        "title": "시온 세린 16 · 길가 식당 카운터 · 셔터에 등을 대고 턱을 들고",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "길가 식당 카운터",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, Shot from above on the stairs at a roadside diner counter, she backs against the shutter with her chin lifted, a denim jacket covered in enamel pins, stacked silver ear piercings, a lollipop between her fingers, a faint sneer at one corner, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, sodium lamps turning everything amber."
+      },
+      {
+        "id": "SR-LS17",
+        "title": "시온 세린 17 · 즉석 사진 부스 · 벤치에 비스듬히 앉아 두 발을 올리고",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "즉석 사진 부스",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, Shot from slightly below her chin in a photo booth, she sits sideways on the bench with both feet up, a mesh long-sleeve under a tank top, a brow barbell, a plush charm hanging from her bag, her brows drawn and mouth pressed, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, the arcade's blue glow."
+      },
+      {
+        "id": "SR-LS18",
+        "title": "시온 세린 18 · 즉석 사진 부스 · 셔터에 등을 대고 턱을 들고",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "즉석 사진 부스",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, Shot from hip height with a slight tilt in a photo booth, she backs against the shutter with her chin lifted, a ringer tee and low-rise jeans, double lobe hoops, a cardigan slipping off its hanger, her gaze slid off to the side, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, screen glow on her face."
+      },
+      {
+        "id": "SR-LS19",
+        "title": "시온 세린 19 · 비상계단 난간 · 걸음 중에 한 다리를 앞으로",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "비상계단 난간",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, Framed at arm's length on a fire escape, she kicks one leg forward mid-step, a trench coat and a bucket hat, a single lip ring, a lollipop between her fingers, a faint sneer at one corner, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, screen glow on her face."
+      },
+      {
+        "id": "SR-LS20",
+        "title": "시온 세린 20 · 코인락커 앞 · 돌아서며 무표정하게 뒤를 보고",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "코인락커 앞",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, The flash fires from the lens at a coin locker row, she looks back mid-turn with a flat stare, a sheer blouse over a black bralette, stacked silver ear piercings, wired headphones around her neck, her eyes bright behind the flash, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, a vending machine's white light."
+      },
+      {
+        "id": "SR-LS21",
+        "title": "시온 세린 21 · 비상계단 난간 · 한 팔로 문을 잡고 서서",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "비상계단 난간",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, Shot from hip height with a slight tilt on a fire escape, she holds the door open with one arm, a biker jacket over a long slip, a brow barbell, a compact camera with a flash, her gaze slid off to the side, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, morning light flat and grey."
+      },
+      {
+        "id": "SR-LS22",
+        "title": "시온 세린 22 · 지하 바 입구 · 벤치에 비스듬히 앉아 두 발을 올리고",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "지하 바 입구",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, Shot from above on the stairs at a basement bar entrance, she sits sideways on the bench with both feet up, an oversized black hoodie over a pleated skirt, a row of helix studs, a plastic cup of iced coffee, she stares straight into the lens, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, a single bulb over the door."
+      },
+      {
+        "id": "SR-LS23",
+        "title": "시온 세린 23 · 빈티지 옷가게 · 한 발로 돌며 치맛자락을 날리고",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "빈티지 옷가게",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, A fisheye lens close in in a vintage clothing store, she spins on one heel with her skirt flaring, a graphic sweatshirt and pleated shorts, a brow barbell, a scratched phone in a clear case, she laughs with her head back, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, cold flash light against the dark."
+      },
+      {
+        "id": "SR-LS24",
+        "title": "시온 세린 24 · 밤 지하철 승강장 · 볼 옆에 브이를 들고",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "밤 지하철 승강장",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, Framed at arm's length on a subway platform at night, she holds up two fingers beside her cheek, a mesh long-sleeve under a tank top, a small septum ring, a small hand mirror, her chin tucked and her eyes up, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, the arcade's blue glow."
+      },
+      {
+        "id": "SR-LS25",
+        "title": "시온 세린 25 · 철로 위 다리 · 셔터에 등을 대고 턱을 들고",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "SION",
+          "철로 위 다리",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, Shot from hip height with a slight tilt on a bridge over the tracks, she backs against the shutter with her chin lifted, a sheer blouse over a black bralette, stacked silver ear piercings, a small hand mirror, she bites the straw and looks up, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, a single bulb over the door."
       }
     ],
     "minty": [
@@ -11545,324 +12395,414 @@ const PROMPT_CATALOG = {
           "카라선화"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, leaning on a sunny diner counter in a cropped hoodie, she tears a grilled cheese sandwich in half so gooey melted cheese stretches between the halves right in front of her face, a strawberry milkshake at her elbow, side view, sheepish cross-eyed giggle with a light blush, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight"
-      }
-    ],
-    "kira": [
+      },
       {
-        "id": "KL01",
-        "title": "[키라 01] 크림슨 · 오프숄더 니트 & 카페 창가 (시그니처)",
-        "category": "KIRA 선화 (12)",
+        "id": "SR-LM01",
+        "title": "민티 세린 01 · 낙서 가득한 지하보도 · 벤치에 비스듬히 앉아 두 발을 올리고",
         "shot": "upper",
-        "ratio": "9:16 (Portrait)",
-        "loraPriority": "core",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
         "tags": [
-          "KIRA",
-          "크림슨",
-          "글래머",
-          "카페"
+          "일반",
+          "세린",
+          "카라선화",
+          "MINTY",
+          "낙서 가득한 지하보도",
+          "멘헤라"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, eye-level upper body shot of a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, wearing a tight black off-shoulder ribbed knit top accentuating her curvy bust, holding a crimson-red iced drink at a sunlit modern cafe window, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, Shot from slightly below her chin at a graffiti-covered underpass, she sits sideways on the bench with both feet up, a slip dress layered over a white tee, double lobe hoops, a plastic lighter flicked open, her cheeks flushed from the cold, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, cold flash light against the dark."
       },
       {
-        "id": "KL02",
-        "title": "[키라 02] 코발트 블루 · 크롭탑 & 하이웨이스트 쇼츠 (전신)",
-        "category": "KIRA 선화 (12)",
+        "id": "SR-LM02",
+        "title": "민티 세린 02 · 비 오는 버스 정류장 · 오락기 위로 몸을 숙이고",
         "shot": "full",
-        "ratio": "9:16 (Portrait)",
-        "loraPriority": "core",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
         "tags": [
-          "KIRA",
-          "코발트블루",
-          "전신",
-          "S라인"
+          "일반",
+          "세린",
+          "카라선화",
+          "MINTY",
+          "비 오는 버스 정류장",
+          "멘헤라"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, slight low-angle full body shot of a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, bare long legs, wearing a tight white cropped halter top, ultra-short black leather shorts, and heeled ankle boots, standing confidently beside a glowing cobalt-blue neon storefront with cobalt-blue painted nails, limited pop-art color palette with explosive cobalt-blue accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, Framed at arm's length at a bus stop in the rain, she leans over the arcade cabinet, a plaid skirt and ribbed knee socks, stacked silver ear piercings, a folding paper fan, she narrows her eyes at the lens, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, morning light flat and grey."
       },
       {
-        "id": "KL03",
-        "title": "[키라 03] 네온 라임 · 오버사이즈 재킷 오픈 & 클로즈업",
-        "category": "KIRA 선화 (12)",
+        "id": "SR-LM03",
+        "title": "민티 세린 03 · 안테나 늘어선 옥상 · 무릎에 팔꿈치를 얹고 쪼그려",
         "shot": "closeup",
-        "ratio": "9:16 (Portrait)",
-        "loraPriority": "core",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
         "tags": [
-          "KIRA",
-          "네온라임",
-          "클로즈업",
-          "걸크러시"
+          "일반",
+          "세린",
+          "카라선화",
+          "MINTY",
+          "안테나 늘어선 옥상",
+          "멘헤라"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, eye-level bust-up close-up of a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, confident half-smirk, wearing an unzipped black moto jacket over a fitted low-cut white tank top, holding translucent acid-lime sunglasses near her lips with neon-lime nails, limited pop-art color palette with explosive acid-lime accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, Shot from a low crouch on a rooftop with dish antennas, she crouches low with both elbows on her knees, a blazer thrown over a band tee, a row of helix studs, a bag of convenience store snacks, her expression blank and soft, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, a neon sign washing her red."
       },
       {
-        "id": "KL04",
-        "title": "[키라 04] 루비 레드 · 블랙 슬립 미니드레스 (라운지 바)",
-        "category": "KIRA 선화 (12)",
-        "shot": "upper",
-        "ratio": "9:16 (Portrait)",
-        "loraPriority": "core",
-        "tags": [
-          "KIRA",
-          "루비레드",
-          "드레스",
-          "팜므파탈"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, eye-level three-quarter shot of a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, red matte lipstick, wearing a sleek fitted black satin slip dress with a deep sweetheart neckline and silver drop earrings, seated at a minimalist bar counter holding a ruby-red cocktail glass, limited pop-art color palette with explosive ruby-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
-      },
-      {
-        "id": "KL05",
-        "title": "[키라 05] 일렉트릭 옐로우 · 스포츠카 후드 기대기 (글래머)",
-        "category": "KIRA 선화 (12)",
+        "id": "SR-LM04",
+        "title": "민티 세린 04 · 주차장 계단 · 연석에 앉아 무릎을 세우고",
         "shot": "full",
-        "ratio": "9:16 (Portrait)",
-        "loraPriority": "core",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
         "tags": [
-          "KIRA",
-          "옐로우",
-          "스포츠카",
-          "전신"
+          "일반",
+          "세린",
+          "카라선화",
+          "MINTY",
+          "주차장 계단",
+          "멘헤라"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, slight low-angle three-quarter shot of a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, bare long legs, wearing a cropped black leather racing jacket over a tight white ribbed bralette and high-waisted black mini skirt, leaning back against a matte-black sports car with bright yellow brake calipers, limited pop-art color palette with explosive electric-yellow accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, Framed from the side in a parking garage stairwell, she sits on the curb with both knees up, a trench coat and a bucket hat, double lobe hoops, a lollipop between her fingers, she narrows her eyes at the lens, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, a vending machine's white light."
       },
       {
-        "id": "KL06",
-        "title": "[키라 06] 네온 마젠타 · 루프탑 유리 난간 (바람결)",
-        "category": "KIRA 선화 (12)",
+        "id": "SR-LM05",
+        "title": "민티 세린 05 · 야시장 노점 · 돌아서며 무표정하게 뒤를 보고",
         "shot": "upper",
-        "ratio": "9:16 (Portrait)",
-        "loraPriority": "core",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
         "tags": [
-          "KIRA",
-          "마젠타",
-          "루프탑",
-          "상반신"
+          "일반",
+          "세린",
+          "카라선화",
+          "MINTY",
+          "야시장 노점",
+          "멘헤라"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, eye-level three-quarter portrait of a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, hair blowing lightly in the breeze, wearing a fitted sleeveless charcoal turtleneck crop top and black pleated mini skirt, leaning against a penthouse glass railing with neon-magenta city signs blurred below, limited pop-art color palette with explosive neon-magenta accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, Shot from above on the stairs at a night market stall, she looks back mid-turn with a flat stare, a corset top and wide trousers, a small septum ring, earphones looped over one ear, she winks at the camera, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, a single bulb over the door."
       },
       {
-        "id": "KL07",
-        "title": "[키라 07] 아이스 시안 · 홀터 캐미솔 & 데님 숏팬츠 (여름)",
-        "category": "KIRA 선화 (12)",
-        "shot": "full",
-        "ratio": "9:16 (Portrait)",
-        "loraPriority": "core",
-        "tags": [
-          "KIRA",
-          "시안",
-          "여름",
-          "비치"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, slight low-angle full body shot of a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, wearing a completely unbuttoned white linen shirt hanging open over a fitted opaque matte-black halter camisole, and frayed denim shorts, standing along a sunlit white coastal boardwalk overlooking bright cyan ocean water, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art color palette with explosive electric-cyan accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
-      },
-      {
-        "id": "KL08",
-        "title": "[키라 08] 비비드 오렌지 · 90도 측면 프로필 (턱선·볼륨)",
-        "category": "KIRA 선화 (12)",
+        "id": "SR-LM06",
+        "title": "민티 세린 06 · 보행 육교 · 한 발로 돌며 치맛자락을 날리고",
         "shot": "closeup",
-        "ratio": "9:16 (Portrait)",
-        "loraPriority": "core",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
         "tags": [
-          "KIRA",
-          "오렌지",
-          "측면",
-          "프로필"
+          "일반",
+          "세린",
+          "카라선화",
+          "MINTY",
+          "보행 육교",
+          "멘헤라"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, straight-on eye-level 90-degree side profile bust-up shot of a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, showcasing her delicate nose bridge, sharp jawline, silver ear piercings, and curvy silhouette in a tight white ribbed sleeveless turtleneck, vivid neon-orange sky gradient strip behind her, limited pop-art color palette with explosive neon-orange accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, Shot from above on the stairs on a pedestrian overpass, she spins on one heel with her skirt flaring, a leather jacket hung with silver chains, stacked silver ear piercings, a folded umbrella still dripping, she laughs with her head back, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, screen glow on her face."
       },
       {
-        "id": "KL09",
-        "title": "[키라 09] 에메랄드 그린 · 화이트 셔츠 단추 살짝 푼 오피스",
-        "category": "KIRA 선화 (12)",
-        "shot": "upper",
-        "ratio": "9:16 (Portrait)",
-        "loraPriority": "core",
-        "tags": [
-          "KIRA",
-          "에메랄드",
-          "오피스",
-          "셔츠"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, eye-level bust-up shot of a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, wearing a crisp white button-down shirt with the top two buttons undone showing collarbone, buttoned below the chest over a black lace-trim camisole, and a high-waisted black pencil skirt, holding emerald-green framed glasses by a sunlit office window, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art color palette with explosive emerald-green accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
-      },
-      {
-        "id": "KL10",
-        "title": "[키라 10] 딥 바이올렛 · LP 레코드 & 소파 앉은 자세",
-        "category": "KIRA 선화 (12)",
-        "shot": "full",
-        "ratio": "9:16 (Portrait)",
-        "loraPriority": "core",
-        "tags": [
-          "KIRA",
-          "바이올렛",
-          "앉은자세",
-          "레코드"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, eye-level full body seated shot of a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, legs crossed gracefully, wearing a sleek black off-shoulder bodysuit and sheer black tights, lounging on a white leather sofa holding a neon-violet vinyl record sleeve, limited pop-art color palette with explosive neon-violet accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
-      },
-      {
-        "id": "KL11",
-        "title": "[키라 11] 골드 앰버 · 갤러리 백리스 드레스 (뒤돌아보기)",
-        "category": "KIRA 선화 (12)",
-        "shot": "full",
-        "ratio": "9:16 (Portrait)",
-        "loraPriority": "core",
-        "tags": [
-          "KIRA",
-          "골드",
-          "후면",
-          "드레스"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, eye-level back-view over-the-shoulder shot of a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, glancing smoothly over her shoulder at the viewer, wearing a sleek backless black halter mini dress and metallic gold heels in a stark white gallery, limited pop-art color palette with luminous gold-amber accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
-      },
-      {
-        "id": "KL12",
-        "title": "[키라 12] 핫 핑크 · 정면 바스트업 스튜디오 (도발적 시선)",
-        "category": "KIRA 선화 (12)",
+        "id": "SR-LM07",
+        "title": "민티 세린 07 · 노래방 복도 · 손등에 턱을 괴고",
         "shot": "closeup",
-        "ratio": "9:16 (Portrait)",
-        "loraPriority": "core",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
         "tags": [
-          "KIRA",
-          "핫핑크",
-          "바스트업",
-          "스튜디오"
+          "일반",
+          "세린",
+          "카라선화",
+          "MINTY",
+          "노래방 복도",
+          "멘헤라"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, straight-on eye-level bust-up close-up of a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, cool alluring gaze with a subtle smirk, wearing a fitted black sweetheart-neck corset top and silver cross pendant, stark white studio background with a bold hot-pink graphic stripe, limited pop-art color palette with explosive hot-pink accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, Framed from the side in a karaoke hallway, she props her chin on her knuckles, a slip dress layered over a white tee, a small septum ring, a small hand mirror, a bored pout, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, harsh fluorescent light from above."
       },
       {
-        "id": "KL-A01",
-        "title": "키라 유혹 01 · 할로윈 거리 축제 레드 미니 드레스 악마 코스프레 & 호박",
+        "id": "SR-LM08",
+        "title": "민티 세린 08 · 조용한 주택가 · 턱을 들고 한 눈을 감고",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "MINTY",
+          "조용한 주택가",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, Shot from hip height with a slight tilt on a quiet residential street, she lifts her chin and closes one eye, a pinafore dress with a ribbon tie, a single lip ring, a compact camera with a flash, she winks at the camera, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, a single bulb over the door."
+      },
+      {
+        "id": "SR-LM09",
+        "title": "민티 세린 09 · 24시 빨래방 · 걸음 중에 한 다리를 앞으로",
         "shot": "full",
         "ratio": "9:16",
-        "category": "유혹·그라비아",
+        "category": "일상 화보",
+        "serin": true,
         "tags": [
-          "KIRA",
+          "일반",
+          "세린",
           "카라선화",
-          "유혹구도"
+          "MINTY",
+          "24시 빨래방",
+          "멘헤라"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, devil cosplay at a sunny outdoor Halloween street festival, red latex halter mini dress with its hem resting at mid-thigh, tiny black horns, small bat wings, fishnet tights and knee-high boots, one boot planted on a stack of carved pumpkins, leaning on a long pitchfork prop with a playful grin at the viewer, orange paper lanterns and bunting overhead, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, Shot from a low crouch in a 24-hour laundromat, she kicks one leg forward mid-step, a denim jacket covered in enamel pins, double lobe hoops, a plush charm hanging from her bag, her cheeks flushed from the cold, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, a single bulb over the door."
       },
       {
-        "id": "KL-A02",
-        "title": "키라 유혹 02 · 방과 후 교수 연구실 책상 걸터앉은 실크 블라우스 강사",
+        "id": "SR-LM10",
+        "title": "민티 세린 10 · 즉석 사진 부스 · 오락기 위로 몸을 숙이고",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "MINTY",
+          "즉석 사진 부스",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, Framed at arm's length in a photo booth, she leans over the arcade cabinet, a ringer tee and low-rise jeans, stacked silver ear piercings, a bag of convenience store snacks, her cheeks flushed from the cold, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, a vending machine's white light."
+      },
+      {
+        "id": "SR-LM11",
+        "title": "민티 세린 11 · 가게 뒤 골목 · 차양 아래서 빗물을 털며",
         "shot": "upper",
         "ratio": "9:16",
-        "category": "유혹·그라비아",
+        "category": "일상 화보",
+        "serin": true,
         "tags": [
-          "KIRA",
+          "일반",
+          "세린",
           "카라선화",
-          "유혹구도"
+          "MINTY",
+          "가게 뒤 골목",
+          "멘헤라"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, a university lecturer alone in her sunlit faculty office after hours, sitting on the edge of a cluttered desk piled with graded papers with her legs tightly crossed, a fitted burgundy silk blouse with only the top button undone and buttoned below the collarbone, a hint of an opaque lace-trim camisole edge at the neckline, grey high-waisted pencil skirt, tortoiseshell glasses pushed up into her hair, tapping a red pen against her chin, sly knowing smile at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, Framed at arm's length in a narrow alley behind the shop, she shakes rain off under the awning, a puffer jacket and a short skirt, a small septum ring, a film camera strap across her chest, she stares straight into the lens, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, the arcade's blue glow."
       },
       {
-        "id": "KL-A03",
-        "title": "키라 유혹 03 · 옥상 피크닉 담요 위 고양이처럼 다가오는 니트 가디건",
+        "id": "SR-LM12",
+        "title": "민티 세린 12 · 24시 빨래방 · 셔터에 등을 대고 턱을 들고",
         "shot": "full",
         "ratio": "9:16",
-        "category": "유혹·그라비아",
+        "category": "일상 화보",
+        "serin": true,
         "tags": [
-          "KIRA",
+          "일반",
+          "세린",
           "카라선화",
-          "유혹구도"
+          "MINTY",
+          "24시 빨래방",
+          "멘헤라"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, high three-quarter angle on a sunlit rooftop picnic blanket, she prowls toward the viewer on hands and knees like a cat in an oversized black knit cardigan slipping off one shoulder over a fitted opaque black high-neck camisole and soft black lounge shorts, a tipped wicker basket of strawberries beside her right knee facing the camera, chin lowered with a sly feline smirk, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, The lens waits at the corner in a 24-hour laundromat, she backs against the shutter with her chin lifted, a blazer thrown over a band tee, double lobe hoops, a plush charm hanging from her bag, her eyes flat and unamused, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, streetlight coming through rain."
       },
       {
-        "id": "KL-A04",
-        "title": "키라 유혹 04 · 햇살 욕실 김 서린 유리에 하트 그리며 윙크",
+        "id": "SR-LM13",
+        "title": "민티 세린 13 · 밤 지하철 승강장 · 차양 아래서 빗물을 털며",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "MINTY",
+          "밤 지하철 승강장",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, Shot from slightly below her chin on a subway platform at night, she shakes rain off under the awning, a hoodie under a puffer vest, a row of helix studs, a scratched phone in a clear case, her eyes flat and unamused, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, morning light flat and grey."
+      },
+      {
+        "id": "SR-LM14",
+        "title": "민티 세린 14 · 조용한 주택가 · 연석에 앉아 무릎을 세우고",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "MINTY",
+          "조용한 주택가",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, The lens waits at the corner on a quiet residential street, she sits on the curb with both knees up, a puffer jacket and a short skirt, stacked silver ear piercings, a film camera strap across her chest, a lazy half-lidded stare, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, harsh fluorescent light from above."
+      },
+      {
+        "id": "SR-LM15",
+        "title": "민티 세린 15 · 밤 지하철 승강장 · 차가운 유리에 뺨을 대고",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "MINTY",
+          "밤 지하철 승강장",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, The flash fires from the lens on a subway platform at night, she presses her cheek to the cold window, a trench coat and a bucket hat, a single lip ring, a compact camera with a flash, her chin tucked and her eyes up, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, sodium lamps turning everything amber."
+      },
+      {
+        "id": "SR-LM17",
+        "title": "민티 세린 16 · 조용한 주택가 · 발코니 난간에 상체를 내밀고",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "MINTY",
+          "조용한 주택가",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, The lens waits at the corner on a quiet residential street, she leans out over the balcony rail, a slip dress layered over a white tee, a brow barbell, earphones looped over one ear, a bored pout, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, streetlight coming through rain."
+      },
+      {
+        "id": "SR-LM18",
+        "title": "민티 세린 17 · 지하 바 입구 · 팔짱을 끼고 골반을 틀고",
         "shot": "upper",
         "ratio": "9:16",
-        "category": "유혹·그라비아",
+        "category": "일상 화보",
+        "serin": true,
         "tags": [
-          "KIRA",
+          "일반",
+          "세린",
           "카라선화",
-          "유혹구도"
+          "MINTY",
+          "지하 바 입구",
+          "멘헤라"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, behind the frosted glass partition of a sunlit bathroom, wearing a thick opaque crimson bath towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, steam softening her silhouette as she draws a small heart in the fog with one fingertip, her eyes and lips peeking through the cleared heart, damp hair clipped up, giving the viewer a playful wink, tasteful non-explicit framing, both breasts and nipples completely hidden under the bath towel, the bath towel stays tucked firmly in place, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, The flash fires from the lens at a basement bar entrance, she folds her arms and cocks one hip, a cardigan over a knit vest and slacks, double lobe hoops, a folded umbrella still dripping, a small crooked smile, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, morning light flat and grey."
       },
       {
-        "id": "KL-A05",
-        "title": "키라 유혹 05 · 로프트 벗어둔 힐과 재킷 셔츠 걸치고 소파 팔걸이",
+        "id": "SR-LM19",
+        "title": "민티 세린 18 · 어두운 오락실 · 쪼그려 앉아 부츠 끈을 다시 묶고",
         "shot": "full",
         "ratio": "9:16",
-        "category": "유혹·그라비아",
+        "category": "일상 화보",
+        "serin": true,
         "tags": [
-          "KIRA",
+          "일반",
+          "세린",
           "카라선화",
-          "암시",
-          "유혹구도"
+          "MINTY",
+          "어두운 오락실",
+          "멘헤라"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, her heels kicked off by the door and a leather jacket tossed over a chair in a sunlit loft, she lounges over the armrest of a sofa in an oversized white shirt hanging completely unbuttoned and slipping off one shoulder over a fitted opaque crimson camisole and soft black lounge shorts, legs dangling, a flushed playful grin at the viewer, bright midday sun, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, The flash fires from the lens in a dim arcade, she crouches to retie a boot, a sailor-collar blouse tucked into pleats, stacked silver ear piercings, a compact camera with a flash, a bored pout, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, cold flash light against the dark."
       },
       {
-        "id": "KL-A06",
-        "title": "키라 유혹 06 · 햇살 계단 아래 벗어둔 힐 열린 문가",
-        "shot": "full",
-        "ratio": "9:16",
-        "category": "유혹·그라비아",
-        "tags": [
-          "KIRA",
-          "카라선화",
-          "암시",
-          "유혹구도"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, seen from the foot of a sunny staircase, her stiletto heels kicked off on the bottom step, a door left ajar at the top, she stands half-hidden in the doorway in a loose men's shirt hanging completely unbuttoned over a fitted opaque black camisole and soft crimson lounge shorts, flushed with mussed hair, biting her lip with a caught look, bright morning light, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
-      },
-      {
-        "id": "KL-A07",
-        "title": "키라 유혹 07 · 아침 택시에서 내리는 남자 블레이저 걸친 스팽글 드레스",
-        "shot": "full",
-        "ratio": "9:16",
-        "category": "유혹·그라비아",
-        "tags": [
-          "KIRA",
-          "카라선화",
-          "암시",
-          "유혹구도"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, stepping out of a taxi at a sunny curb in front of her apartment building, last night's sequined mini dress with both straps in place, an oversized men's blazer draped over her shoulders, sunglasses hiding tired eyes and a takeaway coffee in hand, low-angle full-length shot, sly guilty grin at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
-      },
-      {
-        "id": "KL-A08",
-        "title": "키라 유혹 08 · 옥상 온수 욕조에서 나오며 거품 불기",
-        "shot": "full",
-        "ratio": "9:16",
-        "category": "유혹·그라비아",
-        "tags": [
-          "KIRA",
-          "카라선화",
-          "암시",
-          "유혹구도"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, climbing out of a sunlit rooftop hot tub onto the wooden deck, wearing a fitted opaque crimson high-neck one-piece swimsuit, thick drifts of white foam clinging over it, one knee on the deck edge, droplets glittering on her legs, blowing a puff of foam off her palm toward the viewer with a grin, tasteful non-explicit fashion framing, the swimsuit stays fully in place and opaque, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
-      },
-      {
-        "id": "KL-A09",
-        "title": "키라 유혹 09 · 드레스룸 옆모습 한 발로 서서 레드 힐 신기",
-        "shot": "full",
-        "ratio": "9:16",
-        "category": "유혹·그라비아",
-        "tags": [
-          "KIRA",
-          "카라선화",
-          "속옷",
-          "유혹구도"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, side view in a sunlit walk-in closet, she balances on one foot while slipping a red stiletto heel onto her raised foot, wearing a fitted long-sleeve red satin sheath dress with a high neckline and a knee-length hem, glancing sideways at the viewer over her shoulder with a teasing pout, a row of hanging dresses behind her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
-      },
-      {
-        "id": "KL-A10",
-        "title": "키라 유혹 10 · 숲속 계곡물 원피스 수영복 차림 팔짱 끼고 윙크",
+        "id": "SR-LM20",
+        "title": "민티 세린 19 · 지하 바 입구 · 한 팔로 문을 잡고 서서",
         "shot": "upper",
         "ratio": "9:16",
-        "category": "유혹·그라비아",
+        "category": "일상 화보",
+        "serin": true,
         "tags": [
-          "KIRA",
+          "일반",
+          "세린",
           "카라선화",
-          "암시",
-          "유혹구도"
+          "MINTY",
+          "지하 바 입구",
+          "멘헤라"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, seen from slightly above, chest-deep in a sun-dappled forest river wearing a fitted opaque crimson high-neck one-piece swimsuit, arms crossed over her chest, wet hair slicked back, glistening droplets on her shoulders, smooth river stones and ferns around her, a sly wink and a playful smirk, bright midday glints on the ripples, tasteful non-explicit fashion framing, the swimsuit stays fully in place and opaque, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic"
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, Framed at arm's length at a basement bar entrance, she holds the door open with one arm, a plaid skirt and ribbed knee socks, a small septum ring, a plastic cup of iced coffee, she laughs with her head back, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, the arcade's blue glow."
+      },
+      {
+        "id": "SR-LM21",
+        "title": "민티 세린 20 · 조용한 주택가 · 볼 옆에 브이를 들고",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "MINTY",
+          "조용한 주택가",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, The flash fires from the lens on a quiet residential street, she holds up two fingers beside her cheek, a sailor-collar blouse tucked into pleats, a row of helix studs, a bag of convenience store snacks, her expression blank and soft, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, a vending machine's white light."
+      },
+      {
+        "id": "SR-LM22",
+        "title": "민티 세린 21 · 어두운 오락실 · 유리문에 머리를 기대고",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "MINTY",
+          "어두운 오락실",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, Shot from above on the stairs in a dim arcade, she tips her head back against the glass door, a plaid skirt and ribbed knee socks, stacked silver ear piercings, a folded umbrella still dripping, she stares straight into the lens, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, cold flash light against the dark."
+      },
+      {
+        "id": "SR-LM23",
+        "title": "민티 세린 22 · 빈티지 옷가게 · 돌아서며 무표정하게 뒤를 보고",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "MINTY",
+          "빈티지 옷가게",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, A fisheye lens close in in a vintage clothing store, she looks back mid-turn with a flat stare, a pinafore dress with a ribbon tie, a single lip ring, a shopping bag on her wrist, a small crooked smile, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, a neon sign washing her red."
+      },
+      {
+        "id": "SR-LM24",
+        "title": "민티 세린 23 · 어두운 오락실 · 유리문에 머리를 기대고",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "MINTY",
+          "어두운 오락실",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, Shot from above on the stairs in a dim arcade, she tips her head back against the glass door, a blazer thrown over a band tee, a small septum ring, a lollipop between her fingers, her cheeks flushed from the cold, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, headlights sweeping past."
+      },
+      {
+        "id": "SR-LM25",
+        "title": "민티 세린 24 · 빈티지 옷가게 · 팔짱을 끼고 골반을 틀고",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "카라선화",
+          "MINTY",
+          "빈티지 옷가게",
+          "멘헤라"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, Framed from the side in a vintage clothing store, she folds her arms and cocks one hip, a blazer thrown over a band tee, a row of helix studs, a lollipop between her fingers, her eyes bright behind the flash, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, a neon sign washing her red."
       }
     ],
     "others": [
@@ -15187,6 +16127,346 @@ const PROMPT_CATALOG = {
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a curvy early-20s woman with long wavy lavender hair, soft bangs and violet eyes, small pearl earrings, clear porcelain skin, narrow waist and full bust, tilted POV from below, she sinks back into a pile of fluffy cushions on a window bench, nibbling the cuff of her sweater sleeve with a shy smile, eyes glistening and half closed, deep pink blush, the satin ribbon at her sweater collar loosened while the sweater stays fully closed, her knees drawn up under a soft throw blanket, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with violet accent shadows, limited monochrome and violet color palette"
       }
+    ],
+    "kira": [
+      {
+        "id": "KL01",
+        "title": "[키라 01] 크림슨 · 오프숄더 니트 & 카페 창가 (시그니처)",
+        "category": "KIRA 선화 (12)",
+        "shot": "upper",
+        "ratio": "9:16 (Portrait)",
+        "loraPriority": "core",
+        "tags": [
+          "KIRA",
+          "크림슨",
+          "글래머",
+          "카페",
+          "예쁜선화"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, wearing a tight black off-shoulder ribbed knit top accentuating her curvy bust, holding a crimson-red iced drink at a sunlit modern cafe window, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+      },
+      {
+        "id": "KL02",
+        "title": "[키라 02] 코발트 블루 · 크롭탑 & 하이웨이스트 쇼츠 (전신)",
+        "category": "KIRA 선화 (12)",
+        "shot": "full",
+        "ratio": "9:16 (Portrait)",
+        "loraPriority": "core",
+        "tags": [
+          "KIRA",
+          "코발트블루",
+          "전신",
+          "S라인",
+          "예쁜선화"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, bare long legs, wearing a tight white cropped halter top, ultra-short black leather shorts, and heeled ankle boots, standing confidently beside a glowing cobalt-blue neon storefront with cobalt-blue painted nails, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+      },
+      {
+        "id": "KL03",
+        "title": "[키라 03] 네온 라임 · 오버사이즈 재킷 오픈 & 클로즈업",
+        "category": "KIRA 선화 (12)",
+        "shot": "closeup",
+        "ratio": "9:16 (Portrait)",
+        "loraPriority": "core",
+        "tags": [
+          "KIRA",
+          "네온라임",
+          "클로즈업",
+          "걸크러시",
+          "예쁜선화"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, confident half-smirk, wearing an unzipped black moto jacket over a fitted low-cut white tank top, holding translucent acid-lime sunglasses near her lips with neon-lime nails, clean ink contours with acid-lime accent shadows, limited monochrome and acid-lime color palette"
+      },
+      {
+        "id": "KL04",
+        "title": "[키라 04] 루비 레드 · 블랙 슬립 미니드레스 (라운지 바)",
+        "category": "KIRA 선화 (12)",
+        "shot": "upper",
+        "ratio": "9:16 (Portrait)",
+        "loraPriority": "core",
+        "tags": [
+          "KIRA",
+          "루비레드",
+          "드레스",
+          "팜므파탈",
+          "예쁜선화"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, red matte lipstick, wearing a sleek fitted black satin slip dress with a deep sweetheart neckline and silver drop earrings, seated at a minimalist bar counter holding a ruby-red cocktail glass, clean ink contours with ruby-red accent shadows, limited monochrome and ruby-red color palette"
+      },
+      {
+        "id": "KL05",
+        "title": "[키라 05] 일렉트릭 옐로우 · 스포츠카 후드 기대기 (글래머)",
+        "category": "KIRA 선화 (12)",
+        "shot": "full",
+        "ratio": "9:16 (Portrait)",
+        "loraPriority": "core",
+        "tags": [
+          "KIRA",
+          "옐로우",
+          "스포츠카",
+          "전신",
+          "예쁜선화"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, bare long legs, wearing a cropped black leather racing jacket over a tight white ribbed bralette and high-waisted black mini skirt, leaning back against a matte-black sports car with bright yellow brake calipers, clean ink contours with electric-yellow accent shadows, limited monochrome and electric-yellow color palette"
+      },
+      {
+        "id": "KL06",
+        "title": "[키라 06] 네온 마젠타 · 루프탑 유리 난간 (바람결)",
+        "category": "KIRA 선화 (12)",
+        "shot": "upper",
+        "ratio": "9:16 (Portrait)",
+        "loraPriority": "core",
+        "tags": [
+          "KIRA",
+          "마젠타",
+          "루프탑",
+          "상반신",
+          "예쁜선화"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, hair blowing lightly in the breeze, wearing a fitted sleeveless charcoal turtleneck crop top and black pleated mini skirt, leaning against a penthouse glass railing with neon-magenta city signs blurred below, clean ink contours with neon-magenta accent shadows, limited monochrome and neon-magenta color palette"
+      },
+      {
+        "id": "KL07",
+        "title": "[키라 07] 아이스 시안 · 홀터 캐미솔 & 데님 숏팬츠 (여름)",
+        "category": "KIRA 선화 (12)",
+        "shot": "full",
+        "ratio": "9:16 (Portrait)",
+        "loraPriority": "core",
+        "tags": [
+          "KIRA",
+          "시안",
+          "여름",
+          "비치",
+          "예쁜선화"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, wearing a completely unbuttoned white linen shirt hanging open over a fitted opaque matte-black halter camisole, and frayed denim shorts, standing along a sunlit white coastal boardwalk overlooking bright cyan ocean water, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with electric-cyan accent shadows, limited monochrome and electric-cyan color palette"
+      },
+      {
+        "id": "KL08",
+        "title": "[키라 08] 비비드 오렌지 · 90도 측면 프로필 (턱선·볼륨)",
+        "category": "KIRA 선화 (12)",
+        "shot": "closeup",
+        "ratio": "9:16 (Portrait)",
+        "loraPriority": "core",
+        "tags": [
+          "KIRA",
+          "오렌지",
+          "측면",
+          "프로필",
+          "예쁜선화"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, showcasing her delicate nose bridge, sharp jawline, silver ear piercings, and curvy silhouette in a tight white ribbed sleeveless turtleneck, vivid neon-orange sky gradient strip behind her, clean ink contours with neon-orange accent shadows, limited monochrome and neon-orange color palette"
+      },
+      {
+        "id": "KL09",
+        "title": "[키라 09] 에메랄드 그린 · 화이트 셔츠 단추 살짝 푼 오피스",
+        "category": "KIRA 선화 (12)",
+        "shot": "upper",
+        "ratio": "9:16 (Portrait)",
+        "loraPriority": "core",
+        "tags": [
+          "KIRA",
+          "에메랄드",
+          "오피스",
+          "셔츠",
+          "예쁜선화"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, wearing a crisp white button-down shirt with the top two buttons undone showing collarbone, buttoned below the chest over a black lace-trim camisole, and a high-waisted black pencil skirt, holding emerald-green framed glasses by a sunlit office window, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+      },
+      {
+        "id": "KL10",
+        "title": "[키라 10] 딥 바이올렛 · LP 레코드 & 소파 앉은 자세",
+        "category": "KIRA 선화 (12)",
+        "shot": "full",
+        "ratio": "9:16 (Portrait)",
+        "loraPriority": "core",
+        "tags": [
+          "KIRA",
+          "바이올렛",
+          "앉은자세",
+          "레코드",
+          "예쁜선화"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, legs crossed gracefully, wearing a sleek black off-shoulder bodysuit and sheer black tights, lounging on a white leather sofa holding a neon-violet vinyl record sleeve, clean ink contours with neon-violet accent shadows, limited monochrome and neon-violet color palette"
+      },
+      {
+        "id": "KL11",
+        "title": "[키라 11] 골드 앰버 · 갤러리 백리스 드레스 (뒤돌아보기)",
+        "category": "KIRA 선화 (12)",
+        "shot": "full",
+        "ratio": "9:16 (Portrait)",
+        "loraPriority": "core",
+        "tags": [
+          "KIRA",
+          "골드",
+          "후면",
+          "드레스",
+          "예쁜선화"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, glancing smoothly over her shoulder at the viewer, wearing a sleek backless black halter mini dress and metallic gold heels in a stark white gallery, limited pop-art color palette with luminous gold-amber accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+      },
+      {
+        "id": "KL12",
+        "title": "[키라 12] 핫 핑크 · 정면 바스트업 스튜디오 (도발적 시선)",
+        "category": "KIRA 선화 (12)",
+        "shot": "closeup",
+        "ratio": "9:16 (Portrait)",
+        "loraPriority": "core",
+        "tags": [
+          "KIRA",
+          "핫핑크",
+          "바스트업",
+          "스튜디오",
+          "예쁜선화"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, cool alluring gaze with a subtle smirk, wearing a fitted black sweetheart-neck corset top and silver cross pendant, stark white studio background with a bold hot-pink graphic stripe, clean ink contours with hot-pink accent shadows, limited monochrome and hot-pink color palette"
+      },
+      {
+        "id": "KL-A01",
+        "title": "키라 유혹 01 · 할로윈 거리 축제 레드 미니 드레스 악마 코스프레 & 호박",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "KIRA",
+          "카라선화",
+          "유혹구도",
+          "예쁜선화"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, devil cosplay at a sunny outdoor Halloween street festival, red latex halter mini dress with its hem resting at mid-thigh, tiny black horns, small bat wings, fishnet tights and knee-high boots, one boot planted on a stack of carved pumpkins, leaning on a long pitchfork prop with a playful grin at the viewer, orange paper lanterns and bunting overhead, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+      },
+      {
+        "id": "KL-A02",
+        "title": "키라 유혹 02 · 방과 후 교수 연구실 책상 걸터앉은 실크 블라우스 강사",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "KIRA",
+          "카라선화",
+          "유혹구도",
+          "예쁜선화"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, a university lecturer alone in her sunlit faculty office after hours, sitting on the edge of a cluttered desk piled with graded papers with her legs tightly crossed, a fitted burgundy silk blouse with only the top button undone and buttoned below the collarbone, a hint of an opaque lace-trim camisole edge at the neckline, grey high-waisted pencil skirt, tortoiseshell glasses pushed up into her hair, tapping a red pen against her chin, sly knowing smile at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+      },
+      {
+        "id": "KL-A03",
+        "title": "키라 유혹 03 · 옥상 피크닉 담요 위 고양이처럼 다가오는 니트 가디건",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "KIRA",
+          "카라선화",
+          "유혹구도",
+          "예쁜선화"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, high three-quarter angle on a sunlit rooftop picnic blanket, she prowls toward the viewer on hands and knees like a cat in an oversized black knit cardigan slipping off one shoulder over a fitted opaque black high-neck camisole and soft black lounge shorts, a tipped wicker basket of strawberries beside her right knee facing the camera, chin lowered with a sly feline smirk, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+      },
+      {
+        "id": "KL-A04",
+        "title": "키라 유혹 04 · 햇살 욕실 김 서린 유리에 하트 그리며 윙크",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "KIRA",
+          "카라선화",
+          "유혹구도",
+          "예쁜선화"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, behind the frosted glass partition of a sunlit bathroom, wearing a thick opaque crimson bath towel wrapped snugly around her body from her armpits down to her knees and tucked firmly under both arms like a strapless dress, steam softening her silhouette as she draws a small heart in the fog with one fingertip, her eyes and lips peeking through the cleared heart, damp hair clipped up, giving the viewer a playful wink, tasteful non-explicit framing, both breasts and nipples completely hidden under the bath towel, the bath towel stays tucked firmly in place, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+      },
+      {
+        "id": "KL-A05",
+        "title": "키라 유혹 05 · 로프트 벗어둔 힐과 재킷 셔츠 걸치고 소파 팔걸이",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "KIRA",
+          "카라선화",
+          "암시",
+          "유혹구도",
+          "예쁜선화"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, her heels kicked off by the door and a leather jacket tossed over a chair in a sunlit loft, she lounges over the armrest of a sofa in an oversized white shirt hanging completely unbuttoned and slipping off one shoulder over a fitted opaque crimson camisole and soft black lounge shorts, legs dangling, a flushed playful grin at the viewer, bright midday sun, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+      },
+      {
+        "id": "KL-A06",
+        "title": "키라 유혹 06 · 햇살 계단 아래 벗어둔 힐 열린 문가",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "KIRA",
+          "카라선화",
+          "암시",
+          "유혹구도",
+          "예쁜선화"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, seen from the foot of a sunny staircase, her stiletto heels kicked off on the bottom step, a door left ajar at the top, she stands half-hidden in the doorway in a loose men's shirt hanging completely unbuttoned over a fitted opaque black camisole and soft crimson lounge shorts, flushed with mussed hair, biting her lip with a caught look, bright morning light, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+      },
+      {
+        "id": "KL-A07",
+        "title": "키라 유혹 07 · 아침 택시에서 내리는 남자 블레이저 걸친 스팽글 드레스",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "KIRA",
+          "카라선화",
+          "암시",
+          "유혹구도",
+          "예쁜선화"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, stepping out of a taxi at a sunny curb in front of her apartment building, last night's sequined mini dress with both straps in place, an oversized men's blazer draped over her shoulders, sunglasses hiding tired eyes and a takeaway coffee in hand, low-angle full-length shot, sly guilty grin at the viewer, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+      },
+      {
+        "id": "KL-A08",
+        "title": "키라 유혹 08 · 옥상 온수 욕조에서 나오며 거품 불기",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "KIRA",
+          "카라선화",
+          "암시",
+          "유혹구도",
+          "예쁜선화"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, climbing out of a sunlit rooftop hot tub onto the wooden deck, wearing a fitted opaque crimson high-neck one-piece swimsuit, thick drifts of white foam clinging over it, one knee on the deck edge, droplets glittering on her legs, blowing a puff of foam off her palm toward the viewer with a grin, tasteful non-explicit fashion framing, the swimsuit stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+      },
+      {
+        "id": "KL-A09",
+        "title": "키라 유혹 09 · 드레스룸 옆모습 한 발로 서서 레드 힐 신기",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "KIRA",
+          "카라선화",
+          "속옷",
+          "유혹구도",
+          "예쁜선화"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, side view in a sunlit walk-in closet, she balances on one foot while slipping a red stiletto heel onto her raised foot, wearing a fitted long-sleeve red satin sheath dress with a high neckline and a knee-length hem, glancing sideways at the viewer over her shoulder with a teasing pout, a row of hanging dresses behind her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+      },
+      {
+        "id": "KL-A10",
+        "title": "키라 유혹 10 · 숲속 계곡물 원피스 수영복 차림 팔짱 끼고 윙크",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "KIRA",
+          "카라선화",
+          "암시",
+          "유혹구도",
+          "예쁜선화"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, solid pure white background with subtle hand-drawn accent lines, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, seen from slightly above, chest-deep in a sun-dappled forest river wearing a fitted opaque crimson high-neck one-piece swimsuit, arms crossed over her chest, wet hair slicked back, glistening droplets on her shoulders, smooth river stones and ferns around her, a sly wink and a playful smirk, bright midday glints on the ripples, tasteful non-explicit fashion framing, the swimsuit stays fully in place and opaque, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+      }
     ]
   },
   "cinematic": {
@@ -15807,183 +17087,6 @@ const PROMPT_CATALOG = {
           "옆얼굴"
         ],
         "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera takes the corner seat at her eyeline, Jane Doe, mature female, adult woman, grey hair, long hair, animal ears, red eyes, turning her face to the window with a cup at her lips, a sharp jacket and a thin shirt beneath, coral-orange in the cup and along the frame while the street outside is left white, tasteful non-explicit framing, every garment stays fully in place and opaque, loose colored pencil contour lines with visible paper grain and soft graphite shading."
-      }
-    ]
-  },
-  "t4444": {
-    "eve": [
-      {
-        "id": "SR-TT08",
-        "title": "이브 (EVE) t4444 08 · 클럽 계단을 내려오다 멈춘",
-        "shot": "full",
-        "ratio": "2:3 (832×1248)",
-        "category": "일상 화보",
-        "serin": true,
-        "tags": [
-          "일반",
-          "세린",
-          "t4444작가체",
-          "EVE",
-          "계단",
-          "클럽",
-          "밤",
-          "와이드"
-        ],
-        "body": "A wide low view up a narrow club staircase, Eve, a 27-year-old lounge singer with deep burgundy waves, cat-like amber eyes, a black velvet choker and a curvy hourglass figure with a full bust and a narrow waist, pauses halfway down with one hand on the rail and a fur stole over one arm, the lit bar below her a wash of amber and deep green in loose brushstrokes, tasteful non-explicit framing, every garment stays fully in place and opaque, masterpiece, very aesthetic."
-      },
-      {
-        "id": "SR-TT17",
-        "title": "이브 (EVE) t4444 17 · 호텔 엘리베이터 문이 열린 순간",
-        "shot": "full",
-        "ratio": "2:3 (832×1248)",
-        "category": "일상 화보",
-        "serin": true,
-        "tags": [
-          "일반",
-          "세린",
-          "t4444작가체",
-          "EVE",
-          "엘리베이터",
-          "호텔",
-          "밤",
-          "전신"
-        ],
-        "body": "From inside a mirrored elevator as the doors part, Eve, a 27-year-old lounge singer with deep burgundy waves, cat-like amber eyes, a black velvet choker and a curvy hourglass figure with a full bust and a narrow waist, stands with one hand on the frame and a coat over her arm, a short dress and high heels, the lit corridor stretching away in flat warm strokes, tasteful non-explicit framing, every garment stays fully in place and opaque, masterpiece, very aesthetic."
-      },
-      {
-        "id": "SR-TT23",
-        "title": "이브 (EVE) t4444 23 · 옥상 난간에 기대 도시를 보며",
-        "shot": "full",
-        "ratio": "2:3 (832×1248)",
-        "category": "일상 화보",
-        "serin": true,
-        "tags": [
-          "일반",
-          "세린",
-          "t4444작가체",
-          "EVE",
-          "옥상",
-          "난간",
-          "밤",
-          "와이드"
-        ],
-        "body": "A wide level view along a rooftop parapet at night, Eve, a 27-year-old lounge singer with deep burgundy waves, cat-like amber eyes, a black velvet choker and a curvy hourglass figure with a full bust and a narrow waist, leans on the rail with a glass in one hand and her coat open, the city lights scattered into rough dabs of gold and blue below her, tasteful non-explicit framing, every garment stays fully in place and opaque, masterpiece, very aesthetic."
-      },
-      {
-        "id": "SR-TT25",
-        "title": "이브 (EVE) t4444 25 · 유리잔 너머로 미소",
-        "shot": "closeup",
-        "ratio": "2:3 (832×1248)",
-        "category": "일상 화보",
-        "serin": true,
-        "tags": [
-          "일반",
-          "세린",
-          "t4444작가체",
-          "EVE",
-          "유리잔",
-          "미소",
-          "클로즈업",
-          "시선"
-        ],
-        "body": "Framed close on her face with the rim of a glass across the lower frame, Eve, a 27-year-old lounge singer with deep burgundy waves, cat-like amber eyes, a black velvet choker and a curvy hourglass figure with a full bust and a narrow waist, smiling with her eyes over the amber surface, the bar behind painted into a soft blurred haze, tasteful non-explicit framing, every garment stays fully in place and opaque, masterpiece, very aesthetic."
-      }
-    ],
-    "noel": [
-      {
-        "id": "SR-TT34",
-        "title": "노엘 (NOEL) t4444 09 · 귀마개를 끼우며",
-        "shot": "closeup",
-        "ratio": "2:3 (832×1248)",
-        "category": "일상 화보",
-        "serin": true,
-        "tags": [
-          "일반",
-          "세린",
-          "t4444작가체",
-          "NOEL",
-          "귀마개",
-          "귀",
-          "클로즈업",
-          "손"
-        ],
-        "body": "Framed close at her ear from the side, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, fitting a small earplug with one finger, her wrist and the cuff of a sleeve in sharp focus, the rest flowing into grey paint, tasteful non-explicit framing, every garment stays fully in place and opaque, masterpiece, very aesthetic."
-      },
-      {
-        "id": "SR-TT37",
-        "title": "노엘 (NOEL) t4444 12 · 손가락으로 건반을 짚은",
-        "shot": "closeup",
-        "ratio": "2:3 (832×1248)",
-        "category": "일상 화보",
-        "serin": true,
-        "tags": [
-          "일반",
-          "세린",
-          "t4444작가체",
-          "NOEL",
-          "건반",
-          "손가락",
-          "클로즈업",
-          "손"
-        ],
-        "body": "Framed close on one hand above the keys, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, with a single finger pressing a note and the sleeve fallen to her elbow, the polished wood and ivory painted with visible brush lines, tasteful non-explicit framing, every garment stays fully in place and opaque, masterpiece, very aesthetic."
-      },
-      {
-        "id": "SR-TT38",
-        "title": "노엘 (NOEL) t4444 13 · 비 오는 거리에서 악보를 품에",
-        "shot": "full",
-        "ratio": "2:3 (832×1248)",
-        "category": "일상 화보",
-        "serin": true,
-        "tags": [
-          "일반",
-          "세린",
-          "t4444작가체",
-          "NOEL",
-          "거리",
-          "비",
-          "악보",
-          "저녁"
-        ],
-        "body": "From across a wet pavement at hip height, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, runs with a folder of scores hugged to her chest and her coat over her head, the streetlamps breaking into painted pools of amber at her feet, tasteful non-explicit framing, every garment stays fully in place and opaque, masterpiece, very aesthetic."
-      },
-      {
-        "id": "SR-TT43",
-        "title": "노엘 (NOEL) t4444 18 · 머그잔에 입술을 대고",
-        "shot": "closeup",
-        "ratio": "2:3 (832×1248)",
-        "category": "일상 화보",
-        "serin": true,
-        "tags": [
-          "일반",
-          "세린",
-          "t4444작가체",
-          "NOEL",
-          "머그잔",
-          "입술",
-          "클로즈업",
-          "아침"
-        ],
-        "body": "Framed close at eye level, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, with her lips at a chipped mug and her eyes on the viewer, steam softening the frame, a blanket around her shoulders and nothing else in focus, tasteful non-explicit framing, every garment stays fully in place and opaque, masterpiece, very aesthetic."
-      },
-      {
-        "id": "SR-TT48",
-        "title": "노엘 (NOEL) t4444 23 · 계단 난간에 기대 악보를 넘기며",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "category": "일상 화보",
-        "serin": true,
-        "tags": [
-          "일반",
-          "세린",
-          "t4444작가체",
-          "NOEL",
-          "계단",
-          "난간",
-          "악보",
-          "실내"
-        ],
-        "body": "From a step below at shoulder height, Noel, a 25-year-old pianist with short platinum-silver curls, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, leans on a stair rail with a score open in one hand and her chin on the other, a coat over a short dress, the stairwell painted in flat pale strokes, tasteful non-explicit framing, every garment stays fully in place and opaque, masterpiece, very aesthetic."
       }
     ]
   }

@@ -50,8 +50,7 @@ const SECTIONS = {
   },
   lineart: {
     ...LINEART_ACTORS,
-    others: { title: "Others (선화)", summary: "원색 팝아트 포인트 · 다른 인물" },
-    kira: { title: "KIRA (기존 선화)", summary: "흑발과 실버 이너컬러 · 적안" }
+    others: { title: "Others (선화)", summary: "원색 팝아트 포인트 · 다른 인물" }
   },
   prettyline: {
     noa: {
@@ -64,6 +63,7 @@ const SECTIONS = {
       summary: "플래티넘 롱직모 · 에메랄드 그린 · 화이트 3색 선화 모델",
       tip: "베라 전용 화이트 3색 선화 프롬프트입니다. 마스터피스 0.9 / 멜랑콜리 0.8 / 모치즈키 0.7 · 2:3 (1.0 MP) 세팅에 맞춰져 있습니다."
     },
+    kira: { title: "키라 (KIRA)", summary: "흑발 롱보브와 실버 이너컬러 · 크림슨 포인트" },
     random: { title: "랜덤 캐릭터", summary: "화이트 배경 3색 선화 · 다양한 헤어/포인트 컬러 조합" }
   },
   cinematic: {
@@ -78,10 +78,6 @@ const SECTIONS = {
     reze: { title: "레제", summary: "색연필선화 · 거리 일상" },
     jane: { title: "제인 도", summary: "색연필선화 · 골목 일상" }
   },
-  t4444: {
-    eve: { title: "이브 (EVE)", summary: "t4444 작가체 · 무대 뒤 일상" },
-    noel: { title: "노엘 (NOEL)", summary: "t4444 작가체 · 연습실 일상" }
-  }
 };
 
 const WORK_STYLES = ["cinematic", "anime"];
@@ -201,18 +197,19 @@ const STYLE_RECIPES = {
     ],
     tip: "트리거 워드 Colorful Line Art를 맨 앞에 두고, partially colored, color trace, clean white paper background로 여백을 살립니다. 네거티브는 쓰지 않습니다."
   },
-  t4444: {
-    label: "t4444작가체",
-    title: "Krea 2 Turbo · t4444 (Shiiro's Styles) 세팅",
+  rofan: {
+    label: "로판웹툰체",
+    title: "Krea 2 · irt_5433 (로판/웹툰체) 세팅",
     items: [
-      { k: "확산 모델", v: "애니반실사(Krea2)_공식터보_NVFP4.safetensors (또는 무검열터보)" },
-      { k: "화풍 LoRA", v: "t4444-krea-2-base-epoch-10.safetensors (1.00)" },
-      { k: "화질미감강화_마스터피스", v: "0.80 ~ 1.00" },
-      { k: "감성색감_멜랑콜리", v: "0.30 ~ 0.50" },
-      { k: "스텝 / CFG / 샘플러", v: "8 steps · CFG 1.0 · euler / simple · Clip Skip 2" },
+      { k: "베이스 모델", v: "애니반실사(Krea2)_무검열터보_다시와.safetensors" },
+      { k: "트리거", v: "@irt_5433, irt_5433 style" },
+      { k: "화풍 LoRA", v: "irt_5433 style Krea2 v1 EP8 (0.8 ~ 1.0 · 단독 0.9 ~ 1.0)" },
+      { k: "화질미감강화_마스터피스", v: "0.8 ~ 1.0" },
+      { k: "감성색감_멜랑콜리", v: "0.0 ~ 0.3" },
+      { k: "Shift / 스텝", v: "Shift 6.0 · 8 steps · CFG 1.0 · euler / simple" },
       { k: "해상도", v: "2:3 (832×1248) · 1.0 MP" }
     ],
-    tip: "트리거 워드 없이 카메라부터 쓰는 자연어 서술에 회화적 배경 묘사를 더하고, 문장 끝을 masterpiece, very aesthetic.로 맺습니다. 네거티브는 쓰지 않습니다."
+    tip: "트리거 @irt_5433, irt_5433 style로 시작하고 soft rofan manhwa illustration, delicate cel shading, luminous anime eyes를 고정합니다. 네거티브는 쓰지 않습니다."
   }
 };
 

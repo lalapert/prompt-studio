@@ -25,9 +25,9 @@
 | **`1500` step** | 매우 높음 | 보통 | `0.50 ~ 0.60` | Raw 모델 또는 단일 LoRA 정면/상반신 선명한 화보용 |
 | **`1750` step** | 과적합 경계 | 낮음 (정면 굳음) | `0.45 ~ 0.55` (Turbo 비추천) | Raw 모델 단독 사용 시에만 권장. Turbo + 타 LoRA 중첩 시 눈 밑 번짐·피부 얼룩 발생 |
 
-## 3. 신규 2화풍 LoRA 조합 수치 (Krea 2)
+## 3. 세린 전용 화풍 LoRA 조합 수치 (Krea 2)
 
-세린 전용 카탈로그의 `colorline` · `t4444`는 아래 공통 베이스 위에서 2~3개 LoRA만 조합한다. (2026-12-05 사용자 결정으로 `ukii`/`44_UKIi` LoRA와 보너스 믹스는 쓰지 않는다.) 아무 조합에서나 `prompt_enhance: false`를 유지한다.
+세린 전용 카탈로그의 `colorline` · `rofan`(irt_5433)은 아래 공통 베이스 위에서 2~3개 LoRA만 조합한다. (2026-12-05 사용자 결정으로 `ukii`/`44_UKIi` LoRA와 보너스 믹스는 쓰지 않고, `t4444`는 폐기했다.) 아무 조합에서나 `prompt_enhance: false`를 유지한다.
 
 - **공통 베이스**: `애니반실사(Krea2)_공식터보_NVFP4.safetensors` (또는 `애니반실사(Krea2)_무검열터보_다시와.safetensors`)
 - **CLIP / VAE**: `qwen3vl_4b_fp8_scaled.safetensors` · `애니(Anima)전용_색감보정VAE.safetensors`
@@ -37,16 +37,16 @@
 | 화풍 | LoRA 조합 (적용 순서) | 강도 | 프롬프트 규격 |
 | :--- | :--- | :--- | :--- |
 | **색연필선화 (`colorline`)** — 하윤·다인 + 마키마·레제·제인 도 | 1. `Colorful_Line_Art_Krea2.safetensors`<br>2. `화질미감강화_마스터피스`<br>3. `감성색감_멜랑콜리` | **1.00**<br>**0.80 ~ 1.00**<br>**0.00 ~ 0.30** (`0.30` 권장 · 여백 극대화 시 OFF) | 트리거 워드 `Colorful Line Art`를 맨 앞에, `partially colored, color trace, clean white paper background`로 여백 유지. 네거티브 없음 |
-| **t4444 작가체 (`t4444`)** — 이브·노엘 전용 | 1. `t4444-krea-2-base-epoch-10.safetensors`<br>2. `화질미감강화_마스터피스`<br>3. `감성색감_멜랑콜리` | **1.00**<br>**0.80 ~ 1.00**<br>**0.30 ~ 0.50** | 트리거 없음. 카메라 퍼스트 + 회화적 배경/무드 묘사, `masterpiece, very aesthetic.`로 마무리. 네거티브 없음 |
+| **로판웹툰체 (`rofan`)** — 이브·노엘 전용 | 1. `irt_5433 style Krea2 v1 EP8.safetensors` ([Civitai](https://civitai.com/models/2688386/irt5433-style-animakrea2))<br>2. `화질미감강화_마스터피스`<br>3. `감성색감_멜랑콜리` | **0.8 ~ 1.0** (단독 **0.9 ~ 1.0**)<br>**0.8 ~ 1.0**<br>**0.0 ~ 0.3** | 트리거 `@irt_5433, irt_5433 style` + `soft rofan manhwa illustration, delicate cel shading, luminous anime eyes`로 시작. `Shift 6.0`(또는 Krea2 Turbo 8 steps · CFG 1.0 · euler/simple). 네거티브 없음 |
 
 - **실측 최적값 (2026-12-05, 40장 테스트)**:
   - **색연필선화**: 마스터피스 `0.8 ~ 1.0`, 멜랑콜리 `0.0 ~ 0.3`(`0.3` 권장, 여백을 최대로 살릴 때 OFF), 색연필 LoRA `1.0`.
-  - **t4444**: 마스터피스 `0.8 ~ 1.0`, 멜랑콜리 `0.3 ~ 0.5`, t4444 LoRA `1.0`. `t4444`를 `1.3` 이상 올리면 피부가 기름지고 플라스틱 광택이 과해진다.
-- **주의**: 두 화풍 모두 8스텝 Turbo 기준이라 LoRA 합산 강도가 2.6을 넘으면 선이 뭉개지고 색이 탄다. 색연필선화에서 여백이 흐려지면 멜랑콜리를 먼저 끄고, 그래도 안 되면 마스터피스를 0.80까지 내린다.
+  - **로판웹툰체(irt_5433)**: 마스터피스 `0.8 ~ 1.0`, 멜랑콜리 `0.0 ~ 0.3`, irt_5433 LoRA `0.8 ~ 1.0`(단독 `0.9 ~ 1.0`), `Shift 6.0`. 로판/웹툰 특유의 부드러운 셀 음영과 큰 눈이 살아나고, `1.0`을 넘기면 얼굴이 웹툰 표지처럼 납작해지므로 캐릭터 LoRA와 겹칠 때는 `0.9`부터 확인한다.
+- **주의**: 두 화풍 모두 Turbo 기준이라 LoRA 합산 강도가 2.6을 넘으면 선이 뭉개지고 색이 탄다. 색연필선화에서 여백이 흐려지면 멜랑콜리를 먼저 끄고, 그래도 안 되면 마스터피스를 0.80까지 내린다.
 
 ## 4. 실사 AI 인플루언서 — `실사 무검열터포 리얼포토` (2026-12-05 사용자 확정)
 
-인플루언서풍 실사 컷(일상 스냅·거울 셀카·OOTD·밤 플래시)을 뽑는 전용 조합이다. 위 3장의 2화풍(색연필선화·t4444)과 별개로, 실사 전용 모델·LoRA만 쓴다.
+인플루언서풍 실사 컷(일상 스냅·거울 셀카·OOTD·밤 플래시)을 뽑는 전용 조합이다. 위 3장의 세린 전용 화풍(색연필선화·로판웹툰체)과 별개로, 실사 전용 모델·LoRA만 쓴다.
 
 - **모델**: `krea2_turbo_1.0.safetensors` (`realistic photography - Krea 2 Turbo`, [Civitai](https://civitai.com/models/3014611/realistic-photography?modelVersionId=3421775))
 - **베이스 · 샘플러**: `Krea 2 Turbo` · CLIP `qwen3vl_4b_fp8_scaled.safetensors` · `steps: 8`, `cfg: 1.0`, `euler` / `simple` · `prompt_enhance: false`
