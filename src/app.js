@@ -118,6 +118,9 @@ const SHOT_LABELS = {
 
 const STORAGE_KEYS = {
   navigation: "sera_studio_nav_v3",
+  wallpaperNavigation: "sera_studio_wallpaper_nav_v1",
+  catalogReturn: "sera_studio_catalog_return_v1",
+  page: "sera_studio_page_v1",
   models: "sera_studio_models_v1",
   prompts: "sera_studio_custom_prompts_v3",
   checked: "sera_studio_checked_v2",
@@ -125,6 +128,13 @@ const STORAGE_KEYS = {
   serin: "sera_studio_serin_v1",
   serinGeneral: "sera_studio_serin_general_v1"
 };
+
+const WALLPAPER_PURPOSE_FILTERS = [
+  ["all", "전체"],
+  ["mobile", "모바일 9:16"],
+  ["desktop", "PC·태블릿 16:9"],
+  ["photobook", "화보집 2:3"]
+];
 
 const STYLE_RECIPES = {
   semireal: {
@@ -255,9 +265,12 @@ const STYLE_RECIPES = {
 const state = {
   style: "semireal",
   section: "sera",
+  page: "catalog",
   adult: false,
   serinOnly: false,
   lastSections: {},
+  lastWallpaperSections: {},
+  catalogReturn: null,
   filter: "all",
   search: "",
   lastRandomPromptId: null,
@@ -265,6 +278,33 @@ const state = {
   customPrompts: [],
   checked: {}
 };
+
+function isWallpaperPage() {
+  return state.page === "wallpaper";
+}
+
+function getWallpaperSections(style = state.style) {
+  const groups = WALLPAPER_CATALOG[style];
+  if (!groups) return {};
+  const sections = {};
+  for (const [id, list] of Object.entries(groups)) {
+    if (!list.length) continue;
+    const meta = WALLPAPER_CHARACTERS[style]?.[id] ?? {};
+    const sets = [...new Set(list.map(card => card.setName))];
+    sections[id] = {
+      title: `${meta.title ?? id} · ${list.length}장`,
+      summary: meta.summary ?? "",
+      sets,
+      count: list.length,
+      tip: `추천 세트 ${sets.length}개 · ${sets.join(", ")}`
+    };
+  }
+  return sections;
+}
+
+function getWallpaperPrompts(style = state.style, section = state.section) {
+  return WALLPAPER_CATALOG[style]?.[section] ?? [];
+}
 
 function workId(title) {
   return "work:" + title.normalize("NFC").trim().replace(/\s+/g, " ").toLowerCase();
@@ -318,6 +358,7 @@ function getGeneralSerinSections(style) {
 }
 
 function getSections(style, includeOtherStyles = false) {
+  if (isWallpaperPage() && !includeOtherStyles) return getWallpaperSections(style);
   if (state.adult && state.serinOnly && !includeOtherStyles) return getSerinSections(style);
   if (!state.adult && state.serinOnly && !includeOtherStyles) return getGeneralSerinSections(style);
   const adultOnly = state.adult && !includeOtherStyles;
@@ -393,7 +434,8 @@ function loadState() {
   state.adult = readStored(STORAGE_KEYS.adult) === true;
   state.serinOnly = readStored(state.adult ? STORAGE_KEYS.serin : STORAGE_KEYS.serinGeneral) === true;
 
-  const saved = readStored(STORAGE_KEYS.navigation);
+  state.page = readStored(STORAGE_KEYS.page) === "wallpaper" ? "wallpaper" : "catalog";
+  const saved = readStored(isWallpaperPage() ? STORAGE_KEYS.wallpaperNavigation : STORAGE_KEYS.navigation);
   if (!saved || !Object.hasOwn(STYLE_RECIPES, saved.style)) return;
   state.style = saved.style;
   state.section = typeof saved.section === "string" ? saved.section : undefined;
@@ -401,7 +443,8 @@ function loadState() {
 
 function selectStyle(style) {
   if (style === state.style) return;
-  selectSection(style, state.lastSections[style]);
+  const map = isWallpaperPage() ? state.lastWallpaperSections : state.lastSections;
+  selectSection(style, map[style]);
 }
 
 function selectSection(style, section) {
@@ -409,8 +452,42 @@ function selectSection(style, section) {
   state.section = section;
   state.filter = "all";
   renderAll();
-  writeStored(STORAGE_KEYS.navigation, { style, section: state.section });
+  writeStored(isWallpaperPage() ? STORAGE_KEYS.wallpaperNavigation : STORAGE_KEYS.navigation, { style, section: state.section });
   if (window.innerWidth < 1024) toggleMobileSidebar(false);
+}
+
+function setPage(page) {
+  if (page === state.page) return;
+  if (!isWallpaperPage()) {
+    state.catalogReturn = { style: state.style, section: state.section };
+    writeStored(STORAGE_KEYS.catalogReturn, state.catalogReturn);
+  }
+  (isWallpaperPage() ? state.lastWallpaperSections : state.lastSections)[state.style] = state.section;
+  state.page = page === "wallpaper" ? "wallpaper" : "catalog";
+  state.filter = "all";
+  writeStored(STORAGE_KEYS.page, state.page);
+  if (isWallpaperPage()) {
+    const styles = getVisibleStyles();
+    if (!styles.includes(state.style)) state.style = styles[0];
+    state.section = state.lastWallpaperSections[state.style];
+  } else {
+    const back = readStored(STORAGE_KEYS.catalogReturn);
+    if (back && Object.hasOwn(STYLE_RECIPES, back.style)) {
+      state.style = back.style;
+      state.section = back.section;
+    } else {
+      state.section = state.lastSections[state.style];
+    }
+  }
+  renderAll();
+}
+
+function toggleWallpaperMode() {
+  const entering = !isWallpaperPage();
+  setPage(entering ? "wallpaper" : "catalog");
+  showToast(entering
+    ? "화보·배경화면 판매 카드만 표시합니다."
+    : "프롬프트 카탈로그로 돌아왔습니다.");
 }
 
 function toggleMobileSidebar(force) {
@@ -427,6 +504,7 @@ function toggleMobileSidebar(force) {
 }
 
 function getPrompts(style, section) {
+  if (isWallpaperPage()) return getWallpaperPrompts(style, section);
   if (state.adult && state.serinOnly) {
     const groups = SERIN_PROMPT_CATALOG[style] ?? {};
     return section === "all" ? Object.values(groups).flat() : groups[section] ?? [];
@@ -450,10 +528,12 @@ function getCurrentPrompts() {
 }
 
 function getActiveRecipe() {
+  if (isWallpaperPage()) return STYLE_RECIPES[state.style];
   return SECTIONS[state.style]?.[state.section]?.recipe ?? STYLE_RECIPES[state.style];
 }
 
 function checkKey(promptId) {
+  if (isWallpaperPage()) return `wp_${state.style}_${state.section}_${promptId}`;
   const prefix = state.adult ? (state.serinOnly ? "serin:" : "adult:") : (state.serinOnly ? "gserin:" : "");
   return `${prefix}${state.section}_${state.style}_${promptId}`;
 }
@@ -504,11 +584,15 @@ function renderAdultToggle() {
 }
 
 function getVisibleStyles() {
+  if (isWallpaperPage()) {
+    return Object.keys(WALLPAPER_CATALOG).filter(style => Object.keys(getWallpaperSections(style)).length > 0);
+  }
   if (state.adult && state.serinOnly) return SERIN_STYLES;
   return Object.keys(STYLE_RECIPES).filter(style => Object.keys(getSections(style)).length > 0);
 }
 
 function buildFullPrompt(item) {
+  if (isWallpaperPage()) return item.body;
   let body = item.body;
   if (state.style === "semireal" && state.section !== "sera" && state.section !== "others") {
     const cm = state.customModels.find(m => m.id === state.section);
@@ -619,14 +703,45 @@ function renderNavigation(sections) {
     targets.push(...state.customModels.map(model => [model.id, model.name]));
   }
   const pickerLabel = document.getElementById("actor-picker-label");
-  if (state.serinOnly) pickerLabel.textContent = "캐릭터";
+  if (isWallpaperPage()) pickerLabel.textContent = "캐릭터";
+  else if (state.serinOnly) pickerLabel.textContent = "캐릭터";
   else if (style === "prettyline") pickerLabel.textContent = "목록";
   else pickerLabel.textContent = WORK_STYLES.includes(style) ? "작품" : "배우";
   renderPicker("style-picker", styles, style, selectStyle);
   renderPicker("actor-picker", targets, section, target => selectSection(style, target));
 }
 
+function renderWallpaperHeader(section) {
+  const recipe = STYLE_RECIPES[state.style];
+  const meta = WALLPAPER_CHARACTERS[state.style]?.[state.section] ?? {};
+  const cards = getWallpaperPrompts();
+  const sets = [...new Set(cards.map(card => card.setName))];
+  const badge = document.getElementById("active-style-badge");
+  badge.textContent = `${recipe.label} · 화보`;
+  badge.className = "rounded-md bg-amber-500/15 border border-amber-500/30 px-2 py-0.5 text-[11px] font-bold text-amber-300";
+  document.getElementById("active-section-title").textContent = `${meta.title ?? state.section} 화보·배경화면`;
+  const description = document.getElementById("active-section-desc");
+  description.textContent = `${meta.summary ?? ""} · ${cards.length}장 · 추천 세트 ${sets.length}개 (${sets.join(", ")})`;
+  description.hidden = false;
+  document.getElementById("mobile-active-label").textContent = `화보·배경화면 · ${meta.title ?? state.section}`;
+  document.getElementById("recipe-enhance-badge").hidden = true;
+  const switchBanner = document.getElementById("anime-switch-banner");
+  if (switchBanner) switchBanner.hidden = true;
+  document.getElementById("recipe-title").innerHTML = `<span class="h-2 w-2 rounded-full bg-amber-500"></span> ${recipe.title}`;
+  const items = [...recipe.items, { k: "권장 규격", v: "9:16 1080×1920 · 16:9 1920×1080 · 2:3 1200×1800" }];
+  document.getElementById("recipe-grid").innerHTML = items.map(it => `
+    <div class="rounded-xl bg-surface-850 border border-white/5 px-3 py-2">
+      <div class="text-[10px] text-slate-400">${it.k}</div>
+      <div class="text-xs font-medium text-slate-100 mt-0.5 break-all">${it.v}</div>
+    </div>
+  `).join("");
+  document.getElementById("recipe-tip").textContent = `${section?.tip ?? ""} 판매용 카드라 네거티브 프롬프트는 쓰지 않습니다. 잠금화면·바탕화면은 인물이 위젯·아이콘 자리를 비우도록 구도를 잡았습니다.`;
+  document.getElementById("recipe-negative").hidden = true;
+  document.getElementById("recipe-negative-text").textContent = "";
+}
+
 function renderHeaderAndRecipe(section) {
+  if (isWallpaperPage()) return renderWallpaperHeader(section);
   const isSemi = state.style === "semireal" || state.style === "korean" || state.style === "insta";
   const recipe = getActiveRecipe();
   const badge = document.getElementById("active-style-badge");
@@ -665,7 +780,23 @@ function renderHeaderAndRecipe(section) {
   document.getElementById("recipe-negative-text").textContent = recipe.negative ?? "";
 }
 
+function renderWallpaperFilters() {
+  const list = getWallpaperPrompts();
+  const activeCls = "bg-amber-600 text-white border-amber-500";
+  const pills = WALLPAPER_PURPOSE_FILTERS.map(([id, label]) => {
+    const count = id === "all" ? list.length : list.filter(card => card.purpose === id).length;
+    return { id: "purpose:" + id, label: `${label} (${count})`, count };
+  }).filter(pill => pill.id === "purpose:all" || pill.count > 0);
+  document.getElementById("filter-pills").innerHTML = pills.map(p => `
+    <button onclick="setFilter('${escapeHtml(p.id)}')"
+      class="rounded-xl border px-3 py-1.5 text-xs font-semibold transition ${state.filter === p.id ? activeCls : 'border-white/10 bg-surface-900 text-slate-300 hover:bg-surface-800 hover:text-white'}">
+      ${escapeHtml(p.label)}
+    </button>
+  `).join("");
+}
+
 function renderFilters() {
+  if (isWallpaperPage()) return renderWallpaperFilters();
   const list = getCurrentPrompts();
   const cats = [...new Set(list.map(i => i.category))];
   const shots = new Set(list.map(item => item.shot));
@@ -700,9 +831,13 @@ function getFilteredPrompts() {
   const list = getCurrentPrompts();
   const onlyUnchecked = document.getElementById("only-unchecked").checked;
   return list.filter(item => {
-    if (Object.hasOwn(SHOT_LABELS, state.filter) && item.shot !== state.filter) return false;
-    if (state.filter.startsWith("cat:") && item.category !== state.filter.slice(4)) return false;
-    if (state.filter.startsWith("tag:") && !(item.tags || []).includes(state.filter.slice(4))) return false;
+    if (isWallpaperPage()) {
+      if (state.filter.startsWith("purpose:") && item.purpose !== state.filter.slice(8)) return false;
+    } else {
+      if (Object.hasOwn(SHOT_LABELS, state.filter) && item.shot !== state.filter) return false;
+      if (state.filter.startsWith("cat:") && item.category !== state.filter.slice(4)) return false;
+      if (state.filter.startsWith("tag:") && !(item.tags || []).includes(state.filter.slice(4))) return false;
+    }
 
     const key = checkKey(item.id);
     if (onlyUnchecked && state.checked[key]) return false;
@@ -715,7 +850,26 @@ function getFilteredPrompts() {
   });
 }
 
+function updateWallpaperProgress() {
+  const list = getCurrentPrompts();
+  const counts = { mobile: 0, desktop: 0, photobook: 0 };
+  let checked = 0;
+  list.forEach(item => {
+    counts[item.purpose] = (counts[item.purpose] ?? 0) + 1;
+    if (state.checked[checkKey(item.id)]) checked++;
+  });
+  const pct = list.length ? Math.min(100, Math.round((checked / list.length) * 100)) : 0;
+  document.getElementById("collected-count").textContent = checked;
+  document.getElementById("collected-goal").textContent = ` / ${list.length}장`;
+  document.getElementById("collected-pct").textContent = pct + "%";
+  document.getElementById("progress-bar").style.width = pct + "%";
+  document.getElementById("stat-closeup").textContent = counts.mobile;
+  document.getElementById("stat-upper").textContent = counts.desktop;
+  document.getElementById("stat-full").textContent = counts.photobook;
+}
+
 function updateProgress() {
+  if (isWallpaperPage()) return updateWallpaperProgress();
   const list = getCurrentPrompts();
   let total = 0, closeup = 0, upper = 0, full = 0;
   const goal = list.length || 1;
@@ -768,7 +922,100 @@ function deleteCustomPrompt(id) {
   showToast("추가했던 프롬프트를 삭제했습니다.");
 }
 
+function wallpaperCounts() {
+  const cards = Object.values(WALLPAPER_CATALOG).flatMap(groups => Object.values(groups).flat());
+  return {
+    total: cards.length,
+    mobile: cards.filter(card => card.purpose === "mobile").length,
+    desktop: cards.filter(card => card.purpose === "desktop").length,
+    photobook: cards.filter(card => card.purpose === "photobook").length,
+    sets: new Set(cards.map(card => card.setName)).size
+  };
+}
+
+function renderPageChrome() {
+  const wallpaper = isWallpaperPage();
+  document.body.classList.toggle("page-wallpaper", wallpaper);
+  for (const button of document.querySelectorAll("[data-wallpaper-toggle]")) {
+    button.setAttribute("aria-pressed", String(wallpaper));
+  }
+  const banner = document.getElementById("wallpaper-banner");
+  if (banner) banner.hidden = !wallpaper;
+  const count = document.getElementById("wallpaper-banner-count");
+  if (count) {
+    const totals = wallpaperCounts();
+    count.textContent = `전체 ${totals.total}장 · 모바일 9:16 ${totals.mobile}장 · PC·태블릿 16:9 ${totals.desktop}장 · 화보집 2:3 ${totals.photobook}장 · 추천 세트 ${totals.sets}개`;
+  }
+  document.getElementById("progress-title").textContent = wallpaper ? "팩 구성 · 체크 현황" : "수집 · 체크 현황";
+  document.getElementById("stat-closeup-label").textContent = wallpaper ? "모바일 9:16" : "클로즈업";
+  document.getElementById("stat-upper-label").textContent = wallpaper ? "PC·태블릿 16:9" : "상반신·무릎";
+  document.getElementById("stat-full-label").textContent = wallpaper ? "화보집 2:3" : "전신";
+  const quickActions = document.getElementById("quick-actions");
+  if (quickActions) quickActions.hidden = wallpaper;
+  const sidebarNote = document.getElementById("wallpaper-sidebar-note");
+  if (sidebarNote) sidebarNote.hidden = !wallpaper;
+  document.getElementById("progress-tip").innerHTML = wallpaper
+    ? "카드 오른쪽 위 <strong class=\"text-slate-200\">🎁 세트명</strong>으로 시리즈를 묶어 팔 수 있습니다. 위젯·아이콘 자리는 비워 두었고, 체크박스로 실제로 뽑은 컷을 표시해 두세요."
+    : "팁: 좌측 사이드바에서 <strong class=\"text-slate-200\">+ 새 프롬프트 직접 추가</strong>를 누르면 현재 탭에 나만의 프롬프트를 저장할 수 있습니다.";
+}
+
+function renderWallpaperPrompts() {
+  const list = getFilteredPrompts();
+  document.getElementById("result-count").textContent = `${list.length}장 표시`;
+  document.getElementById("random-prompt-btn").hidden = true;
+  const grid = document.getElementById("prompt-grid");
+
+  if (list.length === 0) {
+    grid.innerHTML = `<div class="xl:col-span-2 rounded-2xl border border-white/10 bg-surface-900 p-10 text-center text-sm text-slate-400">조건에 맞는 화보·배경화면 카드가 없습니다.</div>`;
+    return;
+  }
+
+  grid.innerHTML = list.map(item => {
+    const key = checkKey(item.id);
+    const isChecked = !!state.checked[key];
+    const purpose = WALLPAPER_PURPOSES[item.purpose] ?? { label: item.purpose, short: item.purpose, note: "" };
+    return `
+      <article class="rounded-2xl border transition-all flex flex-col justify-between p-4 ${isChecked ? 'border-emerald-500/40 bg-emerald-950/15' : 'border-amber-500/15 bg-surface-900/90 hover:border-amber-400/40'}">
+        <div>
+          <div class="flex items-start justify-between gap-2 mb-2.5">
+            <label class="flex items-start gap-2.5 cursor-pointer select-none flex-1">
+              <input type="checkbox" ${isChecked ? "checked" : ""} onchange="toggleCheck('${item.id}')"
+                class="mt-0.5 h-4 w-4 rounded border-white/20 bg-surface-800 text-emerald-500 cursor-pointer" />
+              <div>
+                <div class="flex flex-wrap items-center gap-1.5 mb-1">
+                  <span class="font-mono text-[11px] font-bold text-slate-400">${escapeHtml(item.id)}</span>
+                  <span class="rounded-md bg-amber-500/15 border border-amber-500/30 px-1.5 py-0.5 text-[10px] font-bold text-amber-300">${escapeHtml(purpose.short)}</span>
+                  <span class="rounded-md bg-surface-800 px-1.5 py-0.5 text-[10px] text-slate-300">${escapeHtml(item.ratio)}</span>
+                  <span class="rounded-md bg-surface-800 px-1.5 py-0.5 text-[10px] text-slate-300">해상도 ${escapeHtml(item.resolution)}</span>
+                </div>
+                <h4 class="text-sm font-bold ${isChecked ? 'text-emerald-200 line-through decoration-emerald-500/50' : 'text-white'} leading-snug">
+                  ${escapeHtml(item.title)}
+                </h4>
+              </div>
+            </label>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button onclick="copyPrompt('${item.id}')" class="rounded-xl bg-white/10 hover:bg-amber-600 text-white px-3 py-1.5 text-xs font-semibold transition">복사</button>
+            </div>
+          </div>
+          <div class="mb-2 flex flex-wrap items-center gap-1.5">
+            <span class="rounded-lg border border-amber-500/25 bg-amber-500/10 px-2 py-0.5 text-[11px] font-bold text-amber-200">🎁 ${escapeHtml(item.setName)}</span>
+            <span class="text-[10px] text-slate-500">${escapeHtml(purpose.note)}</span>
+          </div>
+          <div class="prompt-box rounded-xl border border-white/5 bg-surface-950 p-3 max-h-36 overflow-y-auto">
+            <p class="font-mono text-[11px] leading-relaxed text-slate-300 select-all">${escapeHtml(item.body)}</p>
+          </div>
+        </div>
+        <div class="mt-2.5 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-400">
+          <div class="flex flex-wrap gap-1">${(item.tags||[]).map(t => `<span class="rounded bg-surface-850 px-1.5 py-0.5 text-[10px]">#${escapeHtml(t)}</span>`).join("")}</div>
+          <span class="text-[10px] text-slate-500">${escapeHtml(purpose.label)}</span>
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
 function renderPrompts() {
+  if (isWallpaperPage()) return renderWallpaperPrompts();
   const list = getFilteredPrompts();
   document.getElementById("result-count").textContent = `${list.length}개 표시`;
   const randomButton = document.getElementById("random-prompt-btn");
@@ -900,6 +1147,21 @@ function copyText(text, successMessage) {
 
 function exportPrompts() {
   const list = getFilteredPrompts();
+  if (isWallpaperPage()) {
+    const meta = WALLPAPER_CHARACTERS[state.style]?.[state.section] ?? {};
+    const heading = `화보·배경화면 · ${meta.title ?? state.section}`;
+    const lines = [`# ${heading} (${list.length}장)`, ""];
+    for (const item of list) {
+      lines.push(`### [${item.id}] ${item.title} · ${item.setName} · ${item.ratio} ${item.resolution}`, item.body, "");
+    }
+    const blob = new Blob([lines.join("\n")], { type: "text/plain;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url; a.download = `wallpaper_${state.style}_${state.section}_prompts.txt`;
+    document.body.appendChild(a); a.click(); document.body.removeChild(a); URL.revokeObjectURL(url);
+    showToast(`${list.length}장을 TXT로 저장했습니다.`);
+    return;
+  }
   const { label, negative } = getActiveRecipe();
   const work = state.section.startsWith("work:") ? getSections(state.style)[state.section] : undefined;
   const serinSection = state.serinOnly ? getSections(state.style)[state.section]?.title : undefined;
@@ -952,6 +1214,10 @@ function closeAddPromptModal() {
 }
 function submitNewPrompt(e) {
   e.preventDefault();
+  if (isWallpaperPage()) {
+    showToast("화보 페이지에서는 기본 카드만 사용합니다.");
+    return;
+  }
   const style = document.getElementById("np-style").value;
   let target = document.getElementById("np-target").value;
   const title = document.getElementById("np-title").value.trim();
@@ -1032,19 +1298,21 @@ function escapeHtml(str) {
 
 function renderAll() {
   const visibleStyles = getVisibleStyles();
+  const navMap = isWallpaperPage() ? state.lastWallpaperSections : state.lastSections;
   if (!visibleStyles.includes(state.style)) {
     state.style = visibleStyles[0];
-    state.section = state.lastSections[state.style];
+    state.section = navMap[state.style];
     state.filter = "all";
   }
   const { style } = state;
   const sections = getSections(style);
-  const isCustomModel = style === "semireal" && state.customModels.some(model => model.id === state.section);
+  const isCustomModel = !isWallpaperPage() && style === "semireal" && state.customModels.some(model => model.id === state.section);
   if (!Object.hasOwn(sections, state.section) && !isCustomModel) {
     state.section = Object.keys(sections)[0];
     state.filter = "all";
   }
-  state.lastSections[style] = state.section;
+  navMap[style] = state.section;
+  renderPageChrome();
   renderAdultToggle();
   renderSerinToggle();
   renderNavigation(sections);

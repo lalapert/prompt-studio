@@ -69,7 +69,7 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
     nodes => nodes.map(node => node.getAttribute('src') ?? node.getAttribute('href'))
   );
   assert.deepEqual(assets.map(name => name.replace(/\.[a-f0-9]{12}(?=\.)/, '.hash')), [
-    './styles.hash.css', './prompts.hash.js', './prompts-adult.hash.js', './prompts-serin.hash.js', './app.hash.js'
+    './styles.hash.css', './prompts.hash.js', './prompts-adult.hash.js', './prompts-serin.hash.js', './prompts-wallpaper.hash.js', './app.hash.js'
   ]);
   assert.equal(await page.locator('#prompt-grid').evaluate(el => getComputedStyle(el).display), 'grid');
   assert.equal(await page.locator('#add-prompt-modal').isVisible(), false);
@@ -3123,4 +3123,175 @@ test('v57 데일리 트렌드 반실사 3장(세나 37·린 40·린 41)이 일�
   await rinCard.getByRole('button', { name: '복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, rinBody);
   assert.deepEqual(errors, []);
+});
+
+test('화보·배경화면 카탈로그는 100% 오리지널 OC 40장 · 3규격 · 금지어 0건이다', async () => {
+  const files = await readdir(dist);
+  const name = files.find(file => file.startsWith('prompts-wallpaper.') && file.endsWith('.js'));
+  assert.ok(name, 'prompts-wallpaper 번들이 있어야 한다');
+  const source = await readFile(new URL(name, dist), 'utf8');
+  const { WALLPAPER_CATALOG, WALLPAPER_CHARACTERS, WALLPAPER_PURPOSES } = new Function(
+    source + '; return { WALLPAPER_CATALOG, WALLPAPER_CHARACTERS, WALLPAPER_PURPOSES };'
+  )();
+
+  const cards = Object.entries(WALLPAPER_CATALOG).flatMap(([style, groups]) =>
+    Object.entries(groups).flatMap(([character, list]) => list.map(card => ({ ...card, style, character }))));
+  const purposes = {};
+  const ids = new Set();
+  const sets = new Set();
+  const forbidden = /\b(?:nipples?|areola|pussy|genitals?|genitalia|vulva|crotch|naked|nude|bralette|bustier|bandeau)\b/i;
+  const feet = /\b(?:feet|foot|boots|shoes|heels|toes|sneakers)\b/i;
+
+  for (const card of cards) {
+    assert.ok(!ids.has(card.id), `중복 ID ${card.id}`);
+    ids.add(card.id);
+    sets.add(card.setName);
+    for (const field of ['id', 'title', 'setName', 'purpose', 'ratio', 'resolution', 'body']) {
+      assert.ok(card[field], `${card.id} ${field} 누락`);
+    }
+    assert.ok(Array.isArray(card.tags) && card.tags.length > 0, `${card.id} 태그 누락`);
+    purposes[card.purpose] = (purposes[card.purpose] ?? 0) + 1;
+    assert.equal(card.ratio, WALLPAPER_PURPOSES[card.purpose].ratio, `${card.id} 비율 불일치`);
+    assert.equal(card.resolution, WALLPAPER_PURPOSES[card.purpose].resolution, `${card.id} 해상도 불일치`);
+    assert.match(card.body, /tasteful non-explicit (?:fashion )?framing/i, `${card.id} 잠금 문구 누락`);
+    const banned = card.body.match(forbidden);
+    assert.equal(banned, null, `${card.id} 금지어 ${banned?.[0]}`);
+    if (card.purpose === 'mobile') {
+      assert.match(card.body, /generous upper negative space/i, `${card.id} 모바일 상단 여백 구도 누락`);
+    }
+    if (card.purpose === 'desktop') {
+      assert.match(card.body, /wide cinematic framing/i, `${card.id} 와이드 구도 누락`);
+      assert.match(card.body, /right third/i, `${card.id} 오른쪽 3분의 1 구도 누락`);
+      assert.match(card.body, /clean left desktop icon space/i, `${card.id} 왼쪽 아이콘 자리 누락`);
+    }
+    if (card.purpose === 'photobook') {
+      assert.match(card.ratio, /^2:3/, `${card.id} 화보집 비율`);
+      assert.match(card.body, feet, `${card.id} 화보집 발·신발 묘사 누락`);
+    }
+    if (card.style === 'semireal' && card.shot === 'full') {
+      assert.match(card.body, /above her eye line and tilted gently down/, `${card.id} 반실사 전신 하이앵글 누락`);
+    }
+    if (card.style === 'rofan') assert.match(card.body, /^@irt_5433, irt_5433 style, soft rofan manhwa illustration/, `${card.id} 로판 규격`);
+    if (card.style === 'colorline') assert.match(card.body, /^Colorful Line Art, masterpiece, very aesthetic/, `${card.id} 색연필 규격`);
+    if (card.style === 'lineart') assert.match(card.body, /zidiusArt/, `${card.id} 카라선화 헤더`);
+    if (card.style === 'prettyline') assert.match(card.body, /^masterpiece, very aesthetic, clean Japanese anime ink lineart illustration/, `${card.id} 예쁜선화 헤더`);
+  }
+
+  assert.equal(cards.length, 40, '화보·배경화면 카드는 40장');
+  assert.deepEqual(purposes, { mobile: 15, desktop: 11, photobook: 14 });
+  assert.ok(sets.size >= 13, `추천 세트는 13개 이상 (${sets.size})`);
+
+  const characters = Object.entries(WALLPAPER_CATALOG)
+    .flatMap(([style, groups]) => Object.keys(groups).map(character => `${style}.${character}`))
+    .sort();
+  assert.deepEqual(characters, [
+    'colorline.dain', 'colorline.hayun', 'lineart.ao', 'lineart.minty', 'lineart.sion',
+    'prettyline.kira', 'prettyline.noa', 'prettyline.vera', 'rofan.eve', 'rofan.noel',
+    'semireal.rin', 'semireal.sena', 'semireal.sera'
+  ]);
+  for (const key of characters) {
+    const [style, character] = key.split('.');
+    assert.ok(WALLPAPER_CHARACTERS[style]?.[character]?.title, `${key} 캐릭터 메타 누락`);
+  }
+
+  const neutral = /\b(?:black|white|silver|grey|gray|charcoal|monochrome|paper-white|porcelain)\b/gi;
+  const otherColors = /\b(?:red|pink|gold|golden|amber|rosy|rose|purple|violet|yellow|orange|brown|magenta|scarlet|ruby|green|azure|teal|cyan|lavender|lilac|peach|coral|beige|tan|bronze|copper|maroon|wine|burgundy|plum|indigo|turquoise|mint|cream|ivory|sapphire|topaz|olive|khaki|navy|auburn|chestnut|honey|blue)\b/gi;
+  const signatures = { noa: /\b(?:cobalt-blue|cobalt)\b/gi, vera: /\b(?:emerald-green|emerald)\b/gi, kira: /\b(?:crimson-red|crimson)\b/gi };
+  const accent = { noa: /cobalt/, vera: /emerald/, kira: /crimson/ };
+  for (const character of ['noa', 'vera', 'kira']) {
+    for (const card of WALLPAPER_CATALOG.prettyline[character]) {
+      const body = card.body.replace(signatures[character], ' ').replace(neutral, ' ');
+      const leftovers = [...new Set([...body.matchAll(otherColors)].map(match => match[0].toLowerCase()))];
+      assert.deepEqual(leftovers, [], `${card.id} 시그니처 밖 색상 단어: ${leftovers.join(', ')}`);
+      assert.match(card.body, accent[character], `${card.id} 시그니처 컬러 누락`);
+    }
+  }
+});
+
+test('화보·배경화면 탭에서 3규격 필터·세트·복사가 동작하고 카탈로그로 돌아온다', async t => {
+  const files = await readdir(dist);
+  const name = files.find(file => file.startsWith('prompts-wallpaper.') && file.endsWith('.js'));
+  const source = await readFile(new URL(name, dist), 'utf8');
+  const { WALLPAPER_CATALOG } = new Function(source + '; return { WALLPAPER_CATALOG };')();
+
+  const context = await openContext(t);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  await page.goto(url);
+  assert.equal(await page.locator('#prompt-grid article').count(), 170);
+  assert.equal(await page.locator('#wallpaper-toggle').getAttribute('aria-pressed'), 'false');
+
+  await page.locator('#wallpaper-toggle').click();
+  await page.locator('#active-section-title').filter({ hasText: '화보·배경화면' }).waitFor();
+  assert.equal(await page.locator('#wallpaper-toggle').getAttribute('aria-pressed'), 'true');
+  assert.equal(await page.locator('#prompt-grid article').count(), 4);
+  assert.equal(await page.locator('#active-section-title').innerText(), '세라 (SERA) 화보·배경화면');
+  assert.match(await page.locator('#active-section-desc').innerText(), /4장 · 추천 세트 3개/);
+  const firstCardText = await page.locator('#prompt-grid article').first().innerText();
+  assert.match(firstCardText, /세라 네온 나이트 팩/);
+  assert.match(firstCardText, /1080×1920/);
+  assert.match(firstCardText, /해상도 1080×1920/);
+  assert.equal(await page.locator('#prompt-grid article').first().locator('.prompt-box').innerText().then(text => text.startsWith('NijiSIS, masterpiece, very aesthetic,')), true);
+  assert.deepEqual(await page.locator('#filter-pills button').allInnerTexts(), [
+    '전체 (4)', '모바일 9:16 (2)', 'PC·태블릿 16:9 (1)', '화보집 2:3 (1)'
+  ]);
+  assert.equal(await page.locator('#stat-closeup-label').innerText(), '모바일 9:16');
+  assert.equal(await page.locator('#stat-upper-label').innerText(), 'PC·태블릿 16:9');
+  assert.equal(await page.locator('#stat-full-label').innerText(), '화보집 2:3');
+  assert.equal(await page.locator('#stat-closeup').innerText(), '2');
+  assert.equal(await page.locator('#stat-upper').innerText(), '1');
+  assert.equal(await page.locator('#stat-full').innerText(), '1');
+  assert.equal(await page.locator('#wallpaper-banner').isVisible(), true);
+  assert.match(await page.locator('#wallpaper-banner-count').innerText(), /전체 40장 · 모바일 9:16 15장 · PC·태블릿 16:9 11장 · 화보집 2:3 14장/);
+  assert.equal(await page.locator('#adult-toggle').isVisible(), false);
+  assert.equal(await page.locator('#quick-actions').isVisible(), false);
+  assert.equal(await page.locator('#recipe-negative').isVisible(), false);
+
+  assert.deepEqual(await page.locator('#style-picker button').allInnerTexts(), [
+    '반실사 (NijiSIS)', '예쁜선화', '카라선화', '색연필선화', '로판웹툰체'
+  ]);
+  await page.locator('#style-picker button[value="lineart"]').click();
+  assert.deepEqual(await page.locator('#actor-picker button').allInnerTexts(), ['시온 (SION) · 3장', '아오 (AO) · 3장', '민티 (MINTY) · 2장']);
+  await page.locator('#actor-picker').getByRole('button', { name: '아오 (AO) · 3장' }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 3);
+  await page.locator('#filter-pills').getByRole('button', { name: '모바일 9:16 (1)' }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 1);
+  assert.equal(await page.locator('#prompt-grid article').getByText('WP-AO01').count(), 1);
+
+  await page.locator('#prompt-grid article').first().getByRole('button', { name: '복사', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, WALLPAPER_CATALOG.lineart.ao[0].body);
+  await page.locator('#prompt-grid article input[type="checkbox"]').first().check();
+  assert.equal(await page.locator('#collected-count').innerText(), '1');
+
+  // 새로고침해도 화보 페이지의 화풍·캐릭터·체크가 남는다
+  await page.reload();
+  await page.locator('#active-section-title').filter({ hasText: '화보·배경화면' }).waitFor();
+  assert.equal(await page.locator('#prompt-grid article').count(), 3);
+  assert.equal(await page.locator('#wallpaper-toggle').getAttribute('aria-pressed'), 'true');
+
+  await page.locator('#wallpaper-toggle').click();
+  await page.locator('#active-section-title').filter({ hasText: 'SERA (반실사 MAIN OC)' }).waitFor();
+  assert.equal(await page.locator('#prompt-grid article').count(), 170);
+  assert.equal(await page.locator('#wallpaper-toggle').getAttribute('aria-pressed'), 'false');
+  assert.equal(await page.locator('#adult-toggle').isVisible(), true);
+  assert.equal(await page.locator('#stat-closeup-label').innerText(), '클로즈업');
+  assert.deepEqual(errors, []);
+});
+
+test('모바일에서도 화보·배경화면 탭으로 들어가 카드를 본다', async t => {
+  const context = await browser.newContext({ viewport: { width: 390, height: 844 } });
+  t.after(() => context.close());
+  await context.route('https://fonts.googleapis.com/**', route => route.abort());
+  const page = await context.newPage();
+  await page.goto(url);
+  assert.equal(await page.locator('#wallpaper-toggle-mobile').isVisible(), true);
+  await page.locator('#wallpaper-toggle-mobile').click();
+  await page.locator('#active-section-title').filter({ hasText: '화보·배경화면' }).waitFor();
+  assert.equal(await page.locator('#prompt-grid article').count(), 4);
+  assert.equal(await page.locator('#stat-closeup-label').innerText(), '모바일 9:16');
+  assert.match(await page.locator('#wallpaper-banner-count').innerText(), /전체 40장/);
+  await page.locator('#wallpaper-toggle-mobile').click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 170);
 });

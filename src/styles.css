@@ -10,8 +10,14 @@ body { background-color: #0a0b0e; color: #f1f5f9; overflow-x: hidden; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
 [data-serin-toggle] { display: none; }
+/* 화보·배경화면 페이지는 전연령 판매 카드만 보여 주므로 성인·세린 토글을 숨긴다. */
+body.page-wallpaper [data-adult-toggle],
+body.page-wallpaper [data-serin-toggle] { display: none !important; }
 [data-serin-toggle="mobile"].serin-visible { display: inline-flex; }
 @media (min-width: 1024px) {
   [data-serin-toggle="mobile"].serin-visible { display: none; }
   [data-serin-toggle="desktop"].serin-visible { display: inline-flex; }
 }
+body.page-wallpaper [data-adult-toggle],
+body.page-wallpaper [data-serin-toggle="desktop"].serin-visible,
+body.page-wallpaper [data-serin-toggle="mobile"].serin-visible { display: none !important; }
