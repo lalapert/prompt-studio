@@ -4642,7 +4642,7 @@ const SERIN_PROMPT_CATALOG = {
           "코르셋",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, The view is straight down onto a tangled white sheet, she lies diagonally across it with one arm above her head and one knee bent out, a black corset with the back laces undone and the front pulled loose, matching briefs, her hair fanned across the linen, one hand resting on her stomach and the other holding a loose lace ribbon, her eyes closed and lips parted, knees pressed together beneath the sheet, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, The view is straight down onto a tangled white sheet, she lies diagonally across it with one arm above her head and one knee bent out, a black corset with the back laces undone but the front busk still hooked closed over her chest, matching briefs, her hair fanned across the linen, one hand resting on her stomach and the other holding a loose lace ribbon, her eyes closed and lips parted, knees pressed together beneath the sheet, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "SR-PN06",
@@ -4680,7 +4680,7 @@ const SERIN_PROMPT_CATALOG = {
           "정면",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, She braces on both elbows with her shoulders low and her hips still down, crawling the upper half of her body toward the lens, a thin black camisole strap fallen off one shoulder and the neckline dragged low, her hair hanging forward, a silver chain earring brushing her jaw, her eyes fixed on the camera with a slow daring smile, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, She braces on both elbows with her shoulders low and her hips still down, crawling the upper half of her body toward the lens, a thin black camisole strap fallen off one shoulder over a black lace bra, the neckline dragged low, her hair hanging forward, a silver chain earring brushing her jaw, her eyes fixed on the camera with a slow daring smile, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "SR-PN08",
@@ -4832,7 +4832,7 @@ const SERIN_PROMPT_CATALOG = {
           "오버셔츠",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, She sits on the floor with both knees drawn up and her arms wrapped around them, an oversized white shirt buttoned only at the middle and slipping off one shoulder, bare legs folded under it, her chin on her knee and her hair hanging over her arms, one bare foot turned on its side, a quiet upward look, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, She sits on the floor with both knees drawn up and her arms wrapped around them, an oversized white shirt buttoned high at the collar and slipping off one shoulder, bare legs folded under it, her chin on her knee and her hair hanging over her arms, one bare foot turned on its side, a quiet upward look, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "SR-PN16",
@@ -4870,7 +4870,7 @@ const SERIN_PROMPT_CATALOG = {
           "손",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, framed from the waist up, she holds both sides of a black corset together at her chest with her fingers still on the busk, the top hooks open and the fabric parting, her shoulders bare and her hair caught under one strap, her head turned toward her own shoulder, a held breath and a flicked glance at the lens, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, framed from the waist up, she holds both sides of a black corset together at her chest with her fingers still on the busk, the top hooks open with the satin cups still covering her chest, her shoulders bare and her hair caught under one strap, her head turned toward her own shoulder, a held breath and a flicked glance at the lens, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "SR-PN18",
@@ -4984,7 +4984,7 @@ const SERIN_PROMPT_CATALOG = {
           "끌어올리기",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, She balances with one foot on a low block and both hands rolling a sheer black stocking up her calf, the other leg straight and bare, a black satin chemise bunched at her hips, her shoulders rounded forward and her hair falling over her face, the stocking halfway to her knee, a small impatient frown, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, She balances with one foot on a low block and both hands rolling a sheer black stocking up her calf, the other leg straight and bare, a black satin chemise pulled down to her hips with a black lace bandeau at her chest, her shoulders rounded forward and her hair falling over her face, the stocking halfway to her knee, a small impatient frown, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "SR-PN24",
@@ -5136,7 +5136,7 @@ const SERIN_PROMPT_CATALOG = {
           "긴머리",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, She lies on her back across the edge of a low bed with her head hanging upside down toward the lens and her hair pooling on the floor, a black satin slip dress slipping toward her waist, one knee raised and one arm stretched over her head, her upside-down grin and eyes meeting the camera, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, She lies on her back across the edge of a low bed with her head hanging upside down toward the lens and her hair pooling on the floor, a black satin slip dress slipping toward her waist over a black lace bralette, one knee raised and one arm stretched over her head, her upside-down grin and eyes meeting the camera, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "SR-PN32",
@@ -5516,7 +5516,7 @@ const SERIN_PROMPT_CATALOG = {
           "유사성행위",
           "바닥 요"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, shot from the far corner on a futon on the floor, she lies on her side with one knee drawn high and her hand lost under the sheet, an oversize knit off one shoulder, a shudder runs through her shoulders, her earring loose on the pillow, her cheek hot against the wood, light through the paper softens all, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, shot from the far corner on a futon on the floor, she lies on her side with one knee drawn high and her hand lost under the sheet, an oversize knit off one shoulder over a thin black camisole, a shudder runs through her shoulders, her earring loose on the pillow, her cheek hot against the wood, light through the paper softens all, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "SR-PN53",
@@ -5592,7 +5592,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "가죽 소파"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, shot from the head of the bed on a leather chesterfield sofa, she is caught side-on with her ankle hooked over a calf and the duvet sliding, a bathrobe sliding off her back, her hair sticks to her cheek, a chair pushed over sideways, her eyes squeezed shut, one lamp burns beside the bed, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, shot from the head of the bed on a leather chesterfield sofa, she is caught side-on with her ankle hooked over a calf and the duvet sliding, a bathrobe sliding off her back over a black lace camisole, her hair sticks to her cheek, a chair pushed over sideways, her eyes squeezed shut, one lamp burns beside the bed, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "SR-PN57",
@@ -5611,7 +5611,7 @@ const SERIN_PROMPT_CATALOG = {
           "유사성행위",
           "욕조"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, shot from floor level at the edge of a bathtub, she sits on the tub edge with one foot on the rim and her hand underwater, a thin chain swinging at her throat, the water slaps the porcelain, a towel crushed at the rim, her eyes squeezed shut, a folded towel rests at the rim, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, shot from floor level at the edge of a bathtub, she sits on the tub edge with one foot on the rim and her hand underwater, a thin chain swinging at her throat above a white towel wrapped at her chest, the water slaps the porcelain, a towel crushed at the rim, her eyes squeezed shut, a folded towel rests at the rim, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "SR-PN58",
@@ -5668,7 +5668,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "욕조"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, framed from hip height at the edge of a bathtub, she leans back on both hands at the bath edge with her knees apart, a bodysuit hanging off one arm, the sheets drag loose, steam rolling off the water, she looks up through her lashes, daylight fills the room evenly, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, framed from hip height at the edge of a bathtub, she leans back on both hands at the bath edge with her knees apart, a bodysuit hanging off one arm with her free arm across her chest, the sheets drag loose, steam rolling off the water, she looks up through her lashes, daylight fills the room evenly, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "SR-PN61",
@@ -5687,7 +5687,7 @@ const SERIN_PROMPT_CATALOG = {
           "오랄암시",
           "재단실"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, the camera lies low in a tailor's back room, she holds a zip between her fingertips and tilts her face up, a towel held loose at one hip, a thin shine at her mouth, pins scattered on the table, a dare in her narrowed eyes, the bare walls stay white, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, the camera lies low in a tailor's back room, she holds a zip between her fingertips and tilts her face up, a towel held loose at one hip and a thin black bandeau at her bust, a thin shine at her mouth, pins scattered on the table, a dare in her narrowed eyes, the bare walls stay white, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "SR-PN62",
@@ -5706,7 +5706,7 @@ const SERIN_PROMPT_CATALOG = {
           "유사성행위",
           "호텔 침대"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, the camera waits on a hotel bed, sheets loose at mattress height, she presses the headboard corner against her thigh with both hands on the frame, a jersey rucked around her ribs, her breath goes ragged, her earring loose on the pillow, her eyes half open, unfocused, daylight catches the sheen, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, the camera waits on a hotel bed, sheets loose at mattress height, she presses the headboard corner against her thigh with both hands on the frame, a jersey rucked around her ribs with a black lace bandeau beneath, her breath goes ragged, her earring loose on the pillow, her eyes half open, unfocused, daylight catches the sheen, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "SR-PN63",
@@ -5725,7 +5725,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "창고"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, shot from knee height in a bright storage room, she is lifted onto the counter with both calves dangling, a robe belt trailing on the floor, her voice catches high and stops, a broom fallen across the floor, she watches the lens, unblinking, the bathroom bulb hums overhead, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, shot from knee height in a bright storage room, she is lifted onto the counter with both calves dangling, a white robe wrapped closed with its belt trailing on the floor, her voice catches high and stops, a broom fallen across the floor, she watches the lens, unblinking, the bathroom bulb hums overhead, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "SR-PN64",
@@ -5782,7 +5782,7 @@ const SERIN_PROMPT_CATALOG = {
           "오랄암시",
           "현관 복도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, shot from a step below in a narrow apartment hallway, she stands close with her shoulder on the frame, her face angled up, a silk dress gathered at her waist, her fingers hook in a waistband, the chain hanging loose, her brows drawn, lashes wet, the room is bright and close, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, shot from a step below in a narrow apartment hallway, she stands close with her shoulder on the frame, her face angled up, a silk dress pooled at her waist over a black satin bra, her fingers hook in a waistband, the chain hanging loose, her brows drawn, lashes wet, the room is bright and close, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "SR-PN67",
@@ -5801,7 +5801,7 @@ const SERIN_PROMPT_CATALOG = {
           "유사성행위",
           "드레스룸"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, Shot past her shoulder in a walk-in closet, she leans her hip on the counter with her hand hidden under the hem and her eyes on the glass, a pleated skirt riding high, she bites the back of her hand, a curtain half drawn, she looks up through her lashes, white shelves line the rail, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, Shot past her shoulder in a walk-in closet, she leans her hip on the counter with her hand hidden under the hem and her eyes on the glass, a pleated skirt riding high and a black lace camisole, she bites the back of her hand, a curtain half drawn, she looks up through her lashes, white shelves line the rail, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "SR-PN68",
@@ -5858,7 +5858,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "갤러리 창고"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, framed from hip height in a gallery storeroom, she bends over the desk edge with one cheek flat on the surface and both hands forward, silk stockings and both heels still on, the headboard taps the wall, the bulb swinging, her expression slack and soft, the bulb overhead throws harsh light, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, framed from hip height in a gallery storeroom, she bends over the desk edge with one cheek flat on the surface and both hands forward, silk stockings, both heels still on and a black lace bandeau across her bust, the headboard taps the wall, the bulb swinging, her expression slack and soft, the bulb overhead throws harsh light, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "SR-PN71",
@@ -5934,7 +5934,7 @@ const SERIN_PROMPT_CATALOG = {
           "문안암시",
           "호텔 복도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, framed from hip height in a hotel corridor in daylight, she stands with her forehead on the doorframe and her fingers curled on the trim, a silk dress gathered at her waist, the hinges give a soft complaint, sconces striping the marble, a dare in her narrowed eyes, sconces stripe the wall in white, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, framed from hip height in a hotel corridor in daylight, she stands with her forehead on the doorframe and her fingers curled on the trim, a silk gown hitched at her waist over a black camisole, the hinges give a soft complaint, sconces striping the marble, a dare in her narrowed eyes, sconces stripe the wall in white, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "SR-PN75",
@@ -5953,7 +5953,7 @@ const SERIN_PROMPT_CATALOG = {
           "오랄암시",
           "현관 복도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, Shot past her shoulder in a narrow apartment hallway, she tips her head back against the wall and looks up at the lens, an oversize knit off one shoulder, her shoulders settle lower, one shoe lying on its side, she bites down on a knuckle, the room is bright and close, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, Shot past her shoulder in a narrow apartment hallway, she tips her head back against the wall and looks up at the lens, an oversize knit slipping off one shoulder over a black ribbed camisole, her shoulders settle lower, one shoe lying on its side, she bites down on a knuckle, the room is bright and close, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "SR-PN76",
@@ -5991,7 +5991,7 @@ const SERIN_PROMPT_CATALOG = {
           "유사성행위",
           "풀사이드"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, the camera lies low in a poolside cabana in daylight, she holds the shower head low against her hip with the water running down her legs, a pencil skirt bunched at her waist, she holds still, barely breathing, a wet footprint at the edge, her teeth sunk in her lip, water light ripples on her skin, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, the camera lies low in a poolside cabana in daylight, she holds the shower head low against her hip with the water running down her legs, a pencil skirt bunched at her waist and a black lace bandeau, she holds still, barely breathing, a wet footprint at the edge, her teeth sunk in her lip, water light ripples on her skin, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "SR-PN78",
@@ -6010,7 +6010,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "오두막"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, shot from the far corner in a timber cabin, the canvas shows her outline on all fours with thighs held together, a strapless dress fallen to her waist, the lantern swings on its hook, a chair pushed over sideways, her eyes half open, unfocused, the cold stove left white in the corner, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, shot from the far corner in a timber cabin, the canvas shows her outline on all fours with thighs held together, a strapless dress fallen to her waist over a black satin bandeau, the lantern swings on its hook, a chair pushed over sideways, her eyes half open, unfocused, the cold stove left white in the corner, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "SR-PN79",
@@ -6086,7 +6086,7 @@ const SERIN_PROMPT_CATALOG = {
           "유사성행위",
           "캠핑카"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, framed from hip height in the back of a camper van, she lounges in the driver's seat with one foot on the dash and her hand under her hem, a towel held loose at one hip, her toes curl on the floor, the seatbelt hanging loose, her lashes clumped with water, one lamp burns beside the bed, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, framed from hip height in the back of a camper van, she lounges in the driver's seat with one foot on the dash and her hand under her hem, a towel caught at one hip and a narrow black bandeau, her toes curl on the floor, the seatbelt hanging loose, her lashes clumped with water, one lamp burns beside the bed, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "SR-PN83",
@@ -6656,7 +6656,7 @@ const SERIN_PROMPT_CATALOG = {
           "빛",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, She stands in a shaft of hard white light with a sheer black slip ending at mid-thigh clinging to her body, one arm raised to hold the curtain back and the other at her waist, her outline sharp through the fabric, her head turned into the light with her eyes closed, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, She stands in a shaft of hard white light with a sheer black slip ending at mid-thigh over a black lace bustier, clinging to her body, one arm raised to hold the curtain back and the other at her waist, her outline sharp through the fabric, her head turned into the light with her eyes closed, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "SR-PV32",
@@ -7112,7 +7112,7 @@ const SERIN_PROMPT_CATALOG = {
           "유사성행위",
           "김 서린 욕실"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, shot from floor level in a steamy bathroom, she perches on the stone rim with both legs in the water and her head back, a leather skirt pushed high, her thighs close around her wrist, a towel on the hooked door, her throat working as she breathes, a bare bulb buzzes above, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, shot from floor level in a steamy bathroom, she perches on the stone rim with both legs in the water and her head back, a leather skirt pushed high and a black silk camisole, her thighs close around her wrist, a towel on the hooked door, her throat working as she breathes, a bare bulb buzzes above, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "SR-PV56",
@@ -7169,7 +7169,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "드레스룸"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, framed from hip height in a walk-in closet, she leans on the rail with her hair falling past her cheek, an unbuttoned men's shirt off one shoulder, her elbow gives and catches, a curtain half drawn, her chin lifted in defiance, closet strips light her from below, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, framed from hip height in a walk-in closet, she leans on the rail with her hair falling past her cheek, an unbuttoned men's shirt off one shoulder over a black underwire bra, her elbow gives and catches, a curtain half drawn, her chin lifted in defiance, closet strips light her from below, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "SR-PV59",
@@ -7188,7 +7188,7 @@ const SERIN_PROMPT_CATALOG = {
           "오랄암시",
           "드레스룸"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, the camera lies low in a walk-in closet, she kneels upright with her hands in her lap and her face turned up, a bodysuit hanging off one arm, her hand stills at the clasp, pins scattered on the table, she bites down on a knuckle, white shelves line the rail, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, the camera lies low in a walk-in closet, she kneels upright with her hands in her lap and her face turned up, a bodysuit hanging off one arm with her arm crossed over her bust, her hand stills at the clasp, pins scattered on the table, she bites down on a knuckle, white shelves line the rail, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "SR-PV60",
@@ -7226,7 +7226,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "캠핑카"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, shot from above, tilted down in the back of a camper van, her outline arches on the tent wall with one arm braced overhead, an oversize knit off one shoulder, rain taps above the fabric, her bag spilled on the floor, her smile crooked and breathless, the bare walls stay white, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, shot from above, tilted down in the back of a camper van, her outline arches on the tent wall with one arm braced overhead, an oversize knit off one shoulder over a black knit camisole, rain taps above the fabric, her bag spilled on the floor, a playful teasing smirk, the bare walls stay white, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "SR-PV62",
@@ -7397,7 +7397,7 @@ const SERIN_PROMPT_CATALOG = {
           "유사성행위",
           "세탁실"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, shot from knee height in a small laundry room, she rides the vibration with her palms flat on the lid, leather straps over bare shoulders, a shudder runs through her shoulders, a sock on the tiles, her cheek hot against the wood, the bulb overhead throws harsh light, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, shot from knee height in a small laundry room, she rides the vibration with her palms flat on the lid, leather straps over bare shoulders with a black lace bodysuit beneath, a shudder runs through her shoulders, a sock on the tiles, her cheek hot against the wood, the bulb overhead throws harsh light, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "SR-PV71",
@@ -7416,7 +7416,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "사우나"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, the camera waits on a cedar sauna bench at mattress height, she sits up over him with her hands on his chest and her head thrown back, a towel slipping below her shoulder, her toes curl off the floor, cedar boards slick with water, her eyes rolled to the ceiling, the room is bright and close, both feet on the floor, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, the camera waits on a cedar sauna bench at mattress height, she sits up over him with her hands on his chest and her head thrown back, a towel slipping below her shoulder and a black bandeau at her bust, her toes curl off the floor, cedar boards slick with water, her eyes rolled to the ceiling, the room is bright and close, both feet on the floor, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "SR-PV72",
@@ -7435,7 +7435,7 @@ const SERIN_PROMPT_CATALOG = {
           "문안암시",
           "호텔 문가"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, the camera lies low at a hotel door left ajar, she is caught in profile with one hand braced on the frame and her weight tipped forward, a bodysuit hanging off one arm, the latch clicks against its plate, one shoe lying on its side, her lashes clumped with water, a single sconce hums above, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, the camera lies low at a hotel door left ajar, she is caught in profile with one hand braced on the frame and her weight tipped forward, a bodysuit hanging off one arm with one forearm across her chest, the latch clicks against its plate, one shoe lying on its side, her lashes clumped with water, a single sconce hums above, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "SR-PV73",
@@ -7473,7 +7473,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "노천탕"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, shot from the base of the bed at a private open-air bath, she kneels on the bench facing the wall with steam rolling off her back, a silk dress gathered at her waist, her hand flies out for balance, a towel crushed at the rim, her expression slack and soft, blinds cut the daylight into stripes, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, shot from the base of the bed at a private open-air bath, she kneels on the bench facing the wall with steam rolling off her back, a silk dress bunched at her waist over a lace bra, her hand flies out for balance, a towel crushed at the rim, her expression slack and soft, blinds cut the daylight into stripes, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "SR-PV75",
@@ -7549,7 +7549,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "밤 발코니"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, shot from knee height on a city balcony in daylight, she leans over the rail with her hair blowing and her shoulders bare, a silk dress gathered at her waist, her hair sticks to her cheek, insects turning in the light, she looks up through her lashes, sign light bleeds emerald-green across the ceiling, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, shot from knee height on a city balcony in daylight, she leans over the rail with her hair blowing and her shoulders bare, a silk dress slipping at her waist over a black bandeau, her hair sticks to her cheek, insects turning in the light, she looks up through her lashes, sign light bleeds emerald-green across the ceiling, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "SR-PV79",
@@ -7606,7 +7606,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "세탁실"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, shot from above, tilted down in a small laundry room, she sits on the island with one heel on the counter edge and both legs apart, an oversize knit off one shoulder, the sheets knot in her fist, the dryer humming, her mouth open around a breath, a bare bulb buzzes above, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, shot from above, tilted down in a small laundry room, she sits on the island with one heel on the counter edge and both legs apart, an oversize knit off one shoulder over a plain black camisole, the sheets knot in her fist, the dryer humming, her mouth open around a breath, a bare bulb buzzes above, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
       },
       {
         "id": "SR-PV82",
@@ -7795,7 +7795,7 @@ const SERIN_PROMPT_CATALOG = {
           "병",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, A low shot down a narrow cellar aisle, she reaches overhead for a bottle with one arm stretched and her body arched, a black backless knit dress clinging to her hips and riding high, the other hand holding a glass by the stem, brick arches and dusty racks receding behind her, a hard bulb above throwing her shadow long across the floor, her head turned down toward the lens, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, A low shot down a narrow cellar aisle, she reaches overhead for a bottle with one arm stretched and her body arched, a black backless knit dress clinging to her hips while her chest stays covered, the other hand holding a glass by the stem, brick arches and dusty racks receding behind her, a hard bulb above throwing her shadow long across the floor, her head turned down toward the lens, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
       },
       {
         "id": "SR-PK06",
@@ -7966,7 +7966,7 @@ const SERIN_PROMPT_CATALOG = {
           "큐",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, the camera is across the felt at cushion height, she lies forward across the table with her chin near the cue ball and a cue resting along her spine, a black backless top undone at the neck so it hangs loose beneath her, a short skirt, one hand holding the cue and the other stretched toward a chalk cube, a rack of cues and a scoreboard behind her, her eyes up under her lashes, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, the camera is across the felt at cushion height, she lies forward across the table with her chin near the cue ball and a cue resting along her spine, a black backless top undone at the neck but still covering her chest as it hangs loose beneath her, a short skirt, one hand holding the cue and the other stretched toward a chalk cube, a rack of cues and a scoreboard behind her, her eyes up under her lashes, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
       },
       {
         "id": "SR-PK15",
@@ -8140,7 +8140,7 @@ const SERIN_PROMPT_CATALOG = {
           "클로즈업",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, the camera faces her at chest height against a deep crimson seamless backdrop, she holds a white dress shirt by the collar with both hands and lets it hang off one shoulder while the other shoulder and collarbone stay bare, a thin silver chain resting in the hollow of her throat, her hair tucked behind one ear, a studio light stand at the frame edge, her eyes level with the lens and her mouth faintly amused, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, the camera faces her at chest height against a deep crimson seamless backdrop, she holds a white dress shirt by the collar with both hands and lets it hang off one shoulder over a black lace band while the other shoulder and collarbone stay bare, a thin silver chain resting in the hollow of her throat, her hair tucked behind one ear, a studio light stand at the frame edge, her eyes level with the lens and her mouth faintly amused, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
       },
       {
         "id": "SR-PK24",
@@ -8351,7 +8351,7 @@ const SERIN_PROMPT_CATALOG = {
           "유사성행위",
           "노천탕"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, shot from knee height at a private open-air bath, she leans forward on the cedar with her hips rocking once, a lace camisole pulled off both shoulders, a shudder runs through her shoulders, a wet footprint at the edge, her cheek hot against the wood, pale daylight lies on the floor, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, shot from knee height at a private open-air bath, she leans forward on the cedar with her hips rocking once, a lace camisole pulled off both shoulders with one forearm crossed over her chest, a shudder runs through her shoulders, a wet footprint at the edge, her cheek hot against the wood, pale daylight lies on the floor, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
       },
       {
         "id": "SR-PK35",
@@ -8446,7 +8446,7 @@ const SERIN_PROMPT_CATALOG = {
           "유사성행위",
           "차 뒷좌석"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, shot from knee height across a parked car's back seat, she sits sideways on the back seat with one knee up and her wrist hidden, a bath sheet wrapped at her hips, the room blurs as her eyes close, the seatbelt hanging loose, her mouth open around a breath, daylight from the street stripes the wall, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, shot from knee height across a parked car's back seat, she sits sideways on the back seat with one knee up and her wrist hidden, a bath sheet wrapped at her hips and a narrow black bandeau, the room blurs as her eyes close, the seatbelt hanging loose, her mouth open around a breath, daylight from the street stripes the wall, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
       },
       {
         "id": "SR-PK40",
@@ -8560,7 +8560,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "욕실 카운터"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, shot from the doorway behind her at a marble bathroom counter, she leans over the counter with her elbows slipping on the marble, a leather skirt pushed high, the sheets drag loose, water beaded on the glass, her eyes squeezed shut, the bulb overhead throws harsh light, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, shot from the doorway behind her at a marble bathroom counter, she leans over the counter with her elbows slipping on the marble, a leather skirt pushed high and a black cotton camisole, the sheets drag loose, water beaded on the glass, her eyes squeezed shut, the bulb overhead throws harsh light, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
       },
       {
         "id": "SR-PK46",
@@ -8598,7 +8598,7 @@ const SERIN_PROMPT_CATALOG = {
           "오랄암시",
           "도서관 서가"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, the camera lies low in a closed library aisle, she kneels under the desk with one hand on the drawer and her eyes lifted, a dress with the zip half down, her collar slips from her shoulder, a book fallen open on the floor, her eyes rolled to the ceiling, one lamp burns beside the bed, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, the camera lies low in a closed library aisle, she kneels under the desk with one hand on the drawer and her eyes lifted, a dress with the zip half down over a black mesh camisole, her collar slips from her shoulder, a book fallen open on the floor, her eyes rolled to the ceiling, one lamp burns beside the bed, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
       },
       {
         "id": "SR-PK48",
@@ -8617,7 +8617,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "현관 복도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, shot from knee height in a narrow apartment hallway, she is held up in the corner with one hand flat on the ceiling molding, silk stockings and both heels still on, the sheets drag loose, the chain hanging loose, her eyes glassy and bright, the room is bright and close, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, shot from knee height in a narrow apartment hallway, she is held up in the corner with one hand flat on the ceiling molding, silk stockings, both heels still on with a black satin bandeau at her bust, the sheets drag loose, the chain hanging loose, her eyes glassy and bright, the room is bright and close, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
       },
       {
         "id": "SR-PK49",
@@ -8655,7 +8655,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "세탁실"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, framed from hip height in a small laundry room, she sits up on the washer with both legs hanging and her hands behind her, the duvet caught around one thigh, her knuckles whiten on the sheet, the washer still spinning, her chest lifting in short breaths, the bulb overhead throws harsh light, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, framed from hip height in a small laundry room, she sits up on the washer with both legs hanging and her hands behind her, the duvet caught around one thigh and a black camisole at her chest, her knuckles whiten on the sheet, the washer still spinning, her chest lifting in short breaths, the bulb overhead throws harsh light, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
       },
       {
         "id": "SR-PK51",
@@ -8674,7 +8674,7 @@ const SERIN_PROMPT_CATALOG = {
           "문안암시",
           "갤러리 창고"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, the camera hangs back in a gallery storeroom, she holds the door half open behind her, looking back over her shoulder, a wet white shirt clinging to her back, the knob rattles under her grip, a ladder pushed aside, her smile crooked and breathless, a bare bulb buzzes above, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, the camera hangs back in a gallery storeroom, she holds the door half open behind her, looking back over her shoulder, a wet white shirt clinging to her back, the knob rattles under her grip, a ladder pushed aside, a bright, breathless grin over her shoulder, a bare bulb buzzes above, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
       },
       {
         "id": "SR-PK52",
@@ -8731,7 +8731,7 @@ const SERIN_PROMPT_CATALOG = {
           "유사성행위",
           "차 안"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, shot from knee height in a reclined car seat, she reclines the seat and turns her hips, her hand at her inner thigh, a leather skirt pushed high, the fabric gathers under her palm, the keys still in the ignition, she looks up through her lashes, flat daylight rakes across her back, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, shot from knee height in a reclined car seat, she reclines the seat and turns her hips, her hand at her inner thigh, a leather skirt pushed high and a black camisole at her chest, the fabric gathers under her palm, the keys still in the ignition, she looks up through her lashes, flat daylight rakes across her back, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
       },
       {
         "id": "SR-PK55",
@@ -8750,7 +8750,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "주방 아일랜드"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, framed from hip height at a kitchen island, she leans back on the counter with her knees up and her hair spilling, an undone tie around her neck, her elbow gives and catches, the tap left running, her throat working as she breathes, one pendant light burns over the counter, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, framed from hip height at a kitchen island, she leans back on the counter with her knees up and her hair spilling, an undone tie around her neck above a black lace bandeau, her elbow gives and catches, the tap left running, her throat working as she breathes, one pendant light burns over the counter, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
       },
       {
         "id": "SR-PK56",
@@ -9825,259 +9825,6 @@ const SERIN_PROMPT_CATALOG = {
           "가죽 소파"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kafka \\(honkai: star rail\\), honkai: star rail, purple hair, wavy hair, magenta eyes, mature female, adult woman, framed from hip height on a leather chesterfield sofa, she lies half turned, one arm back and her hair across her face, a sarong coming untied, the sheets knot in her fist, the lamp knocked crooked, her chin lifted in defiance, one lamp burns beside the bed, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Nothing in the frame moves but her, her bare feet tangled in the sofa cushions, five toes on each foot. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      }
-    ],
-    "rapi": [
-      {
-        "id": "SR-RAPI01",
-        "title": "라피 애니 01 · 격납고 계단에서 하의를 내린 채 장갑을 벗는",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "category": "라피",
-        "serin": true,
-        "tags": [
-          "성인",
-          "애니메그림",
-          "라피",
-          "승리의 여신: 니케",
-          "L4",
-          "유혹구도",
-          "격납고",
-          "하의"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, rapi \\(nikke\\), goddess of victory: nikke, brown hair, long hair, red eyes, mature female, adult woman, white and blue uniform, black gloves, black pantyhose, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. At knee height on a steel gantry stair, she sits sideways with both legs extending clearly below the step, peeling a glove off finger by finger while her uniform skirt is already pushed up over her thighs, the tights torn at one knee, a maintenance drone blinking behind her in the dark hangar bay. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "SR-RAPI02",
-        "title": "라피 애니 02 · 정비대 위에 상의를 벗어 어깨에 걸친 뒤태",
-        "shot": "full",
-        "ratio": "2:3 (832×1248)",
-        "category": "라피",
-        "serin": true,
-        "tags": [
-          "성인",
-          "애니메그림",
-          "라피",
-          "승리의 여신: 니케",
-          "L6",
-          "유혹구도",
-          "정비대",
-          "뒤태",
-          "어깨"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, rapi \\(nikke\\), goddess of victory: nikke, brown hair, long hair, red eyes, mature female, adult woman, white and blue uniform, black gloves, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. From behind at waist height across a maintenance bench, she stands leaning both palms on the tool tray with her jacket and shirt stripped down around her elbows, bare back and bare buttocks toward the camera with her thighs held tight, oil stains on the metal and a work lamp glaring white across her shoulder blades, her bare feet on the workshop's concrete, five toes on each foot. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "SR-RAPI03",
-        "title": "라피 애니 03 · 샤워실 앞 복도에서 수건만 두른 채 돌아본",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "category": "라피",
-        "serin": true,
-        "tags": [
-          "성인",
-          "애니메그림",
-          "라피",
-          "승리의 여신: 니케",
-          "L5",
-          "유혹구도",
-          "복도",
-          "수건",
-          "물방울"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, rapi \\(nikke\\), goddess of victory: nikke, brown hair, long hair, red eyes, mature female, adult woman, white towel, black gloves, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. A close view in a tiled corridor outside the showers, she turns her head over her shoulder with a white towel wrapped from her chest to her hips and one arm pressed across the top edge of it, wet hair slicked back, droplets running down her spine, the fogged glass door glinting behind her. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "SR-RAPI04",
-        "title": "라피 애니 04 · 작전 콘솔 앞 의자에 다리를 꼰 채 유니폼 지퍼를 내린",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "category": "라피",
-        "serin": true,
-        "tags": [
-          "성인",
-          "애니메그림",
-          "라피",
-          "승리의 여신: 니케",
-          "L4",
-          "유혹구도",
-          "콘솔",
-          "지퍼"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, rapi \\(nikke\\), goddess of victory: nikke, brown hair, long hair, red eyes, mature female, adult woman, white and blue uniform, black gloves, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The camera is level with the console at her shoulder, she sits in the operator chair with her legs crossed high and both feet clearly below the seat, dragging the uniform zipper down to her sternum with one gloved hand while the other spins a dead screen, cyan light under her chin and her eyes on the lens. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "SR-RAPI05",
-        "title": "라피 애니 05 · 빗속에서 젖은 유니폼이 몸에 붙은",
-        "shot": "full",
-        "ratio": "2:3 (832×1248)",
-        "category": "라피",
-        "serin": true,
-        "tags": [
-          "성인",
-          "애니메그림",
-          "라피",
-          "승리의 여신: 니케",
-          "L4",
-          "유혹구도",
-          "비",
-          "젖은옷",
-          "밤"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, rapi \\(nikke\\), goddess of victory: nikke, brown hair, long hair, red eyes, mature female, adult woman, white and blue uniform, black gloves, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. A wide low view in the rain on a rooftop landing pad, she stands with her soaked uniform plastered to her chest and hips, one glove pulled off and hanging from her teeth, hair stuck flat to her forehead, the rain hard enough to blur the antenna lights behind her into columns of white. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "SR-RAPI06",
-        "title": "라피 애니 06 · 병실 침대에 앉아 환자복 앞섶을 여민",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "category": "라피",
-        "serin": true,
-        "tags": [
-          "성인",
-          "애니메그림",
-          "라피",
-          "승리의 여신: 니케",
-          "L5",
-          "유혹구도",
-          "병실",
-          "침대",
-          "환자복"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, rapi \\(nikke\\), goddess of victory: nikke, brown hair, long hair, red eyes, mature female, adult woman, white hospital gown, black gloves, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. She perches on the edge of a hospital cot with both legs extending clearly below the mattress and holds the loose gown shut with one fist at her collarbone, the other hand tugging the hem down over her thigh, a curtain half drawn and cold monitor light washing the wall. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "SR-RAPI07",
-        "title": "라피 애니 07 · 고가도로 난간에 기대 하의를 벗어 든",
-        "shot": "full",
-        "ratio": "2:3 (832×1248)",
-        "category": "라피",
-        "serin": true,
-        "tags": [
-          "성인",
-          "애니메그림",
-          "라피",
-          "승리의 여신: 니케",
-          "L5",
-          "유혹구도",
-          "고가도로",
-          "하의"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, rapi \\(nikke\\), goddess of victory: nikke, brown hair, long hair, red eyes, mature female, adult woman, white and blue uniform, black gloves, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. From behind on an empty overpass at dusk, she leans her forearms on the rail with her skirt hitched to her waist and the tights worked down to her knees, one boot lifting as she steps out of them, the traffic below smeared into long red streaks and her reflection cut off by her hair across the barrier glass. Steam hiding only her shoulder. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "SR-RAPI08",
-        "title": "라피 애니 08 · 갤러리 창고 · 카운터에 상체를 눕히고 · 시트를 쥔 손",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "category": "라피",
-        "serin": true,
-        "tags": [
-          "성인",
-          "애니메그림",
-          "라피",
-          "L5",
-          "행위묘사",
-          "유혹구도",
-          "관계암시",
-          "갤러리 창고"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, rapi \\(nikke\\), goddess of victory: nikke, brown hair, long hair, red eyes, mature female, adult woman, framed from behind in a gallery storeroom, she bends over the desk edge with one cheek flat on the surface and both hands forward, a jersey rucked around her ribs, her breath breaks in the middle, a ladder pushed aside, her eyes half open, unfocused, the bathroom bulb hums overhead, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Light and shadow settle on her skin. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "SR-RAPI09",
-        "title": "라피 애니 09 · 요트 선실 · 무릎 사이에 앉아 고개를 들어 · 입술이 젖은 채로",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "category": "라피",
-        "serin": true,
-        "tags": [
-          "성인",
-          "애니메그림",
-          "라피",
-          "L4",
-          "행위묘사",
-          "유혹구도",
-          "오랄암시",
-          "요트 선실"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, rapi \\(nikke\\), goddess of victory: nikke, brown hair, long hair, red eyes, mature female, adult woman, framed from behind in a moored yacht cabin, she sits on her heels at the edge of the seat, both feet tucked beneath her, a high-cut bodysuit pulled aside, she tilts her head to one side, her hair slicked back, her lips parted, no sound, the pool throws moving light, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The frame ends before the moment does. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "SR-RAPI10",
-        "title": "라피 애니 10 · 스파룸 · 욕조 가장자리에 발을 올리고 · 눈을 감은 채로",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "category": "라피",
-        "serin": true,
-        "tags": [
-          "성인",
-          "애니메그림",
-          "라피",
-          "L5",
-          "행위묘사",
-          "유혹구도",
-          "유사성행위",
-          "스파룸"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, rapi \\(nikke\\), goddess of victory: nikke, brown hair, long hair, red eyes, mature female, adult woman, the camera lies low in a candlelit spa room, she sits on the tub edge with one foot on the rim and the spray in her hand, a mesh top over a satin bra, a shudder runs through her shoulders, the ladle still dripping, her teeth sunk in her lip, a single candle gutters low, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The room holds still around her breathing. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "SR-RAPI11",
-        "title": "라피 애니 11 · 비상계단 · 다리를 감고 매달려 · 벽에 밀린 어깨",
-        "shot": "full",
-        "ratio": "2:3 (832×1248)",
-        "category": "라피",
-        "serin": true,
-        "tags": [
-          "성인",
-          "애니메그림",
-          "라피",
-          "L5",
-          "행위묘사",
-          "유혹구도",
-          "관계암시",
-          "비상계단"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, rapi \\(nikke\\), goddess of victory: nikke, brown hair, long hair, red eyes, mature female, adult woman, shot from knee height on a concrete stairwell landing, she is lifted against the door with both legs locked around a waist and her heels slipping, a bodice loosened at the top, the mattress dips behind her, a step worn smooth, she bites down on a knuckle, the bathroom bulb hums overhead, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The room looks warmer than it did. With her long hair cascading over her chest. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "SR-RAPI12",
-        "title": "라피 애니 12 · 현관 복도 · 문 밖에서 숨을 죽이고 · 빗장이 걸린 채로",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "category": "라피",
-        "serin": true,
-        "tags": [
-          "성인",
-          "애니메그림",
-          "라피",
-          "L4",
-          "행위묘사",
-          "유혹구도",
-          "문안암시",
-          "현관 복도"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, rapi \\(nikke\\), goddess of victory: nikke, brown hair, long hair, red eyes, mature female, adult woman, Shot over her shoulder in a narrow apartment hallway, she stands with her forehead on the doorframe and her fingers curled on the trim, a shirt open to the waist, shadows move on the other side, the chain hanging loose, her lashes clumped with water, low light leaves the rest dark, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The frame holds one held breath. With a black satin band covering her bust. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-      },
-      {
-        "id": "SR-RAPI13",
-        "title": "라피 애니 13 · 노천탕 · 물줄기 아래 무릎을 꿇고 · 턱을 든 채",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "category": "라피",
-        "serin": true,
-        "tags": [
-          "성인",
-          "애니메그림",
-          "라피",
-          "L4",
-          "행위묘사",
-          "유혹구도",
-          "오랄암시",
-          "노천탕"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, rapi \\(nikke\\), goddess of victory: nikke, brown hair, long hair, red eyes, mature female, adult woman, framed from hip height at a private open-air bath, she kneels under the running water and looks up with her hair plastered flat, a trench coat open over lace, water runs past her knees, the surface still moving, her teeth sunk in her lip, moonlight slices through half-closed blinds, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The room holds still around her breathing. With a black silk band across her bust. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       }
     ],
     "anis": [
@@ -12972,7 +12719,7 @@ const SERIN_PROMPT_CATALOG = {
           "클로즈업",
           "유혹구도"
         ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera holds her in profile at shoulder height against a rain-streaked window, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, with her forehead against the glass and her eyes half closed, a thin shirt soaked at the shoulder and pulled off one arm, coral strokes running down the window beside her face while the room behind dissolves into white, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera holds her in profile at shoulder height against a rain-streaked window, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, with her forehead against the glass and her eyes half closed, a thin shirt soaked at the shoulder and pulled off one arm over a white cotton bandeau, coral strokes running down the window beside her face while the room behind dissolves into white, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
       {
         "id": "SR-CL06",
@@ -13012,7 +12759,7 @@ const SERIN_PROMPT_CATALOG = {
           "웃음",
           "유혹구도"
         ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera stands at her chest height on a rooftop with sheets moving behind her, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, holding a clothes peg between her lips and pushing her hair back with a wet hand, a tank top clinging at the waist, coral strokes picked out of the laundry while everything else stays white, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera stands at her chest height on a rooftop with sheets moving behind her, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, holding a clothes peg between her lips and pushing her hair back with a wet hand, a tank top clinging wet to her ribs over a plain white bandeau, coral strokes picked out of the laundry while everything else stays white, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
       {
         "id": "SR-CL08",
@@ -13052,7 +12799,7 @@ const SERIN_PROMPT_CATALOG = {
           "앉음",
           "유혹구도"
         ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera sits on the floor of a bare studio at knee height, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, sits with her knees drawn up, a paint rag in one hand, an unbuckled overall strap hanging and a bare shoulder showing, canvas edges and a jar of brushes around her, coral-orange smears marking the rag and her knuckles, her bare feet tucked under her knees, five toes on each foot, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera sits on the floor of a bare studio at knee height, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, sits with her knees drawn up, a paint rag in one hand, an unbuckled overall strap hanging loose over a buttoned shirt with one bare shoulder showing, canvas edges and a jar of brushes around her, coral-orange smears marking the rag and her knuckles, her bare feet tucked under her knees, five toes on each foot, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
       {
         "id": "SR-CL10",
@@ -13172,7 +12919,7 @@ const SERIN_PROMPT_CATALOG = {
           "목선",
           "유혹구도"
         ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera sits below her chin at a low angle, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, drinks from a bottle with her head tipped back and one hand bracing the base, the stretched line of her throat and a loose shirt collar, coral strokes following the falling water while the room behind is left white, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera sits below her chin at a low angle, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, drinks from a bottle with her head tipped back and one hand bracing the base, the stretched line of her throat above a buttoned cotton collar, coral strokes following the falling water while the room behind is left white, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
       {
         "id": "SR-CL16",
@@ -13289,7 +13036,7 @@ const SERIN_PROMPT_CATALOG = {
           "문안암시",
           "현관 복도"
         ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Framed from hip height in a narrow apartment hallway, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, she holds the door a hand's width open, one eye at the gap and her breath held, an oversize knit off one shoulder, the door strains at the chain, one shoe lying on its side, her lips parted, no sound, the room is dim and close, coral-orange strokes trace her knuckles, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Framed from hip height in a narrow apartment hallway, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, she holds the door a hand's width open, one eye at the gap and her breath held, an oversize knit off one shoulder over a thin white camisole, the door strains at the chain, one shoe lying on its side, her lips parted, no sound, the room is dim and close, coral-orange strokes trace her knuckles, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
       {
         "id": "SR-CL54",
@@ -13365,7 +13112,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "오두막"
         ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Shot from knee height in a timber cabin, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, she sits on the floor with a sheet around her and her hair wrecked, catching her breath, a jersey rucked around her ribs, her breath breaks in the middle, a chair pushed over sideways, she laughs without sound, the fire throws orange on her back, coral-orange strokes circle her collar, both feet on the floor, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Shot from knee height in a timber cabin, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, she sits on the floor with a sheet around her and her hair wrecked, catching her breath, a jersey rucked around her ribs with a white cotton bandeau beneath, her breath breaks in the middle, a chair pushed over sideways, she laughs without sound, the fire throws orange on her back, coral-orange strokes circle her collar, both feet on the floor, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
       {
         "id": "SR-CL58",
@@ -13384,7 +13131,7 @@ const SERIN_PROMPT_CATALOG = {
           "문안암시",
           "탈의실"
         ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Framed from the far side of the room in a narrow fitting room, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, her shadow moves on the curtain with one arm braced overhead, a pencil skirt bunched at her waist, the rail rings once above her, a dress dropped on the bench, her chin lifted in defiance, the bulb overhead throws harsh light, coral-orange strokes catch the hem, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Framed from the far side of the room in a narrow fitting room, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, her shadow moves on the curtain with one arm braced overhead, a pencil skirt bunched at her waist and a white bandeau at her bust, the rail rings once above her, a dress dropped on the bench, her chin lifted in defiance, the bulb overhead throws harsh light, coral-orange strokes catch the hem, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
       {
         "id": "SR-CL59",
@@ -13441,7 +13188,7 @@ const SERIN_PROMPT_CATALOG = {
           "유사성행위",
           "연습실"
         ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera lies low in a music practice room, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, she sits at the desk with one hand under the table and her eyes on the door, a bodysuit hanging off one arm, her hips roll once and stop, a fan turning overhead, her jaw slack, eyes closed, lamplight catches the sweat, coral-orange strokes stain her jaw, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera lies low in a music practice room, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, she sits at the desk with one hand under the table and her eyes on the door, a bodysuit hanging off one arm with her free arm across her chest, her hips roll once and stop, a fan turning overhead, her jaw slack, eyes closed, lamplight catches the sweat, coral-orange strokes stain her jaw, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
       {
         "id": "SR-CL62",
@@ -13555,7 +13302,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "보트하우스"
         ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Shot from knee height in a boathouse over water, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, she holds the stair rail with both hands and looks back up the flight, a strapless dress fallen to her waist, the sheets knot in her fist, the surface still moving, she bites down on a knuckle, blinds cut the moon into stripes, coral-orange strokes outline her jaw, her bare feet on the boathouse stair treads, five toes on each foot, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Shot from knee height in a boathouse over water, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, she holds the stair rail with both hands and looks back up the flight, a strapless dress fallen to her waist over a white cotton bustier, the sheets knot in her fist, the surface still moving, she bites down on a knuckle, blinds cut the moon into stripes, coral-orange strokes outline her jaw, her bare feet on the boathouse stair treads, five toes on each foot, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
       {
         "id": "SR-CL68",
@@ -13574,7 +13321,7 @@ const SERIN_PROMPT_CATALOG = {
           "문안암시",
           "극장 의상실"
         ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Shot from just inside the door in a theatre cloakroom, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, she leans into the curtain, one knee pushing it open a hand's width, an undone tie around her neck, cloth whispers against the floor, her earrings on the counter, her eyes glassy and bright, one lamp burns beside the bed, coral-orange strokes outline her ear, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Shot from just inside the door in a theatre cloakroom, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, she leans into the curtain, one knee pushing it open a hand's width, an undone tie around her neck and a white cotton bandeau across her chest, cloth whispers against the floor, her earrings on the counter, her eyes glassy and bright, one lamp burns beside the bed, coral-orange strokes outline her ear, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
       {
         "id": "SR-CL69",
@@ -13631,7 +13378,7 @@ const SERIN_PROMPT_CATALOG = {
           "유사성행위",
           "모텔"
         ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera waits in a neon-lit motel room at mattress height, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, she sits with both legs folded under her, her palm flat between her thighs, a pleated skirt riding high, her breath goes ragged, the lamp knocked crooked, her eyes squeezed shut, neon flickers over her skin, coral-orange strokes thread her jaw, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera waits in a neon-lit motel room at mattress height, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, she sits with both legs folded under her, her palm flat between her thighs, a pleated skirt riding high and a white bandeau across her bust, her breath goes ragged, the lamp knocked crooked, her eyes squeezed shut, neon flickers over her skin, coral-orange strokes thread her jaw, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
       {
         "id": "SR-CL72",
@@ -13650,7 +13397,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "호텔 문가"
         ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Shot from knee height at a hotel door left ajar, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, she is held up in the corner with one hand flat on the ceiling molding, a leather skirt pushed high, a glass rocks on the nightstand, her coat slipped off the hook, her mouth open around a breath, the corridor sconce burns amber, coral-orange strokes stain her jaw, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Shot from knee height at a hotel door left ajar, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, she is held up in the corner with one hand flat on the ceiling molding, a leather skirt pushed high and a black satin band across her bust, a glass rocks on the nightstand, her coat slipped off the hook, her mouth open around a breath, the corridor sconce burns amber, coral-orange strokes stain her jaw, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
       {
         "id": "SR-CL73",
@@ -13726,7 +13473,7 @@ const SERIN_PROMPT_CATALOG = {
           "유사성행위",
           "흰 시트 침대"
         ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Shot from floor level on a wide bed with white sheets, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, she lies on her side with one knee drawn high and her hand lost under the sheet, a bath sheet wrapped at her hips, she shifts her weight and sighs, the sheets dragged loose, her lips parted, no sound, the window throws her shadow long, coral-orange strokes outline her hair ends, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Shot from floor level on a wide bed with white sheets, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, she lies on her side with one knee drawn high and her hand lost under the sheet, a bath sheet wrapped at her hips and one forearm pressed across her chest, she shifts her weight and sighs, the sheets dragged loose, her lips parted, no sound, the window throws her shadow long, coral-orange strokes outline her hair ends, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
       {
         "id": "SR-CL77",
@@ -13764,7 +13511,7 @@ const SERIN_PROMPT_CATALOG = {
           "문안암시",
           "호텔 복도"
         ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Framed from hip height in a hotel corridor at night, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, she has just stepped in and stopped, one hand still on the door and her chest rising, a bodysuit hanging off one arm, she holds her breath at the panel, a door left open behind her, her mouth open around a breath, a single sconce hums above, coral-orange strokes catch her nape, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Framed from hip height in a hotel corridor at night, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, she has just stepped in and stopped, one hand still on the door and her chest rising, a bodysuit hanging off one arm with her arm barred over her bust, she holds her breath at the panel, a door left open behind her, her mouth open around a breath, a single sconce hums above, coral-orange strokes catch her nape, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
       {
         "id": "SR-CL79",
@@ -14607,7 +14354,7 @@ const SERIN_PROMPT_CATALOG = {
           "밤",
           "유혹구도"
         ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera looks down from standing height at the studio floor, Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons, lying on her side with one arm under her head and the apron undone beneath her, the kiln's low glow across her ribs, slate-blue shadow filling the floor while the walls stay white, her bare feet on the studio's warm floor, five toes on each foot, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera looks down from standing height at the studio floor, Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons, lying on her side with one arm under her head and the apron undone beneath her but its bib still covering her chest, the kiln's low glow across her ribs, slate-blue shadow filling the floor while the walls stay white, her bare feet on the studio's warm floor, five toes on each foot, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
       {
         "id": "SR-CL32",
@@ -14686,7 +14433,7 @@ const SERIN_PROMPT_CATALOG = {
           "유사성행위",
           "호텔 침대"
         ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Shot from the far corner on a hotel bed, sheets loose, Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons, she is curled on her side with her arm hidden beneath the duvet, an apron tied at her bare back, she sags back against the wall, two glasses on the nightstand, her eyes squeezed shut, the lamp throws long shadows, slate-blue strokes catch her knee, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Shot from the far corner on a hotel bed, sheets loose, Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons, she is curled on her side with her arm hidden beneath the duvet, an apron tied at her bare back with the bib covering her chest, she sags back against the wall, two glasses on the nightstand, her eyes squeezed shut, the lamp throws long shadows, slate-blue strokes catch her knee, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
       {
         "id": "SR-CL82",
@@ -14762,7 +14509,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "흰 시트 침대"
         ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Shot from knee height on a wide bed with white sheets, Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons, she is caught side-on with her ankle hooked over a calf and the duvet sliding, the sheet twisted around her waist, her hand flies out for balance, the duvet trailing on the floor, she laughs without sound, grey window light softens her edges, slate-blue strokes trace her collar, her bare feet pushed out from the duvet's edge, five toes on each foot, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Shot from knee height on a wide bed with white sheets, Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons, she is caught side-on with her ankle hooked over a calf and the duvet sliding, the sheet twisted around her waist over a soft white camisole, her hand flies out for balance, the duvet trailing on the floor, she laughs without sound, grey window light softens her edges, slate-blue strokes trace her collar, her bare feet pushed out from the duvet's edge, five toes on each foot, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
       {
         "id": "SR-CL86",
@@ -14819,7 +14566,7 @@ const SERIN_PROMPT_CATALOG = {
           "문안암시",
           "갤러리 창고"
         ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Shot from knee height in a gallery storeroom, Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons, she stands behind the curtain with one hand holding the edge, her body half in shadow, a lace camisole pulled off both shoulders, the hem lifts with her breath, paper scattered off a shelf, a tired, satisfied half smile, the bulb overhead throws harsh light, slate-blue strokes stain her thigh, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Shot from knee height in a gallery storeroom, Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons, she stands behind the curtain with one hand holding the edge, her body half in shadow, a lace camisole pulled off both shoulders with one forearm crossed over her chest, the hem lifts with her breath, paper scattered off a shelf, a tired, satisfied half smile, the bulb overhead throws harsh light, slate-blue strokes stain her thigh, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
       {
         "id": "SR-CL89",
@@ -14971,7 +14718,7 @@ const SERIN_PROMPT_CATALOG = {
           "유사성행위",
           "가죽 소파"
         ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Shot from knee height on a leather chesterfield sofa, Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons, she straddles the sofa arm with both knees bent and her hands on the backrest, a jersey rucked around her ribs, her breath goes ragged, her key card on the carpet, she laughs without sound, the lamp throws long shadows, slate-blue strokes outline her thigh, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Shot from knee height on a leather chesterfield sofa, Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons, she straddles the sofa arm with both knees bent and her hands on the backrest, a jersey rucked around her ribs and a plain white bandeau beneath, her breath goes ragged, her key card on the carpet, she laughs without sound, the lamp throws long shadows, slate-blue strokes outline her thigh, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
       {
         "id": "SR-CL97",
@@ -15123,7 +14870,7 @@ const SERIN_PROMPT_CATALOG = {
           "오랄암시",
           "호텔 린넨실"
         ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Framed from hip height in a hotel linen closet, Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons, she tips her head back against the wall and looks up at the lens, a silk dress gathered at her waist, her hand curls at a belt edge, dust floating in the light, a flush from throat to cheek, a bare bulb buzzes above, slate-blue strokes thread her elbow, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Framed from hip height in a hotel linen closet, Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons, she tips her head back against the wall and looks up at the lens, a silk dress gathered at her waist over a lace bra, her hand curls at a belt edge, dust floating in the light, a flush from throat to cheek, a bare bulb buzzes above, slate-blue strokes thread her elbow, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
       {
         "id": "SR-CL105",
@@ -15161,7 +14908,7 @@ const SERIN_PROMPT_CATALOG = {
           "유사성행위",
           "풀사이드"
         ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera lies low in a poolside cabana at night, Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons, she sits on the tub edge with one foot on the rim and the spray in her hand, a wet white shirt clinging to her back, her fingers curl into the sheet, a wet footprint at the edge, her expression slack and warm, the pool throws moving light, slate-blue strokes circle her nape, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera lies low in a poolside cabana at night, Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons, she sits on the tub edge with one foot on the rim and the spray in her hand, a wet white shirt clinging to her back over a white cotton bralette, her fingers curl into the sheet, a wet footprint at the edge, her expression slack and warm, the pool throws moving light, slate-blue strokes circle her nape, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
       {
         "id": "SR-CL107",
@@ -15180,7 +14927,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "옥상"
         ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Shot from above, tilted down on a rooftop at midnight, Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons, her shadow arches on the tent wall with one arm braced overhead, lace gloves and a bare back, her shadow swells on the wall, canvas snapping in the wind, a flush from throat to cheek, the skyline glitters far below, slate-blue strokes outline her shoulder, her bare feet braced on the rooftop deck, five toes on each foot, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. Shot from above, tilted down on a rooftop at midnight, Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons, her shadow arches on the tent wall with one arm braced overhead, lace gloves and a bare back with her front kept to the wall, her shadow swells on the wall, canvas snapping in the wind, a flush from throat to cheek, the skyline glitters far below, slate-blue strokes outline her shoulder, her bare feet braced on the rooftop deck, five toes on each foot, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
       {
         "id": "SR-CL108",
@@ -15199,7 +14946,7 @@ const SERIN_PROMPT_CATALOG = {
           "문안암시",
           "호텔 문가"
         ],
-        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera lies low at a hotel door left ajar, Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons, she is caught in profile with one hand braced on the frame and her weight tipped forward, a bodysuit hanging off one arm, the wood creaks under her forehead, the mat pushed out of place, her teeth sunk in her lip, sconces stripe the wall in amber, slate-blue strokes stain her knee, her bare feet on the hotel corridor carpet, five toes on each foot, loose colored pencil contour lines with visible paper grain and soft graphite shading."
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. The camera lies low at a hotel door left ajar, Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons, she is caught in profile with one hand braced on the frame and her weight tipped forward, a bodysuit hanging off one arm with one arm folded over her bust, the wood creaks under her forehead, the mat pushed out of place, her teeth sunk in her lip, sconces stripe the wall in amber, slate-blue strokes stain her knee, her bare feet on the hotel corridor carpet, five toes on each foot, loose colored pencil contour lines with visible paper grain and soft graphite shading."
       },
       {
         "id": "SR-CL109",
@@ -15842,7 +15589,7 @@ const SERIN_PROMPT_CATALOG = {
           "유사성행위",
           "오두막"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, shot from knee height in a timber cabin, she sits on the mattress edge, her knees together, one hand pressed low over the fabric, a trench coat open over lace, her wrist twists once, a chair pushed over sideways, a flush across her chest, embers glow low in the stove, both feet on the floor, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, shot from knee height in a timber cabin, she sits on the mattress edge, her knees together, one hand pressed low over the fabric, a trench coat open over a lace bralette, her wrist twists once, a soft shy glance with parted lips, a chair pushed over sideways, a flush across her chest, embers glow low in the stove, both feet on the floor, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF02",
@@ -15861,7 +15608,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "야근 사무실"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, framed from hip height at an office desk after hours, she bends over the desk edge with one cheek flat on the surface and both hands forward, a bathrobe sliding off her back, her hair sticks to her cheek, a pen rolled to the floor, her lashes clumped with water, desk light rims her shoulder, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, framed from hip height at an office desk after hours, she bends over the desk edge with one cheek flat on the surface and both hands forward, a bathrobe sliding off her back over a silk camisole, a startled half-breath with parted lips, her hair sticks to her cheek, a pen rolled to the floor, her lashes clumped with water, desk light rims her shoulder, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF03",
@@ -15880,7 +15627,7 @@ const SERIN_PROMPT_CATALOG = {
           "문안암시",
           "호텔 문가"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, shot from just inside the door at a hotel door left ajar, she stands with her ear to the panel, both hands flat on the wood, her crop top bunched high, the crop kept at her collarbones, the floorboards answer behind her, a bag dropped in the hall, she bites down on a knuckle, sconces stripe the wall in amber, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, shot from just inside the door at a hotel door left ajar, she stands with her ear to the panel, both hands flat on the wood, her crop top bunched high, the crop kept at her collarbones, the floorboards answer behind her, a bag dropped in the hall, she bites down on a knuckle with a playful teasing smirk, sconces stripe the wall in amber, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF04",
@@ -15899,7 +15646,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "가죽 소파"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, shot from above, tilted down on a leather chesterfield sofa, she is flat on her stomach, thighs held tight, her face turned to one side, a jersey rucked around her ribs, her knuckles whiten on the sheet, the lamp knocked crooked, she bites down on a knuckle, the lamp throws long shadows, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, shot from above, tilted down on a leather chesterfield sofa, she is flat on her stomach, thighs held tight, her face turned to one side, a small gasp parting her lips, a jersey rucked around her ribs with one forearm tucked under her chest, her knuckles whiten on the sheet, the lamp knocked crooked, she bites down on a knuckle, the lamp throws long shadows, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF05",
@@ -15918,7 +15665,7 @@ const SERIN_PROMPT_CATALOG = {
           "오랄암시",
           "차 뒷좌석"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, Shot past her shoulder across a parked car's back seat, she bends low over the back seat with her hair swinging forward, an unbuttoned men's shirt off one shoulder, the seat creaks under her weight, the seatbelt hanging loose, a flush across her chest, sign light bleeds red across the ceiling, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, Shot past her shoulder across a parked car's back seat, she bends low over the back seat with her hair swinging forward, an unbuttoned men's shirt off one shoulder with a thin black lace bra beneath, the seat creaks under her weight, the seatbelt hanging loose, a flush across her chest and a sly sideways glance, sign light bleeds red across the ceiling, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF06",
@@ -15937,7 +15684,7 @@ const SERIN_PROMPT_CATALOG = {
           "유사성행위",
           "드레스룸"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, shot from knee height in a walk-in closet, she stands at the mirror with one hand pressed between her thighs over silk, watching the glass, a pleated skirt riding high, her wrist twists once, her earrings on the counter, one cheek flat on the surface, closet strips light her from below, the mirror showing only her shoulder, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, shot from knee height in a walk-in closet, she stands at the mirror with one hand pressed between her thighs over silk, watching the glass, a pleated skirt riding high and a black lace bralette, a shy glance at her own reflection, her wrist twists once, her earrings on the counter, one cheek flat on the surface, closet strips light her from below, the mirror showing only her shoulder, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF07",
@@ -15956,7 +15703,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "호텔 복도"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, shot from knee height in a hotel corridor at night, she sits with her back to the wall, the duvet pulled loose and her eyes closed, a lace camisole pulled off both shoulders, her back bows and holds, sconces striping the marble, her eyes rolled to the ceiling, sconces stripe the wall in amber, her bare feet on the marble corridor floor, five toes on each foot, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, shot from knee height in a hotel corridor at night, she sits with her back to the wall, the duvet pulled loose and her eyes closed, a lace camisole pulled off both shoulders and one forearm crossed over her chest, her back bows and holds, sconces striping the marble, her eyes rolled to the ceiling, sconces stripe the wall in amber, her bare feet on the marble corridor floor, five toes on each foot, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF08",
@@ -15975,7 +15722,7 @@ const SERIN_PROMPT_CATALOG = {
           "문안암시",
           "촬영 스튜디오"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, framed from behind in a bare photo studio, she leans into the curtain, one knee pushing it open a hand's width, a cashmere cardigan falling open, the rail rings once above her, cables coiled on the floor, her cheek hot against the wood, cold white light from above, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, framed from behind in a bare photo studio, she leans into the curtain, one knee pushing it open a hand's width, a cashmere cardigan falling open, the rail rings once above her, cables coiled on the floor, her cheek hot against the wood and a startled breath with slightly parted lips, cold white light from above, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF09",
@@ -15994,7 +15741,7 @@ const SERIN_PROMPT_CATALOG = {
           "오랄암시",
           "흰 시트 침대"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, shot from knee height on a wide bed with white sheets, she kneels with the hem of a shirt in her fist, her face lifted, a pencil skirt bunched at her waist, the floor cools her knees, the duvet trailing on the floor, her eyes half open, unfocused, daylight floods across the bed, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, shot from knee height on a wide bed with white sheets, she kneels with the hem of a shirt in her fist, her face lifted, a pencil skirt bunched at her waist and a thin black bandeau at her bust, the floor cools her knees, the duvet trailing on the floor, her eyes half open, unfocused, daylight floods across the bed, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF10",
@@ -16013,7 +15760,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "사우나"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, framed from hip height on a cedar sauna bench, she sits on the cedar bench with the towel slipping and both feet on the slats, a lace camisole pulled off both shoulders, the lamp throws a shadow high, the bucket steaming on the bench, one cheek flat on the surface, low light leaves the rest dark, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, framed from hip height on a cedar sauna bench, she sits on the cedar bench with the towel slipping at her waist and a black lace bandeau across her bust, both feet on the slats, the lamp throws a shadow high, the bucket steaming on the bench and a soft gasp parting her lips, one cheek flat on the surface, low light leaves the rest dark, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF11",
@@ -16032,7 +15779,7 @@ const SERIN_PROMPT_CATALOG = {
           "유사성행위",
           "야근 사무실"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, framed from behind at an office desk after hours, she sits with both feet flat on the chair edge, one hand out of sight behind her, the duvet caught around one thigh, a slow rock, then stillness, a cup gone cold beside her, her teeth sunk in her lip, desk light rims her shoulder, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, framed from behind at an office desk after hours, she sits with both feet flat on the chair edge, one hand out of sight behind her, the duvet caught around one thigh over a black silk camisole, a slow rock, then stillness, a cup gone cold beside her, her teeth sunk in her lip, desk light rims her shoulder, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF12",
@@ -16066,7 +15813,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "탈의실"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, the camera lies low in a narrow fitting room, she sits with one foot on the bed, smoothing a stocking to her knee, a pencil skirt bunched at her waist, a strap slides down her arm, a garment bag open on the floor, a dare in her narrowed eyes, the bulb overhead throws harsh light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, the camera lies low in a narrow fitting room, she sits with one foot on the bed, smoothing a stocking to her knee, a pencil skirt bunched at her hips and a black lace bra above it, a strap slides down her arm, a garment bag open on the floor, a dare in her narrowed eyes, the bulb overhead throws harsh light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF14",
@@ -16100,7 +15847,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "라운지 바"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, shot from the base of the bed in a dark lounge bar, she rests her chin on her folded arms across the keys, a robe belt trailing on the floor, a strap slides down her arm, a glass sweating on the bar top, her jaw slack, eyes closed, amber lamplight pools on the floor, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, shot from the base of the bed in a dark lounge bar, she rests her chin on her folded arms across the keys, a silk robe open over a black lace bra with its belt trailing on the floor, a strap slides down her arm, a glass sweating on the bar top, her jaw slack, eyes closed, amber lamplight pools on the floor, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF16",
@@ -16117,7 +15864,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "호텔 침실"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, framed from hip height in a dim hotel room, she sits on the piano bench turned sideways with both feet on the floor, a towel held loose at one hip, she tilts her head and holds, the lamp knocked crooked, her teeth sunk in her lip, warm lamplight rakes across her back, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, framed from hip height in a dim hotel room, she sits on the piano bench turned sideways with both feet on the floor, a towel held loose at one hip and a black lace bandeau high on her bust, she tilts her head and holds, the lamp knocked crooked, her teeth sunk in her lip, warm lamplight rakes across her back, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF17",
@@ -16151,7 +15898,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "모텔"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, shot from above, tilted down in a neon-lit motel room, she kneels up on the mattress with her weight on one hip, an apron tied at her bare back, the clasp gives with a click, the lamp knocked crooked, a flush across her chest, neon flickers over her skin, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, shot from above, tilted down in a neon-lit motel room, she kneels up on the mattress with her weight on one hip, an apron tied at her bare back with the bib covering her chest, the clasp gives with a click, the lamp knocked crooked, a flush across her chest and a pouty, insolent tilt of her mouth, neon flickers over her skin, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF19",
@@ -16202,7 +15949,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "오두막"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, framed from behind in a timber cabin, she sprawls on the cushions with one knee up and her wrist across her eyes, a pleated skirt riding high, the zip stops halfway, her key card on the carpet, her smile crooked and breathless, firelight flickers from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, framed from behind in a timber cabin, she sprawls on the cushions with one knee up and her wrist across her eyes, a pleated skirt riding high and a thin camisole pulled straight over her chest, the zip stops halfway, her key card on the carpet, a playful smirk over her shoulder, firelight flickers from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF22",
@@ -16219,7 +15966,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "드레스룸"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, framed from hip height in a walk-in closet, she reaches back to work a corset lace loose over her shoulder, leather straps over bare shoulders, one knee crosses over the other, a curtain half drawn, her cheek hot against the wood, closet strips light her from below, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, framed from hip height in a walk-in closet, she reaches back to work a corset lace loose over her shoulder, leather straps over bare shoulders with the corset still closed over her chest, one knee crosses over the other, a knowing look from under her lashes, a curtain half drawn, her cheek hot against the wood, closet strips light her from below, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF23",
@@ -16257,7 +16004,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "지하 주차장"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, shot from knee height in a concrete parking level, she is turned away over the seat with her hands on the headrest, a high-cut bodysuit pulled aside, the seat creaks under her weight, the engine ticking as it cools, her smile crooked and breathless, the ceiling tube stutters, her bare feet dangling out of the car door, five toes on each foot, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, shot from the open rear door of a parked sedan in a concrete parking level, the lens level with the seat and looking straight in, she is turned away over the back seat with both hands on the headrest and her knees together on the cushion, a high-cut bodysuit pulled aside, the door frame clean at the edge of the frame, the seat creaks under her weight, the engine ticking as it cools, a teasing smirk over her shoulder, the ceiling tube stutters, her bare feet braced flat on the seat cushion, five toes on each foot, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF25",
@@ -16276,7 +16023,7 @@ const SERIN_PROMPT_CATALOG = {
           "오랄암시",
           "모텔"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, the camera lies low in a neon-lit motel room, she leans back on the door, her chin lifted toward the lens, a bathrobe sliding off her back, her grip tightens on fabric, a coat hooked on the door, her brows drawn, lashes wet, neon from the street stripes the wall, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, the camera lies low in a neon-lit motel room, she leans back on the door, her chin lifted toward the lens, a bathrobe sliding off her back over a black lace bra, her grip tightens on fabric, a coat hooked on the door, her brows drawn, lashes wet, neon from the street stripes the wall, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF56",
@@ -16296,7 +16043,7 @@ const SERIN_PROMPT_CATALOG = {
           "밤",
           "역바니걸"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, the camera holds her from the waist up inside a private opera box at night, she leans both forearms along the padded velvet rail and looks down into the dark of the house with her chin tipped toward the stage lights, a black reverse bunny suit with a high satin collar and long sleeves covering her back while the front is cut away in a deep oval held by two thin straps at her ribs, a pair of black heart-shaped pasties pressed flat over her chest and matching black satin high-cut briefs at her hips, her burgundy waves swept over one shoulder, the curtain at the side of the box stirring in the draught, the house lights lowered to a red glow that catches the satin of her collar, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, the camera holds her from the waist up inside a private opera box at night, she leans both forearms along the padded velvet rail and looks down into the dark of the house with her chin tipped toward the stage lights and a teasing, half-lidded gaze with a subtle smirk, a sleek black satin bunny-ear headband set high in her hair, worn with a black reverse bunny suit with a high satin collar and long sleeves covering her back while the front is cut away in a deep oval held by two thin straps at her ribs, a pair of black heart-shaped pasties pressed flat over her chest and matching black satin high-cut briefs at her hips, her burgundy waves swept over one shoulder, the curtain at the side of the box stirring in the draught, the house lights lowered to a red glow that catches the satin of her collar, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF58",
@@ -16316,7 +16063,7 @@ const SERIN_PROMPT_CATALOG = {
           "전구",
           "반창고"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, the camera waits at the foot of a stone stair in a wine cellar at night with the lens level at her collarbone, she stands with her shoulders against a rack of dusty bottles and her weight on one hip, both heels planted on the flagstones, her right hand hanging loose at her side and her left palm flat on the stone beside the rack, a black silk robe pushed off her shoulders and caught at her elbows, a narrow white adhesive bandage strip laid straight across her chest as the only thing covering her bust and a pair of black satin high-cut briefs low at her hips, her head tipped back against the wood and her throat bared to the cold air, a bottle standing upright on the ledge beside her shoulder with its label turned out, one bare bulb glowing above her and dragging her shadow across the vaulted stone, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, the camera waits at the foot of a stone stair in a wine cellar at night with the lens level at her collarbone, she stands with her shoulders against a rack of dusty bottles and her weight on one hip, both heels planted on the flagstones, her right hand hanging loose at her side and her left palm flat on the stone beside the rack, a black silk robe pushed off her shoulders and caught at her elbows, a narrow white adhesive bandage strip laid straight across her chest as the only thing covering her bust and a pair of black satin high-cut briefs low at her hips, her head tipped back against the wood, her throat bared to the cold air and a defiant flick of her chin with a grin, a bottle standing upright on the ledge beside her shoulder with its label turned out, one bare bulb glowing above her and dragging her shadow across the vaulted stone, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF73",
@@ -16338,7 +16085,7 @@ const SERIN_PROMPT_CATALOG = {
           "로브"
         ],
         "caption": "문은 잠갔어. 계단을 다 올라오려면 시간이 걸릴 거야.",
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, the round tower room of a castle holds one deep arched window and very little else, and she stands in the embrasure with the black velvet choker at her throat and her burgundy waves loose down her back, the camera set level at her hip from the low step of the stair, a black silk robe hanging open from her shoulders so a deep burgundy silk bra with thin straps and a matching high-cut silk brief show beneath it, the burgundy silk covering her chest, her right hand drawing the robe's edge back from her waist and her left palm laid flat on the stone sill, a branch of candles guttering on a carved coffer beside her knee, cold moonlight on the sill and a low fire behind her warming the floor, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, the round tower room of a castle holds one deep arched window and very little else, and she stands in the embrasure with the black velvet choker at her throat and her burgundy waves loose down her back, the camera set level at her hip from the low step of the stair, a black silk robe hanging open from her shoulders so a deep burgundy silk bra with thin straps and a matching high-cut silk brief show beneath it, the burgundy silk covering her chest, a serene half-smile as she looks across the room, her right hand drawing the robe's edge back from her waist and her left palm laid flat on the stone sill, a branch of candles guttering on a carved coffer beside her knee, cold moonlight on the sill and a low fire behind her warming the floor, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF75",
@@ -16360,7 +16107,7 @@ const SERIN_PROMPT_CATALOG = {
           "밤"
         ],
         "caption": "공은 치지 마. 탁자가 흔들리잖아.",
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, the billiard room of a country house is lit by one green shaded lamp, and she lies back along the edge of the table with one knee raised and the green baize under her shoulders, the camera set at the end rail and low enough to look along the cloth, her right forearm barred across her chest to cover her bust and her left hand closed around the table rim above her head, a black satin slip fallen to her waist and a burgundy silk brief showing at her hip, two billiard balls resting on the rail beside her shoulder and a cue lying flat in its wall rack, the lamp throwing a hard circle of light over her collarbone and leaving the room beyond in dark, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, the billiard room of a country house is lit by one green shaded lamp, and she lies back along the edge of the table with one knee raised and the green baize under her shoulders, the camera set at the end rail and low enough to look along the cloth, her right forearm barred across her chest to cover her bust, her left hand closed around the table rim above her head and a pleased, lazy smile, a black satin slip fallen to her waist and a burgundy silk brief showing at her hip, two billiard balls resting on the rail beside her shoulder and a cue lying flat in its wall rack, the lamp throwing a hard circle of light over her collarbone and leaving the room beyond in dark, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF77",
@@ -16382,7 +16129,7 @@ const SERIN_PROMPT_CATALOG = {
           "등불"
         ],
         "caption": "칼은 잘 드는 쪽이 좋아. 나도 그래.",
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, the armory of a castle keeps racks of old blades along both walls, and she leans one shoulder against the stone pier between them, the camera set low at hip height so the racked swords rise behind her, a strip of white plaster tape laid level across her chest as her only cover, a black silk robe fallen to her elbows and a black satin brief low on her hips, her right hand curled around the hilt of a sheathed rapier on the rack and her left hand hanging loose at her thigh, a lantern set down on the floor beside her boot, its flame throwing her shadow tall up the racked steel, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, the armory of a castle keeps racks of old blades along both walls, and she leans one shoulder against the stone pier between them, the camera set low at hip height so the racked swords rise behind her, a strip of white plaster tape laid level across her chest as her only cover, a black silk robe fallen to her elbows and a black satin brief low on her hips, her right hand curled around the hilt of a sheathed rapier on the rack, her left hand hanging loose at her thigh and a small, reckless grin, a lantern set down on the floor beside her boot, its flame throwing her shadow tall up the racked steel, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF79",
@@ -16425,7 +16172,7 @@ const SERIN_PROMPT_CATALOG = {
           "오랄암시",
           "연습실"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, shot from floor level in a music practice room, she kneels between a chair and the desk, her shoulder to the leg, lace gloves and a bare back, the floor cools her knees, the backdrop still clipped up, her lips parted, no sound, one lamp burns beside the bed, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, shot from floor level in a music practice room, she kneels between a chair and the desk, her shoulder to the leg, lace gloves, a bare back and a black lace bandeau, the floor cools her knees, the backdrop still clipped up, a shy, tilted look with her lips parted, one lamp burns beside the bed, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF27",
@@ -16463,7 +16210,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "흰 시트 침대"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, the camera lies low on a wide bed with white sheets, she sits up over him with her hands on his chest and her head thrown back, stockings, one garter clasp open, her jaw tightens, a tie over the headboard, a flush from throat to cheek, the window throws her shadow long, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, the camera lies low on a wide bed with white sheets, she sits up over him with her hands on his chest and her head thrown back, stockings, a black lace bra and one garter clasp open, her jaw tightens, a tie over the headboard, a flush from throat to cheek, the window throws her shadow long, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF29",
@@ -16482,7 +16229,7 @@ const SERIN_PROMPT_CATALOG = {
           "문안암시",
           "비상계단"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, shot from floor level on a concrete stairwell landing, she leans on the corridor wall beside the frame, listening, her hand at her collarbone, a bodysuit hanging off one arm, shadows move on the other side, the handrail cold and painted, she watches the lens, unblinking, a bare bulb buzzes above, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, shot from floor level on a concrete stairwell landing, she leans on the corridor wall beside the frame, listening, her hand at her collarbone, a bodysuit hanging off one arm with her free arm across her chest, shadows move on the other side, the handrail cold and painted, she watches the lens, unblinking, a bare bulb buzzes above, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF30",
@@ -16539,7 +16286,7 @@ const SERIN_PROMPT_CATALOG = {
           "유사성행위",
           "증기탕"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, framed from hip height in a steam-filled bath house, she sits on the top bench with her knees tight and her head against the wall, an oversize knit off one shoulder, she presses her face to the pillow, the door glass fogged white, her brows drawn, lashes wet, low light leaves the rest dark, both feet on the floor, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, framed from hip height in a steam-filled bath house, she sits on the top bench with her knees tight and her head against the wall, an oversize knit off one shoulder over a black lace camisole, she presses her face to the pillow, the door glass fogged white, her brows drawn, lashes wet, low light leaves the rest dark, both feet on the floor, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF33",
@@ -16556,7 +16303,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "호텔 침실"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, framed from behind in a dim hotel room, she pauses with one hand at the nape of her neck and her back exposed, silk stockings and both heels still on, she holds the pose and waits, the clock glowing red, one cheek flat on the surface, warm lamplight rakes across her back, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, framed from behind in a dim hotel room, she pauses with one hand at the nape of her neck and her back exposed, silk stockings and both heels still on, a slow daring smile over one shoulder, she holds the pose and waits, the clock glowing red, one cheek flat on the surface, warm lamplight rakes across her back, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF34",
@@ -16573,7 +16320,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "호텔 침대"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, shot from the base of the bed on a hotel bed, sheets loose, she lies back across the pillows with one arm above her head, a pleated skirt riding high, her elbow rests on her knee, a pillow on the floor, her jaw slack, eyes closed, one lamp burns beside the bed, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, shot from the base of the bed on a hotel bed, sheets loose, she lies back across the pillows with one arm above her head, a pleated skirt riding high and a black camisole over her waist, her elbow rests on her knee, a pillow on the floor, her jaw slack, eyes closed, one lamp burns beside the bed, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF35",
@@ -16607,7 +16354,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "호텔 연회장"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, shot from a step below in an empty hotel ballroom, she looks back along her bare shoulder with the dress hanging at her hips, an apron tied at her bare back, she holds the pose and waits, a chair pushed over sideways, she bites down on a knuckle, one chandelier bulb still burns, her bare heels set on the ballroom's polished boards, five toes on each foot, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, shot from a step below in an empty hotel ballroom, she looks back along her bare shoulder with the dress hanging at her hips, an apron knotted at her bare back with its bib covering her chest, she holds the pose and waits, a chair pushed over sideways, she bites down on a knuckle, one chandelier bulb still burns, her bare heels set on the ballroom's polished boards, five toes on each foot, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF37",
@@ -16624,7 +16371,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "오두막"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, framed from hip height in a timber cabin, she drapes herself over the armrest with her hair hanging down, a bodysuit hanging off one arm, the fabric slips another inch, someone's jacket over a chair, her cheek hot against the wood, firelight flickers from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, framed from hip height in a timber cabin, she drapes herself over the armrest with her hair hanging down, a bodysuit hanging off one arm while one forearm crosses her chest, a playful smirk turned back at the lens, someone's jacket over a chair, her cheek hot against the wood, firelight flickers from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF38",
@@ -16658,7 +16405,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "현관 복도"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, framed from hip height in a narrow apartment hallway, she stands with a long coat held open at her sides over lace beneath, a towel slipping below her shoulder, her hair falls across one eye, a bag dropped in the hall, her lips parted, no sound, the room is dim and close, and her long hair cascading over her chest, her bare feet on the hallway's thin runner rug, five toes on each foot, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, framed from hip height in a narrow apartment hallway, she stands with a long coat held open at her sides over a sheer black lace bra and matching high-cut briefs, a towel slipping below her shoulder, her hair falls across one eye, a bag dropped in the hall, her lips parted, no sound, the room is dim and close, a calm confident half-smile at the corner of her mouth, her bare feet on the hallway's thin runner rug, five toes on each foot, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF40",
@@ -16675,7 +16422,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "지하 주차장"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, framed from hip height in a concrete parking level, she shrugs the coat off one shoulder and lets it hang from her elbow, a knit dress pulled to her hips, her hip settles to one side, the seatbelt hanging loose, one cheek flat on the surface, a tube light flickers overhead, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, framed from hip height in a concrete parking level, she shrugs the coat off one shoulder and lets it hang from her elbow, a knit dress pulled to her hips over a black lace bodysuit, her hip settles to one side, a cool, level stare with a faint smirk, the seatbelt hanging loose, one cheek flat on the surface, a tube light flickers overhead, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF41",
@@ -16692,7 +16439,7 @@ const SERIN_PROMPT_CATALOG = {
           "유혹구도",
           "호텔 연회장"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, framed from behind in an empty hotel ballroom, she leans over the piano with her forearms on the lid and her dress falling forward, a thin chain swinging at her throat, she lets the coat fall open, a coat hooked on the door, her eyes squeezed shut, one chandelier bulb still burns, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, framed from behind in an empty hotel ballroom, she leans over the piano with her forearms on the lid and her dress falling forward with her chest hidden against the lid, a thin chain swinging at her throat, she lets the coat fall open, a coat hooked on the door, her eyes squeezed shut, one chandelier bulb still burns, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF42",
@@ -16764,7 +16511,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "주방 아일랜드"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, framed from hip height at a kitchen island, she leans over the counter with her elbows slipping on the marble, a thin chain swinging at her throat, the lamp throws a shadow high, fruit and a knife on the counter, a tired, satisfied half smile, the range hood light falls on her, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, framed from hip height at a kitchen island, she leans over the counter with her elbows slipping on the marble, a thin chain swinging at her throat over a black lace camisole, the lamp throws a shadow high, fruit and a knife on the counter, a slow, satisfied curve of her lips, the range hood light falls on her, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF46",
@@ -16783,7 +16530,7 @@ const SERIN_PROMPT_CATALOG = {
           "오랄암시",
           "도서관 서가"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, the camera lies low in a closed library aisle, she kneels under the desk with one hand on the drawer and her eyes lifted, a knit dress pulled to her hips, her grip tightens on fabric, the stamp pad still open, she looks up through her lashes, lamplight catches the sweat, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, the camera lies low in a closed library aisle, she kneels under the desk with one hand on the drawer and her eyes lifted, a knit dress dragged to her hips over a black bodysuit, her grip tightens on fabric, the stamp pad still open, she looks up through her lashes, lamplight catches the sweat, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF47",
@@ -16802,7 +16549,7 @@ const SERIN_PROMPT_CATALOG = {
           "유사성행위",
           "창고"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, shot from knee height in a dim storage room, she sits on the running washer with both legs wrapped around it and her eyes shut, a dress with the zip half down, she shifts her weight and sighs, a ladder pushed aside, her eyes half open, unfocused, the bathroom bulb hums overhead, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, shot from knee height in a dim storage room, she sits on the running washer with both legs wrapped around it and her eyes shut, a dress with the zip half down over a black camisole, she shifts her weight and sighs, a ladder pushed aside, her eyes half open, unfocused, the bathroom bulb hums overhead, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF48",
@@ -16821,7 +16568,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "주차장"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, framed from hip height in a dark parking garage, she kneels on the back seat with one hand on the fogged window and her back arched, a towel slipping below her shoulder, the car rocks on its springs, a handprint on the fogged window, she watches the lens, unblinking, a tube light flickers overhead, her bare knees braced on the parking garage's concrete, five toes on each foot, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, the camera waits outside the back door in a dark parking garage and looks in past the open frame, she kneels on the rear cushion with one hand on the fogged window and her back arched, a thin black lace bandeau across her bust, the car rocks on its springs, a handprint on the fogged window, a startled breath parting her lips as she glances at the lens, a tube light flickers overhead, her bare feet folded beside her on the cushion, five toes on each foot, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF49",
@@ -16840,7 +16587,7 @@ const SERIN_PROMPT_CATALOG = {
           "문안암시",
           "김 서린 욕실"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, framed from behind in a steamy bathroom, she presses both palms to the fogged glass, leaving clear streaks down the pane, stockings, one garter clasp open, her fingerprints bloom on the fog, the shower still running, a flush across her chest, the bulb overhead throws harsh light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, framed from behind in a steamy bathroom, she presses both palms to the fogged glass, leaving clear streaks down the pane, stockings, one garter clasp open, her fingerprints bloom on the fog and her lips parting on a gasp, the shower still running, a flush across her chest, the bulb overhead throws harsh light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF50",
@@ -16859,7 +16606,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "스키 로지"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, framed from hip height in a ski lodge after hours, she leans back against the bed with her knees up and marks along her shoulder, an unbuttoned men's shirt off one shoulder, her toes curl off the floor, her key card on the carpet, her brows drawn, lashes wet, the fire throws orange on her back, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, framed from hip height in a ski lodge after hours, she leans back against the bed with her knees up and marks along her shoulder, an unbuttoned men's shirt off one shoulder over a plain black bra, her toes curl off the floor, her key card on the carpet, her brows drawn, lashes wet, the fire throws orange on her back, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF57",
@@ -16879,7 +16626,7 @@ const SERIN_PROMPT_CATALOG = {
           "레이스",
           "비 오는 오후"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, the camera sits low under the slope of an attic roof with the beams crossing above her head, she stands beside a round attic window with her weight on one leg and both heels on the bare boards, her right palm flat on the sill and her left hand holding a thin grey robe loose at her hip, a sheer black lace bra with only the lace between her skin and the grey light, a long unbuttoned white shirt hanging open over it and black satin high-cut briefs, a dust sheet thrown over a trunk behind her and a candle stub set down square on the sill, rain running down the small panes and washing the room in a cool flat light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, the camera sits low under the slope of an attic roof with the beams crossing above her head, she stands beside a round attic window with her weight on one leg and both heels on the bare boards, her right palm flat on the sill, her left hand holding a thin grey robe loose at her hip and a calm confident half-smile on her face, a sheer black lace bra with only the lace between her skin and the grey light, a long unbuttoned white shirt hanging open over it and black satin high-cut briefs, a dust sheet thrown over a trunk behind her and a candle stub set down square on the sill, rain running down the small panes and washing the room in a cool flat light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF59",
@@ -16899,7 +16646,7 @@ const SERIN_PROMPT_CATALOG = {
           "그림자",
           "별장"
         ],
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, the camera stands in a dim drawing room where a tall folding screen of pale paper is lit from behind, her whole shape showing through the paper as a soft shadow with the thin silk slip she still wears clinging to it, her right palm pressed flat at the height of her shoulder with the fingers spread and her forehead resting against the paper beside it, her left hand braced low on the screen frame, her back curved and her knees pressed together, both feet set side by side on the floorboards with her weight even between them, the screen trembling a little with each slow shift of her weight, a second shadow rising behind hers with a man's shoulder and a hand laid over her handprint from the far side, a single lamp burning low beyond the paper and the rest of the room left in darkness, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, the camera stands in a dim drawing room where a tall folding screen of pale paper is lit from behind, her whole shape showing through the paper as a soft shadow with the thin silk slip she still wears clinging to it, her right palm pressed flat at the height of her shoulder with the fingers spread and her forehead resting against the paper beside it, her left hand braced low on the screen frame, her back curved, her knees pressed together and her head tipped back in the shadow with her mouth open, both feet set side by side on the floorboards with her weight even between them, the screen trembling a little with each slow shift of her weight, a second shadow rising behind hers with a man's shoulder and a hand laid over her handprint from the far side, a single lamp burning low beyond the paper and the rest of the room left in darkness, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF60",
@@ -16941,7 +16688,7 @@ const SERIN_PROMPT_CATALOG = {
           "낮"
         ],
         "caption": "이 집 시트는 전부 내가 골랐어. 오늘 밤 것도.",
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, the linen room of a country house smells of soap, and she stands between the open cupboards with a folded sheet held against her hip, the camera set at her chest height from the doorway so the shelves of stacked linen and the painted ceiling beam fill the space behind her shoulder, a plain black cotton bra with thin straps and black cotton briefs with a plain elastic waistband, the bra covering her chest, a white cotton shirt unbuttoned and sliding from one shoulder, her right hand holding the sheet's corner and her left hand closing a cupboard door, a wicker basket set square on the floor beside her bare feet, grey daylight through a high window washing the folded stacks, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, the linen room of a country house smells of soap, and she stands between the open cupboards with a folded sheet held against her hip, the camera set at her chest height from the doorway so the shelves of stacked linen and the painted ceiling beam fill the space behind her shoulder, a plain black cotton bra with thin straps and black cotton briefs with a plain elastic waistband, the bra covering her chest, a white cotton shirt unbuttoned and sliding from one shoulder, her right hand holding the sheet's corner, her left hand closing a cupboard door and a bashful downward glance with pink cheeks, a wicker basket set square on the floor beside her bare feet, grey daylight through a high window washing the folded stacks, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF76",
@@ -16963,7 +16710,7 @@ const SERIN_PROMPT_CATALOG = {
           "등불"
         ],
         "caption": "여긴 서늘해. 오래 있어도 괜찮아.",
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, a cool stone dairy with marble shelves keeps the air still, and she stands at the end of the shelf with her back half turned to the lamp, the camera at her collarbone height three steps away and level, a narrow strip of white plaster tape running across her chest as the only thing over her skin, a grey linen robe slipped from her shoulders and bunched around her elbows, her right hand holding the robe's cuff against her forearm and her left hand flat on the marble shelf, a squat cream jug set down on the stone beside her fingers, a row of covered bowls on the shelf behind her shoulder, the lamp at the stair throwing pale light through the doorway and leaving the vaulted ceiling dark, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, a cool stone dairy with marble shelves keeps the air still, and she stands at the end of the shelf with her back half turned to the lamp, the camera at her collarbone height three steps away and level, a narrow strip of white plaster tape running across her chest as the only thing over her skin, a grey linen robe slipped from her shoulders and bunched around her elbows, her right hand holding the robe's cuff against her forearm, her left hand flat on the marble shelf and a level stare with a faint smirk, a squat cream jug set down on the stone beside her fingers, a row of covered bowls on the shelf behind her shoulder, the lamp at the stair throwing pale light through the doorway and leaving the vaulted ceiling dark, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF78",
@@ -16985,7 +16732,7 @@ const SERIN_PROMPT_CATALOG = {
           "오후"
         ],
         "caption": "이 흙은 겨울에도 따뜻해. 이상하지?",
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, the potting shed of a walled kitchen garden is warm from a small stove, and she stands at the bench with a clay pot held against her hip, the camera at her eye height from the doorway so the seed drawers and the hanging tools crowd the wall behind her, a soft grey cotton bra with thin straps that covers her chest, and grey cotton briefs with the same plain elastic waistband, a work shirt loose over one arm and open down her front, her right hand holding a trowel with the blade turned down and her left arm cradling the pot, a trug of cuttings set square on the bench and a watering can standing by the door, afternoon light coming green through the dirty glass, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, the potting shed of a walled kitchen garden is warm from a small stove, and she stands at the bench with a clay pot held against her hip, the camera at her eye height from the doorway so the seed drawers and the hanging tools crowd the wall behind her, a soft grey cotton bra with thin straps that covers her chest, and grey cotton briefs with the same plain elastic waistband, a work shirt loose over one arm and open down her front, her right hand holding a trowel with the blade turned down, her left arm cradling the pot and an easy, sunlit smile, a trug of cuttings set square on the bench and a watering can standing by the door, afternoon light coming green through the dirty glass, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF80",
@@ -17080,12 +16827,6 @@ const SERIN_CHARACTERS = {
       "tag": "카프카",
       "summary": "보라 웨이브 · 마젠타 눈 · 애니메 7컷",
       "tags": "kafka \\(honkai: star rail\\), honkai: star rail, purple hair, wavy hair, magenta eyes"
-    },
-    "rapi": {
-      "title": "라피",
-      "tag": "라피",
-      "summary": "갈색 롱헤어 · 붉은 눈 · 애니메 7컷",
-      "tags": "rapi \\(nikke\\), goddess of victory: nikke, brown hair, long hair, red eyes"
     },
     "anis": {
       "title": "아니스",

@@ -770,7 +770,7 @@ test('성인 토글을 켜면 성인 카드만, 끄면 일반 카드만 보이�
   assert.deepEqual(errors, []);
 });
 
-test('세린 카탈로그는 화풍별 234·224·208·150·63장 총 879장이며 형식·금지어·태그·중복 규칙을 지킨다', async () => {
+test('세린 카탈로그는 화풍별 234·224·195·150·63장 총 866장이며 형식·금지어·태그·중복 규칙을 지킨다', async () => {
   const files = await readdir(dist);
   const name = files.find(file => file.startsWith('prompts-serin.') && file.endsWith('.js'));
   assert.ok(name, 'dist에 prompts-serin 번들이 있어야 한다');
@@ -785,7 +785,7 @@ test('세린 카탈로그는 화풍별 234·224·208·150·63장 총 879장이�
     colorline: /^Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background\. .+, loose colored pencil contour lines with visible paper grain and soft graphite shading\.$/,
     rofan: /^@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, .+, soft rofan manhwa rendering with .+$/
   };
-  const counts = { semireal: 234, prettyline: 224, anime: 208, colorline: 150, rofan: 63 };
+  const counts = { semireal: 234, prettyline: 224, anime: 195, colorline: 150, rofan: 63 };
   const groupCounts = {
     semireal: { sera: 77, rin: 80, sena: 77 },
     prettyline: { noa: 85, vera: 81, kira: 58 },
@@ -799,7 +799,7 @@ test('세린 카탈로그는 화풍별 234·224·208·150·63장 총 879장이�
   assert.equal(Object.hasOwn(SERIN_CHARACTERS, 'lineart'), false, '카라선화 캐릭터는 성인 카탈로그에 없다');
   assert.equal(Object.hasOwn(SERIN_CHARACTERS, 't4444'), false, 't4444 캐릭터는 없다');
   assert.equal(Object.hasOwn(SERIN_CHARACTERS.prettyline, 'kira'), true, '키라는 예쁜선화로 이동');
-  assert.equal(Object.keys(SERIN_PROMPT_CATALOG.anime).length, 16, '애니메는 성인 캐릭터 16명');
+  assert.equal(Object.keys(SERIN_PROMPT_CATALOG.anime).length, 15, '애니메는 성인 캐릭터 15명');
   for (const [style, expected] of Object.entries(groupCounts)) {
     for (const [group, count] of Object.entries(expected)) {
       assert.equal(SERIN_PROMPT_CATALOG[style][group].length, count, `${style}.${group} ${count}장`);
@@ -820,9 +820,9 @@ test('세린 카탈로그는 화풍별 234·224·208·150·63장 총 879장이�
       }
     }
   }
-  assert.equal(cards.length, 879);
-  assert.equal(new Set(cards.map(card => card.id)).size, 879);
-  assert.equal(new Set(cards.map(card => card.body)).size, 879);
+  assert.equal(cards.length, 866);
+  assert.equal(new Set(cards.map(card => card.id)).size, 866);
+  assert.equal(new Set(cards.map(card => card.body)).size, 866);
   for (const card of cards) {
     assert.doesNotMatch(card.body, /\b(?:nipples?|areolas?|pussy|genitals?|genitalia|vulva|crotch|naked|nude|penis|vagina|cock)\b/i, card.id);
     assert.doesNotMatch(card.body, /\b(?:petite|loli|shota|child|underage|schoolgirl)\b/i, card.id);
@@ -871,10 +871,13 @@ test('세린 카탈로그는 화풍별 234·224·208·150·63장 총 879장이�
     assert.equal(card.tags.filter(tag => actTags.includes(tag)).length, 0, `${card.id} 행위 분류 태그 없음`);
     assert.ok(card.tags.includes('유혹구도'), `${card.id} 유혹구도`);
   }
-  for (const style of ['semireal', 'prettyline', 'anime', 'colorline']) {
+  // v54에서 니케 라피 13장(행위묘사 6장 포함)을 빼 애니메 행위묘사는 103→97장이 되었다.
+  const actMinimums = { semireal: 100, prettyline: 100, anime: 95, colorline: 100 };
+  for (const [style, minimum] of Object.entries(actMinimums)) {
     const act = cards.filter(card => card.style === style && card.tags.includes('행위묘사')).length;
-    assert.ok(act >= 100, `${style} 행위묘사 ${act}장 (100장 이상)`);
+    assert.ok(act >= minimum, `${style} 행위묘사 ${act}장 (${minimum}장 이상)`);
   }
+  assert.equal(cards.filter(card => card.style === 'anime' && card.tags.includes('행위묘사')).length, 97, '애니메 행위묘사 97장');
   const rofanAct = cards.filter(card => card.style === 'rofan' && card.tags.includes('행위묘사')).length;
   assert.ok(rofanAct >= 25, `로판 행위묘사 ${rofanAct}장 (25장 이상)`);
   assert.equal(rofanAct, 29, '로판 행위묘사 29장');
@@ -899,7 +902,7 @@ test('세린 카탈로그는 화풍별 234·224·208·150·63장 총 879장이�
   }
   assert.deepEqual(Object.keys(SERIN_PROMPT_CATALOG.anime).sort(), [
     'acheron', 'anis', 'evelyn', 'fubuki', 'jane', 'kafka', 'makima', 'misato',
-    'n2b', 'raiden', 'rapi', 'reze', 'swan', 'tifa', 'yae', 'yor'
+    'n2b', 'raiden', 'reze', 'swan', 'tifa', 'yae', 'yor'
   ]);
   for (const title of ['아스카', '키타가와 마린', '블루 아카이브', '융융', '레이 아야나미']) {
     assert.ok(cards.every(card => !card.title.includes(title)), `${title} 제외`);
@@ -996,7 +999,7 @@ test('세린 토글은 일반·성인 두 모드에서 동작하고 모드별로
 
   for (const [style, label, count] of [
     ['prettyline', '세린 · 예쁜선화 전체 (224)', 224],
-    ['anime', '세린 · 애니메 (Krea 2 Anime-tuned) 전체 (208)', 208],
+    ['anime', '세린 · 애니메 (Krea 2 Anime-tuned) 전체 (195)', 195],
     ['rofan', '세린 · 로판웹툰체 전체 (63)', 63]
   ]) {
     await page.locator(`#style-picker button[value="${style}"]`).click();
@@ -1004,7 +1007,7 @@ test('세린 토글은 일반·성인 두 모드에서 동작하고 모드별로
     assert.equal(await page.locator('#prompt-grid article').count(), count);
   }
   await page.locator('#style-picker button[value="anime"]').click();
-  assert.equal(await page.locator('[data-convert-toggle]').count(), 208);
+  assert.equal(await page.locator('[data-convert-toggle]').count(), 195);
 
   await page.locator('#style-picker button[value="semireal"]').click();
   const semirealBody = await page.locator('#prompt-grid article').first().locator('.prompt-box').innerText();
@@ -1624,7 +1627,7 @@ test('협업 TASK-07 반실사 20장이 일반 412장·세린 234장으로 통�
   assert.equal(SERIN_PROMPT_CATALOG.semireal.sena.length, 77, '세린 세나 77장');
   assert.equal(SERIN_PROMPT_CATALOG.semireal.rin.length, 80, '세린 린 80장');
   assert.equal(Object.values(SERIN_PROMPT_CATALOG.semireal).flat().length, 234, '세린 반실사 234장');
-  assert.equal(Object.values(SERIN_PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).length, 879, '세린 총 879장');
+  assert.equal(Object.values(SERIN_PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).length, 866, '세린 총 866장');
   assert.deepEqual(SERIN_PROMPT_CATALOG.semireal.sena.slice(-4).map(card => card.id), adultSena, '세린 세나 배열 순서');
   assert.deepEqual(SERIN_PROMPT_CATALOG.semireal.rin.slice(-4).map(card => card.id), adultRin, '세린 린 배열 순서');
   assert.match(SERIN_CHARACTERS.semireal.sena.summary, /반실사 77컷/, '세나 요약 77컷');
@@ -2040,7 +2043,7 @@ test('협업 TASK-09 애니메 20장이 일반 440장·성인 345장으로 통�
   assert.equal(WORK_CATALOG.flatMap(work => work.anime).length, 440, '일반 작품 카드 428 → 440');
   assert.equal(ADULT_WORK_CATALOG.length, 17, '성인 작품은 17개 그대로');
   assert.equal(ADULT_WORK_CATALOG.flatMap(work => work.anime).length, 345, '성인 작품 카드 337 → 345');
-  assert.equal(Object.values(SERIN_PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).length, 879, '세린 카탈로그 879장 그대로');
+  assert.equal(Object.values(SERIN_PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).length, 866, '세린 카탈로그 866장 그대로');
   assert.equal(workOf(WORK_CATALOG, '젠레스 존 제로').anime.length, 31, '엘렌 조 일반 카드는 늘지 않는다');
 
   // ---- 배열 끝 순서 ----
@@ -2282,7 +2285,7 @@ test('협업 TASK-10 로판웹툰체 20장이 일반 17장·세린 63장으로 �
   assert.equal(SERIN_PROMPT_CATALOG.rofan.noel.length, 32, '세린 로판 노엘 32장');
   assert.equal(Object.values(PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).length, 1362, '일반 카탈로그 1362장');
   assert.equal(Object.values(PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).filter(card => card.serin).length, 185, '일반 세린 카드 185장');
-  assert.equal(Object.values(SERIN_PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).length, 879, '세린 카탈로그 879장');
+  assert.equal(Object.values(SERIN_PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).length, 866, '세린 카탈로그 866장');
   // 레벨 분포 L4 3 · L5 3 · L6 2, 전부 유혹구도(행위묘사 0)
   const levels = adultRows.map(row => row[4].find(tag => /^L[456]$/.test(tag)));
   assert.deepEqual([levels.filter(level => level === 'L4').length, levels.filter(level => level === 'L5').length, levels.filter(level => level === 'L6').length], [3, 3, 2], '성인 L4 3 · L5 3 · L6 2');
