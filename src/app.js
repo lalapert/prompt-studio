@@ -832,7 +832,7 @@ function getFilteredPrompts() {
   const onlyUnchecked = document.getElementById("only-unchecked").checked;
   return list.filter(item => {
     if (isWallpaperPage()) {
-      if (state.filter.startsWith("purpose:") && item.purpose !== state.filter.slice(8)) return false;
+      if (state.filter.startsWith("purpose:") && state.filter !== "purpose:all" && item.purpose !== state.filter.slice(8)) return false;
     } else {
       if (Object.hasOwn(SHOT_LABELS, state.filter) && item.shot !== state.filter) return false;
       if (state.filter.startsWith("cat:") && item.category !== state.filter.slice(4)) return false;

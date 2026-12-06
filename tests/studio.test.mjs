@@ -3259,6 +3259,8 @@ test('화보·배경화면 탭에서 3규격 필터·세트·복사가 동작하
   await page.locator('#filter-pills').getByRole('button', { name: '모바일 9:16 (1)' }).click();
   assert.equal(await page.locator('#prompt-grid article').count(), 1);
   assert.equal(await page.locator('#prompt-grid article').getByText('WP-AO01').count(), 1);
+  await page.locator('#filter-pills').getByRole('button', { name: '전체 (3)' }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 3);
 
   await page.locator('#prompt-grid article').first().getByRole('button', { name: '복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, WALLPAPER_CATALOG.lineart.ao[0].body);
