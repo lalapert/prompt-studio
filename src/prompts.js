@@ -3981,6 +3981,46 @@ const PROMPT_CATALOG = {
           "실내"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, a three-quarter view from inside a batting cage, the lens behind the net at her chest height, she stands with a bat cocked over her right shoulder, both hands closed on its handle, the pitching machine humming at the far end of the tunnel and a wire basket of balls beside the plate, netting and steel posts crossing the frame behind her, a paper cup of tokens set on the bench at her knee and a scuffed helmet resting beside it, her weight already rocking back onto her rear foot, hard daylight through the mesh and a long shadow of the net laid down the mat, tasteful non-explicit framing, every garment stays fully in place and opaque."
+      },
+      {
+        "id": "RIN40",
+        "title": "린 40 · 정오 모퉁이 · 손바닥으로 햇빛 가리며",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "반실사",
+          "RIN",
+          "모퉁이",
+          "가게차양",
+          "상반신",
+          "정오",
+          "직사광"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, the lens holds her at eye height from a few paces back on the corner of a quiet street, the awning line of a corner shop cutting across the frame behind her shoulder at the same height, framing her from the top of her hair to her waist as she steps off the kerb, she raises her right palm flat above her brow to shade her eyes from the hard noon sun, her left hand curled around the strap of a leather tote at her hip, her head tipped back a little and her mouth open in a bright laugh, a charcoal wool blazer worn open over a white cotton shirt tucked into straight blue jeans, noon sun from high on the camera left throwing the shadow of her hand down across her brow and a clean edge along her jaw, the road behind her blown out white with heat, tasteful non-explicit framing, every garment stays fully in place and opaque."
+      },
+      {
+        "id": "RIN41",
+        "title": "린 41 · 엘리베이터 거울 셀카 · 폰이 얼굴 절반",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "반실사",
+          "RIN",
+          "엘리베이터",
+          "거울",
+          "셀카",
+          "상반신",
+          "실내조명"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, the snapshot is taken with her own phone, its rear camera held at chest height in her right hand with the lens facing an elevator mirror, the phone's black edge covering the left half of her face, her reflection squared to the brushed-steel wall, holding her from the top of her hair down to her waist, the floor indicator glowing above her shoulder and the handrail running behind her hip, she stands with her weight settled on one hip, her left hand tucking a strand of hair behind her ear, a black quilted crossbody bag hanging at her side, the elevator's ceiling strip light pulling a cool vertical highlight down the mirror edge and a soft shadow under her jaw, a black smooth fine-gauge turtleneck knit with no rib or cable pattern over straight dark trousers, the closed doors mirrored in a thin line at the frame's edge, tasteful non-explicit framing, every garment stays fully in place and opaque."
       }
     ],
     "sena": [
@@ -4913,6 +4953,26 @@ const PROMPT_CATALOG = {
           "낮"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons, a close waist-up view over a stationery counter, the lens set at her shoulder with paper shelves stacked to the ceiling behind her, she prises the cap off a glass bottle of ink with her right hand, the dip pen levelled above the blotter in her left hand, a sheet of cream paper squared under the nib and a paper bag folded shut beside the till, her tongue at the corner of her mouth in concentration, thin daylight from the shop window glinting off the shoulders of the bottles, tasteful non-explicit framing, every garment stays fully in place and opaque."
+      },
+      {
+        "id": "SENA37",
+        "title": "세나 37 · 세탁소 창가 · 손끝 턱에",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "일상 화보",
+        "serin": true,
+        "tags": [
+          "일반",
+          "세린",
+          "반실사",
+          "SENA",
+          "세탁소",
+          "창가",
+          "상반신",
+          "겨울오후",
+          "확산광"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons, the camera stands close to her at eye height with the lens level, the lower rail of a laundry window crossing behind her shoulder, framing her from the top of her hair to just below her collarbone, she rests one shoulder lightly against the cold glass with the quiet street soft behind it, wearing a camel double-breasted wool coat over a smooth fine-gauge cream turtleneck knit with no rib or cable pattern, her right fingertips curled under her chin, her left hand tucked deep in her coat pocket, one loose strand of her bob fallen across her cheek, her skin finish matte with a satin highlight running along her cheekbone and no shine left on her nose, a large diffused daylight panel filling the window behind the camera so only a faint shadow sits under her jaw, folded towels squared on the counter beyond her elbow, a faint warm haze where her breath meets the glass, tasteful non-explicit framing, every garment stays fully in place and opaque."
       }
     ],
     "others": [
