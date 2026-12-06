@@ -184,7 +184,7 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
       body: node.querySelector('.prompt-box p').textContent
     })));
     const bodies = cards.map(item => item.body);
-    const expectedCount = { FRIEREN: 22, REZE: 30, ELLEN: 31, FIREFLY: 42 }[character] ?? 10;
+    const expectedCount = { FRIEREN: 22, REZE: 37, ELLEN: 31, FIREFLY: 49 }[character] ?? 10;
     assert.equal(bodies.length, expectedCount);
     assert.equal(new Set(bodies).size, expectedCount);
     for (const { id, body } of cards) {
@@ -260,7 +260,7 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
     page.getByRole('button', { name: 'TXT 저장' }).click()
   ]);
   const exported = await readFile(await download.path(), 'utf8');
-  assert.match(exported, /^# 애니메 \(Krea 2 Anime-tuned\) - 붕괴: 스타레일 \(42개\)/);
+  assert.match(exported, /^# 애니메 \(Krea 2 Anime-tuned\) - 붕괴: 스타레일 \(49개\)/);
   assert.ok(!exported.includes('## 네거티브 프롬프트'));
   assert.ok(exported.includes(positive));
 
@@ -1955,7 +1955,7 @@ test('협업 TASK-08 카라선화 20장이 일반 634장·성인 lineart 322장�
   assert.deepEqual(errors, []);
 });
 
-test('협업 TASK-09 애니메 20장이 일반 440장·성인 345장으로 통합되고 캡션·가림·복사가 맞는다', async t => {
+test('협업 TASK-09 애니메 20장이 일반 462장·성인 345장으로 통합되고 캡션·가림·복사가 맞는다', async t => {
   const files = await readdir(dist);
   const loadBundle = async (prefix, names) => {
     const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
@@ -2038,17 +2038,18 @@ test('협업 TASK-09 애니메 20장이 일반 440장·성인 345장으로 통�
   };
   const cardOf = (catalog, id) => catalog.flatMap(work => work.anime).find(item => item.id === id);
 
-  // ---- 수량: 일반 428 → 440 · 성인 337 → 345, 작품 수와 세린 카탈로그는 그대로 ----
+  // ---- 수량: TASK-09 12장 뒤 TASK-13·14 22장이 더해져 일반 462 · 성인 345, 작품 수와 세린 카탈로그는 그대로 ----
   assert.equal(WORK_CATALOG.length, 28, '일반 작품은 28개 그대로');
-  assert.equal(WORK_CATALOG.flatMap(work => work.anime).length, 440, '일반 작품 카드 428 → 440');
+  assert.equal(WORK_CATALOG.flatMap(work => work.anime).length, 462, '일반 작품 카드 440 → 462');
   assert.equal(ADULT_WORK_CATALOG.length, 17, '성인 작품은 17개 그대로');
   assert.equal(ADULT_WORK_CATALOG.flatMap(work => work.anime).length, 345, '성인 작품 카드 337 → 345');
   assert.equal(Object.values(SERIN_PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).length, 866, '세린 카탈로그 866장 그대로');
   assert.equal(workOf(WORK_CATALOG, '젠레스 존 제로').anime.length, 31, '엘렌 조 일반 카드는 늘지 않는다');
 
   // ---- 배열 끝 순서 ----
-  assert.deepEqual(workOf(WORK_CATALOG, '체인소 맨').anime.slice(-6).map(item => item.id),
-    ['K2-MAKIMA04', 'K2-MAKIMA05', 'K2-MAKIMA06', 'K2-REZE04', 'K2-REZE05', 'K2-REZE06'], '일반 체인소 맨 배열 끝 순서');
+  const chainsawIds = workOf(WORK_CATALOG, '체인소 맨').anime.map(item => item.id);
+  assert.deepEqual(chainsawIds.slice(chainsawIds.indexOf('K2-MAKIMA04'), chainsawIds.indexOf('K2-MAKIMA04') + 6),
+    ['K2-MAKIMA04', 'K2-MAKIMA05', 'K2-MAKIMA06', 'K2-REZE04', 'K2-REZE05', 'K2-REZE06'], '일반 체인소 맨 TASK-09 블록 순서');
   assert.deepEqual(workOf(WORK_CATALOG, '귀멸의 칼날').anime.slice(-3).map(item => item.id),
     ['K2-SHINOBU06', 'K2-SHINOBU07', 'K2-SHINOBU08'], '일반 귀멸의 칼날 배열 끝 순서');
   assert.deepEqual(workOf(WORK_CATALOG, '신세기 에반게리온').anime.slice(-3).map(item => item.id),
@@ -2156,17 +2157,18 @@ test('협업 TASK-09 애니메 20장이 일반 440장·성인 345장으로 통�
   page.on('pageerror', error => errors.push(error.message));
   await page.goto(url);
 
-  // 일반 모드: 애니메 체인소 맨 30컷, 새 레제 필터, 배열 끝 6장이 캡션과 함께 보인다
+  // 일반 모드: 애니메 체인소 맨 37컷, 새 레제 필터, TASK-09 6장이 캡션과 함께 보인다
   await selectSection(page, 'anime', '체인소 맨');
-  assert.equal(await page.locator('#prompt-grid article').count(), 30);
-  assert.deepEqual((await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts()).slice(-6),
+  assert.equal(await page.locator('#prompt-grid article').count(), 37);
+  const chainsawShown = await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts();
+  assert.deepEqual(chainsawShown.slice(chainsawShown.indexOf('K2-MAKIMA04'), chainsawShown.indexOf('K2-MAKIMA04') + 6),
     ['K2-MAKIMA04', 'K2-MAKIMA05', 'K2-MAKIMA06', 'K2-REZE04', 'K2-REZE05', 'K2-REZE06']);
   const pills = page.locator('#filter-pills');
   await pills.getByRole('button', { name: '마키마', exact: true }).click();
   assert.equal(await page.locator('#prompt-grid article').count(), 9, '마키마 일반 9컷');
   await pills.getByRole('button', { name: '레제', exact: true }).click();
   assert.equal(await page.locator('#prompt-grid article').count(), 3, '레제 신규 필터 3컷');
-  await pills.getByRole('button', { name: /^전체 \(30\)$/ }).click();
+  await pills.getByRole('button', { name: /^전체 \(37\)$/ }).click();
   const generalCard = card(page, 'K2-MAKIMA04');
   assert.equal(await generalCard.getByText('학습 캡션 초안').count(), 1);
   assert.equal(await generalCard.getByRole('button', { name: '프롬프트 복사', exact: true }).count(), 1);
@@ -2205,6 +2207,197 @@ test('협업 TASK-09 애니메 20장이 일반 440장·성인 345장으로 통�
   await selectSection(page, 'anime', '젠레스 존 제로');
   assert.equal(await page.locator('#prompt-grid article').count(), 20);
   assert.deepEqual((await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts()).slice(-2), ['K2-JANEDOE-X07', 'K2-JANEDOE-X08']);
+  assert.deepEqual(errors, []);
+});
+
+test('협업 TASK-13·14 애니메 22장이 작품 배열 끝에 붙고 캡션·태그·복사가 맞는다', async t => {
+  const files = await readdir(dist);
+  const loadBundle = async (prefix, names) => {
+    const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
+    assert.ok(name, `${prefix} 번들이 있어야 한다`);
+    const source = await readFile(new URL(name, dist), 'utf8');
+    return new Function(source + `; return { ${names.join(', ')} };`)();
+  };
+  const { WORK_CATALOG, PROMPT_CATALOG } = await loadBundle('prompts.', ['WORK_CATALOG', 'PROMPT_CATALOG']);
+  const { ADULT_WORK_CATALOG, ADULT_PROMPT_CATALOG } = await loadBundle('prompts-adult.', ['ADULT_WORK_CATALOG', 'ADULT_PROMPT_CATALOG']);
+  const { SERIN_PROMPT_CATALOG } = await loadBundle('prompts-serin.', ['SERIN_PROMPT_CATALOG']);
+
+  const head = 'anime illustration of ';
+  const tail = 'Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature';
+  const k2Signature = /^anime illustration of .+\. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature$/;
+  const lock = 'tasteful non-explicit framing, every garment stays fully in place and opaque';
+  const dna = {
+    '히메노': 'Himeno from Chainsaw Man, an adult woman in her mid-twenties with short slightly messy black hair cut at her neck, a black eyepatch over her right eye, a pale turquoise left eye and a tall full figure',
+    '히메코': 'Himeko from Honkai: Star Rail, an adult woman with long scarlet hair falling in thick waves past her waist, amber-gold eyes and a gold-rose choker at her throat',
+    '요르 포저': 'Yor Forger from Spy x Family, a graceful adult woman in her late twenties, her long straight black hair falling past her shoulder blades, soft side-swept bangs and deep red eyes',
+    '후부키': 'Fubuki from One Punch Man, a composed adult woman in her late twenties with a short dark-green bob ending at her jaw, straight-cut bangs and sharp green eyes, no long ponytail and no trailing hair ribbons'
+  };
+  const works = {
+    '히메노': '체인소 맨',
+    '히메코': '붕괴: 스타레일',
+    '요르 포저': '스파이 패밀리',
+    '후부키': '원펀맨'
+  };
+  const captions = {
+    'K2-HIMENO01': '보고서는 내일 읽어. 지금은 이거 다 마실 때까지 아무 말 말자.',
+    'K2-HIMENO02': '계단참은 금연이야. …여기 계단은 예외지만.',
+    'K2-HIMENO03': '뭐가 웃겨. 내 얼굴에 뭐 묻었어?',
+    'K2-HIMEKO01': '이번 원두는 좀 다르네. …아직은 비밀, 응?',
+    'K2-HIMEKO02': '저 열차가 들어오면 다음 항해야. 같이 갈래?',
+    'K2-HIMEKO03': '이 돔에 서면, 별이 먼저 다가오는 것 같아.',
+    'K2-HIMENO04': '여기선 담배 피워도 아무도 뭐라 안 해. 좋은 동네야.',
+    'K2-HIMENO05': '이 양말… 분명히 두 짝이었는데. 뭐, 하나만 신어도 되지.',
+    'K2-HIMENO06': '이 시간에 돌아다니는 건 나뿐이야. 편해서 좋아.',
+    'K2-HIMENO07': '웃긴 얘기였어. 안 웃긴 척했지만.',
+    'K2-HIMEKO04': '이 페이지… 역시 여기 있었네. 커피 식기 전에 찾았어.',
+    'K2-HIMEKO05': '물은 아침에 줘야 해. 이 아이들은 그걸 알아.',
+    'K2-HIMEKO06': '다음 열차는 아직이야. …같이 기다릴래?',
+    'K2-HIMEKO07': '이 소리, 몇 년을 들어도 안 질려. 열차가 깨어나는 소리야.',
+    'K2-YOR02': '도장은 제가 찍을게요. 서류는 여기 두고 가시면 돼요.',
+    'K2-YOR03': '오늘은 일찍 들어가요. …아마도요.',
+    'K2-YOR04': '찾았다. 이거랑 이거, 한 짝이었어.',
+    'K2-YOR05': '저녁은 이걸로 하면 되겠지. 뭐가 들어 있는지 나도 몰라.',
+    'K2-FUBUKI02': 'B급이라고 얕보면, 나중에 후회할걸.',
+    'K2-FUBUKI03': '이 높이에서 보면, 다들 작아 보여.',
+    'K2-FUBUKI04': '뜨거워… 괜찮아. 계속 먹을 거야.',
+    'K2-FUBUKI05': '신호 바뀌면 건너. 그때까진 아무 생각도 안 해.'
+  };
+  const rows = [
+    ['K2-HIMENO01', '히메노', 'upper', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '히메노', '체인소 맨', '탕비실', '자판기', '오후']],
+    ['K2-HIMENO02', '히메노', 'full', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '히메노', '체인소 맨', '계단참', '난간', '저녁']],
+    ['K2-HIMENO03', '히메노', 'closeup', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '히메노', '체인소 맨', '기록실', '책상', '밤']],
+    ['K2-HIMEKO01', '히메코', 'upper', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '히메코', '붕괴: 스타레일', '객차', '커피', '아침']],
+    ['K2-HIMEKO02', '히메코', 'full', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '히메코', '붕괴: 스타레일', '정박장', '난간', '저녁']],
+    ['K2-HIMEKO03', '히메코', 'wide', '3:2 (1248×832)', ['일반', '애니메그림', '일상 화보', '히메코', '붕괴: 스타레일', '관측돔', '별', '밤']],
+    ['K2-HIMENO04', '히메노', 'upper', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '히메노', '체인소 맨', '옥상', '물탱크', '해질녘']],
+    ['K2-HIMENO05', '히메노', 'full', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '히메노', '체인소 맨', '코인세탁방', '세탁기', '밤']],
+    ['K2-HIMENO06', '히메노', 'wide', '3:2 (1248×832)', ['일반', '애니메그림', '일상 화보', '히메노', '체인소 맨', '골목', '새벽', '비']],
+    ['K2-HIMENO07', '히메노', 'closeup', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '히메노', '체인소 맨', '이자카야', '맥주', '밤']],
+    ['K2-HIMEKO04', '히메코', 'upper', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '히메코', '붕괴: 스타레일', '서고', '책장', '오후']],
+    ['K2-HIMEKO05', '히메코', 'closeup', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '히메코', '붕괴: 스타레일', '온실', '물뿌리개', '아침']],
+    ['K2-HIMEKO06', '히메코', 'full', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '히메코', '붕괴: 스타레일', '플랫폼', '여행가방', '저녁']],
+    ['K2-HIMEKO07', '히메코', 'wide', '3:2 (1248×832)', ['일반', '애니메그림', '일상 화보', '히메코', '붕괴: 스타레일', '정비통로', '새벽', '증기']],
+    ['K2-YOR02', '요르 포저', 'upper', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '요르', '스파이 패밀리', '시청', '민원창구', '오전']],
+    ['K2-YOR03', '요르 포저', 'full', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '요르', '스파이 패밀리', '전차', '손잡이', '저녁']],
+    ['K2-YOR04', '요르 포저', 'closeup', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '요르', '스파이 패밀리', '거실', '빨래바구니', '밤']],
+    ['K2-YOR05', '요르 포저', 'wide', '3:2 (1248×832)', ['일반', '애니메그림', '일상 화보', '요르', '스파이 패밀리', '강변', '산책로', '해질녘']],
+    ['K2-FUBUKI02', '후부키', 'upper', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '후부키', '원펀맨', '협회라운지', '휴대폰', '한낮']],
+    ['K2-FUBUKI03', '후부키', 'full', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '후부키', '원펀맨', '옥상', '난간', '밤']],
+    ['K2-FUBUKI04', '후부키', 'closeup', '2:3 (832×1248)', ['일반', '애니메그림', '일상 화보', '후부키', '원펀맨', '라멘집', '카운터', '밤']],
+    ['K2-FUBUKI05', '후부키', 'wide', '3:2 (1248×832)', ['일반', '애니메그림', '일상 화보', '후부키', '원펀맨', '횡단보도', '새벽', '신호등']]
+  ];
+  const workOf = title => {
+    const work = WORK_CATALOG.find(item => item.title === title);
+    assert.ok(work, `${title} 작품이 있어야 한다`);
+    return work;
+  };
+  const cardOf = id => WORK_CATALOG.flatMap(work => work.anime).find(item => item.id === id);
+
+  // ---- 수량: 일반 작품 440 → 462, 작품 수·성인·세린 카탈로그는 그대로 ----
+  assert.equal(WORK_CATALOG.length, 28, '일반 작품은 28개 그대로');
+  assert.equal(WORK_CATALOG.flatMap(work => work.anime).length, 462, '일반 작품 카드 440 → 462');
+  assert.equal(workOf('체인소 맨').anime.length, 37, '체인소 맨 30 → 37');
+  assert.equal(workOf('붕괴: 스타레일').anime.length, 49, '붕괴: 스타레일 42 → 49');
+  assert.equal(workOf('스파이 패밀리').anime.length, 15, '스파이 패밀리 11 → 15');
+  assert.equal(workOf('원펀맨').anime.length, 5, '원펀맨 1 → 5');
+  assert.equal(ADULT_WORK_CATALOG.flatMap(work => work.anime).length, 345, '성인 작품 카드 345장 그대로');
+  assert.equal(Object.values(SERIN_PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).length, 866, '세린 카탈로그 866장 그대로');
+
+  // ---- 배열 끝 순서 ----
+  assert.deepEqual(workOf('체인소 맨').anime.slice(-7).map(item => item.id),
+    ['K2-HIMENO01', 'K2-HIMENO02', 'K2-HIMENO03', 'K2-HIMENO04', 'K2-HIMENO05', 'K2-HIMENO06', 'K2-HIMENO07'], '체인소 맨 배열 끝 히메노 7장');
+  assert.deepEqual(workOf('붕괴: 스타레일').anime.slice(-7).map(item => item.id),
+    ['K2-HIMEKO01', 'K2-HIMEKO02', 'K2-HIMEKO03', 'K2-HIMEKO04', 'K2-HIMEKO05', 'K2-HIMEKO06', 'K2-HIMEKO07'], '붕괴: 스타레일 배열 끝 히메코 7장');
+  assert.deepEqual(workOf('스파이 패밀리').anime.slice(-4).map(item => item.id),
+    ['K2-YOR02', 'K2-YOR03', 'K2-YOR04', 'K2-YOR05'], '스파이 패밀리 배열 끝 요르 4장');
+  assert.deepEqual(workOf('원펀맨').anime.slice(-4).map(item => item.id),
+    ['K2-FUBUKI02', 'K2-FUBUKI03', 'K2-FUBUKI04', 'K2-FUBUKI05'], '원펀맨 배열 끝 후부키 4장');
+
+  // ---- 22장 규격·캡션 ----
+  for (const [id, category, shot, ratio, tags] of rows) {
+    const item = cardOf(id);
+    assert.ok(item, `${id} 존재`);
+    assert.equal(item.category, category, `${id} 캐릭터 필터`);
+    assert.equal(item.shot, shot, id);
+    assert.equal(item.ratio, ratio, id);
+    assert.deepEqual(item.tags, tags, `${id} 태그 원문`);
+    assert.deepEqual(item.tags, [...new Set(item.tags)], `${id} 태그 중복 없음`);
+    assert.equal(item.tags[0], '일반', `${id} 태그 첫 항목`);
+    assert.ok(item.tags.includes('일상 화보'), item.id);
+    assert.ok(item.tags.includes(works[category]), `${id} 작품 태그`);
+    assert.equal(item.tags.filter(tag => ['유혹구도', '행위묘사'].includes(tag)).length, 0, `${id} 구분 태그 없음`);
+    assert.equal(item.tags.filter(tag => /^L[456]$/.test(tag)).length, 0, `${id} 일반 카드 레벨 태그 없음`);
+    assert.ok(item.body.startsWith(head + dna[category]), `${id} 헤더·DNA`);
+    assert.equal(item.body.split(dna[category]).length - 1, 1, `${id} DNA 1회`);
+    assert.equal(item.body.split(lock).length - 1, 1, `${id} 잠금 문구 1회`);
+    assert.ok(item.body.endsWith(tail), `${id} 화풍 테일`);
+    assert.match(item.body, k2Signature, id);
+    assert.equal(item.caption, captions[id], `${id} caption 원문`);
+    assert.doesNotMatch(item.body, /\b(?:nude|naked|lingerie|topless|braless|nipples?|areolas?)\b/i, item.id);
+  }
+  assert.equal(Object.keys(captions).length, 22, 'captions 기대값 22장');
+  assert.equal(new Set(Object.values(captions)).size, 22, 'caption 서로 다름');
+
+  // ---- 중복 0건: ID·본문 ----
+  const newIds = rows.map(row => row[0]);
+  assert.equal(new Set(newIds).size, 22, '신규 22장 ID 유일');
+  const allWorkCards = WORK_CATALOG.flatMap(work => work.anime);
+  const allIds = allWorkCards.map(item => item.id);
+  assert.equal(new Set(allIds).size, allIds.length, '일반 작품 카탈로그 중복 ID 없음');
+  const bodies = allWorkCards.map(item => item.body);
+  assert.equal(new Set(bodies).size, bodies.length, '일반 작품 본문 중복 없음');
+  const adultCardIds = ADULT_WORK_CATALOG.flatMap(work => work.anime).map(item => item.id);
+  const adultPromptIds = Object.values(ADULT_PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).map(item => item.id);
+  const generalPromptIds = Object.values(PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).map(item => item.id);
+  const serinIds = Object.values(SERIN_PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).map(item => item.id);
+  for (const id of newIds) {
+    assert.ok(!adultCardIds.includes(id), `${id} 성인 작품 카탈로그에 없다`);
+    assert.ok(!adultPromptIds.includes(id), `${id} 성인 카탈로그에 없다`);
+    assert.ok(!generalPromptIds.includes(id), `${id} 일반 프롬프트 카탈로그에 없다`);
+    assert.ok(!serinIds.includes(id), `${id} 세린 카탈로그에 없다`);
+  }
+
+  const context = await openContext(t);
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+
+  // ---- 화면: 작품별 컷 수·새 캐릭터 필터·배열 끝 카드 ----
+  for (const [title, count, lastIds, pills] of [
+    ['체인소 맨', 37, ['K2-HIMENO01', 'K2-HIMENO02', 'K2-HIMENO03', 'K2-HIMENO04', 'K2-HIMENO05', 'K2-HIMENO06', 'K2-HIMENO07'], [['히메노', 7]]],
+    ['붕괴: 스타레일', 49, ['K2-HIMEKO01', 'K2-HIMEKO02', 'K2-HIMEKO03', 'K2-HIMEKO04', 'K2-HIMEKO05', 'K2-HIMEKO06', 'K2-HIMEKO07'], [['히메코', 7]]],
+    ['스파이 패밀리', 15, ['K2-YOR02', 'K2-YOR03', 'K2-YOR04', 'K2-YOR05'], [['요르 포저', 15]]],
+    ['원펀맨', 5, ['K2-FUBUKI02', 'K2-FUBUKI03', 'K2-FUBUKI04', 'K2-FUBUKI05'], [['후부키', 5]]]
+  ]) {
+    await selectSection(page, 'anime', title);
+    assert.equal(await page.locator('#prompt-grid article').count(), count, `${title} ${count}컷`);
+    assert.deepEqual((await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts()).slice(-lastIds.length), lastIds, `${title} 배열 끝`);
+    for (const [pillName, pillCount] of pills) {
+      await page.locator('#filter-pills').getByRole('button', { name: pillName, exact: true }).click();
+      assert.equal(await page.locator('#prompt-grid article').count(), pillCount, `${title} · ${pillName} ${pillCount}컷`);
+    }
+    await page.locator('#filter-pills').getByRole('button', { name: /^전체/ }).click();
+  }
+
+  // ---- 화면: 캡션 블록과 프롬프트·캡션 복사 ----
+  await selectSection(page, 'anime', '체인소 맨');
+  const himenoCard = card(page, 'K2-HIMENO01');
+  assert.equal(await himenoCard.getByText('학습 캡션 초안').count(), 1);
+  const himenoBody = await himenoCard.locator('.prompt-box').innerText();
+  assert.ok(himenoBody.includes(lock));
+  await himenoCard.getByRole('button', { name: '프롬프트 복사', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, himenoBody);
+  await himenoCard.getByRole('button', { name: '캡션 복사', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, captions['K2-HIMENO01']);
+  await selectSection(page, 'anime', '원펀맨');
+  const fubukiCard = card(page, 'K2-FUBUKI05');
+  const fubukiBody = await fubukiCard.locator('.prompt-box').innerText();
+  await fubukiCard.getByRole('button', { name: '프롬프트 복사', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, fubukiBody);
+  await fubukiCard.getByRole('button', { name: '캡션 복사', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, captions['K2-FUBUKI05']);
   assert.deepEqual(errors, []);
 });
 

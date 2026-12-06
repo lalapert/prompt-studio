@@ -19991,6 +19991,139 @@ const WORK_CATALOG = [
         ],
         "caption": "이 판, 예전에 자주 들었어. …한 번만 더 들어볼래?",
         "body": "anime illustration of Reze from Chainsaw Man, an adult woman with dark purple hair gathered in a low bun, deep green eyes and a thin black choker with a small silver pull-pin ring, standing at a listening booth in a record shop late at night, her right hand holding a record sleeve by its corner at chest height and her left index finger resting on the turntable's start button. The camera looks across the booth from the next stool, its lens at her shoulder, the shelves of sleeves climbing the wall behind her and the booth's felt divider cutting the lower edge. The frame stops at her waist. She wears a cropped black cardigan over a white collared shirt with headphones hanging around her neck, her bun loose at the nape. A second sleeve and a small notepad lie squared on the counter beside the turntable. One booth lamp throws a cone of light onto the spinning record while the aisle behind her stays dim. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-HIMENO01",
+        "title": "히메노 01 · 공안 지부 탕비실 자판기 옆에서 컵을 든 상반신",
+        "category": "히메노",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "히메노",
+          "체인소 맨",
+          "탕비실",
+          "자판기",
+          "오후"
+        ],
+        "caption": "보고서는 내일 읽어. 지금은 이거 다 마실 때까지 아무 말 말자.",
+        "body": "anime illustration of Himeno from Chainsaw Man, an adult woman in her mid-twenties with short slightly messy black hair cut at her neck, a black eyepatch over her right eye, a pale turquoise left eye and a tall full figure, sitting on a folding chair in the Public Safety break room beside a humming vending machine on a grey late afternoon. Her hips are square to the chair and both feet rest flat on the linoleum with her ankles loosely crossed, her right hand holding a paper cup at chest height and her left hand spread flat on the chipped table beside a stack of case files. The lens faces her across the table at her seated eye height and points straight ahead, so the vending machine's top edge runs level behind her head. Frame her from the waist up with the chair back and both shoulders inside the picture. She wears a black suit jacket left open over a white collared shirt, a loosened black tie and a thin silver chain at her throat. Someone out of frame has just said something funny, and the snort she is holding back still shows: her visible eye is narrowed with the outer corner creased and one corner of her mouth pulled up. Flat ceiling light softens the room, with the vending machine's glow along her cheek. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-HIMENO02",
+        "title": "히메노 02 · 공안 청사 계단참 난간에 기댄 전신 아이레벨",
+        "category": "히메노",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "히메노",
+          "체인소 맨",
+          "계단참",
+          "난간",
+          "저녁"
+        ],
+        "caption": "계단참은 금연이야. …여기 계단은 예외지만.",
+        "body": "anime illustration of Himeno from Chainsaw Man, an adult woman in her mid-twenties with short slightly messy black hair cut at her neck, a black eyepatch over her right eye, a pale turquoise left eye and a tall full figure, standing on the stairwell landing of the Public Safety building at dusk with her weight on her left leg and her right knee loose. She leans one shoulder against the steel handrail, her right forearm lying along the top bar and her left thumb hooked in her trouser pocket, both black lace-up boots set flat on the concrete with the toes of the nearer boot facing the lens. The lens sits four paces back at her eye height and points straight ahead, level with the landing floor, so the handrail runs behind her hips on the same line as her eyes and the barred window sits level with her shoulder. Frame her whole standing figure from the top of her hair to both boots, with a narrow strip of landing beneath them. She wears a black suit jacket over a white shirt with the tie pulled loose, the jacket hanging open across her hips, and pressed black trousers creased at the knee. Her chin lifts a little and one brow arches as she looks past the lens toward the stairwell door. Cold blue dusk through the bars catches the rail and her shoulder, a warm bulb burning over the landing. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-HIMENO03",
+        "title": "히메노 03 · 기록실 책상 앞 웃음이 막 끝난 클로즈업",
+        "category": "히메노",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "히메노",
+          "체인소 맨",
+          "기록실",
+          "책상",
+          "밤"
+        ],
+        "caption": "뭐가 웃겨. 내 얼굴에 뭐 묻었어?",
+        "body": "anime illustration of Himeno from Chainsaw Man, an adult woman in her mid-twenties with short slightly messy black hair cut at her neck, a black eyepatch over her right eye, a pale turquoise left eye and a tall full figure, seated at her desk in the records room after a long shift. The lens stands one step away at her eye height and points straight at her face, framed from her collarbone to the top of her hair, with the desk lamp glowing soft behind her shoulder and a shelf edge behind her head that runs level at the same height as her eyes. Her hands stay out of frame below the desk edge. She wears a black suit jacket over a white collared shirt with the top button open and a loosened black tie, the eyepatch strap running back into her short hair. A laugh has only just ended, so the corners of her mouth stay lifted and her visible eye is narrowed with the outer corner creased, one brow still riding high. Paper files sit squared on the desk beside her elbow and a chipped mug stands within reach. Warm lamplight from behind rims her jaw, and pale corridor light falls across her cheek. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-HIMENO04",
+        "title": "히메노 04 · 공안 지부 옥상 물탱크 옆, 해질녘 담배를 든 상반신",
+        "category": "히메노",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "히메노",
+          "체인소 맨",
+          "옥상",
+          "물탱크",
+          "해질녘"
+        ],
+        "caption": "여기선 담배 피워도 아무도 뭐라 안 해. 좋은 동네야.",
+        "body": "anime illustration of Himeno from Chainsaw Man, an adult woman in her mid-twenties with short slightly messy black hair cut at her neck, a black eyepatch over her right eye, a pale turquoise left eye and a tall full figure. Her laugh has just broken off mid-breath, so both corners of her mouth stay pulled up, the outer corner of her visible eye stays creased, and her chin is still tipped back from the sky. Her eye comes off the rooftops and settles past the lens on the stairwell door. She leans her forearms on the rooftop parapet with her hips against the concrete, a lit cigarette held between two fingers with the lit end out and a thin line of smoke lifting past her cheek, and her left hand flat on the coping beside an open can of beer. The lens waits by the far parapet at the height of her eyes and points straight across the roof, so a conduit line on the stairwell wall runs level behind her shoulder and the far roofline sits level with her head. The picture closes at her waist with the coping crossing the lower band. She wears her suit jacket hanging open over a white collared shirt, the tie pulled down loose, and a thin silver chain at her throat. A rusted water tank rises behind her with its ladder bolted to one side, and a crushed cigarette pack lies near her elbow. Low western light comes under the smog and lays the tank shadow across the roof deck while the smoke catches it. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-HIMENO05",
+        "title": "히메노 05 · 코인 세탁방 세탁기 앞에 쪼그려 앉은 전신",
+        "category": "히메노",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "히메노",
+          "체인소 맨",
+          "코인세탁방",
+          "세탁기",
+          "밤"
+        ],
+        "caption": "이 양말… 분명히 두 짝이었는데. 뭐, 하나만 신어도 되지.",
+        "body": "anime illustration of Himeno from Chainsaw Man, an adult woman in her mid-twenties with short slightly messy black hair cut at her neck, a black eyepatch over her right eye, a pale turquoise left eye and a tall full figure. She has just caught the sock that slipped out of the basket, and the quick pleasure of it still sits on her face: one brow is up, her mouth is open around a half word, and her chin is turned a little toward the drum. Her eyes come down the lens at her waist height. She crouches in front of an open front-loading washer with her knees folded to one side and both feet set in thin white socks, her left hand pushing the round door shut and her right hand holding up the striped sock. The lens waits four paces off at her waist height and tips up a few degrees, so the detergent shelf's underside cuts across the top of the frame and a stack of dryers rises behind her shoulder. Frame her whole crouched shape from the top of her hair down to both socks at the lower edge. She wears a white shirt with the sleeves rolled above her elbows, a loosened black tie, and dark trousers; her black suit jacket is draped over the folding counter behind her. A plastic basket sits open on the bench beside her, a box of powder waits on the shelf, and one drum turns behind its glass. A single fluorescent tube floods the tiles white and leaves the street window black. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-HIMENO06",
+        "title": "히메노 06 · 비 그친 새벽 골목을 걸어오는 와이드",
+        "category": "히메노",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "히메노",
+          "체인소 맨",
+          "골목",
+          "새벽",
+          "비"
+        ],
+        "caption": "이 시간에 돌아다니는 건 나뿐이야. 편해서 좋아.",
+        "body": "anime illustration of Himeno from Chainsaw Man, an adult woman in her mid-twenties with short slightly messy black hair cut at her neck, a black eyepatch over her right eye, a pale turquoise left eye and a tall full figure. A laugh has just got away from her and it still plays at the corners of her mouth while her chin stays up and one brow rides high. Her eyes come to the lens across the wet distance. She walks toward the camera down the middle of the alley with a case file tucked under her right arm and her left hand in her trouser pocket, her shoulders loose and her stride unhurried. The lens holds still far back at the height of her hip and looks straight down the alley, so the lowest platform of a fire escape cuts the frame above her head and the puddles carry a shop sign's glow up the alley. Her figure stays small, with the wet walls rising on both sides and a pale grey band of sky above the roofs. Both boots land on the wet asphalt with the near boot lifted mid-step. She wears a black suit jacket over a white shirt with the tie loose at her collar, and her trouser cuffs are darkened from the wet. Shuttered stalls line one side, a bicycle leans against a drainpipe, and a folding sign lies on its face in a puddle. Dawn light comes grey and even from the far end. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-HIMENO07",
+        "title": "히메노 07 · 골목 이자카야 테이블, 웃음이 막 끝난 클로즈업",
+        "category": "히메노",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "히메노",
+          "체인소 맨",
+          "이자카야",
+          "맥주",
+          "밤"
+        ],
+        "caption": "웃긴 얘기였어. 안 웃긴 척했지만.",
+        "body": "anime illustration of Himeno from Chainsaw Man, an adult woman in her mid-twenties with short slightly messy black hair cut at her neck, a black eyepatch over her right eye, a pale turquoise left eye and a tall full figure. The joke has just landed and her laugh is still coming out, so both corners of her mouth are drawn up wide, the outer corner of her visible eye is creased deep, and her chin is lifted with the tail of a breath. Her eye slides past the lens to the friend across the table. She sits on a low stool with one forearm along the table edge and her hands out of frame below it. The lens comes in one step from across the table at the height of her eyes and holds from her collarbone to the top of her hair, so a paper lantern hangs behind her shoulder and a strip of menu cards crosses the frame at her brow. She wears a white shirt with the top two buttons open and the sleeves rolled, a loosened black tie pulled down, and her suit jacket on the stool back behind her. Skewer plates and two beer glasses crowd the table edge, and a bowl of edamame sits within reach. Warm light from the lantern above rims her hair and cheek while the alley neon leaks blue along one edge of the frame. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       }
     ],
     "cinematic": []
@@ -21031,6 +21164,139 @@ const WORK_CATALOG = [
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, robin \\(honkai: star rail\\), honkai: star rail, long pale lavender hair, small feathered ear wings, teal eyes, halo, mature female, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Close POV wearing a fully buttoned white high-collared blouse and a long pleated skirt with her legs tightly crossed, her body relaxed against the velvet, tasteful non-explicit fashion framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look"
+      },
+      {
+        "id": "K2-HIMEKO01",
+        "title": "히메코 01 · 아스트랄 특급 객차에서 커피를 든 상반신",
+        "category": "히메코",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "히메코",
+          "붕괴: 스타레일",
+          "객차",
+          "커피",
+          "아침"
+        ],
+        "caption": "이번 원두는 좀 다르네. …아직은 비밀, 응?",
+        "body": "anime illustration of Himeko from Honkai: Star Rail, an adult woman with long scarlet hair falling in thick waves past her waist, amber-gold eyes and a gold-rose choker at her throat, sitting at the long table of the Astral Express parlor car with a white coffee cup held in both hands. Her hips are square to the bench and both feet rest together under the table on the crimson carpet, her elbows on the table edge and the cup raised to her chin. The lens faces her across the table at her seated eye height and points straight ahead, so the window's horizontal muntin runs level behind her head. Frame her from the table edge to the top of her hair with both forearms inside the picture. A black and gold coat hangs off one shoulder over a white sleeveless gown with a red lining, gold laurels at her waist and a short black glove on her right hand. Her brows lift a fraction as she tastes the coffee, and she lets a short breath out through her nose before she lowers the cup. Star streaks slide past the dark window behind her, warm cabin light on the porcelain and along her hair. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-HIMEKO02",
+        "title": "히메코 02 · 궤도 정박장 난간 앞 전신 로우앵글",
+        "category": "히메코",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "히메코",
+          "붕괴: 스타레일",
+          "정박장",
+          "난간",
+          "저녁"
+        ],
+        "caption": "저 열차가 들어오면 다음 항해야. 같이 갈래?",
+        "body": "anime illustration of Himeko from Honkai: Star Rail, an adult woman with long scarlet hair falling in thick waves past her waist, amber-gold eyes and a gold-rose choker at her throat, standing at the railing of an orbital docking platform while the Astral Express eases in. Her weight rests on her left heel with her right foot set forward, her right hand closed around the railing and her left hand holding a folded star chart against her hip. The lens sits at her knee height two paces away and tilts up along her body, so the underside of the docking gantry crosses the top of the frame and the platform's edge runs behind her heels. Frame her whole standing figure from her hair down to both black heels with their red soles, the two heels set flat on the deck plates. She wears a black and gold coat off one shoulder over a white gown with a high slit and a red lining, gold laurels at her waist and a short black glove on her right hand. Her chin stays level and her eyes follow the train's slow approach, her lips parting slightly as she counts the seconds. Cold station light comes from the open bay behind her, warm cabin glow spilling through the train's forward windows. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-HIMEKO03",
+        "title": "히메코 03 · 관측 돔 끝에서 별을 보는 와이드",
+        "category": "히메코",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "히메코",
+          "붕괴: 스타레일",
+          "관측돔",
+          "별",
+          "밤"
+        ],
+        "caption": "이 돔에 서면, 별이 먼저 다가오는 것 같아.",
+        "body": "anime illustration of Himeko from Honkai: Star Rail, an adult woman with long scarlet hair falling in thick waves past her waist, amber-gold eyes and a gold-rose choker at her throat, standing alone at the far end of the observation dome while the ship turns beneath the glass. A wide establishing shot holds the whole curved gallery, so she stands small at the far railing with the starfield arching over her head and the polished floor running away in long reflections. The lens stays at her eye height and points straight ahead across the dome, the glass rim crossing the frame at the same height as her eyes. Her right hand rests on the rail and her left hand holds a small notebook at her thigh, her weight even with the black shoes set apart on the floor. She wears a black and gold coat off one shoulder over a white gown with a red lining. Her head is turned toward the glass in profile, her chin lifted and one brow faintly drawn as she watches a distant light move. Deep blue starlight fills the dome, and a warm lamp behind her catches the edge of her hair and the gold at her waist. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-HIMEKO04",
+        "title": "히메코 04 · 특급 열차 서고 책장 끝에서 책장을 넘기는 상반신",
+        "category": "히메코",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "히메코",
+          "붕괴: 스타레일",
+          "서고",
+          "책장",
+          "오후"
+        ],
+        "caption": "이 페이지… 역시 여기 있었네. 커피 식기 전에 찾았어.",
+        "body": "anime illustration of Himeko from Honkai: Star Rail, an adult woman with long scarlet hair falling in thick waves past her waist, amber-gold eyes and a gold-rose choker at her throat. She has just found the passage she came for, and the catch of it shows plainly: both brows lift, her mouth opens on a small silent breath, and her chin tips down toward the page. Her eyes stay on the printed line under her thumb. She stands at the end of a tall shelf with an open book held flat in her left hand and the forefinger of her right hand tracing the margin. The lens faces her across the aisle at the height of her chest and points straight on, so a shelf rail runs level behind her shoulder and a brass reading lamp hangs beside her head. The frame closes just below her waist. She wears a charcoal cardigan over a white high-neck blouse, with her black and gold coat folded on a chair behind her and gold laurels at her waist. A rolling ladder sits clipped to the rail, a stack of bound volumes waits by her boot, and a teacup cools on a side table. Afternoon light falls through the long windows in slanted bars and gilds the shelf edges and her hair. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-HIMEKO05",
+        "title": "히메코 05 · 온실 화차 포팅 벤치, 물을 준 직후 클로즈업",
+        "category": "히메코",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "히메코",
+          "붕괴: 스타레일",
+          "온실",
+          "물뿌리개",
+          "아침"
+        ],
+        "caption": "물은 아침에 줘야 해. 이 아이들은 그걸 알아.",
+        "body": "anime illustration of Himeko from Honkai: Star Rail, an adult woman with long scarlet hair falling in thick waves past her waist, amber-gold eyes and a gold-rose choker at her throat. The pour has only just stopped and the small satisfaction of it shows: both corners of her mouth are lifted, the outer corner of her eye is creased, and she lets a short breath out through her nose. Her eyes rest on the wet leaves below her. She sits at a potting bench with one elbow on its edge and her chin resting on the knuckles of that hand, her other arm out of frame. The lens stands one step away at the height of her eyes and holds her from the collarbone to the top of her hair, so the brass pipe of the misting rail runs level behind her head and the curved glass shines beyond her shoulder. She wears a soft sage apron over a white blouse with the sleeves pushed to her elbows. A row of clay pots and a pair of pruning shears wait on the bench in front of her, and scattered soil darkens the wood. Morning sun comes through the glass in leaf-shaped patches and lies across her cheek and the pots. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-HIMEKO06",
+        "title": "히메코 06 · 정류장 플랫폼에서 열차를 기다리는 전신",
+        "category": "히메코",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "히메코",
+          "붕괴: 스타레일",
+          "플랫폼",
+          "여행가방",
+          "저녁"
+        ],
+        "caption": "다음 열차는 아직이야. …같이 기다릴래?",
+        "body": "anime illustration of Himeko from Honkai: Star Rail, an adult woman with long scarlet hair falling in thick waves past her waist, amber-gold eyes and a gold-rose choker at her throat. The departure board has just flipped over and her brow lifts while her mouth presses into a small flat line, her head tipped a little to one side. Her eyes come from the board down to the lens at her chest height. She stands beside a bench with a leather travel case in her right hand and her left hand on its handle, her weight on her right leg while her left foot rests half a step forward. Both black heels sit square on the platform stones with their red soles showing. The lens waits five paces away at her chest height with a level axis, so the underside of the platform canopy crosses the top of the frame and the station clock sits level behind her shoulder. Hold her whole standing figure from the crown of her hair to both heels along the bottom edge. She wears her black and gold coat over a white gown with a red lining, closed at the waist by gold laurels, and a short black glove on her right hand. The last sun runs low along the platform and warms the canopy posts and the brass corners of the case. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-HIMEKO07",
+        "title": "히메코 07 · 새벽 정비 통로에서 연결기를 살피는 와이드",
+        "category": "히메코",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "히메코",
+          "붕괴: 스타레일",
+          "정비통로",
+          "새벽",
+          "증기"
+        ],
+        "caption": "이 소리, 몇 년을 들어도 안 질려. 열차가 깨어나는 소리야.",
+        "body": "anime illustration of Himeko from Honkai: Star Rail, an adult woman with long scarlet hair falling in thick waves past her waist, amber-gold eyes and a gold-rose choker at her throat. A coupling has just slid home, and her chin comes up while one brow lifts faintly. Her eyes stay on the coupling, level with the lens down the walkway. She stands small on the steel walkway beside the train with a clipboard held against her chest and her free hand on the handrail. The lens keeps its distance at the height of her waist and looks straight along the walkway, so the gantry crossbeams pass above her head in even rhythm and the rails run away beside her. Her figure stays far down the passage with the carriages looming on one side and the open bay on the other, both boots planted on the grating. She wears a black and gold coat over a white gown with a red lining, the hem lifted clear of the grating. Steam drifts from a coupling pipe, an inspection lamp hangs from the gantry, and the sky beyond the bay is a thin cold grey. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       }
     ],
     "cinematic": []
@@ -21844,6 +22110,82 @@ const WORK_CATALOG = [
           "앞치마"
         ],
         "body": "anime illustration of Yor Forger from Spy x Family, a graceful adult woman in her late twenties, her long straight black hair falling past her shoulder blades, soft side-swept bangs and deep red eyes, standing at a kitchen counter early on a bright morning. She has turned away from the cutting board, holding a plain white ceramic mug in her right hand with her fingers wrapped around it and its base level, while her left hand rests flat on the counter beside the board. The camera sits just across the counter at her chest height with a level lens, and the pale tiled backsplash runs horizontally behind her at shoulder height. The picture ends at her waist, with the front edge of the counter crossing the bottom of the frame. She wears a soft oatmeal cardigan over a light grey long-sleeve tee, a cream linen apron tied at her waist, and a thin gold bracelet at one wrist. A small radio is set square on the windowsill behind her, and steam curls up from the mug into the low sunlight. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-YOR02",
+        "title": "요르 02 · 시청 민원 창구에서 서류를 정리하는 상반신",
+        "category": "요르 포저",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "요르",
+          "스파이 패밀리",
+          "시청",
+          "민원창구",
+          "오전"
+        ],
+        "caption": "도장은 제가 찍을게요. 서류는 여기 두고 가시면 돼요.",
+        "body": "anime illustration of Yor Forger from Spy x Family, a graceful adult woman in her late twenties, her long straight black hair falling past her shoulder blades, soft side-swept bangs and deep red eyes. The last form has just gone into the tray and the relief of it still shows: both corners of her mouth lift, the outer corners of her eyes crease, and her chin dips a little toward the counter. Her eyes stay on the neat stack of papers. She stands behind the counter with a rubber stamp in her right hand and her left hand squaring the edge of the stack. The lens faces her from the public side at the height of her chest and points level, so the frosted partition's lower rail runs behind her shoulder and a numbered sign hangs above her head. The frame ends at her waist. She wears a soft grey cardigan over an ivory blouse, a thin gold bracelet at one wrist, and a navy pencil skirt. A tray of forms, an ink pad and a small desk calendar sit squared on the counter, and a queue ticket machine stands behind her. Late morning light comes through the tall windows and spreads flat and bright across the counter. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-YOR03",
+        "title": "요르 03 · 퇴근길 전차 안, 손잡이를 잡고 선 전신",
+        "category": "요르 포저",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "요르",
+          "스파이 패밀리",
+          "전차",
+          "손잡이",
+          "저녁"
+        ],
+        "caption": "오늘은 일찍 들어가요. …아마도요.",
+        "body": "anime illustration of Yor Forger from Spy x Family, a graceful adult woman in her late twenties, her long straight black hair falling past her shoulder blades, soft side-swept bangs and deep red eyes. Someone at the far door has just caught her eye, so her brows lift, her mouth opens a little, and her chin turns with her head. Her eyes travel down the car and come back to the lens at her hip height. She stands in the middle of the car with her right hand wrapped around a hanging strap and her left arm holding a paper-wrapped bundle against her coat, her weight on her left leg and her right knee bent. Both black pumps sit apart on the ribbed floor with one toe turned in. The lens sits at her hip height two rows of seats away and tips up along her body, so the underside of the luggage rack crosses the top of the frame and the window strip runs level behind her shoulder. Her whole figure fits the frame from the top of her hair to both pumps at the bottom. She wears a camel wool coat over a black turtleneck, the coat hanging open at the front. Empty seats recede on both sides, a route map runs above the windows, and the strap swings a little. Evening light comes through the wide windows in long orange bands and slides across the poles. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-YOR04",
+        "title": "요르 04 · 거실 러그에서 양말 짝을 찾은 클로즈업",
+        "category": "요르 포저",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "요르",
+          "스파이 패밀리",
+          "거실",
+          "빨래바구니",
+          "밤"
+        ],
+        "caption": "찾았다. 이거랑 이거, 한 짝이었어.",
+        "body": "anime illustration of Yor Forger from Spy x Family, a graceful adult woman in her late twenties, her long straight black hair falling past her shoulder blades, soft side-swept bangs and deep red eyes. She has just spotted the matching sock and the surprise is still on her face: her brows jump up, her mouth opens in a small round shape, and her chin lifts. Her eyes go back down to the sock in her lap below the frame. She sits on the rug with her knees folded under her and one forearm on the sofa cushion, her hands out of frame. The lens comes close from the floor at the height of her eyes and holds her from the collarbone to the top of her hair, so the sofa's back seam runs level behind her shoulder and the lamp's shade edge sits above her head. She wears an oversized oatmeal knit over grey lounge trousers, with a thin gold bracelet at her wrist. A wicker basket of laundry sits tipped beside her and loose socks lie spread on the rug. A floor lamp behind her throws warm light into her hair while the television's pale glow reaches her cheek. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-YOR05",
+        "title": "요르 05 · 해질녘 강변 산책로를 걷는 와이드",
+        "category": "요르 포저",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "요르",
+          "스파이 패밀리",
+          "강변",
+          "산책로",
+          "해질녘"
+        ],
+        "caption": "저녁은 이걸로 하면 되겠지. 뭐가 들어 있는지 나도 몰라.",
+        "body": "anime illustration of Yor Forger from Spy x Family, a graceful adult woman in her late twenties, her long straight black hair falling past her shoulder blades, soft side-swept bangs and deep red eyes. The last of the light has just slipped off the far bank, and her chin lifts while one brow rises. Her eyes come to the lens across the water. She walks along the path with a paper bag of groceries held in both arms and her coat hanging open. The lens stands far off along the path at the height of her knees and looks straight ahead, so the railing's top rail runs level behind her hips and the river opens wide to her left. Her figure stays small on the path with the water flat and grey beside her and the bridge lying low on the horizon. Both shoes press the paving with the near one lifted in mid-step. She wears a navy trench coat over a white tee and wide grey trousers. A bench and a leaning bicycle break the line of the railing. The sun is down behind the far bank and the sky lays a pink band along the water while the lamp posts come on. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       }
     ]
   },
@@ -25691,6 +26033,82 @@ const WORK_CATALOG = [
           "코트"
         ],
         "body": "anime illustration of Fubuki from One Punch Man, a composed adult woman in her late twenties with a short dark-green bob ending at her jaw, straight-cut bangs and sharp green eyes, no long ponytail and no trailing hair ribbons, standing under a narrow shop awning on a rain-soaked lane at dusk. She holds a folded clear vinyl umbrella gripped at the handle in her right hand, its tip resting on the wet pavement beside her boot, and her left hand pushed into the pocket of her coat. The camera stands across the narrow lane at her eye height with a level lens, the awning's metal edge running horizontally above her head and the shop window's frame level behind her shoulders. Her whole standing figure fits, with open space above her hair and both boots and a strip of wet pavement beneath them. She wears a long black wool coat left open over a charcoal high-neck knit and slim dark trousers, with a small silver stud in one ear. Across the lane a coin laundry window spills warm light across the asphalt, and rain threads through the glow of a streetlamp behind her. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-FUBUKI02",
+        "title": "후부키 02 · 영웅협회 라운지에서 휴대폰을 내려다보는 상반신",
+        "category": "후부키",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "후부키",
+          "원펀맨",
+          "협회라운지",
+          "휴대폰",
+          "한낮"
+        ],
+        "caption": "B급이라고 얕보면, 나중에 후회할걸.",
+        "body": "anime illustration of Fubuki from One Punch Man, a composed adult woman in her late twenties with a short dark-green bob ending at her jaw, straight-cut bangs and sharp green eyes, no long ponytail and no trailing hair ribbons. Her attention has just come up off the screen and the skepticism is still on her face: one brow arches high, her mouth presses flat, and her chin tilts back. Her eyes go past the lens to the doorway. She stands beside a low sofa with a phone held loosely in her right hand at her hip and her left hand on the armrest. The lens faces her from across the lounge at the height of her chest and points straight on, so the reception desk's counter edge runs behind her waist and a wall clock sits level by her head. The frame closes at her hip. She wears a black blazer over a white shirt, a single strand of pearls at her throat, and slim black trousers. A stack of ranking printouts lies on the low table, and framed certificates hang in a row behind her. Midday light comes through the glass wall at her left and cools the white floor. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-FUBUKI03",
+        "title": "후부키 03 · 밤 옥상 난간 앞, 도시를 내려다보는 전신",
+        "category": "후부키",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "후부키",
+          "원펀맨",
+          "옥상",
+          "난간",
+          "밤"
+        ],
+        "caption": "이 높이에서 보면, 다들 작아 보여.",
+        "body": "anime illustration of Fubuki from One Punch Man, a composed adult woman in her late twenties with a short dark-green bob ending at her jaw, straight-cut bangs and sharp green eyes, no long ponytail and no trailing hair ribbons. A cold gust has just pulled her eyes narrow: her brows draw down, her mouth stays closed in a flat line, and her chin lifts against the wind. Her eyes come down from the skyline to the lens at her knee height. She stands at the parapet with her right hand on the rail and her left hand pushed into her coat pocket, her shoulders squared and her weight on her right leg while her left hip drops. Both boots plant apart on the gravel with the toes of the nearer boot facing the lens. The lens waits at her knee height beside the parapet and tips up along her body, so the water tank's underside cuts across the top of the frame and the skyline runs behind her hips. Her full figure fills the frame from the top of her hair to both boots at the bottom. She wears a long black coat with a fur collar over a charcoal turtleneck and slim black trousers. An antenna mast creaks above the tank and a satellite dish leans by the stairwell door. City light climbs from below and paints the edge of her coat while a red aircraft light blinks far out. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-FUBUKI04",
+        "title": "후부키 04 · 골목 라멘집 카운터, 첫 입의 클로즈업",
+        "category": "후부키",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "후부키",
+          "원펀맨",
+          "라멘집",
+          "카운터",
+          "밤"
+        ],
+        "caption": "뜨거워… 괜찮아. 계속 먹을 거야.",
+        "body": "anime illustration of Fubuki from One Punch Man, a composed adult woman in her late twenties with a short dark-green bob ending at her jaw, straight-cut bangs and sharp green eyes, no long ponytail and no trailing hair ribbons. The first mouthful has just hit the heat and it shows: both brows lift, one eye squeezes shut, and her mouth stays open around a short breath. Her eyes water and stay on the steam rising from the bowl. She sits at the counter with one forearm on the countertop and her hands out of frame below it. The lens comes in from across the counter at the height of her eyes and holds her from the collarbone to the top of her hair, so the menu strips on the wall run level behind her head and a paper lantern hangs by her cheek. She wears a black knit over a grey tee, with her coat hung on a hook behind her. Chopsticks lie across the bowl and a glass of water sweats beside it. Steam fogs the air around her face, lit warm by the lantern and cold by the street behind. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+      },
+      {
+        "id": "K2-FUBUKI05",
+        "title": "후부키 05 · 비 갠 새벽 횡단보도 앞의 와이드",
+        "category": "후부키",
+        "shot": "wide",
+        "ratio": "3:2 (1248×832)",
+        "tags": [
+          "일반",
+          "애니메그림",
+          "일상 화보",
+          "후부키",
+          "원펀맨",
+          "횡단보도",
+          "새벽",
+          "신호등"
+        ],
+        "caption": "신호 바뀌면 건너. 그때까진 아무 생각도 안 해.",
+        "body": "anime illustration of Fubuki from One Punch Man, a composed adult woman in her late twenties with a short dark-green bob ending at her jaw, straight-cut bangs and sharp green eyes, no long ponytail and no trailing hair ribbons. The signal across the road has just changed, and her chin comes up as one brow rises. Her eyes come to the lens down the empty avenue. She stands at the curb with her hands pushed into her coat pockets and her weight on one leg. The lens holds far back at the height of her shoulders and looks straight down the avenue, so the crossing's white stripes run away ahead of her and the traffic lights hang level across the frame. Her figure stays small at the curb with the avenue wide around her and the shopfronts dark on both sides. Both boots sit on the curb stones with the toes of the nearer one at the edge. She wears a black wool coat over a cream knit and dark trousers. A delivery truck idles down the avenue and a shutter stands half raised on one shop. The sky is washed pale pink behind the rooftops and the signal's red burns a small reflection in a puddle. tasteful non-explicit framing, every garment stays fully in place and opaque. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       }
     ]
   }
