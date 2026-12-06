@@ -15,7 +15,7 @@ const PROMPT_CATALOG = {
           "갤러리",
           "니지시스1.0"
         ],
-        "body": "Semi-realistic anime fashion editorial. The camera stands back across the gallery at her eye height and faces her squarely, with a level lens. The upper edges of the monochrome frames run horizontally behind her near eye height. Leave white wall above her hair and a strip of gallery floor below both heels. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a fitted cropped white ribbed tank top, ultra-short black tailored shorts, and black strappy heels, standing upright facing forward, one hand lightly straightening the hem of her tank in front of a bright minimalist white gallery wall with framed monochrome art and dark wooden baseboard, clean even daylight"
+        "body": "Semi-realistic anime fashion editorial. The camera stands back across the gallery on a raised step, above her eye line and tilted gently down. The upper edges of the monochrome frames run in a level band behind her shoulders. Leave white wall above her hair and a strip of gallery floor below both heels. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a fitted cropped white ribbed tank top, ultra-short black tailored shorts, and black strappy heels, standing upright facing forward, one hand lightly straightening the hem of her tank in front of a bright minimalist white gallery wall with framed monochrome art and dark wooden baseboard, clean even daylight"
       },
       {
         "id": "N17",
@@ -30,7 +30,7 @@ const PROMPT_CATALOG = {
           "앉은자세",
           "갤러리"
         ],
-        "body": "Semi-realistic anime fashion editorial. From across the gallery, the lens stays level at her seated eye height, with a row of frames running straight on the wall behind her. The complete seated pose, the bench's front edge and the floor beneath both heels fit with headroom. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs crossed neatly at the ankles, wearing a sleek fitted black ribbed halter mini dress and black strappy heels, sitting gracefully on a minimalist white stone bench inside a bright sunlit contemporary gallery, clean soft daylight"
+        "body": "Semi-realistic anime fashion editorial. From across the gallery, the lens sits above her seated eye line and tilts gently down, with a row of frames running straight on the wall behind her. The complete seated pose, the bench's front edge and the floor beneath both heels fit with headroom. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs crossed neatly at the ankles, wearing a sleek fitted black ribbed halter mini dress and black strappy heels, sitting gracefully on a minimalist white stone bench inside a bright sunlit contemporary gallery, clean soft daylight"
       },
       {
         "id": "N23",
@@ -88,7 +88,7 @@ const PROMPT_CATALOG = {
           "호텔",
           "워킹"
         ],
-        "body": "Semi-realistic anime fashion editorial. From several meters down the corridor, the level lens is at her eye height and displaced slightly from her path. The sconces repeat along a horizontal band in the dark panels. Her full stride fits from above her hair to the carpet beneath both heels. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a sleek black satin slip mini dress with thin spaghetti straps and black stiletto heels, walking smoothly straight toward the viewer down a minimalist luxury hotel corridor, crisp cinematic lighting"
+        "body": "Semi-realistic anime fashion editorial. From several meters down the corridor, the lens sits above her eye line and tilts gently down, displaced slightly from her path. The sconces repeat along a horizontal band in the dark panels. Her full stride fits from above her hair to the carpet beneath both heels. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a sleek black satin slip mini dress with thin spaghetti straps and black stiletto heels, walking smoothly straight toward the viewer down a minimalist luxury hotel corridor, crisp cinematic lighting"
       },
       {
         "id": "N27",
@@ -242,7 +242,7 @@ const PROMPT_CATALOG = {
           "야외",
           "자연광"
         ],
-        "body": "Semi-realistic anime fashion editorial. The camera faces her at eye height from across the terrace, with a horizontal lens and the stone balustrade running level behind her. Leave space above her hair and show both sneakers and the pale paving under them. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a crisp white cropped polo shirt with only the top collar button undone, short dark gray pleated tennis skirt, and white sneakers, standing poised along a sunlit stone park terrace with trimmed dark green trees softly blurred behind her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, bright clear midday sunlight"
+        "body": "Semi-realistic anime fashion editorial. The camera looks down at her from a raised step across the terrace, above her eye line, with the stone balustrade running level below her shoulders. Leave space above her hair and show both sneakers and the pale paving under them. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a crisp white cropped polo shirt with only the top collar button undone, short dark gray pleated tennis skirt, and white sneakers, standing poised along a sunlit stone park terrace with trimmed dark green trees softly blurred behind her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, bright clear midday sunlight"
       },
       {
         "id": "C15",
@@ -271,7 +271,7 @@ const PROMPT_CATALOG = {
           "일상복",
           "피부톤"
         ],
-        "body": "Upper body portrait semi-realistic anime illustration. A level lens at the subject’s eye height, directed horizontally across the scene. An early 20s cool chic adult woman with medium-long straight pale platinum-blonde hair reaching just below her chest to mid-back, airy see-through bangs, sharp slender jawline, clear dewy ivory skin, luminous ruby-red fox-like eyes, relaxed calm expression, delicate silver cross pendant necklace and fine silver bracelet, voluptuous curvy hourglass figure, large bust, slim waist, wearing a light-blue denim jacket hanging open over a fitted opaque white camisole, standing indoors beside a bright plain plaster wall near a sunlit window, clean soft natural daylight illuminating her face evenly without harsh shadows, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, shallow depth of field"
+        "body": "Upper body portrait semi-realistic anime illustration. A level lens at the subject’s eye height, directed horizontally across the scene. An early 20s cool chic adult woman with medium-long straight pale platinum-blonde hair reaching just below her chest to mid-back, airy see-through bangs, sharp slender jawline, clear dewy ivory skin, luminous ruby-red fox-like eyes, relaxed calm expression, delicate silver cross pendant necklace and fine silver bracelet, voluptuous curvy hourglass figure, large bust, slim waist, wearing a light-blue denim jacket hanging open over a fitted opaque white camisole, standing indoors beside a bright plain plaster wall near a sunlit window, clean soft natural daylight on her face, soft even shadows, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, shallow depth of field"
       },
       {
         "id": "SA02",
@@ -299,7 +299,7 @@ const PROMPT_CATALOG = {
           "오피스",
           "세미정장"
         ],
-        "body": "Semi-realistic anime fashion editorial. The viewer stands across the open lounge at her eye height, looking horizontally past the sofa beside her. The window crossbars sit level behind her. Leave full standing room from the light above her hair to the floor beneath both heels. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a tailored cropped black blazer worn over a fitted white lace-trimmed camisole, tight black mini skirt, and pointed black stiletto heels, standing gracefully beside a sleek minimalist gray office lounge sofa, crisp clean daylight"
+        "body": "Semi-realistic anime fashion editorial. The viewer looks down from a raised platform across the open lounge, above her eye line, past the sofa beside her. The window crossbars sit level behind her. Leave full standing room from the light above her hair to the floor beneath both heels. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a tailored cropped black blazer worn over a fitted white lace-trimmed camisole, tight black mini skirt, and pointed black stiletto heels, standing gracefully beside a sleek minimalist gray office lounge sofa, crisp clean daylight"
       },
       {
         "id": "C26",
@@ -370,7 +370,7 @@ const PROMPT_CATALOG = {
           "45도",
           "니지시스1.0"
         ],
-        "body": "Semi-realistic anime fashion editorial. A few steps away across the corridor, a level lens at her eye height sees her three-quarter stance. The marble panel joint runs horizontally behind her and the columns stay upright. Keep the entire figure and both heels clear of the frame edges. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes glancing toward the far end of the corridor, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a sleek fitted black sleeveless mini dress and black pointed-toe stiletto heels, standing gracefully at a 45-degree angle with one hand resting lightly on her hip beside tall pale marble corridor columns, crisp even indoor daylight"
+        "body": "Semi-realistic anime fashion editorial. A few steps away across the corridor, the lens sits above her eye line and tilts gently down on her three-quarter stance. The marble panel joint runs horizontally behind her and the columns stay upright. Keep the entire figure and both heels clear of the frame edges. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes glancing toward the far end of the corridor, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a sleek fitted black sleeveless mini dress and black pointed-toe stiletto heels, standing gracefully at a 45-degree angle with one hand resting lightly on her hip beside tall pale marble corridor columns, crisp even indoor daylight"
       },
       {
         "id": "N29",
@@ -442,7 +442,7 @@ const PROMPT_CATALOG = {
           "후면",
           "니지시스1.0"
         ],
-        "body": "Semi-realistic anime fashion editorial. From several steps behind and to one side, the lens sits just below her waist and looks gently up. The underside of the concrete doorway lintel is visible high beside her as she looks back. Leave open wall above her hair and visible hall floor under both boots. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes glancing back over her shoulder, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, standing with her back turned three-quarters away while glancing smoothly over her shoulder at the camera clearly showing her clean collarbone-length platinum-blonde hair, wearing a sleek open-back white halter crop top, short dark gray denim shorts, and black ankle boots, bright clean modern hallway, even crisp daylight"
+        "body": "Semi-realistic anime fashion editorial. From several steps behind and to one side, the lens sits above her eye line and tilts gently down. The concrete doorway lintel runs level beside her as she looks back. Leave open wall above her hair and visible hall floor under both boots. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes glancing back over her shoulder, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, standing with her back turned three-quarters away while glancing smoothly over her shoulder at the camera clearly showing her clean collarbone-length platinum-blonde hair, wearing a sleek open-back white halter crop top, short dark gray denim shorts, and black ankle boots, bright clean modern hallway, even crisp daylight"
       },
       {
         "id": "C04",
@@ -657,7 +657,7 @@ const PROMPT_CATALOG = {
           "도심",
           "스트릿"
         ],
-        "body": "Semi-realistic anime fashion editorial. The viewpoint sits several steps away toward the open part of the station, slightly below her waist and looking gently up. The underside of the illuminated departure board is visible above her pivot, with the platform beside her. Frame the entire jacket swing, both boots and the tile beneath them. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a cropped black leather moto jacket open over a tight white crop top, black cargo mini skirt with silver hardware, and black platform combat boots, pivoting toward the arriving train with her jacket still swinging, a brief look of recognition, the underside of the station’s illuminated departure board overhead, alternating bands of cool roof light and warm platform glow"
+        "body": "Semi-realistic anime fashion editorial. The viewpoint sits several steps away toward the open part of the station, above her eye line and tilting gently down. The illuminated departure board runs above her pivot, with the platform beside her. Frame the entire jacket swing, both boots and the tile beneath them. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a cropped black leather moto jacket open over a tight white crop top, black cargo mini skirt with silver hardware, and black platform combat boots, pivoting toward the arriving train with her jacket still swinging, a brief look of recognition, the underside of the station’s illuminated departure board overhead, alternating bands of cool roof light and warm platform glow"
       },
       {
         "id": "C17",
@@ -700,7 +700,7 @@ const PROMPT_CATALOG = {
           "카페",
           "일상복"
         ],
-        "body": "Semi-realistic anime fashion editorial. Seen from several steps across the pavement at her eye height, her full figure fits beside the cafe entrance. The glass transom runs level and the black mullions stay plumb. Leave headroom and sidewalk under both sneakers. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a cropped heather-gray zip-up cardigan over a white lace camisole, ultra-short black tailored shorts, and white chunky sneakers, standing relaxed beside a minimalist glass-and-concrete cafe entrance holding a small black leather shoulder bag, crisp morning daylight"
+        "body": "Semi-realistic anime fashion editorial. Seen from several steps across the pavement with the camera above her eye line and tilting gently down, her full figure fits beside the cafe entrance. The glass transom runs level and the black mullions stay plumb. Leave headroom and sidewalk under both sneakers. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a cropped heather-gray zip-up cardigan over a white lace camisole, ultra-short black tailored shorts, and white chunky sneakers, standing relaxed beside a minimalist glass-and-concrete cafe entrance holding a small black leather shoulder bag, crisp morning daylight"
       },
       {
         "id": "C13",
@@ -758,7 +758,7 @@ const PROMPT_CATALOG = {
           "바다",
           "여름"
         ],
-        "body": "Semi-realistic anime fashion editorial. A level lens at her eye height views the promenade from a few meters away, slightly off her walking path. The ocean horizon runs flat above the sea wall. Her entire stride and the stone beneath both sandals fit in the frame. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a minimalist matte-black halter bikini top paired with a loose white linen shirt, white linen shorts and flat leather sandals, pausing mid-stride with her linen shirt billowing off one hip, calm deep-blue ocean and a low sea wall behind her, hard white sun on the promenade and pale blue reflected light on her skin"
+        "body": "Semi-realistic anime fashion editorial. From a raised step a few meters away, the lens looks down across the promenade above her eye line, slightly off her walking path. The ocean horizon runs flat above the sea wall. Her entire stride and the stone beneath both sandals fit in the frame. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a minimalist matte-black halter bikini top paired with a loose white linen shirt, white linen shorts and flat leather sandals, pausing mid-stride with her linen shirt billowing off one hip, calm deep-blue ocean and a low sea wall behind her, hard white sun on the promenade and pale blue reflected light on her skin"
       },
       {
         "id": "N20",
@@ -831,7 +831,7 @@ const PROMPT_CATALOG = {
           "측면",
           "니지시스1.0"
         ],
-        "body": "Semi-realistic anime fashion editorial. The camera stays several steps away to her open side, below her eye line and angled slightly up. A shallow ledge on the plaster wall shows its underside beside her shoulder. The side three-quarter pose fits head to heels, with a narrow strip of floor below. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking toward the side wall, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, standing in a poised side-three-quarter pose with face turned calmly toward the camera, wearing a tight charcoal ribbed turtleneck crop top, high-waisted black mini skirt, and black heels, minimalist pale gray plaster wall with vertical shadow strips, crisp daylight"
+        "body": "Semi-realistic anime fashion editorial. The camera stays several steps away to her open side, above her eye line and angled slightly down. A shallow ledge on the plaster wall runs beside her shoulder. The side three-quarter pose fits head to heels, with a narrow strip of floor below. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking toward the side wall, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, standing in a poised side-three-quarter pose with face turned calmly toward the camera, wearing a tight charcoal ribbed turtleneck crop top, high-waisted black mini skirt, and black heels, minimalist pale gray plaster wall with vertical shadow strips, crisp daylight"
       },
       {
         "id": "C48",
@@ -931,7 +931,7 @@ const PROMPT_CATALOG = {
           "스튜디오",
           "모바일배경"
         ],
-        "body": "Vertical 9:16 upper body portrait semi-realistic anime illustration. A level lens at the subject’s eye height, directed horizontally across the scene. An early 20s cool chic adult woman with medium-long straight pale platinum-blonde hair reaching just below her chest to mid-back, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight at the viewer, matte rose lips, poised subtly alluring gaze, delicate silver cross pendant necklace, voluptuous curvy figure, wearing a minimalist black square-neck sleeveless top, clean pale architectural concrete wall background with ample clean headroom above, crisp soft directional studio key light"
+        "body": "Vertical 9:16 close-up portrait semi-realistic anime illustration. A level lens at the subject’s eye height, directed horizontally across the scene. An early 20s cool chic adult woman with medium-long straight pale platinum-blonde hair reaching just below her chest to mid-back, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight at the viewer, matte rose lips, poised subtly alluring gaze, delicate silver cross pendant necklace, voluptuous curvy figure, wearing a minimalist black square-neck sleeveless top, clean pale architectural concrete wall background with ample clean headroom above, crisp soft directional studio key light"
       },
       {
         "id": "C14",
@@ -1002,7 +1002,7 @@ const PROMPT_CATALOG = {
           "스튜디오",
           "전신"
         ],
-        "body": "Semi-realistic anime fashion editorial. From several steps away and slightly to one side, the lens looks gently up from below her eye line. The underside of a studio beam is visible overhead, and the arched glass catches the distant curtain light along one edge. Include her whole stance with oak floor below both sneakers. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, wearing a fitted slate-grey zip-up cropped athletic jacket, matching high-waisted yoga leggings, and clean white sneakers, standing in a bright sunlit studio with wide oak floors, tall arched mirrors, and sheer linen curtains"
+        "body": "Semi-realistic anime fashion editorial. From several steps away and slightly to one side, the lens looks gently up from below her eye line. The underside of a studio beam is visible overhead, and the arched glass catches the distant curtain light along one edge. Include her whole stance with oak floor below both sneakers. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, wearing a fitted slate-grey zip-up cropped athletic jacket over a white sports top, matching high-waisted yoga leggings, and clean white sneakers, standing in a bright sunlit studio with wide oak floors, tall arched mirrors, and sheer linen curtains"
       },
       {
         "id": "N16",
@@ -1017,7 +1017,7 @@ const PROMPT_CATALOG = {
           "야경",
           "도심"
         ],
-        "body": "Semi-realistic anime fashion editorial. From several steps down the sidewalk, the lens sits below her eye line and looks gently up from one side. The underside of the shop awning catches warm light overhead. Fit her entire standing figure with both boots and a strip of the sidewalk visible. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a fitted silver-gray metallic knit mini dress with thin straps and glossy black stiletto ankle boots, standing upright on a nighttime sidewalk with a subtly arched brow, angling one shoulder into a pool of light, underside of a shop awning overhead, cold streetlamp light against warm amber display windows"
+        "body": "Semi-realistic anime fashion editorial. From several steps down the sidewalk, the lens sits above her eye line and looks gently down from one side. The shop awning catches warm light overhead. Fit her entire standing figure with both boots and a strip of the sidewalk visible. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a fitted silver-gray metallic knit mini dress with thin straps and glossy black stiletto ankle boots, standing upright on a nighttime sidewalk with a subtly arched brow, angling one shoulder into a pool of light, underside of a shop awning overhead, cold streetlamp light against warm amber display windows"
       },
       {
         "id": "L07",
@@ -1130,7 +1130,7 @@ const PROMPT_CATALOG = {
           "모노톤",
           "다크배경"
         ],
-        "body": "Semi-realistic anime fashion editorial. A level lens at her eye height frames her from several steps across the gallery. The charcoal wall's horizontal panel seams lie behind her face and her fingers stay near her waist. Leave space above her hair and a slice of floor below both heels. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a structured white strapless corset top, sleek black high-waisted mini skirt, and glossy black heels, standing tall against dark charcoal gallery panels with one hand adjusting a thin silver ring, a small one-sided smile, a blade of warm directional light on one cheek and a narrow silver rim across her hair"
+        "body": "Semi-realistic anime fashion editorial. A lens above her eye line frames her from several steps across the gallery, tilted gently down. The charcoal wall's horizontal panel seams run behind her shoulders and her fingers stay near her waist. Leave space above her hair and a slice of floor below both heels. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a structured white strapless corset top, sleek black high-waisted mini skirt, and glossy black heels, standing tall against dark charcoal gallery panels with one hand adjusting a thin silver ring, a small one-sided smile, a blade of warm directional light on one cheek and a narrow silver rim across her hair"
       },
       {
         "id": "SA08",
@@ -1256,7 +1256,7 @@ const PROMPT_CATALOG = {
           "야외",
           "니지시스1.0"
         ],
-        "body": "Semi-realistic anime fashion editorial. From across the storefront, the camera faces her three-quarter-on with a horizontal lens at her eye height. The glass transom and pale stone joints run flat across the background. Frame her from above her hair to the sidewalk beneath both sneakers. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a completely unbuttoned oversized white linen shirt hanging open over a fitted opaque black ribbed camisole, light-wash frayed denim shorts, and crisp white sneakers, pausing at the storefront to settle an open cuff against her wrist, the corner of her mouth lifting, pale stone and clean glass around her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, sharp reflected daylight with a warm edge from the shop window"
+        "body": "Semi-realistic anime fashion editorial. From across the storefront, the camera looks down at her three-quarter stance from above her eye line. The glass transom and pale stone joints run flat across the background. Frame her from above her hair to the sidewalk beneath both sneakers. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a completely unbuttoned oversized white linen shirt hanging open over a fitted opaque black ribbed camisole, light-wash frayed denim shorts, and crisp white sneakers, pausing at the storefront to settle an open cuff against her wrist, the corner of her mouth lifting, pale stone and clean glass around her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, sharp reflected daylight with a warm edge from the shop window"
       },
       {
         "id": "N18",
@@ -1271,7 +1271,7 @@ const PROMPT_CATALOG = {
           "루프탑",
           "스카이"
         ],
-        "body": "Semi-realistic anime fashion editorial. The camera stands back on the terrace at her eye height, pointing horizontally across the deck. The skyline and top rail stay level behind her. Leave open sky above her hair and deck space beneath both boots. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a chic white cropped off-shoulder blouse, ultra-short black leather mini skirt, and black heeled boots, standing confidently beside a sleek glass penthouse terrace railing with crisp blue sky and white clouds behind her, bright direct daylight"
+        "body": "Semi-realistic anime fashion editorial. The camera stands back on a raised terrace step above her eye line, tilted gently down across the deck. The skyline and top rail stay level behind her. Leave open sky above her hair and deck space beneath both boots. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a chic white cropped off-shoulder blouse, ultra-short black leather mini skirt, and black heeled boots, standing confidently beside a sleek glass penthouse terrace railing with crisp blue sky and white clouds behind her, bright direct daylight"
       },
       {
         "id": "N57",
@@ -1552,7 +1552,7 @@ const PROMPT_CATALOG = {
           "실내",
           "니지시스1.0"
         ],
-        "body": "Semi-realistic anime fashion editorial. From several paces across the museum terrace, the camera looks gently up from waist height. The limestone columns flank the figure and the underside of their connecting beam is visible overhead. Keep her whole stance in view with daylight above her hair and ground under both heels. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a sleek asymmetric ivory cutout mini dress and metallic silver strappy heels, standing poised beside tall minimalist limestone museum columns with soft daylight streaming across the wall, clean crisp lighting"
+        "body": "Semi-realistic anime fashion editorial. From several paces across the museum terrace, the camera looks gently down from above her eye line. The limestone columns flank the figure and their connecting beam runs across above her head. Keep her whole stance in view with daylight above her hair and ground under both heels. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a sleek asymmetric ivory cutout mini dress and metallic silver strappy heels, standing poised beside tall minimalist limestone museum columns with soft daylight streaming across the wall, clean crisp lighting"
       },
       {
         "id": "N31",
@@ -1783,7 +1783,7 @@ const PROMPT_CATALOG = {
           "야외",
           "노을"
         ],
-        "body": "Semi-realistic anime fashion editorial. The lens stays horizontal at her eye height from across the open promenade. The long riverbank and flat railing remain level behind her. Frame her entire figure including the pavement below both boots, with her lean and the river visible in the same shot. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a fitted black off-shoulder knit crop top, short ivory pleated mini skirt, and black leather ankle boots, leaning lightly back against a sleek brushed-steel riverside promenade railing with calm river water and soft golden-blue twilight horizon behind her, clean crisp twilight lighting"
+        "body": "Semi-realistic anime fashion editorial. The lens sits above her eye line from across the open promenade, tilted gently down toward her. The long riverbank and flat railing remain level behind her. Frame her entire figure including the pavement below both boots, with her lean and the river visible in the same shot. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a fitted black off-shoulder knit crop top, short ivory pleated mini skirt, and black leather ankle boots, leaning lightly back against a sleek brushed-steel riverside promenade railing with calm river water and soft golden-blue twilight horizon behind her, clean crisp twilight lighting"
       },
       {
         "id": "SA03",
@@ -1852,7 +1852,7 @@ const PROMPT_CATALOG = {
           "실내",
           "창가"
         ],
-        "body": "Semi-realistic anime fashion editorial. The camera stands across the room at her eye height, facing horizontally. The tall window frame stays vertical, and its crossbar runs flat between the curtains. Leave room above her hair and a band of floor beneath her bare feet. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a fitted ivory ribbed halter-neck bodysuit and sheer wrap-around black chiffon mini skirt, standing barefoot beside a tall sunlit window with white curtains framing the vertical glass panes, a thin band of warm morning sunlight on the curtain and cool reflected fill on her face"
+        "body": "Semi-realistic anime fashion editorial. The camera stands across the room above her eye line, tilted gently down toward her. The tall window frame stays vertical, and its crossbar runs flat between the curtains. Leave room above her hair and a band of floor beneath her bare feet. An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy glossy ivory skin, luminous ruby-red fox-like eyes looking straight ahead at the camera, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, bare long legs, wearing a fitted ivory ribbed halter-neck bodysuit and sheer wrap-around black chiffon mini skirt, standing barefoot beside a tall sunlit window with white curtains framing the vertical glass panes, a thin band of warm morning sunlight on the curtain and cool reflected fill on her face"
       },
       {
         "id": "N50",
@@ -2867,7 +2867,7 @@ const PROMPT_CATALOG = {
           "SERA",
           "LoRA 재학습"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime illustration, waist-up, left three-quarter, 70 mm portrait lens, The same adult woman as the SERA reference, with straight platinum-blonde hair reaching the collarbone, airy see-through bangs, ruby-red fox-shaped eyes, and a delicate silver cross pendant necklace, glancing behind over her left shoulder with one cheek clearly visible, wearing dark navy lightweight jacket, neutral interior hallway, soft backlight with face fill, one clearly visible face, natural skin texture",
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime illustration, waist-up, left three-quarter, 70 mm portrait lens, The same adult woman as the SERA reference, with straight platinum-blonde hair reaching the collarbone, airy see-through bangs, ruby-red fox-shaped eyes, and a delicate silver cross pendant necklace, glancing behind over her left shoulder with one cheek clearly visible, wearing a dark navy lightweight jacket over a white tee, neutral interior hallway, soft backlight with face fill, one clearly visible face, natural skin texture",
         "caption": "SERA, adult woman, waist-up, left three-quarter, glancing behind over her left shoulder with one cheek clearly visible, wearing dark navy lightweight jacket, neutral interior hallway, soft backlight with face fill"
       },
       {
@@ -2880,7 +2880,7 @@ const PROMPT_CATALOG = {
           "SERA",
           "LoRA 재학습"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime illustration, waist-up, right three-quarter, 70 mm portrait lens, The same adult woman as the SERA reference, with straight platinum-blonde hair reaching the collarbone, airy see-through bangs, ruby-red fox-shaped eyes, and a delicate silver cross pendant necklace, looking back over her right shoulder with her face clearly visible, wearing light gray fitted jacket, white studio wall, broad soft fill light, one clearly visible face, natural skin texture",
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime illustration, waist-up, right three-quarter, 70 mm portrait lens, The same adult woman as the SERA reference, with straight platinum-blonde hair reaching the collarbone, airy see-through bangs, ruby-red fox-shaped eyes, and a delicate silver cross pendant necklace, looking back over her right shoulder with her face clearly visible, wearing a light gray fitted jacket over a white tee, white studio wall, broad soft fill light, one clearly visible face, natural skin texture",
         "caption": "SERA, adult woman, waist-up, right three-quarter, looking back over her right shoulder with her face clearly visible, wearing light gray fitted jacket, white studio wall, broad soft fill light"
       },
       {
@@ -3056,8 +3056,8 @@ const PROMPT_CATALOG = {
     "rin": [
       {
         "id": "RIN31",
-        "title": "[로우앵글] 작업대와 벽시계 · 전신 기준",
-        "category": "로우앵글",
+        "title": "[하이앵글] 작업대와 벽시계 · 전신 기준",
+        "category": "하이앵글",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
         "tags": [
@@ -3066,12 +3066,12 @@ const PROMPT_CATALOG = {
           "금안",
           "구도 기준"
         ],
-        "body": "NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s stands upright beside a waist-high workbench in a bright garage, her body turned three quarters to the right. One forearm rests lightly on the edge of the bench while her shoulders stay above her hips. She lifts her chin slightly and looks across the garage at a wall clock. The camera is several steps away, just below the workbench surface, looking gently upward from the side. The front of the workbench and the underside of its overhanging edge are visible beside her, with ceiling beams above her head. Her entire standing figure fits in the frame, with space above her hair and both boots planted at the same distance from the camera. Layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, a fitted sleeveless charcoal zip-front jumpsuit and black lace-up boots. Cool side light, clean workshop shadows, masterpiece, very aesthetic, zidiusArt."
+        "body": "NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s stands upright beside a waist-high workbench in a bright garage, her body turned three quarters to the right. One forearm rests lightly on the edge of the bench while her shoulders stay above her hips. She lifts her chin slightly and looks up across the garage at a wall clock. The camera is on a raised step by the tool wall, above her eye line and tilted gently down from the side. The open top of the workbench and the swept concrete around her boots sit below her in the frame. Her entire standing figure fits in the frame, with space above her hair and both black lace-up boots planted on the floor at the same distance from the camera. Layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, a fitted sleeveless charcoal zip-front jumpsuit and black lace-up boots. Cool side light, clean workshop shadows, masterpiece, very aesthetic, zidiusArt."
       },
       {
         "id": "RIN33",
-        "title": "[아이레벨] 스포츠카와 공구장 · 정면 전신 기준",
-        "category": "아이레벨",
+        "title": "[하이앵글] 스포츠카와 공구장 · 정면 전신 기준",
+        "category": "하이앵글",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
         "tags": [
@@ -3080,7 +3080,7 @@ const PROMPT_CATALOG = {
           "금안",
           "구도 기준"
         ],
-        "body": "NijiSIS, semi-realistic anime fashion editorial of a woman in her mid-20s standing in a working garage. A matte-black sports car is parked side-on behind her, with red tool cabinets and a wall-mounted rack of wrenches visible to either side. A long horizontal trim line on the back wall runs behind her at eye height. The camera faces her directly at that same height, with the lens pointing horizontally across the garage. Her face, shoulders, and hips face forward, her chin stays neutral, and her arms rest naturally at her sides. Frame her entire standing figure with clear space above her hair and a narrow strip of concrete below both black lace-up boots. She has layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, and an athletic hourglass figure with a full bust and a defined waist. She wears an open cropped black moto jacket over a fitted white ribbed tank and charcoal straight-leg trousers. Side light from the garage entrance catches the car and chrome tools, masterpiece, very aesthetic, zidiusArt."
+        "body": "NijiSIS, semi-realistic anime fashion editorial of a woman in her mid-20s standing in a working garage. A matte-black sports car is parked side-on behind her, with red tool cabinets and a wall-mounted rack of wrenches visible to either side. The camera is on a raised step by the open bay door, above her eye line and tilted gently down across the garage. The flat upper plane of the car hood and the bare concrete spreading out in front of her boots carry the downward angle. Her face, shoulders, and hips face forward, and her arms rest naturally at her sides. Frame her entire standing figure with clear space above her hair and a narrow strip of concrete below both black lace-up boots. She has layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, and an athletic hourglass figure with a full bust and a defined waist. She wears an open cropped black moto jacket over a fitted white ribbed tank and charcoal straight-leg trousers. Side light from the garage entrance catches the car and chrome tools, masterpiece, very aesthetic, zidiusArt."
       },
       {
         "id": "RIN32",
@@ -3136,7 +3136,7 @@ const PROMPT_CATALOG = {
           "금안",
           "아이레벨"
         ],
-        "body": "NijiSIS, semi-realistic anime fashion editorial of a confident woman in her mid-20s in a slate blue studio with a diffuse rectangle of window light. A level lens at her eye height looks gently across the studio. The far edge of the light rectangle passes horizontally behind her above the line of her shoulders. She turns her face three quarters to the right and gives a skeptical smile, keeping her chin neutral and looking just past the lens. Frame her head and both shoulders with clear space above her hair. Layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist. She wears a white collar and cropped jacket. A soft diagonal key picks out the layers of her hair. masterpiece, very aesthetic, zidiusArt."
+        "body": "NijiSIS, semi-realistic anime fashion editorial of a confident woman in her mid-20s in a slate blue studio with a diffuse rectangle of window light. A level lens at her eye height looks gently across the studio. The far edge of the light rectangle passes horizontally behind her above the line of her shoulders. She turns her face three quarters to the right and gives a skeptical smile, keeping her chin neutral and looking just past the lens. Frame her head and both shoulders with clear space above her hair. Layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist. She wears a white collared shirt under a cropped jacket. A soft diagonal key picks out the layers of her hair. masterpiece, very aesthetic, zidiusArt."
       },
       {
         "id": "RIN01",
@@ -3358,7 +3358,7 @@ const PROMPT_CATALOG = {
           "금안",
           "로우앵글"
         ],
-        "body": "NijiSIS, semi-realistic anime fashion editorial of a confident woman in her mid-20s in a pedestrian underpass. The viewer looks gently upward from slightly to her left, with the underside of the long underpass light visible high behind her. She turns her left shoulder away and looks back across the passage at her own eye height, an alert expression and a neutral chin. Frame her head and both shoulders with clear space above her hair. Layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist. She wears a matte black stand-collar jacket. Green fluorescent bounce against faint warm street glow. masterpiece, very aesthetic, zidiusArt."
+        "body": "NijiSIS, semi-realistic anime fashion editorial of a confident woman in her mid-20s in a pedestrian underpass. The viewer looks gently upward from slightly to her left, with the underside of the long underpass light visible high behind her. She turns her left shoulder away and looks back across the passage at her own eye height, an alert expression and a neutral chin. Frame her head and both shoulders with clear space above her hair. Layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist. She wears a matte black stand-collar jacket over a white tee. Green fluorescent bounce against faint warm street glow. masterpiece, very aesthetic, zidiusArt."
       },
       {
         "id": "RIN20",
@@ -4037,7 +4037,7 @@ const PROMPT_CATALOG = {
           "앉은 눈높이",
           "코믹"
         ],
-        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Eye-level medium portrait from seated chest height, straight horizontal framing. Wearing a cream cardigan with lemon-yellow cuff trim, she sits at a sunlit cafe table with a chilled drink beside her. She tilts a small printed menu card slightly in one hand with a deadpan playful smirk, her manicured yellow nails catching the crisp daylight. Warm wooden paneling and framed wall art stay level in the softly blurred background."
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Eye-level medium portrait from seated chest height, straight horizontal framing. Wearing a cream cardigan over a white camisole with lemon-yellow cuff trim, she sits at a sunlit cafe table with a chilled drink beside her. She tilts a small printed menu card slightly in one hand with a deadpan playful smirk, her manicured yellow nails catching the crisp daylight. Warm wooden paneling and framed wall art stay level in the softly blurred background."
       },
       {
         "id": "SENA24",
@@ -4051,7 +4051,7 @@ const PROMPT_CATALOG = {
           "바람",
           "와이드"
         ],
-        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Slight low-angle wide full-body shot from waist height looking gently upward, full figure from head to sneakers. Wearing a lemon-yellow track jacket, fitted white tee, sage trousers, and sporty white sneakers, she stands ready on a breezy rooftop court. She holds a single badminton racket loosely at her side in one hand and glances over with a playful teasing grin. Open rooftop canopy beams, wire fencing, and bright blue sky fill the upper background."
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Slight high-angle wide full-body shot from above her eye line looking gently downward, full figure from head to sneakers. Wearing a lemon-yellow track jacket, fitted white tee, sage trousers, and sporty white sneakers, she stands ready on a breezy rooftop court. She holds a single badminton racket loosely at her side in one hand and glances over with a playful teasing grin. Open rooftop canopy beams, wire fencing, and bright blue sky fill the upper background."
       },
       {
         "id": "SENAA04",
@@ -4106,7 +4106,7 @@ const PROMPT_CATALOG = {
           "바람",
           "전신"
         ],
-        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Slight low-angle wide full-body shot from waist height looking gently upward, full figure from head to shoes. Wearing a lemon windbreaker over a fitted white tee, slate-green trousers, and crisp sneakers, she stands beside the horizontal railing of a sunny harbor deck. She holds the brim of a straw hat lightly in one hand at her hip, smiling out toward colorful fluttering signal pennants. Sparkling blue water, distant horizon, and bright open sky fill the frame behind her."
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Slight high-angle wide full-body shot from above her eye line looking gently downward, full figure from head to shoes. Wearing a lemon windbreaker over a fitted white tee, slate-green trousers, and crisp sneakers, she stands beside the horizontal railing of a sunny harbor deck. She holds the brim of a straw hat lightly in one hand at her hip, smiling out toward colorful fluttering signal pennants. Sparkling blue water, distant horizon, and bright open sky fill the frame behind her."
       },
       {
         "id": "SENA27",
@@ -4189,7 +4189,7 @@ const PROMPT_CATALOG = {
           "페이퍼 컷",
           "와이드"
         ],
-        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Slight low-angle wide full-body shot from waist height looking gently upward, full figure from head to shoes. Wearing a short yellow jacket, fitted cream top, charcoal trousers, and clean sneakers, she stands at the center of a bright white terrace. She lifts a single fluttering lemon-yellow paper streamer gracefully in one hand near shoulder height, smiling brightly as small yellow paper confetti drifts through the air. Crisp white terrace balustrades and wide turquoise sky stretch cleanly above her."
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Slight high-angle wide full-body shot from above her eye line looking gently downward, full figure from head to shoes. Wearing a short yellow jacket, fitted cream top, charcoal trousers, and clean sneakers, she stands at the center of a bright white terrace. She lifts a single fluttering lemon-yellow paper streamer gracefully in one hand near shoulder height, smiling brightly as small yellow paper confetti drifts through the air. Crisp white terrace balustrades and wide turquoise sky stretch cleanly above her."
       },
       {
         "id": "SENA28",
@@ -4273,7 +4273,7 @@ const PROMPT_CATALOG = {
           "근접",
           "놀람"
         ],
-        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Eye-level close-up portrait, straight horizontal framing. Wearing a fitted ivory ribbed top at a sunlit cafe counter, she holds a clear glass of sparkling lemonade filled with ice and fresh lemon slices in one hand below her chin. No straw. Her eyebrows lift in a bright, delighted laugh as crisp bubbles fizz up near the rim. Clear daylight catches her neatly manicured yellow nails and the sparkling glass."
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Eye-level close-up portrait, straight horizontal framing. Wearing a fitted ivory ribbed top at a sunlit cafe counter, she holds a clear glass of sparkling lemonade filled with ice and fresh lemon slices in one hand below her chin. Her eyebrows lift in a bright, delighted laugh as crisp bubbles fizz up near the rim. Clear daylight catches her neatly manicured yellow nails and the sparkling glass."
       },
       {
         "id": "SENA19",
@@ -4329,7 +4329,7 @@ const PROMPT_CATALOG = {
           "와이드",
           "측면"
         ],
-        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Slight low-angle wide full-body shot from waist height looking gently upward, full figure from head to shoes. Wearing a fitted ivory knit, deep green straight trousers, and clean sneakers with a yellow jacket draped casually over one shoulder, she pauses partway up a bright white limestone staircase, resting one hand lightly on the horizontal handrail. She looks toward the sunlit terrace with a relaxed smile against crisp architectural columns and blue sky above."
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Slight high-angle wide full-body shot from above her eye line looking gently downward, full figure from head to shoes. Wearing a fitted ivory knit, deep green straight trousers, and clean sneakers with a yellow jacket draped casually over one shoulder, she pauses partway up a bright white limestone staircase, resting one hand lightly on the horizontal handrail. She looks toward the sunlit terrace with a relaxed smile against crisp architectural columns and blue sky above."
       },
       {
         "id": "SENA07",
@@ -4453,7 +4453,7 @@ const PROMPT_CATALOG = {
           "바람",
           "와이드"
         ],
-        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Slight low-angle wide full-body shot from waist height looking gently upward, full figure from head to flats. Wearing a cream sleeveless blouse, deep green trousers, and yellow flats, she stands along a breezy sunlit festival deck. She reaches up lightly with one hand toward a fluttering lemon-yellow ribbon drifting in the wind, laughing openly. Tall festival banner poles and wide blue sky stretch cleanly overhead."
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Slight high-angle wide full-body shot from above her eye line looking gently downward, full figure from head to flats. Wearing a cream sleeveless blouse, deep green trousers, and yellow flats, she stands along a breezy sunlit festival deck. She reaches up lightly with one hand toward a fluttering lemon-yellow ribbon drifting in the wind, laughing openly. Tall festival banner poles and wide blue sky stretch cleanly overhead."
       },
       {
         "id": "SENA18",
@@ -5008,7 +5008,7 @@ const PROMPT_CATALOG = {
           "코트",
           "호텔"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body fashion lookbook semi-realistic anime illustration. The camera stands back below her eye line and looks gently upward. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A sophisticated mid-20s woman with glossy chestnut-brown curls, warm brown eyes, curvy hourglass figure, wearing a belted camel wool coat over a fitted ivory turtleneck and knee-high suede boots in a marble hotel lobby"
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body fashion lookbook semi-realistic anime illustration. The camera looks down from a raised lobby landing, above her eye line, and settles on her full figure. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A sophisticated mid-20s woman with glossy chestnut-brown curls, warm brown eyes, curvy hourglass figure, wearing a belted camel wool coat over a fitted ivory turtleneck and knee-high suede boots in a marble hotel lobby"
       },
       {
         "id": "SOA03",
@@ -5086,7 +5086,7 @@ const PROMPT_CATALOG = {
           "레드수트",
           "런웨이"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body high-fashion editorial semi-realistic anime illustration. The camera stands back below her eye line and looks gently upward. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A striking mid-20s woman with slicked-back gold-blonde hair, icy blue eyes, tall hourglass figure, wearing a tailored crimson satin blazer over a black lace bra and flared trousers, planting both feet at the end of the runway and letting a jacket lapel fall from her hand, chin steady and an unsmiling gaze toward the crowd, the lighting truss visible above, hard white spotlights and a crimson edge"
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body high-fashion editorial semi-realistic anime illustration. The lens waits on a higher tier of the runway hall, above her eye line, tilted gently down. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A striking mid-20s woman with slicked-back gold-blonde hair, icy blue eyes, tall hourglass figure, wearing a tailored crimson satin blazer over a black lace bra and flared trousers, planting both feet at the end of the runway and letting a jacket lapel fall from her hand, chin steady and an unsmiling gaze toward the crowd, the lighting truss visible above, hard white spotlights and a crimson edge"
       },
       {
         "id": "SO20",
@@ -5128,7 +5128,7 @@ const PROMPT_CATALOG = {
           "오피스",
           "전신"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body semi-realistic anime illustration. The camera stands back below her eye line and looks gently upward. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A chic mid-20s woman with sleek silver-ash hair in a low chignon, icy blue eyes, slim waist, large bust, wearing a fitted charcoal vest, crisp white collared shirt, and high-waisted black pencil skirt on a modern glass skybridge"
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body semi-realistic anime illustration. The camera holds a position on the upper walkway, above her eye line, looking gently down across the glass bridge. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A chic mid-20s woman with sleek silver-ash hair in a low chignon, icy blue eyes, slim waist, large bust, wearing a fitted charcoal vest, crisp white collared shirt, and high-waisted black pencil skirt on a modern glass skybridge"
       },
       {
         "id": "SO24",
@@ -5142,7 +5142,7 @@ const PROMPT_CATALOG = {
           "벨벳가운",
           "이브닝"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body evening editorial semi-realistic anime illustration. The camera stands back below her eye line and looks gently upward. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A regal mid-20s woman with long jet-black hair swept to one side, sharp emerald eyes, hourglass proportions, wearing a floor-length emerald velvet slit gown pausing upright on a grand marble staircase and collecting the edge of her gown with one hand, a cool sideways glance, warm chandelier light and indigo shadows beneath the balcony"
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body evening editorial semi-realistic anime illustration. From a balcony box above her eye line, the lens tilts gently down on her full figure. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A regal mid-20s woman with long jet-black hair swept to one side, sharp emerald eyes, hourglass proportions, wearing a floor-length emerald velvet slit gown pausing upright on a grand marble staircase and collecting the edge of her gown with one hand, a cool sideways glance, warm chandelier light and indigo shadows beneath the balcony"
       },
       {
         "id": "SO05",
@@ -5170,7 +5170,7 @@ const PROMPT_CATALOG = {
           "레이스",
           "재즈클럽"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body evening editorial semi-realistic anime illustration. The camera stands back below her eye line and looks gently upward. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A captivating mid-20s woman with glossy wine-red hair, amber eyes, hourglass figure, wearing a fitted black lace-trimmed midi dress in a warm candlelit jazz club"
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body evening editorial semi-realistic anime illustration. The camera sits on a raised booth step above her eye line and angles gently downward. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A captivating mid-20s woman with glossy wine-red hair, amber eyes, hourglass figure, wearing a fitted black lace-trimmed midi dress in a warm candlelit jazz club"
       },
       {
         "id": "SO25",
@@ -5184,7 +5184,7 @@ const PROMPT_CATALOG = {
           "슬립드레스",
           "루프탑"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body semi-realistic anime illustration. The camera stands back below her eye line and looks gently upward. The complete figure fits inside the frame, with breathing room above her hair and below her feet. An alluring mid-20s woman with champagne-blonde waves, pale gold eyes, curvy figure, wearing a fluid pearl-white satin slip dress that ends above the knee and strappy silver heels on a twilight rooftop"
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body semi-realistic anime illustration. A rooftop stair landing lifts the lens above her eye line, tilted gently down across the deck. The complete figure fits inside the frame, with breathing room above her hair and below her feet. An alluring mid-20s woman with champagne-blonde waves, pale gold eyes, curvy figure, wearing a fluid pearl-white satin slip dress that ends above the knee and strappy silver heels on a twilight rooftop"
       },
       {
         "id": "SO19",
@@ -5198,7 +5198,7 @@ const PROMPT_CATALOG = {
           "레더코트",
           "야경"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body street editorial semi-realistic anime illustration. The camera stands back below her eye line and looks gently upward. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A commanding mid-20s woman with straight waist-length jet-black hair, ruby-amber eyes, tall curvy figure, wearing a glossy black trench leather coat over a fitted mini dress and stiletto boots pausing on a wet city avenue with one hand catching the lapel as the wind lifts her coat, gaze directed across the street, a canopy soffit above her and blue reflections broken by warm headlight streaks"
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body street editorial semi-realistic anime illustration. The camera stands on the hotel step above her eye line, looking gently down the valet lane. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A commanding mid-20s woman with straight waist-length jet-black hair, ruby-amber eyes, tall curvy figure, wearing a glossy black trench leather coat over a fitted mini dress and stiletto boots pausing on a wet city avenue with one hand catching the lapel as the wind lifts her coat, gaze directed across the street, a canopy soffit above her and blue reflections broken by warm headlight streaks"
       },
       {
         "id": "SO21",
@@ -5212,7 +5212,7 @@ const PROMPT_CATALOG = {
           "수영복",
           "리조트"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body resort editorial semi-realistic anime illustration. The camera stands back below her eye line and looks gently upward. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A statuesque mid-20s woman with midnight-navy straight hair, cool silver-grey eyes, slim waist, large bust, wearing a sleek emerald cut-out one-piece swimsuit by a cliffside infinity pool"
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body resort editorial semi-realistic anime illustration. The lens is placed on the raised pool deck above her eye line, tilted gently down. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A statuesque mid-20s woman with midnight-navy straight hair, cool silver-grey eyes, slim waist, large bust, wearing a sleek emerald cut-out one-piece swimsuit by a cliffside infinity pool"
       },
       {
         "id": "SO06",
@@ -5226,7 +5226,7 @@ const PROMPT_CATALOG = {
           "갤러리",
           "홀터넥"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body back-view over-the-shoulder semi-realistic anime illustration. The camera stands back below her eye line and looks gently upward. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A chic mid-20s woman with sleek chin-length black hair, sharp fox-like violet eyes, curvy S-line silhouette, bare long legs, glancing over her shoulder in an open-back black halter mini dress and pointed heels inside a bright minimalist white gallery"
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body back-view over-the-shoulder semi-realistic anime illustration. From the gallery mezzanine above her eye line, the camera tilts gently down on her. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A chic mid-20s woman with sleek chin-length black hair, sharp fox-like violet eyes, curvy S-line silhouette, bare long legs, glancing over her shoulder in an open-back black halter mini dress and pointed heels inside a bright minimalist white gallery"
       },
       {
         "id": "SO09",
@@ -5294,7 +5294,7 @@ const PROMPT_CATALOG = {
           "코르셋",
           "하이패션"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body fashion lookbook semi-realistic anime illustration. The camera stands back below her eye line and looks gently upward. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A tall statuesque mid-20s woman with slicked-back platinum blonde hair, sharp ruby eyes, hourglass proportions, large bust, wearing a structured black satin strapless corset top and tailored wide-leg black trousers walking past tall limestone columns and briefly catching a loose trouser pocket with one hand, composed expression, shade under the colonnade interrupted by bright diagonal bands of light"
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body fashion lookbook semi-realistic anime illustration. The camera waits on the runway riser above her eye line, angled gently downward. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A tall statuesque mid-20s woman with slicked-back platinum blonde hair, sharp ruby eyes, hourglass proportions, large bust, wearing a structured black satin strapless corset top and tailored wide-leg black trousers walking past tall limestone columns and briefly catching a loose trouser pocket with one hand, composed expression, shade under the colonnade interrupted by bright diagonal bands of light"
       },
       {
         "id": "SO32",
@@ -5308,7 +5308,7 @@ const PROMPT_CATALOG = {
           "애슬레저",
           "전신"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body athletic lookbook semi-realistic anime illustration. The camera stands back below her eye line and looks gently upward. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A toned mid-20s woman with high-ponytail jet-black hair, sharp dark eyes, slim waist, large bust, wearing a sleek black strappy athletic bra top and high-waisted leggings standing upright between sets in a sunlit studio, stretching one wrist at chest height with a focused expression, vertical mirror seams and sharply defined light on the wood paneling"
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body athletic lookbook semi-realistic anime illustration. A wall-mounted viewpoint above her eye line looks gently down across the studio floor. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A toned mid-20s woman with high-ponytail jet-black hair, sharp dark eyes, slim waist, large bust, wearing a sleek black strappy athletic bra top and high-waisted leggings standing upright between sets in a sunlit studio, stretching one wrist at chest height with a focused expression, vertical mirror seams and sharply defined light on the wood paneling"
       },
       {
         "id": "SO30",
@@ -5322,7 +5322,7 @@ const PROMPT_CATALOG = {
           "점프수트",
           "부티크"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body lookbook semi-realistic anime illustration. The camera stands back below her eye line and looks gently upward. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A confident mid-20s woman with voluminous deep-brown waves, hazel eyes, hourglass waist, wearing a tailored strapless black satin wide-leg jumpsuit in a sunlit marble salon"
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body lookbook semi-realistic anime illustration. The camera rests on a display plinth above her eye line, tilted gently down the boutique aisle. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A confident mid-20s woman with voluminous deep-brown waves, hazel eyes, hourglass waist, wearing a tailored strapless black satin wide-leg jumpsuit in a sunlit marble salon"
       },
       {
         "id": "SO38",
@@ -5378,7 +5378,7 @@ const PROMPT_CATALOG = {
           "수트",
           "갤러리"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body fashion lookbook semi-realistic anime illustration. The camera stands back below her eye line and looks gently upward. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A tall mid-20s woman with layered ash-brown hair, cool grey eyes, balanced model proportions, wearing a tailored sand-beige blazer worn open over a fitted opaque white corset top and wide-leg trousers crossing a sunlit gallery with a folded exhibition brochure tucked under her arm, a sudden smile of recognition, the underside of an upper gallery catwalk and hard skylight cut by broad bands of shadow, tasteful non-explicit fashion framing, every garment stays fully in place and opaque"
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body fashion lookbook semi-realistic anime illustration. From the upper gallery rail above her eye line, the lens angles gently down on her. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A tall mid-20s woman with layered ash-brown hair, cool grey eyes, balanced model proportions, wearing a tailored sand-beige blazer worn open over a fitted opaque white corset top and wide-leg trousers crossing a sunlit gallery with a folded exhibition brochure tucked under her arm, a sudden smile of recognition, the underside of an upper gallery catwalk and hard skylight cut by broad bands of shadow, tasteful non-explicit fashion framing, every garment stays fully in place and opaque"
       },
       {
         "id": "SO14",
@@ -5462,7 +5462,7 @@ const PROMPT_CATALOG = {
           "비키니",
           "글래머"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body semi-realistic anime illustration. The camera stands back below her eye line and looks gently upward. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A glamorous mid-20s woman with sun-kissed wavy honey-blonde hair, emerald-green eyes, curvy hourglass proportions, large bust, slim narrow waist, bare long legs, wearing a sleek black halter bikini and sheer white resort wrap standing upright at the pool edge while catching her resort wrap in the breeze, a squinting smile, speckled reflected sunlight from the water over the pool wall and a clean blue ocean beyond"
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body semi-realistic anime illustration. The lens sits on the resort terrace above her eye line, looking gently down over the pool edge. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A glamorous mid-20s woman with sun-kissed wavy honey-blonde hair, emerald-green eyes, curvy hourglass proportions, large bust, slim narrow waist, bare long legs, wearing a sleek black halter bikini and sheer white resort wrap standing upright at the pool edge while catching her resort wrap in the breeze, a squinting smile, speckled reflected sunlight from the water over the pool wall and a clean blue ocean beyond"
       },
       {
         "id": "SO29",
@@ -5476,7 +5476,7 @@ const PROMPT_CATALOG = {
           "블레이저",
           "도심"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body urban fashion semi-realistic anime illustration. The camera stands back below her eye line and looks gently upward. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A chic mid-20s woman with sleek ash-grey bob hair, sharp silver eyes, balanced curvy proportions, wearing an oversized charcoal pinstripe blazer over a black mock-neck crop top and mini skirt, glancing along the street as she adjusts the lapel midway across a crosswalk, pale concrete and vivid striped shadows, with the underside of a traffic-light arm high in the distance"
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body urban fashion semi-realistic anime illustration. The camera is raised on the crossing signal housing above her eye line, tilted gently down. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A chic mid-20s woman with sleek ash-grey bob hair, sharp silver eyes, balanced curvy proportions, wearing an oversized charcoal pinstripe blazer over a black mock-neck crop top and mini skirt, glancing along the street as she adjusts the lapel midway across a crosswalk, pale concrete and vivid striped shadows, with the underside of a traffic-light arm high in the distance"
       },
       {
         "id": "SO03",
@@ -5490,7 +5490,7 @@ const PROMPT_CATALOG = {
           "드레스",
           "글래머"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body semi-realistic anime illustration. The camera stands back below her eye line and looks gently upward. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A statuesque mature woman with waist-length silver-white hair, icy-blue eyes, sculpted collarbone, large bust, slim waist, wearing a deep sweetheart-neck burgundy velvet mini dress and stiletto heels in a warm marble luxury hotel lounge, soft cinematic lighting"
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, Full body semi-realistic anime illustration. From the mezzanine above her eye line, the camera looks gently down into the hotel lounge. The complete figure fits inside the frame, with breathing room above her hair and below her feet. A statuesque mature woman with waist-length silver-white hair, icy-blue eyes, sculpted collarbone, large bust, slim waist, wearing a deep sweetheart-neck burgundy velvet mini dress and stiletto heels in a warm marble luxury hotel lounge, soft cinematic lighting"
       },
       {
         "id": "SO23",
@@ -6459,7 +6459,7 @@ const PROMPT_CATALOG = {
           "거울",
           "뷰티"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, bright clean flat graphic cel shading with sharp white highlights and explosive cobalt-blue accents on a crisp bright white background. Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette. She holds a small cobalt-handled mirror below one cheek in her right hand to check her lip colour between beauty shots. The fitted white crew-neck top is softly edged in diffuse light. A tight oblique crop catches her unhurried look and the wrist supporting the mirror without covering her face. The pale blue sweep and a sharpened catchlight are the only bright edges."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, bright clean flat graphic cel shading with sharp white highlights and explosive cobalt-blue accents on a crisp bright white background. Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette. She holds a small cobalt-handled mirror below one cheek in her right hand to check her lip colour between beauty shots. The fitted white crew-neck top is softly edged in diffuse light. A tight oblique crop catches her unhurried look and the wrist supporting the mirror, her face fully visible. The pale blue sweep and a sharpened catchlight are the only bright edges."
       },
       {
         "id": "AO-NEW59",
@@ -8397,7 +8397,7 @@ const PROMPT_CATALOG = {
           "창틀",
           "옆얼굴"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework and flat graphic cel shading with crisp edge highlights. Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette. In a fitted white blouse buttoned to the collar, a charcoal cardigan buttoned closed and slim black trousers, she sits on a solid navy train bench with both knees together in front of the seat and both feet flat on the floor. She rests her left elbow beside the window while her left hand holds an ice-cyan earbud case. Her right hand loops the loose cord low across her lap. Her glance stays on the passing station. A three-quarter view from across the aisle holds her through the knees. One colored ice-cyan pane rises behind her without crossing her face."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework and flat graphic cel shading with crisp edge highlights. Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette. In a fitted white blouse buttoned to the collar, a charcoal cardigan buttoned closed and slim black trousers, she sits on a solid navy train bench with both knees together in front of the seat and both feet flat on the floor. She rests her left elbow beside the window while her left hand holds an ice-cyan earbud case. Her right hand loops the loose cord low across her lap. Her glance stays on the passing station. A three-quarter view from across the aisle holds her through the knees. One colored ice-cyan pane rises behind her, leaving her face clear."
       },
       {
         "id": "SI-NEW24",
@@ -10627,7 +10627,7 @@ const PROMPT_CATALOG = {
           "빈티지 옷가게",
           "멘헤라"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, A fisheye lens close in in a vintage clothing store, she spins on one heel with her skirt flaring, a graphic sweatshirt and pleated shorts, a brow barbell, a scratched phone in a clear case, she laughs with her head back, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, cold flash light against the dark."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, A fisheye lens held close in a vintage clothing store, she spins on one heel with her skirt flaring, a graphic sweatshirt and pleated shorts, a brow barbell, a scratched phone in a clear case, she laughs with her head back, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive electric-cyan accents, cold flash light against the dark."
       },
       {
         "id": "SR-LS24",
@@ -11320,7 +11320,7 @@ const PROMPT_CATALOG = {
           "자전거",
           "지하도"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build. In a black jacket with mint piping, full-length charcoal trousers and white sneakers, she walks a bicycle through a tiled underpass, the bike rolling on her far side so both legs stay fully visible, left foot stepping forward. Both hands rest on the handlebar grips and her right thumb rings the bell once. She smiles at the echo. The camera waits across the open edge of the ramp, with space beneath her shoes and the front tire. Two sets of tunnel lights make staggered lines in the background. Use solid seafoam-mint on the bicycle's painted frame, with the other surfaces in neutral white, gray and charcoal."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration. Bold black ink linework, flat graphic cel shading and mint-green accents on a grayscale palette. Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build. In a black jacket with mint piping over a white tee, full-length charcoal trousers and white sneakers, she walks a bicycle through a tiled underpass, the bike rolling on her far side so both legs stay fully visible, left foot stepping forward. Both hands rest on the handlebar grips and her right thumb rings the bell once. She smiles at the echo. The camera waits across the open edge of the ramp, with space beneath her shoes and the front tire. Two sets of tunnel lights make staggered lines in the background. Use solid seafoam-mint on the bicycle's painted frame, with the other surfaces in neutral white, gray and charcoal."
       },
       {
         "id": "MN11",
@@ -13132,7 +13132,7 @@ const PROMPT_CATALOG = {
           "빈티지 옷가게",
           "멘헤라"
         ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, A fisheye lens close in in a vintage clothing store, she looks back mid-turn with a flat stare, a pinafore dress with a ribbon tie, a single lip ring, a shopping bag on her wrist, a small crooked smile, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, a neon sign washing her red."
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, A fisheye lens held close in a vintage clothing store, she looks back mid-turn with a flat stare, a pinafore dress with a ribbon tie, a single lip ring, a shopping bag on her wrist, a small crooked smile, tasteful non-explicit framing, every garment stays fully in place and opaque, limited pop-art palette with explosive seafoam-mint accents, a neon sign washing her red."
       },
       {
         "id": "SR-LM24",
@@ -14824,7 +14824,7 @@ const PROMPT_CATALOG = {
           "암시",
           "유혹구도"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, worm's-eye POV from a reclined exam chair without extreme foreshortening, she leans in over the viewer in a white knee-length nurse cosplay dress zipped up to the collar with a heart-shaped zipper pull, a white nurse cap pinned askew, a cobalt-blue stethoscope around her neck, lace-trimmed white stockings, a clipboard held at her hip in one hand, the other hand resting on the chair arm, beaming down with a sweet teasing smile and flushed cheeks, a round overhead exam lamp glowing behind her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, worm's-eye POV from a reclined exam chair with her proportions kept natural, she leans in over the viewer in a white knee-length nurse cosplay dress zipped up to the collar with a heart-shaped zipper pull, a white nurse cap pinned askew, a cobalt-blue stethoscope around her neck, lace-trimmed white stockings, a clipboard held at her hip in one hand, the other hand resting on the chair arm, beaming down with a sweet teasing smile and flushed cheeks, a round overhead exam lamp glowing behind her, tasteful non-explicit fashion framing, every garment stays fully in place and opaque, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOAA19",
@@ -15156,7 +15156,7 @@ const PROMPT_CATALOG = {
           "일상",
           "자전거"
         ],
-        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body shot on a riverside path, she walks beside a cobalt-blue city bicycle, right hand on its handlebar and left hand holding a small handbag at her side, the bicycle beside her not in front of her body, wearing a fully buttoned white oxford shirt, high-waisted grey wide-leg trousers and white sneakers, both feet visible mid-step, breezy afternoon light, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, eye-level full body shot on a riverside path, she walks beside a cobalt-blue city bicycle, right hand on its handlebar and left hand holding a small handbag at her side, the bicycle beside her, clear of her body, wearing a fully buttoned white oxford shirt, high-waisted grey wide-leg trousers and white sneakers, both feet visible mid-step, breezy afternoon light, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
       },
       {
         "id": "NOA-D15",
@@ -18919,7 +18919,7 @@ const PROMPT_CATALOG = {
           "저녁"
         ],
         "caption": "촛불은 아직 꺼지지 않았어. 내가 여기 서 있는 동안은.",
-        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, the side chapel of a stone cathedral has emptied after the last bell, and she has stopped in the narrow aisle beside a tray of votive candles, her wide-brimmed hat hanging from her left hand against her thigh while the fingertips of her right hand rest on the cold brass rim without lifting a single flame, the lens set low beside the prayer rail and tipped a little upward so the carved ribs close over her head, red glass cups burning in a short row below her hip and throwing a warm stain across the flagstones behind her heels, a charcoal travelling coat worn open over a deep burgundy dress buttoned to the throat, a thin gold chain hidden beneath the black velvet choker, her waves gathered low at her nape with two loose strands at one temple, a closed missal lying flat on the bench beside her folded glove, the sacristy door beyond her shoulder standing ajar on a dark stair, tasteful non-explicit framing, every garment stays fully in place and opaque, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, the side chapel of a stone cathedral has emptied after the last bell, and she has stopped in the narrow aisle beside a tray of votive candles, her wide-brimmed hat hanging from her left hand against her thigh while the fingertips of her right hand rest on the cold brass rim, leaving every flame steady, the lens set low beside the prayer rail and tipped a little upward so the carved ribs close over her head, red glass cups burning in a short row below her hip and throwing a warm stain across the flagstones behind her heels, a charcoal travelling coat worn open over a deep burgundy dress buttoned to the throat, a thin gold chain hidden beneath the black velvet choker, her waves gathered low at her nape with two loose strands at one temple, a closed missal lying flat on the bench beside her folded glove, the sacristy door beyond her shoulder standing ajar on a dark stair, tasteful non-explicit framing, every garment stays fully in place and opaque, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
       },
       {
         "id": "SR-RF63",
@@ -19433,7 +19433,7 @@ const WORK_CATALOG = [
         "id": "UBEL04",
         "title": "위벨 04 · 달빛 고대 폐허 바람에 날리는 머리",
         "category": "위벨",
-        "shot": "medium",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "위벨",
@@ -19505,7 +19505,7 @@ const WORK_CATALOG = [
         "id": "UBEL02",
         "title": "위벨 02 · 비 오는 중세 석조 골목 어두운 미소",
         "category": "위벨",
-        "shot": "medium",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "위벨",
@@ -19798,7 +19798,7 @@ const WORK_CATALOG = [
         "id": "REZE10",
         "title": "레제 10 · 밤하늘 불꽃과 스파크 속 화려한 턴",
         "category": "축제",
-        "shot": "wide",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "레제",
@@ -20135,7 +20135,7 @@ const WORK_CATALOG = [
         "id": "BURNICE02",
         "title": "버니스 02 · 사막 하이웨이 노을빛 선글라스 포즈",
         "category": "버니스",
-        "shot": "medium",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "버니스",
@@ -20264,7 +20264,7 @@ const WORK_CATALOG = [
         "id": "JANEDOE01",
         "title": "제인 도 01 · 비 오는 네온 뒷골목 치명적인 미소",
         "category": "제인 도",
-        "shot": "medium",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "제인도",
@@ -20393,7 +20393,7 @@ const WORK_CATALOG = [
         "id": "ELLEN01",
         "title": "엘렌 조 01 · 푸른 빙결 파도를 가르는 대형 가위",
         "category": "전투",
-        "shot": "full",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "엘렌 조",
@@ -20434,7 +20434,7 @@ const WORK_CATALOG = [
         "id": "ELLEN05",
         "title": "엘렌 조 05 · 빅토리아 저택 햇살 창가 메이드 휴식",
         "category": "메이드",
-        "shot": "full",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "엘렌 조",
@@ -20739,7 +20739,7 @@ const WORK_CATALOG = [
         "id": "SPARKLE02",
         "title": "스파클 02 · 붉은 제등 골목 뒤돌아보는 장난스러운 시선",
         "category": "스파클",
-        "shot": "medium",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "스파클",
@@ -20796,7 +20796,7 @@ const WORK_CATALOG = [
         "id": "ROBIN01",
         "title": "로빈 01 · 페나코니 스타라이트 무대 스포트라이트",
         "category": "로빈",
-        "shot": "closeup",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "로빈",
@@ -20995,7 +20995,7 @@ const WORK_CATALOG = [
         "id": "ROBIN04",
         "title": "로빈 04 · 그랜드 피아노 앞 감성적인 옆모습",
         "category": "로빈",
-        "shot": "medium",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "로빈",
@@ -21394,7 +21394,7 @@ const WORK_CATALOG = [
         "id": "ISHTAR01",
         "title": "이슈타르 01 · 별빛 바빌론 상공 황금 마안나와 미소",
         "category": "이슈타르",
-        "shot": "medium",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "이슈타르",
@@ -21495,7 +21495,7 @@ const WORK_CATALOG = [
         "id": "JALTER02",
         "title": "잔느 얼터 02 · 붉은 석양 대성당 계단 위 카리스마",
         "category": "잔느 얼터",
-        "shot": "medium",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "잔느얼터",
@@ -22342,7 +22342,7 @@ const WORK_CATALOG = [
         "id": "ARLECCHINO01",
         "title": "아를레키노 01 · 붉은 달빛 고딕 홀 화이트 수트 카리스마",
         "category": "아를레키노",
-        "shot": "medium",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "아를레키노",
@@ -22369,7 +22369,7 @@ const WORK_CATALOG = [
         "id": "HUTAO02",
         "title": "호두 02 · 리월 해등절 밤하늘 등불과 환한 미소",
         "category": "호두",
-        "shot": "medium",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "호두",
@@ -22658,7 +22658,7 @@ const WORK_CATALOG = [
         "id": "HUTAO04",
         "title": "호두 04 · 달빛 기와지붕 위 푸른 도깨비불과 여유",
         "category": "호두",
-        "shot": "medium",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "호두",
@@ -22746,7 +22746,7 @@ const WORK_CATALOG = [
         "id": "NAVIA01",
         "title": "나비아 01 · 폰타인 햇살 테라스 황금빛 선글라스와 우산",
         "category": "나비아",
-        "shot": "medium",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "나비아",
@@ -23389,7 +23389,7 @@ const WORK_CATALOG = [
         "id": "AKANE05",
         "title": "쿠로카와 아카네 05 · 노을빛 텅 빈 극장 객석 역광",
         "category": "쿠로카와 아카네",
-        "shot": "medium",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "아카네",
@@ -23446,7 +23446,7 @@ const WORK_CATALOG = [
         "id": "AKANE02",
         "title": "쿠로카와 아카네 02 · 비 오는 밤 육교 위 고독한 시선",
         "category": "쿠로카와 아카네",
-        "shot": "medium",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "아카네",
@@ -23561,7 +23561,7 @@ const WORK_CATALOG = [
         "id": "TOKI01",
         "title": "토키 01 · 햇살 저택 복도 창가 쿨한 메이드 포즈",
         "category": "아스마 토키",
-        "shot": "medium",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "토키",
@@ -23575,7 +23575,7 @@ const WORK_CATALOG = [
         "id": "MIKA01",
         "title": "미카 01 · 스테인드글라스 성당 은하수 날개 역광",
         "category": "미소노 미카",
-        "shot": "medium",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "미카",
@@ -23646,7 +23646,7 @@ const WORK_CATALOG = [
         "id": "TOKI02",
         "title": "토키 02 · 적란운 역광 옥상 난간 바람과 피스 사인",
         "category": "아스마 토키",
-        "shot": "medium",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "토키",
@@ -23758,7 +23758,7 @@ const WORK_CATALOG = [
         "id": "YUUKA02",
         "title": "유우카 02 · 방과 후 교실 창가 노을빛과 바람",
         "category": "하야세 유우카",
-        "shot": "medium",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "유우카",
@@ -23884,7 +23884,7 @@ const WORK_CATALOG = [
         "id": "MIKA03",
         "title": "미카 03 · 달빛 성당 테라스 은하수 밤하늘",
         "category": "미소노 미카",
-        "shot": "medium",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "미카",
@@ -23926,7 +23926,7 @@ const WORK_CATALOG = [
         "id": "MIKA05",
         "title": "미카 05 · 노을빛 학교 옥상 난간 바람에 날리는 머리",
         "category": "미소노 미카",
-        "shot": "medium",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "미카",
@@ -23940,7 +23940,7 @@ const WORK_CATALOG = [
         "id": "RIO01",
         "title": "리오 01 · 밀레니엄 고층 유리창 야경 오피스 역광",
         "category": "츠카츠키 리오",
-        "shot": "medium",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "리오",
@@ -23954,7 +23954,7 @@ const WORK_CATALOG = [
         "id": "YUUKA05",
         "title": "유우카 05 · 비 갠 오후 투명 우산과 무지개빛 거리",
         "category": "하야세 유우카",
-        "shot": "medium",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "유우카",
@@ -24040,7 +24040,7 @@ const WORK_CATALOG = [
         "id": "YUUKA04",
         "title": "유우카 04 · 맑은 여름 하늘 옥상 난간 청량한 포즈",
         "category": "하야세 유우카",
-        "shot": "medium",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "유우카",
@@ -25487,7 +25487,7 @@ const WORK_CATALOG = [
         "id": "SHOREKEEPER05",
         "title": "파수인 05 · 유리 온실 별빛 천장 아래 푸른 꽃잎",
         "category": "파수인",
-        "shot": "medium",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "파수인",
@@ -25501,7 +25501,7 @@ const WORK_CATALOG = [
         "id": "SHOREKEEPER02",
         "title": "파수인 02 · 별빛 해변 그랜드 피아노 연주",
         "category": "파수인",
-        "shot": "medium",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "파수인",
@@ -25515,7 +25515,7 @@ const WORK_CATALOG = [
         "id": "CAMELLYA02",
         "title": "카멜리아 02 · 달빛 밤하늘 아래 붉은 꽃잎 폭풍",
         "category": "카멜리아",
-        "shot": "medium",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "카멜리아",
@@ -25544,7 +25544,7 @@ const WORK_CATALOG = [
         "id": "YINLIN01",
         "title": "음림 01 · 비 오는 네온 뒷골목 붉은 번개 실",
         "category": "음림",
-        "shot": "medium",
+        "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
           "음림",

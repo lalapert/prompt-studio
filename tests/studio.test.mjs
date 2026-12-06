@@ -91,9 +91,9 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
     assert.equal(await leadCards.nth(index).getByText(id, { exact: true }).count(), 1);
   }
   const cameraTests = [
-    ['RIN01', '로우앵글', /looking gently up\. The underside of the parking canopy/, 12],
-    ['RIN02', '하이앵글', /camera above her eye line, tilted downward/, 10],
-    ['RIN03', '아이레벨', /lens faces her horizontally from eye height/, 11]
+    ['RIN01', '로우앵글', /looking gently up\. The underside of the parking canopy/, 11],
+    ['RIN02', '하이앵글', /camera above her eye line, tilted downward/, 12],
+    ['RIN03', '아이레벨', /lens faces her horizontally from eye height/, 10]
   ];
   for (const [id, category, camera, count] of cameraTests) {
     await page.locator('#filter-pills').getByRole('button', { name: category, exact: true }).click();
@@ -103,18 +103,19 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
     assert.match(prompt, /^NijiSIS,/);
     assert.match(prompt, camera);
   }
-  assert.match(await card(page, 'RIN33').locator('.prompt-box').innerText(), /wall-mounted rack of wrenches/);
+  await page.locator('#filter-pills').getByRole('button', { name: '하이앵글', exact: true }).click();
+  assert.match(await card(page, 'RIN33').locator('.prompt-box').innerText(), /wall-mounted rack of wrenches.*above her eye line and tilted gently down.*below both black lace-up boots/);
+  assert.match(await card(page, 'RIN31').locator('.prompt-box').innerText(), /above her eye line and tilted gently down.*open top of the workbench.*both black lace-up boots planted on the floor/);
   await page.locator('#filter-pills').getByRole('button', { name: '로우앵글', exact: true }).click();
-  assert.match(await card(page, 'RIN31').locator('.prompt-box').innerText(), /underside of its overhanging edge/);
   assert.match(await card(page, 'RIN32').locator('.prompt-box').innerText(), /underside of a steel beam/);
 
   await selectSection(page, 'semireal', /SERA \(반실사/);
   await page.locator('#filter-pills').getByRole('button', { name: '전신', exact: true }).click();
   assert.equal(await page.locator('#prompt-grid article').count(), 82);
   for (const [id, framing] of [
-    ['N01', /at her eye height and faces her squarely, with a level lens.*frames run horizontally.*below both heels/],
+    ['N01', /on a raised step, above her eye line and tilted gently down.*level band behind her shoulders.*below both heels/],
     ['C14', /looks gently up from one side.*underside of the nearest concrete beam.*beneath both boots/],
-    ['N17', /level at her seated eye height.*bench's front edge and the floor beneath both heels/]
+    ['N17', /above her seated eye line and tilts gently down.*bench's front edge and the floor beneath both heels/]
   ]) {
     assert.match(await card(page, id).locator('.prompt-box').innerText(), framing);
   }

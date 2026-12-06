@@ -23,22 +23,24 @@ Prompt Studio의 **반실사 (NijiSIS)**, **애니메 (Krea 2 Anime-tuned)**, **
 
 `close-up`, `upper body`, `full body`에 머리와 하단 크롭 지점을 덧붙인다. 허벅지까지는 `from the top of her hair to mid-thigh`, 전신은 `both shoes and a strip of floor beneath them`처럼 적는다. 한 장에서 하나의 렌즈 방향과 하나의 크롭을 사용한다.
 
+반실사(NijiSIS)에서는 2026-12-06 v56부터 **정면 전신도 하이앵글**로 통일한다. 아이레벨은 발·신발이 들어오지 않는 무릎·허벅지 크롭까지만 쓰고, 전신·와이드는 `raised step`·`above her eye line and tilted gently down` 문장과 배경의 윗면(탁자·보닛·바닥)을 함께 적어 내려다보는 각도를 분명히 한다.
+
 ## 3. 복사해서 쓸 반실사 프롬프트
 
-### 정면 아이레벨 전신 · RIN33
+### 하이앵글 정면 전신 · RIN33
 
-생성에서 확인한 정면 기준. 차·공구장·벽의 가로선과 두 부츠 아래 바닥이 같은 장면에 들어간다. 권장 카드 비율은 **2:3**이다.
+생성 확인 컷. 2026-12-06 v56에서 정면 전신을 하이앵글로 통일하는 규칙에 맞춰 스포츠카·공구장 장면을 다시 썼다. 렌즈는 열린 셔터 옆 한 단 높은 발판에 두고, 보닛 윗면과 부츠 앞으로 넓게 깔린 콘크리트가 내려다보는 각도를 잡아 준다. 머리 위 여백과 부츠 아래 바닥까지 한 프레임에 넣는다. 권장 카드 비율은 **2:3**이다.
 
 ```text
-NijiSIS, semi-realistic anime fashion editorial of a woman in her mid-20s standing in a working garage. A matte-black sports car is parked side-on behind her, with red tool cabinets and a wall-mounted rack of wrenches visible to either side. A long horizontal trim line on the back wall runs behind her at eye height. The camera faces her directly at that same height, with the lens pointing horizontally across the garage. Her face, shoulders, and hips face forward, her chin stays neutral, and her arms rest naturally at her sides. Frame her entire standing figure with clear space above her hair and a narrow strip of concrete below both black lace-up boots. She has layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, and an athletic hourglass figure with a full bust and a defined waist. She wears an open cropped black moto jacket over a fitted white ribbed tank and charcoal straight-leg trousers. Side light from the garage entrance catches the car and chrome tools, masterpiece, very aesthetic, zidiusArt.
+NijiSIS, semi-realistic anime fashion editorial of a woman in her mid-20s standing in a working garage. A matte-black sports car is parked side-on behind her, with red tool cabinets and a wall-mounted rack of wrenches visible to either side. The camera is on a raised step by the open bay door, above her eye line and tilted gently down across the garage. The flat upper plane of the car hood and the bare concrete spreading out in front of her boots carry the downward angle. Her face, shoulders, and hips face forward, and her arms rest naturally at her sides. Frame her entire standing figure with clear space above her hair and a narrow strip of concrete below both black lace-up boots. She has layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, and an athletic hourglass figure with a full bust and a defined waist. She wears an open cropped black moto jacket over a fitted white ribbed tank and charcoal straight-leg trousers. Side light from the garage entrance catches the car and chrome tools, masterpiece, very aesthetic, zidiusArt.
 ```
 
-### 낮은 측면 전신 · RIN31
+### 하이앵글 측면 전신 · RIN31
 
-생성에서 확인한 로우앵글 기준. 작업대 아래에서 비스듬히 올려다보고, 작업대의 아랫면과 천장 보가 렌즈 높이를 잡아 준다. 권장 카드 비율은 **2:3**이다.
+같은 규칙으로 작업대 장면을 하이앵글 전신으로 다시 썼다. 공구 벽 쪽 한 단 높은 발판에서 비스듬히 내려다보고, 작업대 윗면과 부츠 주변 콘크리트가 렌즈 높이를 잡아 준다. 권장 카드 비율은 **2:3**이다.
 
 ```text
-NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s stands upright beside a waist-high workbench in a bright garage, her body turned three quarters to the right. One forearm rests lightly on the edge of the bench while her shoulders stay above her hips. She lifts her chin slightly and looks across the garage at a wall clock. The camera is several steps away, just below the workbench surface, looking gently upward from the side. The front of the workbench and the underside of its overhanging edge are visible beside her, with ceiling beams above her head. Her entire standing figure fits in the frame, with space above her hair and both boots planted at the same distance from the camera. Layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, a fitted sleeveless charcoal zip-front jumpsuit and black lace-up boots. Cool side light, clean workshop shadows, masterpiece, very aesthetic, zidiusArt.
+NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s stands upright beside a waist-high workbench in a bright garage, her body turned three quarters to the right. One forearm rests lightly on the edge of the bench while her shoulders stay above her hips. She lifts her chin slightly and looks up across the garage at a wall clock. The camera is on a raised step by the tool wall, above her eye line and tilted gently down from the side. The open top of the workbench and the swept concrete around her boots sit below her in the frame. Her entire standing figure fits in the frame, with space above her hair and both black lace-up boots planted on the floor at the same distance from the camera. Layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist, a fitted sleeveless charcoal zip-front jumpsuit and black lace-up boots. Cool side light, clean workshop shadows, masterpiece, very aesthetic, zidiusArt.
 ```
 
 ### 뒤돌아보는 측면 로우앵글 · RIN32
@@ -418,3 +420,11 @@ natural soft matte skin with delicate organic blush, fine silky hair strands, ba
 - 금지어(`bralette`·`bustier`·`bandeau`·`harness`)와 `loose cardigan`·`hangs from her hips` 신규 0건(남은 `harness`는 진격의 거인 ODM 기어 5장 그대로).
 - 세린 카탈로그 재검사: 8단어 묶음 겹침 2개 이상 **0쌍** · 90자 공통 구절 **0건**.
 - `npm run build && npm test` **32/32 통과**. 신설 테스트 「v53 전신·와이드 카드에 발·신발 묘사가 있고 프레임 예외 카드에는 없다」가 대표 카드 5장(`ISHTAR-X05`·`SR-TIFA08`·`INSTA02`·`SABER02`·`SA18`)의 발 절, 요트 선실 두 장의 문구 차이, 예외 4장의 발·신발 단어 0을 검사한다.
+
+### 11-11. NijiSIS 앵글 통일 · RIN31·RIN33 하이앵글 재작성 (2026-12-06, v56)
+
+- **규칙**: 반실사(NijiSIS)의 **정면 아이레벨은 무릎·허벅지 크롭까지**만 쓰고(발·신발 묘사 금지), `shot`이 `full`·`wide`인 **전신은 자연스러운 하이앵글 전신으로 통일**한다. 렌즈는 `on a raised step`처럼 한 단 높은 자리에서 `above her eye line and tilted gently down`으로 적고, 배경에 보닛·작업대 윗면이나 부츠 앞으로 깔린 바닥을 넣어 내려다보는 각도를 드러낸다. 발·신발은 §11-6대로 신발 종류·색과 바닥 접지를 함께 적는다.
+- **적용**: 2026-12-05 TASK-15(김화수 비서 루나) 감사에서 나온 전신·와이드 123장 중 N시리즈 정면 전신 18장, SO 16장, SENA 5장의 카메라 문장을 장면별 하이앵글로 교체했다. 규칙과 충돌하던 검증 카드 **`RIN33`(스포츠카 앞 정면 전신)·`RIN31`(작업대 앞 측면 전신)** 은 하이앵글 전신으로 다시 쓰고, `title`·`category`를 `하이앵글`로 옮겼다.
+- **분포 변화**: RIN 탭 33장의 카메라 구성이 로우앵글 12·아이레벨 11·하이앵글 10에서 **로우앵글 11·아이레벨 10·하이앵글 12**로 바뀐다(총 33장 불변). `RIN31`은 이제 로우앵글 필터가 아니라 하이앵글 필터에 있다.
+- **함께 고친 곳**: §2 표 아래 문단, §3의 두 예시(RIN33·RIN31), `README.md`의 RIN·카메라 앵글 절, `src/app.js`의 RIN 섹션 tip, `tests/studio.test.mjs`의 카메라 필터 수치(11/12/10)와 RIN31·RIN33 기대 문구.
+- **남은 것**: 반실사 전신·와이드 백로그 84장(`task15-semireal-angle-backlog.csv`)은 카드별 문장 작성이 필요하다. 8단어 중복 검사 때문에 일괄 치환하지 말고 20장 단위로 나눠 진행한다.
