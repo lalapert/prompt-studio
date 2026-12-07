@@ -1110,7 +1110,7 @@ function renderPrompts() {
               <button onclick="copyPrompt('${item.id}')" class="rounded-xl bg-white/10 hover:bg-rose-600 text-white px-3 py-1.5 text-xs font-semibold transition">${item.caption ? "프롬프트 복사" : "복사"}</button>
             </div>
           </div>
-          ${item.description ? `<p class="mb-2 text-xs leading-relaxed text-slate-400">${escapeHtml(item.description)}</p>` : ""}
+          ${item.description ? `<p class="mb-2 text-xs leading-relaxed text-slate-400">${escapeHtml(plainNote(item.description))}</p>` : ""}
           <div class="prompt-box rounded-xl border border-white/5 bg-surface-950 p-3 max-h-36 overflow-y-auto">
             <p class="font-mono text-[11px] leading-relaxed text-slate-300 select-all">${escapeHtml(fullPrompt)}</p>
           </div>
@@ -1341,6 +1341,11 @@ function showToast(msg) {
   t.classList.remove("opacity-0", "translate-y-2"); t.classList.add("opacity-100", "translate-y-0");
   clearTimeout(toastTimer);
   toastTimer = setTimeout(() => { t.classList.add("opacity-0", "translate-y-2"); t.classList.remove("opacity-100", "translate-y-0"); }, 2200);
+}
+
+// 카드 설명(포인트·팁)은 문서 원문을 그대로 저장하므로, 화면에서는 마크다운 기호만 걷어 낸다.
+function plainNote(text) {
+  return String(text).replace(/\*\*/g, "").replace(/`/g, "");
 }
 
 function escapeHtml(str) {
