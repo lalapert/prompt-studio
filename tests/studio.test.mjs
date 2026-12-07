@@ -3716,7 +3716,7 @@ test('크랙·X 업로드용은 {{img::}} 슬롯 78컷과 X 28컷(반실사·실
 
   await page.locator('#actor-picker').getByRole('button', { name: 'X 업로드용 · 28' }).click();
   assert.equal(await page.locator('#prompt-grid article').count(), 28, 'X 28컷');
-  for (const [label, count] of [['반실사', 6], ['실사', 6], ['로판웹툰체', 4], ['카라선화', 3], ['예쁜선화', 2], ['색연필선화', 2], ['애니메', 1]]) {
+  for (const [label, count] of [['반실사', 8], ['실사', 8], ['로판웹툰체', 4], ['카라선화', 3], ['예쁜선화', 2], ['색연필선화', 2], ['애니메', 1]]) {
     await page.locator('#filter-pills').getByRole('button', { name: new RegExp(`^${label}`) }).click();
     assert.equal(await page.locator('#prompt-grid article').count(), count, `X ${label} ${count}컷`);
   }
@@ -3749,7 +3749,7 @@ test('전체 프롬프트 카탈로그는 v3 최종 재점검에서 위반 0건�
 
   assert.equal(general.length, 1867, '일반 1,867장');
   assert.equal(adultCards.length, 1939, '성인 1,939장');
-  assert.equal(uploadCards.length, 115, '업로드용 115장');
+  assert.equal(uploadCards.length, 119, '업로드용 119장');
 
   assert.deepEqual(auditGeneralCards(general), [], '일반 카드 v3 위반');
   assert.deepEqual(auditAdultCards(adultCards), [], '성인 카드 v3 위반');
