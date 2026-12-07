@@ -259,6 +259,19 @@ const STYLE_RECIPES = {
       { k: "해상도", v: "2:3 (832×1248) · 1.0 MP" }
     ],
     tip: "트리거 @irt_5433, irt_5433 style로 시작하고 soft rofan manhwa illustration, delicate cel shading, luminous anime eyes를 고정합니다. 네거티브는 쓰지 않습니다."
+  },
+  upload: {
+    label: "업로드용",
+    title: "업로드용 · 용도별 카드 (제목에 [용도 · 화풍 · LoRA 강도])",
+    items: [
+      { k: "제목 표기", v: "[용도 · 화풍 · LoRA 강도] 제목 — 예: [포스타입 · 반실사 · LoRA 1.3]" },
+      { k: "베이스 · 샘플러", v: "Krea 2 Turbo · 8 steps · CFG 1.0 · euler / simple" },
+      { k: "해상도", v: "2:3 (1024×1536) · prompt_enhance: false" },
+      { k: "반실사 카드", v: "화질미감강화_마스터피스 1.3 + 감성색감_멜랑콜리 0.8~1.0 (SERA LoRA OFF)" },
+      { k: "실사 카드", v: "RawGirl [Krea2] v3.0 0.70 + Real Skin 0.50~0.70" },
+      { k: "네거티브", v: "비워 둠 (CFG 1.0에서는 사실상 무효)" }
+    ],
+    tip: "제목의 LoRA 숫자는 CHECKPOINT_LORA_MATCHING.md §1의 화풍별 첫 LoRA 기본값입니다(반실사 1.3 · 실사 0.7 · 카라선화 1.5 · 예쁜선화 0.9 · 색연필선화 1.0 · 로판웹툰체 0.9 · 애니메 0.5). 카드 화풍에 맞춰 전체 LoRA 체인을 이 레시피에서 확인하세요. 포스타입 카드는 유료 구간 12장 + 무료 맛보기 1장이며, 본문은 포스타입 발행본과 같은 문장입니다."
   }
 };
 
@@ -323,6 +336,20 @@ function hasCustomPrompts(style, target, adult = state.adult) {
   return state.customPrompts.some(prompt => prompt.style === style && prompt.target === target && !!prompt.adult === adult);
 }
 
+// 업로드용 탭은 용도(포스타입·X·크랙) 묶음을 그대로 섹션으로 쓴다. 카드 수는 데이터에서 센다.
+function getUploadSections() {
+  const sections = {};
+  for (const [id, list] of Object.entries(UPLOAD_PROMPT_CATALOG)) {
+    if (!list.length) continue;
+    const meta = UPLOAD_CHARACTERS[id] ?? {};
+    sections[id] = {
+      title: `${meta.title ?? id} · ${list.length}`,
+      summary: meta.summary ?? ""
+    };
+  }
+  return sections;
+}
+
 function getSerinSections(style) {
   const groups = SERIN_PROMPT_CATALOG[style] ?? {};
   const characters = SERIN_CHARACTERS[style] ?? {};
@@ -368,6 +395,7 @@ function getGeneralSerinSections(style) {
 
 function getSections(style, includeOtherStyles = false) {
   if (isWallpaperPage() && !includeOtherStyles) return getWallpaperSections(style);
+  if (style === "upload" && !includeOtherStyles && !state.serinOnly) return getUploadSections();
   if (state.adult && state.serinOnly && !includeOtherStyles) return getSerinSections(style);
   if (!state.adult && state.serinOnly && !includeOtherStyles) return getGeneralSerinSections(style);
   const adultOnly = state.adult && !includeOtherStyles;
@@ -514,6 +542,7 @@ function toggleMobileSidebar(force) {
 
 function getPrompts(style, section) {
   if (isWallpaperPage()) return getWallpaperPrompts(style, section);
+  if (style === "upload") return UPLOAD_PROMPT_CATALOG[section] ?? [];
   if (state.adult && state.serinOnly) {
     const groups = SERIN_PROMPT_CATALOG[style] ?? {};
     return section === "all" ? Object.values(groups).flat() : groups[section] ?? [];
@@ -718,6 +747,7 @@ function renderNavigation(sections) {
   const pickerLabel = document.getElementById("actor-picker-label");
   if (isWallpaperPage()) pickerLabel.textContent = "캐릭터";
   else if (state.serinOnly) pickerLabel.textContent = "캐릭터";
+  else if (style === "upload") pickerLabel.textContent = "용도";
   else if (style === "prettyline") pickerLabel.textContent = "목록";
   else pickerLabel.textContent = WORK_STYLES.includes(style) ? "작품" : "배우";
   renderPicker("style-picker", styles, style, selectStyle);
@@ -1223,7 +1253,7 @@ function updateWorkField() {
 }
 
 function openAddPromptModal() {
-  document.getElementById("np-style").value = state.style;
+  document.getElementById("np-style").value = state.style === "upload" ? "semireal" : state.style;
   updatePromptTargets(state.style, state.section);
   const m = document.getElementById("add-prompt-modal");
   m.classList.remove("hidden"); m.classList.add("flex");

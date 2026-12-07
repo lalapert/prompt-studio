@@ -77,7 +77,7 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
     nodes => nodes.map(node => node.getAttribute('src') ?? node.getAttribute('href'))
   );
   assert.deepEqual(assets.map(name => name.replace(/\.[a-f0-9]{12}(?=\.)/, '.hash')), [
-    './styles.hash.css', './prompts.hash.js', './prompts-adult.hash.js', './prompts-serin.hash.js', './prompts-wallpaper.hash.js', './app.hash.js'
+    './styles.hash.css', './prompts.hash.js', './prompts-adult.hash.js', './prompts-serin.hash.js', './prompts-wallpaper.hash.js', './prompts-upload.hash.js', './app.hash.js'
   ]);
   assert.equal(await page.locator('#prompt-grid').evaluate(el => getComputedStyle(el).display), 'grid');
   assert.equal(await page.locator('#add-prompt-modal').isVisible(), false);
@@ -754,7 +754,7 @@ test('성인 토글을 켜면 성인 카드만, 끄면 일반 카드만 보이�
   assert(adultIds.every(id => /^(SA\d{2}|SERA-X\d{2})$/.test(id)));
   assert.deepEqual(
     await page.locator('#style-picker button').evaluateAll(nodes => nodes.map(node => node.value)),
-    ['semireal', 'lineart', 'prettyline', 'anime']
+    ['semireal', 'lineart', 'prettyline', 'anime', 'upload']
   );
   const adultBody = await card(page, 'SA45').locator('.prompt-box').innerText();
 
@@ -3520,4 +3520,100 @@ test('성인 카탈로그는 nude/naked를 허용하되 앞모습 가림·뒷태
   assert.deepEqual(rule('she lies nude on the bed facing the camera'), [{ id: 'TEST', reason: '앞모습 가림 묘사 누락' }]);
   assert.deepEqual(rule('she is nude, seen strictly from behind with her legs spread wide'), [{ id: 'TEST', reason: '뒷태 다리 벌림' }]);
   assert.deepEqual(rule('she is nude with visible nipples'), [{ id: 'TEST', reason: '성기·유륜 어휘' }]);
+});
+
+test('업로드용 탭은 [용도 · 화풍 · LoRA 강도] 제목 규칙과 포스타입 12컷+맛보기 1컷을 보여준다', async t => {
+  // 1) 데이터 검사 — dist 번들에서 업로드용 카탈로그를 직접 읽는다.
+  const files = await readdir(dist);
+  const name = files.find(file => file.startsWith('prompts-upload.') && file.endsWith('.js'));
+  assert.ok(name, 'dist에 prompts-upload 번들이 있어야 한다');
+  const source = await readFile(new URL(name, dist), 'utf8');
+  const { UPLOAD_PROMPT_CATALOG, UPLOAD_CHARACTERS, UPLOAD_LORA_STRENGTH } = new Function(
+    source + '; return { UPLOAD_PROMPT_CATALOG, UPLOAD_CHARACTERS, UPLOAD_LORA_STRENGTH };'
+  )();
+
+  assert.deepEqual(Object.keys(UPLOAD_PROMPT_CATALOG), ['postype'], '이번 수록분은 포스타입 묶음 하나다');
+  const cards = Object.values(UPLOAD_PROMPT_CATALOG).flat();
+  assert.equal(cards.length, 13, '유료 구간 12컷 + 무료 맛보기 1컷');
+  assert.equal(UPLOAD_CHARACTERS.postype.title, '포스타입 업로드용');
+  assert.equal(new Set(cards.map(card => card.id)).size, 13, '업로드용 카드 ID 중복 0');
+  assert.ok(cards.every(card => /^UP-PS\d{2}$/.test(card.id)), '업로드용 ID는 UP-PS 두 자리');
+  assert.equal(cards.filter(card => card.tags.includes('맛보기')).length, 1, '맛보기 1컷');
+  assert.equal(cards.filter(card => card.category === '실사').length, 4, '실사 컷 09~12');
+  assert.equal(cards.filter(card => card.category === '반실사').length, 9, '반실사 컷 00~08');
+
+  // 화풍별 LoRA 강도는 CHECKPOINT_LORA_MATCHING.md §1의 기본값만 쓴다.
+  assert.deepEqual(Object.keys(UPLOAD_LORA_STRENGTH).sort(), [
+    '로판웹툰체', '반실사', '색연필선화', '실사', '애니메', '예쁜선화', '카라선화'
+  ].sort());
+  const notation = /^\[(포스타입|X|크랙) · (반실사|실사|카라선화|예쁜선화|색연필선화|로판웹툰체|애니메) · LoRA (\d\.\d)\] /;
+  for (const item of cards) {
+    const match = item.title.match(notation);
+    assert.ok(match, `${item.id} 제목은 [용도 · 화풍 · LoRA 강도] 규칙을 지킨다: ${item.title}`);
+    assert.equal(match[1], '포스타입', `${item.id} 용도 표기`);
+    assert.equal(item.category, match[2], `${item.id} 화풍 표기와 category 일치`);
+    assert.equal(match[3], UPLOAD_LORA_STRENGTH[match[2]], `${item.id} LoRA 강도는 화풍별 기본값`);
+    assert.equal(item.ratio, '2:3 (1024×1536)', `${item.id} 규격 2:3`);
+    assert.ok(['upper', 'full', 'closeup'].includes(item.shot), `${item.id} 샷 값`);
+    assert.match(item.body, /Tasteful non-explicit framing, every garment stays fully in place and opaque\./, `${item.id} 잠금 문구`);
+    assert.match(item.body, /Modest neckline with the chest fully covered, no visible cleavage\./, `${item.id} 목선 가림 문구`);
+    assert.doesNotMatch(item.body, GENERAL_FORBIDDEN, `${item.id} 일반 카탈로그 금지어 0건`);
+    assert.doesNotMatch(item.body, ADULT_GENITAL_FORBIDDEN, `${item.id} 성기·유륜 어휘 0건`);
+    assert.ok(item.description.length > 40, `${item.id} 포인트 설명`);
+  }
+  // 본문은 포스타입 생성 시트와 같은 문장이어야 한다(첫 문장·마무리 문장으로 고정).
+  assert.match(cards[0].body, /^Semi-realistic fashion editorial illustration with fine skin texture and soft film grain\./);
+  assert.match(cards.find(card => card.id === 'UP-PS09').body, /^Photorealistic editorial photograph, shot on a full-frame camera with a 35mm lens at f\/4/);
+
+  // 2) 화면 검사 — 일반 모드에서 탭이 열리고, 복사·필터·검색이 동작한다.
+  const context = await openContext(t);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+
+  assert.equal(await page.locator('#style-picker button[value="upload"]').innerText(), '업로드용');
+  await page.locator('#style-picker button[value="upload"]').click();
+  assert.equal(await page.locator('#actor-picker-label').innerText(), '용도');
+  assert.deepEqual(await page.locator('#actor-picker button').allInnerTexts(), ['포스타입 업로드용 · 13']);
+  assert.equal(await page.locator('#prompt-grid article').count(), 13);
+  assert.match(await page.locator('#active-section-title').innerText(), /포스타입 업로드용/);
+
+  const first = page.locator('#prompt-grid article').first();
+  assert.equal(await first.locator('.font-mono.font-bold').innerText(), 'UP-PS00');
+  assert.match(await first.locator('h4').innerText(), /^\[포스타입 · 반실사 · LoRA 1\.3\] 00 · 맛보기/);
+  const body = await first.locator('.prompt-box').innerText();
+  assert.ok(body.startsWith('Semi-realistic fashion editorial illustration'), '업로드용 카드는 화풍 접두사를 덧붙이지 않는다');
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  await first.getByRole('button', { name: '복사', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, body);
+
+  // 화풍(category) 필터 알약
+  await page.locator('#filter-pills').getByRole('button', { name: /^실사/, exact: false }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 4);
+  await page.locator('#filter-pills').getByRole('button', { name: /^전체/ }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 13);
+
+  // 검색은 제목의 용도·화풍 표기를 포함해 찾는다
+  await page.locator('#search-input').fill('루프탑');
+  assert.equal(await page.locator('#prompt-grid article').count(), 1);
+  await page.locator('#clear-search-btn').click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 13);
+
+  // 성인 토글을 켜도 업로드용 탭은 용도 탭으로 남는다
+  await page.locator('#adult-toggle').click();
+  assert.ok(
+    (await page.locator('#style-picker button').evaluateAll(nodes => nodes.map(node => node.value))).includes('upload'),
+    '성인 모드에도 업로드용 탭이 있다'
+  );
+  await page.locator('#prompt-grid article').first().waitFor();
+  assert.equal(await page.locator('#prompt-grid article').count(), 13);
+  await page.locator('#adult-toggle').click();
+
+  // 세린 토글에서는 숨고, 끄면 돌아온다
+  await page.locator('#serin-toggle').click();
+  assert.equal(await page.locator('#style-picker button[value="upload"]').count(), 0, '세린 토글에서는 업로드용 탭을 숨긴다');
+  await page.locator('#serin-toggle').click();
+  assert.equal(await page.locator('#style-picker button[value="upload"]').count(), 1);
+  assert.deepEqual(errors, []);
 });
