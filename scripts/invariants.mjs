@@ -7,7 +7,87 @@
 // 이 파일은 `tests/studio.test.mjs`와 사전 검수 스크립트가 같은 기준을 쓰도록
 // 정규식과 판정 함수를 한곳에 모은 것이다. 카드 본문 문구를 새로 쓸 때도 이 기준을 쓴다.
 
-/** 일반(전연령) 카탈로그에서 쓰지 않는 비노출 어휘. 성인 카탈로그에는 적용하지 않는다. */
+/**
+ * v3 최종 재점검 규칙 (2026-12-07, 세린 부장 지시).
+ * 전 채널 공통으로 쓰지 않는 함정 어휘와 마크다운 기호, 일반 카탈로그의 잠금·목선 가드,
+ * 성인 카탈로그의 레벨 태그를 같은 파일에서 검사한다.
+ */
+
+/** 광원·의상 함정 어휘. 데이터에서는 daylight/lamplight/night light/dress로 바꿔 쓴다. */
+export const V3_TRAP = /\b(?:window light|candlelight|moonlight|moonlit|qipao|cheongsam)\b/i;
+
+/** 일반 카탈로그에서 금지하는 속옷 계열 어휘. 성인 카탈로그에서는 허용한다. */
+export const GENERAL_UNDERWEAR = /\b(?:bralette|bustier|bandeau)\b/i;
+
+/** 옷으로 쓰는 slip. 동사 slip은 별도로 걸러낸다. */
+export const V3_SLIP = /\bslip\b(?!\s+(?:away|out|off|into|through|past|down|back|under))|\bslip dress\b|\bsatin slip\b/i;
+
+/** v3에서 금지한 미스 패턴. */
+export const V3_MISS = /\b(?:pavilion window|windowsill|cheerleader|half-closed eyes|dutch angle)\b/i;
+
+/** 프롬프트 본문에 남으면 안 되는 마크다운 기호. */
+export const V3_MARKDOWN = /\*\*|`|__/;
+
+/** 일반(전연령) 카탈로그가 공통으로 답니다. */
+export const GENERAL_LOCK = /tasteful non-explicit (?:fashion )?framing,[^.]{0,200}(?:in place and opaque|completely covered)/i;
+export const GENERAL_NECK = /modest neckline with the chest fully covered, no visible cleavage/i;
+
+/** 일반 카탈로그에서 쓰지 않는 성인 레벨 태그. 잠정 L4 5장은 세린 부장 확정으로 예외다. */
+export const PROVISIONAL_L4 = ['MN-A05', 'MN-A10', 'MN-A11', 'MN-A25', 'HUTAO03'];
+
+/** 일반 카드 전수 검사: 함정 어휘·성기 어휘·마크다운·잠금/목선 가드·레벨 태그. */
+export function auditGeneralCards(cards) {
+  const violations = [];
+  for (const card of cards) {
+    const id = card.id;
+    if (GENERAL_FORBIDDEN.test(card.body)) violations.push({ id, reason: '일반 비노출 금지어' });
+    if (ADULT_GENITAL_FORBIDDEN.test(card.body)) violations.push({ id, reason: '성기·유륜 어휘' });
+    if (V3_TRAP.test(card.body)) violations.push({ id, reason: 'v3 함정 어휘' });
+    if (GENERAL_UNDERWEAR.test(card.body)) violations.push({ id, reason: '일반 속옷 어휘' });
+    if (V3_SLIP.test(card.body)) violations.push({ id, reason: 'slip 의상' });
+    if (V3_MISS.test(card.body)) violations.push({ id, reason: 'v3 미스 패턴' });
+    if (V3_MARKDOWN.test(card.body) || V3_MARKDOWN.test(card.title ?? '')) violations.push({ id, reason: '마크다운 기호' });
+    if (!GENERAL_LOCK.test(card.body)) violations.push({ id, reason: '일반 잠금 문구 누락' });
+    if (!GENERAL_NECK.test(card.body)) violations.push({ id, reason: '일반 목선 규칙 누락' });
+    const levels = (card.tags ?? []).filter(tag => /^L[4-6]$/.test(tag));
+    if (levels.length && !PROVISIONAL_L4.includes(id)) violations.push({ id, reason: '일반 카드 L4+ 태그' });
+  }
+  return violations;
+}
+
+/** 성인 카드 전수 검사: 함정 어휘·마크다운·레벨 태그 1개. */
+export function auditAdultCards(cards, { levels = true } = {}) {
+  const violations = [];
+  for (const card of cards) {
+    const id = card.id;
+    if (V3_TRAP.test(card.body)) violations.push({ id, reason: 'v3 함정 어휘' });
+    if (V3_SLIP.test(card.body)) violations.push({ id, reason: 'slip 의상' });
+    if (V3_MARKDOWN.test(card.body) || V3_MARKDOWN.test(card.title ?? '')) violations.push({ id, reason: '마크다운 기호' });
+    if (!levels) continue;
+    const tags = (card.tags ?? []).filter(tag => /^L[4-6]$/.test(tag));
+    if (tags.length !== 1 && !PROVISIONAL_L4.includes(id)) {
+      violations.push({ id, reason: tags.length ? '레벨 태그 중복' : '레벨 태그 누락' });
+    }
+    if (tags.includes('L6') && !ADULT_REAR_VIEW.test(card.body)) violations.push({ id, reason: 'L6인데 뒷모습 아님' });
+  }
+  return violations;
+}
+
+/** 같은 목록 안의 ID·본문·제목 중복. */
+export function findDuplicates(cards) {
+  const violations = [];
+  for (const key of ['id', 'body', 'title']) {
+    const seen = new Map();
+    for (const card of cards) {
+      const value = card[key];
+      if (!value) continue;
+      if (seen.has(value)) violations.push({ id: card.id, reason: `${key} 중복(${seen.get(value)})` });
+      else seen.set(value, card.id);
+    }
+  }
+  return violations;
+}
+
 export const GENERAL_FORBIDDEN = /\b(?:nude|naked|wearing nothing|topless|bottomless|no bra|lingerie|covered nipples)\b/i;
 
 /** 성인 카탈로그의 누드 부정어. 역소환되므로 금지한다(v3 §2-5). */
@@ -141,21 +221,26 @@ if (process.argv[1] && import.meta.url === new URL(`file://${process.argv[1]}`).
   const adult = await load('prompts-adult.js', ['ADULT_PROMPT_CATALOG', 'ADULT_WORK_CATALOG']);
   const serin = await load('prompts-serin.js', ['SERIN_PROMPT_CATALOG']);
   const wallpaper = await load('prompts-wallpaper.js', ['WALLPAPER_CATALOG', 'WALLPAPER_ADULT_CATALOG']);
+  const upload = await load('prompts-upload.js', ['UPLOAD_PROMPT_CATALOG']);
 
   const general = [...groups(prompts.PROMPT_CATALOG), ...works(prompts.WORK_CATALOG), ...groups(wallpaper.WALLPAPER_CATALOG)];
   const adultCards = [...groups(adult.ADULT_PROMPT_CATALOG), ...works(adult.ADULT_WORK_CATALOG), ...groups(serin.SERIN_PROMPT_CATALOG), ...groups(wallpaper.WALLPAPER_ADULT_CATALOG)];
+  const uploadCards = Object.values(upload.UPLOAD_PROMPT_CATALOG).flat();
 
-  const generalForbidden = general.filter(card => GENERAL_FORBIDDEN.test(card.body)).map(card => card.id);
-  // 일반 카탈로그의 성기·유륜 어휘는 v3 §2-2에서 전 채널 금지다. 다만 일반 카탈로그 본문은
-  // 김화수 님 측 담당 구간이므로 여기서는 실패시키지 않고 목록만 보고한다.
-  const generalGenitalNotes = general.filter(card => ADULT_GENITAL_FORBIDDEN.test(card.body)).map(card => card.id);
-  const violations = auditAdultNudity(adultCards);
+  const violations = [
+    ...auditGeneralCards(general),
+    ...auditAdultCards(adultCards),
+    ...auditAdultCards(uploadCards, { levels: false }),
+    ...auditAdultNudity(adultCards),
+    ...auditAdultNudity(uploadCards.filter(card => (card.tags ?? []).some(tag => /^L[4-6]$/.test(tag)))),
+    ...findDuplicates(general),
+    ...findDuplicates(adultCards)
+  ];
   const report = {
-    ok: generalForbidden.length === 0 && violations.length === 0,
+    ok: violations.length === 0,
     generalCards: general.length,
     adultCards: adultCards.length,
-    generalForbidden,
-    generalGenitalNotes,
+    uploadCards: uploadCards.length,
     violations
   };
   console.log(JSON.stringify(report, null, 2));
