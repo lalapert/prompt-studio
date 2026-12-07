@@ -13990,7 +13990,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "LO04",
-        "title": "[글래머 04] 핫 핑크 · 화이트 란제리 셔츠 & 아침 햇살",
+        "title": "[글래머 04] 핫 핑크 · 화이트 셔츠 & 블랙 캐미솔",
         "category": "성숙·글래머 (4)",
         "shot": "upper",
         "ratio": "9:16 (Portrait)",
@@ -15672,7 +15672,7 @@ const PROMPT_CATALOG = {
       },
       {
         "id": "VERAA05",
-        "title": "베라 유혹 05 · 화장대 거울 속 코르셋 드레스 끈 묶어달라는 뒤태",
+        "title": "베라 유혹 05 · 화장대 거울 속 실크 드레스 등끈 묶어달라는 뒤태",
         "shot": "upper",
         "ratio": "9:16",
         "category": "유혹·그라비아",

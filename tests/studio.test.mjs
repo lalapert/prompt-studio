@@ -3532,8 +3532,8 @@ test('업로드용 탭은 [용도 · 화풍 · LoRA 강도] 제목 규칙과 포
     source + '; return { UPLOAD_PROMPT_CATALOG, UPLOAD_CHARACTERS, UPLOAD_LORA_STRENGTH };'
   )();
 
-  assert.deepEqual(Object.keys(UPLOAD_PROMPT_CATALOG), ['postype'], '이번 수록분은 포스타입 묶음 하나다');
-  const cards = Object.values(UPLOAD_PROMPT_CATALOG).flat();
+  assert.deepEqual(Object.keys(UPLOAD_PROMPT_CATALOG), ['postype', 'crack', 'x'], '용도 세 묶음 — 포스타입 · 크랙 · X');
+  const cards = UPLOAD_PROMPT_CATALOG.postype;
   assert.equal(cards.length, 13, '유료 구간 12컷 + 무료 맛보기 1컷');
   assert.equal(UPLOAD_CHARACTERS.postype.title, '포스타입 업로드용');
   assert.equal(new Set(cards.map(card => card.id)).size, 13, '업로드용 카드 ID 중복 0');
@@ -3575,7 +3575,7 @@ test('업로드용 탭은 [용도 · 화풍 · LoRA 강도] 제목 규칙과 포
   assert.equal(await page.locator('#style-picker button[value="upload"]').innerText(), '업로드용');
   await page.locator('#style-picker button[value="upload"]').click();
   assert.equal(await page.locator('#actor-picker-label').innerText(), '용도');
-  assert.deepEqual(await page.locator('#actor-picker button').allInnerTexts(), ['포스타입 업로드용 · 13']);
+  assert.deepEqual(await page.locator('#actor-picker button').allInnerTexts(), ['포스타입 업로드용 · 13', '크랙 업로드용 · 78', 'X 업로드용 · 12']);
   assert.equal(await page.locator('#prompt-grid article').count(), 13);
   assert.match(await page.locator('#active-section-title').innerText(), /포스타입 업로드용/);
 
@@ -3619,5 +3619,149 @@ test('업로드용 탭은 [용도 · 화풍 · LoRA 강도] 제목 규칙과 포
   assert.equal(await page.locator('#style-picker button[value="upload"]').count(), 0, '세린 토글에서는 업로드용 탭을 숨긴다');
   await page.locator('#serin-toggle').click();
   assert.equal(await page.locator('#style-picker button[value="upload"]').count(), 1);
+  assert.deepEqual(errors, []);
+});
+
+test('크랙·X 업로드용은 {{img::}} 슬롯 78컷과 X 12컷을 매뉴얼 v3 문법·수위로 수록한다', async t => {
+  // 1) 데이터 검사 — dist 번들의 업로드용 카탈로그를 직접 읽는다.
+  const files = await readdir(dist);
+  const name = files.find(file => file.startsWith('prompts-upload.') && file.endsWith('.js'));
+  assert.ok(name, 'dist에 prompts-upload 번들이 있어야 한다');
+  const source = await readFile(new URL(name, dist), 'utf8');
+  const {
+    UPLOAD_PROMPT_CATALOG, UPLOAD_LORA_STRENGTH,
+    SEMI_HEAD, SEMI_TAIL, ROFAN_HEAD, ROFAN_TAIL, LINE_HEAD, PRETTY_HEAD, COLOR_HEAD, COLOR_TAIL, PRETTY_TAIL,
+    X_NOBLE_DNA, X_LINE_DNA, X_PRETTY_DNA, X_COLOR_DNA, X_ANIME_DNA,
+    B_DNA, B_HOODIE, B_OFFICE, B_WEDDING, B_HAYUN, B_MINJAE, B_DOHYUN,
+    C_YULIAN, C_MIRA, C_SOFIA, C_BERN, C_ISABEL, C_LOCK
+  } = new Function(
+    source + '; return { UPLOAD_PROMPT_CATALOG, UPLOAD_LORA_STRENGTH, SEMI_HEAD, SEMI_TAIL, ROFAN_HEAD, ROFAN_TAIL, LINE_HEAD, PRETTY_HEAD, COLOR_HEAD, COLOR_TAIL, PRETTY_TAIL, X_NOBLE_DNA, X_LINE_DNA, X_PRETTY_DNA, X_COLOR_DNA, X_ANIME_DNA, B_DNA, B_HOODIE, B_OFFICE, B_WEDDING, B_HAYUN, B_MINJAE, B_DOHYUN, C_YULIAN, C_MIRA, C_SOFIA, C_BERN, C_ISABEL, C_LOCK };'
+  )();
+
+  const crack = UPLOAD_PROMPT_CATALOG.crack;
+  const x = UPLOAD_PROMPT_CATALOG.x;
+  assert.equal(crack.length, 78, 'B안 36컷 + C안 42컷');
+  assert.equal(x.length, 12, '로판 4 + 카라선화 3 + 예쁜선화 2 + 색연필선화 2 + 애니메 1');
+
+  // ID 규칙 — 작품·컷 번호를 그대로 담는다.
+  assert.ok(crack.every(card => /^UP-CR-[BC]\d{2}$/.test(card.id)), '크랙 ID는 UP-CR-B##·UP-CR-C##');
+  assert.ok(x.every(card => /^UP-X\d{2}$/.test(card.id)), 'X ID는 UP-X##');
+  assert.equal(new Set([...crack, ...x].map(card => card.id)).size, 90, '업로드용 새 카드 ID 중복 0');
+
+  const workB = crack.filter(card => card.id.startsWith('UP-CR-B'));
+  const workC = crack.filter(card => card.id.startsWith('UP-CR-C'));
+  assert.equal(workB.length, 36, 'B안 프롤로그 7 + 인챗 29');
+  assert.equal(workC.length, 42, 'C안 프롤로그 8 + 인챗 34');
+
+  // 2) `{{img::}}` 슬롯 전량 — 원문 슬롯 이름이 카드마다 태그로 하나씩 붙는다.
+  const bSlots = ['서아린만화_골목','서아린만화_계약서','서아린만화_펜','서아린만화_반지하','서아린만화_열쇠','서아린만화_빈방','서아린만화_계약서가방','서아린_무표정','서아린_째려봄','서아린_어이없음','서아린_미소','서아린_가짜미소','서아린_당황','서아린_눈물참음','서아린_잠든','서아린_젖은','서아린사무실_무표정','서아린사무실_짜증','서아린사무실_미소','서아린예식장_무표정','서아린예식장_당황','서아린예식장_미소','하윤_웃음','하윤_추궁','하윤_울음','민재_웃음','민재_당황','도윤_미소','도윤_냉소','골목_밤','방_반지하','사무실_편집부','예식장_홀','방_원룸','소품_계약서','소품_팔찌'];
+  const cSlots = ['영지만화_장부','영지만화_미라','영지만화_성벽','영지만화_붕괴','영지만화_난민','영지만화_열쇠','영지만화_응접실','영지만화_이자벨','율리안_무표정','율리안_경계','율리안_미안','율리안_결의','율리안_미소','율리안_부상','미라_무표정','미라_의심','미라_한숨','미라_냉소','미라_당황','소피아_무표정','소피아_비웃음','소피아_호기심','소피아_지루함','소피아_진지','소피아_미소','베른_웃음','베른_계산','베른_곤란','이자벨_무표정','이자벨_비웃음','이자벨_호의','영지_성벽','영지_회계실','영지_시장','영지_들판','영지_곡창','영지_창고','영지_전장','영지_영주관','소품_장부','소품_도면','소품_인장'];
+  const slotOf = card => card.tags.find(tag => bSlots.includes(tag) || cSlots.includes(tag));
+  assert.deepEqual(workB.map(slotOf), bSlots, 'B안 슬롯 36개를 문서 순서대로 한 번씩');
+  assert.deepEqual(workC.map(slotOf), cSlots, 'C안 슬롯 42개를 문서 순서대로 한 번씩(③-3 성벽 재사용 1컷 제외)');
+
+  // 3) 제목·용도·화풍·LoRA·규격
+  assert.ok(workB.every(card => card.title.startsWith('[크랙 · 반실사 · LoRA 1.3] 여사친 ')), 'B안 제목은 [크랙 · 반실사 · LoRA 1.3] 여사친');
+  assert.ok(workC.every(card => card.title.startsWith('[크랙 · 로판웹툰체 · LoRA 0.9] 몰락 영지 ')), 'C안 제목은 [크랙 · 로판웹툰체 · LoRA 0.9] 몰락 영지');
+  assert.ok(x.every(card => card.title.startsWith('[X · ')), 'X 제목은 [X · 화풍 · LoRA 강도]');
+  const notation = /^\[(포스타입|X|크랙) · (반실사|실사|카라선화|예쁜선화|색연필선화|로판웹툰체|애니메) · LoRA (\d\.\d)\] /;
+  for (const card of [...crack, ...x]) {
+    const match = card.title.match(notation);
+    assert.ok(match, `${card.id} 제목 표기`);
+    assert.equal(card.category, match[2], `${card.id} 화풍 표기와 category 일치`);
+    assert.equal(match[3], UPLOAD_LORA_STRENGTH[match[2]], `${card.id} LoRA 강도는 화풍별 기본값`);
+    assert.ok(card.tags.includes('업로드용'), `${card.id} 업로드용 태그`);
+    assert.ok(['upper', 'full', 'closeup', 'wide'].includes(card.shot), `${card.id} 샷 값`);
+    assert.equal(new Set(card.tags).size, card.tags.length, `${card.id} 태그 중복 없음`);
+    assert.ok(card.description.length > 40, `${card.id} 사용 팁`);
+  }
+  assert.ok(crack.every(card => card.tags.includes('크랙') && card.ratio === '1:1 (1024×1024)'), '크랙은 1:1 중앙 안전영역');
+  assert.ok(x.every(card => card.tags.includes('X') && card.ratio === '2:3 (1024×1536)'), 'X는 2:3 세로');
+
+  // 4) 수위 — 크랙은 SAFE 원고, X는 합의선(은근한 상황·뒷모습·역바니걸까지, 유두·성기 노출 금지)
+  for (const card of [...crack, ...x]) {
+    assert.doesNotMatch(card.body, GENERAL_FORBIDDEN, `${card.id} 일반 금지어 0건`);
+    assert.doesNotMatch(card.body, ADULT_GENITAL_FORBIDDEN, `${card.id} 성기·유륜 어휘 0건`);
+    assert.match(card.body, /Tasteful non-explicit framing, every garment stays fully in place and opaque\./, `${card.id} 잠금 문구`);
+  }
+
+  // 5) X 기법 — 7.5등신 비율 가드, 입체 구도, 글자 배제
+  for (const card of x) {
+    assert.match(card.body, /7\.5 heads tall/, `${card.id} 7.5등신 비율 가드`);
+    assert.match(card.body, /natural head size/, `${card.id} 머리 확대 방지`);
+    assert.match(card.body, /no text|-text/, `${card.id} 글자 배제`);
+    assert.match(card.body, /camera|the lens|frame/i, `${card.id} 카메라 문장`);
+  }
+  assert.deepEqual(
+    ['로판웹툰체', '카라선화', '예쁜선화', '색연필선화', '애니메'].map(style => x.filter(card => card.category === style).length),
+    [4, 3, 2, 2, 1],
+    'X 화풍 구성 4·3·2·2·1'
+  );
+  assert.ok(x.some(card => card.body.includes('bunnygirl')), '역바니걸 허용선 1컷');
+  assert.ok(x.some(card => card.body.includes('from behind') || card.body.includes('back to the viewer')), '뒷모습 전체 노출 1컷');
+
+  // 6) 장면 중복 — DNA·화풍 헤더·테일·잠금 문구를 걷어 낸 뒤 8단어 겹침과 90자 공통 구절을 본다.
+  const strip = card => {
+    let text = card.body;
+    for (const fixed of [SEMI_HEAD, SEMI_TAIL, ROFAN_HEAD, ROFAN_TAIL, LINE_HEAD, PRETTY_HEAD, COLOR_HEAD, COLOR_TAIL, PRETTY_TAIL, X_NOBLE_DNA, X_LINE_DNA, X_PRETTY_DNA, X_COLOR_DNA, X_ANIME_DNA, B_DNA, B_HOODIE, B_OFFICE, B_WEDDING, B_HAYUN, B_MINJAE, B_DOHYUN, C_YULIAN, C_MIRA, C_SOFIA, C_BERN, C_ISABEL, C_LOCK]) {
+      text = text.split(fixed).join(' ');
+    }
+    // X 카드의 인물 소개(DNA)는 화풍별로 일부러 고정한다 — 장면 문장만 겹침을 본다.
+    text = text.replace(/(?:A 24-year-old noblewoman|An early-20s woman|A young woman|A woman in her mid-20s)[\s\S]*?(?=\b(?:She|The|Full|Framed|Shot|Seen)\b)/g, ' ');
+    return text.toLowerCase().replace(/no text\.|-text|masterpiece, very aesthetic, zidiusArt\.?/g, ' ').replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(Boolean);
+  };
+  const shingles = words => {
+    const set = new Set();
+    for (let index = 0; index + 8 <= words.length; index += 1) set.add(words.slice(index, index + 8).join(' '));
+    return set;
+  };
+  for (const list of [crack, x]) {
+    const items = list.map(card => ({ id: card.id, words: strip(card) }));
+    const sets = items.map(item => shingles(item.words));
+    for (let a = 0; a < items.length; a += 1) {
+      const scene = items[a].words.join(' ');
+      for (let b = a + 1; b < items.length; b += 1) {
+        let shared = 0;
+        for (const shingle of sets[a]) if (sets[b].has(shingle)) shared += 1;
+        assert.ok(shared < 3, `${items[a].id} · ${items[b].id} 장면 8단어 겹침 ${shared}`);
+        const other = items[b].words.join(' ');
+        for (let start = 0; start + 90 <= scene.length; start += 10) {
+          assert.ok(!other.includes(scene.slice(start, start + 90)), `${items[a].id} · ${items[b].id} 90자 공통 구절`);
+        }
+      }
+    }
+  }
+
+  // 7) 화면 검사 — 용도 섹션·화풍 필터·검색
+  const context = await openContext(t);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+  await page.locator('#style-picker button[value="upload"]').click();
+  assert.deepEqual(await page.locator('#actor-picker button').allInnerTexts(), [
+    '포스타입 업로드용 · 13', '크랙 업로드용 · 78', 'X 업로드용 · 12'
+  ]);
+
+  await page.locator('#actor-picker').getByRole('button', { name: '크랙 업로드용 · 78' }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 78, '크랙 78컷');
+  assert.match(await page.locator('#active-section-title').innerText(), /크랙 업로드용/);
+  const first = page.locator('#prompt-grid article').first();
+  assert.equal(await first.locator('.font-mono.font-bold').innerText(), 'UP-CR-B01');
+  assert.match(await first.locator('h4').innerText(), /^\[크랙 · 반실사 · LoRA 1\.3\] 여사친 B01/);
+
+  await page.locator('#filter-pills').getByRole('button', { name: /^로판웹툰체/ }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 42, 'C안 42컷');
+  await page.locator('#filter-pills').getByRole('button', { name: /^전체/ }).click();
+  await page.locator('#search-input').fill('율리안');
+  assert.equal(await page.locator('#prompt-grid article').count(), 6, '율리안 표정 6컷');
+  await page.locator('#clear-search-btn').click();
+
+  await page.locator('#actor-picker').getByRole('button', { name: 'X 업로드용 · 12' }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 12, 'X 12컷');
+  for (const [label, count] of [['로판웹툰체', 4], ['카라선화', 3], ['예쁜선화', 2], ['색연필선화', 2], ['애니메', 1]]) {
+    await page.locator('#filter-pills').getByRole('button', { name: new RegExp(`^${label}`) }).click();
+    assert.equal(await page.locator('#prompt-grid article').count(), count, `X ${label} ${count}컷`);
+  }
   assert.deepEqual(errors, []);
 });
