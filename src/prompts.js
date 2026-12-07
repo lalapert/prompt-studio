@@ -2413,7 +2413,7 @@ const PROMPT_CATALOG = {
           "LoRA 재학습"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime illustration, close-up, front, 85 mm portrait lens, The same adult woman as the SERA reference, with straight platinum-blonde hair reaching the collarbone, airy see-through bangs, ruby-red fox-shaped eyes, and a delicate silver cross pendant necklace, relaxed neutral expression, wearing black crew-neck top, matte cream studio wall, soft frontal soft daylight, one clearly visible face, natural skin texture",
-        "caption": "SERA, adult woman, close-up, front, relaxed neutral expression, wearing black crew-neck top, matte cream studio wall, soft frontal window light"
+        "caption": "SERA, adult woman, close-up, front, relaxed neutral expression, wearing black crew-neck top, matte cream studio wall, soft frontal daylight"
       },
       {
         "id": "sera_002",
@@ -2452,7 +2452,7 @@ const PROMPT_CATALOG = {
           "LoRA 재학습"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime illustration, close-up, right three-quarter, 85 mm portrait lens, The same adult woman as the SERA reference, with straight platinum-blonde hair reaching the collarbone, airy see-through bangs, ruby-red fox-shaped eyes, and a delicate silver cross pendant necklace, calm closed-mouth smile, wearing navy collared shirt, simple café corner, overcast soft daylight, one clearly visible face, natural skin texture",
-        "caption": "SERA, adult woman, close-up, right three-quarter, calm closed-mouth smile, wearing navy collared shirt, simple café corner, overcast window light"
+        "caption": "SERA, adult woman, close-up, right three-quarter, calm closed-mouth smile, wearing navy collared shirt, simple café corner, overcast daylight"
       },
       {
         "id": "sera_005",
@@ -2621,7 +2621,7 @@ const PROMPT_CATALOG = {
           "LoRA 재학습"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime illustration, waist-up, front, 70 mm portrait lens, The same adult woman as the SERA reference, with straight platinum-blonde hair reaching the collarbone, airy see-through bangs, ruby-red fox-shaped eyes, and a delicate silver cross pendant necklace, standing with arms relaxed and a calm gaze, wearing ivory linen shirt with sleeves rolled, minimal white studio, diffused soft daylight, one clearly visible face, natural skin texture",
-        "caption": "SERA, adult woman, waist-up, front, standing with arms relaxed and a calm gaze, wearing ivory linen shirt with sleeves rolled, minimal white studio, diffused window light"
+        "caption": "SERA, adult woman, waist-up, front, standing with arms relaxed and a calm gaze, wearing ivory linen shirt with sleeves rolled, minimal white studio, diffused daylight"
       },
       {
         "id": "sera_018",
@@ -2673,7 +2673,7 @@ const PROMPT_CATALOG = {
           "LoRA 재학습"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime illustration, waist-up, right three-quarter, 70 mm portrait lens, The same adult woman as the SERA reference, with straight platinum-blonde hair reaching the collarbone, airy see-through bangs, ruby-red fox-shaped eyes, and a delicate silver cross pendant necklace, turning toward an open window, gaze outside, wearing black ribbed top and gray cardigan, simple apartment, diffused soft daylight, one clearly visible face, natural skin texture",
-        "caption": "SERA, adult woman, waist-up, right three-quarter, turning toward an open window, gaze outside, wearing black ribbed top and gray cardigan, simple apartment, diffused window light"
+        "caption": "SERA, adult woman, waist-up, right three-quarter, turning toward an open window, gaze outside, wearing black ribbed top and gray cardigan, simple apartment, diffused daylight"
       },
       {
         "id": "sera_022",
@@ -4036,7 +4036,7 @@ const PROMPT_CATALOG = {
           "코스터",
           "앉은 눈높이"
         ],
-        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Eye-level medium portrait from seated chest height, straight horizontal framing. Wearing an open lemon-yellow jacket over a fitted ivory ribbed top and deep green jeans, she sits at a bright cafe counter. She holds a chilled turquoise lemon-soda can near her cheek with one hand, a matching coaster resting neatly on the counter in front of her, flashing a playful crooked grin. Crisp window daylight highlights her neatly painted yellow nails and fine condensation on the can."
+        "body": "masterpiece, very aesthetic, semi-realistic anime fashion illustration. Sena is a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple. She has a full bust, narrow waist, and glossy pastel lemon-yellow manicured nails. Eye-level medium portrait from seated chest height, straight horizontal framing. Wearing an open lemon-yellow jacket over a fitted ivory ribbed top and deep green jeans, she sits at a bright cafe counter. She holds a chilled turquoise lemon-soda can near her cheek with one hand, a matching coaster resting neatly on the counter in front of her, flashing a playful crooked grin. Crisp daylight highlights her neatly painted yellow nails and fine condensation on the can."
       },
       {
         "id": "SENA22",
@@ -17095,7 +17095,7 @@ const PROMPT_CATALOG = {
           "낮은 명암 대비"
         ],
         "description": "가는 색선과 밝은 청회색 그림자를 씁니다. 창에서 퍼지는 빛으로 전체 대비를 낮추고 작은 청록 하이라이트로 포인트를 줍니다.",
-        "body": "anime illustration of a high-key anime scene lit by diffuse window daylight. Fine tinted linework and softly layered color washes keep the contrast low, pale blue ambient shadows sit under the forms, airy atmospheric perspective opens the depth, and subtle cyan reflections with small iridescent highlights finish the surfaces. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+        "body": "anime illustration of a high-key anime scene lit by diffuse daylight. Fine tinted linework and softly layered color washes keep the contrast low, pale blue ambient shadows sit under the forms, airy atmospheric perspective opens the depth, and subtle cyan reflections with small iridescent highlights finish the surfaces. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "ANIME04",

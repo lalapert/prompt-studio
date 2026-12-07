@@ -297,7 +297,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "upper",
       "ratio": "1:1 (1024×1024)",
       "tags": ["하윤_웃음", "업로드용", "크랙", "반실사", "여사친", "하윤", "웃음"],
-      "body": `${SEMI_HEAD}${B_HAYUN}, wearing a cream knit cardigan over a white blouse. She laughs openly at something off to the side with her shoulders raised, one hand lifted near her collarbone. The square frame is a shoulder-up view from a cafe table at her seated height, her face and hand in the middle. Blurred cups and a window with morning traffic behind her. Soft window daylight from the left, warm bounce on her cheek. ${C_LOCK} ${SEMI_TAIL}`,
+      "body": `${SEMI_HEAD}${B_HAYUN}, wearing a cream knit cardigan over a white blouse. She laughs openly at something off to the side with her shoulders raised, one hand lifted near her collarbone. The square frame is a shoulder-up view from a cafe table at her seated height, her face and hand in the middle. Blurred cups and a window with morning traffic behind her. Soft daylight from the left, warm bounce on her cheek. ${C_LOCK} ${SEMI_TAIL}`,
       "description": "하윤은 밝은 사람으로만 보여야 대비가 삽니다. 치아가 보이는 열린 웃음과 어깨가 올라간 자세를 함께 적으세요."
     },
     {
@@ -427,7 +427,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "closeup",
       "ratio": "1:1 (1024×1024)",
       "tags": ["소품_팔찌", "업로드용", "크랙", "반실사", "여사친", "소품", "팔찌", "손목"],
-      "body": `${SEMI_HEAD}an extreme close view of a woman's left wrist resting on a dark desk, the lens a hand's width above it. A thin old leather bracelet sits around the wrist with a hand-stitched repair visible along one edge, the leather cracked and darkened with wear, and a faint red ink stain shows on the ring finger just beside it. The grey cuff of a hoodie is pushed back above the bracelet. The square frame holds the bracelet and the ink stain in the centre, the desk grain running behind. Warm lamp light from above and a touch of cool window light on the leather. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${SEMI_TAIL}`,
+      "body": `${SEMI_HEAD}an extreme close view of a woman's left wrist resting on a dark desk, the lens a hand's width above it. A thin old leather bracelet sits around the wrist with a hand-stitched repair visible along one edge, the leather cracked and darkened with wear, and a faint red ink stain shows on the ring finger just beside it. The grey cuff of a hoodie is pushed back above the bracelet. The square frame holds the bracelet and the ink stain in the centre, the desk grain running behind. Warm lamp light from above and a touch of cool daylight on the leather. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${SEMI_TAIL}`,
       "description": "이 작품의 유일한 과거 소품입니다. 꿰맨 자국과 손목의 빨간 잉크를 함께 잡아야 10년과 현재가 한 컷에 겹칩니다."
     },
     {
@@ -537,7 +537,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "upper",
       "ratio": "1:1 (1024×1024)",
       "tags": ["율리안_미안", "업로드용", "크랙", "로판웹툰체", "몰락영지", "율리안", "미안"],
-      "body": `${ROFAN_HEAD}${C_YULIAN}. His head is bowed about a third of the way down, his eyes coming up to the lens from under his brow, and one hand is pressed flat over the mend on his right shoulder as if holding himself in place. The square crop is a chest-up view taken from slightly below so the bowed head reads clearly, the grey stone of the account room behind him softened by a low fire. Warm firelight from one side, a cool shaft of window light across the scar on his cheek. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
+      "body": `${ROFAN_HEAD}${C_YULIAN}. His head is bowed about a third of the way down, his eyes coming up to the lens from under his brow, and one hand is pressed flat over the mend on his right shoulder as if holding himself in place. The square crop is a chest-up view taken from slightly below so the bowed head reads clearly, the grey stone of the account room behind him softened by a low fire. Warm firelight from one side, a cool shaft of daylight across the scar on his cheek. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
       "description": "사과하는 사람의 시선은 아래에서 위로 옵니다. 고개를 숙이되 눈은 유저에게 두게 하고, 어깨 패치에 손을 얹어 자책을 몸짓으로 만들었습니다."
     },
     {
@@ -567,7 +567,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "upper",
       "ratio": "1:1 (1024×1024)",
       "tags": ["율리안_부상", "업로드용", "크랙", "로판웹툰체", "몰락영지", "율리안", "부상"],
-      "body": `${ROFAN_HEAD}${C_YULIAN}. He sits on a plain chair with his chainmail pulled down to his waist, a bandage wrapped from his left shoulder to his forearm with a dark stain soaking through the linen, and his right hand resting on his knee. Squared on his injured side, the picture holds his bandaged arm and lowered chainmail in the middle, a candle and a closed ledger on the table beside him. Warm candlelight from the table and cold window light from behind, dust in the air. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
+      "body": `${ROFAN_HEAD}${C_YULIAN}. He sits on a plain chair with his chainmail pulled down to his waist, a bandage wrapped from his left shoulder to his forearm with a dark stain soaking through the linen, and his right hand resting on his knee. Squared on his injured side, the picture holds his bandaged arm and lowered chainmail in the middle, a candle and a closed ledger on the table beside him. Warm candlelight from the table and cold daylight from behind, dust in the air. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
       "description": "부상 컷은 상처보다 붕대의 상태로 보여 줍니다. 갑옷을 벗어 어깨를 드러내는 대신 허리까지 내린 사슬갑으로 처리해 수위를 지켰습니다."
     },
     {
@@ -607,7 +607,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "upper",
       "ratio": "1:1 (1024×1024)",
       "tags": ["미라_냉소", "업로드용", "크랙", "로판웹툰체", "몰락영지", "미라", "냉소"],
-      "body": `${ROFAN_HEAD}${C_MIRA}. One corner of her mouth lifts while the rest of her face stays flat, and she pushes her spectacles up the bridge of her nose with one finger, the ledger held against her hip in the other hand. The picture takes her from the side, one shoulder nearer the lens, with her face and the finger on her spectacles held in the centre and the shelves blurred behind. Cool window light from the right, a dim warm lamp behind the shelves. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
+      "body": `${ROFAN_HEAD}${C_MIRA}. One corner of her mouth lifts while the rest of her face stays flat, and she pushes her spectacles up the bridge of her nose with one finger, the ledger held against her hip in the other hand. The picture takes her from the side, one shoulder nearer the lens, with her face and the finger on her spectacles held in the centre and the shelves blurred behind. Cool daylight from the right, a dim warm lamp behind the shelves. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
       "description": "냉소는 입꼬리 한쪽과 안경을 고치는 손으로 나눠 표현합니다. 두 동작을 함께 쓰면 표정이 과장되지 않습니다."
     },
     {
@@ -677,7 +677,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "upper",
       "ratio": "1:1 (1024×1024)",
       "tags": ["소피아_미소", "업로드용", "크랙", "로판웹툰체", "몰락영지", "소피아", "미소"],
-      "body": `${ROFAN_HEAD}${C_SOFIA}. She signs a single sheet on the desk with a quill, her head tilted down toward the paper while her eyes come up to the viewer with a small satisfied smile. Leaning in over the desk edge, the view keeps the signed sheet and her face together in the middle, with a tower seal and a candle beside them. Warm candlelight on the paper, cool window light on the side of her face. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
+      "body": `${ROFAN_HEAD}${C_SOFIA}. She signs a single sheet on the desk with a quill, her head tilted down toward the paper while her eyes come up to the viewer with a small satisfied smile. Leaning in over the desk edge, the view keeps the signed sheet and her face together in the middle, with a tower seal and a candle beside them. Warm candlelight on the paper, cool daylight on the side of her face. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
       "description": "연장 서명 장면입니다. 손과 얼굴이 동시에 보이게 구도를 잡아야 서명하는 사람이라는 사실이 전달됩니다. 봉랍과 탑의 인장을 곁들였습니다."
     },
     {
@@ -727,7 +727,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "upper",
       "ratio": "1:1 (1024×1024)",
       "tags": ["이자벨_비웃음", "업로드용", "크랙", "로판웹툰체", "몰락영지", "이자벨", "비웃음"],
-      "body": `${ROFAN_HEAD}${C_ISABEL}. Her face stays forward and still while her eyes slide to the side of the frame toward the half-built wall, one eyebrow lifting a fraction and her lips pressing into a thin line. The square crop is a chest-up view from a step to her right, her turned eyes and closed mouth in the middle, the window with the wall beyond it at the edge of frame. Cold window light from that side, warm shadow on the other. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
+      "body": `${ROFAN_HEAD}${C_ISABEL}. Her face stays forward and still while her eyes slide to the side of the frame toward the half-built wall, one eyebrow lifting a fraction and her lips pressing into a thin line. The square crop is a chest-up view from a step to her right, her turned eyes and closed mouth in the middle, the window with the wall beyond it at the edge of frame. Cold daylight from that side, warm shadow on the other. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
       "description": "시선만 성벽 쪽으로 돌리는 비웃음입니다. 고개를 돌리지 않아야 영주 앞에서 예의를 지키는 사람으로 보입니다."
     },
     {
@@ -871,7 +871,7 @@ const UPLOAD_X_CARDS = [
       "shot": "upper",
       "ratio": "2:3 (1024×1536)",
       "tags": ["업로드용", "X", "로판웹툰체", "서재", "남장", "비", "편지"],
-      "body": `${ROFAN_HEAD}a three-quarter view inside a dark wood library on a rainy afternoon, the camera at her standing height a few paces away and framed from the top of her head to mid-thigh. ${X_NOBLE_DNA}, with a few loose strands worked free at her temple. She stands at a tall window with a letter held in both hands and her shoulders slightly turned, reading without looking up. She wears a tailored charcoal waistcoat over a white high-collared shirt buttoned to the throat, dark trousers and polished boots. Rain slides down the glass and shelves of books fall into shadow behind her. Cold grey window light on her hands and face, a low fire warming the room behind. Tasteful non-explicit framing, every garment stays fully in place and opaque. no text. ${ROFAN_TAIL}`,
+      "body": `${ROFAN_HEAD}a three-quarter view inside a dark wood library on a rainy afternoon, the camera at her standing height a few paces away and framed from the top of her head to mid-thigh. ${X_NOBLE_DNA}, with a few loose strands worked free at her temple. She stands at a tall window with a letter held in both hands and her shoulders slightly turned, reading without looking up. She wears a tailored charcoal waistcoat over a white high-collared shirt buttoned to the throat, dark trousers and polished boots. Rain slides down the glass and shelves of books fall into shadow behind her. Cold grey daylight on her hands and face, a low fire warming the room behind. Tasteful non-explicit framing, every garment stays fully in place and opaque. no text. ${ROFAN_TAIL}`,
       "description": "남장 차림은 단추를 목까지 채워 수위를 낮추고 실루엣으로만 당당함을 냅니다. 창가의 차가운 빛과 벽난로의 따뜻한 빛을 한 문장에 나눠 적었습니다."
     },
     {
@@ -1127,7 +1127,7 @@ const UPLOAD_PROMPT_CATALOG = {
         "반실사",
         "전연령"
       ],
-      "body": "Semi-realistic fashion editorial illustration with fine skin texture and a light film grain. A waist-up view inside a secondhand camera shop, the lens level with her chest across a glass display case. A woman in her late 20s with a short dark-chestnut bob tucked behind one ear, side-swept bangs, warm hazel eyes, clear matte skin with a satin highlight and no shine on her nose, a slim build, wearing a cream fine-gauge cardigan buttoned to the neck over a white cotton high-neck top and high-waisted straight indigo jeans. She brings a small silver rangefinder camera up to her eye and frames the shopfront through it, her right index finger resting on the shutter and her left hand cradling the base plate, a worn leather strap looped twice around her wrist. Rows of old cameras sit on dark felt behind the glass and a drawer of lenses stands open at her elbow, her lashes low over the viewfinder. Soft window light bends through the shop glass and across the metal bodies. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage.",
+      "body": "Semi-realistic fashion editorial illustration with fine skin texture and a light film grain. A waist-up view inside a secondhand camera shop, the lens level with her chest across a glass display case. A woman in her late 20s with a short dark-chestnut bob tucked behind one ear, side-swept bangs, warm hazel eyes, clear matte skin with a satin highlight and no shine on her nose, a slim build, wearing a cream fine-gauge cardigan buttoned to the neck over a white cotton high-neck top and high-waisted straight indigo jeans. She brings a small silver rangefinder camera up to her eye and frames the shopfront through it, her right index finger resting on the shutter and her left hand cradling the base plate, a worn leather strap looped twice around her wrist. Rows of old cameras sit on dark felt behind the glass and a drawer of lenses stands open at her elbow, her lashes low over the viewfinder. Soft daylight bends through the shop glass and across the metal bodies. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage.",
       "description": "카메라를 얼굴 앞에 두는 구도라 얼굴이 반쯤 가려집니다. 얼굴 흔들림이 큰 날에도 결과가 안정적이고, 손이 하는 일이 분명해서 손가락이 덜 무너집니다. `silver rangefinder`를 `film camera`로 바꾸면 더 빈티지해집니다."
     },
     {
