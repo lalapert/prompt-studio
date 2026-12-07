@@ -3307,7 +3307,7 @@ const ADULT_PROMPT_CATALOG = {
           "L5",
           "유혹구도"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long straight silver-lilac hair and violet eyes, voluminous hourglass figure, nude behind a fogged glass shower door, her body blurred into a soft pale silhouette by thick steam, one palm and her cheek pressed against the glass, a small wiped clear patch only at face height showing her face and hand in sharp focus while the rest of the glass stays fogged, wet hair, looking at the viewer with a sly smile, crisp natural rim lighting."
+        "body": "NijiSIS, masterpiece, very aesthetic, zidiusArt, semi-realistic anime fashion editorial. An alluring early-20s woman with long straight silver-lilac hair and violet eyes, voluminous hourglass figure, nude behind a fogged glass shower door that hides her front, her body blurred into a soft pale silhouette by thick steam, one palm and her cheek pressed against the glass, a small wiped clear patch only at face height showing her face and hand in sharp focus while the rest of the glass stays fogged, wet hair, looking at the viewer with a sly smile, crisp natural rim lighting."
       },
       {
         "id": "SOA13",
