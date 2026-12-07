@@ -6581,6 +6581,7 @@ const ADULT_PROMPT_CATALOG = {
         "tags": [
           "민티",
           "카라선화",
+          "L4",
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, high angle on a splash-pad fountain plaza, laughing as she hops through the water jets with arms spread, wearing a soaked loose mint-striped see-through tee over a polka-dot bikini, sparkling spray, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
@@ -6594,6 +6595,7 @@ const ADULT_PROMPT_CATALOG = {
         "tags": [
           "민티",
           "카라선화",
+          "L4",
           "유혹구도",
           "행위묘사"
         ],
@@ -6608,6 +6610,7 @@ const ADULT_PROMPT_CATALOG = {
         "tags": [
           "민티",
           "카라선화",
+          "L4",
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, side view in a pastel candy-shop set, wearing a glossy strapless mint-green bunny girl leotard with floppy bunny ears, white collar, pink bow tie, wrist cuffs, and sheer white thigh-high stockings, hopping on tiptoe with a giant swirl lollipop over her shoulder, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight. Her stockinged feet rest on the pavement. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
@@ -6621,6 +6624,7 @@ const ADULT_PROMPT_CATALOG = {
         "tags": [
           "민티",
           "카라선화",
+          "L4",
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, low angle in a sunlit graphic-design studio, perched on the edge of a solid white drafting table leaning back on her hands, wearing an open mint cardigan over a loose white button-up left undone over a lilac satin bra and a high-waisted black denim skirt, a mint pencil tucked behind one ear, playful blush and teasing downward glance, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
@@ -6647,6 +6651,7 @@ const ADULT_PROMPT_CATALOG = {
         "tags": [
           "민티",
           "카라선화",
+          "L4",
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, from below at the top of an escalator in a sunny shopping arcade, wearing a mint hoodie and short tennis skirt fluttering in an air-vent draft showing a white bike-shorts hem and ankle socks, clutching a shopping bag against the hem, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight. Her stockinged feet stand on the pavement. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
@@ -6660,6 +6665,7 @@ const ADULT_PROMPT_CATALOG = {
         "tags": [
           "민티",
           "카라선화",
+          "L4",
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, sunny attic bedroom under a slanted skylight, sitting cross-legged against piled pillows hugging a plush toy, wearing an oversized mint-striped men's shirt slipping off one shoulder over a simple white lace bra and cotton shorts, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
@@ -6673,6 +6679,7 @@ const ADULT_PROMPT_CATALOG = {
         "tags": [
           "민티",
           "카라선화",
+          "L4",
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, high-angle view on a rooftop garden in a bright sun shower, wearing a rain-soaked oversized white tee gone see-through over a mint triangle bra, holding a broken clear umbrella over one shoulder, glistening drops on her cheeks and a surprised open-mouthed laugh, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
@@ -6686,6 +6693,7 @@ const ADULT_PROMPT_CATALOG = {
         "tags": [
           "민티",
           "카라선화",
+          "L4",
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, eye-level side view on a sunny yacht deck, perched on the bow cushion in a gingham strapless bikini under an open sheer white button-up tied at the waist and a pleated white mini skirt, holding a wide straw hat against the sea breeze, cheerful squinting smile, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
@@ -6712,6 +6720,7 @@ const ADULT_PROMPT_CATALOG = {
         "tags": [
           "민티",
           "카라선화",
+          "L4",
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, sitting sideways on a sunny tea-house veranda step holding a round paper fan, wearing a short mint-green cheongsam with a rounded collar and frog buttons, side slits showing white lace dark tights and cloth slippers, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
@@ -6725,6 +6734,7 @@ const ADULT_PROMPT_CATALOG = {
         "tags": [
           "민티",
           "카라선화",
+          "L4",
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, pastel paper-backdrop photo studio, arms folded over the backrest of a tall chair in a mint sleeveless cutout knit bodysuit with a white halter neckline, chin resting on her wrists with a sleepy playful grin, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
@@ -6738,6 +6748,7 @@ const ADULT_PROMPT_CATALOG = {
         "tags": [
           "민티",
           "카라선화",
+          "L4",
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, eye-level side view, mid-stride across a sunny crosswalk, wearing light-wash high-waisted denim hotpants, white thigh-high socks with tiny garter ribbons and a cropped mint hoodie, glancing back over her shoulder blowing a bubble-gum bubble and flashing a peace sign, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight. Her stockinged feet are set on the pavement. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
@@ -6764,6 +6775,7 @@ const ADULT_PROMPT_CATALOG = {
         "tags": [
           "민티",
           "카라선화",
+          "L4",
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, on a sunny riverside picnic blanket in the afternoon, tipsy beside a sweating can of lemon beer and a takeout box of fried chicken, a baggy striped tee sliding off one shoulder, denim cutoff shorts, lying on her side propped on one elbow, giggly flushed grin and droopy eyes, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
@@ -6777,6 +6789,7 @@ const ADULT_PROMPT_CATALOG = {
         "tags": [
           "민티",
           "카라선화",
+          "L5",
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, on a sunny boardwalk by a beach rental shack, she clutches a large inflatable flamingo float in front of her so only her bare shoulders, slim arms and legs show around it, as if nothing is underneath, peeking over the flamingo's neck with a cheeky grin and one eye closed, a thin bikini strap barely visible on her shoulder, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight. Her bare feet press into the sand, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
@@ -6790,6 +6803,7 @@ const ADULT_PROMPT_CATALOG = {
         "tags": [
           "민티",
           "카라선화",
+          "L4",
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, reaching back to tighten the bow of a short linen apron at a flour-dusted bakery counter at dawn, wearing it over a cropped knit top and denim shorts, slim bare back and shoulders showing, peeking over her shoulder with a cheerful grin, a tray of croissants beside her, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
@@ -6803,6 +6817,7 @@ const ADULT_PROMPT_CATALOG = {
         "tags": [
           "민티",
           "카라선화",
+          "L4",
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, waist-up three-quarter view at the edge of a sunlit outdoor pool, one hand pushing white swim goggles up onto her forehead and the other resting on the tiled ledge beside her, in a wet glossy mint-and-white racerback competition swimsuit with a zip-front collar, beads of water on her shoulders and damp bangs, a red-and-white lane rope floating behind her, bright squinting grin, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
@@ -6816,6 +6831,7 @@ const ADULT_PROMPT_CATALOG = {
         "tags": [
           "민티",
           "카라선화",
+          "L5",
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, the morning after on a sunny apartment balcony, she sits in a wicker chair wrapped only in a thick white duvet bundled up to her collarbones, an oversized men's shirt and her skirt slung over the railing beside two coffee mugs, tousled hair and a sleepy contented smile toward the viewer, crisp morning sunshine, both legs extending well below the frame, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
@@ -6829,6 +6845,7 @@ const ADULT_PROMPT_CATALOG = {
         "tags": [
           "민티",
           "카라선화",
+          "L4",
           "유혹구도",
           "행위묘사"
         ],
@@ -6843,6 +6860,7 @@ const ADULT_PROMPT_CATALOG = {
         "tags": [
           "민티",
           "카라선화",
+          "L4",
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, in a sunlit department-store fitting booth with a mint-tiled floor, she sits on a small round pouf facing a full-length mirror in a new pale-lavender satin bra and high-waisted lace-trimmed satin briefs, phone held up toward the mirror to snap her reflection, knees together and toes turned in, a small blank paper tag dangling at her left hip, shopping bags slumped against the mirror base to her right, mirror holding nothing past her neck, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
@@ -6857,6 +6875,7 @@ const ADULT_PROMPT_CATALOG = {
           "민티",
           "카라선화",
           "암시",
+          "L4",
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, seen from outside a parked car on a rainy night, she sits in the back seat by the fogged rear side window drawing a small star on the glass with one fingertip, her other hand holding a warm can on her knee, an oversized hoodie slipping off one bare shoulder, her cheek resting near the glass, sleepy half-lidded eyes and a small smile, raindrops beading on the outside of the window, red tail lights glowing in the rain, limited pop-art palette with explosive seafoam-mint accents, cool rainy night light. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
@@ -6885,6 +6904,7 @@ const ADULT_PROMPT_CATALOG = {
           "민티",
           "카라선화",
           "암시",
+          "L5",
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, curled up on a sunny window seat wearing nothing, knees drawn up close, a blinding wash of noon sunlight pouring through the glass and sheer white curtains, the dazzling glare and light bloom completely whiting out her torso and hips, chin resting on her knees, a lazy contented smile, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight. Her bare feet press into the pavement, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
@@ -6899,6 +6919,7 @@ const ADULT_PROMPT_CATALOG = {
           "민티",
           "카라선화",
           "암시",
+          "L5",
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, relaxing in a bathtub overflowing with thick bubbles and dense steam, the foam covering her up to her collarbone with one bare knee breaking the surface, a glass of red wine on the tub edge, damp hair pinned up, flushed cheeks and a lazy inviting look at the viewer, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
@@ -6913,6 +6934,7 @@ const ADULT_PROMPT_CATALOG = {
           "민티",
           "카라선화",
           "암시",
+          "L5",
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, leaning out from behind a frosted glass bathroom door held against her bare body, only her face, bare shoulder and one arm showing past its edge, a towel turban on her head dripping water, pointing a toothbrush at the viewer with a playful scolding frown, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
@@ -6927,6 +6949,7 @@ const ADULT_PROMPT_CATALOG = {
           "민티",
           "카라선화",
           "암시",
+          "L5",
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, the late morning after in a beach bungalow, a man's loosened necktie hanging from the ceiling fan and two coffee mugs on the window ledge, she stands at the open shutters wrapped in a thin white bedsheet, sipping coffee with a sleepy satisfied grin, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
@@ -6941,23 +6964,10 @@ const ADULT_PROMPT_CATALOG = {
           "민티",
           "카라선화",
           "속옷",
+          "L4",
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, upper body from a low angle under sunny pink cherry blossoms, she pops a peace sign over her winking eye with a tongue-out grin, an oversized mint round-collar sweatshirt slipping off one shoulder, a stray petal caught in one bun, bubbly springtime energy, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
-      },
-      {
-        "id": "MN-A31",
-        "title": "민티 유혹 31 · 사탕가게 두 손으로 감싼 민트 막대사탕",
-        "shot": "closeup",
-        "ratio": "9:16",
-        "category": "유혹·그라비아",
-        "tags": [
-          "민티",
-          "카라선화",
-          "속옷",
-          "유혹구도"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, close-up from a low front angle, she cups a round mint-and-white swirl lollipop in both hands just under her chin, holding it up beside her cheek with a mischievous grin, wide sparkling eyes on the viewer, candy-shop jars blurred on the shelves behind her, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
       },
       {
         "id": "MN-A32",
@@ -6969,6 +6979,7 @@ const ADULT_PROMPT_CATALOG = {
           "민티",
           "카라선화",
           "속옷",
+          "L4",
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, sitting on a sunny window seat with knees drawn up in a pastel mint cotton bra and bikini-cut panties, she snaps the waistband of her panties with one thumb, a striped mug of cocoa beside her, low side angle, impish squinting grin at the viewer, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight. Her bare feet rest on the pavement, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
@@ -6983,6 +6994,7 @@ const ADULT_PROMPT_CATALOG = {
           "민티",
           "카라선화",
           "속옷",
+          "L4",
           "유혹구도",
           "행위묘사"
         ],
@@ -6998,6 +7010,7 @@ const ADULT_PROMPT_CATALOG = {
           "민티",
           "카라선화",
           "암시",
+          "L5",
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, at a sunny riverside open-air bath, she sits on a submerged stone with the water at her chest and a folded white towel on her head, a small wooden tray with a sake cup floating beside her, side view with autumn maple leaves drifting on the surface, sleepy flushed smile at the viewer, steam curling around her shoulders, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
@@ -7012,6 +7025,7 @@ const ADULT_PROMPT_CATALOG = {
           "민티",
           "카라선화",
           "암시",
+          "L4",
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, side view along a long co-working lounge table on a sunny afternoon, she slumps forward with her cheek pressed to an open sketchbook and one hand resting on a toppled stack of design magazines, round glasses slid down her nose, cardigan slipping off one shoulder, sleepy half-lidded eyes and a small lazy yawn, sticky notes and a pencil cup scattered across the table, limited pop-art palette with explosive seafoam-mint accents, crisp bright sunlight. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
@@ -13340,6 +13354,7 @@ const ADULT_WORK_CATALOG = [
           "달빛",
           "분수",
           "클로즈업",
+          "L4",
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, furina \\(genshin impact\\), genshin impact, white hair with blue streaks, blue heterochromia eyes, mini top hat, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. from below, soft misty morning light, low side-angle view as she sits on a mossy boulder beside a forest waterfall, one knee drawn up and a hand braced on the wet stone, slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette wearing a sleek strappy resort bikini with glistening water droplets running down her collarbone, bust, and slender waist, wet hair swept over one shoulder as she glances down at the camera with alluring half-lidded eyes, her bare feet on the mossy boulder's wet top, five toes on each foot. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
@@ -13368,6 +13383,7 @@ const ADULT_WORK_CATALOG = [
         "tags": [
           "푸리나",
           "오페라",
+          "L4",
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, furina \\(genshin impact\\), genshin impact, white hair with blue streaks, blue heterochromia eyes, mini top hat, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette, from above, soft blue twilight on a rain-wet garden path, just slipped onto a drift of fallen white hydrangea petals with legs tucked to one side, wearing a frilly blue-and-white blouse, tiered ruffle miniskirt, and sheer white thigh-high stockings, a dropped umbrella beside her, peering up at the camera with a pouty fluster and teary sparkling eyes. Her stockinged feet rest on the floor. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
@@ -13478,6 +13494,7 @@ const ADULT_WORK_CATALOG = [
           "찻집",
           "일상",
           "신규",
+          "L4",
           "유혹구도"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, hu tao \\(genshin impact\\), genshin impact, long dark brown twin tails, red eyes, flower-shaped pupils, dark brown hat with plum blossoms, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. bright crisp fashion studio backdrop with clean soft drop shadow, slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette wearing a glossy black bunny girl leotard with tall bunny ears, crisp white collar, plum-red bow tie, wrist cuffs, and sheer black thigh-high stockings, seen in side profile mid-hop on tiptoe with one leg kicked up behind her, a bunch of pastel balloons tied to her wrist under soft pink gel lighting, cheeky wink and wide teasing grin. Her stockinged feet stand on the floor. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
@@ -13527,36 +13544,6 @@ const ADULT_WORK_CATALOG = [
           "L6"
         ],
         "body": "masterpiece, best quality, very aesthetic, 1girl, solo, navia \\(genshin impact\\), genshin impact, long wavy blonde hair, blue eyes, wide feathered hat, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, over-the-shoulder view, sunny French-style bedroom with floral wallpaper and an open balcony door letting in breezy morning light, sitting nude on the edge of a white brass bed with her back to the viewer while pinning up her hair with both hands, her bare back, waist and the curve of her buttocks on the white sheets, a pale blue satin bra and champagne chiffon robe tossed on the pillows, white lace curtains billowing, bright cheerful smile back at the viewer. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
-      },
-      {
-        "id": "FURINA04",
-        "title": "푸리나 04 · 무대 위 메가폰 들고 점프 리본 사이드뷰",
-        "category": "푸리나",
-        "shot": "full",
-        "ratio": "2:3 (832×1248)",
-        "tags": [
-          "푸리나",
-          "운하",
-          "바람",
-          "와이드",
-          "유혹구도"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, furina \\(genshin impact\\), genshin impact, white hair with blue streaks, blue heterochromia eyes, mini top hat, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. bright blue summer sky and sunlit stadium backdrop, slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette wearing a blue-and-white sleeveless athletic top with a big bow at the collar and a ruffled knee-length pleated skirt over opaque dark tights, mid-stride on the open stage with one leg kicked up behind her and a megaphone in hand, captured in a wide side view, theatrical wink at the viewer. Her stockinged feet press into the floor. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
-      },
-      {
-        "id": "FURINA05",
-        "title": "푸리나 05 · 줄무늬 간호사복 장난감 주사기 든 장난스러운 표정",
-        "category": "푸리나",
-        "shot": "upper",
-        "ratio": "2:3 (832×1248)",
-        "tags": [
-          "푸리나",
-          "온실",
-          "장미",
-          "상반신",
-          "유혹구도"
-        ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, furina \\(genshin impact\\), genshin impact, white hair with blue streaks, blue heterochromia eyes, mini top hat, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. from above, bright airy sunlit clinic studio backdrop, slender hourglass figure, narrow waist, graceful hip curve, accentuated collarbone and thigh silhouette wearing a light blue striped nurse cosplay dress with puffed sleeves, white cuffs and a small blue nurse cap, kneeling on a rolling stool beside a steel tray of rolled bandages, holding an oversized toy syringe prop upright with both hands, wide sparkling eyes looking up at the camera with a mischievous pout and flushed cheeks. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
       },
       {
         "id": "ARLECCHINO06",

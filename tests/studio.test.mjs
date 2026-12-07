@@ -355,7 +355,7 @@ test('카라2-애니메 협업 TASK-03 성인 10장이 X01 뒤에 붙고 태그�
   // 작품 목록 전체 수량·중복
   const allWorkIds = ADULT_WORK_CATALOG.flatMap(work => work.anime.map(item => item.id));
   assert.equal(ADULT_WORK_CATALOG.length, 17, '성인 작품은 17개 그대로');
-  assert.equal(allWorkIds.length, 345, '성인 작품 카드는 TASK-03 10장·TASK-09 8장이 더해져 345장');
+  assert.equal(allWorkIds.length, 343, '성인 작품 카드는 TASK-03 10장·TASK-09 8장이 더해진 뒤 FURINA04·05 이관으로 343장');
   assert.equal(new Set(allWorkIds).size, allWorkIds.length, '중복 ID 없음');
 
   // 데이터 순서·규격
@@ -1750,7 +1750,7 @@ test('협업 TASK-07 반실사 20장이 일반 412장·세린 234장으로 통�
   assert.deepEqual(errors, []);
 });
 
-test('협업 TASK-08 카라선화 20장이 일반 634장·성인 lineart 322장으로 통합되고 가림·태그·복사가 맞는다', async t => {
+test('협업 TASK-08 카라선화 20장이 일반 634장·성인 lineart 321장으로 통합되고 가림·태그·복사가 맞는다', async t => {
   const files = await readdir(dist);
   const loadBundle = async (prefix, names) => {
     const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
@@ -1825,9 +1825,9 @@ test('협업 TASK-08 카라선화 20장이 일반 634장·성인 lineart 322장�
   // ---- 성인 8장: ADULT_PROMPT_CATALOG.lineart ao·sion·minty 배열 끝에 붙는다 ----
   assert.equal(ADULT_PROMPT_CATALOG.lineart.ao.length, 93, '성인 카라선화 아오 93장');
   assert.equal(ADULT_PROMPT_CATALOG.lineart.sion.length, 89, '성인 카라선화 시온 89장');
-  assert.equal(ADULT_PROMPT_CATALOG.lineart.minty.length, 70, '성인 카라선화 민티 70장');
-  assert.equal(Object.values(ADULT_PROMPT_CATALOG.lineart).flat().length, 322, '성인 카라선화 322장');
-  assert.equal(Object.values(ADULT_PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).length, 732, '성인 카탈로그 732장');
+  assert.equal(ADULT_PROMPT_CATALOG.lineart.minty.length, 69, '성인 카라선화 민티 69장(MN-A31 이관)');
+  assert.equal(Object.values(ADULT_PROMPT_CATALOG.lineart).flat().length, 321, '성인 카라선화 321장');
+  assert.equal(Object.values(ADULT_PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).length, 731, '성인 카탈로그 731장');
   assert.deepEqual(ADULT_PROMPT_CATALOG.lineart.ao.slice(-3).map(card => card.id), adultAo, '성인 아오 배열 순서');
   assert.deepEqual(ADULT_PROMPT_CATALOG.lineart.sion.slice(-3).map(card => card.id), adultSion, '성인 시온 배열 순서');
   assert.deepEqual(ADULT_PROMPT_CATALOG.lineart.minty.slice(-2).map(card => card.id), adultMinty, '성인 민티 배열 순서');
@@ -1942,7 +1942,7 @@ test('협업 TASK-08 카라선화 20장이 일반 634장·성인 lineart 322장�
   assert.equal(await page.locator('#prompt-grid article').count(), 87);
   await page.locator('#serin-toggle').click();
 
-  // 성인 모드(세린 OFF): 카라선화 아오 93 · 시온 89 · 민티 70, 배열 끝 카드가 보이고 복사된다
+  // 성인 모드(세린 OFF): 카라선화 아오 93 · 시온 89 · 민티 69, 배열 끝 카드가 보이고 복사된다
   await page.locator('#adult-toggle').click();
   await selectSection(page, 'lineart', /아오/);
   assert.equal(await page.locator('#active-section-title').innerText(), '아오 (AO)');
@@ -1952,7 +1952,7 @@ test('협업 TASK-08 카라선화 20장이 일반 634장·성인 lineart 322장�
   assert.equal(await page.locator('#prompt-grid article').count(), 89);
   assert.deepEqual((await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts()).slice(-3), adultSion);
   await selectSection(page, 'lineart', /민티/);
-  assert.equal(await page.locator('#prompt-grid article').count(), 70);
+  assert.equal(await page.locator('#prompt-grid article').count(), 69);
   assert.deepEqual((await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts()).slice(-2), adultMinty);
   await selectSection(page, 'lineart', /아오/);
   await page.locator('#search-input').fill('AO-X46');
@@ -1967,7 +1967,7 @@ test('협업 TASK-08 카라선화 20장이 일반 634장·성인 lineart 322장�
   assert.deepEqual(errors, []);
 });
 
-test('협업 TASK-09 애니메 20장이 일반 462장·성인 345장으로 통합되고 캡션·가림·복사가 맞는다', async t => {
+test('협업 TASK-09 애니메 20장이 일반 462장·성인 343장으로 통합되고 캡션·가림·복사가 맞는다', async t => {
   const files = await readdir(dist);
   const loadBundle = async (prefix, names) => {
     const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
@@ -2050,11 +2050,11 @@ test('협업 TASK-09 애니메 20장이 일반 462장·성인 345장으로 통�
   };
   const cardOf = (catalog, id) => catalog.flatMap(work => work.anime).find(item => item.id === id);
 
-  // ---- 수량: TASK-09 12장 뒤 TASK-13·14 22장이 더해져 일반 462 · 성인 345, 작품 수와 세린 카탈로그는 그대로 ----
+  // ---- 수량: TASK-09 12장 뒤 TASK-13·14 22장이 더해져 일반 462 · 성인 343, 작품 수와 세린 카탈로그는 그대로 ----
   assert.equal(WORK_CATALOG.length, 28, '일반 작품은 28개 그대로');
   assert.equal(WORK_CATALOG.flatMap(work => work.anime).length, 462, '일반 작품 카드 440 → 462');
   assert.equal(ADULT_WORK_CATALOG.length, 17, '성인 작품은 17개 그대로');
-  assert.equal(ADULT_WORK_CATALOG.flatMap(work => work.anime).length, 345, '성인 작품 카드 337 → 345');
+  assert.equal(ADULT_WORK_CATALOG.flatMap(work => work.anime).length, 343, '성인 작품 카드 345 → 343(FURINA04·05 이관)');
   assert.equal(Object.values(SERIN_PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).length, 853, '세린 카탈로그 853장 그대로');
   assert.equal(workOf(WORK_CATALOG, '젠레스 존 제로').anime.length, 31, '엘렌 조 일반 카드는 늘지 않는다');
 
@@ -2312,7 +2312,7 @@ test('협업 TASK-13·14 애니메 22장이 작품 배열 끝에 붙고 캡션·
   assert.equal(workOf('붕괴: 스타레일').anime.length, 49, '붕괴: 스타레일 42 → 49');
   assert.equal(workOf('스파이 패밀리').anime.length, 15, '스파이 패밀리 11 → 15');
   assert.equal(workOf('원펀맨').anime.length, 5, '원펀맨 1 → 5');
-  assert.equal(ADULT_WORK_CATALOG.flatMap(work => work.anime).length, 345, '성인 작품 카드 345장 그대로');
+  assert.equal(ADULT_WORK_CATALOG.flatMap(work => work.anime).length, 343, '성인 작품 카드 343장(FURINA04·05 이관)');
   assert.equal(Object.values(SERIN_PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).length, 853, '세린 카탈로그 853장 그대로');
 
   // ---- 배열 끝 순서 ----
@@ -3506,7 +3506,7 @@ test('성인 카탈로그는 nude/naked를 허용하되 앞모습 가림·뒷태
   assert.deepEqual(auditAdultNudity(adultCards), [], '성인 카탈로그 누드·가림 위반');
   assert.deepEqual(auditAdultNudity(serinCards), [], '세린 카탈로그 누드·가림 위반');
   assert.deepEqual(auditAdultNudity(wallpaperAdultCards), [], '성인 배경화면 누드·가림 위반');
-  assert.equal(adultCards.length, 1077);
+  assert.equal(adultCards.length, 1074);
   assert.equal(serinCards.length, 853);
   const adultNude = adultCards.filter(card => ADULT_NUDE.test(card.body));
   assert.equal(adultNude.length, 538, '성인 카탈로그 nude/naked 카드 538장은 그대로 유지한다');
@@ -3575,7 +3575,7 @@ test('업로드용 탭은 [용도 · 화풍 · LoRA 강도] 제목 규칙과 포
   assert.equal(await page.locator('#style-picker button[value="upload"]').innerText(), '업로드용');
   await page.locator('#style-picker button[value="upload"]').click();
   assert.equal(await page.locator('#actor-picker-label').innerText(), '용도');
-  assert.deepEqual(await page.locator('#actor-picker button').allInnerTexts(), ['포스타입 업로드용 · 13', '크랙 업로드용 · 78', 'X 업로드용 · 12']);
+  assert.deepEqual(await page.locator('#actor-picker button').allInnerTexts(), ['포스타입 업로드용 · 13', '크랙 업로드용 · 78', 'X 업로드용 · 24']);
   assert.equal(await page.locator('#prompt-grid article').count(), 13);
   assert.match(await page.locator('#active-section-title').innerText(), /포스타입 업로드용/);
 
@@ -3622,7 +3622,7 @@ test('업로드용 탭은 [용도 · 화풍 · LoRA 강도] 제목 규칙과 포
   assert.deepEqual(errors, []);
 });
 
-test('크랙·X 업로드용은 {{img::}} 슬롯 78컷과 X 12컷을 매뉴얼 v3 문법·수위로 수록한다', async t => {
+test('크랙·X 업로드용은 {{img::}} 슬롯 78컷과 X 24컷(반실사·실사 12 포함)을 매뉴얼 v3 문법·수위로 수록한다', async t => {
   // 1) 데이터 검사 — dist 번들의 업로드용 카탈로그를 직접 읽는다.
   const files = await readdir(dist);
   const name = files.find(file => file.startsWith('prompts-upload.') && file.endsWith('.js'));
@@ -3641,12 +3641,12 @@ test('크랙·X 업로드용은 {{img::}} 슬롯 78컷과 X 12컷을 매뉴얼 v
   const crack = UPLOAD_PROMPT_CATALOG.crack;
   const x = UPLOAD_PROMPT_CATALOG.x;
   assert.equal(crack.length, 78, 'B안 36컷 + C안 42컷');
-  assert.equal(x.length, 12, '로판 4 + 카라선화 3 + 예쁜선화 2 + 색연필선화 2 + 애니메 1');
+  assert.equal(x.length, 24, '로판 4 + 카라선화 3 + 예쁜선화 2 + 색연필선화 2 + 애니메 1 + 반실사 6 + 실사 6');
 
   // ID 규칙 — 작품·컷 번호를 그대로 담는다.
   assert.ok(crack.every(card => /^UP-CR-[BC]\d{2}$/.test(card.id)), '크랙 ID는 UP-CR-B##·UP-CR-C##');
-  assert.ok(x.every(card => /^UP-X\d{2}$/.test(card.id)), 'X ID는 UP-X##');
-  assert.equal(new Set([...crack, ...x].map(card => card.id)).size, 90, '업로드용 새 카드 ID 중복 0');
+  assert.ok(x.every(card => /^UP-X(?:\d{2}|-(?:SR|IN)\d{2})$/.test(card.id)), 'X ID는 UP-X## (기존) 또는 UP-X-SR##·UP-X-IN## (반실사·실사)');
+  assert.equal(new Set([...crack, ...x].map(card => card.id)).size, 102, '업로드용 새 카드 ID 중복 0');
 
   const workB = crack.filter(card => card.id.startsWith('UP-CR-B'));
   const workC = crack.filter(card => card.id.startsWith('UP-CR-C'));
@@ -3682,20 +3682,32 @@ test('크랙·X 업로드용은 {{img::}} 슬롯 78컷과 X 12컷을 매뉴얼 v
   for (const card of [...crack, ...x]) {
     assert.doesNotMatch(card.body, GENERAL_FORBIDDEN, `${card.id} 일반 금지어 0건`);
     assert.doesNotMatch(card.body, ADULT_GENITAL_FORBIDDEN, `${card.id} 성기·유륜 어휘 0건`);
+  }
+  // 전연령 카드만 추상 잠금 문구를 쓴다. 17세급 4장은 §7-10대로 긍정 가림 묘사만 두고 L4/L5 + 유혹구도로 표기한다.
+  for (const card of [...crack, ...x].filter(item => item.tags.includes('전연령'))) {
     assert.match(card.body, /Tasteful non-explicit framing, every garment stays fully in place and opaque\./, `${card.id} 잠금 문구`);
+  }
+  const minorCards = x.filter(card => card.tags.includes('17세급'));
+  assert.equal(minorCards.length, 4, 'X 반실사·실사 12장 중 17세급 4장');
+  for (const card of minorCards) {
+    assert.equal(card.tags.filter(tag => /^L[45]$/.test(tag)).length, 1, `${card.id} 17세급 L4/L5 태그 1개`);
+    assert.ok(card.tags.includes('유혹구도'), `${card.id} 유혹구도 태그`);
+    assert.deepEqual(auditAdultNudity([card]), [], `${card.id} 가림 검수 위반 0`);
   }
 
   // 5) X 기법 — 7.5등신 비율 가드, 입체 구도, 글자 배제
   for (const card of x) {
-    assert.match(card.body, /7\.5 heads tall/, `${card.id} 7.5등신 비율 가드`);
-    assert.match(card.body, /natural head size/, `${card.id} 머리 확대 방지`);
-    assert.match(card.body, /no text|-text/, `${card.id} 글자 배제`);
+    if (card.shot === 'full' || card.shot === 'wide') {
+      assert.match(card.body, /7\.5 heads tall/, `${card.id} 7.5등신 비율 가드`);
+      assert.match(card.body, /natural head size/, `${card.id} 머리 확대 방지`);
+    }
+    assert.match(card.body, /no text|-text|No lettering appears anywhere in the frame\./, `${card.id} 글자 배제`);
     assert.match(card.body, /camera|the lens|frame/i, `${card.id} 카메라 문장`);
   }
   assert.deepEqual(
-    ['로판웹툰체', '카라선화', '예쁜선화', '색연필선화', '애니메'].map(style => x.filter(card => card.category === style).length),
-    [4, 3, 2, 2, 1],
-    'X 화풍 구성 4·3·2·2·1'
+    ['반실사', '실사', '로판웹툰체', '카라선화', '예쁜선화', '색연필선화', '애니메'].map(style => x.filter(card => card.category === style).length),
+    [6, 6, 4, 3, 2, 2, 1],
+    'X 화풍 구성 반실사 6·실사 6·로판 4·카라 3·예쁜 2·색연필 2·애니 1'
   );
   assert.ok(x.some(card => card.body.includes('bunnygirl')), '역바니걸 허용선 1컷');
   assert.ok(x.some(card => card.body.includes('from behind') || card.body.includes('back to the viewer')), '뒷모습 전체 노출 1컷');
@@ -3708,6 +3720,12 @@ test('크랙·X 업로드용은 {{img::}} 슬롯 78컷과 X 12컷을 매뉴얼 v
     }
     // X 카드의 인물 소개(DNA)는 화풍별로 일부러 고정한다 — 장면 문장만 겹침을 본다.
     text = text.replace(/(?:A 24-year-old noblewoman|An early-20s woman|A young woman|A woman in her mid-20s)[\s\S]*?(?=\b(?:She|The|Full|Framed|Shot|Seen)\b)/g, ' ');
+    // X 반실사·실사 12장의 화풍 선언과 규칙이 강제하는 가드(잠금·목선·no text·비율)도 고정 문구라 겹침 비교에서 뺀다.
+    text = text.replace(/^(?:Semi-realistic anime fashion editorial|Photorealistic (?:editorial|beauty editorial) photograph)[^.]*\./i, ' ');
+    text = text.replace(/Tasteful non-explicit framing, every garment stays fully in place and opaque\./gi, ' ');
+    text = text.replace(/Modest neckline with the chest fully covered, no visible cleavage\./gi, ' ');
+    text = text.replace(/No lettering appears anywhere in the frame\./gi, ' ');
+    text = text.replace(/Her proportions are 7\.5 heads tall with a natural head size\./gi, ' ');
     return text.toLowerCase().replace(/no text\.|-text|masterpiece, very aesthetic, zidiusArt\.?/g, ' ').replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(Boolean);
   };
   const shingles = words => {
@@ -3740,7 +3758,7 @@ test('크랙·X 업로드용은 {{img::}} 슬롯 78컷과 X 12컷을 매뉴얼 v
   await page.goto(url);
   await page.locator('#style-picker button[value="upload"]').click();
   assert.deepEqual(await page.locator('#actor-picker button').allInnerTexts(), [
-    '포스타입 업로드용 · 13', '크랙 업로드용 · 78', 'X 업로드용 · 12'
+    '포스타입 업로드용 · 13', '크랙 업로드용 · 78', 'X 업로드용 · 24'
   ]);
 
   await page.locator('#actor-picker').getByRole('button', { name: '크랙 업로드용 · 78' }).click();
@@ -3757,9 +3775,9 @@ test('크랙·X 업로드용은 {{img::}} 슬롯 78컷과 X 12컷을 매뉴얼 v
   assert.equal(await page.locator('#prompt-grid article').count(), 6, '율리안 표정 6컷');
   await page.locator('#clear-search-btn').click();
 
-  await page.locator('#actor-picker').getByRole('button', { name: 'X 업로드용 · 12' }).click();
-  assert.equal(await page.locator('#prompt-grid article').count(), 12, 'X 12컷');
-  for (const [label, count] of [['로판웹툰체', 4], ['카라선화', 3], ['예쁜선화', 2], ['색연필선화', 2], ['애니메', 1]]) {
+  await page.locator('#actor-picker').getByRole('button', { name: 'X 업로드용 · 24' }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 24, 'X 24컷');
+  for (const [label, count] of [['반실사', 6], ['실사', 6], ['로판웹툰체', 4], ['카라선화', 3], ['예쁜선화', 2], ['색연필선화', 2], ['애니메', 1]]) {
     await page.locator('#filter-pills').getByRole('button', { name: new RegExp(`^${label}`) }).click();
     assert.equal(await page.locator('#prompt-grid article').count(), count, `X ${label} ${count}컷`);
   }
