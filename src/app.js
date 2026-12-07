@@ -93,20 +93,75 @@ const SECTIONS = {
     eve: {
       title: "이브 (EVE)",
       summary: "버건디 웨이브 · 아몬드형 황금 눈 · 로판웹툰체 일상 9컷",
-      tip: "협업 TASK-04 일반 로판 일상 3컷과 TASK-10 6컷, 합계 9컷입니다. `@irt_5433` 헤더·테일과 잠금 문구를 그대로 쓰고, 성인 카드는 성인 모드 세린 토글에서 봅니다."
+      tip: "협업 TASK-04 일반 로판 일상 3컷과 TASK-10 6컷, 합계 9컷입니다. `@irt_5433` 헤더·테일과 잠금 문구를 그대로 쓰고, 성인 카드는 성인 모드에서 봅니다."
     },
     noel: {
       title: "노엘 (NOEL)",
       summary: "플래티넘 실버 컬 · 회록 눈 · 로판웹툰체 일상 8컷",
-      tip: "협업 TASK-04 일반 로판 일상 2컷과 TASK-10 6컷, 합계 8컷입니다. `@irt_5433` 헤더·테일과 잠금 문구를 그대로 쓰고, 성인 카드는 성인 모드 세린 토글에서 봅니다."
+      tip: "협업 TASK-04 일반 로판 일상 2컷과 TASK-10 6컷, 합계 8컷입니다. `@irt_5433` 헤더·테일과 잠금 문구를 그대로 쓰고, 성인 카드는 성인 모드에서 봅니다."
     }
   },
 };
 
 const WORK_STYLES = ["cinematic", "anime"];
 const NEW_WORK_TARGET = "new-work";
+// 세린 ON/OFF 필터를 걷어낸 뒤(2026-12-07), 세린이 쓴 성인 카드는 성인 카탈로그에 그대로 통합한다.
+// OC 화풍은 같은 캐릭터 배열 끝에, colorline·rofan은 성인 모드의 새 화풍으로, 애니메는 카드 태그의 작품명으로 붙인다.
+function mergeSerinPromptCatalog(base) {
+  const merged = {};
+  for (const [style, groups] of Object.entries(base)) {
+    merged[style] = Object.fromEntries(Object.entries(groups).map(([id, list]) => [id, [...list]]));
+  }
+  for (const style of SERIN_STYLES) {
+    if (style === "anime") continue;
+    for (const [id, list] of Object.entries(SERIN_PROMPT_CATALOG[style] ?? {})) {
+      merged[style] ??= {};
+      merged[style][id] = [...(merged[style][id] ?? []), ...list];
+    }
+  }
+  return merged;
+}
+const SERIN_ANIME_WORKS = {
+  makima: "체인소 맨", reze: "체인소 맨",
+  jane: "젠레스 존 제로", evelyn: "젠레스 존 제로",
+  kafka: "붕괴: 스타레일", acheron: "붕괴: 스타레일", swan: "붕괴: 스타레일",
+  yor: "스파이 패밀리",
+  misato: "신세기 에반게리온",
+  fubuki: "원펀맨",
+  raiden: "원신", yae: "원신",
+  n2b: "니어 오토마타",
+  tifa: "파이널 판타지 VII"
+};
+function mergeSerinWorkCatalog(base) {
+  const works = base.map(work => ({
+    ...work,
+    anime: [...(work.anime ?? [])],
+    cinematic: [...(work.cinematic ?? [])]
+  }));
+  const byTitle = new Map(works.map(work => [work.title, work]));
+  const byCategory = new Map();
+  for (const work of works) {
+    for (const card of [...(work.anime ?? []), ...(work.cinematic ?? [])]) {
+      if (card.category) byCategory.set(card.category, work);
+    }
+  }
+  for (const [character, list] of Object.entries(SERIN_PROMPT_CATALOG.anime ?? {})) {
+    let work = byCategory.get(list[0]?.category) ?? byTitle.get(SERIN_ANIME_WORKS[character]);
+    if (!work) {
+      const title = SERIN_ANIME_WORKS[character] ?? character;
+      work = { title, anime: [] };
+      works.push(work);
+      byTitle.set(title, work);
+    }
+    byCategory.set(list[0]?.category, work);
+    work.anime.push(...list);
+  }
+  return works;
+}
+const ADULT_PROMPT_CATALOG_MERGED = mergeSerinPromptCatalog(ADULT_PROMPT_CATALOG);
+const ADULT_WORK_CATALOG_MERGED = mergeSerinWorkCatalog(ADULT_WORK_CATALOG);
 const WORKS_BY_ID = Object.fromEntries(WORK_CATALOG.map(work => [workId(work.title), work]));
-const ADULT_WORKS_BY_ID = Object.fromEntries(ADULT_WORK_CATALOG.map(work => [workId(work.title), work]));
+const ADULT_WORKS_BY_ID = Object.fromEntries(ADULT_WORK_CATALOG_MERGED.map(work => [workId(work.title), work]));
 
 const SHOT_LABELS = {
   closeup: "클로즈업",
@@ -124,9 +179,7 @@ const STORAGE_KEYS = {
   models: "sera_studio_models_v1",
   prompts: "sera_studio_custom_prompts_v3",
   checked: "sera_studio_checked_v2",
-  adult: "sera_studio_adult_v1",
-  serin: "sera_studio_serin_v1",
-  serinGeneral: "sera_studio_serin_general_v1"
+  adult: "sera_studio_adult_v1"
 };
 
 const WALLPAPER_PURPOSE_FILTERS = [
@@ -280,7 +333,6 @@ const state = {
   section: "sera",
   page: "catalog",
   adult: false,
-  serinOnly: false,
   lastSections: {},
   lastWallpaperSections: {},
   catalogReturn: null,
@@ -350,58 +402,13 @@ function getUploadSections() {
   return sections;
 }
 
-function getSerinSections(style) {
-  const groups = SERIN_PROMPT_CATALOG[style] ?? {};
-  const characters = SERIN_CHARACTERS[style] ?? {};
-  const total = Object.values(groups).reduce((sum, list) => sum + list.length, 0);
-  const sections = {
-    all: {
-      title: `세린 · ${STYLE_RECIPES[style].label} 전체 (${total})`,
-      summary: "세린이 직접 쓴 성인 카드만 모아 봅니다.",
-      tip: "‘세린’ 토글을 끄면 기존 성인 카탈로그로 돌아갑니다."
-    }
-  };
-  for (const [id, list] of Object.entries(groups)) {
-    const meta = characters[id] ?? {};
-    sections[id] = {
-      title: `${meta.title ?? id} · ${list.length}`,
-      summary: meta.summary ?? ""
-    };
-  }
-  return sections;
-}
-
-function getGeneralSerinSections(style) {
-  const groups = PROMPT_CATALOG[style] ?? {};
-  const all = Object.values(groups).flat().filter(card => card.serin);
-  if (!all.length) return {};
-  const sections = {
-    all: {
-      title: `세린 · ${STYLE_RECIPES[style].label} 전체 (${all.length})`,
-      summary: "세린이 쓴 일반 카드만 모아 봅니다.",
-      tip: "‘세린’ 토글을 끄면 일반 카탈로그 전체로 돌아갑니다."
-    }
-  };
-  for (const [id, list] of Object.entries(groups)) {
-    const filtered = list.filter(card => card.serin);
-    if (!filtered.length) continue;
-    sections[id] = {
-      title: `${SECTIONS[style]?.[id]?.title ?? id} · ${filtered.length}`,
-      summary: SECTIONS[style]?.[id]?.summary ?? ""
-    };
-  }
-  return sections;
-}
-
 function getSections(style, includeOtherStyles = false) {
   if (isWallpaperPage() && !includeOtherStyles) return getWallpaperSections(style);
-  if (style === "upload" && !includeOtherStyles && !state.serinOnly) return getUploadSections();
-  if (state.adult && state.serinOnly && !includeOtherStyles) return getSerinSections(style);
-  if (!state.adult && state.serinOnly && !includeOtherStyles) return getGeneralSerinSections(style);
+  if (style === "upload" && !includeOtherStyles) return getUploadSections();
   const adultOnly = state.adult && !includeOtherStyles;
   const base = adultOnly
     ? Object.fromEntries(Object.entries(SECTIONS[style] ?? {}).filter(([id]) =>
-      ADULT_PROMPT_CATALOG[style]?.[id]?.length || hasCustomPrompts(style, id)))
+      ADULT_PROMPT_CATALOG_MERGED[style]?.[id]?.length || hasCustomPrompts(style, id)))
     : SECTIONS[style] ?? {};
   if (!WORK_STYLES.includes(style)) return base;
 
@@ -469,7 +476,6 @@ function loadState() {
   state.customPrompts = readPrompts();
   state.checked = readChecks();
   state.adult = readStored(STORAGE_KEYS.adult) === true;
-  state.serinOnly = readStored(state.adult ? STORAGE_KEYS.serin : STORAGE_KEYS.serinGeneral) === true;
 
   state.page = readStored(STORAGE_KEYS.page) === "wallpaper" ? "wallpaper" : "catalog";
   const saved = readStored(isWallpaperPage() ? STORAGE_KEYS.wallpaperNavigation : STORAGE_KEYS.navigation);
@@ -543,20 +549,11 @@ function toggleMobileSidebar(force) {
 function getPrompts(style, section) {
   if (isWallpaperPage()) return getWallpaperPrompts(style, section);
   if (style === "upload") return UPLOAD_PROMPT_CATALOG[section] ?? [];
-  if (state.adult && state.serinOnly) {
-    const groups = SERIN_PROMPT_CATALOG[style] ?? {};
-    return section === "all" ? Object.values(groups).flat() : groups[section] ?? [];
-  }
-  if (!state.adult && state.serinOnly) {
-    const groups = PROMPT_CATALOG[style] ?? {};
-    const list = section === "all" ? Object.values(groups).flat() : groups[section] ?? [];
-    return list.filter(card => card.serin);
-  }
   const target = style === "semireal" && !Object.hasOwn(SECTIONS[style], section) ? "sera" : section;
   const userAdded = state.customPrompts.filter(prompt =>
     prompt.style === style && prompt.target === target && !!prompt.adult === state.adult);
   const builtIn = state.adult
-    ? ADULT_WORKS_BY_ID[target]?.[style] ?? ADULT_PROMPT_CATALOG[style]?.[target] ?? []
+    ? ADULT_WORKS_BY_ID[target]?.[style] ?? ADULT_PROMPT_CATALOG_MERGED[style]?.[target] ?? []
     : WORKS_BY_ID[target]?.[style] ?? PROMPT_CATALOG[style][target] ?? [];
   return [...userAdded, ...builtIn];
 }
@@ -572,15 +569,13 @@ function getActiveRecipe() {
 
 function checkKey(promptId) {
   if (isWallpaperPage()) return `wp_${state.adult ? "adult_" : ""}${state.style}_${state.section}_${promptId}`;
-  const prefix = state.adult ? (state.serinOnly ? "serin:" : "adult:") : (state.serinOnly ? "gserin:" : "");
+  const prefix = state.adult ? "adult:" : "";
   return `${prefix}${state.section}_${state.style}_${promptId}`;
 }
 
 function setAdultMode(adult) {
   if (adult === state.adult) return;
-  writeStored(state.adult ? STORAGE_KEYS.serin : STORAGE_KEYS.serinGeneral, state.serinOnly);
   state.adult = adult;
-  state.serinOnly = readStored(adult ? STORAGE_KEYS.serin : STORAGE_KEYS.serinGeneral) === true;
   state.filter = "all";
   writeStored(STORAGE_KEYS.adult, adult);
   renderAll();
@@ -589,33 +584,6 @@ function setAdultMode(adult) {
     return;
   }
   showToast(adult ? "성인 프롬프트만 표시합니다." : "일반 프롬프트만 표시합니다.");
-}
-
-function setSerinMode(serin) {
-  if (serin === state.serinOnly) return;
-  state.serinOnly = serin;
-  state.filter = "all";
-  writeStored(state.adult ? STORAGE_KEYS.serin : STORAGE_KEYS.serinGeneral, serin);
-  if (serin) {
-    if (state.adult && !SERIN_STYLES.includes(state.style)) state.style = SERIN_STYLES[0];
-    state.section = "all";
-    state.search = "";
-    const search = document.getElementById("search-input");
-    if (search) search.value = "";
-    document.getElementById("clear-search-btn")?.classList.add("hidden");
-  }
-  renderAll();
-  showToast(serin
-    ? (state.adult ? "세린 카드만 표시합니다." : "일반 세린 카드만 표시합니다.")
-    : (state.adult ? "성인 카드 전체를 표시합니다." : "일반 카드 전체를 표시합니다."));
-}
-
-function renderSerinToggle() {
-  for (const button of document.querySelectorAll("[data-serin-toggle]")) {
-    button.classList.add("serin-visible");
-    button.setAttribute("aria-checked", String(state.serinOnly));
-    button.querySelector("[data-serin-label]").textContent = state.serinOnly ? "세린 ON" : "세린 OFF";
-  }
 }
 
 function renderAdultToggle() {
@@ -629,7 +597,6 @@ function getVisibleStyles() {
   if (isWallpaperPage()) {
     return Object.keys(getWallpaperCatalog()).filter(style => Object.keys(getWallpaperSections(style)).length > 0);
   }
-  if (state.adult && state.serinOnly) return SERIN_STYLES;
   return Object.keys(STYLE_RECIPES).filter(style => Object.keys(getSections(style)).length > 0);
 }
 
@@ -746,7 +713,6 @@ function renderNavigation(sections) {
   }
   const pickerLabel = document.getElementById("actor-picker-label");
   if (isWallpaperPage()) pickerLabel.textContent = "캐릭터";
-  else if (state.serinOnly) pickerLabel.textContent = "캐릭터";
   else if (style === "upload") pickerLabel.textContent = "용도";
   else if (style === "prettyline") pickerLabel.textContent = "목록";
   else pickerLabel.textContent = WORK_STYLES.includes(style) ? "작품" : "배우";
@@ -1215,8 +1181,7 @@ function exportPrompts() {
   }
   const { label, negative } = getActiveRecipe();
   const work = state.section.startsWith("work:") ? getSections(state.style)[state.section] : undefined;
-  const serinSection = state.serinOnly ? getSections(state.style)[state.section]?.title : undefined;
-  const section = work?.title ?? serinSection ?? state.section;
+  const section = work?.title ?? state.section;
   const lines = [`# ${label} - ${section} (${list.length}개)`, ""];
   if (negative) lines.push("## 네거티브 프롬프트", negative, "");
   for (const item of list) {
@@ -1370,7 +1335,6 @@ function renderAll() {
   navMap[style] = state.section;
   renderPageChrome();
   renderAdultToggle();
-  renderSerinToggle();
   renderNavigation(sections);
   renderHeaderAndRecipe(sections[state.section]);
   renderFilters();
@@ -1388,11 +1352,6 @@ window.addEventListener("storage", event => {
     renderPrompts();
   } else if (event.key === STORAGE_KEYS.adult) {
     state.adult = readStored(STORAGE_KEYS.adult) === true;
-    if (!state.adult) state.serinOnly = false;
-    state.filter = "all";
-    renderAll();
-  } else if (event.key === STORAGE_KEYS.serin) {
-    state.serinOnly = state.adult && readStored(STORAGE_KEYS.serin) === true;
     state.filter = "all";
     renderAll();
   } else if (event.key === STORAGE_KEYS.prompts || event.key === STORAGE_KEYS.models) {
