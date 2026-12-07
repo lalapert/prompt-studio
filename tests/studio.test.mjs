@@ -3581,6 +3581,10 @@ test('업로드용 탭은 [용도 · 화풍 · LoRA 강도] 제목 규칙과 포
 
   const first = page.locator('#prompt-grid article').first();
   assert.equal(await first.locator('.font-mono.font-bold').innerText(), 'UP-PS00');
+  // 포인트·팁 원문의 마크다운 기호(**·`)는 화면에서 걷어 낸다
+  const note = await first.locator('p').first().innerText();
+  assert.ok(note.length > 40, '카드 설명이 보인다');
+  assert.doesNotMatch(note, /[`*]/, '설명에 마크다운 기호가 남지 않는다');
   assert.match(await first.locator('h4').innerText(), /^\[포스타입 · 반실사 · LoRA 1\.3\] 00 · 맛보기/);
   const body = await first.locator('.prompt-box').innerText();
   assert.ok(body.startsWith('Semi-realistic fashion editorial illustration'), '업로드용 카드는 화풍 접두사를 덧붙이지 않는다');
