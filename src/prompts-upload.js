@@ -11,8 +11,8 @@
 // 크랙 90장은 `collab/2026-12-07_크랙-B안-C안-v3.2-등록최종본.md`의 `{{img::}}` 슬롯 78개에
 // 엔딩 이미지 슬롯 12개(§B-5-4 6 + §C-5-4 6)를 더한 전량이다. 엔딩 12장만 `{{img::}}`가 아닌
 // 엔딩 화면 전용 필드라 규격이 2:3 세로(1,005×1,490) · 크롭 금지다.
-// X 24장은 X 3·5·2계정·`@po00n77` 분석의 전신 비율 가드·입체 구도·광원 절을 적용한 신작이다
-// (로판·선화·애니 12장 + 반실사·실사 12장). X 반실사·실사 12장 중 4장은 17세급으로,
+// X 28장은 X 3·5·2계정·`@po00n77` 분석의 전신 비율 가드·입체 구도·광원 절을 적용한 신작이다
+// (로판·선화·애니 12장 + 반실사·실사 16장. 반실사·실사 16장 중 4장은 17세급으로,
 // `L4`/`L5` 태그와 긍정 가림 묘사를 달고 전연령 8장 사이에 간헐 배치한다.
 //
 // 수위: 포스타입·크랙은 전연령(잠금 문구·목선 가림 유지). X는 성민·화수 님 합의선
@@ -1160,6 +1160,26 @@ const UPLOAD_X_CARDS = [
       "description": "17세급(L5) 컷입니다. 수건이 어깨 아래에서 허벅지 중간까지 온다는 범위를 못 박고, 김이 낀 창에는 어깨와 머리만 비치게 적어 반사 사고를 막았습니다. 김과 타일이 배경을 지워 주니 세로 화면에서 인물만 남습니다. 태그 추천: 반실사, AI일러스트, 프롬프트공유."
     },
     {
+      "id": "UP-X-SR07",
+      "title": "[X · 반실사 · LoRA 1.3] 07 · 12월 야시장 — 플래시 직광 3/4",
+      "category": "반실사",
+      "shot": "upper",
+      "ratio": "2:3 (1024×1536)",
+      "tags": ["업로드용", "X", "반실사", "전연령"],
+      "body": "Semi-realistic anime fashion editorial with fine skin texture, mild grain and a hot bloom right where the flash lands. A phone flash fires straight at her from the lens and sets a hard white pool on her face and collar, while the market lane behind her keeps a warm string of bulbs far out of focus. The camera is held at chest height an arm's length away, the frame closing at her hairline above and her waist below, with a stall's striped canopy cutting into the viewer's left corner. A woman of about twenty-eight with long dark waves tucked behind both ears, a small silver hoop on the viewer's right, grey eyes, clear skin with a cold flush across the nose, and a level look down her nose at the lens with her chin lifted a fraction. She wears a black cashmere roll-neck under a charcoal wool coat that hangs open but stays on both shoulders, its collar turned up, and exactly one thin gold ring on her right hand closed around a paper cup of hot chocolate, the steam drifting across her jaw. Behind her the winter market runs away in bokeh, a wooden stall stacked with jars, a sagging line of warm bulbs above the lane, her breath faint in the cold. Hard flash against warm bulbs, crisp edge on the coat. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. No lettering appears anywhere in the frame.",
+      "description": "오늘 #ai모델 그리드의 야간 크리스마스 컷과 @fit_aitana의 직광 플래시를 그대로 옮긴 구성입니다. 플래시를 렌즈 위치에 두고 배경 불빛은 전부 보케로 날리면, 어두운 거리에서도 얼굴만 또렷하게 남습니다. 턱을 살짝 들고 아래로 내려다보는 시선이 이 계열의 표정 포인트입니다. 태그 추천: 반실사, AI일러스트, 프롬프트공유."
+    },
+    {
+      "id": "UP-X-SR08",
+      "title": "[X · 반실사 · LoRA 1.3] 08 · 소파에 기대 — 위에서 내려다본 얼굴 클로즈업",
+      "category": "반실사",
+      "shot": "closeup",
+      "ratio": "2:3 (1024×1536)",
+      "tags": ["업로드용", "X", "반실사", "전연령"],
+      "body": "Semi-realistic anime fashion editorial with fine skin texture, soft grain and a gentle falloff around her face. Grey daylight drops from a tall window behind and above her and wraps her forehead and cheekbones, with the room falling away dark at the edges. The lens is directly above her face, a hand's width from her forehead and tilted straight down, holding a tight frame from her hairline to her collarbone and cutting her shoulders at both sides. A woman of about twenty-five with a copper bob fanned out across the cushion, freckles over the bridge of her nose, hazel eyes open and looking up into the lens, both eyes clearly visible, clear matte skin, and a small, unhurried smile. She lies back over the arm of a deep cream sofa with her head tipped back on the cushion, one hand tucked behind her head and the other resting across her ribs on the folded sleeve of an oversized oatmeal knit. Snow light fills the tall window above her, a radiator and a stack of magazines sit out of focus beyond the sofa, the ceiling drops away at the top edge, and a strand of hair lifts across her cheek. Cool window white with one warm lamp far behind. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. No lettering appears anywhere in the frame.",
+      "description": "오늘 #ai모델 그리드에서 반응이 좋았던 '정수리 위에서 내려다보는' 각도를 얼굴 클로즈업으로 바꾼 컷입니다. 카메라를 이마 바로 위에 두고 수직으로 내리면 배경이 저절로 지워지고, 눈을 위로 뜨게 해 두 눈이 살아 있게 적는 것이 핵심입니다. 세로 2:3에서 턱과 목선이 길게 빠집니다. 태그 추천: 반실사, AI일러스트, 프롬프트공유."
+    },
+    {
       "id": "UP-X-IN01",
       "title": "[X · 실사 · LoRA 0.7] 01 · 지하 주차장 경사로 — 헤드라이트 역광",
       "category": "실사",
@@ -1218,6 +1238,26 @@ const UPLOAD_X_CARDS = [
       "tags": ["업로드용", "X", "실사", "17세급", "L5", "유혹구도"],
       "body": "Photorealistic editorial photograph, shot on a full-frame body with a 35mm lens at f/2, natural skin texture with visible pores, no plastic smoothing. Hard afternoon sun comes through a dormer window and lays a bright parallelogram across the floorboards and the edge of the mattress. The camera holds eye height from the low end of the room and crops at her hairline and at mid-calf, with the sloped ceiling cutting the top corner of the frame. A woman of twenty-six or so, her long dark hair loose and a little tangled, brown eyes, clear skin with a faint pillow crease still on one cheek, and a sleepy, unguarded face. A white bedsheet is drawn up over her chest and falls to her knees, and her bare shoulders are the only skin above the fabric. She sits on a low mattress with both knees drawn up under the sheet. Her arms are crossed over her chest holding the fabric in place, and her chin rests on her wrist. Dust turns slowly in the beam, a stack of books and a small fan sit on the boards at the edge of the light, and the sheet glows white along its fold. Warm white sunlight with cool shadow in the corners. No lettering appears anywhere in the frame.",
       "description": "17세급(L5) 컷입니다. 시트가 가슴을 덮고 무릎까지 내려온다는 범위를 문장으로 못 박고, 팔을 포갠 자세로 한 번 더 고정했습니다. 오후 햇빛의 사선과 먼지가 배경을 대신하니 벽지·소품은 최소로 두세요. 태그 추천: 실사, AI사진, 프롬프트공유."
+    },
+    {
+      "id": "UP-X-IN07",
+      "title": "[X · 실사 · LoRA 0.7] 07 · 겨울 오후 벽돌담 앞 — 카멜 코트 전신",
+      "category": "실사",
+      "shot": "full",
+      "ratio": "2:3 (1024×1536)",
+      "tags": ["업로드용", "X", "실사", "전연령"],
+      "body": "Photorealistic editorial photograph, shot on a full-frame body with a 50mm lens at f/2, natural skin texture with visible pores and a little uneven tone, no plastic smoothing. Low winter sun rakes in from the left and lays long orange bands across the brick, while the shaded side of the wall drops to a cold blue. The camera stands level at her chest three paces back on the pavement and holds her whole figure, with clear air above her hair and both leather boots on the stone slabs, the shop's faded fascia running straight above her head. A woman of about twenty-nine with dark hair falling straight past her collarbone and tucked behind the ear on the viewer's right, brown eyes, pale skin with one flushed cheek, and a small closed-mouth smile. Her proportions are 7.5 heads tall with a natural head size. She wears a camel wool coat hanging open over a grey ribbed turtleneck and straight black trousers, a black leather shoulder bag on her left side, one brown glove pulled halfway onto her right hand and the other held loosely in her fingers. She stands with her weight on her left heel and her right toe turned in, her shoulders staying square to the wall as her chin comes round toward the lens. A bicycle leans by the shop door, a stack of crates and a chalkboard sit at the edge of the frame, and the low sun draws her shadow long across the pavement. Warm orange against blue shade, thin winter haze. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. No lettering appears anywhere in the frame.",
+      "description": "오늘 #데일리룩 상위에서 반복된 '질감 있는 벽면 앞 코트 전신' 문법입니다. 카메라를 가슴 높이에 두고 50mm로 세 걸음 물러나면 비율이 자연스럽고, 겨울 저녁의 낮은 해를 왼쪽에 두면 벽돌이 주황 띠로 갈라져 코트 색이 살아납니다. 발끝은 양발 모두 바닥에 닿은 것으로 적어야 신발이 떠 보이지 않습니다. 태그 추천: 실사, AI사진, 프롬프트공유."
+    },
+    {
+      "id": "UP-X-IN08",
+      "title": "[X · 실사 · LoRA 0.7] 08 · 현관 거울 셀카 — 휴대폰이 얼굴 아래를 가림",
+      "category": "실사",
+      "shot": "upper",
+      "ratio": "2:3 (1024×1536)",
+      "tags": ["업로드용", "X", "실사", "전연령"],
+      "body": "Photorealistic editorial photograph, shot on a phone camera with a wide lens at f/2.2, natural skin texture with visible pores, a slight wide-angle stretch at the corners and a little sensor noise, no plastic smoothing. One cool fluorescent tube on the entry ceiling lights her flat from above and the mirror throws it back, while a warm kitchen light leaks through the doorway on the viewer's left. She stands square to the entryway mirror with the phone raised in her right hand at chin height, and the glass holds only her face above the phone and the pale wall behind her. The frame closes at her hairline above and at her hips below, with the top of a shoe rack sitting level at the bottom edge. A woman of about twenty-six with dark hair in a loose low ponytail and a scarf still looped at her neck, brown eyes, clear skin, and a neutral face as she checks the screen. She wears a cream quilted coat open over a black fine-knit top and dark jeans, a clear phone case in her right hand and a small tote hooked over her left forearm. The entry stays tidy around her, a key hook and a bundle of letters by the door, tile underfoot and a matte glass panel in the door behind, her breath still faint in the cold of the hall. Flat fluorescent white with one warm spill from the kitchen. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. No lettering appears anywhere in the frame.",
+      "description": "오늘 #데일리룩에서 현관·엘리베이터 거울 셀카가 두 건 나란히 상위에 있었습니다. 미러 컷은 '거울이 얼굴 위쪽만 담는다'는 문장을 꼭 넣어야 뒤쪽 벽이나 몸이 함께 비치는 사고를 막습니다. 형광등을 정면 위에 두고 넓은 렌즈를 쓰면 폰 사진 특유의 평평한 빛이 납니다. 태그 추천: 실사, AI사진, 프롬프트공유."
     },
     // X_CARDS_END
 ];
@@ -1436,6 +1476,6 @@ const UPLOAD_CHARACTERS = {
   },
   x: {
     title: "X 업로드용",
-    summary: "로판 4 · 카라선화 3 · 예쁜선화 2 · 색연필선화 2 · 애니메 1 + 반실사 6 · 실사 6 = 24컷(17세급 4) · 2:3 전신·입체 구도"
+    summary: "로판 4 · 카라선화 3 · 예쁜선화 2 · 색연필선화 2 · 애니메 1 + 반실사 8 · 실사 8 = 28컷(17세급 4) · 2:3 전신·입체 구도"
   }
 };
