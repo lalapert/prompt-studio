@@ -17110,7 +17110,7 @@ const PROMPT_CATALOG = {
           "얇은 색선"
         ],
         "description": "첨부 1번 스타일: 창밖 과노출 백색광 + 옅은 청보라 그림자 + 가는 컬러 선화로 투명한 수채·셀 혼합 색감을 냅니다.",
-        "body": "masterpiece, best quality, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. A graceful woman with long flowing azure-blue hair accented with cyan highlights and a delicate emerald ribbon ornament stands in a sunlit white kitchen beside tall bright windows, glancing back over her bare shoulder with a soft shy blush and half-lidded jewel-like eyes. Overexposed white morning window daylight pours in with airy soft bloom, pale lavender-blue ambient shadows across her skin, subtle iridescent cyan rim highlights, dreamy atmospheric depth, crisp specular glow, tasteful non-explicit framing, every garment stays fully in place and opaque."
+        "body": "anime illustration of a graceful woman with long flowing azure-blue hair accented with cyan highlights and a delicate emerald ribbon ornament, standing beside the tall windows of a sunlit white kitchen and glancing back over her bare shoulder with a soft shy blush and half-lidded jewel-like eyes. The camera is level with her shoulder and framed to the waist, with the sink edge and a row of ceramic jars running behind her. Overexposed white morning daylight pours through the glass with airy bloom, pale lavender-blue shadows across her skin and a subtle iridescent cyan rim on her hair, tasteful non-explicit framing, every garment stays fully in place and opaque. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "ANIME05",
@@ -17125,7 +17125,7 @@ const PROMPT_CATALOG = {
           "고대비"
         ],
         "description": "첨부 2·3번 스타일: 차가운 청회색 어둠 속에 강한 백색 창빛과 부유하는 빛 입자, 선명한 피부 하이라이트를 넣습니다.",
-        "body": "masterpiece, best quality, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. A striking blonde woman with a high side ponytail, black ribbon, dark choker, and intensely glowing crimson-red eyes lounges on rumpled crisp white bedsheets in a dimly lit bedroom. Dramatic shafts of bright white sunlight slice diagonally across her shoulders and collarbones, creating brilliant specular skin highlights against deep cool slate-blue ambient shadows, floating luminous dust motes and soft light bloom, tasteful non-explicit framing, every garment stays fully in place and opaque."
+        "body": "anime illustration of a striking blonde woman with a high side ponytail, black ribbon, dark choker and intensely glowing crimson-red eyes, lounging across rumpled crisp white bedsheets in a dim bedroom with one knee drawn up. The camera looks slightly down from above the headboard, the pillow and the folds of the sheet filling the lower frame. Dramatic shafts of white sunlight slice diagonally across her shoulders and collarbones, bright specular highlights against deep cool slate-blue shadows, floating dust motes and soft bloom, tasteful non-explicit framing, every garment stays fully in place and opaque. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "ANIME06",
@@ -17140,7 +17140,7 @@ const PROMPT_CATALOG = {
           "벽 그림자"
         ],
         "description": "첨부 4번 스타일: 짙은 네이비 배경에 단일 스포트라이트와 벽면 투영 그림자, 코발트 이너컬러 대비로 깔끔하게 뽑습니다.",
-        "body": "masterpiece, best quality, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. A cool-eyed woman with long straight jet-black hair revealing vivid cobalt-blue inner highlights wears a fitted white t-shirt and black athletic dolphin shorts, raising both hands behind her head in a relaxed stretch with a faint teasing gaze and soft rose blush. A single crisp overhead spotlight illuminates her figure against a dark navy-blue wall, casting a sharp dramatic silhouette shadow behind her, glossy skin sheen and cool blue rim glow."
+        "body": "anime illustration of a cool-eyed woman with long straight jet-black hair showing vivid cobalt-blue inner highlights, wearing a fitted white t-shirt and black athletic shorts, stretching both hands behind her head with a faint teasing gaze and soft rose blush. The camera stands at chest height in a dark navy studio, a single overhead spotlight cutting sharply down her figure and throwing her silhouette onto the wall behind. Glossy skin sheen and a cool blue rim glow along her arms. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "ANIME07",
@@ -17155,7 +17155,7 @@ const PROMPT_CATALOG = {
           "네온 파스텔"
         ],
         "description": "첨부 5·6번 스타일: 야간 수영장의 청록·라벤더 수면 반사광과 커다란 보케, 반짝이는 눈동자로 화사하게 뽑습니다.",
-        "body": "masterpiece, best quality, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. A cheerful woman with fluffy silver-white hair tipped with sky-blue highlights and sparkling sunset-orange and cyan starry eyes sits on a white poolside float at a glowing twilight resort pool, smiling warmly toward the viewer. Shimmering turquoise water caustics and soft violet-pink neon lights reflect across her glossy skin, bright white specular highlights, large glowing circular bokeh orbs floating across the water."
+        "body": "anime illustration of a cheerful woman with fluffy silver-white hair tipped in sky-blue and sparkling sunset-orange and cyan starry eyes, sitting on a white pool float at a glowing twilight resort pool and smiling toward the viewer. The camera rests at water level a few paces out, the turquoise caustics and a floating tray of drinks drifting behind her. Shimmering water light and soft violet-pink neon reflect across her glossy skin, bright white speckles and large circular bokeh orbs across the water. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "ANIME08",
@@ -17170,7 +17170,7 @@ const PROMPT_CATALOG = {
           "클로즈업"
         ],
         "description": "유리창 빗방울과 시안·마젠타 네온 보케, 젖은 머리카락 림라이트로 트위터 인기 감성 클로즈업을 만듭니다.",
-        "body": "masterpiece, best quality, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. A captivating young woman with windswept dark lavender hair and luminous turquoise eyes leans close to a rain-streaked glass window at night, her fingertips touching the cool glass. Vivid cyan and warm pink city neon bokeh melts into glowing orbs behind her, crisp bright rim lighting tracing her cheekbones and eyelashes, cool indigo ambient shadows with subtle chromatic light dispersion."
+        "body": "anime illustration of a captivating young woman with windswept dark lavender hair and luminous turquoise eyes, leaning close to a rain-streaked glass window at night with her fingertips on the cool glass. Framed as a close-up from just beside her cheek, the street's neon sign and a row of blurred umbrellas visible through the wet pane. Vivid cyan and warm pink city neon melts into glowing orbs behind her, crisp rim light tracing her cheekbones and lashes, cool indigo shadows with subtle chromatic dispersion. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "ANIME09",
@@ -17185,7 +17185,7 @@ const PROMPT_CATALOG = {
           "투명 색감"
         ],
         "description": "맑은 하늘 역광과 흩날리는 벚꽃잎, 옅은 푸른 그림자로 청량한 봄 일러스트를 뽑습니다.",
-        "body": "masterpiece, best quality, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Slight low-angle full-body shot from waist height of a slender woman with long fluttering silver-pink hair and clear emerald eyes wearing a crisp white blouse and pleated navy skirt on a sunlit riverside walkway. Strong golden-white afternoon backlighting creates radiant hair glow and soft lens bloom, cool sky-blue shadows across her clothes, swirling translucent cherry blossom petals catching the light against a brilliant cerulean sky, her loafers set on the riverside walkway's paving."
+        "body": "anime illustration of a slender woman with long fluttering silver-pink hair and clear emerald eyes, wearing a crisp white blouse and pleated navy skirt, walking the paving of a sunlit riverside walkway. The camera sits slightly above her eye line and tilted down, the low stone parapet and the river's glittering surface running behind her, her loafers and a scatter of fallen petals on the path below. Strong golden-white afternoon backlight makes a radiant glow in her hair, cool sky-blue shadows across the fabric, translucent cherry blossom petals catching the light against a brilliant cerulean sky. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "ANIME10",
@@ -17200,7 +17200,7 @@ const PROMPT_CATALOG = {
           "감성"
         ],
         "description": "강렬한 주황 노을 직사광과 객차 내부의 차가운 청보라 그림자 대비를 극대화한 컷입니다.",
-        "body": "masterpiece, best quality, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. A serene woman with wavy chestnut hair and warm amber eyes sits beside a wide commuter train window at golden hour, resting her chin lightly on one hand as wind lifts loose strands of hair. Molten orange sunset rays slice across her face and white cardigan with dazzling golden rim highlights while the shaded interior glows with deep cool blue-violet ambient light, floating sunlit dust particles."
+        "body": "anime illustration of a serene woman with wavy chestnut hair and warm amber eyes, sitting beside a wide commuter train window at golden hour with her chin resting lightly on one hand as the wind lifts loose strands of hair. The camera is level with her face across the empty seat opposite, the window frame and the passing rooftops behind her. Molten orange sunset rays slice across her cheek and white cardigan with dazzling golden rim highlights, while the shaded carriage glows with deep cool blue-violet light and floating dust. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "ANIME11",
@@ -17215,7 +17215,7 @@ const PROMPT_CATALOG = {
           "판타지"
         ],
         "description": "은은한 청백 달빛과 발광 파티클, 수면 반사로 몽환적인 판타지 애니 일러스트를 뽑습니다.",
-        "body": "masterpiece, best quality, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Wide shot of a graceful woman with cascading moon-silver hair and glowing sapphire eyes wearing a flowing sheer white-and-ice-blue dress, standing barefoot atop a glassy moonlit lake. Radiant cyan glowing butterflies and drifting starlight particles orbit around her, brilliant silver lunar rim light outlining her hair and dress against deep velvet indigo waters, tasteful non-explicit framing, every garment stays fully in place and opaque."
+        "body": "anime illustration of a graceful woman with cascading moon-silver hair and glowing sapphire eyes, wearing a flowing sheer white-and-ice-blue dress, standing barefoot on a glassy moonlit lake. The camera holds a wide view from the shore at her standing height, the reeds and the far treeline low on the horizon behind her. Radiant cyan butterflies and drifting starlight orbit her, brilliant silver lunar rim light outlining her hair and the dress hem against deep indigo water, tasteful non-explicit framing, every garment stays fully in place and opaque. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "ANIME12",
@@ -17230,7 +17230,7 @@ const PROMPT_CATALOG = {
           "클로즈업"
         ],
         "description": "여름 햇살이 소다 유리잔을 통과해 얼굴에 청량한 반사광을 맺히게 하는 투명 색감 클로즈업입니다.",
-        "body": "masterpiece, best quality, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Close-up portrait of a radiant young woman with a short honey-blonde bob and sparkling aqua-blue eyes smiling softly across a sunlit white cafe table beside a sparkling iced blue-lemonade glass. Bright midday sunlight refracts through the ice cubes to cast shimmering cyan caustics onto her cheek, clean pale lavender shadows, airy pastel bloom, glossy lip and eye highlights."
+        "body": "anime illustration of a radiant young woman with a short honey-blonde bob and sparkling aqua-blue eyes, smiling softly across a sunlit white cafe table beside a tall glass of iced blue lemonade. A close-up from just above the table's edge, the glass and its refracted light filling the near corner. Bright midday sun bends through the ice and throws shimmering cyan caustics onto her cheek, clean pale lavender shadows, airy pastel bloom and glossy highlights on her lips and lashes. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "ANIME13",
@@ -17245,7 +17245,7 @@ const PROMPT_CATALOG = {
           "네온 보케"
         ],
         "description": "시원한 밤바람에 날리는 머리카락과 원경의 화려한 도시 보케, 선명한 림라이트가 돋보이는 와이드 컷입니다.",
-        "body": "masterpiece, best quality, very aesthetic, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Slight low-angle wide shot of a stylish woman with long flowing midnight-blue hair and vivid violet eyes wearing an open cropped white jacket over a sleek dark dress, leaning back casually against a rooftop railing overlooking a glittering neon metropolis at night. Vibrant cyan, magenta, and gold city bokeh glows softly behind her while crisp moonlight rims her windswept hair and sparkling eyes, her heels set on the rooftop's wet concrete."
+        "body": "anime illustration of a stylish woman with long flowing midnight-blue hair and vivid violet eyes, wearing an open cropped white jacket over a sleek dark dress and leaning back against a rooftop railing above a glittering neon metropolis at night. The camera is set a few steps back and slightly above her eye line, tilted down past the railing to the wet concrete and her heels below. Vibrant cyan, magenta and gold city bokeh glows behind her, crisp moonlight rimming her windswept hair and bright eyes, tasteful non-explicit framing, every garment stays fully in place and opaque. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       }
     ]
   },
