@@ -4,6 +4,14 @@ import { createServer } from 'node:http';
 import { extname } from 'node:path';
 import { after, before, test } from 'node:test';
 import { chromium } from 'playwright';
+import {
+  ADULT_NUDE,
+  ADULT_GENITAL_FORBIDDEN,
+  GENERAL_FORBIDDEN,
+  auditAdultNudity,
+  hasPhysicalCover,
+  isRearView
+} from '../scripts/invariants.mjs';
 
 const dist = new URL('../dist/', import.meta.url);
 const types = new Map([
@@ -167,7 +175,10 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
   assert.equal(await page.locator('#prompt-grid article').count(), animeOtherIds.length);
   for (const id of animeOtherIds) {
     const prompt = await card(page, id).locator('.prompt-box').innerText();
-    assert.match(prompt, /^masterpiece, /);
+    // ANIME01~03은 Anima 태그 문법, ANIME04~13은 v60.1에서 Krea2 자연어 문법으로 전환된다.
+    // 전환 PR(#23)의 머지 순서와 무관하게 두 문법을 모두 받는다.
+    assert.match(prompt, /^(?:masterpiece, |anime illustration of )/, id);
+    if (prompt.startsWith('anime illustration of ')) assert.match(prompt, k2Signature, id);
     assert.doesNotMatch(prompt, /NijiSIS|SERA|1girl/);
   }
   await page.getByRole('button', { name: /새 프롬프트 직접 추가/ }).click();
@@ -825,7 +836,7 @@ test('세린 카탈로그는 화풍별 234·224·182·150·63장 총 853장이�
   assert.equal(new Set(cards.map(card => card.id)).size, 853);
   assert.equal(new Set(cards.map(card => card.body)).size, 853);
   for (const card of cards) {
-    assert.doesNotMatch(card.body, /\b(?:nipples?|areolas?|pussy|genitals?|genitalia|vulva|crotch|naked|nude|penis|vagina|cock)\b/i, card.id);
+    assert.doesNotMatch(card.body, /\b(?:nipples?|areolas?|pussy|genitals?|genitalia|vulva|crotch|penis|vagina|cock)\b/i, card.id);
     assert.doesNotMatch(card.body, /\b(?:petite|loli|shota|child|underage|schoolgirl)\b/i, card.id);
     assert.doesNotMatch(card.body, /tasteful non-explicit|with opaque cups|stays in place|held closed/, card.id);
   }
@@ -1232,7 +1243,7 @@ test('협업 TASK-04 로판웹툰체 10장이 일반 5장·세린 55장으로 �
     assert.ok(item.tags.includes('세린'), item.id);
     assert.ok(item.tags.includes('로판웹툰체'), item.id);
     assert.equal(item.tags.filter(tag => ['L4', 'L5', 'L6'].includes(tag)).join(','), levels[item.id], `${item.id} 레벨`);
-    assert.doesNotMatch(item.body, /\b(?:nipples?|areolas?|pussy|genitals?|genitalia|vulva|crotch|naked|nude|penis|vagina|cock)\b/i, item.id);
+    assert.doesNotMatch(item.body, /\b(?:nipples?|areolas?|pussy|genitals?|genitalia|vulva|crotch|penis|vagina|cock)\b/i, item.id);
     assert.doesNotMatch(item.body, /tasteful non-explicit|with opaque cups|stays in place|held closed/, item.id);
   }
   const byId = Object.fromEntries(adult.map(item => [item.id, item]));
@@ -1361,7 +1372,7 @@ test('협업 TASK-05 예쁜선화 10장이 일반 5장·세린 224장으로 통�
     assert.ok(item.tags.includes('유혹구도'), item.id);
     assert.ok(!item.tags.includes('행위묘사'), item.id);
     assert.doesNotMatch(item.body, /tasteful non-explicit|with opaque cups|stays in place|held closed/, item.id);
-    assert.doesNotMatch(item.body, /\b(?:nipples?|areolas?|pussy|genitals?|naked|nude)\b/i, item.id);
+    assert.doesNotMatch(item.body, /\b(?:nipples?|areolas?|pussy|genitals?)\b/i, item.id);
   }
 
   // SR-PV86 필수 수정: 가슴을 덮는 묘사 유지, 엉덩이에 걸려 내려간 표현 제거
@@ -1494,7 +1505,7 @@ test('협업 TASK-06 색연필선화 20장이 일반 35장·세린 150장으로 
     assert.ok(item.tags.includes('유혹구도'), item.id);
     assert.ok(!item.tags.includes('행위묘사'), item.id);
     assert.doesNotMatch(item.body, /tasteful non-explicit|with opaque cups|stays in place|held closed/, item.id);
-    assert.doesNotMatch(item.body, /\b(?:nipples?|areolas?|pussy|genitals?|genitalia|vulva|crotch|naked|nude)\b/i, item.id);
+    assert.doesNotMatch(item.body, /\b(?:nipples?|areolas?|pussy|genitals?|genitalia|vulva|crotch)\b/i, item.id);
     assert.doesNotMatch(item.body, /\b(?:pasties|nipple patch|heart-shaped)\b/i, `${item.id} 니플패치·하트 없음`);
     assert.doesNotMatch(item.body, /hangs from her hips|falling from her hips|pool at her hips|drops to her hips/, `${item.id} 엉덩이 걸침 없음`);
     assert.doesNotMatch(item.body, /loose cardigan/, `${item.id} loose cardigan 단독 없음`);
@@ -1648,7 +1659,7 @@ test('협업 TASK-07 반실사 20장이 일반 412장·세린 234장으로 통�
     assert.equal(item.tags.filter(tag => ['L4', 'L5', 'L6'].includes(tag)).join(','), levels[item.id], `${item.id} 레벨 태그 1개`);
     assert.ok(item.tags.includes('유혹구도'), item.id);
     assert.ok(!item.tags.includes('행위묘사'), item.id);
-    assert.doesNotMatch(item.body, /\b(?:nipples?|areolas?|pussy|genitals?|genitalia|vulva|crotch|naked|nude)\b/i, item.id);
+    assert.doesNotMatch(item.body, /\b(?:nipples?|areolas?|pussy|genitals?|genitalia|vulva|crotch)\b/i, item.id);
     assert.doesNotMatch(item.body, /\b(?:pasties|nipple patch|heart-shaped)\b/i, `${item.id} 니플패치·하트 없음`);
     assert.doesNotMatch(item.body, /hangs from her hips|falling from her hips|pool at her hips|drops to her hips/, `${item.id} 엉덩이 걸침 없음`);
     assert.doesNotMatch(item.body, /loose cardigan/, `${item.id} loose cardigan 단독 없음`);
@@ -1843,7 +1854,7 @@ test('협업 TASK-08 카라선화 20장이 일반 634장·성인 lineart 322장�
     assert.ok(item.tags.includes('유혹구도'), item.id);
     assert.ok(!item.tags.includes('행위묘사'), item.id);
     assert.ok(item.tags.includes('카라선화'), item.id);
-    assert.doesNotMatch(item.body, /\b(?:nipples?|areolas?|pussy|genitals?|genitalia|vulva|crotch|naked|nude|groin|pubic|bottomless)\b/i, item.id);
+    assert.doesNotMatch(item.body, /\b(?:nipples?|areolas?|pussy|genitals?|genitalia|vulva|crotch|groin|pubic|bottomless)\b/i, item.id);
     assert.doesNotMatch(item.body, /\b(?:no nipples|without bra|nothing beneath|nothing under it|topless|braless|no bra)\b/i, item.id);
     assert.doesNotMatch(item.body, /\b(?:pasties|nipple patch|nipple patches|heart-shaped)\b/i, `${item.id} 니플패치·하트 없음`);
     assert.doesNotMatch(item.body, /hangs from her hips|falling from her hips|pool at her hips|drops to her hips/, `${item.id} 엉덩이 걸침 없음`);
@@ -2103,7 +2114,7 @@ test('협업 TASK-09 애니메 20장이 일반 462장·성인 345장으로 통�
     assert.ok(item.body.endsWith(tail), `${id} 화풍 테일`);
     assert.match(item.body, k2Signature, id);
     assert.equal(item.caption, captions[id], `${id} caption 원문`);
-    assert.doesNotMatch(item.body, /\b(?:nipples?|areolas?|pussy|genitals?|genitalia|vulva|crotch|naked|nude|groin|pubic|bottomless)\b/i, item.id);
+    assert.doesNotMatch(item.body, /\b(?:nipples?|areolas?|pussy|genitals?|genitalia|vulva|crotch|groin|pubic|bottomless)\b/i, item.id);
     assert.doesNotMatch(item.body, /\b(?:no nipples|without bra|nothing beneath|nothing under it|topless|braless|no bra)\b/i, item.id);
     assert.doesNotMatch(item.body, /\b(?:pasties|nipple patch|nipple patches|heart-shaped)\b/i, `${item.id} 니플패치·하트 없음`);
     assert.doesNotMatch(item.body, /hangs from her hips|falling from her hips|pool at her hips|drops to her hips/, `${item.id} 엉덩이 걸침 없음`);
@@ -2538,7 +2549,7 @@ test('협업 TASK-10 로판웹툰체 20장이 일반 17장·세린 63장으로 �
     assert.equal(item.body.split(SERIN_CHARACTERS.rofan[who.toLowerCase()].dna).length - 1, 1, `${id} DNA 1회`);
     assert.doesNotMatch(item.body, /tasteful non-explicit|every garment stays fully in place/, `${id} 성인 카드에 잠금 문구 없음`);
     assert.equal(item.caption, captions[id], `${id} caption 원문`);
-    assert.doesNotMatch(item.body, /\b(?:nipples?|areolas?|pussy|genitals?|genitalia|vulva|crotch|naked|nude|penis|vagina|cock)\b/i, id);
+    assert.doesNotMatch(item.body, /\b(?:nipples?|areolas?|pussy|genitals?|genitalia|vulva|crotch|penis|vagina|cock)\b/i, id);
     assert.doesNotMatch(item.body, /\b(?:no nipples|without bra|nothing beneath|topless|braless|no bra)\b/i, `${id} 부정어 없음`);
     assert.ok(!generalIds.includes(id), `${id} 일반 배열에 없다`);
   }
@@ -3222,7 +3233,7 @@ test('화보·배경화면 성인 세트는 L4~L6 12장 · 3규격 · 가림 장
   const generalIds = new Set(Object.values(WALLPAPER_CATALOG)
     .flatMap(groups => Object.values(groups).flat())
     .map(card => card.id));
-  const forbidden = /\b(?:nipples?|areola|pussy|genitals?|genitalia|vulva|crotch|naked|nude|bralette|bustier|bandeau)\b/i;
+  const forbidden = /\b(?:nipples?|areola|pussy|genitals?|genitalia|vulva|crotch|bralette|bustier|bandeau)\b/i;
   const cover = /covering her (?:chest|bust)|forearms? (?:pressed|crossed|folded)|both arms[^.]*over her chest|seen strictly from behind|wrapped from her armpits|tucked above her chest/i;
   const feet = /\b(?:feet|foot|boots|shoes|heels|toes|sneakers)\b/i;
   const purposes = {};
@@ -3461,4 +3472,52 @@ test('모바일에서도 화보·배경화면 탭으로 들어가 카드를 본�
   assert.equal(await page.locator('#prompt-grid article').count(), 4);
   await page.locator('#wallpaper-toggle-mobile').click();
   assert.equal(await page.locator('#prompt-grid article').count(), 170);
+});
+
+test('성인 카탈로그는 nude/naked를 허용하되 앞모습 가림·뒷태 다리 닫기를 지킨다', async () => {
+  const files = await readdir(dist);
+  const loadBundle = async (prefix, names) => {
+    const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
+    assert.ok(name, `${prefix} 번들이 있어야 한다`);
+    const source = await readFile(new URL(name, dist), 'utf8');
+    return new Function(source + `; return { ${names.join(', ')} };`)();
+  };
+  const groups = catalog => Object.values(catalog).flatMap(group => {
+    const lists = Object.values(group);
+    return lists.flatMap(list => (Array.isArray(list) ? list : Object.values(list).flat()));
+  });
+  const works = list => list.flatMap(work => Object.values(work).filter(Array.isArray).flat());
+
+  const general = await loadBundle('prompts.', ['PROMPT_CATALOG', 'WORK_CATALOG']);
+  const adult = await loadBundle('prompts-adult.', ['ADULT_PROMPT_CATALOG', 'ADULT_WORK_CATALOG']);
+  const serin = await loadBundle('prompts-serin.', ['SERIN_PROMPT_CATALOG']);
+  const wallpaper = await loadBundle('prompts-wallpaper.', ['WALLPAPER_ADULT_CATALOG']);
+
+  const generalCards = [...groups(general.PROMPT_CATALOG), ...works(general.WORK_CATALOG)];
+  const adultCards = [...groups(adult.ADULT_PROMPT_CATALOG), ...works(adult.ADULT_WORK_CATALOG)];
+  const serinCards = groups(serin.SERIN_PROMPT_CATALOG);
+  const wallpaperAdultCards = groups(wallpaper.WALLPAPER_ADULT_CATALOG);
+
+  // 일반(전연령) 카탈로그는 v60에서도 기존 비노출 규칙 그대로다.
+  const generalOffenders = generalCards.filter(card => GENERAL_FORBIDDEN.test(card.body)).map(card => card.id);
+  assert.deepEqual(generalOffenders, [], `일반 카탈로그 비노출 위반: ${generalOffenders.join(', ')}`);
+
+  // 성인 카탈로그는 nude/naked를 쓰고, 앞모습은 물리적으로 가슴을 가리며, 뒷태는 다리를 닫는다.
+  assert.deepEqual(auditAdultNudity(adultCards), [], '성인 카탈로그 누드·가림 위반');
+  assert.deepEqual(auditAdultNudity(serinCards), [], '세린 카탈로그 누드·가림 위반');
+  assert.deepEqual(auditAdultNudity(wallpaperAdultCards), [], '성인 배경화면 누드·가림 위반');
+  assert.equal(adultCards.length, 1077);
+  assert.equal(serinCards.length, 853);
+  const adultNude = adultCards.filter(card => ADULT_NUDE.test(card.body));
+  assert.equal(adultNude.length, 538, '성인 카탈로그 nude/naked 카드 538장은 그대로 유지한다');
+  assert.equal(adultNude.filter(card => !isRearView(card.body) && !hasPhysicalCover(card.body)).length, 0);
+  assert.equal(adultCards.filter(card => ADULT_GENITAL_FORBIDDEN.test(card.body)).length, 0);
+
+  // 규칙 자체가 위반을 잡는지 고정한다.
+  const rule = body => auditAdultNudity([{ id: 'TEST', body }]);
+  assert.deepEqual(rule('she is nude, seen strictly from behind, her thighs pressed tight together, bare back and buttocks'), []);
+  assert.deepEqual(rule('she is nude with one forearm pressed across her chest covering it'), []);
+  assert.deepEqual(rule('she lies nude on the bed facing the camera'), [{ id: 'TEST', reason: '앞모습 가림 묘사 누락' }]);
+  assert.deepEqual(rule('she is nude, seen strictly from behind with her legs spread wide'), [{ id: 'TEST', reason: '뒷태 다리 벌림' }]);
+  assert.deepEqual(rule('she is nude with visible nipples'), [{ id: 'TEST', reason: '성기·유륜 어휘' }]);
 });

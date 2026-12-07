@@ -3693,7 +3693,7 @@ const SERIN_PROMPT_CATALOG = {
           "원피스",
           "어깨"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons, A sun-bleached balcony with laundry moving in the wind, she leans her back on the wall with the dress slipped off both shoulders and held at her ribs, eyes half shut against the glare, a fan turning slowly beside her."
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons, A sun-bleached balcony with laundry moving in the wind, she leans her back on the wall with the dress slipped off both shoulders and gathered at her ribs, her forearm pressed across her chest covering it, eyes half shut against the glare, a fan turning slowly beside her."
       },
       {
         "id": "SR-SN36",
@@ -4030,7 +4030,7 @@ const SERIN_PROMPT_CATALOG = {
           "문안암시",
           "현관 복도"
         ],
-        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons, shot from floor level in a narrow apartment hallway, she stands in the open doorway without coming further, her hand on the frame, a black satin slip at her hips, her weight rocks forward and back, her coat slipped off the hook, one cheek flat on the surface, the room is dim and close."
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons, shot from floor level in a narrow apartment hallway, she stands in the open doorway without coming further, her hand on the frame, a black satin slip at her hips, one arm folded across her chest covering it, her weight rocks forward and back, her coat slipped off the hook, one cheek flat on the surface, the room is dim and close."
       },
       {
         "id": "SR-SN54",
@@ -10920,7 +10920,7 @@ const SERIN_PROMPT_CATALOG = {
           "행위묘사",
           "관계암시"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, black swan \\(honkai: star rail\\), honkai: star rail, grey hair, long hair, purple eyes, mature female, adult woman, purple dress, black gloves, lace veil, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. She pauses in a long hotel corridor, the veil lifted off with both hands, the gown hanging open at the front from shoulder to waist, the tall mirror beside her clouded so only the pale shape of her face shows in it, wall sconces gilding the carpet, the veil still twisted in her hands, her chest rising quickly, a glove print fading on her bare shoulder. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, black swan \\(honkai: star rail\\), honkai: star rail, grey hair, long hair, purple eyes, mature female, adult woman, purple dress, black gloves, lace veil, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. She pauses in a long hotel corridor, the veil lifted off with both hands, the gown hanging open at the front from shoulder to waist, the tall mirror beside her clouded so only the pale shape of her face shows in it, wall sconces gilding the carpet, the veil still twisted in her hands, her long grey hair falling across her chest covering it, her chest rising quickly, a glove print fading on her bare shoulder. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "SR-SWAN05",
@@ -11779,7 +11779,7 @@ const SERIN_PROMPT_CATALOG = {
           "관계암시",
           "스파룸"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, 2b \\(nier:automata\\), nier:automata, short hair, white hair, blindfold, mature female, adult woman, framed from behind in a candlelit spa room, she leans back on both hands at the bath edge with her knees apart, a fur coat open to the waist, her ankle locks around his calf, the ladle still dripping, her brows drawn, lashes wet, candlelight trembles on the wall, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The composition closes around her. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, 2b \\(nier:automata\\), nier:automata, short hair, white hair, blindfold, mature female, adult woman, framed from behind in a candlelit spa room, she leans back on both hands at the bath edge with her thighs pressed tight together, a fur coat open to the waist, her ankle locks around his calf, the ladle still dripping, her brows drawn, lashes wet, candlelight trembles on the wall, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. The composition closes around her. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "SR-N2B10",

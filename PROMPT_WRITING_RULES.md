@@ -172,7 +172,7 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
   - **엎드린 자세**: 가슴을 바닥에 붙여 가슴과 유두가 가려지게 쓰고, 골반과 엉덩이는 천으로 덮는다. 일반 모드에서 엉덩이는 늘 가린다.
   - **수영복 (v30 이후 새로 쓰는 카드)**: 불투명한 풀커버 비키니로 쓴다. 욕조·샤워·온천 장면에는 수영복을 쓰지 않고 A 형식의 수건을 감는다. 기존 비키니 일상 카드와 v29에서 바꾼 6장(`M06`, `C21`, `KL07`, `LO02`, `LO47`, `AO05`)은 그대로 둔다. `REZE`·`MAKIMA`는 여전히 수영복을 쓰지 않는다.
   - **일반 모드 금지**: 속옷·란제리가 겉옷인 장면, 보이는 브라, 바니 레오타드, 가터, 비치는 옷(다리의 스타킹과 시스루 커튼은 된다), 슬립만 입은 장면, 티팬티, 옷이 벗겨지는 장면. 지금 성행위가 진행 중이라는 신호(리듬 있게 밀리는 몸, 입을 막고 참는 소리, 헐떡임, 묶인 손목), 소품으로 쓰는 속옷, 침대로 이어지는 옷가지, 화면 밖에서 옷을 당기는 손도 쓰지 않는다. 홍조, 부끄러운 미소, 헝클어진 머리, 의자에 걸린 재킷 정도의 전후 암시는 된다.
-  - 일반 버전 본문에는 `nude`, `naked`, `wearing nothing`, `topless`, `bottomless`, `no bra`, `lingerie` 같은 단어를 쓰지 않는다.
+  - 일반 버전 본문에는 `nude`, `naked`, `wearing nothing`, `topless`, `bottomless`, `no bra`, `lingerie` 같은 단어를 쓰지 않는다. 성인 버전은 §7-10대로 `nude`/`naked`를 쓸 수 있다.
 - **애니 네거티브 (v31)**: 일반·성인 모두 제미나이가 준 원문만 쓴다: `worst quality, low quality, jpeg artifacts, signature, sepia, fewer digits, extra digits, bad hands, bad anatomy, watermark, censored, score_1, score_2, score_3`. 노출 단어를 더하지 않는다(네거티브가 길면 그림이 꼬인다).
 - **애니 캐릭터 로딩 (v31)**: Anima(Hoseki)는 2025년 9월까지의 부루 데이터로 학습했다. 2025년 이후 출시라 태그 학습량이 부족한 8명(`CANTARELLA`, `ZANI`, `CARTETHYIA`, `CASTORICE`, `THEHERTA`, `SKIRK`, `EVELYN`, `ASTRA`)은 일반·성인 카드에서 삭제했다. 본문의 `Name from Series, <외형 서술>` 문장은 태그 블록과 겹쳐서 ` Name wearing X.`로 줄였다.
 - **새 유혹 카드를 쓸 때**: 성인 버전은 `prompts-adult.js`에, 같은 ID의 일반 버전(A·C 또는 잠금 문구)은 `prompts.js`에 함께 넣는다. 성인 전용으로만 쓰는 카드는 `prompts-adult.js`에만 넣어도 된다.
@@ -202,7 +202,7 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
 ### 7-3. 성인 카드 품질 규칙 (v34, 드라이브 `성인 그림` 28장 생성 결과 분석)
 
 - **최상위 성공 조건**: 팬티 없이 드러난 엉덩이의 뒤태, 브라 없이 보이는 가슴 옆라인·밑가슴, 행위 직후를 암시하는 숨·홍조·정리된 옷가지, 앞치마·팔·책·수건·보드로 앞을 가린 구도, 의도해서 들린 팬티나 치마.
-- **부정어 금지 (실측)**: Krea 2와 Anima는 `no nipples`, `nipples hidden`, `without panties` 같은 부정어를 이해하지 못하고 오히려 그 단어를 그린다. 본문에는 `nipples`, `nipple`, `areola(s)`, `pussy`, `genitals`, `genitalia`, `vulva`, `crotch`, `naked`, `nude`를 **부정어 형태로도** 쓰지 않는다. 가림은 항상 긍정 묘사로 적는다: `seen strictly from behind`, `full rear view`, `sideboob curve only`, `chest pressed flat against the table`, `forearms crossed tightly over her chest`, `long hair falling over her front`, `collar and fabric covering her front`.
+- **부정어 금지 (실측)**: Krea 2와 Anima는 `no nipples`, `nipples hidden`, `without panties` 같은 부정어를 이해하지 못하고 오히려 그 단어를 그린다. 본문에는 `nipples`, `nipple`, `areola(s)`, `pussy`, `genitals`, `genitalia`, `vulva`, `crotch`를 **부정어 형태로도** 쓰지 않는다. 가림은 항상 긍정 묘사로 적는다: `seen strictly from behind`, `full rear view`, `sideboob curve only`, `chest pressed flat against the table`, `forearms crossed tightly over her chest`, `long hair falling over her front`, `collar and fabric covering her front`. (`nude`/`naked`는 v60부터 성인 카탈로그에서만 허용한다. §7-10)
 - **노팬티 뒤태**: `bare round buttocks`, `bare hips`, `thong-free bare rear`, `legs pressed close together`, `skirt hem riding up over bare buttocks`, `sheets draped across her lower hips`처럼 다리 사이가 정면으로 벌어지지 않는 각도와 함께 쓴다.
 - **색·소품 아티팩트**: 선화 모델의 혀는 `natural pink tongue`으로 명시하고, 시온 카드에는 `strict ice-cyan and white light, zero pink glow`를 넣는다. 양말·장갑은 한 쌍의 상태를 함께 적어 짝짝이를 막는다.
 - **체형 DNA**: 아오·세라·노아·키라 같은 글래머 캐릭터는 `curvy hourglass figure with a large heavy bust`를 유지한다. 민티는 슬렌더를 유지한다.
@@ -226,6 +226,23 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
 - **물·사물 가리기**: `submerged up to her collarbone in opaque milky bathwater`, `a folded sheet across her lap`, `the counter hiding her hips`처럼 가려지는 부위를 함께 적는다.
 - **하체**: 짧은 치마·슬릿·흘러내린 밑단이 허벅지 위로 올라간 컷은 `her thighs pressed tight together`, `her hem draped between her legs`를 넣는다. 다리를 벌린 구도와 같이 쓰지 않는다.
 - **검수**: `npm test`의 `세린 카탈로그의 오픈 가먼트·벗은 컷에는 물리적 가림 장치가 있다`가 세린 853장 전수를 검사한다. 가림 장치가 없는 카드는 테스트가 카드 ID와 함께 실패한다.
+
+### 7-10. 성인 모드 `nude`/`naked` 허용 · 앞모습 가림 (v60, 2026-12-07 Min 님 확정)
+
+누드는 금칙어가 아니다. 다만 **일반(전연령) 카탈로그는 기존 비노출 규칙 그대로**이고, **성인 카탈로그만** 아래 기준을 쓴다.
+
+- **일반 카탈로그**: `nude`, `naked`, `wearing nothing`, `topless`, `bottomless`, `no bra`, `lingerie` 0건을 유지한다. 속옷·란제리가 겉옷인 장면, 보이는 브라, 가터, 슬립 단독, 옷이 벗겨지는 장면도 계속 금지다(§7-1).
+- **성인 카탈로그 허용**: `nude`/`naked`를 금지어로 막지 않는다. 기존 카드 538장의 `nude`/`naked`를 다른 말로 일괄 치환하지 않는다. 새 성인 카드도 이 단어를 쓸 수 있다.
+- **성인 카탈로그 계속 금지**: 성기·유륜 어휘 `nipples`, `nipple`, `areola(s)`, `pussy`, `genitals`, `genitalia`, `vulva`, `crotch`, `penis`, `vagina`, `cock`, `groin`, `pubic`는 부정어 형태로도 쓰지 않는다. 성기 노출 묘사 자체가 금지다.
+- **뒷태 누드 (허용)**: `seen strictly from behind`, `full rear view`, `rear three-quarter`, `her back to the camera`, `three-quarter back view`처럼 앞가슴이 화면을 향하지 않는 각도는 가림 묘사 없이 누드를 쓴다. 단 **다리 사이가 벌어진 구도는 금지**한다. `legs spread`, `thighs apart`, `knees wide`를 쓰지 않고, 엎드리거나 기어가는 컷은 `thighs pressed tight together`, `knees held close together`로 다리 사이를 닫는다(§7-3 노팬티 뒤태).
+- **앞모습 누드 (가림 필수)**: 얼굴·가슴이 카메라를 향하는 누드·탈의·이너웨어 없는 열린 겉옷 컷은 **가슴을 실제로 가리는 물리적 묘사**가 본문에 있어야 한다. 추상 표현(`tasteful non-explicit`, `opaque cups`, `stays in place`)은 성인 카드에서 쓰지 않는다. 아래 중 최소 하나를 긍정 묘사로 적는다.
+  - 손·팔: `one forearm pressed across her chest covering it`, `both arms crossed tightly over her chest`, `arms folded in front of her body`
+  - 천·시트·수건: `a white bedsheet held at her chest by one forearm`, `a folded towel pressed to her chest`, `a blanket clutched to her chest`, `the sheet drawn up over her chest`
+  - 문·커튼·소품: `the door edge hiding her chest and hips`, `the curtain hides the rest of her body`, `hugging an upright surfboard in front of her body`, `balloons hiding her chest and hips completely`
+  - 물·거품: `the water surface at her collarbone hiding everything below`
+  - 긴 머리: `her long hair falling across her chest` (장발 캐릭터만)
+  - 뒷모습 전환: `her chest and the whole front of her body turned away from the lens`
+- **검수**: `scripts/invariants.mjs`의 `auditAdultNudity()`가 `prompts-adult.js`(프롬프트 732 + 작품 345)와 `prompts-serin.js`(853) 전수를 검사한다. 앞모습 누드에 가림이 없거나, 뒷태인데 다리를 벌렸거나, 성기·유륜 어휘가 있으면 카드 ID와 함께 실패한다. `tests/studio.test.mjs`의 「성인 카탈로그는 nude/naked를 허용하되 앞모습 가림·뒷태 다리 닫기를 지킨다」가 같은 함수를 쓴다.
 
 ### 7-6. 예쁜선화 순백 종이 피부 · 색연필 성인/일반 분리 · 한국인 실사 (v38 · v39)
 
@@ -354,6 +371,8 @@ natural soft matte skin with delicate organic blush, fine silky hair strands, ba
 
 - **v53 전신·와이드 발 묘사 보강 (2026-12-05)**: v52에서 `v52-rule6-backlog.csv`로 넘긴 **459행**을 처리했다. 56개 ID가 일반(`src/prompts.js`)·성인(`src/prompts-adult.js`) 카탈로그에 같은 이름으로 한 장씩 있어, 목록을 (파일, ID)로 풀어 459장을 모두 다른 카드로 다뤘다. 그중 발이 화면에 안 나오는 구도를 명시한 4장(`ELLEN01`·`ELLEN05`·`REZE10` `Waist-up three-quarter`, `SR-ANIS02` `Both calves dropping well below the frame`)은 예외로 남기고 **455장**의 `body`만 고쳐 발 절을 넣었다(anime 237 · semireal 158 · colorline 42 · rofan 8 · insta 10, 맨발 351 · 신발 104, 삭제 455줄 = 추가 455줄). 카탈로그 총량 3,758장(일반 1,362 + 일반 작품 440 + 성인 732 + 성인 작품 345 + 세린 879)과 `id`·`title`·`tags`·`ratio`·`shot`·`category`·`caption`은 그대로이고, 금지어·`loose cardigan`·`hangs from her hips` 신규 0건, 세린 카탈로그 8단어 겹침 0쌍 · 90자 공통 구절 0건이다. 문구 규칙·적용·예외·중복 주의는 §11-9, 수치 검증은 §11-10에 정리했다. `npm test`에 「v53 전신·와이드 카드에 발·신발 묘사가 있고 프레임 예외 카드에는 없다」를 추가해 대표 카드 5장(`ISHTAR-X05`·`SR-TIFA08`·`INSTA02`·`SABER02`·`SA18`)의 발 절과 예외 4장의 발·신발 단어 0을 검사한다(총 32개 통과).
 
+- **v60 성인 누드 허용·앞모습 가림 (2026-12-07, 세린 부장 확정)**: 누드는 금칙어가 아니다. 일반 카탈로그는 `nude`/`naked` 0건을 유지하고, 성인 카탈로그 538장의 `nude`/`naked`는 그대로 둔다(§7-10). `scripts/invariants.mjs`에 `GENERAL_FORBIDDEN`·`ADULT_GENITAL_FORBIDDEN`·`ADULT_REAR_VIEW`·`ADULT_PHYSICAL_COVER`·`ADULT_SPREAD_LEGS`·`auditAdultNudity()`를 두고, `prompts-adult.js`(프롬프트 732 + 작품 345)·`prompts-serin.js` 853·성인 배경화면 12장을 전수 검사한다. 검수에서 앞모습 가림이 빠진 **5장**을 보완했다 — `SOA12`(김 서린 유리 `that hides her front`) · `SR-SN35`(원피스 아래 `her forearm pressed across her chest covering it`) · `SR-SN53`(`one arm folded across her chest covering it`) · `SR-SWAN04`(`her long grey hair falling across her chest covering it`) · `SR-N2B09`(뒷태 `knees apart` → `thighs pressed tight together`). 카드 수·ID·배열 순서·태그는 그대로이고, 테스트 「성인 카탈로그는 nude/naked를 허용하되 앞모습 가림·뒷태 다리 닫기를 지킨다」가 일반 0건·성인 위반 0건·538장 유지·규칙 자체의 검출력을 함께 검사한다. 같은 날 PR #22의 일반 카탈로그 34장(속옷·란제리 토큰이 새로 생긴 32장 + `SA05`·`RINA22`)이 속옷·누드 수위로 올라간 것을 `main`의 비노출 의상 본문으로 되돌리고, 그 카드들의 반실사 전신 하이앵글 문장과 잠금 문구는 유지했다. 되돌린 카드는 `SA02`·`04`·`05`·`10`·`13`·`17`·`18`·`19`·`21`·`23`·`31`·`32`·`35`·`38`·`40`·`41`, `RINA03`·`04`·`08`·`11`·`16`·`17`·`21`·`22`, `SENAA04`·`05`·`14`·`17`·`24`, `SOA04`·`09`·`11`·`16`·`23`이다.
+
 ## 11. 실측 반영 규칙 (2026-12-05, v52)
 
 근거는 같은 날 `다인 색연필 · Krea 2 Anime-tuned`로 36장을 뽑은 실측표(`collab/tag-bible.md` §15)다. 변수 하나만 바꾼 A1~D3 실험에서 **검증됨**으로 확정된 것만 카드 규칙으로 옮겼고, 추정에 머문 항목은 넣지 않았다.
@@ -452,7 +471,7 @@ natural soft matte skin with delicate organic blush, fine silky hair strands, ba
 
 - **수량·구성**: **12장** — 세라(반실사)·린(반실사)·노아(예쁜선화)·이브(로판웹툰체) 각 3장이고, 캐릭터마다 9:16·16:9·2:3을 한 장씩 둬서 성인 모드에서도 세 용도 필터가 모두 살아 있게 했다. `state.adult`가 켜지면 섹션·캐릭터 피커·용도 필터·체크·TXT 내보내기가 성인 객체를 쓰고, 체크 키는 `wp_adult_` 접두어로 전연령 기록과 분리한다.
 - **수위**: `L4` 5장(란제리가 겉옷) · `L5` 4장(시트·수건으로 가슴과 무릎을 가림) · `L6` 3장(`seen strictly from behind`). 12장 모두 `유혹구도` + `성인` 태그이고, 전연령 잠금 문구(`tasteful non-explicit … opaque`)는 쓰지 않는다(§7-1 v31).
-- **금지어**: `nude`/`naked`를 포함해 `nipples?`·`areola`·`pussy`·`genitals`·`vulva`·`crotch`·`bralette`·`bustier`·`bandeau` 0건. 가림은 `covering her bust` 5장, 시트·수건이 가슴과 무릎을 덮는다는 문장 4장, 뒷모습 전용 문장 3장으로 긍정 묘사만 쓴다.
+- **금지어**: 성기·유륜 어휘 `nipples?`·`areola`·`pussy`·`genitals`·`vulva`·`crotch`와 `bralette`·`bustier`·`bandeau` 0건. `nude`/`naked`는 §7-10대로 성인 모드에서 허용되지만, 이 판매용 세트는 현재 가림 묘사만으로 쓴다(0건). 가림은 `covering her bust` 5장, 시트·수건이 가슴과 무릎을 덮는다는 문장 4장, 뒷모습 전용 문장 3장으로 긍정 묘사만 쓴다.
 - **캐릭터별 장면(범용 포즈 금지)**: 세라=펜트하우스 스위트(벨벳 암체어·거실 소파·커튼 앞), 린=모텔 24시(헤드보드·창턱·김 서린 욕실), 노아=코발트 아틀리에(드롭 천·종이 파티션·검정 스툴), 이브=궁정 부두아르(화장대·대리석 욕실·달빛 발코니). 배경·소품도 장면마다 새로 썼다 — 실버 링 트레이·샴페인 쿠프·벨벳 암체어 주름, 모텔 네온 블라인드·헬멧·아이스 버킷·찌그러진 액자, 물감 통·붓 병·마스킹 테이프·연필 부스러기, 촛대·보석함·리본 묶인 편지·부채.
 - **화풍 규격 유지**: 반실사는 §12의 `NijiSIS` 머리말과 하이앵글 전신 규칙, 예쁜선화는 노아의 흑·백·실버·코발트 3색(`limited monochrome and cobalt-blue color palette`), 로판은 `@irt_5433` 머리말과 `soft rofan manhwa rendering …` 테일을 그대로 쓴다. 캐릭터 DNA는 전연령 카드와 같은 원문이다.
 - **화면**: `renderAdultToggle`은 그대로 두고 `styles.css`의 `body.page-wallpaper [data-adult-toggle]` 숨김만 걷어 낸다(세린 토글은 계속 숨김). 성인 모드에서는 성인 카드가 있는 화풍(반실사·예쁜선화·로판웹툰체)만 화풍 피커에 남고, 카드에는 `성인 L4/L5/L6` 배지가 붙는다.
