@@ -8,7 +8,9 @@
 //
 // 포스타입 13장은 `products/postype-12cuts-for-gen.md`(포스타입 「12컷」 생성 시트)의 프롬프트를
 // 한 글자도 바꾸지 않고 옮겼다. `description`은 같은 문서의 「포인트」·「팁」 원문이다.
-// 크랙 78장은 `collab/2026-12-07_크랙-B안-C안-v3.2-등록최종본.md`의 `{{img::}}` 슬롯 전량이고,
+// 크랙 90장은 `collab/2026-12-07_크랙-B안-C안-v3.2-등록최종본.md`의 `{{img::}}` 슬롯 78개에
+// 엔딩 이미지 슬롯 12개(§B-5-4 6 + §C-5-4 6)를 더한 전량이다. 엔딩 12장만 `{{img::}}`가 아닌
+// 엔딩 화면 전용 필드라 규격이 2:3 세로(1,005×1,490) · 크롭 금지다.
 // X 28장은 X 3·5·2계정·`@po00n77` 분석의 전신 비율 가드·입체 구도·광원 절을 적용한 신작이다
 // (로판·선화·애니 12장 + 반실사·실사 16장. 반실사·실사 16장 중 4장은 17세급으로,
 // `L4`/`L5` 태그와 긍정 가림 묘사를 달고 전연령 8장 사이에 간헐 배치한다.
@@ -850,6 +852,129 @@ const UPLOAD_CRACK_CARDS = [
       "body": `${ROFAN_HEAD}an extreme close view of a wax seal on a folded letter, the lens directly above it. Dark red wax holds a clear impression of a crest, a ring with the same crest lying beside it in the frame, and the letter's edge shows a line of ink and a folded crease. A candle stub burns beyond the seal with its light raking across the wax. The square crop holds the seal and the ring in the exact centre. Warm low light from the upper left, a cold blue window reflection on the seal's raised edge. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
       "description": "인장 문양은 생성 뒤 확대해 확인하세요. 같은 문장의 반지를 옆에 두면 인장의 주인이 누구인지 문장 없이도 전달됩니다."
     },
+    // 크랙 엔딩 12컷 — `collab/2026-12-07_크랙-B안-C안-v3.2-등록최종본.md` §B-5-4 · §C-5-4 엔딩 이미지 슬롯.
+    // `{{img::}}` 인챗 슬롯이 아니라 엔딩 화면 전용 필드이므로 규격이 다르다: 1,005×1,490 세로(2:3 근접) · 상하좌우 크롭 금지.
+    // 구도는 슬롯 표의 가이드를 그대로 옮기고, 인물 DNA는 §B-9-4 · §C-9-4 고정값을 쓴다.
+    {
+      "id": "UP-CR-BE01",
+      "title": "[크랙 · 반실사 · LoRA 1.3] 여사친 엔딩 BE01 · 먼저 차인 사람",
+      "category": "반실사",
+      "shot": "upper",
+      "ratio": "2:3 (1,005×1,490)",
+      "tags": ["서아린엔딩_먼저차인사람", "업로드용", "크랙", "반실사", "여사친", "엔딩", "SSR", "빈방", "계약서"],
+      "body": `${SEMI_HEAD}${B_DNA}. She wears ${B_HOODIE}. She stands alone in the middle of a room that has just been emptied, both forearms folded tight across two torn A4 pages held flat against her chest, her chin lifted, tears standing at her lower lids without falling, and both corners of her mouth pulled up at once. The camera waits at her eye height three steps back, and the upright frame takes in her hair, her shoulders and her knees, with air above her head and bare floorboards below, nothing important near an edge. Pale rectangles mark where frames hung on the wall, one floor lamp burns in the corner and a rolled mattress leans by the door. Cool blue evening shade fills the room while the lamp lays a single warm patch across her shoulder. ${C_LOCK} No lettering appears anywhere in the frame. ${SEMI_TAIL}`,
+      "description": "엔딩 화면 전용 1,005×1,490 세로 컷이며 상하좌우 크롭 금지 규격입니다. 인물을 화면 가운데 띠에 두고 위아래 여백을 넓게 남겨 어느 쪽도 잘리지 않게 했습니다. 찢은 종이를 가슴에 안은 팔이 얼굴을 가리지 않는지, 눈물이 실제로 떨어지지 않는지 확인하세요."
+    },
+    {
+      "id": "UP-CR-BE02",
+      "title": "[크랙 · 반실사 · LoRA 1.3] 여사친 엔딩 BE02 · 다시, 골목에서",
+      "category": "반실사",
+      "shot": "full",
+      "ratio": "2:3 (1,005×1,490)",
+      "tags": ["서아린엔딩_다시골목", "업로드용", "크랙", "반실사", "여사친", "엔딩", "SR", "골목", "비", "우산"],
+      "body": `${SEMI_HEAD}${B_DNA}. She wears ${B_HOODIE}. She stands in a narrow Seoul alley at night with a black umbrella held open in her right hand, the canopy tipped toward the near side of the frame so her left shoulder stays dry and rain runs off the far rim. The camera is set at chest height across the lane, and the vertical crop runs from her hair down to her wet boots, with dark sky above and clear pavement below. The shoulder of a second person in a dark coat enters at the lower left as a soft out-of-focus shape, no face and no hands. A convenience-store front throws a wide white rectangle over the asphalt, its sign blurred by the downpour, and a puddle takes a second copy of that glow. Cold white store light against the blue night. ${C_LOCK} No lettering appears anywhere in the frame. ${SEMI_TAIL}`,
+      "description": "엔딩 화면 전용 1,005×1,490 세로 컷이며 상하좌우 크롭 금지 규격입니다. 우산살과 신발이 위아래 여백 안에 들어오도록 전신을 조금 줄여 잡는 편이 안전합니다. 화면 아래 왼쪽 어깨는 흐린 실루엣으로만 두어 두 사람 구도가 인물 오류로 번지지 않게 했습니다."
+    },
+    {
+      "id": "UP-CR-BE03",
+      "title": "[크랙 · 반실사 · LoRA 1.3] 여사친 엔딩 BE03 · 8조",
+      "category": "반실사",
+      "shot": "closeup",
+      "ratio": "2:3 (1,005×1,490)",
+      "tags": ["서아린엔딩_8조", "업로드용", "크랙", "반실사", "여사친", "엔딩", "R", "이면지", "동그라미"],
+      "body": `${SEMI_HEAD}${B_DNA}. She wears ${B_HOODIE}. She sits at a small desk under a half-height window and leans over the back of a folded contract, writing one line with a red pen while her left hand holds the paper flat, the old repaired leather bracelet showing at her wrist. The lens looks down over her shoulder from just above her hair, and the portrait frame holds the page, her hands and the fall of her bangs inside generous margins, with the desk surface at the bottom edge and the wall above her back left empty. At the end of the written line she has drawn a small circle in the same red ink. Grey street light comes down through the half-height window, a mug and a stack of paper sit at the side, and the rest of the room stays in soft shadow. ${C_LOCK} No lettering appears anywhere in the frame. ${SEMI_TAIL}`,
+      "description": "엔딩 화면 전용 1,005×1,490 세로 컷이며 상하좌우 크롭 금지 규격입니다. 손과 종이가 아래쪽 2/3 안에 오도록 내려 잡아 위쪽에 제목을 얹을 여백을 남겼습니다. 빨간 펜 선과 작은 동그라미가 같은 색으로 읽히는지, 팔찌가 왼손목에 있는지 확인하세요."
+    },
+    {
+      "id": "UP-CR-BE04",
+      "title": "[크랙 · 반실사 · LoRA 1.3] 여사친 엔딩 BE04 · 계약 연장",
+      "category": "반실사",
+      "shot": "upper",
+      "ratio": "2:3 (1,005×1,490)",
+      "tags": ["서아린엔딩_계약연장", "업로드용", "크랙", "반실사", "여사친", "엔딩", "R", "복도", "문손잡이"],
+      "body": `${SEMI_HEAD}${B_DNA}. She wears ${B_HOODIE}. She has stopped in a narrow apartment corridor with her right hand on the door handle, the door already half open onto warm light, and her head turned back over her shoulder toward the lens. The camera stands in the corridor behind her at shoulder height, and the portrait crop runs from her hair to her calves, with the door frame inside the picture and clear space above her head. A shoe rack, a wall switch and a hanging coat fill the near wall, and the open door lays a wedge of warm lamplight across the floor and up her cheek. The corridor behind her falls into cool shadow. ${C_LOCK} No lettering appears anywhere in the frame. ${SEMI_TAIL}`,
+      "description": "엔딩 화면 전용 1,005×1,490 세로 컷이며 상하좌우 크롭 금지 규격입니다. 문틀과 복도 벽이 가장자리를 감싸 안전 여백 역할을 합니다. 뒤돌아보는 각도에서 눈동자가 카메라를 향하는지, 손이 손잡이를 실제로 잡고 있는지 확인하세요."
+    },
+    {
+      "id": "UP-CR-BE05",
+      "title": "[크랙 · 반실사 · LoRA 1.3] 여사친 엔딩 BE05 · 10년 우정",
+      "category": "반실사",
+      "shot": "upper",
+      "ratio": "2:3 (1,005×1,490)",
+      "tags": ["서아린엔딩_10년우정", "업로드용", "크랙", "반실사", "여사친", "엔딩", "N", "이사트럭", "핸드폰"],
+      "body": `${SEMI_HEAD}${B_DNA}. She wears ${B_HOODIE}. Seen through the side glass of a small moving truck from the street, she sits in the passenger seat with a phone resting in her lap, its screen dimming to grey under her hand, her face blank and her eyes lowered. The camera waits outside at the height of the door handle, and the portrait frame takes in the cab door, her seated figure and the glass, with the roofline above and the kerb below. Rain flecks the glass and beads along the rubber seal, the driver's forearm shows out of focus at the far edge of the cab, and cardboard boxes fill the cargo space behind her. Flat dusk light on the cab roof, cool light through the glass. ${C_LOCK} No lettering appears anywhere in the frame. ${SEMI_TAIL}`,
+      "description": "엔딩 화면 전용 1,005×1,490 세로 컷이며 상하좌우 크롭 금지 규격입니다. 유리 너머 구도라 반사가 인물을 덮지 않도록 차창 반사를 한 겹만 남기는 편이 좋습니다. 꺼져 가는 화면 빛이 얼굴을 아래에서 비추는지, 좌석과 문틀이 위아래 여백 안에 들어오는지 확인하세요."
+    },
+    {
+      "id": "UP-CR-BE06",
+      "title": "[크랙 · 반실사 · LoRA 1.3] 여사친 엔딩 BE06 · 계약 위반",
+      "category": "반실사",
+      "shot": "closeup",
+      "ratio": "2:3 (1,005×1,490)",
+      "tags": ["서아린엔딩_계약위반", "업로드용", "크랙", "반실사", "여사친", "엔딩", "N", "식탁", "찢긴계약서"],
+      "body": `${SEMI_HEAD}a kitchen table seen from just above standing height, tilted down. Four torn pieces of a printed contract lie spread apart on the wood, two fresh A4 sheets sit squared beside them and a pen rests open with its cap off, and two hands rest at the table edge, fingertips pale and unscratched, the old repaired leather bracelet at the left wrist. The upright crop keeps the torn pieces and the new paper in the middle band, with bare wood above and below. A cooling kettle, a folded dish towel and a chair back fill the edges of the kitchen, and grey afternoon light comes in from one side, laying a soft shadow behind the pen. ${C_LOCK} No lettering appears anywhere in the frame. ${SEMI_TAIL}`,
+      "description": "엔딩 화면 전용 1,005×1,490 세로 컷입니다. 얼굴 없이 손과 종이만으로 끝내는 컷이라 손가락 수와 찢긴 조각 수를 생성 뒤 확인하세요. 식탁 위아래로 빈 목재를 남겨 크롭 금지 규격에서도 여백이 살아 있습니다."
+    },
+    {
+      "id": "UP-CR-CE01",
+      "title": "[크랙 · 로판웹툰체 · LoRA 0.9] 몰락 영지 엔딩 CE01 · 제국 재건",
+      "category": "로판웹툰체",
+      "shot": "wide",
+      "ratio": "2:3 (1,005×1,490)",
+      "tags": ["영지엔딩_재건", "업로드용", "크랙", "로판웹툰체", "몰락영지", "엔딩", "SSR", "성벽", "새벽"],
+      "body": `${ROFAN_HEAD}a rebuilt stone curtain wall at first light, seen along the highest tower walkway. A small Aspen banner lifts on a staff above the tower, and the young liege stands at the parapet with his back to the lens, a long charcoal cloak moving around his boots, one gloved hand flat on the stone and his shoulders squared, his face turned out over the plain. Below the wall a line of soldiers passes buckets along the repaired stretch, and beyond them the rebuilt granary and the first green fields catch the dawn. The upright crop keeps the tower, the cloaked figure and the parapet, with open sky above and masonry below. Pale gold light from the horizon, long blue shadows on the stones. ${C_LOCK} No lettering appears anywhere in the frame. ${ROFAN_TAIL}`,
+      "description": "엔딩 화면 전용 1,005×1,490 세로 컷이며 상하좌우 크롭 금지 규격입니다. 영주는 뒷모습으로만 두어 얼굴이 드러나지 않게 했고, 탑과 깃발을 위쪽 여백에 두었습니다. 아래 수비병은 점처럼 작게 두고 곡창과 들판이 새벽빛을 받는지 확인하세요."
+    },
+    {
+      "id": "UP-CR-CE02",
+      "title": "[크랙 · 로판웹툰체 · LoRA 0.9] 몰락 영지 엔딩 CE02 · 북방의 영주",
+      "category": "로판웹툰체",
+      "shot": "full",
+      "ratio": "2:3 (1,005×1,490)",
+      "tags": ["영지엔딩_북방의영주", "업로드용", "크랙", "로판웹툰체", "몰락영지", "엔딩", "SR", "성벽", "야경"],
+      "body": `${ROFAN_HEAD}${C_YULIAN}. He stands on a repaired wall walk at night with one hand flat on the parapet and the mended shoulder turned toward the lens, and the liege beside him in a dark cloak, seen in three-quarter back view with his hood down. The lens waits a few paces along the walk at their shoulder height, and the vertical crop keeps both figures, the merlons and the drop beyond them, with sky above and stone below. Market lamps string along a lane below the wall and a single small Aspen banner stands on a short pole at the corner. Torchlight from brackets on the wall warms their shoulders while the valley goes blue and cold. ${C_LOCK} No lettering appears anywhere in the frame. ${ROFAN_TAIL}`,
+      "description": "엔딩 화면 전용 1,005×1,490 세로 컷이며 상하좌우 크롭 금지 규격입니다. 기사는 오른쪽 어깨 패드 수선 자국이 보이는 쪽으로 세우고, 영주는 옆에서 뒷모습으로 붙였습니다. 성벽 아래 시장 불빛이 너무 밝아 인물을 이기지 않도록 노출을 낮춰 잡으세요."
+    },
+    {
+      "id": "UP-CR-CE03",
+      "title": "[크랙 · 로판웹툰체 · LoRA 0.9] 몰락 영지 엔딩 CE03 · 변경백의 길",
+      "category": "로판웹툰체",
+      "shot": "upper",
+      "ratio": "2:3 (1,005×1,490)",
+      "tags": ["영지엔딩_변경백", "업로드용", "크랙", "로판웹툰체", "몰락영지", "엔딩", "R", "작위문서", "깃발"],
+      "body": `${ROFAN_HEAD}${C_MIRA}. She stands in front of the northern wall with a new deed unrolled in both hands and held open at chest height, her gaze level above the page. Above her the empire's banner flies from the highest staff, and the smaller Aspen banner hangs beneath it on the same wall. The camera is level with her chest a few steps away, and the portrait composition runs from her hair to her hem, with the gate tower above and the road below. Behind her a column of imperial horsemen rides past the gate in the dust, and the plum wool of her gown sits dark against the pale stone. Flat afternoon light, dust hanging in the air. ${C_LOCK} No lettering appears anywhere in the frame. ${ROFAN_TAIL}`,
+      "description": "엔딩 화면 전용 1,005×1,490 세로 컷이며 상하좌우 크롭 금지 규격입니다. 문서를 든 두 손과 둥근 금속테 안경이 이 컷의 중심이라 얼굴과 손 사이를 화면 중앙에 두세요. 뒤쪽 기병대는 흙먼지에 반쯤 가려지게 두어 인물과 겹치지 않게 했습니다."
+    },
+    {
+      "id": "UP-CR-CE04",
+      "title": "[크랙 · 로판웹툰체 · LoRA 0.9] 몰락 영지 엔딩 CE04 · 속국",
+      "category": "로판웹툰체",
+      "shot": "wide",
+      "ratio": "2:3 (1,005×1,490)",
+      "tags": ["영지엔딩_속국", "업로드용", "크랙", "로판웹툰체", "몰락영지", "엔딩", "R", "성문", "문장"],
+      "body": `${ROFAN_HEAD}${C_ISABEL}. She waits in front of a castle gate with two guards a pace behind her and their spears at rest, her signet ring turned to catch the light. A crest has been cut into one stretch of the wall above the gate, and two banners hang over the arch, one the empire's and one her own. The lens is set low on the approach road, and the vertical composition keeps the gate, the three figures and the carved crest, with sky above and paving below. Fresh chisel dust whitens the stone under the new carving, and a cart waits at the side of the road. Flat grey daylight on the wall, the gate passage falling into shadow. ${C_LOCK} No lettering appears anywhere in the frame. ${ROFAN_TAIL}`,
+      "description": "엔딩 화면 전용 1,005×1,490 세로 컷이며 상하좌우 크롭 금지 규격입니다. 성문과 두 깃발이 위쪽에, 인물이 아래쪽에 오는 낮은 앵글입니다. 새로 새긴 문장이 어느 쪽 성벽에 있는지와 호위 두 명의 창이 인물을 가리지 않는지 확인하세요."
+    },
+    {
+      "id": "UP-CR-CE05",
+      "title": "[크랙 · 로판웹툰체 · LoRA 0.9] 몰락 영지 엔딩 CE05 · 겨울을 넘긴 영지",
+      "category": "로판웹툰체",
+      "shot": "full",
+      "ratio": "2:3 (1,005×1,490)",
+      "tags": ["영지엔딩_겨울", "업로드용", "크랙", "로판웹툰체", "몰락영지", "엔딩", "N", "방책", "눈"],
+      "body": `${ROFAN_HEAD}${C_YULIAN}. He carries a filled grain sack on one shoulder along a market lane ringed by a palisade of sharpened stakes instead of a wall, the mended patch on his right shoulder turned toward the lens. The camera stands in the lane at waist height, and the portrait frame holds him, the stakes and the roofs beyond, with snow-laden eaves above and slush underfoot. Stalls of turnips and dried fish crowd the lane, a woman ties a cart to a post, and warm light shows in the windows of the houses that remain. Snow sits on the roofs and the light is thin and white. ${C_LOCK} No lettering appears anywhere in the frame. ${ROFAN_TAIL}`,
+      "description": "엔딩 화면 전용 1,005×1,490 세로 컷이며 상하좌우 크롭 금지 규격입니다. 성벽이 없는 영지라 말뚝 방책이 위쪽을 가로지르게 두고, 곡식 자루와 인물을 중앙에 세웠습니다. 눈이 쌓인 처마와 발밑 진눈깨비가 위아래 여백을 채우는지 확인하세요."
+    },
+    {
+      "id": "UP-CR-CE06",
+      "title": "[크랙 · 로판웹툰체 · LoRA 0.9] 몰락 영지 엔딩 CE06 · 멸망",
+      "category": "로판웹툰체",
+      "shot": "wide",
+      "ratio": "2:3 (1,005×1,490)",
+      "tags": ["영지엔딩_멸망", "업로드용", "크랙", "로판웹툰체", "몰락영지", "엔딩", "N", "회계실", "재"],
+      "body": `${ROFAN_HEAD}a burnt accounting room with no one in it. A desk has collapsed at one end, one ledger lies open across the floor with its last line empty, a candle stub has burnt down into a hardened pool, and a chair lies on its side. Ash drifts in the cold air and settles on the pages, and a broken shutter hangs from one hinge. The lens is placed high in a corner and tilted down, and the upright framing keeps the ledger and the fallen chair in the middle, with charred beams above and rubble below. Thin grey light from the broken shutter, everything else in cold shadow. ${C_LOCK} No lettering appears anywhere in the frame. ${ROFAN_TAIL}`,
+      "description": "엔딩 화면 전용 1,005×1,490 세로 컷이며 상하좌우 크롭 금지 규격입니다. 사람이 없는 컷이라 장부의 빈 마지막 줄이 화면 중앙에서 가장 밝게 읽혀야 합니다. 굳은 촛농과 넘어진 의자, 떠다니는 재가 서로 뭉개지지 않게 생성 뒤 확대해 확인하세요."
+    },
     // CRACK_CARDS_END
 ];
 
@@ -1347,7 +1472,7 @@ const UPLOAD_CHARACTERS = {
   },
   crack: {
     title: "크랙 업로드용",
-    summary: "B안 여사친 36컷 + C안 몰락 영지 42컷 · `{{img::}}` 슬롯 전량 · 1:1 중앙 안전영역"
+    summary: "B안 여사친 36컷 + C안 몰락 영지 42컷 · `{{img::}}` 슬롯 전량 · 1:1 중앙 안전영역 + 엔딩 이미지 12컷 · 2:3 세로(1,005×1,490) 크롭 금지"
   },
   x: {
     title: "X 업로드용",
