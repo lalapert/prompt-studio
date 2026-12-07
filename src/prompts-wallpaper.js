@@ -6,7 +6,8 @@
 // - 2:3 화보집은 시리즈 세트로 묶고 표정·포즈 디테일을 살린다.
 // - 예쁜선화 NOA·VERA·KIRA는 검정·흰색·시그니처 1색(cobalt-blue / emerald-green / crimson-red)만 쓴다.
 // - 로판웹툰체는 @irt_5433, irt_5433 style 규격으로 시작한다.
-// 총 40장: 모바일 9:16 15장 · PC·태블릿 16:9 11장 · 화보집 2:3 14장.
+// 전연령 40장: 모바일 9:16 15장 · PC·태블릿 16:9 11장 · 화보집 2:3 14장.
+// 성인 세트 12장(성인 토글 ON 전용): 모바일 9:16 4장 · PC·태블릿 16:9 4장 · 화보집 2:3 4장.
 
 const WALLPAPER_PURPOSES = {
   mobile: {
@@ -587,6 +588,189 @@ const WALLPAPER_CATALOG = {
         "resolution": "1200×1800",
         "tags": ["화보집", "2:3", "온실", "한겨울", "전신", "로판"],
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, the camera looks down from the upper walkway of a tall glasshouse, above her eye line and tilted gently down between the potted trees, her whole figure fits in the frame as she stops on the stone path and shakes snow from her grey wool cape with one gloved hand, her other hand holding a lantern low at her side, her face lifted at an angle with a small private smile, wearing a dark green walking dress with a high collar and a long coat over it, her black boots set together on the wet flags with a strip of stone below them, snow gathered on the glass roof and one potted camellia in bloom beside her, tasteful non-explicit framing, every garment stays fully in place and opaque, soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      }
+    ]
+  }
+};
+
+// ── 성인 배경화면 세트 (성인 토글 ON 전용) ────────────────────────────────
+// 화보·배경화면 페이지의 성인 토글을 켜면 이 세트만 보인다. 전연령 40장은 그대로 두고,
+// 같은 3규격(9:16·16:9·2:3)과 세트명 구조를 쓰되 L4~L6 수위 규칙(PROMPT_WRITING_RULES 7-1·7-5)을 따른다.
+// - 금지어 0건: nipples / areola / pussy / genitals / vulva / crotch / naked / nude / bralette / bustier / bandeau.
+// - 모든 카드에 물리적 가림 장치(covering her bust·팔 가로지르기·시트·뒷모습 전용)를 넣는다.
+// - 캐릭터별 전용 장면·포즈·소품: 세라=펜트하우스 스위트, 린=모텔 24시, 노아=코발트 아틀리에, 이브=궁정 부두아르.
+// - 판매용이라 네거티브 프롬프트는 쓰지 않는다.
+// 총 12장: 모바일 9:16 4장 · PC·태블릿 16:9 4장 · 화보집 2:3 4장.
+
+const WALLPAPER_ADULT_CHARACTERS = {
+  semireal: {
+    sera: WALLPAPER_CHARACTERS.semireal.sera,
+    rin: WALLPAPER_CHARACTERS.semireal.rin
+  },
+  prettyline: {
+    noa: WALLPAPER_CHARACTERS.prettyline.noa
+  },
+  rofan: {
+    eve: WALLPAPER_CHARACTERS.rofan.eve
+  }
+};
+
+const WALLPAPER_ADULT_CATALOG = {
+  "semireal": {
+    "sera": [
+      {
+        "id": "WP-SE-X01",
+        "title": "새벽 스위트 · 창가 벨벳 암체어 · 샴페인 쿠프 (모바일 9:16)",
+        "category": "성인 배경화면",
+        "setName": "세라 미드나이트 스위트 팩",
+        "purpose": "mobile",
+        "shot": "mobile",
+        "ratio": "9:16 (1080×1920)",
+        "resolution": "1080×1920",
+        "tags": ["성인", "배경화면", "유혹구도", "L4", "모바일", "9:16", "호텔", "새벽", "세트"],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial. The camera sits at her seated eye height two paces from the armchair and keeps her low in the picture, leaving generous upper negative space with the clean pale cornice and the ceiling above the window frame. An early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, framed from the crown of her head to mid-thigh as she sinks sideways into a deep wine-red velvet armchair with one knee hooked over the padded armrest and her other leg folded beneath her, a half-empty champagne coupe balanced on the arm beside her fingers, her weight on one hip so the black satin pulls across her waist, wearing a black satin bra with fine adjustable straps covering her bust and matching high-cut satin briefs, a long champagne silk robe fallen open off both shoulders and pooling over the chair back, her chin tipped up and her eyes sliding down to the lens with a slow, appraising half smile, the silver cross pendant swinging forward off her collarbone, a small silver tray of rings and earrings on the marble side table at her elbow with one discarded stiletto heel lying beside it, rain beading on the floor-to-ceiling glass behind her and the pre-dawn skyline cooling from indigo to grey, a folded newspaper slid half off the ottoman, the suite carpet still creased from the turndown, soft amber wall sconce light from the left and cold window blue along her bare shoulder."
+      },
+      {
+        "id": "WP-SE-X02",
+        "title": "펜트하우스 거실 · 시트를 두른 채 소파에 · 촛불 한 자루 (PC 16:9)",
+        "category": "성인 배경화면",
+        "setName": "세라 미드나이트 스위트 데스크",
+        "purpose": "desktop",
+        "shot": "wide",
+        "ratio": "16:9 (1920×1080)",
+        "resolution": "1920×1080",
+        "tags": ["성인", "배경화면", "유혹구도", "L5", "PC", "16:9", "호텔", "밤", "데스크"],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial. Wide cinematic framing across the shadowed living room of a penthouse suite at night, with the subject positioned on the right third leaving clean left desktop icon space, her body framed from the crown of her head to her knees. An early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, she sits sideways on the low linen sofa with both legs folded to one side and both feet tucked below her knees, a thick white hotel sheet wrapped from her armpits to her calves and tucked firmly above her chest and across her lap, one forearm pressed over the front of the sheet at her collarbone while her other hand turns the silver cross pendant between two fingers, her hair falling off the bare shoulder left uncovered, her head turned over that shoulder to the lens with a tired, level look, a single candle guttering on the black marble coffee table with her rings in a shallow dish beside it, a phone lying face down on the folded newspaper, a waiter's tray left on the ottoman with one glass still holding a finger of champagne, the long empty gallery wall and the pale rug carrying the left of the frame, floor-to-ceiling glass at her back holding the scattered city lights, cool blue night glass and one warm candle pool on her forearm."
+      },
+      {
+        "id": "WP-SE-X03",
+        "title": "커튼 앞 뒷모습 · 시트를 발치에 두고 전신 (화보집 2:3)",
+        "category": "성인 배경화면",
+        "setName": "세라 미드나이트 스위트 화보집",
+        "purpose": "photobook",
+        "shot": "full",
+        "ratio": "2:3 (1200×1800)",
+        "resolution": "1200×1800",
+        "tags": ["성인", "배경화면", "유혹구도", "L6", "화보집", "2:3", "호텔", "전신", "세트"],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial. The camera is set on a raised step behind her, a little above her eye line and tilted gently down along her back. An early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, her whole standing figure fits in the tall frame with clear space above her hair as she stands close to a floor-length curtain with her cheek almost against the fabric, seen strictly from behind with her bare back and bare round buttocks turned fully to the lens while the heavy curtain is drawn right across her front so nothing of her front is visible, one hand holding the curtain edge up at shoulder height, the other hand resting at her hip with the silver cross pendant looped around her fingers, the white sheet she dropped lying in a heap around her feet, her bare feet set apart on the cool marble floor with a strip of veined stone below them, the tall window and the grey pre-dawn light behind the curtain, one long shadow of her legs falling toward the lens, soft window light with a faint warm edge from the sconce behind."
+      }
+    ],
+    "rin": [
+      {
+        "id": "WP-RN-X01",
+        "title": "모텔 24시 · 헤드보드에 기대 · 네온 블라인드 (모바일 9:16)",
+        "category": "성인 배경화면",
+        "setName": "린 모텔 24시 팩",
+        "purpose": "mobile",
+        "shot": "mobile",
+        "ratio": "9:16 (1080×1920)",
+        "resolution": "1080×1920",
+        "tags": ["성인", "배경화면", "유혹구도", "L4", "모바일", "9:16", "모텔", "네온", "세트"],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial. The camera faces her at eye height from the foot of the bed and keeps her low in the picture, leaving generous upper negative space with the clean bare wall and the shadowed ceiling above the headboard. A woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, framed from the crown of her head to mid-thigh as she sits back against the wooden headboard with one knee raised and her other leg stretched out along the mattress, a cold bottle of beer resting on the raised knee with the cap loose on the sheet, wearing a black lace bra covering her bust and low charcoal satin shorts, an unbuttoned ochre work shirt hanging open off both shoulders with the sleeves shoved to the elbows, her head tipped back against the wood and her eyes on the lens with a flat, challenging smirk, the motel room behind her cut into stripes by a red VACANCY neon through the venetian blinds, a black full-face helmet with the visor up on the nightstand beside a key ring, a paper receipt and a chipped ashtray, her scuffed boots kicked off on the worn carpet, a crooked landscape print above the bed and a wall-mounted air conditioner rattling under the window, warm neon stripes across the wall and cold street light along her shoulder."
+      },
+      {
+        "id": "WP-RN-X02",
+        "title": "창턱 · 수건을 두른 채 라디에이터에 발을 걸고 (PC 16:9)",
+        "category": "성인 배경화면",
+        "setName": "린 모텔 24시 데스크",
+        "purpose": "desktop",
+        "shot": "wide",
+        "ratio": "16:9 (1920×1080)",
+        "resolution": "1920×1080",
+        "tags": ["성인", "배경화면", "유혹구도", "L5", "PC", "16:9", "모텔", "비", "데스크"],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial. Wide cinematic framing down the length of a roadside motel room, with the subject positioned on the right third leaving clean left desktop icon space, framed from the crown of her head to her knees. A woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, she stands at the window with her hip against the sill and one hand pushing a slat of the blind aside to look down at the parking lot, both bare feet flat on the worn carpet below the radiator, a thick grey motel towel wrapped under her arms from her armpits to mid-thigh and tucked above her chest, her other forearm crossed over the top edge of the towel, damp crimson hair pushed back off her forehead, her reflection a dark shape against the wet glass, her eyes cutting back to the lens with a tired, unimpressed stare, condensation running down the window past her shoulder and the idling bike under the lot light beyond it, the open bathroom door throwing a warm bar of light across the left of the frame, her leather jacket slung over the back of a cracked vinyl chair, an ice bucket sweating on the dresser beside a paper cup, a hair elastic and a ring left on the sill by her heel, cold blue night light with one warm bulb over her shoulder."
+      },
+      {
+        "id": "WP-RN-X03",
+        "title": "김 서린 욕실 · 뒷모습 전신 · 타일 벽에 손을 짚고 (화보집 2:3)",
+        "category": "성인 배경화면",
+        "setName": "린 모텔 24시 화보집",
+        "purpose": "photobook",
+        "shot": "full",
+        "ratio": "2:3 (1200×1800)",
+        "resolution": "1200×1800",
+        "tags": ["성인", "배경화면", "유혹구도", "L6", "화보집", "2:3", "모텔", "욕실", "세트"],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial. The camera stands in the bathroom doorway behind her, a little above her eye line and tilted gently down along her back. A woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, her whole standing figure fits in the frame as she faces the steamed mirror wall of the motel bathroom, seen strictly from behind with her bare back and bare round buttocks turned fully to the lens while the wet tile wall and a hanging towel hide her front, one hand braced flat on the tile and the other pushing her wet hair up from her neck, water running down between her shoulder blades, her bare feet set apart on the small hexagonal floor tiles with a strip of grey grout below them, the mirror grey with steam so nothing of her front is reflected, a chrome towel ring and a toothbrush glass on the shelf to her left, her dropped towel bundled on the floor beside her ankle, the open door behind the lens and the room's neon bleeding a thin red stripe under it, cold wet light with one warm stripe from the doorway."
+      }
+    ]
+  },
+  "prettyline": {
+    "noa": [
+      {
+        "id": "WP-NO-X01",
+        "title": "코발트 아틀리에 · 물감 묻은 드롭 천 위 · 붓을 귀에 꽂고 (모바일 9:16)",
+        "category": "성인 배경화면",
+        "setName": "노아 코발트 아틀리에 팩",
+        "purpose": "mobile",
+        "shot": "mobile",
+        "ratio": "9:16 (1080×1920)",
+        "resolution": "1080×1920",
+        "tags": ["성인", "배경화면", "유혹구도", "L4", "모바일", "9:16", "아틀리에", "코발트", "세트"],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, the camera faces her at eye height a step from the floor platform and keeps her low in the picture, leaving generous upper negative space with the clean white paper wall and the top edge of a leaning canvas above her, framed from the crown of her head to mid-thigh as she kneels back on a paint-flecked white drop sheet with her thighs pressed together and her weight on one hand, wearing a black bra covering her bust and black high-waist briefs, an oversized white studio shirt open off both shoulders and hanging down her back, a slim cobalt-blue paintbrush tucked behind one ear and a cobalt-blue smear drying across the back of her painting hand, her chin lifted and her eyes on the lens with a cool, level stare, the drawn studio behind her holding an easel tipped against the wall, a jam jar of cobalt-blue brushes with the bristles fanned, a palette knife and a fan of crumpled sketches across the paper floor, a roll of masking tape standing on end at her knee, the whole palette kept to black, white, silver and cobalt-blue, flat white daylight, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "WP-NO-X02",
+        "title": "화이트 아틀리에 파티션 뒤 · 시트를 두르고 (PC 16:9)",
+        "category": "성인 배경화면",
+        "setName": "노아 코발트 아틀리에 데스크",
+        "purpose": "desktop",
+        "shot": "wide",
+        "ratio": "16:9 (1920×1080)",
+        "resolution": "1920×1080",
+        "tags": ["성인", "배경화면", "유혹구도", "L5", "PC", "16:9", "아틀리에", "파티션", "데스크"],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, wide cinematic framing across the length of a white studio, with the subject positioned on the right third leaving clean left desktop icon space, framed from the crown of her head to her knees, she steps out from behind a folding paper screen with her shoulder and head past its edge and her hip against the panel, a thick white sheet wrapped from her armpits to her knees and tucked above her chest, one forearm pressed across the front of the sheet, her hair falling over one bent shoulder, her cheek turned to the lens with a small flat smile, the screen drawn in thin black outlines with a paper hinge and a cobalt-blue tack holding one flap, the left of the frame filled with a leaning stack of blank canvases, three cobalt-blue paint tins with one lid off, a wooden stool holding a folded smock and a long strip of cobalt-blue tape running across the paper floor, flat white daylight, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "WP-NO-X03",
+        "title": "코발트 스툴 · 흘러내린 힐 한 짝 · 전신 (화보집 2:3)",
+        "category": "성인 배경화면",
+        "setName": "노아 코발트 아틀리에 화보집",
+        "purpose": "photobook",
+        "shot": "full",
+        "ratio": "2:3 (1200×1800)",
+        "resolution": "1200×1800",
+        "tags": ["성인", "배경화면", "유혹구도", "L4", "화보집", "2:3", "아틀리에", "전신", "세트"],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, the camera looks down from a low stepladder, above her eye line and tilted gently down across the white studio floor, her whole figure fits in the frame as she sits on a low black stool with both legs extending clearly below the seat and her ankles crossed, wearing a black bra covering her bust and matching black briefs, a sheer white shirt hanging open off her shoulders with the sleeves rolled once, a single cobalt-blue ribbon knotted at her throat with the ends hanging down her front, her hands folded over one knee and her chin turned up to the lens with a narrow smile, one cobalt-blue high heel dangling from her toes and the other set flat on the paper floor with a strip of drawn ground below it, a canvas on an easel turned away behind her, cobalt-blue pencil shavings scattered across the floor, a metal ruler and an eraser pushed against the stool leg, flat white daylight, limited monochrome and cobalt-blue color palette."
+      }
+    ]
+  },
+  "rofan": {
+    "eve": [
+      {
+        "id": "WP-EV-X01",
+        "title": "궁정 부두아르 · 화장대 앞 · 뜯은 편지를 무릎에 (모바일 9:16)",
+        "category": "성인 배경화면",
+        "setName": "이브 버건디 부두아르 팩",
+        "purpose": "mobile",
+        "shot": "mobile",
+        "ratio": "9:16 (1080×1920)",
+        "resolution": "1080×1920",
+        "tags": ["성인", "배경화면", "유혹구도", "L4", "모바일", "9:16", "부두아르", "로판", "세트"],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, the camera sits at her seated eye height beside the vanity table and keeps her low in the picture, leaving generous upper negative space with the clean dark canopy and the top of the brocade drapes above her, framed from the crown of her head to mid-thigh as she sits sideways on the velvet bench with both legs extending clearly below the seat and both feet on the fur rug, one hand lifting a pearl-handled brush to her waves and the other holding an opened letter against her knee, wearing a deep burgundy silk bra covering her bust and matching silk briefs, a long ivory lace dressing gown fallen open off both shoulders and trailing over the bench, her head turned over one shoulder to the lens with a slow, knowing smile, three candles burning on the vanity with wax spilled across the wood, a jewel casket standing open beside a hairpin tray, a ribbon-tied bundle of letters sliding off the table edge, a wine glass with a fingerprint on the rim and a tipped stool at the far end, the tall arched window behind her showing the dark garden, warm candlelight with a cool blue edge from the window, soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "WP-EV-X02",
+        "title": "대리석 욕실 · 시트를 두르고 촛대 곁에 (PC 16:9)",
+        "category": "성인 배경화면",
+        "setName": "이브 버건디 부두아르 데스크",
+        "purpose": "desktop",
+        "shot": "wide",
+        "ratio": "16:9 (1920×1080)",
+        "resolution": "1920×1080",
+        "tags": ["성인", "배경화면", "유혹구도", "L5", "PC", "16:9", "욕실", "로판", "데스크"],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, wide cinematic framing down a marble bathing chamber, with the subject positioned on the right third leaving clean left desktop icon space, framed from the crown of her head to her knees, she sits on the rim of the sunken bath with her calves hanging into the water and both feet breaking the surface below her knees, a thick ivory sheet wrapped from her armpits to her hips and tucked above her chest and across her lap, one forearm pressed over the front of the sheet at her collarbone, the other hand trailing two fingers through the water, steam curling off the surface behind her and beading on the fluted columns, a five-branch candelabra standing on the left of the frame with folded linen stacked on a carved stool and a copper ewer beside it, her chin lifted and her eyes level on the lens with a faint, patient smile, the velvet choker at her throat, one earring left on the ledge beside her hip, warm candlelight on the marble and cold moonlight through the high arched window, soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "WP-EV-X03",
+        "title": "달빛 발코니 · 시트를 가슴 앞으로 당긴 뒷모습 (화보집 2:3)",
+        "category": "성인 배경화면",
+        "setName": "이브 버건디 부두아르 화보집",
+        "purpose": "photobook",
+        "shot": "full",
+        "ratio": "2:3 (1200×1800)",
+        "resolution": "1200×1800",
+        "tags": ["성인", "배경화면", "유혹구도", "L6", "화보집", "2:3", "발코니", "달빛", "세트"],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, the camera stands on the balcony stair above her eye line and tilted gently down along her back, her whole figure fits in the tall frame as she stands at the stone balustrade facing the dark garden, seen strictly from behind with her bare back and bare round buttocks turned fully to the lens, an ivory sheet pulled up in front of her chest with both hands so the fabric hangs down her front and out of sight below the rail, one bare shoulder lifted and her head turned a fraction toward the stars, her bare feet set together on the stone flags with a strip of stone below them, a single lit window behind her throwing a warm rectangle across the balustrade, a tipped-over wine glass and a folded fan on the rail beside her hand, the garden lying in blue-dark shadow below with the hedge maze barely readable, soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
       }
     ]
   }

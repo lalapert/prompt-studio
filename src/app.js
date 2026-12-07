@@ -283,13 +283,22 @@ function isWallpaperPage() {
   return state.page === "wallpaper";
 }
 
+// 화보·배경화면 페이지는 전연령 40장과 성인 세트 12장을 성인 토글로 나눠 보여 준다.
+function getWallpaperCatalog() {
+  return state.adult ? WALLPAPER_ADULT_CATALOG : WALLPAPER_CATALOG;
+}
+
+function getWallpaperCharacters() {
+  return state.adult ? WALLPAPER_ADULT_CHARACTERS : WALLPAPER_CHARACTERS;
+}
+
 function getWallpaperSections(style = state.style) {
-  const groups = WALLPAPER_CATALOG[style];
+  const groups = getWallpaperCatalog()[style];
   if (!groups) return {};
   const sections = {};
   for (const [id, list] of Object.entries(groups)) {
     if (!list.length) continue;
-    const meta = WALLPAPER_CHARACTERS[style]?.[id] ?? {};
+    const meta = getWallpaperCharacters()[style]?.[id] ?? {};
     const sets = [...new Set(list.map(card => card.setName))];
     sections[id] = {
       title: `${meta.title ?? id} · ${list.length}장`,
@@ -303,7 +312,7 @@ function getWallpaperSections(style = state.style) {
 }
 
 function getWallpaperPrompts(style = state.style, section = state.section) {
-  return WALLPAPER_CATALOG[style]?.[section] ?? [];
+  return getWallpaperCatalog()[style]?.[section] ?? [];
 }
 
 function workId(title) {
@@ -533,7 +542,7 @@ function getActiveRecipe() {
 }
 
 function checkKey(promptId) {
-  if (isWallpaperPage()) return `wp_${state.style}_${state.section}_${promptId}`;
+  if (isWallpaperPage()) return `wp_${state.adult ? "adult_" : ""}${state.style}_${state.section}_${promptId}`;
   const prefix = state.adult ? (state.serinOnly ? "serin:" : "adult:") : (state.serinOnly ? "gserin:" : "");
   return `${prefix}${state.section}_${state.style}_${promptId}`;
 }
@@ -546,6 +555,10 @@ function setAdultMode(adult) {
   state.filter = "all";
   writeStored(STORAGE_KEYS.adult, adult);
   renderAll();
+  if (isWallpaperPage()) {
+    showToast(adult ? "성인 배경화면 세트만 표시합니다." : "전연령 배경화면 카드만 표시합니다.");
+    return;
+  }
   showToast(adult ? "성인 프롬프트만 표시합니다." : "일반 프롬프트만 표시합니다.");
 }
 
@@ -585,7 +598,7 @@ function renderAdultToggle() {
 
 function getVisibleStyles() {
   if (isWallpaperPage()) {
-    return Object.keys(WALLPAPER_CATALOG).filter(style => Object.keys(getWallpaperSections(style)).length > 0);
+    return Object.keys(getWallpaperCatalog()).filter(style => Object.keys(getWallpaperSections(style)).length > 0);
   }
   if (state.adult && state.serinOnly) return SERIN_STYLES;
   return Object.keys(STYLE_RECIPES).filter(style => Object.keys(getSections(style)).length > 0);
@@ -713,17 +726,19 @@ function renderNavigation(sections) {
 
 function renderWallpaperHeader(section) {
   const recipe = STYLE_RECIPES[state.style];
-  const meta = WALLPAPER_CHARACTERS[state.style]?.[state.section] ?? {};
+  const meta = getWallpaperCharacters()[state.style]?.[state.section] ?? {};
   const cards = getWallpaperPrompts();
   const sets = [...new Set(cards.map(card => card.setName))];
   const badge = document.getElementById("active-style-badge");
-  badge.textContent = `${recipe.label} · 화보`;
-  badge.className = "rounded-md bg-amber-500/15 border border-amber-500/30 px-2 py-0.5 text-[11px] font-bold text-amber-300";
-  document.getElementById("active-section-title").textContent = `${meta.title ?? state.section} 화보·배경화면`;
+  badge.textContent = state.adult ? `${recipe.label} · 성인 화보` : `${recipe.label} · 화보`;
+  badge.className = state.adult
+    ? "rounded-md bg-rose-500/15 border border-rose-500/30 px-2 py-0.5 text-[11px] font-bold text-rose-300"
+    : "rounded-md bg-amber-500/15 border border-amber-500/30 px-2 py-0.5 text-[11px] font-bold text-amber-300";
+  document.getElementById("active-section-title").textContent = `${meta.title ?? state.section} ${state.adult ? "성인 " : ""}화보·배경화면`;
   const description = document.getElementById("active-section-desc");
-  description.textContent = `${meta.summary ?? ""} · ${cards.length}장 · 추천 세트 ${sets.length}개 (${sets.join(", ")})`;
+  description.textContent = `${meta.summary ?? ""} · ${cards.length}장 · 추천 세트 ${sets.length}개 (${sets.join(", ")})${state.adult ? " · 성인 L4~L6 세트" : ""}`;
   description.hidden = false;
-  document.getElementById("mobile-active-label").textContent = `화보·배경화면 · ${meta.title ?? state.section}`;
+  document.getElementById("mobile-active-label").textContent = `${state.adult ? "성인 " : ""}화보·배경화면 · ${meta.title ?? state.section}`;
   document.getElementById("recipe-enhance-badge").hidden = true;
   const switchBanner = document.getElementById("anime-switch-banner");
   if (switchBanner) switchBanner.hidden = true;
@@ -735,7 +750,9 @@ function renderWallpaperHeader(section) {
       <div class="text-xs font-medium text-slate-100 mt-0.5 break-all">${it.v}</div>
     </div>
   `).join("");
-  document.getElementById("recipe-tip").textContent = `${section?.tip ?? ""} 판매용 카드라 네거티브 프롬프트는 쓰지 않습니다. 잠금화면·바탕화면은 인물이 위젯·아이콘 자리를 비우도록 구도를 잡았습니다.`;
+  document.getElementById("recipe-tip").textContent = state.adult
+    ? `${section?.tip ?? ""} 성인 세트는 L4~L6 규칙(물리적 가림 장치 필수·금지어 0건)을 따르고, 판매용이라 네거티브 프롬프트는 쓰지 않습니다. 위젯·아이콘 자리는 비워 두었습니다.`
+    : `${section?.tip ?? ""} 판매용 카드라 네거티브 프롬프트는 쓰지 않습니다. 잠금화면·바탕화면은 인물이 위젯·아이콘 자리를 비우도록 구도를 잡았습니다.`;
   document.getElementById("recipe-negative").hidden = true;
   document.getElementById("recipe-negative-text").textContent = "";
 }
@@ -922,8 +939,8 @@ function deleteCustomPrompt(id) {
   showToast("추가했던 프롬프트를 삭제했습니다.");
 }
 
-function wallpaperCounts() {
-  const cards = Object.values(WALLPAPER_CATALOG).flatMap(groups => Object.values(groups).flat());
+function wallpaperCounts(catalog = getWallpaperCatalog()) {
+  const cards = Object.values(catalog).flatMap(groups => Object.values(groups).flat());
   return {
     total: cards.length,
     mobile: cards.filter(card => card.purpose === "mobile").length,
@@ -944,7 +961,7 @@ function renderPageChrome() {
   const count = document.getElementById("wallpaper-banner-count");
   if (count) {
     const totals = wallpaperCounts();
-    count.textContent = `전체 ${totals.total}장 · 모바일 9:16 ${totals.mobile}장 · PC·태블릿 16:9 ${totals.desktop}장 · 화보집 2:3 ${totals.photobook}장 · 추천 세트 ${totals.sets}개`;
+    count.textContent = `${state.adult ? "성인 세트 " : ""}전체 ${totals.total}장 · 모바일 9:16 ${totals.mobile}장 · PC·태블릿 16:9 ${totals.desktop}장 · 화보집 2:3 ${totals.photobook}장 · 추천 세트 ${totals.sets}개`;
   }
   document.getElementById("progress-title").textContent = wallpaper ? "팩 구성 · 체크 현황" : "수집 · 체크 현황";
   document.getElementById("stat-closeup-label").textContent = wallpaper ? "모바일 9:16" : "클로즈업";
@@ -955,7 +972,9 @@ function renderPageChrome() {
   const sidebarNote = document.getElementById("wallpaper-sidebar-note");
   if (sidebarNote) sidebarNote.hidden = !wallpaper;
   document.getElementById("progress-tip").innerHTML = wallpaper
-    ? "카드 오른쪽 위 <strong class=\"text-slate-200\">🎁 세트명</strong>으로 시리즈를 묶어 팔 수 있습니다. 위젯·아이콘 자리는 비워 두었고, 체크박스로 실제로 뽑은 컷을 표시해 두세요."
+    ? (state.adult
+      ? "성인 세트는 카드마다 <strong class=\"text-slate-200\">L4(란제리)·L5(가린 알몸)·L6(뒷모습)</strong> 중 하나의 레벨과 물리적 가림 장치가 들어 있습니다. 위젯·아이콘 자리는 비워 두었고, 체크박스로 실제로 뽑은 컷을 표시해 두세요."
+      : "카드 오른쪽 위 <strong class=\"text-slate-200\">🎁 세트명</strong>으로 시리즈를 묶어 팔 수 있습니다. 위젯·아이콘 자리는 비워 두었고, 체크박스로 실제로 뽑은 컷을 표시해 두세요.")
     : "팁: 좌측 사이드바에서 <strong class=\"text-slate-200\">+ 새 프롬프트 직접 추가</strong>를 누르면 현재 탭에 나만의 프롬프트를 저장할 수 있습니다.";
 }
 
@@ -974,6 +993,7 @@ function renderWallpaperPrompts() {
     const key = checkKey(item.id);
     const isChecked = !!state.checked[key];
     const purpose = WALLPAPER_PURPOSES[item.purpose] ?? { label: item.purpose, short: item.purpose, note: "" };
+    const level = (item.tags || []).find(tag => /^L[456]$/.test(tag));
     return `
       <article class="rounded-2xl border transition-all flex flex-col justify-between p-4 ${isChecked ? 'border-emerald-500/40 bg-emerald-950/15' : 'border-amber-500/15 bg-surface-900/90 hover:border-amber-400/40'}">
         <div>
@@ -984,6 +1004,7 @@ function renderWallpaperPrompts() {
               <div>
                 <div class="flex flex-wrap items-center gap-1.5 mb-1">
                   <span class="font-mono text-[11px] font-bold text-slate-400">${escapeHtml(item.id)}</span>
+                  ${level ? `<span class="rounded-md bg-rose-500/15 border border-rose-500/30 px-1.5 py-0.5 text-[10px] font-bold text-rose-300">성인 ${escapeHtml(level)}</span>` : ""}
                   <span class="rounded-md bg-amber-500/15 border border-amber-500/30 px-1.5 py-0.5 text-[10px] font-bold text-amber-300">${escapeHtml(purpose.short)}</span>
                   <span class="rounded-md bg-surface-800 px-1.5 py-0.5 text-[10px] text-slate-300">${escapeHtml(item.ratio)}</span>
                   <span class="rounded-md bg-surface-800 px-1.5 py-0.5 text-[10px] text-slate-300">해상도 ${escapeHtml(item.resolution)}</span>
@@ -1148,8 +1169,8 @@ function copyText(text, successMessage) {
 function exportPrompts() {
   const list = getFilteredPrompts();
   if (isWallpaperPage()) {
-    const meta = WALLPAPER_CHARACTERS[state.style]?.[state.section] ?? {};
-    const heading = `화보·배경화면 · ${meta.title ?? state.section}`;
+    const meta = getWallpaperCharacters()[state.style]?.[state.section] ?? {};
+    const heading = `${state.adult ? "성인 " : ""}화보·배경화면 · ${meta.title ?? state.section}`;
     const lines = [`# ${heading} (${list.length}장)`, ""];
     for (const item of list) {
       lines.push(`### [${item.id}] ${item.title} · ${item.setName} · ${item.ratio} ${item.resolution}`, item.body, "");
@@ -1157,7 +1178,7 @@ function exportPrompts() {
     const blob = new Blob([lines.join("\n")], { type: "text/plain;charset=utf-8" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
-    a.href = url; a.download = `wallpaper_${state.style}_${state.section}_prompts.txt`;
+    a.href = url; a.download = `wallpaper_${state.adult ? "adult_" : ""}${state.style}_${state.section}_prompts.txt`;
     document.body.appendChild(a); a.click(); document.body.removeChild(a); URL.revokeObjectURL(url);
     showToast(`${list.length}장을 TXT로 저장했습니다.`);
     return;

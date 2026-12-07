@@ -3208,6 +3208,104 @@ test('화보·배경화면 카탈로그는 100% 오리지널 OC 40장 · 3규격
   }
 });
 
+test('화보·배경화면 성인 세트는 L4~L6 12장 · 3규격 · 가림 장치 · 금지어 0건이다', async () => {
+  const files = await readdir(dist);
+  const name = files.find(file => file.startsWith('prompts-wallpaper.') && file.endsWith('.js'));
+  assert.ok(name, 'prompts-wallpaper 번들이 있어야 한다');
+  const source = await readFile(new URL(name, dist), 'utf8');
+  const { WALLPAPER_CATALOG, WALLPAPER_CHARACTERS, WALLPAPER_PURPOSES, WALLPAPER_ADULT_CATALOG, WALLPAPER_ADULT_CHARACTERS } = new Function(
+    source + '; return { WALLPAPER_CATALOG, WALLPAPER_CHARACTERS, WALLPAPER_PURPOSES, WALLPAPER_ADULT_CATALOG, WALLPAPER_ADULT_CHARACTERS };'
+  )();
+
+  const cards = Object.entries(WALLPAPER_ADULT_CATALOG).flatMap(([style, groups]) =>
+    Object.entries(groups).flatMap(([character, list]) => list.map(card => ({ ...card, style, character }))));
+  const generalIds = new Set(Object.values(WALLPAPER_CATALOG)
+    .flatMap(groups => Object.values(groups).flat())
+    .map(card => card.id));
+  const forbidden = /\b(?:nipples?|areola|pussy|genitals?|genitalia|vulva|crotch|naked|nude|bralette|bustier|bandeau)\b/i;
+  const cover = /covering her (?:chest|bust)|forearms? (?:pressed|crossed|folded)|both arms[^.]*over her chest|seen strictly from behind|wrapped from her armpits|tucked above her chest/i;
+  const feet = /\b(?:feet|foot|boots|shoes|heels|toes|sneakers)\b/i;
+  const purposes = {};
+  const levels = { L4: 0, L5: 0, L6: 0 };
+  const ids = new Set();
+  const sets = new Set();
+
+  for (const card of cards) {
+    assert.ok(!ids.has(card.id), `중복 ID ${card.id}`);
+    assert.ok(!generalIds.has(card.id), `전연령 카드와 ID 충돌 ${card.id}`);
+    ids.add(card.id);
+    sets.add(card.setName);
+    for (const field of ['id', 'title', 'category', 'setName', 'purpose', 'ratio', 'resolution', 'body']) {
+      assert.ok(card[field], `${card.id} ${field} 누락`);
+    }
+    assert.ok(Array.isArray(card.tags) && card.tags.length > 0, `${card.id} 태그 누락`);
+    purposes[card.purpose] = (purposes[card.purpose] ?? 0) + 1;
+    assert.equal(card.ratio, WALLPAPER_PURPOSES[card.purpose].ratio, `${card.id} 비율 불일치`);
+    assert.equal(card.resolution, WALLPAPER_PURPOSES[card.purpose].resolution, `${card.id} 해상도 불일치`);
+
+    // 성인 카드 규칙: 금지어 0건 · 물리적 가림 장치 필수 · 레벨 태그 단일 · 유혹구도
+    const banned = card.body.match(forbidden);
+    assert.equal(banned, null, `${card.id} 금지어 ${banned?.[0]}`);
+    assert.ok(cover.test(card.body), `${card.id} 물리적 가림 장치 누락`);
+    const cardLevels = card.tags.filter(tag => /^L[456]$/.test(tag));
+    assert.equal(cardLevels.length, 1, `${card.id} 레벨 태그는 하나`);
+    levels[cardLevels[0]]++;
+    assert.ok(card.tags.includes('유혹구도'), `${card.id} 유혹구도 태그 누락`);
+    assert.ok(card.tags.includes('성인'), `${card.id} 성인 태그 누락`);
+    assert.ok(!/tasteful non-explicit/i.test(card.body), `${card.id} 전연령 잠금 문구가 들어 있다`);
+
+    // 규격별 구도 · 화풍 머리말 · 캐릭터 DNA 원문
+    if (card.purpose === 'mobile') assert.match(card.body, /generous upper negative space/i, `${card.id} 모바일 상단 여백 구도 누락`);
+    if (card.purpose === 'desktop') {
+      assert.match(card.body, /wide cinematic framing/i, `${card.id} 와이드 구도 누락`);
+      assert.match(card.body, /right third/i, `${card.id} 오른쪽 3분의 1 구도 누락`);
+      assert.match(card.body, /clean left desktop icon space/i, `${card.id} 왼쪽 아이콘 자리 누락`);
+    }
+    if (card.purpose === 'photobook') {
+      assert.match(card.ratio, /^2:3/, `${card.id} 화보집 비율`);
+      assert.match(card.body, feet, `${card.id} 화보집 발·신발 묘사 누락`);
+    }
+    if (card.style === 'semireal') {
+      assert.match(card.body, /^NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial\./, `${card.id} 반실사 헤더`);
+      if (card.shot === 'full') assert.match(card.body, /above her eye line and tilted gently down/, `${card.id} 반실사 전신 하이앵글 누락`);
+    }
+    if (card.style === 'prettyline') assert.match(card.body, /^masterpiece, very aesthetic, clean Japanese anime ink lineart illustration/, `${card.id} 예쁜선화 헤더`);
+    if (card.style === 'rofan') {
+      assert.match(card.body, /^@irt_5433, irt_5433 style, soft rofan manhwa illustration/, `${card.id} 로판 헤더`);
+      assert.match(card.body, /soft rofan manhwa rendering with warm gradient tones, clean expressive linework\.$/, `${card.id} 로판 테일`);
+    }
+    const dna = WALLPAPER_CHARACTERS[card.style][card.character].dna;
+    assert.ok(
+      card.body.includes(dna) || card.body.includes(dna[0].toUpperCase() + dna.slice(1)),
+      `${card.id} 캐릭터 DNA 원문 누락`
+    );
+  }
+
+  assert.equal(cards.length, 12, '성인 배경화면 세트는 12장');
+  assert.deepEqual(purposes, { mobile: 4, desktop: 4, photobook: 4 });
+  assert.deepEqual(levels, { L4: 5, L5: 4, L6: 3 });
+  assert.equal(sets.size, 12, `추천 세트는 12개 (${sets.size})`);
+
+  const characters = Object.entries(WALLPAPER_ADULT_CATALOG)
+    .flatMap(([style, groups]) => Object.keys(groups).map(character => `${style}.${character}`))
+    .sort();
+  assert.deepEqual(characters, ['prettyline.noa', 'rofan.eve', 'semireal.rin', 'semireal.sera']);
+  for (const key of characters) {
+    const [style, character] = key.split('.');
+    assert.ok(WALLPAPER_ADULT_CHARACTERS[style]?.[character]?.title, `${key} 캐릭터 메타 누락`);
+    assert.equal(WALLPAPER_ADULT_CHARACTERS[style][character].dna, WALLPAPER_CHARACTERS[style][character].dna, `${key} DNA가 전연령 카드와 다르다`);
+  }
+
+  // 예쁜선화 성인 카드도 노아의 흑·백·실버·코발트 3색 규칙을 지킨다.
+  const neutral = /\b(?:black|white|silver|grey|gray|charcoal|monochrome|paper-white|porcelain)\b/gi;
+  const otherColors = /\b(?:red|pink|gold|golden|amber|rosy|rose|purple|violet|yellow|orange|brown|magenta|scarlet|ruby|green|azure|teal|cyan|lavender|lilac|peach|coral|beige|tan|bronze|copper|maroon|wine|burgundy|plum|indigo|turquoise|mint|cream|ivory|sapphire|topaz|olive|khaki|navy|auburn|chestnut|honey|blue)\b/gi;
+  for (const card of WALLPAPER_ADULT_CATALOG.prettyline.noa) {
+    const body = card.body.replace(/cobalt-blue/gi, ' ').replace(/cobalt/gi, ' ').replace(neutral, ' ');
+    const leftovers = [...new Set([...body.matchAll(otherColors)].map(match => match[0].toLowerCase()))];
+    assert.deepEqual(leftovers, [], `${card.id} 시그니처 밖 색상 단어: ${leftovers.join(', ')}`);
+  }
+});
+
 test('화보·배경화면 탭에서 3규격 필터·세트·복사가 동작하고 카탈로그로 돌아온다', async t => {
   const files = await readdir(dist);
   const name = files.find(file => file.startsWith('prompts-wallpaper.') && file.endsWith('.js'));
@@ -3245,7 +3343,9 @@ test('화보·배경화면 탭에서 3규격 필터·세트·복사가 동작하
   assert.equal(await page.locator('#stat-full').innerText(), '1');
   assert.equal(await page.locator('#wallpaper-banner').isVisible(), true);
   assert.match(await page.locator('#wallpaper-banner-count').innerText(), /전체 40장 · 모바일 9:16 15장 · PC·태블릿 16:9 11장 · 화보집 2:3 14장/);
-  assert.equal(await page.locator('#adult-toggle').isVisible(), false);
+  assert.equal(await page.locator('#adult-toggle').isVisible(), true);
+  assert.equal(await page.locator('#adult-toggle').getAttribute('aria-checked'), 'false');
+  assert.equal(await page.locator('#serin-toggle').isVisible(), false);
   assert.equal(await page.locator('#quick-actions').isVisible(), false);
   assert.equal(await page.locator('#recipe-negative').isVisible(), false);
 
@@ -3282,6 +3382,63 @@ test('화보·배경화면 탭에서 3규격 필터·세트·복사가 동작하
   assert.deepEqual(errors, []);
 });
 
+test('화보·배경화면 성인 토글을 켜면 성인 세트만 보이고 다시 전연령 40장으로 돌아온다', async t => {
+  const files = await readdir(dist);
+  const name = files.find(file => file.startsWith('prompts-wallpaper.') && file.endsWith('.js'));
+  const source = await readFile(new URL(name, dist), 'utf8');
+  const { WALLPAPER_ADULT_CATALOG } = new Function(source + '; return { WALLPAPER_ADULT_CATALOG };')();
+
+  const context = await openContext(t);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  await page.goto(url);
+  await page.locator('#wallpaper-toggle').click();
+  await page.locator('#active-section-title').filter({ hasText: '화보·배경화면' }).waitFor();
+  assert.equal(await page.locator('#adult-toggle').isVisible(), true);
+  assert.equal(await page.locator('#prompt-grid article').count(), 4);
+
+  await page.locator('#adult-toggle').click();
+  await page.locator('#active-section-title').filter({ hasText: '성인 화보·배경화면' }).waitFor();
+  assert.equal(await page.locator('#adult-toggle').getAttribute('aria-checked'), 'true');
+  assert.equal(await page.locator('#active-section-title').innerText(), '세라 (SERA) 성인 화보·배경화면');
+  assert.equal(await page.locator('#active-style-badge').innerText(), '반실사 (NijiSIS) · 성인 화보');
+  assert.match(await page.locator('#active-section-desc').innerText(), /3장 · 추천 세트 3개/);
+  assert.match(await page.locator('#wallpaper-banner-count').innerText(), /성인 세트 전체 12장 · 모바일 9:16 4장 · PC·태블릿 16:9 4장 · 화보집 2:3 4장/);
+  assert.equal(await page.locator('#prompt-grid article').count(), 3);
+  assert.deepEqual(await page.locator('#style-picker button').allInnerTexts(), ['반실사 (NijiSIS)', '예쁜선화', '로판웹툰체']);
+  assert.deepEqual(await page.locator('#actor-picker button').allInnerTexts(), ['세라 (SERA) · 3장', '린 (RIN) · 3장']);
+  assert.deepEqual(await page.locator('#filter-pills button').allInnerTexts(), [
+    '전체 (3)', '모바일 9:16 (1)', 'PC·태블릿 16:9 (1)', '화보집 2:3 (1)'
+  ]);
+  assert.match(await page.locator('#prompt-grid article').first().innerText(), /성인 L4/);
+  assert.equal(await page.locator('#wallpaper-banner').isVisible(), true);
+  assert.equal(await page.locator('#serin-toggle').isVisible(), false);
+
+  await page.locator('#prompt-grid article').first().getByRole('button', { name: '복사', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, WALLPAPER_ADULT_CATALOG.semireal.sera[0].body);
+  await page.locator('#prompt-grid article input[type="checkbox"]').first().check();
+  assert.equal(await page.locator('#collected-count').innerText(), '1');
+
+  // 성인 모드 상태도 새로고침 후 남는다.
+  await page.reload();
+  await page.locator('#active-section-title').filter({ hasText: '성인 화보·배경화면' }).waitFor();
+  assert.equal(await page.locator('#adult-toggle').getAttribute('aria-checked'), 'true');
+  assert.equal(await page.locator('#prompt-grid article').count(), 3);
+
+  await page.locator('#style-picker button[value="rofan"]').click();
+  await page.waitForFunction(() => document.querySelector('#active-section-title').textContent === '이브 (EVE) 성인 화보·배경화면');
+  assert.equal(await page.locator('#prompt-grid article').count(), 3);
+
+  await page.locator('#adult-toggle').click();
+  await page.waitForFunction(() => document.querySelector('#active-section-title').textContent === '이브 (EVE) 화보·배경화면');
+  assert.equal(await page.locator('#adult-toggle').getAttribute('aria-checked'), 'false');
+  assert.equal(await page.locator('#prompt-grid article').count(), 4);
+  assert.match(await page.locator('#wallpaper-banner-count').innerText(), /전체 40장 · 모바일 9:16 15장/);
+  assert.deepEqual(errors, []);
+});
+
 test('모바일에서도 화보·배경화면 탭으로 들어가 카드를 본다', async t => {
   const context = await browser.newContext({ viewport: { width: 390, height: 844 } });
   t.after(() => context.close());
@@ -3294,6 +3451,14 @@ test('모바일에서도 화보·배경화면 탭으로 들어가 카드를 본�
   assert.equal(await page.locator('#prompt-grid article').count(), 4);
   assert.equal(await page.locator('#stat-closeup-label').innerText(), '모바일 9:16');
   assert.match(await page.locator('#wallpaper-banner-count').innerText(), /전체 40장/);
+  assert.equal(await page.locator('#adult-toggle-mobile').isVisible(), true);
+  await page.locator('#adult-toggle-mobile').click();
+  await page.waitForFunction(() => document.querySelector('#active-section-title').textContent === '세라 (SERA) 성인 화보·배경화면');
+  assert.equal(await page.locator('#prompt-grid article').count(), 3);
+  assert.match(await page.locator('#wallpaper-banner-count').innerText(), /성인 세트 전체 12장/);
+  await page.locator('#adult-toggle-mobile').click();
+  await page.waitForFunction(() => document.querySelector('#active-section-title').textContent === '세라 (SERA) 화보·배경화면');
+  assert.equal(await page.locator('#prompt-grid article').count(), 4);
   await page.locator('#wallpaper-toggle-mobile').click();
   assert.equal(await page.locator('#prompt-grid article').count(), 170);
 });
