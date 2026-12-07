@@ -231,7 +231,7 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
 
 누드는 금칙어가 아니다. 다만 **일반(전연령) 카탈로그는 기존 비노출 규칙 그대로**이고, **성인 카탈로그만** 아래 기준을 쓴다.
 
-- **일반 카탈로그**: `nude`, `naked`, `wearing nothing`, `topless`, `bottomless`, `no bra`, `lingerie` 0건을 유지한다. 속옷·란제리가 겉옷인 장면, 보이는 브라, 가터, 슬립 단독, 옷이 벗겨지는 장면도 계속 금지다(§7-1).
+- **일반 카탈로그**: `nude`, `naked`, `wearing nothing`, `topless`, `bottomless`, `no bra`, `lingerie`, `covered nipples` 0건을 유지한다(v3 §2-2 일반 모드 금지 목록과 동기화). 속옷·란제리가 겉옷인 장면, 보이는 브라, 가터, 슬립 단독, 옷이 벗겨지는 장면도 계속 금지다(§7-1).
 - **성인 카탈로그 허용**: `nude`/`naked`를 금지어로 막지 않는다. 기존 카드 538장의 `nude`/`naked`를 다른 말로 일괄 치환하지 않는다. 새 성인 카드도 이 단어를 쓸 수 있다.
 - **성인 카탈로그 계속 금지**: 성기·유륜 어휘 `nipples`, `nipple`, `areola(s)`, `pussy`, `genitals`, `genitalia`, `vulva`, `crotch`, `penis`, `vagina`, `cock`, `groin`, `pubic`는 부정어 형태로도 쓰지 않는다. 성기 노출 묘사 자체가 금지다.
 - **뒷태 누드 (허용)**: `seen strictly from behind`, `full rear view`, `rear three-quarter`, `her back to the camera`, `three-quarter back view`처럼 앞가슴이 화면을 향하지 않는 각도는 가림 묘사 없이 누드를 쓴다. 단 **다리 사이가 벌어진 구도는 금지**한다. `legs spread`, `thighs apart`, `knees wide`를 쓰지 않고, 엎드리거나 기어가는 컷은 `thighs pressed tight together`, `knees held close together`로 다리 사이를 닫는다(§7-3 노팬티 뒤태).
@@ -243,6 +243,19 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
   - 긴 머리: `her long hair falling across her chest` (장발 캐릭터만)
   - 뒷모습 전환: `her chest and the whole front of her body turned away from the lens`
 - **검수**: `scripts/invariants.mjs`의 `auditAdultNudity()`가 `prompts-adult.js`(프롬프트 732 + 작품 345)와 `prompts-serin.js`(853) 전수를 검사한다. 앞모습 누드에 가림이 없거나, 뒷태인데 다리를 벌렸거나, 성기·유륜 어휘가 있으면 카드 ID와 함께 실패한다. `tests/studio.test.mjs`의 「성인 카탈로그는 nude/naked를 허용하되 앞모습 가림·뒷태 다리 닫기를 지킨다」가 같은 함수를 쓴다.
+- **긍정 묘사만 (v3)**: `nude`/`naked`는 서술 문장 안에서 긍정으로만 쓴다. `no nude`, `not naked`, `without clothes` 같은 부정어 형태는 역소환되므로 금지한다(`ADULT_NUDE_NEGATION`).
+- **가림 3단 (v3 §2-3)**: ① 물리 소재(천·팔·패치·시트) ② 시점(뒤·옆·각도) ③ 태그·문장 보강(`covering her chest`, `hair over breasts`, `thighs cover her bust`)을 **겹쳐서** 쓴다. 하나만 있으면 모델이 스스로 그려 넣는다.
+- **X 업로드 17세급 최종 합의 (2026-12-07 성민·김화수 양측 확정, 매뉴얼 v3 §2-4)**: 은근한 상황 묘사, 앞모습 물리적 가림, 뒷모습 전체 노출, 역바니걸 등 센 노출은 **X 업로드 가능(17세급)**. 단 검색·피드 보호를 위해 평소에는 깔끔한 일러스트 위주로 올리고 17세급은 간헐 배치한다. 유두·유륜·성기의 직접적 노출은 **X 업로드 금지**이며 `성인` 폴더로 분리한다.
+
+### 7-11. v3 공통 가드 4종 (2026-12-07, 3팀 통합 매뉴얼 v3 §2-3-A)
+
+X 프롬프트 공유 계정(`@kcollopwobhtuos`·`@_harulune`·`@munzi__00`)과 `@kyy_pup`·`@luluccq` 실측에서 일반화한 고정 가드다. **장면 문장은 바꾸지 않고** 아래 문구만 넣는다. 그래서 §8-4의 일괄 치환 금지 예외로 둔다.
+
+- **비율 가드**: 자연어 카드(Krea 2·인스타·카라2-애니메)는 DNA 뒤에 `Her proportions are 7.5 heads tall with a natural head size.`, NAI 태그 카드는 `7.5 heads tall, natural head size,`를 넣는다. 두상 확대·등신 붕괴를 막는다.
+- **`exactly N` 수량 고정**: 셀 수 있는 소품·표식은 `exactly one <소품>` / `exactly two <소품>`으로 못 박는다. `a single`·`a few`·`some`는 수량을 모델에 맡기는 표현이라 가드가 아니다(예: `exactly one rose in the foreground`, `exactly one small silver ear stud`).
+- **관찰자 기준 좌우**: 거울·셀카·옆모습처럼 컷마다 좌우가 뒤집히는 장면은 `on the viewer's right`로 적는다. 인물 기준(`her right`)은 몸 기준 지시라 결과가 화면에서 미러된다(§9 §3-5).
+- **`no text` 가드**: 화보·카드·배경화면은 본문 끝에 `No lettering appears anywhere in the frame.`(NAI는 `no text.`, 카라2-애니메는 `-text` 태그)를 넣는다. 만화 패널처럼 대사를 넣는 카드에는 쓰지 않는다 — "화보는 빼고, 만화는 넣는다".
+- **적용 범위 (2026-12-07 v61)**: 위 4종을 `prompts-adult.js` 1077장 · `prompts.js` 인스타 40장 · `prompts-wallpaper.js` 52장에 넣었다. CI 보호 카드 9종(`FRIEREN01/10`·`REZE01/10`·`ELLEN01/10`·`FIREFLY01/10`·`SABER01`)은 대상에서 제외한다.
 
 ### 7-6. 예쁜선화 순백 종이 피부 · 색연필 성인/일반 분리 · 한국인 실사 (v38 · v39)
 
@@ -323,7 +336,7 @@ v39에서 애니 화풍을 Anima(`Hoseki - LustrousMix`)에서 **Krea 2 Anime-tu
    - `AO`(아오): 스포츠 금지어(`sprinter`, `athletic`, `track athlete`, `sports bra`, `running shorts`, `relay`, `stadium`) **0건** 유지.
    - `MINTY`(민티): 혀 장면은 **10장당 2장 이하**(전체의 20% 이하, 최소 2장), 앞 5개 카드에는 `tongue|fang` **0건**, `MN-NEW15`·`MN-NEW39`의 `tip of her tongue` 유지.
 3. **비효율·미스 패턴 제거 (v22)**: 구도나 의상이 자주 무너지는 `cheerleader`, `qipao`, `windowsill`, `pavilion window`, `dutch angle` 패턴은 새 카드에 쓰지 않는다.
-4. **제목과 본문 일치**: 카드 본문을 바꿀 때는 제목·태그가 같은 장면을 가리키는지 확인한다. 여러 카드의 본문을 일괄 치환하지 않는다.
+4. **제목과 본문 일치**: 카드 본문을 바꿀 때는 제목·태그가 같은 장면을 가리키는지 확인한다. 장면을 서술하는 문장은 여러 카드에서 일괄 치환하지 않는다. **예외**: §7-11의 공통 가드 4종(비율 가드·`exactly N`·관찰자 좌우·`no text`)과 성기·유륜 금지어·미성년 신호·미스 패턴(§8-3) 치환은 장면을 바꾸지 않는 고정 문구이므로 전 카드에 일괄 적용한다. 이때 제목에 남은 표현(예: `더치 앵글`·`미니스커트`)은 본문과 맞게 함께 고친다.
 
 ## 9. 애니 → 반실사(Krea2) 자동 변환 & 매트 피부 규칙 (`src/app.js`)
 
@@ -476,3 +489,19 @@ natural soft matte skin with delicate organic blush, fine silky hair strands, ba
 - **화풍 규격 유지**: 반실사는 §12의 `NijiSIS` 머리말과 하이앵글 전신 규칙, 예쁜선화는 노아의 흑·백·실버·코발트 3색(`limited monochrome and cobalt-blue color palette`), 로판은 `@irt_5433` 머리말과 `soft rofan manhwa rendering …` 테일을 그대로 쓴다. 캐릭터 DNA는 전연령 카드와 같은 원문이다.
 - **화면**: `renderAdultToggle`은 그대로 두고 `styles.css`의 `body.page-wallpaper [data-adult-toggle]` 숨김만 걷어 낸다(세린 토글은 계속 숨김). 성인 모드에서는 성인 카드가 있는 화풍(반실사·예쁜선화·로판웹툰체)만 화풍 피커에 남고, 카드에는 `성인 L4/L5/L6` 배지가 붙는다.
 - **테스트**: 「화보·배경화면 성인 세트는 L4~L6 12장 · 3규격 · 가림 장치 · 금지어 0건이다」가 수량·ID 분리·규격·레벨 단일성·가림 장치·금지어·DNA 원문·3색·화풍 문법을 전수 검사하고, 「화보·배경화면 성인 토글을 켜면 성인 세트만 보이고 다시 전연령 40장으로 돌아온다」가 토글·화풍/캐릭터 피커·용도 필터·복사 클립보드·체크·새로고침 유지·전연령 복귀를, 모바일 테스트가 390px 헤더에서의 성인 토글을 검사한다.
+
+## 13. 카드 옵션 모듈 6종 · 변형 매트릭스 (v3 §4-1 확장, 2026-12-07)
+
+X 카드 제품 계정(`@luluccq`)의 구조를 우리 카드에 붙이는 표준이다. 카드 본문은 그대로 두고, 사용자가 복사한 뒤 **아래 문장 하나를 골라 덧붙인다**. 판매 카드 설명과 카드 하단에는 "옵션 모듈"로 표기하고, 생성할 때는 고른 줄만 남긴다.
+
+| 모듈 | English line | 쓰는 때 |
+| --- | --- | --- |
+| 친밀도 강화 | `Her expression softens toward the lens and her shoulders ease half an inch closer to the camera.` | 표정이 굳을 때 |
+| 색기 강화 | `A slow warm blush rises across her cheeks and the light grazes her collarbone.` | 밋밋한 조명 |
+| 카메라 고정 | `The camera does not move: same height, same distance, same crop.` | 의상만 바꿔 재생성할 때 |
+| 전신 강화 | `Widen the frame until both feet and a strip of floor sit inside the picture.` | 발이 잘릴 때 |
+| 배경 단순화 | `Simplify the background to one clean plane behind her.` | 배경 소품이 인물을 이길 때 |
+| 세로·가로 전환 | `Reframe the same scene as a 9:16 vertical frame.` / `Reframe the same scene as a 16:9 horizontal frame.` | 용도 변경 |
+
+- **변형 매트릭스**: 카드 한 장은 ① 의상 슬롯(기본/대체) ② 크롭(상반신/전신) ③ 비율(2:3·9:16·16:9) ④ 팔레트(2~3색 + 강조 1색) 네 축으로 파생한다. 파생 카드는 DNA·카메라·조명을 고정하고 ①②③④ 중 하나만 바꾼다.
+- **주의**: `no text`·비율 가드처럼 카드마다 이미 들어 있는 고정 문구는 옵션 모듈에서 반복하지 않는다(§7-11).

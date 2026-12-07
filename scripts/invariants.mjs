@@ -8,7 +8,10 @@
 // 정규식과 판정 함수를 한곳에 모은 것이다. 카드 본문 문구를 새로 쓸 때도 이 기준을 쓴다.
 
 /** 일반(전연령) 카탈로그에서 쓰지 않는 비노출 어휘. 성인 카탈로그에는 적용하지 않는다. */
-export const GENERAL_FORBIDDEN = /\b(?:nude|naked|wearing nothing|topless|bottomless|no bra|lingerie)\b/i;
+export const GENERAL_FORBIDDEN = /\b(?:nude|naked|wearing nothing|topless|bottomless|no bra|lingerie|covered nipples)\b/i;
+
+/** 성인 카탈로그의 누드 부정어. 역소환되므로 금지한다(v3 §2-5). */
+export const ADULT_NUDE_NEGATION = /\b(?:no|not|without)\s+(?:nude|naked|clothes|clothing)\b/i;
 
 /** 성인 카탈로그에서도 계속 쓰지 않는 성기·유륜 노출 어휘(부정어 형태 포함). */
 export const ADULT_GENITAL_FORBIDDEN = /\b(?:nipples?|areolas?|pussy|genitals?|genitalia|vulva|crotch|penis|vagina|cock|groin|pubic)\b/i;
@@ -105,6 +108,10 @@ export function auditAdultNudity(cards) {
       violations.push({ id: card.id, reason: '성기·유륜 어휘' });
       continue;
     }
+    if (ADULT_NUDE_NEGATION.test(card.body)) {
+      violations.push({ id: card.id, reason: '누드 부정어' });
+      continue;
+    }
     if (!isAdultExposed(card.body)) continue;
     if (isRearView(card.body)) {
       if (ADULT_SPREAD_LEGS.test(card.body)) violations.push({ id: card.id, reason: '뒷태 다리 벌림' });
@@ -113,4 +120,44 @@ export function auditAdultNudity(cards) {
     if (!hasPhysicalCover(card.body)) violations.push({ id: card.id, reason: '앞모습 가림 묘사 누락' });
   }
   return violations;
+}
+
+// ── 사전 검수 실행 (node scripts/invariants.mjs) ─────────────────────────────
+// `src/*.js` 카탈로그를 직접 읽어 성인 누드·가림 규칙과 일반 카탈로그 금지어를
+// 생성 전에 전수 검사한다. 위반이 있으면 카드 ID를 찍고 exit code 1로 끝난다.
+if (process.argv[1] && import.meta.url === new URL(`file://${process.argv[1]}`).href) {
+  const { readFile } = await import('node:fs/promises');
+  const load = async (file, names) => {
+    const source = await readFile(new URL(`../src/${file}`, import.meta.url), 'utf8');
+    return new Function(source + `; return { ${names.join(', ')} };`)();
+  };
+  const groups = catalog => Object.values(catalog).flatMap(group => {
+    const lists = Object.values(group);
+    return lists.flatMap(list => (Array.isArray(list) ? list : Object.values(list).flat()));
+  });
+  const works = list => list.flatMap(work => Object.values(work).filter(Array.isArray).flat());
+
+  const prompts = await load('prompts.js', ['PROMPT_CATALOG', 'WORK_CATALOG']);
+  const adult = await load('prompts-adult.js', ['ADULT_PROMPT_CATALOG', 'ADULT_WORK_CATALOG']);
+  const serin = await load('prompts-serin.js', ['SERIN_PROMPT_CATALOG']);
+  const wallpaper = await load('prompts-wallpaper.js', ['WALLPAPER_CATALOG', 'WALLPAPER_ADULT_CATALOG']);
+
+  const general = [...groups(prompts.PROMPT_CATALOG), ...works(prompts.WORK_CATALOG), ...groups(wallpaper.WALLPAPER_CATALOG)];
+  const adultCards = [...groups(adult.ADULT_PROMPT_CATALOG), ...works(adult.ADULT_WORK_CATALOG), ...groups(serin.SERIN_PROMPT_CATALOG), ...groups(wallpaper.WALLPAPER_ADULT_CATALOG)];
+
+  const generalForbidden = general.filter(card => GENERAL_FORBIDDEN.test(card.body)).map(card => card.id);
+  // 일반 카탈로그의 성기·유륜 어휘는 v3 §2-2에서 전 채널 금지다. 다만 일반 카탈로그 본문은
+  // 김화수 님 측 담당 구간이므로 여기서는 실패시키지 않고 목록만 보고한다.
+  const generalGenitalNotes = general.filter(card => ADULT_GENITAL_FORBIDDEN.test(card.body)).map(card => card.id);
+  const violations = auditAdultNudity(adultCards);
+  const report = {
+    ok: generalForbidden.length === 0 && violations.length === 0,
+    generalCards: general.length,
+    adultCards: adultCards.length,
+    generalForbidden,
+    generalGenitalNotes,
+    violations
+  };
+  console.log(JSON.stringify(report, null, 2));
+  if (!report.ok) process.exitCode = 1;
 }
