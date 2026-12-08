@@ -3516,7 +3516,7 @@ test('업로드용 탭은 [용도 · 화풍 · LoRA 강도] 제목 규칙과 포
   assert.equal(await page.locator('#style-picker button[value="upload"]').innerText(), '업로드용');
   await page.locator('#style-picker button[value="upload"]').click();
   assert.equal(await page.locator('#actor-picker-label').innerText(), '용도');
-  assert.deepEqual(await page.locator('#actor-picker button').allInnerTexts(), ['포스타입 업로드용 · 13', '크랙 업로드용 · 90', 'X 업로드용 · 28']);
+  assert.deepEqual(await page.locator('#actor-picker button').allInnerTexts(), ['포스타입 업로드용 · 13', '크랙 업로드용 · 90', 'X 업로드용 · 31']);
   assert.equal(await page.locator('#prompt-grid article').count(), 13);
   assert.match(await page.locator('#active-section-title').innerText(), /포스타입 업로드용/);
 
@@ -3561,7 +3561,7 @@ test('업로드용 탭은 [용도 · 화풍 · LoRA 강도] 제목 규칙과 포
   assert.deepEqual(errors, []);
 });
 
-test('크랙·X 업로드용은 {{img::}} 슬롯 78컷 + 엔딩 12컷과 X 28컷(반실사·실사 16 포함)을 매뉴얼 v3 문법·수위로 수록한다', async t => {
+test('크랙·X 업로드용은 {{img::}} 슬롯 78컷 + 엔딩 12컷과 X 31컷(반실사·실사 19 포함)을 매뉴얼 v3 문법·수위로 수록한다', async t => {
   // 1) 데이터 검사 — dist 번들의 업로드용 카탈로그를 직접 읽는다.
   const files = await readdir(dist);
   const name = files.find(file => file.startsWith('prompts-upload.') && file.endsWith('.js'));
@@ -3580,12 +3580,12 @@ test('크랙·X 업로드용은 {{img::}} 슬롯 78컷 + 엔딩 12컷과 X 28컷
   const crack = UPLOAD_PROMPT_CATALOG.crack;
   const x = UPLOAD_PROMPT_CATALOG.x;
   assert.equal(crack.length, 90, 'B안 36컷 + C안 42컷 + 엔딩 12컷');
-  assert.equal(x.length, 28, '로판 4 + 카라선화 3 + 예쁜선화 2 + 색연필선화 2 + 애니메 1 + 반실사 8 + 실사 8');
+  assert.equal(x.length, 31, '로판 4 + 카라선화 3 + 예쁜선화 2 + 색연필선화 2 + 애니메 1 + 반실사 9 + 실사 10');
 
   // ID 규칙 — 작품·컷 번호를 그대로 담는다.
   assert.ok(crack.every(card => /^UP-CR-(?:[BC]\d{2}|[BC]E\d{2})$/.test(card.id)), '크랙 ID는 UP-CR-B##·UP-CR-C## (엔딩 UP-CR-BE##·UP-CR-CE##)');
   assert.ok(x.every(card => /^UP-X(?:\d{2}|-(?:SR|IN)\d{2})$/.test(card.id)), 'X ID는 UP-X## (기존) 또는 UP-X-SR##·UP-X-IN## (반실사·실사)');
-  assert.equal(new Set([...crack, ...x].map(card => card.id)).size, 118, '업로드용 새 카드 ID 중복 0');
+  assert.equal(new Set([...crack, ...x].map(card => card.id)).size, 121, '업로드용 새 카드 ID 중복 0');
 
   const workB = crack.filter(card => /^UP-CR-B\d{2}$/.test(card.id));
   const workC = crack.filter(card => /^UP-CR-C\d{2}$/.test(card.id));
@@ -3647,8 +3647,8 @@ test('크랙·X 업로드용은 {{img::}} 슬롯 78컷 + 엔딩 12컷과 X 28컷
   }
   assert.deepEqual(
     ['반실사', '실사', '로판웹툰체', '카라선화', '예쁜선화', '색연필선화', '애니메'].map(style => x.filter(card => card.category === style).length),
-    [8, 8, 4, 3, 2, 2, 1],
-    'X 화풍 구성 반실사 8·실사 8·로판 4·카라 3·예쁜 2·색연필 2·애니 1'
+    [9, 10, 4, 3, 2, 2, 1],
+    'X 화풍 구성 반실사 9·실사 10·로판 4·카라 3·예쁜 2·색연필 2·애니 1'
   );
   assert.ok(x.some(card => card.body.includes('bunnygirl')), '역바니걸 허용선 1컷');
   assert.ok(x.some(card => card.body.includes('from behind') || card.body.includes('back to the viewer')), '뒷모습 전체 노출 1컷');
@@ -3699,7 +3699,7 @@ test('크랙·X 업로드용은 {{img::}} 슬롯 78컷 + 엔딩 12컷과 X 28컷
   await page.goto(url);
   await page.locator('#style-picker button[value="upload"]').click();
   assert.deepEqual(await page.locator('#actor-picker button').allInnerTexts(), [
-    '포스타입 업로드용 · 13', '크랙 업로드용 · 90', 'X 업로드용 · 28'
+    '포스타입 업로드용 · 13', '크랙 업로드용 · 90', 'X 업로드용 · 31'
   ]);
 
   await page.locator('#actor-picker').getByRole('button', { name: '크랙 업로드용 · 90' }).click();
@@ -3716,9 +3716,9 @@ test('크랙·X 업로드용은 {{img::}} 슬롯 78컷 + 엔딩 12컷과 X 28컷
   assert.equal(await page.locator('#prompt-grid article').count(), 6, '율리안 표정 6컷');
   await page.locator('#clear-search-btn').click();
 
-  await page.locator('#actor-picker').getByRole('button', { name: 'X 업로드용 · 28' }).click();
-  assert.equal(await page.locator('#prompt-grid article').count(), 28, 'X 28컷');
-  for (const [label, count] of [['반실사', 8], ['실사', 8], ['로판웹툰체', 4], ['카라선화', 3], ['예쁜선화', 2], ['색연필선화', 2], ['애니메', 1]]) {
+  await page.locator('#actor-picker').getByRole('button', { name: 'X 업로드용 · 31' }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 31, 'X 31컷');
+  for (const [label, count] of [['반실사', 9], ['실사', 10], ['로판웹툰체', 4], ['카라선화', 3], ['예쁜선화', 2], ['색연필선화', 2], ['애니메', 1]]) {
     await page.locator('#filter-pills').getByRole('button', { name: new RegExp(`^${label}`) }).click();
     assert.equal(await page.locator('#prompt-grid article').count(), count, `X ${label} ${count}컷`);
   }
@@ -3789,7 +3789,7 @@ test('전체 프롬프트 카탈로그는 v3 최종 재점검에서 위반 0건�
 
   assert.equal(general.length, 1867, '일반 1,867장');
   assert.equal(adultCards.length, 1939, '성인 1,939장');
-  assert.equal(uploadCards.length, 131, '업로드용 131장');
+  assert.equal(uploadCards.length, 134, '업로드용 134장');
 
   assert.deepEqual(auditGeneralCards(general), [], '일반 카드 v3 위반');
   assert.deepEqual(auditAdultCards(adultCards), [], '성인 카드 v3 위반');

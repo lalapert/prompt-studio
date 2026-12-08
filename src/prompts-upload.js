@@ -14,6 +14,9 @@
 // X 28장은 X 3·5·2계정·`@po00n77` 분석의 전신 비율 가드·입체 구도·광원 절을 적용한 신작이다
 // (로판·선화·애니 12장 + 반실사·실사 16장. 반실사·실사 16장 중 4장은 17세급으로,
 // `L4`/`L5` 태그와 긍정 가림 묘사를 달고 전연령 8장 사이에 간헐 배치한다.
+// v67(2026-12-08)에서 일일 트렌드 3장(`UP-X-IN09` 모텔방 1인칭 · `UP-X-IN10` 컴팩트 뷰티 ·
+// `UP-X-SR09` 지하철 승강장 크림슨 장갑)을 더해 X 업로드용은 31장(반실사 9 · 실사 10)이다.
+// 세 카드의 `description`에 포스타입 3단 문법(캐릭터 고정 / 취향껏 추가 1개 / 배경은 concept 문장으로 마무리)을 적었다.
 //
 // 수위: 포스타입·크랙은 전연령(잠금 문구·목선 가림 유지). X는 성민·화수 님 합의선
 // (은근한 상황·앞모습 가림·뒷모습 전체 노출·역바니걸까지) 안에서 쓰고,
@@ -1259,6 +1262,36 @@ const UPLOAD_X_CARDS = [
       "body": "Photorealistic editorial photograph, shot on a phone camera with a wide lens at f/2.2, natural skin texture with visible pores, a slight wide-angle stretch at the corners and a little sensor noise, no plastic smoothing. One cool fluorescent tube on the entry ceiling lights her flat from above and the mirror throws it back, while a warm kitchen light leaks through the doorway on the viewer's left. She stands square to the entryway mirror with the phone raised in her right hand at chin height, and the glass holds only her face above the phone and the pale wall behind her. The frame closes at her hairline above and at her hips below, with the top of a shoe rack sitting level at the bottom edge. A woman of about twenty-six with dark hair in a loose low ponytail and a scarf still looped at her neck, brown eyes, clear skin, and a neutral face as she checks the screen. She wears a cream quilted coat open over a black fine-knit top and dark jeans, a clear phone case in her right hand and a small tote hooked over her left forearm. The entry stays tidy around her, a key hook and a bundle of letters by the door, tile underfoot and a matte glass panel in the door behind, her breath still faint in the cold of the hall. Flat fluorescent white with one warm spill from the kitchen. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. No lettering appears anywhere in the frame.",
       "description": "오늘 #데일리룩에서 현관·엘리베이터 거울 셀카가 두 건 나란히 상위에 있었습니다. 미러 컷은 '거울이 얼굴 위쪽만 담는다'는 문장을 꼭 넣어야 뒤쪽 벽이나 몸이 함께 비치는 사고를 막습니다. 형광등을 정면 위에 두고 넓은 렌즈를 쓰면 폰 사진 특유의 평평한 빛이 납니다. 태그 추천: 실사, AI사진, 프롬프트공유."
     },
+    {
+      "id": "UP-X-IN09",
+      "title": "[X · 실사 · LoRA 0.7] 09 · 모텔 방 — 1인칭 시선의 전신",
+      "category": "실사",
+      "shot": "full",
+      "ratio": "2:3 (1024×1536)",
+      "tags": ["업로드용", "X", "실사", "전연령"],
+      "body": "Photorealistic lifestyle snapshot taken on a phone camera with a 26mm lens at f/1.8, a little sensor noise in the darker corners and honest skin with visible pores, fine down and one small blemish, no retouching. The setting is a plain roadside motel room: tan wallpaper with a faint scroll pattern, a low double bed with the white duvet pulled smooth, a dark wall-mounted television on the left, a folding luggage stand beside the nightstand. The phone is propped at standing eye height on the far side of the bed three steps back, and it holds her whole figure with air above her head and both white socks on the grey carpet. Her proportions are 7.5 heads tall with a natural head size. A woman of about twenty-seven with long straight black hair clipped back off her face, dark eyes and a tiny mole under her left eyebrow. She wears an oversized plain black hoodie pushed to her elbows over grey running shorts, and holds a sweating can of iced coffee against her hip in her right hand while her left hand pulls one curtain aside. A warm bedside lamp throws amber across the duvet, cold white from the bathroom doorway cuts a stripe down the wallpaper, and the window shows a wet parking lot at dusk, styled as a quiet first-person travel diary entry. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. No lettering appears anywhere in the frame.",
+      "description": "오늘 #ai모델 상위에 있던 '모텔·여관방 1인칭 일상' 포맷입니다. 폰을 침대 건너편 눈높이에 세워 두고 찍은 것처럼 적으면 방이 좁아도 전신이 들어오고, 형광등 대신 스탠드 하나와 욕실 문틈 빛만 남기면 실제 숙소 사진의 색이 납니다. 포스타입 3단 문법으로는 캐릭터 블록(후드+반바지+양말)을 고정하고, 취향껏 추가는 아이스커피 캔이나 접이식 가방걸이 하나만, 배경 블록은 quiet first-person travel diary entry 문장으로 닫습니다. 태그 추천: 실사, AI사진, 프롬프트공유."
+    },
+    {
+      "id": "UP-X-IN10",
+      "title": "[X · 실사 · LoRA 0.7] 10 · 컴팩트를 볼 옆에 — 베리 톤 뷰티 클로즈업",
+      "category": "실사",
+      "shot": "closeup",
+      "ratio": "2:3 (1024×1536)",
+      "tags": ["업로드용", "X", "실사", "전연령"],
+      "body": "Photorealistic beauty close-up shot on a full-frame camera with a 100mm macro lens at f/2.8, skin left honest with visible pores, fine peach fuzz along the jaw and a small freckle at the cheekbone, no smoothing. Grey daylight from a large studio window falls from her left, so the shadow side of her face keeps its shape and a soft highlight sits on one cheekbone. The frame holds her face from the crown of her head to the base of her throat, and she holds an open blush compact beside her cheek at chin height, the pressed berry powder and the small mirror both turned toward the lens, one fingertip resting on the hinge. A woman of about twenty-nine with dark auburn hair in a loose low knot and two strands falling past her ear, hazel eyes with a thin line of liner, lips in a soft berry tone that matches the powder. She wears an ivory cotton shirt buttoned to the collar with a thin gold chain resting on it, her left hand out of frame below. The compact case is blank and unbranded, the background a plain warm-grey paper sweep. Neutral photographic color with a berry accent. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. No lettering appears anywhere in the frame.",
+      "description": "픽시브 일일 랭킹 9위가 화장품 팔레트를 얼굴 옆에 세운 메이크업 컷이었고, 오늘 #ai모델에도 제품을 턱 옆에 붙인 뷰티 컷이 올라와 있었습니다. 손가락은 경첩 위 한 개만 남겨 손 모양이 무너지지 않게 했고, 케이스를 blank·unbranded로 못 박아 글자가 새지 않게 했습니다. 취향껏 추가는 립 틴트나 파우치 하나까지, 배경은 warm-grey paper sweep 한 줄로 닫습니다. 태그 추천: 실사, AI사진, 뷰티, 프롬프트공유."
+    },
+    {
+      "id": "UP-X-SR09",
+      "title": "[X · 반실사 · LoRA 1.3] 09 · 지하철 승강장 — 크림슨 장갑 한 점",
+      "category": "반실사",
+      "shot": "full",
+      "ratio": "2:3 (1024×1536)",
+      "tags": ["업로드용", "X", "반실사", "전연령"],
+      "body": "Semi-realistic fashion editorial illustration with fine skin texture and a light film grain. A woman in her mid-20s stands alone on an empty subway platform, the whole scene held in cool grey tones. Platform screen doors with a green safety stripe run behind her, and a train waits on the far side of the glass with its windows dark. The camera is level with her chest three paces back and holds her entire figure, with clear air above her hair and both black boots set on the tiled floor at the same distance from the lens. Her proportions are 7.5 heads tall with a natural head size. She has a chin-length black bob with airy bangs, cool grey eyes and a small silver hoop in her left ear, and she wears a fitted black long-sleeve top tucked into high-waisted light-wash denim, a knitted charcoal scarf wound at her neck, and a single crimson leather glove on her right hand while her left glove sits in her coat pocket. She waits with her weight on her back foot and her chin lifted toward the far end of the platform, her right hand loose at her side. The frame stays monochrome except the crimson glove and the green line along the doors, the tiled floor runs away in a clean grid, masterpiece, very aesthetic, zidiusArt. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. No lettering appears anywhere in the frame.",
+      "description": "오늘 #ai모델 상위의 지하철 승강장 전신과, 픽시브 1위·X 프롬프트 계정의 '모노크롬에 한 점만 색' 문법을 합친 컷입니다. 크림슨 장갑 한 짝만 색을 남기고 나머지는 회색으로 두면 화면이 조용해지고 시선이 손으로 갑니다. 캐릭터 블록은 고정, 취향껏 추가는 스카프 색이나 이어링 하나만, 배경은 empty platform, cool grey tones 문장으로 닫습니다. 태그 추천: 반실사, AI일러스트, 프롬프트공유."
+    },
     // X_CARDS_END
 ];
 
@@ -1476,6 +1509,6 @@ const UPLOAD_CHARACTERS = {
   },
   x: {
     title: "X 업로드용",
-    summary: "로판 4 · 카라선화 3 · 예쁜선화 2 · 색연필선화 2 · 애니메 1 + 반실사 8 · 실사 8 = 28컷(17세급 4) · 2:3 전신·입체 구도"
+    summary: "로판 4 · 카라선화 3 · 예쁜선화 2 · 색연필선화 2 · 애니메 1 + 반실사 9 · 실사 10 = 31컷(17세급 4) · 2:3 전신·입체 구도"
   }
 };
