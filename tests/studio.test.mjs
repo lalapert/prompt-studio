@@ -3679,7 +3679,7 @@ test('크랙은 108컷 그대로, X 업로드는 화풍·캐릭터별 신작 60�
     assert.ok(match, `${card.id} 제목 표기`);
     assert.equal(card.category, match[2], `${card.id} 화풍 표기와 category 일치`);
     assert.equal(match[3], UPLOAD_LORA_STRENGTH[match[2]], `${card.id} LoRA 강도는 화풍별 기본값`);
-    assert.ok(card.tags.includes('업로드용'), `${card.id} 업로드용 태그`);
+    assert.ok(card.tags.includes('업로드'), `${card.id} 업로드용 태그`);
     assert.ok(['upper', 'full', 'closeup', 'wide'].includes(card.shot), `${card.id} 샷 값`);
     assert.equal(new Set(card.tags).size, card.tags.length, `${card.id} 태그 중복 없음`);
     assert.ok(card.description.length > 40, `${card.id} 사용 팁`);
@@ -3818,7 +3818,7 @@ test('크랙 엔딩 12컷은 1,005×1,490 크롭 금지 규격과 엔딩 구도 
     assert.equal(card.ratio, '2:3 (1,005×1,490)', `${card.id} 엔딩 규격`);
     assert.match(card.description, /1,005×1,490/, `${card.id} 설명에 규격`);
     assert.match(card.description, /크롭 금지/, `${card.id} 설명에 크롭 금지`);
-    assert.ok(card.tags.includes('엔딩') && card.tags.includes('업로드용'), `${card.id} 엔딩·업로드용 태그`);
+    assert.ok(card.tags.includes('엔딩') && card.tags.includes('업로드'), `${card.id} 엔딩·업로드용 태그`);
     assert.match(card.body, /No lettering appears anywhere in the frame\./, `${card.id} 글자 배제`);
     assert.match(card.body, /Tasteful non-explicit framing, every garment stays fully in place and opaque\./, `${card.id} 잠금 문구`);
     assert.match(card.body, /upright|portrait|vertical/, `${card.id} 세로 구도 문장`);
