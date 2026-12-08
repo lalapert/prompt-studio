@@ -3535,8 +3535,8 @@ test('상단 메뉴의 포스타입·크랙은 화풍 목록과 분리되어 열
   const name = files.find(file => file.startsWith('prompts-upload.') && file.endsWith('.js'));
   assert.ok(name, 'dist에 prompts-upload 번들이 있어야 한다');
   const source = await readFile(new URL(name, dist), 'utf8');
-  const { UPLOAD_PROMPT_CATALOG, UPLOAD_CHARACTERS, UPLOAD_LORA_STRENGTH } = new Function(
-    source + '; return { UPLOAD_PROMPT_CATALOG, UPLOAD_CHARACTERS, UPLOAD_LORA_STRENGTH };'
+  const { UPLOAD_PROMPT_CATALOG, UPLOAD_CHARACTERS, UPLOAD_LORA_STRENGTH, SENA_DNA } = new Function(
+    source + '; return { UPLOAD_PROMPT_CATALOG, UPLOAD_CHARACTERS, UPLOAD_LORA_STRENGTH, SENA_DNA };'
   )();
   assert.deepEqual(Object.keys(UPLOAD_PROMPT_CATALOG), ['postype', 'crack', 'x'], '용도 세 묶음 — 포스타입 · 크랙 · X');
   const cards = UPLOAD_PROMPT_CATALOG.postype;
@@ -3546,6 +3546,31 @@ test('상단 메뉴의 포스타입·크랙은 화풍 목록과 분리되어 열
   assert.ok(!JSON.stringify([UPLOAD_CHARACTERS.postype.title, UPLOAD_CHARACTERS.crack.title, UPLOAD_CHARACTERS.x.title]).includes('업로드용'), '화면 제목에 업로드용이 없다');
   assert.equal(new Set(cards.map(card => card.id)).size, 25, '포스타입 카드 ID 중복 0');
   assert.ok(cards.every(card => /^UP-PS(?:\d{2}|-[TA]\d{2})$/.test(card.id)), '포스타입 ID는 UP-PS 두 자리 또는 UP-PS-T##·A##');
+
+  // 2026-12-08 23:39 하리 님 지시 — 포스타입 25컷 전량 세나(SENA) 고정 + 판매용(인물 DNA 제외) 분리.
+  // 1) 세나 DNA는 `src/prompts.js`·`src/prompts-adult.js`에 등록된 공식 원문 그대로다.
+  assert.equal(
+    SENA_DNA,
+    'Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons',
+    '세나 공식 DNA 원문'
+  );
+  const SENA_LEAK = /Sena|peach-pink|turquoise|sunburst|lemon-yellow|24-year-old|manicured nails|no long ponytail|no trailing hair ribbons/i;
+  for (const card of cards) {
+    assert.equal(card.category, '반실사', `${card.id} 화풍은 세나 반실사 단일`);
+    assert.ok(card.title.startsWith('[포스타입 · 반실사 · LoRA 1.3] '), `${card.id} 제목도 반실사 LoRA 1.3`);
+    assert.ok(card.body.startsWith('NijiSIS, semi-realistic anime fashion editorial of '), `${card.id} 세나 반실사 헤더`);
+    assert.ok(card.body.endsWith('masterpiece, very aesthetic, zidiusArt.'), `${card.id} 세나 반실사 테일`);
+    assert.equal(card.body.split(SENA_DNA).length - 1, 1, `${card.id} 세나 DNA 1회`);
+    // 2) 판매용은 같은 장면에서 세나 인물 DNA만 빠진 별도 문장이어야 한다.
+    assert.ok(typeof card.publicBody === 'string' && card.publicBody.length > 200, `${card.id} 판매용 프롬프트`);
+    assert.doesNotMatch(card.publicBody, SENA_LEAK, `${card.id} 판매용에 세나 DNA 없음`);
+    assert.notEqual(card.publicBody, card.body, `${card.id} 생성용≠판매용`);
+    assert.ok(card.publicBody.startsWith('NijiSIS, semi-realistic anime fashion editorial of a woman.'), `${card.id} 판매용은 인물 설명 없는 범용 헤더`);
+    assert.ok(card.publicBody.endsWith('masterpiece, very aesthetic, zidiusArt.'), `${card.id} 판매용도 세나 화풍 테일`);
+    // 장면·의상·구도는 두 벌이 같아야 한다(모델만 갈아 끼우는 구조).
+    const sceneOf = text => text.replace(SENA_DNA, 'a woman').replace(/^NijiSIS, .*?editorial of /, '');
+    assert.equal(sceneOf(card.publicBody), sceneOf(card.body), `${card.id} 생성·판매 동일 장면`);
+  }
   const notation = /^\[(포스타입|X|크랙) · (반실사|실사|카라선화|예쁜선화|색연필선화|로판웹툰체|애니메) · LoRA (\d\.\d)\] /;
   for (const item of cards) {
     const match = item.title.match(notation);
@@ -3585,14 +3610,22 @@ test('상단 메뉴의 포스타입·크랙은 화풍 목록과 분리되어 열
   assert.doesNotMatch(note, /[`*]/, '설명에 마크다운 기호가 남지 않는다');
   assert.match(await first.locator('h4').innerText(), /^\[포스타입 · 반실사 · LoRA 1\.3\] 00 · 맛보기/);
   const body = await first.locator('.prompt-box').innerText();
-  assert.ok(body.startsWith('Semi-realistic fashion editorial illustration'), '업로드 카드는 화풍 접두사를 덧붙이지 않는다');
+  assert.ok(body.startsWith('NijiSIS, semi-realistic anime fashion editorial of Sena'), '업로드 카드는 화풍 접두사를 덧붙이지 않고 세나 고정 본문을 그대로 보여 준다');
   await context.grantPermissions(['clipboard-read', 'clipboard-write']);
-  await first.getByRole('button', { name: '복사', exact: true }).click();
+  await first.getByRole('button', { name: '복사 (세나 생성용)', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, body);
+
+  // 판매용 프롬프트는 카드마다 따로 보이고, 그 버튼은 세나 DNA가 빠진 문장을 복사한다.
+  const publicPrompt = await first.locator('[data-public-prompt="UP-PS00"]').innerText();
+  assert.ok(publicPrompt.startsWith('NijiSIS, semi-realistic anime fashion editorial of a woman.'), '판매용 프롬프트가 카드에 함께 보인다');
+  assert.doesNotMatch(publicPrompt, /Sena|peach-pink|turquoise|sunburst|lemon-yellow|24-year-old/, '판매용 프롬프트에 세나 DNA가 없다');
+  assert.notEqual(publicPrompt, body, '생성용과 판매용이 다르다');
+  await first.getByRole('button', { name: '판매용 복사 (인물 제외)', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, publicPrompt);
 
   // 17+ · 성인(19+) 알약이 함께 서고, 처음부터 두 묶음이 같이 보인다.
   assert.deepEqual(await page.locator('#filter-pills button').allInnerTexts(), [
-    '전체 (25)', '전연령 (13)', '17+ (4)', '성인 19+ (8)', '유혹구도 (12)', '클로즈업', '상반신·무릎', '전신', '반실사', '실사'
+    '전체 (25)', '전연령 (13)', '17+ (4)', '성인 19+ (8)', '유혹구도 (12)', '클로즈업', '상반신·무릎', '전신', '반실사'
   ]);
   assert.equal(await page.locator('[data-rate-badge="17+"]').count(), 4);
   assert.equal(await page.locator('[data-rate-badge="성인"]').count(), 8);
@@ -3603,11 +3636,12 @@ test('상단 메뉴의 포스타입·크랙은 화풍 목록과 분리되어 열
   await page.locator('#filter-pills').getByRole('button', { name: '전체 (25)' }).click();
   assert.equal(await page.locator('#prompt-grid article').count(), 25);
 
-  // 화풍(category) 필터 알약
-  await page.locator('#filter-pills').getByRole('button', { name: /^실사/, exact: false }).click();
-  assert.equal(await page.locator('#prompt-grid article').count(), 10);
+  // 화풍(category) 필터 알약 — 25컷 전량이 반실사(세나 고정) 하나다.
+  await page.locator('#filter-pills').getByRole('button', { name: /^반실사/, exact: false }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 25);
   await page.locator('#filter-pills').getByRole('button', { name: /^전체/ }).click();
   assert.equal(await page.locator('#prompt-grid article').count(), 25);
+  assert.equal(await page.locator('#prompt-grid article').first().getByRole('button', { name: '판매용 복사 (인물 제외)', exact: true }).count(), 1, '모든 카드에 판매용 복사 버튼');
 
   // 검색은 제목의 용도·화풍 표기를 포함해 찾는다
   await page.locator('#search-input').fill('볼더링');
@@ -3638,7 +3672,7 @@ test('크랙은 108컷 그대로, X 업로드는 화풍·캐릭터별 신작 60�
     'SEMI_HEAD', 'SEMI_TAIL', 'ROFAN_HEAD', 'ROFAN_TAIL', 'LINE_HEAD', 'PRETTY_HEAD', 'PRETTY_TAIL', 'COLOR_HEAD', 'COLOR_TAIL',
     'X_PHOTO_HEAD', 'X_ANIME_HEAD', 'X_ANIME_TAIL', 'X_LOCK', 'X_NECK', 'X_NOTEXT', 'X_PROP',
     'X_SERA_DNA', 'X_RIN_DNA', 'X_SENA_DNA', 'X_AO_DNA', 'X_SION_DNA', 'X_MINTY_DNA', 'X_KIRA_DNA', 'X_NOA_DNA',
-    'X_EVE_DNA', 'X_NOEL_DNA', 'X_HAYUN_DNA', 'X_DAIN_DNA',
+    'X_EVE_DNA', 'X_NOEL_DNA', 'X_HAYUN_DNA', 'X_DAIN_DNA', 'X_INSTA_A_DNA', 'X_INSTA_B_DNA', 'X_INSTA_C_DNA',
     'X_KAFKA_TAG', 'X_RAIDEN_TAG', 'X_MAKIMA_TAG', 'X_YOR_TAG', 'X_ARLE_TAG', 'X_JANE_TAG', 'X_FRIEREN_TAG',
     'X_AI_TAG', 'X_N2B_TAG', 'X_SHIROKO_TAG', 'X_JEANNE_TAG', 'X_MISATO_TAG',
     'X_KAFKA_NL', 'X_MAKIMA_NL', 'X_YOR_NL', 'X_JANE_NL', 'X_MISATO_NL', 'X_TIFA_NL', 'X_REZE_NL', 'X_N2B_NL',
@@ -3687,9 +3721,9 @@ test('크랙은 108컷 그대로, X 업로드는 화풍·캐릭터별 신작 60�
   assert.ok([...crack].every(card => card.ratio.startsWith('1:1') || card.ratio === '2:3 (1,005×1,490)'), '크랙 규격');
   assert.ok(x.every(card => card.tags.includes('X') && card.ratio === '2:3 (1024×1536)'), 'X는 2:3 세로 1024×1536');
 
-  // 3) X 묶음 — 카드마다 실제 캐릭터 묶음이 붙고, 26명이 모두 카드 수를 가진다.
+  // 3) X 묶음 — 카드마다 실제 캐릭터 묶음이 붙고, 모든 묶음이 카드 수를 가진다.
   const groups = UPLOAD_GROUPS.x;
-  assert.equal(groups.length, 26, 'X 캐릭터 26명');
+  assert.equal(groups.length, 23, 'X 캐릭터 23명(우리 모델 13 + 애니·게임 10)');
   assert.ok(groups.every(group => group.label && group.label !== '1인 캐릭터'), '1인 캐릭터 같은 임시 묶음 없음');
   for (const group of groups) {
     assert.ok(x.some(card => card.group === group.id), `${group.label} 카드 있음`);
@@ -3697,7 +3731,47 @@ test('크랙은 108컷 그대로, X 업로드는 화풍·캐릭터별 신작 60�
   }
   for (const card of x) {
     assert.ok(X_CHARACTER_GROUPS.some(group => group.id === card.group), `${card.id} 묶음 존재`);
-    assert.match(card.title, /세라|린|세나|아오|시온|민티|키라|노아|이브|노엘|하윤|다인|카프카|라이덴|마키마|요르|아를레키노|제인|프리렌|호시노|2B|시로코|미사토|티파|레제|잔느/, `${card.id} 제목에 캐릭터 이름`);
+    assert.match(card.title, /세라|린|세나|아오|시온|민티|키라|노아|이브|노엘|하윤|다인|인스타|카프카|라이덴|마키마|요르|아를레키노|제인|2B|미사토|티파|레제/, `${card.id} 제목에 캐릭터 이름`);
+  }
+
+  // 3-1) 2026-12-08 23:52 하리 님 긴급 지시 — 화풍별 모델 경계.
+  //  카라선화·예뻤선화·색연필선화·로판웹툰체 = 우리 화풍 모델만 / 키라는 예뻤선화 전용 /
+  //  실사 = 인스타 계열 한국인 실사만 / 애니·게임 캐릭터 = 반실사·애니메에만.
+  const OUR_MODELS = ['세라', '린', '세나', '아오', '시온', '민티', '키라', '노아', '이브', '노엘', '하윤', '다인'];
+  const ANIME_CHARS = ['카프카', '라이덴 쇼군', '마키마', '요르 포저', '아를레키노', '제인 도', '프리렌', '호시노 아이', '2B', '시로코', '미사토', '티파', '레제', '잔느 얼터'];
+  const animeMarkers = ['X_KAFKA_TAG', 'X_RAIDEN_TAG', 'X_MAKIMA_TAG', 'X_YOR_TAG', 'X_ARLE_TAG', 'X_JANE_TAG',
+    'X_FRIEREN_TAG', 'X_AI_TAG', 'X_N2B_TAG', 'X_SHIROKO_TAG', 'X_JEANNE_TAG', 'X_MISATO_TAG',
+    'X_KAFKA_NL', 'X_MAKIMA_NL', 'X_YOR_NL', 'X_JANE_NL', 'X_MISATO_NL', 'X_TIFA_NL', 'X_REZE_NL', 'X_N2B_NL']
+    .map(key => bundle[key]);
+  const ILLUSTRATION_DNA = ['X_SERA_DNA', 'X_RIN_DNA', 'X_SENA_DNA', 'X_AO_DNA', 'X_SION_DNA', 'X_MINTY_DNA',
+    'X_KIRA_DNA', 'X_NOA_DNA', 'X_EVE_DNA', 'X_NOEL_DNA', 'X_HAYUN_DNA', 'X_DAIN_DNA'].map(key => bundle[key]);
+  const characterTag = card => card.tags.find(tag => OUR_MODELS.includes(tag) || ANIME_CHARS.includes(tag) || tag === '인스타');
+  const MODEL_ONLY = ['카라선화', '예쁜선화', '색연필선화', '로판웹툰체'];
+  for (const style of MODEL_ONLY) {
+    const cards = x.filter(card => card.category === style);
+    assert.ok(cards.length > 0, `${style} 카드 있음`);
+    for (const card of cards) {
+      assert.ok(OUR_MODELS.includes(characterTag(card)), `${card.id} ${style}은 우리 화풍 모델만 (지금: ${characterTag(card)})`);
+      assert.ok(card.tags.every(tag => !ANIME_CHARS.includes(tag)), `${card.id} ${style}에 애니·게임 캐릭터 태그 0건`);
+      for (const marker of animeMarkers) {
+        assert.ok(!card.body.includes(marker), `${card.id} ${style}에 애니·게임 캐릭터 DNA 0건`);
+      }
+    }
+  }
+  assert.equal(x.filter(card => card.category === '카라선화' && card.tags.includes('키라')).length, 0, '카라선화에 키라 0건');
+  assert.ok(x.some(card => card.category === '예쁜선화' && card.tags.includes('키라')), '키라는 에쁜선화에 있다');
+  for (const card of x.filter(card => card.category === '실사')) {
+    assert.equal(characterTag(card), '인스타', `${card.id} 실사는 인스타 계열 한국인 실사만`);
+    for (const dna of ILLUSTRATION_DNA) {
+      assert.ok(!card.body.includes(dna), `${card.id} 실사에 일러스트 모델 DNA 0건`);
+    }
+    for (const marker of animeMarkers) assert.ok(!card.body.includes(marker), `${card.id} 실사에 애니 캐릭터 DNA 0건`);
+  }
+  for (const card of x) {
+    const tag = characterTag(card);
+    if (ANIME_CHARS.includes(tag)) {
+      assert.ok(['반실사', '애니메'].includes(card.category), `${card.id} 애니·게임 캐릭터는 반실사·애니메에만`);
+    }
   }
 
   // 4) 수위 — X는 합의선(은근한 상황·뒷모습·역바니걸까지, 유두·성기 노출 금지)
@@ -3985,12 +4059,16 @@ test('X 업로드는 화풍 7종 × 모델·캐릭터로 열리고, 화풍과 �
     assert.ok(await page.locator('#actor-picker button').count() > 1, `${label} 캐릭터 목록이 있다`);
   }
 
-  // 실사 × 세라 — X 신작 2컷(전연령 1 · 성인 1)이 실사 안에 들어 있다
+  // 실사 × 인스타 실사 — X 신작 8컷이 실사 안에 들어 있고, 일러스트 모델(세라·린·요르)은 없다.
   await page.locator('#style-picker').getByRole('button', { name: /^실사/ }).click();
-  assert.equal(await page.locator('#prompt-grid article').count(), 48, '실사 48컷');
-  await page.locator('#actor-picker').getByRole('button', { name: /^세라/ }).click();
-  assert.equal(await page.locator('#prompt-grid article').count(), 2, '실사 세라 2컷');
-  assert.equal(await page.locator('[data-rate-badge="성인"]').count(), 1, '실사 세라 성인 1컷');
+  assert.equal(await page.locator('#prompt-grid article').count(), 48, '실사 48컷(인스타 일상 40 + X 신작 8)');
+  assert.equal(await page.locator('#actor-picker').getByRole('button', { name: /^세라/ }).count(), 0, '실사에 세라 없음');
+  assert.equal(await page.locator('#actor-picker').getByRole('button', { name: /^린/ }).count(), 0, '실사에 린 없음');
+  assert.equal(await page.locator('#actor-picker').getByRole('button', { name: /^요르/ }).count(), 0, '실사에 요르 없음');
+  await page.locator('#actor-picker').getByRole('button', { name: /^인스타 실사/ }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 8, '실사 인스타 X 신작 8컷');
+  assert.equal(await page.locator('[data-rate-badge="성인"]').count(), 2, '인스타 성인 2컷');
+  assert.equal(await page.locator('[data-rate-badge="17+"]').count(), 1, '인스타 17+ 1컷');
   assert.equal(await page.locator('[data-group-header]').count(), 0, '캐릭터를 고르면 섹션 헤더 없음');
 
   // 애니메 × 카프카 — 카탈로그와 X 신작이 같은 캐릭터 밑에 모인다
@@ -4060,16 +4138,17 @@ test('크랙은 작품별, X는 캐릭터별로 묶여 알약·섹션 헤더·�
   assert.deepEqual(UPLOAD_GROUPS.x.map(group => group.label).slice(0, 4), [
     '세라 (SERA)', '린 (RIN)', '세나 (SENA)', '아오 (AO)'
   ], 'X는 우리 화풍 모델부터');
-  assert.equal(UPLOAD_GROUPS.x.length, 26, 'X 캐릭터 26명');
+  assert.equal(UPLOAD_GROUPS.x.length, 23, 'X 캐릭터 23명(우리 모델 13 + 애니·게임 10)');
   assert.ok(UPLOAD_GROUPS.x.every(group => group.label !== '1인 캐릭터'), '1인 캐릭터 같은 임시 묶음 없음');
-  assert.ok(['카프카 (KAFKA)', '프리렌 (FRIEREN)', '마키마 (MAKIMA)', '2B'].every(label =>
-    UPLOAD_GROUPS.x.some(group => group.label === label)), '애니·게임 캐릭터가 실제 이름으로 묶인다');
-  assert.equal(idsOf(x, 'ch-sera').length, 5, '세라 5컷');
-  assert.equal(idsOf(x, 'ch-kafka').length, 3, '카프카 3컷');
+  assert.ok(['카프카 (KAFKA)', '마키마 (MAKIMA)', '2B', '인스타 실사 (INSTA)'].every(label =>
+    UPLOAD_GROUPS.x.some(group => group.label === label)), '애니·게임 캐릭터와 인스타 실사가 실제 이름으로 묶인다');
+  assert.equal(idsOf(x, 'ch-sera').length, 3, '세라 3컷(반실사만)');
+  assert.equal(idsOf(x, 'ch-kafka').length, 2, '카프카 2컷(반실사·애니메)');
+  assert.equal(idsOf(x, 'ch-insta').length, 8, '인스타 실사 8컷');
   assert.ok(x.every(card => card.character && card.character !== '1인 캐릭터'), '카드마다 실제 캐릭터 표기');
   // 캐릭터 카드는 그 캐릭터의 DNA를 실제로 쓴다(이름을 지어내지 않은 근거).
   assert.ok(x.filter(card => card.group === 'ch-sera').every(card => /pale platinum-blonde hair/.test(card.body)), '세라는 세라 DNA');
-  assert.ok(x.filter(card => card.group === 'ch-frieren').every(card => /frieren, sousou no frieren, elf/.test(card.body)), '프리렌은 프리렌 DNA');
+  assert.ok(x.filter(card => card.group === 'ch-insta').every(card => /a Korean woman in her (?:early|mid|late)[- ]20s/.test(card.body)), '인스타 실사는 한국인 실사 DNA');
   assert.ok(x.filter(card => card.group === 'ch-kafka').every(card => /kafka/i.test(card.body)), '카프카는 카프카 DNA');
 
   // 2) 화면 — 묶음 알약 · 섹션 헤더 · 배지 · 필터 조합
