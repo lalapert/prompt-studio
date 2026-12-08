@@ -105,63 +105,8 @@ const SECTIONS = {
 
 const WORK_STYLES = ["cinematic", "anime"];
 const NEW_WORK_TARGET = "new-work";
-// 세린 ON/OFF 필터를 걷어낸 뒤(2026-12-07), 세린이 쓴 성인 카드는 성인 카탈로그에 그대로 통합한다.
-// OC 화풍은 같은 캐릭터 배열 끝에, colorline·rofan은 성인 모드의 새 화풍으로, 애니메는 카드 태그의 작품명으로 붙인다.
-function mergeSerinPromptCatalog(base) {
-  const merged = {};
-  for (const [style, groups] of Object.entries(base)) {
-    merged[style] = Object.fromEntries(Object.entries(groups).map(([id, list]) => [id, [...list]]));
-  }
-  for (const style of SERIN_STYLES) {
-    if (style === "anime") continue;
-    for (const [id, list] of Object.entries(SERIN_PROMPT_CATALOG[style] ?? {})) {
-      merged[style] ??= {};
-      merged[style][id] = [...(merged[style][id] ?? []), ...list];
-    }
-  }
-  return merged;
-}
-const SERIN_ANIME_WORKS = {
-  makima: "체인소 맨", reze: "체인소 맨",
-  jane: "젠레스 존 제로", evelyn: "젠레스 존 제로",
-  kafka: "붕괴: 스타레일", acheron: "붕괴: 스타레일", swan: "붕괴: 스타레일",
-  yor: "스파이 패밀리",
-  misato: "신세기 에반게리온",
-  fubuki: "원펀맨",
-  raiden: "원신", yae: "원신",
-  n2b: "니어 오토마타",
-  tifa: "파이널 판타지 VII"
-};
-function mergeSerinWorkCatalog(base) {
-  const works = base.map(work => ({
-    ...work,
-    anime: [...(work.anime ?? [])],
-    cinematic: [...(work.cinematic ?? [])]
-  }));
-  const byTitle = new Map(works.map(work => [work.title, work]));
-  const byCategory = new Map();
-  for (const work of works) {
-    for (const card of [...(work.anime ?? []), ...(work.cinematic ?? [])]) {
-      if (card.category) byCategory.set(card.category, work);
-    }
-  }
-  for (const [character, list] of Object.entries(SERIN_PROMPT_CATALOG.anime ?? {})) {
-    let work = byCategory.get(list[0]?.category) ?? byTitle.get(SERIN_ANIME_WORKS[character]);
-    if (!work) {
-      const title = SERIN_ANIME_WORKS[character] ?? character;
-      work = { title, anime: [] };
-      works.push(work);
-      byTitle.set(title, work);
-    }
-    byCategory.set(list[0]?.category, work);
-    work.anime.push(...list);
-  }
-  return works;
-}
-const ADULT_PROMPT_CATALOG_MERGED = mergeSerinPromptCatalog(ADULT_PROMPT_CATALOG);
-const ADULT_WORK_CATALOG_MERGED = mergeSerinWorkCatalog(ADULT_WORK_CATALOG);
 const WORKS_BY_ID = Object.fromEntries(WORK_CATALOG.map(work => [workId(work.title), work]));
-const ADULT_WORKS_BY_ID = Object.fromEntries(ADULT_WORK_CATALOG_MERGED.map(work => [workId(work.title), work]));
+const ADULT_WORKS_BY_ID = Object.fromEntries(ADULT_WORK_CATALOG.map(work => [workId(work.title), work]));
 
 const SHOT_LABELS = {
   closeup: "클로즈업",
@@ -324,7 +269,7 @@ const STYLE_RECIPES = {
       { k: "실사 카드", v: "RawGirl [Krea2] v3.0 0.70 + Real Skin 0.50~0.70" },
       { k: "네거티브", v: "비워 둠 (CFG 1.0에서는 사실상 무효)" }
     ],
-    tip: "제목의 LoRA 숫자는 CHECKPOINT_LORA_MATCHING.md §1의 화풍별 첫 LoRA 기본값입니다(반실사 1.3 · 실사 0.7 · 카라선화 1.5 · 예쁜선화 0.9 · 색연필선화 1.0 · 로판웹툰체 0.9 · 애니메 0.5). 카드 화풍에 맞춰 전체 LoRA 체인을 이 레시피에서 확인하세요. 포스타입은 유료 12장 + 무료 맛보기 1장, 크랙은 B안 36컷 + C안 42컷(`{{img::}}` 슬롯 전량) + 엔딩 이미지 12컷(1,005×1,490 세로 · 크롭 금지), X는 로판·선화·애니 12컷 + 반실사·실사 16컷 = 28컷입니다."
+    tip: "제목의 LoRA 숫자는 CHECKPOINT_LORA_MATCHING.md §1의 화풍별 첫 LoRA 기본값입니다(반실사 1.3 · 실사 0.7 · 카라선화 1.5 · 예쁜선화 0.9 · 색연필선화 1.0 · 로판웹툰체 0.9 · 애니메 0.5). 카드 화풍에 맞춰 전체 LoRA 체인을 이 레시피에서 확인하세요. 포스타입은 유료 12장 + 무료 맛보기 1장, 크랙은 B안 36컷 + C안 42컷(`{{img::}}` 슬롯 전량) + 엔딩 이미지 12컷(1,005×1,490 세로 · 크롭 금지), X는 로판·선화·애니 12컷 + 반실사·실사 19컷 = 31컷입니다."
   }
 };
 
@@ -408,7 +353,7 @@ function getSections(style, includeOtherStyles = false) {
   const adultOnly = state.adult && !includeOtherStyles;
   const base = adultOnly
     ? Object.fromEntries(Object.entries(SECTIONS[style] ?? {}).filter(([id]) =>
-      ADULT_PROMPT_CATALOG_MERGED[style]?.[id]?.length || hasCustomPrompts(style, id)))
+      ADULT_PROMPT_CATALOG[style]?.[id]?.length || hasCustomPrompts(style, id)))
     : SECTIONS[style] ?? {};
   if (!WORK_STYLES.includes(style)) return base;
 
@@ -525,6 +470,89 @@ function setPage(page) {
   renderAll();
 }
 
+// 상단 5대 메뉴 (2026-12-08 성민 님 지시): 배경화면 화보용 · 크랙 · 포스타입 · X 업로드 · 성인.
+// 일반 화풍별 카탈로그는 그 아래 작은 '일반 화풍 카탈로그' 버튼과 화풍 피커로 들어간다.
+const MAIN_MENU_IDS = ["wallpaper", "crack", "postype", "x", "adult"];
+const MAIN_MENU_LABELS = {
+  wallpaper: "배경화면 화보용",
+  crack: "크랙 업로드용",
+  postype: "포스타입",
+  x: "X 업로드",
+  adult: "성인 카탈로그"
+};
+
+function currentMainMenu() {
+  if (isWallpaperPage()) return "wallpaper";
+  if (state.style === "upload") return UPLOAD_PROMPT_CATALOG[state.section] ? state.section : "";
+  if (state.adult) return "adult";
+  return "";
+}
+
+function renderMainMenu() {
+  const active = currentMainMenu();
+  for (const button of document.querySelectorAll("[data-main-menu]")) {
+    button.setAttribute("aria-pressed", String(button.dataset.mainMenu === active));
+  }
+  const catalogLink = document.getElementById("catalog-link");
+  if (catalogLink) catalogLink.setAttribute("aria-pressed", String(!active));
+  const activeLabel = document.getElementById("main-menu-active-label");
+  if (activeLabel) activeLabel.textContent = MAIN_MENU_LABELS[active] ?? "일반 화풍 카탈로그";
+}
+
+function openMainMenu(id) {
+  if (id === "wallpaper") {
+    // 5대 메뉴의 화보 버튼은 전연령 화보 카탈로그로 연다. 성인 화보는 화보 화면의 성인 스위치로 본다.
+    if (state.adult) {
+      state.adult = false;
+      writeStored(STORAGE_KEYS.adult, false);
+    }
+    if (!isWallpaperPage()) setPage("wallpaper");
+    else renderAll();
+    window.scrollTo({ top: 0 });
+    return;
+  }
+  if (id === "adult") {
+    const leaving = state.adult && !isWallpaperPage();
+    if (isWallpaperPage()) setPage("catalog");
+    if (!leaving && state.style === "upload") {
+      state.style = "semireal";
+      state.section = state.lastSections.semireal;
+    }
+    state.adult = !leaving;
+    writeStored(STORAGE_KEYS.adult, state.adult);
+    state.filter = "all";
+    renderAll();
+    showToast(leaving ? "일반 프롬프트만 표시합니다." : "성인 카탈로그를 엽니다.");
+    window.scrollTo({ top: 0 });
+    return;
+  }
+  if (id === "catalog") {
+    if (isWallpaperPage()) setPage("catalog");
+    if (state.adult) {
+      state.adult = false;
+      writeStored(STORAGE_KEYS.adult, false);
+    }
+    if (state.style === "upload") {
+      state.style = "semireal";
+      state.section = state.lastSections.semireal;
+    }
+    state.filter = "all";
+    renderAll();
+    window.scrollTo({ top: 0 });
+    return;
+  }
+  if (!UPLOAD_PROMPT_CATALOG[id]) return;
+  if (isWallpaperPage()) setPage("catalog");
+  state.adult = false;
+  writeStored(STORAGE_KEYS.adult, false);
+  state.style = "upload";
+  state.section = id;
+  state.filter = "all";
+  renderAll();
+  writeStored(STORAGE_KEYS.navigation, { style: "upload", section: id });
+  window.scrollTo({ top: 0 });
+}
+
 function toggleWallpaperMode() {
   const entering = !isWallpaperPage();
   setPage(entering ? "wallpaper" : "catalog");
@@ -553,7 +581,7 @@ function getPrompts(style, section) {
   const userAdded = state.customPrompts.filter(prompt =>
     prompt.style === style && prompt.target === target && !!prompt.adult === state.adult);
   const builtIn = state.adult
-    ? ADULT_WORKS_BY_ID[target]?.[style] ?? ADULT_PROMPT_CATALOG_MERGED[style]?.[target] ?? []
+    ? ADULT_WORKS_BY_ID[target]?.[style] ?? ADULT_PROMPT_CATALOG[style]?.[target] ?? []
     : WORKS_BY_ID[target]?.[style] ?? PROMPT_CATALOG[style][target] ?? [];
   return [...userAdded, ...builtIn];
 }
@@ -967,6 +995,7 @@ function renderPageChrome() {
   if (quickActions) quickActions.hidden = wallpaper;
   const sidebarNote = document.getElementById("wallpaper-sidebar-note");
   if (sidebarNote) sidebarNote.hidden = !wallpaper;
+  renderMainMenu();
   document.getElementById("progress-tip").innerHTML = wallpaper
     ? (state.adult
       ? "성인 세트는 카드마다 <strong class=\"text-slate-200\">L4(란제리)·L5(가린 알몸)·L6(뒷모습)</strong> 중 하나의 레벨과 물리적 가림 장치가 들어 있습니다. 위젯·아이콘 자리는 비워 두었고, 체크박스로 실제로 뽑은 컷을 표시해 두세요."
@@ -1061,7 +1090,6 @@ function renderPrompts() {
               <div>
                 <div class="flex flex-wrap items-center gap-1.5 mb-1">
                   <span class="font-mono text-[11px] font-bold text-slate-400">${escapeHtml(item.id)}</span>
-                  ${item.serin ? `<span class="rounded-md bg-emerald-500/15 border border-emerald-500/30 px-1.5 py-0.5 text-[10px] font-bold text-emerald-300">세린</span>` : ""}
                   ${item.isCustom ? `<span class="rounded bg-fuchsia-500/20 px-1.5 py-0.5 text-[10px] font-bold text-fuchsia-300">직접 추가</span>` : ""}
                   ${shotLabel ? `<span class="rounded-md bg-surface-800 px-1.5 py-0.5 text-[10px] text-slate-300">${shotLabel}</span>` : ""}
                   <span class="rounded-md bg-surface-800 px-1.5 py-0.5 text-[10px] text-slate-400">${escapeHtml(item.ratio)}</span>
