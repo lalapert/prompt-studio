@@ -11659,306 +11659,6 @@ const ADULT_PROMPT_CATALOG = {
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, On the stopped conveyor of a candy factory, the lens sits at belt height across the line, she lies back along the wide stainless belt with both legs stretched together along it and both sneakers braced on the far edge, wearing just a narrow white adhesive bandage strip laid diagonally across her chest and a mint satin brief, both arms folded over her chest covering her bust, her hands tucked flat under her opposite arms, her head tipped back among scattered mint candies, she laughs up at the lens with a bright teasing grin, limited pop-art palette with explosive seafoam-mint accents and long rows of fluorescent tubes overhead. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
       }
     ],
-    "kira": [
-      {
-        "id": "KL-A01",
-        "title": "키라 유혹 01 · 할로윈 거리 축제 레드 비닐 란제리 악마 코스프레 & 호박",
-        "shot": "full",
-        "ratio": "9:16",
-        "category": "유혹·그라비아",
-        "tags": [
-          "KIRA",
-          "카라선화",
-          "L4",
-          "유혹구도"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, devil cosplay at a sunny outdoor Halloween street festival, a glossy crimson-red vinyl bra and high-cut vinyl briefs with a crimson-red garter belt, tiny black horns, small bat wings, fishnet stockings and knee-high boots, one boot planted on a stack of carved pumpkins, a thumb hooked in her waistband, leaning on a long pitchfork prop with a playful grin at the viewer, crimson-red paper lanterns and bunting overhead, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
-      },
-      {
-        "id": "KL-A02",
-        "title": "키라 유혹 02 · 퇴근 전 교수 연구실 책상 걸터앉은 풀어헤친 실크 블라우스 강사",
-        "shot": "upper",
-        "ratio": "9:16",
-        "category": "유혹·그라비아",
-        "tags": [
-          "KIRA",
-          "카라선화",
-          "L4",
-          "유혹구도"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, a university lecturer alone in her sunlit faculty office after hours, sitting on the edge of a cluttered desk piled with graded papers, a crimson-red silk blouse fully unbuttoned and slipping off her shoulders over a black satin bra with lace trim, her pencil skirt folded over the chair, matching high-cut briefs, garter belt and stockings, tortoiseshell glasses pushed up into her hair, tapping a crimson-red pen against her chin, sly knowing smile at the viewer, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic, with both legs dangling below the seat. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
-      },
-      {
-        "id": "KL-A03",
-        "title": "키라 유혹 03 · 옥상 피크닉 담요 위 고양이처럼 다가오는 블랙 새틴 란제리",
-        "shot": "full",
-        "ratio": "9:16",
-        "category": "유혹·그라비아",
-        "tags": [
-          "KIRA",
-          "카라선화",
-          "L4",
-          "유혹구도"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, high three-quarter angle on a sunlit rooftop picnic blanket, she prowls toward the viewer on hands and knees like a cat in a black satin balconette bra and high-cut satin briefs, one strap slipped down her arm, a tipped wicker basket of strawberries beside her right knee facing the camera, chin lowered with a sly feline smirk, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic. Her bare feet press into the pavement, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
-      },
-      {
-        "id": "KL-A04",
-        "title": "키라 유혹 04 · 햇살 샤워부스 김 서린 유리 뒤 알몸 하트 그리며 윙크",
-        "shot": "upper",
-        "ratio": "9:16",
-        "category": "유혹·그라비아",
-        "tags": [
-          "KIRA",
-          "카라선화",
-          "L5",
-          "유혹구도"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, behind the steam-fogged glass partition of a sunlit shower, she stands nude, the thickly fogged glass blurring her body from the collarbones down into a soft pale silhouette, drawing a small heart in the condensation with one fingertip, her eyes and lips peeking through the cleared heart at face height, damp hair clipped up, water beading on her bare shoulders, giving the viewer a playful wink, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
-      },
-      {
-        "id": "KL-A05",
-        "title": "키라 유혹 05 · 로프트 흩어진 옷가지 끝 소파 팔걸이 엎드린 알몸 셔츠 한 장",
-        "shot": "full",
-        "ratio": "9:16",
-        "category": "유혹·그라비아",
-        "tags": [
-          "KIRA",
-          "카라선화",
-          "암시",
-          "L5",
-          "유혹구도",
-          "행위묘사"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, a trail of clothes, heels, a leather jacket and a silk camisole, strewn across a sunlit loft floor to a sofa, she lies nude on her stomach draped over the armrest, her chest pressed into a throw cushion and an oversized white men's shirt tossed across her hips, bare back and long bare legs dangling, a lazy flushed grin back at the viewer, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic. Her thighs stay closed snugly together. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
-      },
-      {
-        "id": "KL-A06",
-        "title": "키라 유혹 06 · 햇살 계단 위 흩어진 힐과 스타킹 문 뒤 숨은 알몸",
-        "shot": "full",
-        "ratio": "9:16",
-        "category": "유혹·그라비아",
-        "tags": [
-          "KIRA",
-          "카라선화",
-          "암시",
-          "L5",
-          "유혹구도",
-          "행위묘사"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, seen from the foot of a sunny staircase, her stiletto heels and stockings strewn up the steps toward a door left ajar, she stands nude half-hidden behind the door at the top, its edge hiding her chest and the front of her hips, a bare shoulder, bare side and one long leg showing past it, a loose men's shirt dangling from her fingers, mussed hair, biting her lip with a caught look, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
-      },
-      {
-        "id": "KL-A07",
-        "title": "키라 유혹 07 · 아침 택시에서 내리는 남자 블레이저 아래 크림슨 란제리",
-        "shot": "full",
-        "ratio": "9:16",
-        "category": "유혹·그라비아",
-        "tags": [
-          "KIRA",
-          "카라선화",
-          "암시",
-          "L4",
-          "유혹구도"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, stepping out of a taxi at a sunny curb in front of her apartment building, last night's sequined mini dress balled up in one hand, an oversized men's blazer hanging open off her shoulders over a crimson satin bra and high-cut briefs with a garter belt and sheer stockings, sunglasses hiding tired eyes and a takeaway coffee in the other hand, low-angle full-length shot, sly guilty grin at the viewer, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic. Her stockinged feet rest on the pavement. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
-      },
-      {
-        "id": "KL-A08",
-        "title": "키라 유혹 08 · 옥상 온수 욕조에서 나오며 타월로 앞 가린 옆모습",
-        "shot": "full",
-        "ratio": "9:16",
-        "category": "유혹·그라비아",
-        "tags": [
-          "KIRA",
-          "카라선화",
-          "암시",
-          "L5",
-          "유혹구도"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, side view, climbing out of a sunlit rooftop hot tub onto the wooden deck, she is nude, a big white towel pressed against her front from chest to thighs with one hand, one knee on the deck edge, water streaming down her bare back, side curve and hip, foam bubbling in the tub behind her, droplets glittering on her legs, a grin over her shoulder at the viewer, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic. Her bare feet stand on the wooden deck, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
-      },
-      {
-        "id": "KL-A09",
-        "title": "키라 유혹 09 · 드레스룸 옆모습 알몸에 레드 새틴 드레스 대보기",
-        "shot": "full",
-        "ratio": "9:16",
-        "category": "유혹·그라비아",
-        "tags": [
-          "KIRA",
-          "카라선화",
-          "속옷",
-          "L5",
-          "유혹구도"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, side view in a sunlit walk-in closet, she balances on one bare foot, nude, holding a crimson-red satin dress up against her front so the fabric covers her chest and falls past her hips, its hanger hooked on one finger, bare back and buttock curve in profile, glancing sideways at the viewer over her shoulder with a teasing pout, a row of hanging dresses behind her, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
-      },
-      {
-        "id": "KL-A10",
-        "title": "키라 유혹 10 · 숲속 계곡물 허리까지 알몸 팔로 가리고 머리 짜며 윙크",
-        "shot": "upper",
-        "ratio": "9:16",
-        "category": "유혹·그라비아",
-        "tags": [
-          "KIRA",
-          "카라선화",
-          "암시",
-          "L5",
-          "유혹구도"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, three-quarter view from slightly above, waist-deep in a sun-dappled forest river, nude, one forearm laid across her chest and the other hand wringing out her slicked-back wet hair, the rippling water surface hiding everything below her waist, bare back and side curve glistening with droplets, smooth river stones and ferns around her, a sly wink and a playful smirk, bright midday glints on the ripples, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
-      },
-      {
-        "id": "KL-X01",
-        "title": "키라 성인 01 · 패션쇼 백스테이지 크림슨 스툴 가터 클립",
-        "shot": "full",
-        "ratio": "9:16",
-        "category": "성인 L4",
-        "tags": [
-          "KIRA",
-          "카라선화",
-          "백스테이지",
-          "L4",
-          "유혹구도"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, backstage at a daytime fashion show, high angle, she sits on a crimson velvet stool in front of a crimson curtain, fastening a garter clip to a sheer black stocking, in a black satin bra with lace trim, one strap slipped down her arm, high-cut satin briefs and a garter belt, a sheer black chiffon robe slid down to her elbows, garment racks above, a smug side glance at the viewer, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic, with both legs extending to the floor. Her bare feet stand on the pavement, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
-      },
-      {
-        "id": "KL-X02",
-        "title": "키라 성인 02 · 호텔 룸서비스 문 뒤 숨은 알몸 계산서 사인",
-        "shot": "full",
-        "ratio": "9:16",
-        "category": "성인 L4",
-        "tags": [
-          "KIRA",
-          "카라선화",
-          "룸서비스",
-          "L5",
-          "유혹구도"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, a sunlit hotel suite at noon, seen through the half-open door from the corridor, she stands nude behind the door, its edge hiding her chest and the front of her hips, a bare shoulder, bare side and one long leg showing, her black robe on the carpet, a white-gloved hand at the frame edge holding a silver room service cloche, she signs the bill on a leather folder with a crimson pen, a sly amused smile, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic. Her bare feet rest on the carpet, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
-      },
-      {
-        "id": "KL-X03",
-        "title": "키라 성인 03 · 온실 크림슨 장미 사이 무릎 꿇은 알몸 뒷모습",
-        "shot": "upper",
-        "ratio": "9:16",
-        "category": "성인 L4",
-        "tags": [
-          "KIRA",
-          "카라선화",
-          "온실",
-          "L6",
-          "유혹구도"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, inside a sunny glass greenhouse garden, seen from three-quarter behind, she kneels on a garden kneeling pad among blooming crimson-red lilies, nude, sitting back on her heels with her bare back and buttocks in the sun, her sheer white dress draped over a terracotta pot, pruning shears in one hand, frowning over her shoulder at a pricked fingertip with a pout, terracotta pots lined along the left edge of the frame, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
-      },
-      {
-        "id": "KL-X04",
-        "title": "키라 성인 04 · 설산 롯지 발코니 패딩 속 크림슨 바디수트",
-        "shot": "full",
-        "ratio": "9:16",
-        "category": "성인 L4",
-        "tags": [
-          "KIRA",
-          "카라선화",
-          "설산",
-          "L4",
-          "유혹구도"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, on a ski lodge balcony after fresh snowfall, low angle, she stands in thick wool socks wearing a crimson satin bodysuit with lace trim and a high-cut leg, a long white puffer coat hanging open and slipping off one shoulder, ski goggles pushed up into her hair, a crimson thermos in her gloved hand, her breath fogging in a bright laugh, snowy pines glittering behind the railing, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic. Her stockinged feet stand on the snow. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
-      },
-      {
-        "id": "KL-X05",
-        "title": "키라 성인 05 · 크림슨 배경지 스튜디오 무릎 감싼 정면 응시",
-        "shot": "full",
-        "ratio": "9:16",
-        "category": "성인 L5",
-        "tags": [
-          "L5",
-          "KIRA",
-          "카라선화",
-          "가림",
-          "유혹구도"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, in a sun-drenched photo studio on a crimson seamless backdrop, eye level, she sits nude on the floor hugging her knees to her chest with her arms wrapped around her shins hiding both breasts completely, her thighs pressed together, a vintage film camera on a tripod at the right edge of the frame, a daring direct stare over her knees, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic. Her bare feet are set on the pavement, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
-      },
-      {
-        "id": "KL-X06",
-        "title": "키라 성인 06 · 호텔 아침 크림슨 실크 시트와 문고리 넥타이",
-        "shot": "full",
-        "ratio": "9:16",
-        "category": "성인 L5",
-        "tags": [
-          "L5",
-          "KIRA",
-          "카라선화",
-          "가림",
-          "유혹구도"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, the morning after in a sunlit hotel bedroom, high angle, she lies on her side wrapped in a crimson silk sheet draped over her hips and pulled across her chest hiding both breasts completely, the curve of side-boob visible, a black tie hanging on the doorknob behind her and two empty champagne flutes on the nightstand, a sleepy satisfied smile, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic. Her bare feet press into the pavement, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
-      },
-      {
-        "id": "KL-X07",
-        "title": "키라 성인 07 · 아침 주방 아일랜드 뒤 크림슨 머그 들고 들킨",
-        "shot": "upper",
-        "ratio": "9:16",
-        "category": "성인 L5",
-        "tags": [
-          "L5",
-          "KIRA",
-          "카라선화",
-          "가림",
-          "유혹구도"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, in a sunny white kitchen at breakfast, she stands nude behind a marble kitchen island that hides her from the waist down, her forearm pressed across her chest hiding both breasts completely, a crimson coffee mug in her other hand, a man's shirt draped over a bar stool, caught with a surprised raised eyebrow, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
-      },
-      {
-        "id": "KL-X08",
-        "title": "키라 성인 08 · 비치하우스 야외 샤워 나무 벽 짚은 뒷모습",
-        "shot": "full",
-        "ratio": "9:16",
-        "category": "성인 L6",
-        "tags": [
-          "L6",
-          "KIRA",
-          "카라선화",
-          "뒷모습",
-          "유혹구도"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, at a sunlit outdoor shower on a beach house deck, back view, she stands with both palms on the wooden slats and her front hidden from view against them, water running down her bare back and bare buttocks, a crimson beach towel hanging on the hook, looking back over her shoulder with a smirk, the sea glittering beyond the deck rail, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic. Her bare feet rest on the sand, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
-      },
-      {
-        "id": "KL-X09",
-        "title": "키라 성인 09 · 정오 창가 까치발로 크림슨 커튼 치는 뒷모습",
-        "shot": "full",
-        "ratio": "9:16",
-        "category": "성인 L6",
-        "tags": [
-          "L6",
-          "KIRA",
-          "카라선화",
-          "뒷모습",
-          "유혹구도"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, in a sunlit bedroom at noon, back view from the rumpled bed, she stands on tiptoe at the open window with both arms raised gripping the billowing crimson curtains to tug them shut, her front facing the window and hidden from view, bare back and bare buttocks, her crumpled black dress and one stiletto on the floorboards behind her, rooftops and a pale silver sky outside, glancing back over her shoulder with a lazy satisfied smile, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic. Her bare feet rest on the pavement, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
-      },
-      {
-        "id": "KL-X10",
-        "title": "키라 성인 10 · 장미 꽃잎 욕조 서서 어깨에 물 붓는 뒷모습",
-        "shot": "full",
-        "ratio": "9:16",
-        "category": "성인 L6",
-        "tags": [
-          "L6",
-          "KIRA",
-          "카라선화",
-          "뒷모습",
-          "유혹구도"
-        ],
-        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ultra-crisp bold black ink lineart, flat graphic cel shading with sharp white specular highlights, hypnotic graphic eyes, detailed upper and lower eyelashes, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, in a sunlit white-tiled bathroom, three-quarter behind view, she stands in a clawfoot tub strewn with floating crimson-red petals, pouring water from a small pitcher over one shoulder, her free forearm pressed across her chest, her front hidden from view toward the window, bare back and bare buttocks glistening, looking back with a teasing smirk, limited pop-art color palette with explosive crimson-red accents, bright direct sunlight with sharp crisp shadows, clean modern graphic editorial aesthetic. Her bare feet are set on the tiled floor, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
-      }
-    ],
     "others": [
       {
         "id": "LO-A08",
@@ -18795,7 +18495,305 @@ const ADULT_PROMPT_CATALOG = {
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, framed from behind in a poolside cabana in daylight. She kneels with one hand on the wall and the water running past her mouth, a sheer robe hanging open, droplets bead on her shoulders. A towel crushed at the rim. She watches the lens, unblinking. The pool throws moving light, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette"
       }
-    ]
+    ,
+      {
+        "id": "KL-A01",
+        "title": "키라 유혹 01 · 할로윈 거리 축제 레드 비닐 란제리 악마 코스프레 & 호박",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, devil cosplay at a sunny outdoor Halloween street festival, a glossy crimson-red vinyl bra and high-cut vinyl briefs with a crimson-red garter belt, tiny black horns, small bat wings, fishnet stockings and knee-high boots, one boot planted on a stack of carved pumpkins, a thumb hooked in her waistband, leaning on a long pitchfork prop with a playful grin at the viewer, crimson-red paper lanterns and bunting overhead, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
+      },
+      {
+        "id": "KL-A02",
+        "title": "키라 유혹 02 · 퇴근 전 교수 연구실 책상 걸터앉은 풀어헤친 실크 블라우스 강사",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, a university lecturer alone in her sunlit faculty office after hours, sitting on the edge of a cluttered desk piled with graded papers, a crimson-red silk blouse fully unbuttoned and slipping off her shoulders over a black satin bra with lace trim, her pencil skirt folded over the chair, matching high-cut briefs, garter belt and stockings, tortoiseshell glasses pushed up into her hair, tapping a crimson-red pen against her chin, sly knowing smile at the viewer, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette, with both legs dangling below the seat. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
+      },
+      {
+        "id": "KL-A03",
+        "title": "키라 유혹 03 · 옥상 피크닉 담요 위 고양이처럼 다가오는 블랙 새틴 란제리",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, high three-quarter angle on a sunlit rooftop picnic blanket, she prowls toward the viewer on hands and knees like a cat in a black satin balconette bra and high-cut satin briefs, one strap slipped down her arm, a tipped wicker basket of strawberries beside her right knee facing the camera, chin lowered with a sly feline smirk, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette. Her bare feet press into the pavement, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
+      },
+      {
+        "id": "KL-A04",
+        "title": "키라 유혹 04 · 햇살 샤워부스 김 서린 유리 뒤 알몸 하트 그리며 윙크",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "L5",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, behind the steam-fogged glass partition of a sunlit shower, she stands nude, the thickly fogged glass blurring her body from the collarbones down into a soft pale silhouette, drawing a small heart in the condensation with one fingertip, her eyes and lips peeking through the cleared heart at face height, damp hair clipped up, water beading on her bare shoulders, giving the viewer a playful wink, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
+      },
+      {
+        "id": "KL-A05",
+        "title": "키라 유혹 05 · 로프트 흩어진 옷가지 끝 소파 팔걸이 엎드린 알몸 셔츠 한 장",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "암시",
+          "L5",
+          "유혹구도",
+          "행위묘사"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, a trail of clothes, heels, a leather jacket and a silk camisole, strewn across a sunlit loft floor to a sofa, she lies nude on her stomach draped over the armrest, her chest pressed into a throw cushion and an oversized white men's shirt tossed across her hips, bare back and long bare legs dangling, a lazy flushed grin back at the viewer, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette. Her thighs stay closed snugly together. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
+      },
+      {
+        "id": "KL-A06",
+        "title": "키라 유혹 06 · 햇살 계단 위 흩어진 힐과 스타킹 문 뒤 숨은 알몸",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "암시",
+          "L5",
+          "유혹구도",
+          "행위묘사"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, seen from the foot of a sunny staircase, her stiletto heels and stockings strewn up the steps toward a door left ajar, she stands nude half-hidden behind the door at the top, its edge hiding her chest and the front of her hips, a bare shoulder, bare side and one long leg showing past it, a loose men's shirt dangling from her fingers, mussed hair, biting her lip with a caught look, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
+      },
+      {
+        "id": "KL-A07",
+        "title": "키라 유혹 07 · 아침 택시에서 내리는 남자 블레이저 아래 크림슨 란제리",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "암시",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, stepping out of a taxi at a sunny curb in front of her apartment building, last night's sequined mini dress balled up in one hand, an oversized men's blazer hanging open off her shoulders over a crimson satin bra and high-cut briefs with a garter belt and sheer stockings, sunglasses hiding tired eyes and a takeaway coffee in the other hand, low-angle full-length shot, sly guilty grin at the viewer, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette. Her stockinged feet rest on the pavement. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
+      },
+      {
+        "id": "KL-A08",
+        "title": "키라 유혹 08 · 옥상 온수 욕조에서 나오며 타월로 앞 가린 옆모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "암시",
+          "L5",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, side view, climbing out of a sunlit rooftop hot tub onto the wooden deck, she is nude, a big white towel pressed against her front from chest to thighs with one hand, one knee on the deck edge, water streaming down her bare back, side curve and hip, foam bubbling in the tub behind her, droplets glittering on her legs, a grin over her shoulder at the viewer, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette. Her bare feet stand on the wooden deck, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
+      },
+      {
+        "id": "KL-A09",
+        "title": "키라 유혹 09 · 드레스룸 옆모습 알몸에 레드 새틴 드레스 대보기",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "속옷",
+          "L5",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, side view in a sunlit walk-in closet, she balances on one bare foot, nude, holding a crimson-red satin dress up against her front so the fabric covers her chest and falls past her hips, its hanger hooked on one finger, bare back and buttock curve in profile, glancing sideways at the viewer over her shoulder with a teasing pout, a row of hanging dresses behind her, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
+      },
+      {
+        "id": "KL-A10",
+        "title": "키라 유혹 10 · 숲속 계곡물 허리까지 알몸 팔로 가리고 머리 짜며 윙크",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "암시",
+          "L5",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, three-quarter view from slightly above, waist-deep in a sun-dappled forest river, nude, one forearm laid across her chest and the other hand wringing out her slicked-back wet hair, the rippling water surface hiding everything below her waist, bare back and side curve glistening with droplets, smooth river stones and ferns around her, a sly wink and a playful smirk, bright midday glints on the ripples, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
+      },
+      {
+        "id": "KL-X01",
+        "title": "키라 성인 01 · 패션쇼 백스테이지 크림슨 스툴 가터 클립",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "백스테이지",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, backstage at a daytime fashion show, high angle, she sits on a crimson velvet stool in front of a crimson curtain, fastening a garter clip to a sheer black stocking, in a black satin bra with lace trim, one strap slipped down her arm, high-cut satin briefs and a garter belt, a sheer black chiffon robe slid down to her elbows, garment racks above, a smug side glance at the viewer, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette, with both legs extending to the floor. Her bare feet stand on the pavement, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
+      },
+      {
+        "id": "KL-X02",
+        "title": "키라 성인 02 · 호텔 룸서비스 문 뒤 숨은 알몸 계산서 사인",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "룸서비스",
+          "L5",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, a sunlit hotel suite at noon, seen through the half-open door from the corridor, she stands nude behind the door, its edge hiding her chest and the front of her hips, a bare shoulder, bare side and one long leg showing, her black robe on the carpet, a white-gloved hand at the frame edge holding a silver room service cloche, she signs the bill on a leather folder with a crimson pen, a sly amused smile, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette. Her bare feet rest on the carpet, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
+      },
+      {
+        "id": "KL-X03",
+        "title": "키라 성인 03 · 온실 크림슨 장미 사이 무릎 꿇은 알몸 뒷모습",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "온실",
+          "L6",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, inside a sunny glass greenhouse garden, seen from three-quarter behind, she kneels on a garden kneeling pad among blooming crimson-red lilies, nude, sitting back on her heels with her bare back and buttocks in the sun, her sheer white dress draped over a terracotta pot, pruning shears in one hand, frowning over her shoulder at a pricked fingertip with a pout, terracotta pots lined along the left edge of the frame, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
+      },
+      {
+        "id": "KL-X04",
+        "title": "키라 성인 04 · 설산 롯지 발코니 패딩 속 크림슨 바디수트",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L4",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "설산",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, on a ski lodge balcony after fresh snowfall, low angle, she stands in thick wool socks wearing a crimson satin bodysuit with lace trim and a high-cut leg, a long white puffer coat hanging open and slipping off one shoulder, ski goggles pushed up into her hair, a crimson thermos in her gloved hand, her breath fogging in a bright laugh, snowy pines glittering behind the railing, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette. Her stockinged feet stand on the snow. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
+      },
+      {
+        "id": "KL-X05",
+        "title": "키라 성인 05 · 크림슨 배경지 스튜디오 무릎 감싼 정면 응시",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "L5",
+          "KIRA",
+          "예쁜선화",
+          "가림",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, in a sun-drenched photo studio on a crimson seamless backdrop, eye level, she sits nude on the floor hugging her knees to her chest with her arms wrapped around her shins hiding both breasts completely, her thighs pressed together, a vintage film camera on a tripod at the right edge of the frame, a daring direct stare over her knees, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette. Her bare feet are set on the pavement, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
+      },
+      {
+        "id": "KL-X06",
+        "title": "키라 성인 06 · 호텔 아침 크림슨 실크 시트와 문고리 넥타이",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "L5",
+          "KIRA",
+          "예쁜선화",
+          "가림",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, the morning after in a sunlit hotel bedroom, high angle, she lies on her side wrapped in a crimson silk sheet draped over her hips and pulled across her chest hiding both breasts completely, the curve of side-boob visible, a black tie hanging on the doorknob behind her and two empty champagne flutes on the nightstand, a sleepy satisfied smile, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette. Her bare feet press into the pavement, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
+      },
+      {
+        "id": "KL-X07",
+        "title": "키라 성인 07 · 아침 주방 아일랜드 뒤 크림슨 머그 들고 들킨",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "성인 L5",
+        "tags": [
+          "L5",
+          "KIRA",
+          "예쁜선화",
+          "가림",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, in a sunny white kitchen at breakfast, she stands nude behind a marble kitchen island that hides her from the waist down, her forearm pressed across her chest hiding both breasts completely, a crimson coffee mug in her other hand, a man's shirt draped over a bar stool, caught with a surprised raised eyebrow, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
+      },
+      {
+        "id": "KL-X08",
+        "title": "키라 성인 08 · 비치하우스 야외 샤워 나무 벽 짚은 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "L6",
+          "KIRA",
+          "예쁜선화",
+          "뒷모습",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, at a sunlit outdoor shower on a beach house deck, back view, she stands with both palms on the wooden slats and her front hidden from view against them, water running down her bare back and bare buttocks, a crimson beach towel hanging on the hook, looking back over her shoulder with a smirk, the sea glittering beyond the deck rail, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette. Her bare feet rest on the sand, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
+      },
+      {
+        "id": "KL-X09",
+        "title": "키라 성인 09 · 정오 창가 까치발로 크림슨 커튼 치는 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "L6",
+          "KIRA",
+          "예쁜선화",
+          "뒷모습",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, in a sunlit bedroom at noon, back view from the rumpled bed, she stands on tiptoe at the open window with both arms raised gripping the billowing crimson curtains to tug them shut, her front facing the window and hidden from view, bare back and bare buttocks, her crumpled black dress and one stiletto on the floorboards behind her, rooftops and a pale silver sky outside, glancing back over her shoulder with a lazy satisfied smile, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette. Her bare feet rest on the pavement, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
+      },
+      {
+        "id": "KL-X10",
+        "title": "키라 성인 10 · 장미 꽃잎 욕조 서서 어깨에 물 붓는 뒷모습",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "성인 L6",
+        "tags": [
+          "L6",
+          "KIRA",
+          "예쁜선화",
+          "뒷모습",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, crimson-red, a mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, in a sunlit white-tiled bathroom, three-quarter behind view, she stands in a clawfoot tub strewn with floating crimson-red petals, pouring water from a small pitcher over one shoulder, her free forearm pressed across her chest, her front hidden from view toward the window, bare back and bare buttocks glistening, looking back with a teasing smirk, clean ink contours with crimson-red accent shadows, limited monochrome and crimson-red color palette. Her bare feet are set on the tiled floor, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size. No signage lettering appears in the frame."
+      }]
   },
   "colorline": {
     "hayun": [
@@ -22933,7 +22931,7 @@ const ADULT_WORK_CATALOG = [
           "책상",
           "넥타이"
         ],
-        "body": "anime illustration of Makima from Chainsaw Man, an adult woman with long red hair in a loose braid over one shoulder and pale yellow eyes with dark rings, sitting on the edge of a dark executive desk in a quiet office late in the evening. Her legs are crossed at the ankle below the desk top, out of frame, her right hand resting flat on a closed folder beside her hip and her left hand loosely holding the end of a black necktie hanging from her neck. Her white dress shirt is unbuttoned and hangs open over a black satin bra covering her bust, with the tie still knotted at her throat. The camera faces her at chest height from across the desk with a level lens, the window blind's horizontal edge behind her and a desk lamp pooling warm light over the papers. The frame ends at her waist, the desk's front edge low in the picture. Documents lie set square on the desk with a pen resting beside them, and the dark city fills the window behind her. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+        "body": "anime illustration of Makima from Chainsaw Man, an adult woman with long red hair in a loose braid over one shoulder and pale yellow eyes with dark rings, sitting on the edge of a dark executive desk in a quiet office late in the evening. Her legs are crossed at the ankle below the desk top, out of frame, her right hand resting flat on a closed folder beside her hip and her left hand loosely holding the end of a black necktie hanging from her neck. Her white dress shirt is unbuttoned and hangs open over a black satin bra covering her bust, with the tie still knotted at her throat. The camera faces her at chest height from across the desk with a level lens, the window blind's horizontal edge behind her and a desk lamp pooling warm light over the papers. The frame ends at her waist, the desk's front edge low in the picture. Documents lie set square on the desk with a pen resting beside them, and the dark city fills the window behind her. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "K2-MAKIMA-X02",
@@ -22953,7 +22951,7 @@ const ADULT_WORK_CATALOG = [
           "밤",
           "샴페인"
         ],
-        "body": "anime illustration of Makima from Chainsaw Man, an adult woman with long red hair in a loose braid over one shoulder and pale yellow eyes with dark rings, perched halfway up the grand staircase of an old mansion late at night. She rests on a broad carpeted step with both feet set on the step below her, her knees pressed together and angled to one side, her right palm flat on the banister rail and her left hand curled around the stem of a champagne glass standing upright on the step beside her hip. A black tailored dinner jacket is shrugged off both shoulders so it hangs in folds behind her back, and beneath it she wears only a pair of black cross-shaped pasties and matching black satin high-cut briefs, the open jacket framing her bare stomach and the curve of her waist while her upper arms stay close to her sides. The camera waits at the foot of the stairs, three steps below her eye level and tilted gently upward, the carved newel post dark in the foreground and the tall landing window slicing a pale rectangle behind her head. Her whole seated figure fits from the crown of her hair to both heels on the lower step. A single wall sconce above her warms the plaster, and its light falls away into the dark of the upper hall. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+        "body": "anime illustration of Makima from Chainsaw Man, an adult woman with long red hair in a loose braid over one shoulder and pale yellow eyes with dark rings, perched halfway up the grand staircase of an old mansion late at night. She rests on a broad carpeted step with both feet set on the step below her, her knees pressed together and angled to one side, her right palm flat on the banister rail and her left hand curled around the stem of a champagne glass standing upright on the step beside her hip. A black tailored dinner jacket is shrugged off both shoulders so it hangs in folds behind her back, and beneath it she wears only a pair of black cross-shaped pasties and matching black satin high-cut briefs, the open jacket framing her bare stomach and the curve of her waist while her upper arms stay close to her sides. The camera waits at the foot of the stairs, three steps below her eye level and tilted gently upward, the carved newel post dark in the foreground and the tall landing window slicing a pale rectangle behind her head. Her whole seated figure fits from the crown of her hair to both heels on the lower step. A single wall sconce above her warms the plaster, and its light falls away into the dark of the upper hall. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "K2-MAKIMA-X03",
@@ -22973,7 +22971,7 @@ const ADULT_WORK_CATALOG = [
           "문",
           "실루엣"
         ],
-        "body": "anime illustration of Makima from Chainsaw Man, an adult woman with long red hair in a loose braid over one shoulder and pale yellow eyes with dark rings, seen from the corridor of a quiet hotel at night through the frosted glass panel of a closed door. Her outline is all the glass gives away: her right palm pressed flat to the glass at shoulder height, her forehead tipped against it, her left hand braced low on the frame, her shoulders squared as her weight leans into the door and the door shifts a fraction in its frame with each slow sway. She is wrapped in a short black silk robe belted at the waist, its collar fallen open at her throat. The camera stands square to the door a step back at eye height, the corridor's carpet stripes running toward the frame and the brass room number catching the sconce light above it. The picture holds the whole door from jamb to handle, the low shadow of both bare feet meeting the carpet at its base, and the strip of wall below it. A single ceiling light burns down the hallway while the room's warm glow leaks around the edges of the door. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+        "body": "anime illustration of Makima from Chainsaw Man, an adult woman with long red hair in a loose braid over one shoulder and pale yellow eyes with dark rings, seen from the corridor of a quiet hotel at night through the frosted glass panel of a closed door. Her outline is all the glass gives away: her right palm pressed flat to the glass at shoulder height, her forehead tipped against it, her left hand braced low on the frame, her shoulders squared as her weight leans into the door and the door shifts a fraction in its frame with each slow sway. She is wrapped in a short black silk robe belted at the waist, its collar fallen open at her throat. The camera stands square to the door a step back at eye height, the corridor's carpet stripes running toward the frame and the brass room number catching the sconce light above it. The picture holds the whole door from jamb to handle, the low shadow of both bare feet meeting the carpet at its base, and the strip of wall below it. A single ceiling light burns down the hallway while the room's warm glow leaks around the edges of the door. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "K2-MAKIMA-X04",
@@ -22993,7 +22991,7 @@ const ADULT_WORK_CATALOG = [
           "브라"
         ],
         "caption": "가까이 와. 유리 뒤에선 잘 안 보이니까.",
-        "body": "anime illustration of Makima from Chainsaw Man, an adult woman with long red hair in a loose braid over one shoulder and pale yellow eyes with dark rings, standing between two rolling racks in a museum storage room after closing, a dust sheet lifted in her right hand and a folded condition sheet held down at her left hip. Both heels rest on the sealed concrete with a strip of floor beneath them. A sheer black lace bra, its fine straps over her shoulders, covers her chest beneath an open black blazer shrugged to her elbows, paired with high-cut black satin briefs and thin black heeled sandals. The camera waits a short way down the concrete, level with her waist, the racked covers hanging in soft folds behind her and a row of numbered plinths running down the room. One work lamp on a trolley throws a hard pool of light across her while the far racks fall away into shadow. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+        "body": "anime illustration of Makima from Chainsaw Man, an adult woman with long red hair in a loose braid over one shoulder and pale yellow eyes with dark rings, standing between two rolling racks in a museum storage room after closing, a dust sheet lifted in her right hand and a folded condition sheet held down at her left hip. Both heels rest on the sealed concrete with a strip of floor beneath them. A sheer black lace bra, its fine straps over her shoulders, covers her chest beneath an open black blazer shrugged to her elbows, paired with high-cut black satin briefs and thin black heeled sandals. The camera waits a short way down the concrete, level with her waist, the racked covers hanging in soft folds behind her and a row of numbered plinths running down the room. One work lamp on a trolley throws a hard pool of light across her while the far racks fall away into shadow. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "K2-MAKIMA-X05",
@@ -23013,7 +23011,7 @@ const ADULT_WORK_CATALOG = [
           "반창고"
         ],
         "caption": "여긴 이제 아무도 안 써. 그래서 더 좋아.",
-        "body": "anime illustration of Makima from Chainsaw Man, an adult woman with long red hair in a loose braid over one shoulder and pale yellow eyes with dark rings, leaning back against the long copy desk of a shuttered newspaper office at night, her white dress shirt slipped off both shoulders and gathered at her elbows. Two narrow white adhesive bandage strips sit over the center of her chest, and her left forearm lies across her chest covering her bust while her right hand holds a folded page down at her hip. Her thighs are pressed together against the edge of the desk. The camera looks in from beyond the desk at chest height, the row of green shaded lamps and the dark window filling the background and the desk's edge crossing low in the frame. The picture ends at her waist. A cold cup of coffee and a stack of marked proofs lie squared on the desk beside her hip. One desk lamp burns beside her and throws its light along the papers, while the rest of the floor stays dark. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+        "body": "anime illustration of Makima from Chainsaw Man, an adult woman with long red hair in a loose braid over one shoulder and pale yellow eyes with dark rings, leaning back against the long copy desk of a shuttered newspaper office at night, her white dress shirt slipped off both shoulders and gathered at her elbows. Two narrow white adhesive bandage strips sit over the center of her chest, and her left forearm lies across her chest covering her bust while her right hand holds a folded page down at her hip. Her thighs are pressed together against the edge of the desk. The camera looks in from beyond the desk at chest height, the row of green shaded lamps and the dark window filling the background and the desk's edge crossing low in the frame. The picture ends at her waist. A cold cup of coffee and a stack of marked proofs lie squared on the desk beside her hip. One desk lamp burns beside her and throws its light along the papers, while the rest of the floor stays dark. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "K2-REZE-X04",
@@ -23033,7 +23031,7 @@ const ADULT_WORK_CATALOG = [
           "브라"
         ],
         "caption": "이거, 얼마짜리인지 맞혀 봐.",
-        "body": "anime illustration of Reze from Chainsaw Man, an adult woman with dark purple hair gathered in a low bun, deep green eyes and a thin black choker with a small silver pull-pin ring, sitting back on the counter of a closed pawn shop with both legs hanging down and both feet clearly below the counter top, her ankles crossed. Her right palm is braced flat on the glass top and her left hand holds up a small numbered tag by its string. A sheer black lace bra sits under an open burgundy silk shirt, its lace covering her chest on thin straps, with high-waisted black satin briefs and black ankle boots. The camera stands a step back on the customer side, level at her chest, the wall of numbered trays and the barred window filling the background and the counter's front crossing the lower frame. A single caged bulb hangs above the counter and lays a warm circle of light on the glass while the shop behind her stays in gloom. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+        "body": "anime illustration of Reze from Chainsaw Man, an adult woman with dark purple hair gathered in a low bun, deep green eyes and a thin black choker with a small silver pull-pin ring, sitting back on the counter of a closed pawn shop with both legs hanging down and both feet clearly below the counter top, her ankles crossed. Her right palm is braced flat on the glass top and her left hand holds up a small numbered tag by its string. A sheer black lace bra sits under an open burgundy silk shirt, its lace covering her chest on thin straps, with high-waisted black satin briefs and black ankle boots. The camera stands a step back on the customer side, level at her chest, the wall of numbered trays and the barred window filling the background and the counter's front crossing the lower frame. A single caged bulb hangs above the counter and lays a warm circle of light on the glass while the shop behind her stays in gloom. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "K2-REZE-X05",
@@ -23053,7 +23051,7 @@ const ADULT_WORK_CATALOG = [
           "밤"
         ],
         "caption": "뒤는 보지 마. …지금은.",
-        "body": "anime illustration of Reze from Chainsaw Man, an adult woman with dark purple hair gathered in a low bun, deep green eyes and a thin black choker with a small silver pull-pin ring, seen strictly from behind in a tiled underground pedestrian passage late at night, her unbuttoned shirt dropped to her elbows and her back and hips bare to the lens, the curve of her waist turned fully away. Her front is kept from sight by the angle and her thighs are pressed together, both boots on the tiles. Her right hand is flat on the tiled wall beside her and her left hand holds the strap of her bag at her hip. The camera waits a few paces back down the passage, level with her waist, the dead advertisement panels lining the walls and the exit stair cutting a bright wedge at the far end. A single fluorescent tube overhead throws flickering light along the tiles while the rest of the passage falls away into dim grey. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+        "body": "anime illustration of Reze from Chainsaw Man, an adult woman with dark purple hair gathered in a low bun, deep green eyes and a thin black choker with a small silver pull-pin ring, seen strictly from behind in a tiled underground pedestrian passage late at night, her unbuttoned shirt dropped to her elbows and her back and hips bare to the lens, the curve of her waist turned fully away. Her front is kept from sight by the angle and her thighs are pressed together, both boots on the tiles. Her right hand is flat on the tiled wall beside her and her left hand holds the strap of her bag at her hip. The camera waits a few paces back down the passage, level with her waist, the dead advertisement panels lining the walls and the exit stair cutting a bright wedge at the far end. A single fluorescent tube overhead throws flickering light along the tiles while the rest of the passage falls away into dim grey. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "SR-MAKIMA01",
@@ -23828,7 +23826,7 @@ const ADULT_WORK_CATALOG = [
           "브라"
         ],
         "caption": "셔터 내려간 가게엔, 나밖에 없어.",
-        "body": "anime illustration of Jane Doe from Zenless Zone Zero, an adult woman with long ash-grey hair, a pair of grey animal ears standing up from the top of her head and sharp red eyes, standing in a closed underground shopping arcade at night with one palm flat on a shuttered shop front and her phone held loosely down at her side. Under an open cropped leather jacket she wears a sheer black lace bra that covers her chest, with high-waisted black satin briefs and thin black boots on the tile. The camera waits a few paces back at hip height, pointing straight down the walkway, the row of metal shutters running away behind her and the dead neon signs hanging overhead. Her whole figure fits with both boots and a strip of tile beneath them, her long grey tail curling low behind one ankle. A single emergency light glows red at the far end while one broken sign still flickers above her shoulder. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+        "body": "anime illustration of Jane Doe from Zenless Zone Zero, an adult woman with long ash-grey hair, a pair of grey animal ears standing up from the top of her head and sharp red eyes, standing in a closed underground shopping arcade at night with one palm flat on a shuttered shop front and her phone held loosely down at her side. Under an open cropped leather jacket she wears a sheer black lace bra that covers her chest, with high-waisted black satin briefs and thin black boots on the tile. The camera waits a few paces back at hip height, pointing straight down the walkway, the row of metal shutters running away behind her and the dead neon signs hanging overhead. Her whole figure fits with both boots and a strip of tile beneath them, her long grey tail curling low behind one ankle. A single emergency light glows red at the far end while one broken sign still flickers above her shoulder. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "K2-JANEDOE-X08",
@@ -23848,7 +23846,7 @@ const ADULT_WORK_CATALOG = [
           "반창고"
         ],
         "caption": "표는 다 팔렸어. 그래도 앉을래?",
-        "body": "anime illustration of Jane Doe from Zenless Zone Zero, an adult woman with long ash-grey hair, a pair of grey animal ears standing up from the top of her head and sharp red eyes, leaning her hip against the marble ticket counter of a shuttered theater lobby at night, both forearms crossed over her chest covering her bust, her hands resting flat beneath her opposite arms. A narrow white adhesive bandage strip is tucked over each side of her chest just beneath her folded arms, and her chin is tipped down toward them. Her long grey tail curls around the brass rail of the counter. The camera looks in from the side at chest height, the velvet rope and the dark chandelier filling the background and the counter's edge cutting across her hip. The picture ends at her waist. A stack of printed tickets and a closed cash drawer sit squared on the counter beside her elbow. A single wall sconce throws a dim light above the rope while the rest of the lobby stays in shadow. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+        "body": "anime illustration of Jane Doe from Zenless Zone Zero, an adult woman with long ash-grey hair, a pair of grey animal ears standing up from the top of her head and sharp red eyes, leaning her hip against the marble ticket counter of a shuttered theater lobby at night, both forearms crossed over her chest covering her bust, her hands resting flat beneath her opposite arms. A narrow white adhesive bandage strip is tucked over each side of her chest just beneath her folded arms, and her chin is tipped down toward them. Her long grey tail curls around the brass rail of the counter. The camera looks in from the side at chest height, the velvet rope and the dark chandelier filling the background and the counter's edge cutting across her hip. The picture ends at her waist. A stack of printed tickets and a closed cash drawer sit squared on the counter beside her elbow. A single wall sconce throws a dim light above the rope while the rest of the lobby stays in shadow. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "SR-JANE01",
@@ -24944,7 +24942,7 @@ const ADULT_WORK_CATALOG = [
           "침대",
           "셔츠"
         ],
-        "body": "anime illustration of Kafka from Honkai: Star Rail, an adult woman in her late twenties, long wavy purple hair falling past her waist, magenta eyes and a lazy half smile, sitting on the edge of an unmade hotel bed in a warm, dim room at night. Her hips rest at the mattress edge, one knee raised and the other leg stretched along the floor, her right hand braced flat on the mattress behind her and her left hand holding the folded sheet at her hip. A white dress shirt hangs unbuttoned and open over a black satin band covering her bust, and that folded sheet is draped across her lap so her thighs stay covered, her knees held close together. The camera sits low near the foot of the bed and looks gently upward, the rumpled duvet filling the near foreground and the headboard's dark line crossing behind her shoulders. Her whole seated figure fits from the top of her hair down to both feet resting on the carpet. A single lamp on the nightstand throws warm light from one side, her hair is loose and slightly disheveled, and the curtains are half drawn on a city night. Her bare feet press into the carpet, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+        "body": "anime illustration of Kafka from Honkai: Star Rail, an adult woman in her late twenties, long wavy purple hair falling past her waist, magenta eyes and a lazy half smile, sitting on the edge of an unmade hotel bed in a warm, dim room at night. Her hips rest at the mattress edge, one knee raised and the other leg stretched along the floor, her right hand braced flat on the mattress behind her and her left hand holding the folded sheet at her hip. A white dress shirt hangs unbuttoned and open over a black satin band covering her bust, and that folded sheet is draped across her lap so her thighs stay covered, her knees held close together. The camera sits low near the foot of the bed and looks gently upward, the rumpled duvet filling the near foreground and the headboard's dark line crossing behind her shoulders. Her whole seated figure fits from the top of her hair down to both feet resting on the carpet. A single lamp on the nightstand throws warm light from one side, her hair is loose and slightly disheveled, and the curtains are half drawn on a city night. Her bare feet press into the carpet, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "K2-KAFKA-X02",
@@ -24964,7 +24962,7 @@ const ADULT_WORK_CATALOG = [
           "밤",
           "코트"
         ],
-        "body": "anime illustration of Kafka from Honkai: Star Rail, an adult woman in her late twenties with long wavy purple hair falling past her waist, magenta eyes and a faint smile, sitting on the lower berth of a night train's private sleeper compartment. Her hair spills forward over one shoulder, her knees are held together with both legs angled toward the aisle, her right hand rests on the folded blanket beside her thigh and her left hand draws a long charcoal coat down off one arm. Beneath the open coat she wears a wine-red satin balconette bra slipping loose at one shoulder and matching high-cut briefs, a thin gold chain around one ankle. The camera stands in the narrow aisle at her shoulder height with a level lens, the compartment doorframe and the corridor's dim light behind her, and the window's rounded corner cutting the night beyond her knee. The frame ends at mid-thigh, the edge of the berth crossing the bottom of the picture. Warm reading light falls from the lamp above her seat while the countryside streams past in long dark bands. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+        "body": "anime illustration of Kafka from Honkai: Star Rail, an adult woman in her late twenties with long wavy purple hair falling past her waist, magenta eyes and a faint smile, sitting on the lower berth of a night train's private sleeper compartment. Her hair spills forward over one shoulder, her knees are held together with both legs angled toward the aisle, her right hand rests on the folded blanket beside her thigh and her left hand draws a long charcoal coat down off one arm. Beneath the open coat she wears a wine-red satin balconette bra slipping loose at one shoulder and matching high-cut briefs, a thin gold chain around one ankle. The camera stands in the narrow aisle at her shoulder height with a level lens, the compartment doorframe and the corridor's dim light behind her, and the window's rounded corner cutting the night beyond her knee. The frame ends at mid-thigh, the edge of the berth crossing the bottom of the picture. Warm reading light falls from the lamp above her seat while the countryside streams past in long dark bands. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "K2-KAFKA-X03",
@@ -24984,7 +24982,7 @@ const ADULT_WORK_CATALOG = [
           "벨트",
           "올려다봄"
         ],
-        "body": "anime illustration of Kafka from Honkai: Star Rail, an adult woman in her late twenties with long wavy purple hair falling past her waist, magenta eyes with a slow curling smile and her lips parted, kneeling on a dark rug at the foot of a hotel bed at night. Her weight is back on her heels with both feet tucked beneath her and her hair tumbled over her shoulders, and both of her hands are raised to the front of a black leather belt hanging at the very edge of the picture, her right hand curled through the buckle loop and her left hand laid over it, drawing it slightly toward her. She wears a black satin strapless bra covering her bust beneath an open black shirt hanging off her shoulders, and matching high-cut briefs. The camera looks down from standing height a step away, the bed's rumpled sheet and the low lamp on the nightstand filling the background. The frame holds her from the crown of her head to her knees on the rug. Warm lamplight comes from one side and leaves the far corner of the room dark. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+        "body": "anime illustration of Kafka from Honkai: Star Rail, an adult woman in her late twenties with long wavy purple hair falling past her waist, magenta eyes with a slow curling smile and her lips parted, kneeling on a dark rug at the foot of a hotel bed at night. Her weight is back on her heels with both feet tucked beneath her and her hair tumbled over her shoulders, and both of her hands are raised to the front of a black leather belt hanging at the very edge of the picture, her right hand curled through the buckle loop and her left hand laid over it, drawing it slightly toward her. She wears a black satin strapless bra covering her bust beneath an open black shirt hanging off her shoulders, and matching high-cut briefs. The camera looks down from standing height a step away, the bed's rumpled sheet and the low lamp on the nightstand filling the background. The frame holds her from the crown of her head to her knees on the rug. Warm lamplight comes from one side and leaves the far corner of the room dark. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "SR-KAFKA01",
@@ -26324,7 +26322,7 @@ const ADULT_WORK_CATALOG = [
           "밤"
         ],
         "caption": "세탁기는 돌아가는데, 난 왜 이러고 있지.",
-        "body": "anime illustration of Katsuragi Misato from Neon Genesis Evangelion, an adult woman in her late twenties with long purple hair tied loosely at the nape of her neck, warm brown eyes and a small beauty mark beneath one eye, standing in the narrow utility room of her apartment late at night with her back against the wall between the washing machine and a shelf of detergent bottles. Narrow white adhesive bandage strips cover both sides of her chest, and her right forearm is folded across it covering her bust while her left hand holds a folded towel against her hip. Her hair is tied up off her neck and her shoulders are bare above the bandage strips, with soft black shorts and bare feet on the cool floor. The camera stands two steps off at chest height, pointing straight across the narrow room, the machine's round door and the stacked bottles filling the background behind her. The picture ends at her waist. A laundry basket sits squared against the wall below the shelf, and the machine's small display throws a faint blue light up the tiles. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+        "body": "anime illustration of Katsuragi Misato from Neon Genesis Evangelion, an adult woman in her late twenties with long purple hair tied loosely at the nape of her neck, warm brown eyes and a small beauty mark beneath one eye, standing in the narrow utility room of her apartment late at night with her back against the wall between the washing machine and a shelf of detergent bottles. Narrow white adhesive bandage strips cover both sides of her chest, and her right forearm is folded across it covering her bust while her left hand holds a folded towel against her hip. Her hair is tied up off her neck and her shoulders are bare above the bandage strips, with soft black shorts and bare feet on the cool floor. The camera stands two steps off at chest height, pointing straight across the narrow room, the machine's round door and the stacked bottles filling the background behind her. The picture ends at her waist. A laundry basket sits squared against the wall below the shelf, and the machine's small display throws a faint blue light up the tiles. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "K2-MISATO-X10",
@@ -26344,7 +26342,7 @@ const ADULT_WORK_CATALOG = [
           "밤"
         ],
         "caption": "회의는 끝났어. 이제 아무도 안 들어와.",
-        "body": "anime illustration of Katsuragi Misato from Neon Genesis Evangelion, an adult woman in her late twenties with long purple hair tied loosely at the nape of her neck, warm brown eyes and a small beauty mark beneath one eye, seen strictly from behind, standing at the head of the long table in an empty briefing room after hours with both heels on the carpet. Her cropped service jacket has slipped to her elbows and the long line of her back and her bare hips turned to the camera, her front kept from sight beyond the table edge. Her right hand rests flat on the table top and her left hand holds the fallen cuff at her wrist. The camera stands at the far end of the table a few paces back, level with her waist, the rows of empty chairs receding toward the lens and the blank projection screen closing the wall ahead of her. One ceiling panel throws its light straight down the table while the corners of the room stay dark. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+        "body": "anime illustration of Katsuragi Misato from Neon Genesis Evangelion, an adult woman in her late twenties with long purple hair tied loosely at the nape of her neck, warm brown eyes and a small beauty mark beneath one eye, seen strictly from behind, standing at the head of the long table in an empty briefing room after hours with both heels on the carpet. Her cropped service jacket has slipped to her elbows and the long line of her back and her bare hips turned to the camera, her front kept from sight beyond the table edge. Her right hand rests flat on the table top and her left hand holds the fallen cuff at her wrist. The camera stands at the far end of the table a few paces back, level with her waist, the rows of empty chairs receding toward the lens and the blank projection screen closing the wall ahead of her. One ceiling panel throws its light straight down the table while the corners of the room stay dark. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "SR-MISATO01",
@@ -27194,7 +27192,7 @@ const ADULT_WORK_CATALOG = [
           "유혹구도",
           "L5"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, from above, nude, she leans her front flush against a wide dark marble pillar in a candlelit gothic hall, the pillar hiding her chest and hips, one arm stretched high along the stone and the other resting on her bare hip, her bare back, side curve and long legs exposed, a glossy black bodysuit with red piping discarded at the pillar base, chin raised over her shoulder with a cold confident stare, dramatic red underlighting. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, low ponytail, black eyes with red x-shaped pupils, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, from above, nude, she leans her front flush against a wide dark marble pillar in a candlelit gothic hall, the pillar hiding her chest and hips, one arm stretched high along the stone and the other resting on her bare hip, her bare back, side curve and long legs exposed, a glossy black bodysuit with red piping discarded at the pillar base, chin raised over her shoulder with a cold confident stare, dramatic red underlighting. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
       },
       {
         "id": "ARLECCHINO04",
@@ -27210,7 +27208,7 @@ const ADULT_WORK_CATALOG = [
           "유혹구도",
           "L6"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, side-rear angle at a grand marble staircase landing, nude, glancing coolly back over her shoulder as she climbs one step, her bare back, waist and buttocks exposed, her black tailcoat jacket dangling from her free hand at her side, sheer stockings with silver-clasped garter straps, a gloved hand trailing the banister, cold piercing stare and faint smile, pale night light through a tall arched window. Her stockinged feet rest on the marble floor. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, low ponytail, black eyes with red x-shaped pupils, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, side-rear angle at a grand marble staircase landing, nude, glancing coolly back over her shoulder as she climbs one step, her bare back, waist and buttocks exposed, her black tailcoat jacket dangling from her free hand at her side, sheer stockings with silver-clasped garter straps, a gloved hand trailing the banister, cold piercing stare and faint smile, pale night light through a tall arched window. Her stockinged feet rest on the marble floor. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
       },
       {
         "id": "RAIDEN05",
@@ -27303,7 +27301,7 @@ const ADULT_WORK_CATALOG = [
           "유혹구도",
           "L4"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, over-the-shoulder view on a stone bridge in a grey evening downpour beneath flickering street lamps, wet shirt, her drenched white tuxedo shirt unbuttoned and slipping off both shoulders down her back, a deep red satin bra and black high-cut briefs with garter straps on dark stockings, pushing wet hair off her forehead with one hand, clear, thin liquid beading down her neck, cool sidelong gaze. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, low ponytail, black eyes with red x-shaped pupils, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, over-the-shoulder view on a stone bridge in a grey evening downpour beneath flickering street lamps, wet shirt, her drenched white tuxedo shirt unbuttoned and slipping off both shoulders down her back, a deep red satin bra and black high-cut briefs with garter straps on dark stockings, pushing wet hair off her forehead with one hand, clear, thin liquid beading down her neck, cool sidelong gaze. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
       },
       {
         "id": "ARLECCHINO05",
@@ -27319,7 +27317,7 @@ const ADULT_WORK_CATALOG = [
           "유혹구도",
           "L4"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, dim executive boardroom at night with rain-streaked windows, sitting at the head of a long black table, her tailored charcoal suit jacket hanging open off her shoulders over a black satin bra alone, black satin briefs and garter-topped stockings, legs crossed on the leather chair, fingers slowly undoing a cufflink on her jacket sleeve with her chin resting on her other hand, cool unreadable stare with a faint smirk, cold blue city light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, low ponytail, black eyes with red x-shaped pupils, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, accentuated bust cleavage and thigh curves, dim executive boardroom at night with rain-streaked windows, sitting at the head of a long black table, her tailored charcoal suit jacket hanging open off her shoulders over a black satin bra alone, black satin briefs and garter-topped stockings, legs crossed on the leather chair, fingers slowly undoing a cufflink on her jacket sleeve with her chin resting on her other hand, cool unreadable stare with a faint smirk, cold blue city light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
       },
       {
         "id": "MUALANI05",
@@ -27435,7 +27433,7 @@ const ADULT_WORK_CATALOG = [
           "유혹구도",
           "L6"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Lying face down nude on a heated stone slab in a dark marble bathhouse, seen from behind at a low three-quarter angle, her bare back, waist and buttocks fully exposed, the black silk cloth slipped off onto the floor, smooth hot stones lined along her spine and clear, thin liquid glistening on her skin, arms stretched forward over the edge, turning her head to glance back with a cool hooded stare and faint flush, red lantern glow through thick steam, her bare feet turned up behind her, five toes on each foot. Her thighs stay together. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, low ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Lying face down nude on a heated stone slab in a dark marble bathhouse, seen from behind at a low three-quarter angle, her bare back, waist and buttocks fully exposed, the black silk cloth slipped off onto the floor, smooth hot stones lined along her spine and clear, thin liquid glistening on her skin, arms stretched forward over the edge, turning her head to glance back with a cool hooded stare and faint flush, red lantern glow through thick steam, her bare feet turned up behind her, five toes on each foot. Her thighs stay together. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
       },
       {
         "id": "ARLECCHINO08",
@@ -27449,7 +27447,7 @@ const ADULT_WORK_CATALOG = [
           "유혹구도",
           "L6"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rear three-quarter view by an old stone hearth in a candlelit manor kitchen, she wears nothing but a long black lace-trimmed apron tied in a bow at the small of her back, her bare shoulders, back and buttocks exposed, one hand resting on her hip, a silver platter of dark chocolate truffles on the counter, glancing back over her shoulder raising a truffle to her lips with a cool knowing stare at the viewer, her bare feet on the kitchen's stone flags, five toes on each foot. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, low ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Rear three-quarter view by an old stone hearth in a candlelit manor kitchen, she wears nothing but a long black lace-trimmed apron tied in a bow at the small of her back, her bare shoulders, back and buttocks exposed, one hand resting on her hip, a silver platter of dark chocolate truffles on the counter, glancing back over her shoulder raising a truffle to her lips with a cool knowing stare at the viewer, her bare feet on the kitchen's stone flags, five toes on each foot. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
       },
       {
         "id": "NAVIA07",
@@ -27610,7 +27608,7 @@ const ADULT_WORK_CATALOG = [
           "유혹구도",
           "L5"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Tight closeup in a dim drawing room, she sinks nude into a deep crimson velvet armchair, the frame cropped just below her bare shoulders, one forearm resting across her chest at the crop line, the back of her other gloved hand pressed to her lips to hide a rare amused smile, white hair loosened over one bare shoulder, eyes narrowed at the viewer over her knuckles, low candle glow on her collarbone and blue night light on the velvet. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, low ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Tight closeup in a dim drawing room, she sinks nude into a deep crimson velvet armchair, the frame cropped just below her bare shoulders, one forearm resting across her chest at the crop line, the back of her other gloved hand pressed to her lips to hide a rare amused smile, white hair loosened over one bare shoulder, eyes narrowed at the viewer over her knuckles, low candle glow on her collarbone and blue night light on the velvet. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
       },
       {
         "id": "ARLECCHINO-X01",
@@ -27624,7 +27622,7 @@ const ADULT_WORK_CATALOG = [
           "화장대",
           "L4"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Over-the-shoulder view before a midnight opera, she sits at a black lacquer vanity fastening a ruby earring with one hand, her black silk corset bra unlaced at the back and pressed to her chest by her other forearm, the bare line of her spine turned to the viewer, a garter belt with red satin straps and sheer black stockings, the mirror showing only her face, a high-collared opera coat draped over the chair back and crimson roses in a vase at the left, cold calculating half-smile, warm vanity bulbs against blue night light from the window. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, low ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Over-the-shoulder view before a midnight opera, she sits at a black lacquer vanity fastening a ruby earring with one hand, her black silk corset bra unlaced at the back and pressed to her chest by her other forearm, the bare line of her spine turned to the viewer, a garter belt with red satin straps and sheer black stockings, the mirror showing only her face, a high-collared opera coat draped over the chair back and crimson roses in a vase at the left, cold calculating half-smile, warm vanity bulbs against blue night light from the window. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
       },
       {
         "id": "ARLECCHINO-X02",
@@ -27638,7 +27636,7 @@ const ADULT_WORK_CATALOG = [
           "서재",
           "L5"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Library after hours in the House of the Hearth, high angle from the mezzanine railing, she lounges nude sideways across a tufted oxblood leather wingback chair by a dying fireplace, bare legs draped together over one armrest, a heavy leather ledger propped open against her chest with one hand and her long black silk robe slid off and bunched across her hips, a pen tapping her lower lip, a glass of red wine on the rug beside a stack of books, one eyebrow raised with a dry amused glance up at the viewer, low ember glow and a candelabra on the side table, her bare feet hooked over the chair's armrest, five toes on each foot. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, low ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Library after hours in the House of the Hearth, high angle from the mezzanine railing, she lounges nude sideways across a tufted oxblood leather wingback chair by a dying fireplace, bare legs draped together over one armrest, a heavy leather ledger propped open against her chest with one hand and her long black silk robe slid off and bunched across her hips, a pen tapping her lower lip, a glass of red wine on the rug beside a stack of books, one eyebrow raised with a dry amused glance up at the viewer, low ember glow and a candelabra on the side table, her bare feet hooked over the chair's armrest, five toes on each foot. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
       },
       {
         "id": "ARLECCHINO-X03",
@@ -27652,7 +27650,7 @@ const ADULT_WORK_CATALOG = [
           "펜싱장",
           "L4"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. An empty fencing hall at dawn, low angle from the wooden floor, she sits on a bench with her white fencing jacket unzipped and hanging off both arms, her black satin bra unhooked at the back and pressed to her chest by one forearm, one strap slipped down her arm, high-waisted black fencing breeches with a thumb hooked in the waistband, a rapier laid across her knees and her fencing mask on the bench beside her, a rare satisfied smirk, pale dawn light slanting through high windows. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, low ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. An empty fencing hall at dawn, low angle from the wooden floor, she sits on a bench with her white fencing jacket unzipped and hanging off both arms, her black satin bra unhooked at the back and pressed to her chest by one forearm, one strap slipped down her arm, high-waisted black fencing breeches with a thumb hooked in the waistband, a rapier laid across her knees and her fencing mask on the bench beside her, a rare satisfied smirk, pale dawn light slanting through high windows. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
       },
       {
         "id": "ARLECCHINO-X04",
@@ -27666,7 +27664,7 @@ const ADULT_WORK_CATALOG = [
           "온실",
           "L6"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. High angle through hanging vines inside a glass greenhouse of crimson spider lilies at night, seen from three-quarter behind, she stands nude among the flower beds with her black chiffon dress pooled around her ankles, bare back, waist and buttocks lit silver, a pair of pruning shears in one gloved hand and a cut lily in the other, glancing back over her shoulder with a cold serene expression, a brass lantern hanging from the iron frame above her, silver night light through fogged glass that reflects nothing, her bare feet on the dark garden soil, five toes on each foot. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, low ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. High angle through hanging vines inside a glass greenhouse of crimson spider lilies at night, seen from three-quarter behind, she stands nude among the flower beds with her black chiffon dress pooled around her ankles, bare back, waist and buttocks lit silver, a pair of pruning shears in one gloved hand and a cut lily in the other, glancing back over her shoulder with a cold serene expression, a brass lantern hanging from the iron frame above her, silver night light through fogged glass that reflects nothing, her bare feet on the dark garden soil, five toes on each foot. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
       },
       {
         "id": "ARLECCHINO-X05",
@@ -27680,7 +27678,7 @@ const ADULT_WORK_CATALOG = [
           "아를레키노",
           "사우나"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Inside a dark cedar sauna, high angle from near the ceiling, she lies nude on her side along the upper bench propped on one elbow, her upper forearm pressed across her chest hiding both breasts completely, a folded black towel laid across her hips and lap, knees bent and stacked together, thick steam curling around her, sweat beading on her collarbone and the curve of her waist, a bundle of leafy birch twigs and a small sand hourglass on the bench by her feet, half-lidded unbothered stare up at the viewer with flushed cheeks, ember-red glow from the heater stones. Her bare feet rest on the sand, five toes on each foot. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, low ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Inside a dark cedar sauna, high angle from near the ceiling, she lies nude on her side along the upper bench propped on one elbow, her upper forearm pressed across her chest hiding both breasts completely, a folded black towel laid across her hips and lap, knees bent and stacked together, thick steam curling around her, sweat beading on her collarbone and the curve of her waist, a bundle of leafy birch twigs and a small sand hourglass on the bench by her feet, half-lidded unbothered stare up at the viewer with flushed cheeks, ember-red glow from the heater stones. Her bare feet rest on the sand, five toes on each foot. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
       },
       {
         "id": "ARLECCHINO-X06",
@@ -27694,7 +27692,7 @@ const ADULT_WORK_CATALOG = [
           "아를레키노",
           "체스"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Late night by the fireplace over an unfinished chess game, low eye-level camera across the board, she sits nude on a dark rug with her legs folded to one side and pressed together, her folded thighs hiding her lap, and one forearm across her chest hiding both breasts completely, the other hand sliding the black queen forward, a tailored suit jacket and a man's white shirt tossed on the floor beside the board, two wine glasses near the pieces, smug cold smile, orange firelight, her bare feet folded to one side on the rug, five toes on each foot. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, low ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Late night by the fireplace over an unfinished chess game, low eye-level camera across the board, she sits nude on a dark rug with her legs folded to one side and pressed together, her folded thighs hiding her lap, and one forearm across her chest hiding both breasts completely, the other hand sliding the black queen forward, a tailored suit jacket and a man's white shirt tossed on the floor beside the board, two wine glasses near the pieces, smug cold smile, orange firelight, her bare feet folded to one side on the rug, five toes on each foot. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
       },
       {
         "id": "ARLECCHINO-X07",
@@ -27708,7 +27706,7 @@ const ADULT_WORK_CATALOG = [
           "아를레키노",
           "설경"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. low angle on a snowy manor balcony at night, she stands mid-turn wrapped loosely in a black fur-trimmed coat thrown on over nothing, one fist holding the coat shut at her chest hiding both breasts completely, its heavy front panels overlapping across her hips and thighs down to her knees, bare legs and bare feet in the fresh snow, a steaming cup of black coffee in her other hand, breath fogging, dry teasing smirk, cold night light with warm window glow behind her. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, low ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. low angle on a snowy manor balcony at night, she stands mid-turn wrapped loosely in a black fur-trimmed coat thrown on over nothing, one fist holding the coat shut at her chest hiding both breasts completely, its heavy front panels overlapping across her hips and thighs down to her knees, bare legs and bare feet in the fresh snow, a steaming cup of black coffee in her other hand, breath fogging, dry teasing smirk, cold night light with warm window glow behind her. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
       },
       {
         "id": "ARLECCHINO-X08",
@@ -27722,7 +27720,7 @@ const ADULT_WORK_CATALOG = [
           "아를레키노",
           "거울"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Three-quarter rear view in a dim hotel bathroom, she stands nude before a mirror completely fogged with steam, wiping one small clear patch that shows only her eyes, her front hidden from view by the fog and her raised arm, bare back and bare buttocks toward the camera, high ponytail undone and swept over one shoulder, a red lipstick tube on the marble counter, looking back over her shoulder with icy half-lidded eyes, warm amber sconce light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, low ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Three-quarter rear view in a dim hotel bathroom, she stands nude before a mirror completely fogged with steam, wiping one small clear patch that shows only her eyes, her front hidden from view by the fog and her raised arm, bare back and bare buttocks toward the camera, low ponytail undone and swept over one shoulder, a red lipstick tube on the marble counter, looking back over her shoulder with icy half-lidded eyes, warm amber sconce light. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
       },
       {
         "id": "ARLECCHINO-X09",
@@ -27736,7 +27734,7 @@ const ADULT_WORK_CATALOG = [
           "아를레키노",
           "호수"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Seen from behind at the waterline of a black mountain lake at night, she wades in to mid-thigh with her back to the viewer, the pale line of her spine and the curve of her hips above the black water, her long white hair with black streaks gathered over one shoulder, a dark coat left on the shore behind her, cold night light broken into silver shards around her legs, her bare feet wading through the shallows, five toes on each foot. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, low ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Seen from behind at the waterline of a black mountain lake at night, she wades in to mid-thigh with her back to the viewer, the pale line of her spine and the curve of her hips above the black water, her long white hair with black streaks gathered over one shoulder, a dark coat left on the shore behind her, cold night light broken into silver shards around her legs, her bare feet wading through the shallows, five toes on each foot. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
       },
       {
         "id": "ARLECCHINO-X10",
@@ -27750,7 +27748,7 @@ const ADULT_WORK_CATALOG = [
           "아를레키노",
           "침대"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Overhead three-quarter rear view, she kneels on black satin sheets facing a low carved headboard with one hand resting lightly on its top rail, her front hidden from view, bare back slightly arched and bare buttocks resting on her heels, her other hand sweeping her ponytail forward over one shoulder, a tall shadow stretching across the sheets from the open doorway, looking back over her shoulder with a daring narrow-eyed smirk, red candle glow. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, low ponytail, black eyes with red x-shaped pupils, mature female, top-tier 2D anime illustration, 7.5 heads tall, natural head size, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Overhead three-quarter rear view, she kneels on black satin sheets facing a low carved headboard with one hand resting lightly on its top rail, her front hidden from view, bare back slightly arched and bare buttocks resting on her heels, her other hand sweeping her ponytail forward over one shoulder, a tall shadow stretching across the sheets from the open doorway, looking back over her shoulder with a daring narrow-eyed smirk, red candle glow. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look, no text."
       },
       {
         "id": "NAVIA08",
@@ -27966,7 +27964,7 @@ const ADULT_WORK_CATALOG = [
           "유카타",
           "밤"
         ],
-        "body": "anime illustration of Yae Miko from Genshin Impact, an adult woman with long pale pink hair, a pair of pink fox ears, bright purple eyes and a sly smile, kneeling on the wooden boards of a shrine veranda in the mountains at night, her bare feet folded behind her with five toes on each foot. Her yukata has slipped down off both shoulders and gathered at her elbows with the front hanging loose, while her thick hair falls in a curtain across her chest covering it, and the hem is draped between her legs with her thighs pressed tight together. Her right hand rests flat on the plank beside her knee, and her left hand holds the loosened collar just below her collarbone. The camera sits low and to one side on the veranda steps looking gently upward, the underside of the shrine roof beam visible high above her and stone lanterns lining the path behind her back. Her whole kneeling figure fits with the dark garden and a strip of boards below her knees. Lantern light reaches her from one side and turns the cedar leaves into dark shapes, with a pale moon over the roof ridge. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+        "body": "anime illustration of Yae Miko from Genshin Impact, an adult woman with long pale pink hair, a pair of pink fox ears, bright purple eyes and a sly smile, kneeling on the wooden boards of a shrine veranda in the mountains at night, her bare feet folded behind her with five toes on each foot. Her yukata has slipped down off both shoulders and gathered at her elbows with the front hanging loose, while her thick hair falls in a curtain across her chest covering it, and the hem is draped between her legs with her thighs pressed tight together. Her right hand rests flat on the plank beside her knee, and her left hand holds the loosened collar just below her collarbone. The camera sits low and to one side on the veranda steps looking gently upward, the underside of the shrine roof beam visible high above her and stone lanterns lining the path behind her back. Her whole kneeling figure fits with the dark garden and a strip of boards below her knees. Lantern light reaches her from one side and turns the cedar leaves into dark shapes, with a pale moon over the roof ridge. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "K2-YAE-X02",
@@ -27986,7 +27984,7 @@ const ADULT_WORK_CATALOG = [
           "유카타",
           "겨울"
         ],
-        "body": "anime illustration of Yae Miko from Genshin Impact, an adult woman with long pale pink hair, a pair of pink fox ears and bright purple eyes steady on the lens, kneeling on a round floor cushion in a tatami room whose sliding shoji stand open onto a snow-covered garden. Her yukata has been pulled down off both shoulders and pooled around her elbows, its front hanging open, and she holds the loosened silk closed across her chest with her right forearm pressed flat to it, while her left hand rests palm-up on her thigh. Both feet are tucked under her on the cushion and her shoulders stay squared against the cold daylight. The camera kneels at floor level a few paces in front of her, level with the cushion, the paper lattice of the shoji running behind her and a low lacquered tray with a teapot set down square at the frame's edge. Her whole kneeling figure fits from the tips of her ears to her folded toes. Grey snow light fills the room while one warm lamp glows at the far corner. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+        "body": "anime illustration of Yae Miko from Genshin Impact, an adult woman with long pale pink hair, a pair of pink fox ears and bright purple eyes steady on the lens, kneeling on a round floor cushion in a tatami room whose sliding shoji stand open onto a snow-covered garden. Her yukata has been pulled down off both shoulders and pooled around her elbows, its front hanging open, and she holds the loosened silk closed across her chest with her right forearm pressed flat to it, while her left hand rests palm-up on her thigh. Both feet are tucked under her on the cushion and her shoulders stay squared against the cold daylight. The camera kneels at floor level a few paces in front of her, level with the cushion, the paper lattice of the shoji running behind her and a low lacquered tray with a teapot set down square at the frame's edge. Her whole kneeling figure fits from the tips of her ears to her folded toes. Grey snow light fills the room while one warm lamp glows at the far corner. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "K2-YAE-X03",
@@ -28006,7 +28004,7 @@ const ADULT_WORK_CATALOG = [
           "이불",
           "달빛"
         ],
-        "body": "anime illustration of Yae Miko from Genshin Impact, an adult woman with long pale pink hair, her pink fox ears tipped forward, bright purple eyes half closed with her lower lip caught between her teeth, lying on her side on a futon in a night-lit tatami room with her hair spread across the pillow. Her yukata falls open along her thigh, her right hand slipped beneath the fabric at her hip so only her wrist and the back of her hand show at the cloth's edge, and her left hand gripping the corner of the pillow beside her cheek. Her knees draw slowly together and the long line of her waist stays turned to the lens. The camera rests on the tatami at the height of the futon a few paces back, the shoji screen's shadow bars falling across the quilt and a folded paper fan set down square on the mat beyond her feet. Her whole length fills the frame, from ear tips down to her curled toes. Pale blue night light crosses the room while a paper lantern glows low and warm at the corner. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+        "body": "anime illustration of Yae Miko from Genshin Impact, an adult woman with long pale pink hair, her pink fox ears tipped forward, bright purple eyes half closed with her lower lip caught between her teeth, lying on her side on a futon in a night-lit tatami room with her hair spread across the pillow. Her yukata falls open along her thigh, her right hand slipped beneath the fabric at her hip so only her wrist and the back of her hand show at the cloth's edge, and her left hand gripping the corner of the pillow beside her cheek. Her knees draw slowly together and the long line of her waist stays turned to the lens. The camera rests on the tatami at the height of the futon a few paces back, the shoji screen's shadow bars falling across the quilt and a folded paper fan set down square on the mat beyond her feet. Her whole length fills the frame, from ear tips down to her curled toes. Pale blue night light crosses the room while a paper lantern glows low and warm at the corner. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "SR-RAIDEN01",
@@ -29402,7 +29400,7 @@ const ADULT_WORK_CATALOG = [
           "수건",
           "뒤태"
         ],
-        "body": "anime illustration of Tifa Lockhart from Final Fantasy VII, an adult woman with long dark brown hair falling down her back and deep red-brown eyes, kneeling on a hotel bed with both legs folded beneath her on the mattress, turned three-quarters away from the lens as she looks back over her near shoulder. A white towel is wrapped under her armpits and held closed by her right fist at her front, its hem reaching mid-thigh, while her left hand is braced flat on the headboard. Her bare back and one shoulder are turned to the light, her hair swept to one side, and a sheet is bunched below her knees with her thighs pressed tight together. The camera is close above her near shoulder and tilted gently down, a warm lamp behind her and the tall window's frame crossing the background. The picture stops at the middle of her back, both eyes visible as she looks back. Rain runs down the glass of the city night beyond. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+        "body": "anime illustration of Tifa Lockhart from Final Fantasy VII, an adult woman with long dark brown hair falling down her back and deep red-brown eyes, kneeling on a hotel bed with both legs folded beneath her on the mattress, turned three-quarters away from the lens as she looks back over her near shoulder. A white towel is wrapped under her armpits and held closed by her right fist at her front, its hem reaching mid-thigh, while her left hand is braced flat on the headboard. Her bare back and one shoulder are turned to the light, her hair swept to one side, and a sheet is bunched below her knees with her thighs pressed tight together. The camera is close above her near shoulder and tilted gently down, a warm lamp behind her and the tall window's frame crossing the background. The picture stops at the middle of her back, both eyes visible as she looks back. Rain runs down the glass of the city night beyond. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "K2-TIFA-X02",
@@ -29421,7 +29419,7 @@ const ADULT_WORK_CATALOG = [
           "상자",
           "셔츠"
         ],
-        "body": "anime illustration of Tifa Lockhart from Final Fantasy VII, an adult woman with long dark brown hair, sitting back against a stack of wooden crates in the cellar beneath a bar late at night. Both of her feet are flat on the concrete floor with her knees held together, her right hand resting on the neck of a bottle standing upright on the crate beside her boot, and her left hand pulling the open collar of her shirt straight on her shoulder. She wears an unbuttoned plaid work shirt over a wine-red satin bra and matching high-cut briefs, the shirt off one shoulder while the bra settles over her chest. The camera sits low on a second crate across from her, level with her knees and looking slightly upward, a rack of barrels and a hanging bulb behind her and the low ceiling beam crossing above her head. The frame holds her from the top of her hair to both boots on the floor. The bulb throws a single warm pool of light while the corners of the cellar stay dark. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+        "body": "anime illustration of Tifa Lockhart from Final Fantasy VII, an adult woman with long dark brown hair, sitting back against a stack of wooden crates in the cellar beneath a bar late at night. Both of her feet are flat on the concrete floor with her knees held together, her right hand resting on the neck of a bottle standing upright on the crate beside her boot, and her left hand pulling the open collar of her shirt straight on her shoulder. She wears an unbuttoned plaid work shirt over a wine-red satin bra and matching high-cut briefs, the shirt off one shoulder while the bra settles over her chest. The camera sits low on a second crate across from her, level with her knees and looking slightly upward, a rack of barrels and a hanging bulb behind her and the low ceiling beam crossing above her head. The frame holds her from the top of her hair to both boots on the floor. The bulb throws a single warm pool of light while the corners of the cellar stay dark. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "K2-TIFA-X03",
@@ -29441,7 +29439,7 @@ const ADULT_WORK_CATALOG = [
           "헤드보드",
           "새벽"
         ],
-        "body": "anime illustration of Tifa Lockhart from Final Fantasy VII, an adult woman with long dark brown hair, turned away on a wide bed at dawn, kneeling with her back to the lens, both legs folded beneath her on the mattress, both hands gripping the top rail of the wooden headboard. The sheet has fallen to her waist and is bunched around her hips, her shoulders drawn forward and her spine curving as she leans her weight into the headboard, her head dropped low between her arms so only the side of her jaw shows. The mattress dips behind her knees where the bedding is pressed flat, and a tall shadow stretches across the wall beside hers. The camera stands at the foot of the bed at hip height with a level lens, the pale window and its thin curtain filling the far wall. The picture ends at the sheet across her hips. The grey light of early morning washes the room while the lamp on the nightstand is still on, and the clock beside it reads just past five. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+        "body": "anime illustration of Tifa Lockhart from Final Fantasy VII, an adult woman with long dark brown hair, turned away on a wide bed at dawn, kneeling with her back to the lens, both legs folded beneath her on the mattress, both hands gripping the top rail of the wooden headboard. The sheet has fallen to her waist and is bunched around her hips, her shoulders drawn forward and her spine curving as she leans her weight into the headboard, her head dropped low between her arms so only the side of her jaw shows. The mattress dips behind her knees where the bedding is pressed flat, and a tall shadow stretches across the wall beside hers. The camera stands at the foot of the bed at hip height with a level lens, the pale window and its thin curtain filling the far wall. The picture ends at the sheet across her hips. The grey light of early morning washes the room while the lamp on the nightstand is still on, and the clock beside it reads just past five. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "SR-TIFA01",
@@ -30602,7 +30600,7 @@ const ADULT_WORK_CATALOG = [
           "밤",
           "보디슈트"
         ],
-        "body": "anime illustration of 2B from NieR:Automata, an adult woman with short white hair ending at her jaw, a straight fringe and pale grey eyes, no long ponytail and no trailing hair ribbons, standing in a ruined concrete room where the broken wall opens onto the night sky and the moon. Her black combat bodysuit is unzipped down to her waist and peeled off her shoulders, the empty sleeves knotted at her hips, with a black satin band covering her bust beneath the open front. Her weight sits on one hip with her thighs pressed tight together, her left hand flat on the broken concrete beside the gap, and her right hand holds the knotted sleeve at her hip. The camera stands a step away at her collarbone height with a level lens, the wall's jagged edge cutting a diagonal behind her and night-lit dust drifting in the air. The crop finishes just above her belt line. Cool blue night light rims her shoulder while a faint warm glow rises from the ruin below. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature, -blindfold, -visor"
+        "body": "anime illustration of 2B from NieR:Automata, an adult woman with short white hair ending at her jaw, a straight fringe and pale grey eyes, no long ponytail and no trailing hair ribbons, standing in a ruined concrete room where the broken wall opens onto the night sky and the moon. Her black combat bodysuit is unzipped down to her waist and peeled off her shoulders, the empty sleeves knotted at her hips, with a black satin band covering her bust beneath the open front. Her weight sits on one hip with her thighs pressed tight together, her left hand flat on the broken concrete beside the gap, and her right hand holds the knotted sleeve at her hip. The camera stands a step away at her collarbone height with a level lens, the wall's jagged edge cutting a diagonal behind her and night-lit dust drifting in the air. The crop finishes just above her belt line. Cool blue night light rims her shoulder while a faint warm glow rises from the ruin below. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature, -blindfold, -visor"
       },
       {
         "id": "K2-2B-X02",
@@ -30622,7 +30620,7 @@ const ADULT_WORK_CATALOG = [
           "뒤태",
           "밤"
         ],
-        "body": "anime illustration of 2B from NieR:Automata, an adult woman with short white hair ending at her jaw, a straight fringe and pale grey eyes, no long ponytail and no trailing hair ribbons, standing in the shell of a ruined chapel with her back turned to the lens. Her black combat bodysuit is open down the back and peeled to her hips, its empty sleeves hanging at her elbows, leaving her shoulders and the length of her back open to the moon, and her head is turned just enough to show one cheek and the corner of one eye. Her right hand rests flat on the broken pew beside her and her left hand gathers a fold of the suit at her hip, her weight shifted onto one leg, both boots set apart below the frame on the cracked stone floor. The camera stands behind her at shoulder height with a level lens, the shattered rose window filling the far wall and the aisle running away ahead of her. The picture stops at the small of her back, her front turned away from the lens. Cold blue light pours through the iron tracery while dust hangs in the beams. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+        "body": "anime illustration of 2B from NieR:Automata, an adult woman with short white hair ending at her jaw, a straight fringe and pale grey eyes, no long ponytail and no trailing hair ribbons, standing in the shell of a ruined chapel with her back turned to the lens. Her black combat bodysuit is open down the back and peeled to her hips, its empty sleeves hanging at her elbows, leaving her shoulders and the length of her back open to the moon, and her head is turned just enough to show one cheek and the corner of one eye. Her right hand rests flat on the broken pew beside her and her left hand gathers a fold of the suit at her hip, her weight shifted onto one leg, both boots set apart below the frame on the cracked stone floor. The camera stands behind her at shoulder height with a level lens, the shattered rose window filling the far wall and the aisle running away ahead of her. The picture stops at the small of her back, her front turned away from the lens. Cold blue light pours through the iron tracery while dust hangs in the beams. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "K2-2B-X03",
@@ -30642,7 +30640,7 @@ const ADULT_WORK_CATALOG = [
           "기둥",
           "밤"
         ],
-        "body": "anime illustration of 2B from NieR:Automata, an adult woman with short white hair ending at her jaw, a straight fringe and pale grey eyes, no long ponytail and no trailing hair ribbons, standing with both forearms flat on a concrete pillar in a ruined corridor at night. She leans her weight into the pillar with her forehead resting on the backs of her hands, her back arched and her shoulders rising with a slow breath, her knees pressed together and her thighs held close, and the black combat bodysuit peeled down and knotted at her hips with a wide black satin band wrapped across her bust beneath the loose front. Her right foot is braced back and her left knee is bent, both boots planted on the rubble-strewn floor. The camera stands at her side a few paces away and slightly behind, the collapsed ceiling framing a strip of night sky above and a second shadow thrown long across the concrete beside hers. The frame takes in her whole standing figure, hair down to both boots on the rubble. A cold moon comes through the broken roof while a dying red emergency light glows at the far end of the corridor. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
+        "body": "anime illustration of 2B from NieR:Automata, an adult woman with short white hair ending at her jaw, a straight fringe and pale grey eyes, no long ponytail and no trailing hair ribbons, standing with both forearms flat on a concrete pillar in a ruined corridor at night. She leans her weight into the pillar with her forehead resting on the backs of her hands, her back arched and her shoulders rising with a slow breath, her knees pressed together and her thighs held close, and the black combat bodysuit peeled down and knotted at her hips with a wide black satin band wrapped across her bust beneath the loose front. Her right foot is braced back and her left knee is bent, both boots planted on the rubble-strewn floor. The camera stands at her side a few paces away and slightly behind, the collapsed ceiling framing a strip of night sky above and a second shadow thrown long across the concrete beside hers. The frame takes in her whole standing figure, hair down to both boots on the rubble. A cold moon comes through the broken roof while a dying red emergency light glows at the far end of the corridor. Her proportions are 7.5 heads tall with a natural head size. Clean cel-shaded anime rendering with crisp thin linework and soft airbrush shading, subtle film grain. top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature"
       },
       {
         "id": "SR-N2B01",

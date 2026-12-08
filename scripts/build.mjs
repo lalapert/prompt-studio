@@ -19,6 +19,7 @@ const assets = [
   ['prompts-adult.js', readFileSync(new URL('src/prompts-adult.js', root))],
   ['prompts-wallpaper.js', readFileSync(new URL('src/prompts-wallpaper.js', root))],
   ['prompts-upload.js', readFileSync(new URL('src/prompts-upload.js', root))],
+  ['prompts-anime-v73.js', readFileSync(new URL('src/prompts-anime-v73.js', root))],
   ['app.js', readFileSync(new URL('src/app.js', root))]
 ];
 

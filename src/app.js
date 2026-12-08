@@ -105,6 +105,25 @@ const SECTIONS = {
 
 const WORK_STYLES = ["cinematic", "anime"];
 const NEW_WORK_TARGET = "new-work";
+
+// ── 카라 애니메(v73) 확장 카드 병합 ─────────────────────────────────────────────
+// 하리 님 지시(2026-12-09): 카라 애니메 캐릭터 전원 20컷 이상 + 성인(19+) 10컷 이상 + 인물 추가.
+// `src/prompts-anime-v73.js`는 생성기(`scripts/generate-anime-v73.mjs`)가 만든 데이터다.
+// 작업 목록(WORK_CATALOG·ADULT_WORK_CATALOG)에 합쳐 화풍 화면·X 업로드·성인 모드가 같은 카드를 본다.
+function mergeAnimeWorks(target, extraWorks, style = "anime") {
+  for (const extra of extraWorks) {
+    const work = target.find(item => item.title === extra.title);
+    if (work) {
+      work[style] ??= [];
+      work[style].push(...extra[style]);
+    } else {
+      target.push({ title: extra.title, [style]: [...extra[style]] });
+    }
+  }
+}
+mergeAnimeWorks(WORK_CATALOG, ANIME_V73_WORKS);
+mergeAnimeWorks(ADULT_WORK_CATALOG, ANIME_V73_ADULT_WORKS);
+
 const WORKS_BY_ID = Object.fromEntries(WORK_CATALOG.map(work => [workId(work.title), work]));
 const ADULT_WORKS_BY_ID = Object.fromEntries(ADULT_WORK_CATALOG.map(work => [workId(work.title), work]));
 
@@ -202,7 +221,7 @@ const STYLE_RECIPES = {
     tip: "작품 카드는 단일 물리 광원과 동적 구도, 재질별 반사광을 사용합니다. SERA LoRA를 끄고 본문 전체를 Positive에 붙이세요."
   },
   anime: {
-    label: "애니메 (Krea 2 Anime-tuned)",
+    label: "카라 애니메 (Krea 2 Anime-tuned)",
     title: "카라2-애니메 · Krea 2 Anime-tuned (Turbo v1.0) · 9장 테스트 확정 세팅",
     items: [
       { k: "확산 모델 · 단독 Turbo", v: "카라2-애니메.safetensors (= krea2_anime_tuned_turbo_fp8_scaled.safetensors) · 8 steps 권장" },
@@ -270,7 +289,7 @@ const STYLE_RECIPES = {
       { k: "실사 카드", v: "RawGirl [Krea2] v3.0 0.70 + Real Skin 0.50~0.70" },
       { k: "네거티브", v: "비워 둠 (CFG 1.0에서는 사실상 무효)" }
     ],
-    tip: "제목의 LoRA 숫자는 CHECKPOINT_LORA_MATCHING.md §1의 화풍별 첫 LoRA 기본값입니다(반실사 1.3 · 실사 0.7 · 카라선화 1.5 · 예쁜선화 0.9 · 색연필선화 1.0 · 로판웹툰체 0.9 · 애니메 0.5). 카드 화풍에 맞춰 전체 LoRA 체인을 이 레시피에서 확인하세요. 포스타입은 25컷 전량 세나(SENA) 고정(유료 12 + 맛보기 1 + 17+ 4 + 성인 8)이고 카드마다 `복사 (세나 생성용)`과 `판매용 복사 (인물 제외)` 두 벌입니다, 크랙은 B안 36 + C안 42(`{{img::}}` 슬롯 전량) + 엔딩 12컷(1,005×1,490 세로 · 크롭 금지) + 17+ 6컷 · 성인 12컷입니다. X 업로드는 일반·성인 카탈로그 전체를 화풍 → 모델·캐릭터별로 모아 보고, 그 위에 X 전용 신작 60컷(전연령 38 · 17+ 12 · 성인 10)을 같은 화풍·캐릭터 밑에 더합니다. 17+·성인 카드는 열자마자 함께 보이고, 상단 성인 포함 스위치로 19+ 카드를 숨길 수 있습니다."
+    tip: "제목의 LoRA 숫자는 CHECKPOINT_LORA_MATCHING.md §1의 화풍별 첫 LoRA 기본값입니다(반실사 1.3 · 실사 0.7 · 카라선화 1.5 · 예쁜선화 0.9 · 색연필선화 1.0 · 로판웹툰체 0.9 · 카라 애니메 0.5). 카라 애니메는 마스터피스 0.5 + 멜랑콜리 0.3이 기본이고, 선명한 캐릭터 컷은 마스터피스 0.5 단독입니다(1.3/1.0은 반실사 전용). 카드 화풍에 맞춰 전체 LoRA 체인을 이 레시피에서 확인하세요. 포스타입은 25컷 전량 세나(SENA) 고정(유료 12 + 맛보기 1 + 17+ 4 + 성인 8)이고 카드마다 `복사 (세나 생성용)`과 `판매용 복사 (인물 제외)` 두 벌입니다, 크랙은 B안 36 + C안 42(`{{img::}}` 슬롯 전량) + 엔딩 12컷(1,005×1,490 세로 · 크롭 금지) + 17+ 6컷 · 성인 12컷입니다. X 업로드는 일반·성인 카탈로그 전체를 화풍 → 모델·캐릭터별로 모아 보고, 그 위에 X 전용 신작 60컷(전연령 38 · 17+ 12 · 성인 10)을 같은 화풍·캐릭터 밑에 더합니다. 17+·성인 카드는 열자마자 함께 보이고, 상단 성인 포함 스위치로 19+ 카드를 숨길 수 있습니다."
   }
 };
 
@@ -338,7 +357,7 @@ const X_STYLES = [
   ["semireal", "반실사"],
   ["lineart", "카라선화"],
   ["prettyline", "예쁜선화"],
-  ["anime", "애니메"],
+  ["anime", "카라 애니메"],
   ["colorline", "색연필선화"],
   ["rofan", "로판웹툰체"],
   ["insta", "실사"]
@@ -374,13 +393,17 @@ const X_CHAR_KOREAN = {
   shiroko: "시로코", "hoshino-blue-archive": "호시노 (블루 아카이브)", "misono-mika": "미카",
   "asuma-toki": "토키", "hayase-yuuka": "유우카", "tsukatsuki-rio": "리오",
   "souryuu-asuka-langley": "아스카", "ayanami-rei": "레이 아야나미", "katsuragi-misato": "미사토",
-  "fubuki-one-punch-man": "후부키", himeno: "히메노"
+  "fubuki-one-punch-man": "후부키", himeno: "히메노",
+  esdeath: "에스데스", "astra-yao": "아스트라 야오", rapi: "라피", modernia: "모더니아",
+  scathach: "스카사하", aerith: "에어리스", "aerith-gainsborough": "에어리스", dehya: "데히야",
+  clorinde: "클로린드", jade: "제이드", chisha: "치샤"
 };
 
 // 같은 캐릭터가 카드 문법마다 다른 키로 잡히지 않도록(태그 DNA / K2 자연어 DNA / X 신작 접두)
 // 별칭을 하나로 모은다.
 const X_CHAR_ALIASES = {
   yor: "yor-forger", jane: "jane-doe", n2b: "2b", ai: "hoshino-ai", hoshino: "hoshino-blue-archive",
+  "aerith-gainsborough": "aerith", "jeanne-d-arc": "jeanne-d-arc-alter",
   raiden: "raiden-shogun", arle: "arlecchino", misato: "katsuragi-misato", tifa: "tifa-lockhart",
   fubuki: "fubuki-one-punch-man", "shinobu-kocho": "kochou-shinobu", jeanne: "jeanne-d-arc-alter"
 };
@@ -457,16 +480,13 @@ function selectXStyle(id) {
   state.xStyle = id;
   state.xChar = "all";
   state.filter = "all";
-  renderNavigation(getSections(state.style));
-  renderFilters();
-  renderPrompts();
+  // 화풍을 바꾸면 상단 배지·설명·컷 수도 함께 갱신한다.
+  renderAll();
 }
 
 function selectXCharacter(id) {
   state.xChar = id;
-  renderNavigation(getSections(state.style));
-  renderFilters();
-  renderPrompts();
+  renderAll();
 }
 
 function isXMenu() {
@@ -1513,6 +1533,7 @@ function renderPromptCard(item) {
               <div class="flex flex-wrap items-center gap-1.5 mb-1">
                 <span class="font-mono text-[11px] font-bold text-slate-400">${escapeHtml(item.id)}</span>
                 ${uploadGroupBadge(item)}
+                ${state.style === "anime" || (isXMenu() && state.xStyle === "anime") ? `<span class="rounded-md border border-indigo-500/30 bg-indigo-500/15 px-1.5 py-0.5 text-[10px] font-bold text-indigo-200">카라 애니메 · LoRA 0.5</span>` : ""}
                 ${item.isCustom ? `<span class="rounded bg-fuchsia-500/20 px-1.5 py-0.5 text-[10px] font-bold text-fuchsia-300">직접 추가</span>` : ""}
                 ${isAdultRated(item) ? `<span data-rate-badge="성인" class="rounded-md bg-rose-500/20 border border-rose-500/40 px-1.5 py-0.5 text-[10px] font-bold text-rose-200">🔞 성인</span>` : ""}
                 ${!isAdultRated(item) && isSeventeenRated(item) ? `<span data-rate-badge="17+" class="rounded-md bg-orange-500/20 border border-orange-500/40 px-1.5 py-0.5 text-[10px] font-bold text-orange-200">17+</span>` : ""}
