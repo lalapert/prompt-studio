@@ -270,7 +270,7 @@ const STYLE_RECIPES = {
       { k: "실사 카드", v: "RawGirl [Krea2] v3.0 0.70 + Real Skin 0.50~0.70" },
       { k: "네거티브", v: "비워 둠 (CFG 1.0에서는 사실상 무효)" }
     ],
-    tip: "제목의 LoRA 숫자는 CHECKPOINT_LORA_MATCHING.md §1의 화풍별 첫 LoRA 기본값입니다(반실사 1.3 · 실사 0.7 · 카라선화 1.5 · 예쁜선화 0.9 · 색연필선화 1.0 · 로판웹툰체 0.9 · 애니메 0.5). 카드 화풍에 맞춰 전체 LoRA 체인을 이 레시피에서 확인하세요. 포스타입은 유료 12장 + 맛보기 1장 + 17+ 4컷 · 성인 8컷, 크랙은 B안 36 + C안 42(`{{img::}}` 슬롯 전량) + 엔딩 12컷(1,005×1,490 세로 · 크롭 금지) + 17+ 6컷 · 성인 12컷입니다. X 업로드는 일반·성인 카탈로그 전체를 화풍 → 모델·캐릭터별로 모아 보고, 그 위에 X 전용 신작 60컷(전연령 38 · 17+ 12 · 성인 10)을 같은 화풍·캐릭터 밑에 더합니다. 17+·성인 카드는 열자마자 함께 보이고, 상단 성인 포함 스위치로 19+ 카드를 숨길 수 있습니다."
+    tip: "제목의 LoRA 숫자는 CHECKPOINT_LORA_MATCHING.md §1의 화풍별 첫 LoRA 기본값입니다(반실사 1.3 · 실사 0.7 · 카라선화 1.5 · 예쁜선화 0.9 · 색연필선화 1.0 · 로판웹툰체 0.9 · 애니메 0.5). 카드 화풍에 맞춰 전체 LoRA 체인을 이 레시피에서 확인하세요. 포스타입은 25컷 전량 세나(SENA) 고정(유료 12 + 맛보기 1 + 17+ 4 + 성인 8)이고 카드마다 `복사 (세나 생성용)`과 `판매용 복사 (인물 제외)` 두 벌입니다, 크랙은 B안 36 + C안 42(`{{img::}}` 슬롯 전량) + 엔딩 12컷(1,005×1,490 세로 · 크롭 금지) + 17+ 6컷 · 성인 12컷입니다. X 업로드는 일반·성인 카탈로그 전체를 화풍 → 모델·캐릭터별로 모아 보고, 그 위에 X 전용 신작 60컷(전연령 38 · 17+ 12 · 성인 10)을 같은 화풍·캐릭터 밑에 더합니다. 17+·성인 카드는 열자마자 함께 보이고, 상단 성인 포함 스위치로 19+ 카드를 숨길 수 있습니다."
   }
 };
 
@@ -351,6 +351,7 @@ const X_STYLE_IDS = X_STYLES.map(([id]) => id);
 const X_CHAR_KOREAN = {
   sera: "세라", rin: "린", sena: "세나", ao: "아오", sion: "시온", minty: "민티", kira: "키라",
   noa: "노아", vera: "베라", hayun: "하윤", dain: "다인", eve: "이브", noel: "노엘",
+  insta: "인스타 실사",
   others: "기타 모델", random: "랜덤 캐릭터", daily: "한국인 실사 일상",
   kafka: "카프카", "raiden-shogun": "라이덴 쇼군", raiden: "라이덴 쇼군", makima: "마키마",
   "yor-forger": "요르 포저", yor: "요르 포저",
@@ -1525,13 +1526,27 @@ function renderPromptCard(item) {
           </label>
           <div class="flex items-center gap-1.5 shrink-0">
             ${item.isCustom ? `<button onclick="deleteCustomPrompt('${item.id}')" class="rounded-xl bg-white/5 hover:bg-red-600/80 text-slate-400 hover:text-white px-2.5 py-1.5 text-xs">삭제</button>` : ""}
-            <button onclick="copyPrompt('${item.id}')" class="rounded-xl bg-white/10 hover:bg-rose-600 text-white px-3 py-1.5 text-xs font-semibold transition">${item.caption ? "프롬프트 복사" : "복사"}</button>
+            ${item.publicBody
+              ? `<button onclick="copyPrompt('${item.id}')" class="rounded-xl bg-white/10 hover:bg-rose-600 text-white px-3 py-1.5 text-xs font-semibold transition">복사 (세나 생성용)</button>
+                 <button onclick="copyPublicPrompt('${item.id}')" class="rounded-xl bg-emerald-500/15 hover:bg-emerald-600 text-emerald-100 px-3 py-1.5 text-xs font-semibold transition">판매용 복사 (인물 제외)</button>`
+              : `<button onclick="copyPrompt('${item.id}')" class="rounded-xl bg-white/10 hover:bg-rose-600 text-white px-3 py-1.5 text-xs font-semibold transition">${item.caption ? "프롬프트 복사" : "복사"}</button>`}
           </div>
         </div>
         ${item.description ? `<p class="mb-2 text-xs leading-relaxed text-slate-400">${escapeHtml(plainNote(item.description))}</p>` : ""}
+        ${item.publicBody ? `<div class="mb-1 flex items-center gap-1.5 text-[10.5px] font-semibold text-rose-300"><span>생성용 · 세나(SENA) 고정</span><span class="font-normal text-slate-500">Krea 2에서 뽑을 때 쓰는 프롬프트</span></div>` : ""}
         <div class="prompt-box rounded-xl border border-white/5 bg-surface-950 p-3 max-h-36 overflow-y-auto">
           <p class="font-mono text-[11px] leading-relaxed text-slate-300 select-all">${escapeHtml(fullPrompt)}</p>
         </div>
+        ${item.publicBody ? `
+          <div class="mt-2 rounded-xl border border-emerald-500/25 bg-emerald-950/15 p-3">
+            <div class="mb-1 flex items-center justify-between gap-2">
+              <span class="text-[11px] font-semibold text-emerald-300">판매용 · 세나 인물 DNA 제외</span>
+              <button onclick="copyPublicPrompt('${item.id}')" class="rounded-lg bg-emerald-500/15 hover:bg-emerald-600 text-emerald-100 px-2.5 py-1 text-[11px] font-semibold transition">판매용 복사</button>
+            </div>
+            <p data-public-prompt="${item.id}" class="font-mono text-[11px] leading-relaxed text-slate-300 max-h-28 overflow-y-auto select-all">${escapeHtml(item.publicBody)}</p>
+            <p class="mt-1 text-[10.5px] leading-relaxed text-slate-500">포스타입 구매자에게 알려줄 벌입니다. 인물 설명 없이 화풍·구도·의상·배경만 있으니, 맨 앞 a woman 자리에 구매자 캐릭터 설명을 붙여 넣으면 됩니다.</p>
+          </div>
+        ` : ""}
         ${state.style === "anime" ? `
           <div class="mt-2">
             <button type="button" onclick="toggleConvertPanel('${item.id}')" aria-expanded="false" data-convert-toggle="${item.id}" class="w-full flex items-center justify-between rounded-xl border border-indigo-500/25 bg-indigo-950/25 hover:bg-indigo-900/35 px-3 py-1.5 text-[11px] font-semibold text-indigo-200 transition">
@@ -1579,6 +1594,12 @@ function copyPrompt(promptId, caption = false) {
   if (!item) return;
   const text = caption ? item.caption : buildFullPrompt(item);
   copyText(text, `[${item.id}] 복사되었습니다!`);
+}
+
+function copyPublicPrompt(promptId) {
+  const item = getCurrentPrompts().find(p => p.id === promptId);
+  if (!item?.publicBody) return;
+  copyText(item.publicBody, `[${item.id}] 판매용 프롬프트(세나 인물 DNA 제외)가 복사되었습니다!`);
 }
 
 function copyRandomPrettylinePrompt() {
@@ -1654,6 +1675,7 @@ function exportPrompts() {
       }
     }
     lines.push(`### [${item.id}] ${item.title} (${item.ratio})`, buildFullPrompt(item));
+    if (item.publicBody) lines.push("", "판매용 (세나 인물 DNA 제외)", item.publicBody);
     if (item.caption) lines.push("", "학습 캡션 초안", item.caption);
     lines.push("");
   }

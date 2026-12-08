@@ -7,15 +7,22 @@
 //  - LoRA 강도: `CHECKPOINT_LORA_MATCHING.md` §1의 화풍별 첫 LoRA(화질·화풍 LoRA) 기본값만 쓴다.
 //    근거 없는 수치를 지어내지 않는다 — 아래 `UPLOAD_LORA_STRENGTH` 표가 유일한 기준이다.
 //
-// 포스타입 25장은 `products/postype-12cuts-for-gen.md`(포스타입 「12컷」 생성 시트)의 프롬프트를
-// 한 글자도 바꾸지 않고 옮겼다. `description`은 같은 문서의 「포인트」·「팁」 원문이다.
+// 포스타입 25장은 2026-12-08 하리 님 지시로 **전량 세나(SENA) 고정**으로 다시 썼다. 생성용(`body`)은
+// 세나 공식 DNA + 반실사 NijiSIS 헤더·테일, 판매용(`publicBody`)은 세나 인물 DNA를 뺀 같은 장면이다.
+// `description`은 `products/postype-12cuts-for-gen.md`의 「포인트」·「팁」에 세나 고정·판매용 안내를 덧붙인 것이다.
 // 크랙 108장은 `collab/2026-12-07_크랙-B안-C안-v3.2-등록최종본.md`의 `{{img::}}` 슬롯 78개에
 // 엔딩 이미지 슬롯 12개(§B-5-4 6 + §C-5-4 6)와 17+ 6·성인 12를 더한 전량이다.
 //
 // X 60장(v71, 2026-12-08) — 하리 님 지시로 `영사실·세차장·노래방·피시방·1인 캐릭터` 같은 임의
 // 인물 프롬프트를 전부 걷어내고, **우리 화풍 모델·오리지널 캐릭터 + 애니·게임 캐릭터**만
-// 캐릭터별로 다시 썼다. 캐릭터 26명(우리 모델 12 + 애니·게임 14) 60컷, 화풍별 반실사 11 · 실사 8 ·
-// 로판웹툰체 8 · 카라선화 9 · 예쁜선화 8 · 색연필선화 7 · 애니메 9, 등급별 전연령 38 · 17+ 12 · 성인 10.
+// 캐릭터별로 다시 썼다. 60컷, 화풍별 반실사 11 · 실사 8 · 로판웹툰체 8 · 카라선화 9 · 예쁜선화 8 ·
+// 색연필선화 7 · 애니메 9, 등급별 전연령 38 · 17+ 12 · 성인 10.
+//
+// X 60장을 v72(2026-12-08 23:52 하리 님 긴급 지시)에서 화풍별 모델 경계로 다시 정리했다 — 모델만 바꾸고
+// 컷 수·화풍 구성·등급 구성은 그대로다. 카라선화·예쁜선화·색연필선화·로판웹툰체에는 우리 화풍 모델만
+// (카라 9 = 아오·시온·민티 3씩, 예쁜 8 = 키라·노아 4씩, 색연필 7 = 하윤 4·다인 3, 로판 8 = 이브·노엘 4씩),
+// 키라는 예쁜선화 전용, 실사 8은 인스타 계열 한국인 실사 인물(인스타 01~08)만, 애니·게임 캐릭터는
+// 반실사·애니메 두 화풍에만 둔다. 캐릭터 23명(우리 모델 13 + 애니·게임 10).
 // 인물 DNA는 `src/prompts.js`·`src/prompts-adult.js`에 이미 등록된 원문(단부루 태그 DNA / K2 자연어 DNA)만
 // 옮겼고, 원작 미성년 캐릭터는 성인 카탈로그 규칙대로 넣지 않았다. 카드 ID 접두가 곧 캐릭터 묶음이다
 // (`UP-X-KAFKA03` → `ch-kafka`).
@@ -1013,6 +1020,10 @@ const X_EVE_DNA = "Eve, a 27-year-old sultry, self-possessed woman with deep bur
 const X_NOEL_DNA = "Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons";
 const X_HAYUN_DNA = "Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist";
 const X_DAIN_DNA = "Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, a slim waist, slim hips and long lean legs";
+// 실사(RawGirl) X 신작 — 인스타 계열 한국인 실사 인물 3인. 일러스트 모델·애니 캐릭터 DNA는 실사에 쓰지 않는다.
+const X_INSTA_A_DNA = "a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, exactly one small silver ear stud on the viewer's right earlobe and one thin silver necklace, natural minimal makeup, a slim balanced figure, 7.5 heads tall with a natural head size, clean bare skin, no tattoos, no skin markings";
+const X_INSTA_B_DNA = "a Korean woman in her mid-20s with warm ivory skin, shoulder-length dark brown hair with airy curtain bangs tucked behind one ear, soft brown eyes, a small mole under her right eye, natural minimal makeup, a slim figure, 7.5 heads tall with a natural head size, clean bare skin, no tattoos, no skin markings";
+const X_INSTA_C_DNA = "a Korean woman in her late 20s with clear porcelain skin, a short black bob ending at her jaw with wispy bangs, sharp dark eyes, natural minimal makeup, a slim balanced figure, 7.5 heads tall with a natural head size, clean bare skin, no tattoos, no skin markings";
 
 // 애니·게임 캐릭터 DNA — `src/prompts.js`·`src/prompts-adult.js`의 태그 원문(단부루 표기 그대로).
 const X_KAFKA_TAG = "kafka \\(honkai: star rail\\), honkai: star rail, burgundy purple hair, magenta eyes, sunglasses on head";
@@ -1156,86 +1167,86 @@ const UPLOAD_X_CARDS = [
   },
   // ── 실사 (8) ────────────────────────────────────────────────────────────
   {
-    "id": "UP-X-SERA04",
-    "title": "[X · 실사 · LoRA 0.7] 세라 04 · 비 젖은 골목의 검은 트렌치",
+    "id": "UP-X-INSTA01",
+    "title": "[X · 실사 · LoRA 0.7] 인스타 01 · 비 젖은 골목의 검은 트렌치",
     "category": "실사",
     "shot": "full",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "실사", "세라", "전연령", "골목", "밤", "전신"],
-    "body": `${X_PHOTO_HEAD} ${X_SERA_DNA}, walking toward the lens along a narrow alley after rain, one hand holding a black trench coat closed at the waist and the other carrying a folded umbrella. She wears a fine grey turtleneck under the coat, dark straight jeans and ankle boots. The camera stands three paces back at hip height on a level line, holding her whole figure with room above her hair and a strip of wet paving under both boots. Neon from a convenience store sign bleeds across the puddles behind her, and water still drips from the awning. Cool sign light from the left, a warm doorway on her right. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_NOTEXT}`,
-    "description": "세라의 실사 전신입니다. RawGirl 계열은 젖은 노면 반사와 간판 빛이 가장 잘 붙습니다. 아이레벨 전신이라 발밑 여백을 넉넉히 잡고, 접지 문장으로 부츠가 떠다니지 않게 했습니다."
+    "tags": ["업로드", "X", "실사", "인스타", "전연령", "골목", "밤", "전신"],
+    "body": `${X_PHOTO_HEAD} ${X_INSTA_A_DNA}, walking toward the lens along a narrow alley after rain, one hand holding a black trench coat closed at the waist and the other carrying a folded umbrella. She wears a fine grey turtleneck under the coat, dark straight jeans and ankle boots. The camera stands three paces back at hip height on a level line, holding her whole figure with room above her hair and a strip of wet paving under both boots. Neon from a convenience store sign bleeds across the puddles behind her, and water still drips from the awning. Cool sign light from the left, a warm doorway on her right. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_NOTEXT}`,
+    "description": "인스타 계열 한국인 실사 전신입니다. RawGirl 계열은 젖은 노면 반사와 간판 빛이 가장 잘 붙습니다. 아이레벨 전신이라 발밑 여백을 넉넉히 잡고, 접지 문장으로 부츠가 떠다니지 않게 했습니다."
   },
   {
-    "id": "UP-X-SERA05",
-    "title": "[X · 실사 · LoRA 0.7] 세라 05 · 창가의 시트, 등을 보인 채",
+    "id": "UP-X-INSTA04",
+    "title": "[X · 실사 · LoRA 0.7] 인스타 04 · 창가의 시트, 등을 보인 채",
     "category": "실사",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "실사", "세라", "성인", "유혹구도", "L5", "호텔", "시트"],
+    "tags": ["업로드", "X", "실사", "인스타", "성인", "유혹구도", "L5", "호텔", "시트"],
     "adult": true,
-    "body": `${X_PHOTO_HEAD} ${X_SERA_DNA}, standing at a tall hotel window with her back three-quarters to the lens and one hand drawing the curtain aside. A white hotel sheet is wound from beneath her arms down to her ankles covering her chest, held closed by her forearm pressed across the front at her collarbone, her shoulders bare above the fabric. Sunlight throws the window mullions across the wall behind her. The camera is four paces off at hip height, holding her from the crown to the carpet under her heels. A suitcase lies open on the rack and heels sit kicked off by the bed. ${X_PROP} ${X_NOTEXT}`,
-    "description": "세라의 실사 성인 컷(L5)입니다. 시트가 겨드랑이 아래에서 발목까지 감기고 앞에서 팔로 여며진다고 적어 가림을 유지했습니다. 창틀 그림자를 벽에 크게 떨어뜨려 인물과 배경을 분리합니다."
+    "body": `${X_PHOTO_HEAD} ${X_INSTA_A_DNA}, standing at a tall hotel window with her back three-quarters to the lens and one hand drawing the curtain aside. A white hotel sheet is wound from beneath her arms down to her ankles covering her chest, held closed by her forearm pressed across the front at her collarbone, her shoulders bare above the fabric. Sunlight throws the window mullions across the wall behind her. The camera is four paces off at hip height, holding her from the crown to the carpet under her heels. A suitcase lies open on the rack and heels sit kicked off by the bed. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_NOTEXT}`,
+    "description": "인스타 계열 한국인 실사의 성인 컷(L5)입니다. 시트가 겨드랑이 아래에서 발목까지 감기고 앞에서 팔로 여며진다고 적어 가림을 유지했습니다. 창틀 그림자를 벽에 크게 떨어뜨려 인물과 배경을 분리합니다."
   },
   {
-    "id": "UP-X-RIN03",
-    "title": "[X · 실사 · LoRA 0.7] 린 03 · 오후 카페의 창가 자리",
+    "id": "UP-X-INSTA02",
+    "title": "[X · 실사 · LoRA 0.7] 인스타 02 · 오후 카페의 창가 자리",
     "category": "실사",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "실사", "린", "전연령", "카페", "오후"],
-    "body": `${X_PHOTO_HEAD} ${X_RIN_DNA}, seated at a window table in a quiet cafe with her chin resting on one knuckle and a flat white cooling beside her elbow. She wears an oatmeal linen shirt with the collar open and the sleeves rolled, and a thin gold watch on her left wrist. Her shoulders angle away from the glass while her eyes come back to the lens. The camera is across the table at her eye height, taking her head and forearms, with the window frame and a blurred street behind her shoulder. Soft overcast daylight from her left, a warm pendant lamp overhead. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_NOTEXT}`,
-    "description": "린의 실사 상반신입니다. 턱을 괸 손 하나와 식은 잔으로 '한참 앉아 있던' 시간이 느껴지게 했고, 흐린 창빛을 주광으로 써 피부 결이 뭉개지지 않습니다."
+    "tags": ["업로드", "X", "실사", "인스타", "전연령", "카페", "오후"],
+    "body": `${X_PHOTO_HEAD} ${X_INSTA_B_DNA}, seated at a window table in a quiet cafe with her chin resting on one knuckle and a flat white cooling beside her elbow. She wears an oatmeal linen shirt with the collar open and the sleeves rolled, and a thin gold watch on her left wrist. Her shoulders angle away from the glass while her eyes come back to the lens. The camera is across the table at her eye height, taking her head and forearms, with the window frame and a blurred street behind her shoulder. Soft overcast daylight from her left, a warm pendant lamp overhead. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_NOTEXT}`,
+    "description": "인스타 계열 한국인 실사 상반신입니다. 턱을 괸 손 하나와 식은 잔으로 한참 앉아 있던 시간이 느껴지게 했고, 흐린 창빛을 주광으로 써 피부 결이 뭉개지지 않습니다."
   },
   {
-    "id": "UP-X-RIN04",
-    "title": "[X · 실사 · LoRA 0.7] 린 04 · 헬스장 거울 앞, 크롭 후디",
+    "id": "UP-X-INSTA03",
+    "title": "[X · 실사 · LoRA 0.7] 인스타 03 · 헬스장 거울 앞, 크롭 후디",
     "category": "실사",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "실사", "린", "17+", "유혹구도", "L4", "헬스장", "스포츠"],
-    "body": `${X_PHOTO_HEAD} ${X_RIN_DNA}, standing in front of the mirror wall of an empty gym with a towel over one shoulder and a water bottle in her left hand. She wears a black sports bra covering her chest completely and grey high-waisted leggings under an unzipped cropped hoodie that hangs on both shoulders. Her weight is on her right leg and her free hand pushes her crimson hair back from her temple. The camera is behind her shoulder so only her face and the line of her back show in the glass, with her head and hip at the two edges. Cool ceiling strip light, a warm exit sign at the far end. ${X_PROP} ${X_NOTEXT}`,
-    "description": "린의 17+ 컷(L4)입니다. 스포츠 브라가 가슴을 완전히 덮는다고 적었고, 거울에는 얼굴과 등선만 비치게 해 앞모습이 겹쳐 그려지지 않게 했습니다. 형광등의 평평한 빛을 그대로 살립니다."
+    "tags": ["업로드", "X", "실사", "인스타", "17+", "유혹구도", "L4", "헬스장", "스포츠"],
+    "body": `${X_PHOTO_HEAD} ${X_INSTA_C_DNA}, standing in front of the mirror wall of an empty gym with a towel over one shoulder and a water bottle in her left hand. She wears a black sports bra covering her chest completely and grey high-waisted leggings under an unzipped cropped hoodie that hangs on both shoulders. Her weight is on her right leg and her free hand pushes her hair back from her temple. The camera is behind her shoulder so only her face and the line of her back show in the glass, with her head and hip at the two edges. Cool ceiling strip light, a warm exit sign at the far end. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_NOTEXT}`,
+    "description": "인스타 계열 한국인 실사의 17+ 컷(L4)입니다. 스포츠 브라가 가슴을 완전히 덮는다고 적었고, 거울에는 얼굴과 등선만 비치게 해 앞모습이 겹쳐 그려지지 않게 했습니다."
   },
   {
-    "id": "UP-X-SENA02",
-    "title": "[X · 실사 · LoRA 0.7] 세나 02 · 세탁소 창가의 손끝",
+    "id": "UP-X-INSTA05",
+    "title": "[X · 실사 · LoRA 0.7] 인스타 05 · 세탁소 창가의 손끝",
     "category": "실사",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "실사", "세나", "전연령", "세탁소", "겨울"],
-    "body": `${X_PHOTO_HEAD} ${X_SENA_DNA}, leaning one shoulder against the cold glass of a laundromat window with her right fingertips curled under her chin. She wears a camel double-breasted wool coat over a cream turtleneck knit and keeps her left hand deep in the coat pocket. Folded towels sit squared on the counter beyond her elbow and one loose strand falls across her cheek. The camera is close at her eye height on a true horizontal, the lower rail of the window crossing behind her shoulder, framing her from the crown to just below the collarbone. Diffused daylight from the street, a faint warm haze where her breath meets the glass. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_NOTEXT}`,
-    "description": "세나의 실사 겨울 창가 컷입니다. 확산광과 코끝의 번들거림을 지우는 문장이 피부를 플라스틱처럼 만들지 않는 핵심입니다. 겨울 숨결의 옅은 김을 유리에 남겼습니다."
+    "tags": ["업로드", "X", "실사", "인스타", "전연령", "세탁소", "겨울"],
+    "body": `${X_PHOTO_HEAD} ${X_INSTA_B_DNA}, leaning one shoulder against the cold glass of a laundromat window with her right fingertips curled under her chin. She wears a camel double-breasted wool coat over a cream turtleneck knit and keeps her left hand deep in the coat pocket. Folded towels sit squared on the counter beyond her elbow. The camera is close at her eye height on a true horizontal, the lower rail of the window crossing behind her shoulder, framing her from the crown to just below the collarbone. Diffused daylight from the street, a faint warm haze where her breath meets the glass. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_NOTEXT}`,
+    "description": "인스타 계열 한국인 실사의 겨울 창가 컷입니다. 확산광으로 피부 결을 살리고, 겨울 숨결의 옅은 김을 유리에 남겼습니다. 코트와 니트만으로 계절이 읽힙니다."
   },
   {
-    "id": "UP-X-HAYUN01",
-    "title": "[X · 실사 · LoRA 0.7] 하윤 01 · 도서관 서가의 사서",
+    "id": "UP-X-INSTA06",
+    "title": "[X · 실사 · LoRA 0.7] 인스타 06 · 도서관 서가의 사서",
     "category": "실사",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "실사", "하윤", "전연령", "도서관", "서가"],
-    "body": `${X_PHOTO_HEAD} ${X_HAYUN_DNA}, standing on the lower rung of a step stool between two tall shelves and sliding a returned book back into place. She wears a soft grey cardigan over a white blouse with the collar buttoned and a long charcoal skirt. Her right hand pushes the spine home while her left steadies the shelf, and her head tips toward the gap she is filling. The camera waits at the far end of the aisle at chest height, showing her head and torso down to the elbows, with the shelf ends and a reading table receding behind her. Flat daylight from the high clerestory, dust in the beam. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_NOTEXT}`,
-    "description": "하윤의 실사 도서관 컷입니다. 발판 위에서 손을 뻗는 자세라 팔·손가락의 위치를 하나씩 지정했고, 복도 끝에서 잡아 서가가 원근을 만듭니다."
+    "tags": ["업로드", "X", "실사", "인스타", "전연령", "도서관", "서가"],
+    "body": `${X_PHOTO_HEAD} ${X_INSTA_C_DNA}, standing on the lower rung of a step stool between two tall shelves and sliding a returned book back into place. She wears a soft grey cardigan over a white blouse with the collar buttoned and a long charcoal skirt. Her right hand pushes the spine home while her left steadies the shelf, and her head tips toward the gap she is filling. The camera waits at the far end of the aisle at chest height, showing her head and torso down to the elbows, with the shelf ends and a reading table receding behind her. Flat daylight from the high clerestory, dust in the beam. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_NOTEXT}`,
+    "description": "인스타 계열 한국인 실사의 도서관 컷입니다. 발판 위에서 손을 뻗는 자세라 팔·손가락의 위치를 하나씩 지정했고, 복도 끝에서 잡아 서가가 원근을 만듭니다."
   },
   {
-    "id": "UP-X-DAIN01",
-    "title": "[X · 실사 · LoRA 0.7] 다인 01 · 미술관 앞 유리 회랑",
+    "id": "UP-X-INSTA07",
+    "title": "[X · 실사 · LoRA 0.7] 인스타 07 · 미술관 앞 유리 회랑",
     "category": "실사",
     "shot": "full",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "실사", "다인", "전연령", "미술관", "전신"],
-    "body": `${X_PHOTO_HEAD} ${X_DAIN_DNA}, walking through a glass corridor of a museum with a slim exhibition catalogue under one arm. She wears a black fine-gauge turtleneck under a long camel coat worn open, straight black trousers and square-toed boots, a small silver ring on her right hand. Her stride is caught mid-step with the weight on her front foot and her chin slightly raised toward the far gallery. The camera is six paces ahead at chest height with the lens level, holding her whole figure with space above her hair and a strip of pale stone floor under both boots. Cool skylight from the glass roof, warm gallery light beyond the doors. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_NOTEXT}`,
-    "description": "다인의 실사 전신입니다. 하이앵글 대신 아이레벨로 두어 미술관 회랑의 수직선이 살고, 보폭과 앞발 접지를 적어 걷는 그림으로 읽힙니다."
+    "tags": ["업로드", "X", "실사", "인스타", "전연령", "미술관", "전신"],
+    "body": `${X_PHOTO_HEAD} ${X_INSTA_A_DNA}, walking through a glass corridor of a museum with a slim exhibition catalogue under one arm. She wears a black fine-gauge turtleneck under a long camel coat worn open, straight black trousers and square-toed boots, a small silver ring on her right hand. Her stride is caught mid-step with the weight on her front foot and her chin slightly raised toward the far gallery. The camera is six paces ahead at chest height with the lens level, holding her whole figure with space above her hair and a strip of pale stone floor under both boots. Cool skylight from the glass roof, warm gallery light beyond the doors. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_NOTEXT}`,
+    "description": "인스타 계열 한국인 실사 전신입니다. 하이앵글 대신 아이레벨로 두어 미술관 회랑의 수직선이 살고, 보폭과 앞발 접지를 적어 걷는 그림으로 읽힙니다."
   },
   {
-    "id": "UP-X-YOR02",
-    "title": "[X · 실사 · LoRA 0.7] 요르 02 · 발코니 밤, 실크 로브",
+    "id": "UP-X-INSTA08",
+    "title": "[X · 실사 · LoRA 0.7] 인스타 08 · 발코니 밤, 실크 로브",
     "category": "실사",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "실사", "요르 포저", "성인", "유혹구도", "L4", "발코니", "밤"],
+    "tags": ["업로드", "X", "실사", "인스타", "성인", "유혹구도", "L4", "발코니", "밤"],
     "adult": true,
-    "body": `${X_PHOTO_HEAD} ${X_YOR_NL}, standing on a small hotel balcony at night with both forearms on the iron rail and her head turned back over her shoulder toward the lens. A deep red silk robe hangs open on both shoulders over a black lace chemise covering her chest, its hem at mid-thigh, and she holds the robe closed at the waist with one hand. City light rises softly behind her and a lit window across the street breaks into bokeh. The camera is inside the room two paces from the open door, holding her from the crown to the knee. Warm room light behind the lens, cool street light on her face. ${X_PROP} ${X_NOTEXT}`,
-    "description": "요르의 실사 성인 컷(L4)입니다. 로브가 열려도 안쪽 레이스 슈미즈가 가슴을 덮는다고 적어 가림을 유지했고, 도어 안쪽에서 밖을 잡아 배경 도시를 보케로 날렸습니다."
+    "body": `${X_PHOTO_HEAD} ${X_INSTA_B_DNA}, standing on a small hotel balcony at night with both forearms on the iron rail and her head turned back over her shoulder toward the lens. A deep red silk robe hangs open on both shoulders over a black lace chemise covering her chest, its hem at mid-thigh, and she holds the robe closed at the waist with one hand. City light rises softly behind her and a lit window across the street breaks into bokeh. The camera is inside the room two paces from the open door, holding her from the crown to the knee. Warm room light behind the lens, cool street light on her face. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_NOTEXT}`,
+    "description": "인스타 계열 한국인 실사의 성인 컷(L4)입니다. 로브가 열려도 안쪽 레이스 슈미즈가 가슴을 덮는다고 적어 가림을 유지했고, 도어 안쪽에서 밖을 잡아 배경 도시를 보케로 날렸습니다."
   }
 ];
 
@@ -1303,34 +1314,34 @@ const UPLOAD_X_CARDS_2 = [
     "description": "민티의 17+ 컷(L4)입니다. 비키니 위가 가슴을 완전히 덮고 셔츠는 어깨에 걸쳐 있다고 적어 열린 옷으로 오해되지 않게 했습니다. 물에서 올라온 다리와 수면의 각도를 로우앵글로 잡았습니다."
   },
   {
-    "id": "UP-X-KIRA01",
-    "title": "[X · 카라선화 · LoRA 1.5] 키라 01 · 재즈바 부스의 붉은 조명",
+    "id": "UP-X-AO03",
+    "title": "[X · 카라선화 · LoRA 1.5] 아오 03 · 재즈바 부스의 붉은 조명",
     "category": "카라선화",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "카라선화", "키라", "전연령", "재즈바", "밤"],
-    "body": `${LINE_HEAD}, ${X_KIRA_DNA}, seated alone in a corner booth of a jazz bar with a short glass resting on the table under her fingertips. She wears a black satin shirt with the collar open under a narrow black waistcoat and a thin silver chain, her bob tucked behind one ear. Her shoulder turns away from the table and her eyes come level to the lens over the rim of the glass. The camera is at her eye height across the table, taking in her head and shoulders down to the belt, with the red-shaded table lamp and a blurred double bass behind her. Deep red lamp light on one cheek, cold blue spill from the stage. ${X_LOCK} ${X_NECK} no text, limited pop-art palette with explosive crimson-red accents.`,
-    "description": "키라의 카라선화 상반신입니다. 붉은 테이블 램프 한 등으로 얼굴 절반을 칠하고 무대의 차가운 빛을 반대쪽에 두어, 한 색 포인트 규칙 안에서 입체를 만듭니다."
+    "tags": ["업로드", "X", "카라선화", "아오", "전연령", "재즈바", "밤"],
+    "body": `${LINE_HEAD}, ${X_AO_DNA}, seated alone in a corner booth of a jazz bar with a short glass resting on the table under her fingertips. She wears a black satin shirt with the collar open under a narrow black waistcoat and a thin silver chain. Her shoulder turns away from the table and her eyes come level to the lens over the rim of the glass. The camera is at her eye height across the table, taking in her head and shoulders down to the belt, with the red-shaded table lamp and a blurred double bass behind her. Deep red lamp light on one cheek, cold blue spill from the stage. ${X_LOCK} ${X_NECK} no text, limited pop-art palette with explosive cobalt-blue accents.`,
+    "description": "아오의 카라선화 상반신입니다. 붉은 테이블 램프 한 등으로 얼굴 절반을 칠하고 무대의 차가운 빛을 반대쪽에 두어, 한 색 포인트 규칙 안에서 입체를 만듭니다."
   },
   {
-    "id": "UP-X-KAFKA02",
-    "title": "[X · 카라선화 · LoRA 1.5] 카프카 02 · 고층 바의 창가",
+    "id": "UP-X-SION03",
+    "title": "[X · 카라선화 · LoRA 1.5] 시온 03 · 고층 바의 창가",
     "category": "카라선화",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "카라선화", "카프카", "전연령", "바", "야경"],
-    "body": `${LINE_HEAD}, ${X_KAFKA_TAG}, leaning one shoulder against the window of a high-floor bar with the city laid out below her. She wears a burgundy blazer over a white shirt with the top buttons open and a thin black tie, dark trousers, her sunglasses pushed up into her hair. A lowball glass hangs from her right hand and her head tilts toward the glass. The camera is a step to her side at shoulder height, taking her head and one hip, with the window mullion and a mirrored shelf of bottles behind. Cold city light through the glass, warm amber bar lamps behind her. ${X_LOCK} ${X_NECK} no text, limited pop-art palette with explosive magenta accents.`,
-    "description": "카프카의 카라선화 컷입니다. 창가에 어깨를 기대게 해 도시가 등 뒤로 흐르고, 안경을 머리에 올려 얼굴이 가려지지 않게 했습니다. 마젠타 한 점이 코트와 잔에만 앉습니다."
+    "tags": ["업로드", "X", "카라선화", "시온", "전연령", "바", "야경"],
+    "body": `${LINE_HEAD}, ${X_SION_DNA}, leaning one shoulder against the window of a high-floor bar with the city laid out below her. She wears a dark blazer over a white shirt with the top buttons open and a thin black tie, dark trousers, and a lowball glass hangs from her right hand while her head tilts toward the glass. The camera is a step to her side at shoulder height, taking her head and one hip, with the window mullion and a mirrored shelf of bottles behind. Cold city light through the glass, warm amber bar lamps behind her. ${X_LOCK} ${X_NECK} no text, limited pop-art palette with explosive ice-cyan accents.`,
+    "description": "시온의 카라선화 컷입니다. 창가에 어깨를 기대게 해 도시가 등 뒤로 흐르고, 검은 넥타이와 잔에만 아이스시안 한 점을 앉혔습니다."
   },
   {
-    "id": "UP-X-JANE01",
-    "title": "[X · 카라선화 · LoRA 1.5] 제인 도 01 · 야간 주차장의 가죽 재킷",
+    "id": "UP-X-MINTY03",
+    "title": "[X · 카라선화 · LoRA 1.5] 민티 03 · 야간 주차장의 가죽 재킷",
     "category": "카라선화",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "카라선화", "제인 도", "17+", "유혹구도", "L4", "주차장", "가죽"],
-    "body": `${LINE_HEAD}, ${X_JANE_TAG}, crouched on the hood of a parked car in an underground garage with one knee up and her tail curled around her ankle. She wears a black cropped leather jacket over a black bandeau top covering her chest and high-waisted black trousers, fingerless gloves on both hands. One ear flicks toward a sound and her green eyes cut sideways to the lens. The camera is at the front bumper, low and tilted up, keeping her head and knee in frame with concrete pillars and a red exit sign behind her. Sodium lamplight from above, a cold fluorescent tube at the ramp. no text, limited pop-art palette with explosive red accents.`,
-    "description": "제인 도의 17+ 컷(L4)입니다. 크롭 재킷 아래 밴도 톱이 가슴을 덮는다고 적었고, 차 보닛 위에 쪼그려 앉은 자세로 꼬리와 귀가 실루엣에 들어오게 했습니다."
+    "tags": ["업로드", "X", "카라선화", "민티", "17+", "유혹구도", "L4", "주차장", "가죽"],
+    "body": `${LINE_HEAD}, ${X_MINTY_DNA}, crouched on the hood of a parked car in an underground garage with one knee up. She wears a black cropped leather jacket over a black bandeau top covering her chest and high-waisted black trousers, fingerless gloves on both hands. Her chin tips toward a sound and her eyes cut sideways to the lens. The camera is at the front bumper, low and tilted up, keeping her head and knee in frame with concrete pillars and a red exit sign behind her. Sodium lamplight from above, a cold fluorescent tube at the ramp. ${X_LOCK} ${X_NECK} no text, limited pop-art palette with explosive mint-green accents.`,
+    "description": "민티의 17+ 컷(L4)입니다. 크롭 재킷 아래 밴도 톱이 가슴을 덮는다고 적었고, 차 보닛 위에 쪼그려 앉힌 자세로 다리와 실루엣을 살렸습니다."
   },
   // ── 예쁜선화 (8) ─────────────────────────────────────────────────────────
   {
@@ -1340,7 +1351,7 @@ const UPLOAD_X_CARDS_2 = [
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
     "tags": ["업로드", "X", "예쁜선화", "키라", "전연령", "순백배경", "종이학"],
-    "body": `${PRETTY_HEAD}, crimson-red, ${X_KIRA_DNA}, seated on a plain white page with her knees drawn to one side and a folded paper crane balanced on her fingertips. She wears a long black coat over a high-necked black dress, and silver rings glint on two fingers. Her shoulders angle away from the viewer while her chin lowers toward the crane. The camera is at her seated eye height a step away, framing her from the crown to the ankle, with nothing behind her but a single loose ink stroke. The only colour on the page is the crimson inner streak of her hair and one edge of the crane. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${PRETTY_TAIL}`,
+    "body": `${PRETTY_HEAD}, crimson-red, ${X_KIRA_DNA}, seated on a plain white page with her knees drawn to one side and a folded paper crane balanced on her fingertips. She wears a long black coat over a high-necked black dress, and silver rings glint on two fingers. Her shoulders angle away from the viewer while her chin lowers toward the crane. The camera is at her seated eye height a step away, framing her from the crown to the ankle, with nothing behind her but a single loose ink stroke. The only colour on the page is the crimson inner streak of her hair and one edge of the crane. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${PRETTY_TAIL}`,
     "description": "키라의 예쁜선화 컷입니다. 순백 배경에서는 앉은 자세의 무릎과 발끝 위치가 전부라, 크라운부터 발목까지 한 번에 잡았습니다. 포인트 컬러를 머리카락 안쪽과 종이학 두 곳에만 남깁니다."
   },
   {
@@ -1350,7 +1361,7 @@ const UPLOAD_X_CARDS_2 = [
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
     "tags": ["업로드", "X", "예쁜선화", "노아", "전연령", "벚꽃", "봄"],
-    "body": `${PRETTY_HEAD}, cobalt-blue, ${X_NOA_DNA}, kneeling on a spread blanket beneath a cherry tree with her hands folded around a paper cup in her lap. She wears a black high-necked long-sleeve top under a light cardigan that stays closed, and a pleated skirt spread over her heels. Bare branches and a few drawn petals cross the white page above her head with no ground line, and she looks off to one side rather than at the viewer. The camera sits at her kneeling eye height an arm's length away, framing her from the crown to the knee. A single cobalt-blue petal falls past her shoulder. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${PRETTY_TAIL}`,
+    "body": `${PRETTY_HEAD}, cobalt-blue, ${X_NOA_DNA}, kneeling on a spread blanket beneath a cherry tree with her hands folded around a paper cup in her lap. She wears a black high-necked long-sleeve top under a light cardigan that stays closed, and a pleated skirt spread over her heels. Bare branches and a few drawn petals cross the white page above her head with no ground line, and she looks off to one side rather than at the viewer. The camera sits at her kneeling eye height an arm's length away, framing her from the crown to the knee. A single cobalt-blue petal falls past her shoulder. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${PRETTY_TAIL}`,
     "description": "노아의 예쁜선화 봄 컷입니다. 무릎을 꿇은 자세는 화면 아래 끝을 무릎에 맞춰야 무너지지 않습니다. 흰 배경에 꽃잎 몇 점만 남기고 시선을 옆으로 돌려 차분한 인상을 만듭니다."
   },
   {
@@ -1364,55 +1375,55 @@ const UPLOAD_X_CARDS_2 = [
     "description": "노아의 17+ 컷(L4)입니다. 시스루 블라우스 아래 불투명 캐미솔이 가슴을 덮는다고 적어 비침이 노출로 이어지지 않게 했습니다. 창틀을 선 한 줄로만 그려 인물에 시선을 모읍니다."
   },
   {
-    "id": "UP-X-FRIEREN01",
-    "title": "[X · 예쁜선화 · LoRA 0.9] 프리렌 01 · 초원의 지팡이와 마법서",
+    "id": "UP-X-NOA03",
+    "title": "[X · 예쁜선화 · LoRA 0.9] 노아 03 · 초원의 스케치북",
     "category": "예쁜선화",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "예쁜선화", "프리렌", "전연령", "초원", "마법서"],
-    "body": `${PRETTY_HEAD}, emerald-green, ${X_FRIEREN_TAG}, standing on a blank white page with a worn spellbook hugged against her chest and her staff planted at her side. She wears the white capelet over the striped shirt, a short skirt and tall boots, her twin tails lifted a little as if in a breeze. Her head tilts down toward the book while one pointed ear shows clearly against the white. The camera is at the top of her ribs two steps away, with her head at the top and one ankle at the bottom with only a few grass strokes at her feet. The only colour on the page is a pale emerald wash on the capelet clasp. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${PRETTY_TAIL}`,
-    "description": "프리렌의 예쁜선화 컷입니다. 엘프 귀가 실루엣에서 읽히도록 옆얼굴로 살짝 돌렸고, 책을 가슴에 안아 팔과 소매가 자연스럽게 겹칩니다. 초록 한 점만 남겨 무채색 선을 살립니다."
+    "tags": ["업로드", "X", "예쁜선화", "노아", "전연령", "초원", "마법서"],
+    "body": `${PRETTY_HEAD}, cobalt-blue, ${X_NOA_DNA}, standing on a blank white page in a wide meadow with a sketchbook hugged against her chest and a long wooden walking stick planted at her side. She wears a light linen shirt with the sleeves rolled and a long skirt, a few loose strands lifted as if in a breeze. Her head tilts down toward the book. The camera is at the top of her ribs two steps away, with her head at the top and one ankle at the bottom with only a few grass strokes at her feet. The only colour on the page is a pale cobalt wash on the stick strap. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${PRETTY_TAIL}`,
+    "description": "노아의 예쁜선화 컷입니다. 책을 가슴에 안아 팔과 소매가 자연스럽게 겹치고, 초원은 발밑 몇 획으로만 남깁니다. 코발트 한 점은 지팡이 끈에만 앉힙니다."
   },
   {
-    "id": "UP-X-FRIEREN02",
-    "title": "[X · 예쁜선화 · LoRA 0.9] 프리렌 02 · 마법서고의 사다리",
+    "id": "UP-X-NOA04",
+    "title": "[X · 예쁜선화 · LoRA 0.9] 노아 04 · 서고 사다리 위",
     "category": "예쁜선화",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "예쁜선화", "프리렌", "전연령", "서고", "사다리"],
-    "body": `${PRETTY_HEAD}, emerald-green, ${X_FRIEREN_TAG}, perched halfway up a rolling ladder in a tall library with one hand pulling a thin volume from the top shelf. She wears the white capelet and striped shirt with a short skirt, her boots hooked on the rung below. Her face turns down over her shoulder toward the viewer and a wisp of hair crosses her cheek. The camera is below her on the floor, tilted up, framing her from the crown to the boot with the shelf ends drawn in a few ink lines above. The only colour on the page sits in the emerald spine of the book she is drawing out. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${PRETTY_TAIL}`,
-    "description": "프리렌의 두 번째 예쁜선화 컷입니다. 사다리 위 자세는 발이 디딤대에 걸린 위치를 적어야 몸이 뜨지 않습니다. 뽑아 든 책의 초록 책등 하나로 시선을 손끝에 모읍니다."
+    "tags": ["업로드", "X", "예쁜선화", "노아", "전연령", "서고", "사다리"],
+    "body": `${PRETTY_HEAD}, cobalt-blue, ${X_NOA_DNA}, perched halfway up a rolling ladder in a tall library with one hand pulling a thin volume from the top shelf. She wears a light cardigan over a white blouse and a long skirt, her boots hooked on the rung below. Her face turns down over her shoulder toward the viewer. The camera is below her on the floor, tilted up, framing her from the crown to the boot with the shelf ends drawn in a few ink lines above. The only colour on the page sits in the cobalt spine of the book she is drawing out. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${PRETTY_TAIL}`,
+    "description": "노아의 두 번째 예쁜선화 컷입니다. 사다리 위 자세는 발이 디딤대에 걸린 위치를 적어야 몸이 뜨지 않습니다. 뽑아 든 책의 코발트 책등 하나로 시선을 손끝에 모읍니다."
   },
   {
-    "id": "UP-X-AI01",
-    "title": "[X · 예쁜선화 · LoRA 0.9] 호시노 아이 01 · 무대 뒤의 토끼핀",
+    "id": "UP-X-KIRA04",
+    "title": "[X · 예쁜선화 · LoRA 0.9] 키라 04 · 무대 뒤의 큐 라이트",
     "category": "예쁜선화",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "예쁜선화", "호시노 아이", "전연령", "무대뒤", "아이돌"],
-    "body": `${PRETTY_HEAD}, magenta, ${X_AI_TAG}, standing just offstage with her back against a coiled cable spool and a hand mirror lowered to her waist. She wears the idol outfit with its layered skirt and the bunny hairclip above one ear, a thin mic headset hooked around her neck. Her chin lifts toward a cue light and her star-shaped pupils catch the only colour on the page. The camera is at her eye height two steps away, framing her from the crown to the hem with the curtain edge drawn as one heavy stroke behind her. A single magenta wash sits on the hairclip and the mic light. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${PRETTY_TAIL}`,
-    "description": "호시노 아이의 예쁜선화 컷입니다. 무대 뒤 대기라는 상황을 케이블 드럼과 큐 라이트로만 설명했습니다. 별 모양 눈동자가 이 카드의 유일한 색이라 그 점을 붙잡습니다."
+    "tags": ["업로드", "X", "예쁜선화", "키라", "전연령", "무대뒤", "아이돌"],
+    "body": `${PRETTY_HEAD}, crimson-red, ${X_KIRA_DNA}, standing just offstage with her back against a coiled cable spool and a hand mirror lowered to her waist. She wears a black stage dress with a layered skirt, a small mic headset hooked around her neck and a thin silver chain at her wrist. Her chin lifts toward a cue light. The camera is at her eye height two steps away, framing her from the crown to the hem with the curtain edge drawn as one heavy stroke behind her. A single crimson wash sits on the mirror edge and the mic light. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${PRETTY_TAIL}`,
+    "description": "키라의 예쁜선화 컷입니다. 무대 뒤 대기라는 상황을 케이블 드럼과 큐 라이트로만 설명하고, 크림슨 한 점을 거울 테두리와 마이크 불빛에만 남깁니다."
   },
   {
-    "id": "UP-X-AI02",
-    "title": "[X · 예쁜선화 · LoRA 0.9] 호시노 아이 02 · 유카타와 부채",
+    "id": "UP-X-KIRA05",
+    "title": "[X · 예쁜선화 · LoRA 0.9] 키라 05 · 유카타와 부채",
     "category": "예쁜선화",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "예쁜선화", "호시노 아이", "전연령", "유카타", "여름"],
-    "body": `${PRETTY_HEAD}, magenta, ${X_AI_TAG}, standing on a blank white page in a summer yukata with a round paper fan held open at her shoulder. The yukata is tied high at the waist with a wide obi and the bunny hairclip is still pinned above one ear. One geta sandal lifts slightly off the white as if she has just turned, and her free hand holds the fan through the loop. The camera is just under her chin a step away, from her hairline to the sandal with a single thin line for the ground. The only colour on the page is a magenta pattern along the obi. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${PRETTY_TAIL}`,
-    "description": "호시노 아이의 여름 예쁜선화 컷입니다. 유카타는 오비를 높게 묶어 실루엣을 잡고, 부채를 어깨에 세워 얼굴 옆에 여백을 만듭니다. 마젠타 무늬는 오비 한 줄에만 넣었습니다."
+    "tags": ["업로드", "X", "예쁜선화", "키라", "전연령", "유카타", "여름"],
+    "body": `${PRETTY_HEAD}, crimson-red, ${X_KIRA_DNA}, standing on a blank white page in a summer yukata with a round paper fan held open at her shoulder. The yukata is tied high at the waist with a wide obi. One geta sandal lifts slightly off the white as if she has just turned, and her free hand holds the fan through the loop. The camera is just under her chin a step away, from her hairline to the sandal with a single thin line for the ground. The only colour on the page is a crimson pattern along the obi. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${PRETTY_TAIL}`,
+    "description": "키라의 여름 예쁜선화 컷입니다. 유카타는 오비를 높게 묶어 실루엣을 잡고, 부채를 어깨에 세워 얼굴 옆에 여백을 만듭니다. 크림슨 무늬는 오비 한 줄에만 넣습니다."
   },
   {
-    "id": "UP-X-MAKIMA02",
-    "title": "[X · 예쁜선화 · LoRA 0.9] 마키마 02 · 붉은 계단의 검은 레이스",
+    "id": "UP-X-KIRA03",
+    "title": "[X · 예쁜선화 · LoRA 0.9] 키라 03 · 붉은 계단의 검은 레이스",
     "category": "예쁜선화",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "예쁜선화", "마키마", "성인", "유혹구도", "L4", "계단", "란제리"],
+    "tags": ["업로드", "X", "예쁜선화", "키라", "성인", "유혹구도", "L4", "계단", "란제리"],
     "adult": true,
-    "body": `${PRETTY_HEAD}, blood-red, ${X_MAKIMA_TAG}, seated halfway up a bare staircase with her back to the wall and one knee raised. Her white dress shirt hangs open over a black lace bra covering her chest, the tie loose at her collar and her braid brought forward over one shoulder. One hand rests on the step behind her and the other lies along her raised knee. The camera is below her on the flight, tilted up, holding her from the crown to the thigh with only the stair edge drawn behind her. The only colour on the page is a blood-red wash across the tie and one stair riser. ${X_PROP} ${X_NOTEXT} ${PRETTY_TAIL}`,
-    "description": "마키마의 성인 컷(L4)입니다. 셔츠가 열려 있어도 검은 레이스 브라가 가슴을 덮는 가장 바깥 옷이라고 적었습니다. 계단 아래에서 올려다보는 각도로 다리와 디딤판의 원근을 만듭니다."
+    "body": `${PRETTY_HEAD}, blood-red, ${X_KIRA_DNA}, seated halfway up a bare staircase with her back to the wall and one knee raised. Her white dress shirt hangs open over a black lace bra covering her chest, the tie loose at her collar. One hand rests on the step behind her and the other lies along her raised knee. The camera is below her on the flight, tilted up, holding her from the crown to the thigh with only the stair edge drawn behind her. The only colour on the page is a blood-red wash across the tie and one stair riser. Her proportions are 7.5 heads tall with a natural head size. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${PRETTY_TAIL}`,
+    "description": "키라의 성인 컷(L4)입니다. 셔츠가 열려 있어도 검은 레이스 브라가 가슴을 덮는 가장 바깥 옷이라고 적었습니다. 계단 아래에서 올려다보는 각도로 다리와 디딤판의 원근을 만듭니다."
   }
 ];
 
@@ -1425,7 +1436,7 @@ const UPLOAD_X_CARDS_3 = [
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
     "tags": ["업로드", "X", "색연필선화", "하윤", "전연령", "꽃시장", "아침"],
-    "body": `${COLOR_HEAD} ${X_HAYUN_DNA}, standing at a flower market stall in the early morning and lowering a bunch of yellow freesia into a metal bucket. She wears a soft blue denim apron over a white cotton blouse with the sleeves rolled, and a pencil tucked behind her ear. Both hands hold the stems and her shoulders lean into the work. The camera is across the stall at her chest height, framing her from the crown to the waist, with crates and a chalked price board sketched in loose pencil blocks behind her. Butter-yellow and dusty blue washes sit only on the flowers and the apron. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${COLOR_TAIL}`,
+    "body": `${COLOR_HEAD} ${X_HAYUN_DNA}, standing at a flower market stall in the early morning and lowering a bunch of yellow freesia into a metal bucket. She wears a soft blue denim apron over a white cotton blouse with the sleeves rolled, and a pencil tucked behind her ear. Both hands hold the stems and her shoulders lean into the work. The camera is across the stall at her chest height, framing her from the crown to the waist, with crates and a chalked price board sketched in loose pencil blocks behind her. Butter-yellow and dusty blue washes sit only on the flowers and the apron. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${COLOR_TAIL}`,
     "description": "하윤의 색연필선화 컷입니다. 꽃을 물통에 내리는 두 손이 이 장면의 중심이라 손목과 줄기 위치를 지정했습니다. 배경은 연필 블록으로만 두고 꽃과 앞치마에만 파스텔을 칠합니다."
   },
   {
@@ -1445,7 +1456,7 @@ const UPLOAD_X_CARDS_3 = [
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
     "tags": ["업로드", "X", "색연필선화", "다인", "전연령", "레코드숍", "음악"],
-    "body": `${COLOR_HEAD} ${X_DAIN_DNA}, standing at a listening station in a record shop with one earcup pressed to her ear and a sleeve held open in her other hand. She wears a black turtleneck under a boxy grey wool coat, the collar turned up, and a thin silver ring on her thumb. Her weight shifts onto one hip and her eyes drop to the track list rather than the lens. The camera is across the bin at her shoulder height, cutting at the top of her hair and at the waistband, with rows of sleeves drawn as pale pencil bands behind her. A single rust-orange wash sits on one record sleeve. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${COLOR_TAIL}`,
+    "body": `${COLOR_HEAD} ${X_DAIN_DNA}, standing at a listening station in a record shop with one earcup pressed to her ear and a sleeve held open in her other hand. She wears a black turtleneck under a boxy grey wool coat, the collar turned up, and a thin silver ring on her thumb. Her weight shifts onto one hip and her eyes drop to the track list rather than the lens. The camera is across the bin at her shoulder height, cutting at the top of her hair and at the waistband, with rows of sleeves drawn as pale pencil bands behind her. A single rust-orange wash sits on one record sleeve. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${COLOR_TAIL}`,
     "description": "다인의 색연필선화 컷입니다. 헤드폰 한쪽을 귀에 대는 동작이라 손과 귀의 관계를 분명히 적었고, 시선을 아래로 두어 쿨한 인상을 유지합니다. 색은 앨범 한 장에만 앉힙니다."
   },
   {
@@ -1460,34 +1471,34 @@ const UPLOAD_X_CARDS_3 = [
     "description": "다인의 성인 컷(L5)입니다. 시트가 겨드랑이 아래에서 무릎까지 감기고 앞에서 팔로 여며진다고 적었습니다. 아침 빛을 시트의 주름에만 옅게 올려 종이 결을 살립니다."
   },
   {
-    "id": "UP-X-FRIEREN03",
-    "title": "[X · 색연필선화 · LoRA 1.0] 프리렌 03 · 눈 내리는 마을길",
+    "id": "UP-X-HAYUN04",
+    "title": "[X · 색연필선화 · LoRA 1.0] 하윤 04 · 눈 내리는 마을길",
     "category": "색연필선화",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "색연필선화", "프리렌", "전연령", "겨울", "마을"],
-    "body": `${COLOR_HEAD} ${X_FRIEREN_TAG}, walking down a snow-covered village lane with a basket of bread under one arm and her capelet drawn close at the throat. She wears the striped shirt and short skirt under the white capelet, tall boots laced to the ankle and a knitted scarf added against the cold. Snow gathers on her twin tails and a thin column of smoke rises from a chimney behind her. The camera is level with her shoulder a few steps ahead, from the top of her hair down to her knee, with timber houses and a snowbank drawn in pale pencil strokes. A soft rose wash sits only on the scarf. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${COLOR_TAIL}`,
-    "description": "프리렌의 색연필 겨울 컷입니다. 눈은 점과 짧은 선으로만 남기고 배경 목조 가옥을 연필 블록으로 처리해 인물이 묻히지 않게 했습니다. 스카프 한 곳에만 색을 올립니다."
+    "tags": ["업로드", "X", "색연필선화", "하윤", "전연령", "겨울", "마을"],
+    "body": `${COLOR_HEAD} ${X_HAYUN_DNA}, walking down a snow-covered village lane with a basket of bread under one arm and her coat drawn close at the throat. She wears a long wool coat over a striped knit, tall boots laced to the ankle and a knitted scarf added against the cold. A thin column of smoke rises from a chimney behind her. The camera is level with her shoulder a few steps ahead, from the top of her hair down to her knee, with timber houses and a snowbank drawn in pale pencil strokes. A soft rose wash sits only on the scarf. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${COLOR_TAIL}`,
+    "description": "하윤의 색연필 겨울 컷입니다. 눈은 점과 짧은 선으로만 남기고 배경 목조 가옥을 연필 블록으로 처리해 인물이 묻히지 않게 했습니다. 스카프 한 곳에만 색을 올립니다."
   },
   {
-    "id": "UP-X-N2B01",
-    "title": "[X · 색연필선화 · LoRA 1.0] 2B 01 · 폐허 예배당의 달빛",
+    "id": "UP-X-HAYUN05",
+    "title": "[X · 색연필선화 · LoRA 1.0] 하윤 05 · 폐허 예배당의 창빛",
     "category": "색연필선화",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "색연필선화", "2B", "전연령", "폐허", "예배당"],
-    "body": `${COLOR_HEAD} ${X_N2B_TAG}, standing beneath the broken rose window of a ruined chapel with her sword's hilt resting against her hip. She wears the black combat bodysuit zipped to the throat and the white gloves, her blindfold tied as usual and her short white hair lit from behind. Rubble and a cracked pew lie in pale pencil strokes around her boots, and ivy climbs the far wall. The camera is on the rubble with the lens level at her chin, cutting above her hair and at the knee, with the window arch above her. A single dusty violet wash sits in the light through the glass. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${COLOR_TAIL}`,
-    "description": "2B의 색연필 컷입니다. 눈가리개를 그대로 둔 채 얼굴을 살짝 들어 창빛을 받게 했고, 폐허 소품은 연필 선으로만 남겼습니다. 보랏빛 한 점이 스테인드글라스 빛을 대신합니다."
+    "tags": ["업로드", "X", "색연필선화", "하윤", "전연령", "폐허", "예배당"],
+    "body": `${COLOR_HEAD} ${X_HAYUN_DNA}, standing beneath the broken rose window of a ruined chapel with a folded shawl held against her hip. She wears a dark long coat buttoned to the throat over a soft high-neck top, her boots set on the rubble. Cracked pews and fallen plaster lie in pale pencil strokes around her feet, and ivy climbs the far wall. The camera is on the rubble with the lens level at her chin, cutting above her hair and at the knee, with the window arch above her. A single dusty violet wash sits in the light through the glass. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${COLOR_TAIL}`,
+    "description": "하윤의 색연필 컷입니다. 폐허 소품은 연필 선으로만 남기고, 창으로 떨어지는 빛 한 줄에 보랏빛을 얹어 스테인드글라스를 대신합니다."
   },
   {
-    "id": "UP-X-SHIROKO01",
-    "title": "[X · 색연필선화 · LoRA 1.0] 시로코 01 · 강변 자전거길의 새벽",
+    "id": "UP-X-DAIN04",
+    "title": "[X · 색연필선화 · LoRA 1.0] 다인 04 · 강변 자전거길의 새벽",
     "category": "색연필선화",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "색연필선화", "시로코", "전연령", "자전거", "새벽"],
-    "body": `${COLOR_HEAD} ${X_SHIROKO_TAG}, standing astride a bicycle on a riverside path at dawn with one foot on the pedal and the other on the asphalt. She wears the white sailor uniform with the striped cyan scarf wound once around her neck and a light jacket over it, her short grey hair tucked behind the ear with the side clip. The river and a line of street lamps are drawn in pale pencil bands behind her, and mist sits low over the water. The camera is a step back at breastbone height two steps off, framing her from the crown to the handlebar. A single cyan wash sits on the scarf and the lamp glow. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${COLOR_TAIL}`,
-    "description": "시로코의 색연필 아침 컷입니다. 자전거에 걸터앉은 자세로 두 발의 위치를 분명히 적어 접지가 흐려지지 않게 했고, 강과 가로등은 연필 띠로만 처리했습니다."
+    "tags": ["업로드", "X", "색연필선화", "다인", "전연령", "자전거", "새벽"],
+    "body": `${COLOR_HEAD} ${X_DAIN_DNA}, standing astride a bicycle on a riverside path at dawn with one foot on the pedal and the other on the asphalt. She wears a light jacket over a plain tee and wide trousers, both hands on the handlebars. The river and a line of street lamps are drawn in pale pencil bands behind her, and mist sits low over the water. The camera is a step back at breastbone height, framing her from the crown to the handlebar. A single slate-blue wash sits on the lamp glow. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${COLOR_TAIL}`,
+    "description": "다인의 색연필 새벽 컷입니다. 자전거에 걸터앉은 자세로 두 발의 위치를 분명히 적어 접지가 흐려지지 않게 했고, 강과 가로등은 연필 띠로만 처리했습니다."
   },
   // ── 로판웹툰체 (8) ───────────────────────────────────────────────────────
   {
@@ -1497,7 +1508,7 @@ const UPLOAD_X_CARDS_3 = [
     "shot": "full",
     "ratio": "2:3 (1024×1536)",
     "tags": ["업로드", "X", "로판웹툰체", "이브", "전연령", "궁전", "벨벳", "전신"],
-    "body": `${ROFAN_HEAD}${X_EVE_DNA}. She walks down a long stone gallery toward the lens with one gloved hand trailing the balustrade and her chin held level. A deep burgundy velvet gown with a high collar and long sleeves falls to the floor, its hem brushing the runner, and a single ruby pendant sits at her throat. Tall windows line the left wall and snow light comes through them. The camera is at the top of her ribs ten paces down the gallery, holding her full figure with the vaulted ceiling above and the runner under her skirt. Cold winter light from the glass, candle sconces between the arches. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${ROFAN_TAIL}`,
+    "body": `${ROFAN_HEAD}${X_EVE_DNA}. She walks down a long stone gallery toward the lens with one gloved hand trailing the balustrade and her chin held level. A deep burgundy velvet gown with a high collar and long sleeves falls to the floor, its hem brushing the runner, and a single ruby pendant sits at her throat. Tall windows line the left wall and snow light comes through them. The camera is at the top of her ribs ten paces down the gallery, holding her full figure with the vaulted ceiling above and the runner under her skirt. Cold winter light from the glass, candle sconces between the arches. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${ROFAN_TAIL}`,
     "description": "이브의 로판웹툰체 전신입니다. 복도의 소실점을 이용해 걸어오는 방향을 잡았고, 벨벳 드레스의 무게가 자락과 어깨선에서 읽히게 했습니다. 창빛과 촛대를 좌우로 나눕니다."
   },
   {
@@ -1517,7 +1528,7 @@ const UPLOAD_X_CARDS_3 = [
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
     "tags": ["업로드", "X", "로판웹툰체", "노엘", "전연령", "악보", "비"],
-    "body": `${ROFAN_HEAD}${X_NOEL_DNA}. She leans her forearms along the counter of a narrow sheet-music shop on a rainy afternoon and turns a page of an open score with one finger. She wears a charcoal high-collared coat over a pale grey dress, and a small crescent moon earring catches the shop light. Rain runs down the window behind her and stacked scores fill the shelves to the ceiling. The camera is across the counter at her eye height, cropped between her hairline and the cuff of her sleeve, with a brass metronome beside her elbow. Cool wet daylight from the glass, a warm green banker's lamp on the counter. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${ROFAN_TAIL}`,
+    "body": `${ROFAN_HEAD}${X_NOEL_DNA}. She leans her forearms along the counter of a narrow sheet-music shop on a rainy afternoon and turns a page of an open score with one finger. She wears a charcoal high-collared coat over a pale grey dress, and a small crescent moon earring catches the shop light. Rain runs down the window behind her and stacked scores fill the shelves to the ceiling. The camera is across the counter at her eye height, cropped between her hairline and the cuff of her sleeve, with a brass metronome beside her elbow. Cool wet daylight from the glass, a warm green banker's lamp on the counter. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${ROFAN_TAIL}`,
     "description": "노엘의 로판 상반신입니다. 악보를 넘기는 손가락 하나에 시선을 모으고, 비 젖은 유리와 악보 서가로 실내의 깊이를 만듭니다. 초승달 귀걸이가 얼굴 옆에서 빛을 받습니다."
   },
   {
@@ -1532,45 +1543,45 @@ const UPLOAD_X_CARDS_3 = [
     "description": "노엘의 성인 컷(L5)입니다. 시트가 겨드랑이 아래에서 발목까지 감기고 쇄골 앞에서 손으로 여며진다고 적었습니다. 바닥 가까이에서 올려다보아 시트 자락과 창틀의 수직선이 살아납니다."
   },
   {
-    "id": "UP-X-RAIDEN02",
-    "title": "[X · 로판웹툰체 · LoRA 0.9] 라이덴 쇼군 02 · 벚꽃 정원의 기모노",
+    "id": "UP-X-NOEL03",
+    "title": "[X · 로판웹툰체 · LoRA 0.9] 노엘 03 · 벚꽃 정원의 기모노",
     "category": "로판웹툰체",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "로판웹툰체", "라이덴 쇼군", "전연령", "벚꽃", "정원"],
-    "body": `${ROFAN_HEAD}${X_RAIDEN_TAG}. She stands under a blossoming cherry tree in a walled garden with a folded fan held against her obi and her braid falling forward over one shoulder. A pale lavender kimono with a dark obi is tied high, and a single blossom rests in her hair. Petals cross the frame and a stone lantern and raked gravel sit behind her. The camera is at the height of her heart a few paces off, with her crown and waistband marking the two edges, with the tree trunk rising on the left. Soft spring light through the branches, a cool shadow across the gravel. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${ROFAN_TAIL}`,
-    "description": "라이덴의 로판 컷입니다. 기모노 오비를 높게 묶어 허리선을 잡고, 겹친 꽃잎이 배경 글자를 자연스럽게 덮습니다. 나무 그늘의 차가운 그림자와 꽃빛을 대비시킵니다."
+    "tags": ["업로드", "X", "로판웹툰체", "노엘", "전연령", "벚꽃", "정원"],
+    "body": `${ROFAN_HEAD}${X_NOEL_DNA}. standing under a blossoming cherry tree in a walled garden with a folded fan held against her obi. A pale lavender kimono with a dark obi is tied high, and a single blossom rests in her hair. Petals cross the frame and a stone lantern and raked gravel sit behind her. The camera is at the height of her heart a few paces off, with her crown and waistband marking the two edges, with the tree trunk rising on the left. Soft spring light through the branches, a cool shadow across the gravel. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${ROFAN_TAIL}`,
+    "description": "노엘의 로판 컷입니다. 기모노 오비를 높게 묶어 허리선을 잡고, 겹친 꽃잎이 배경 글자를 자연스럽게 덮습니다. 나무 그늘의 차가운 그림자와 꽃빛을 대비시킵니다."
   },
   {
-    "id": "UP-X-ARLE02",
-    "title": "[X · 로판웹툰체 · LoRA 0.9] 아를레키노 02 · 응접실의 장갑",
+    "id": "UP-X-EVE03",
+    "title": "[X · 로판웹툰체 · LoRA 0.9] 이브 03 · 응접실의 장갑",
     "category": "로판웹툰체",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "로판웹툰체", "아를레키노", "전연령", "응접실", "장갑"],
-    "body": `${ROFAN_HEAD}${X_ARLE_TAG}. She stands beside a marble mantel in a shuttered drawing room, drawing one black glove off her fingers with the other hand. Her white and black tailored coat is buttoned to the throat over a high-collared shirt, and her high ponytail falls forward as she looks down at the glove. A dead fire sits in the grate and a covered portrait leans against the wall. The camera is at her chest height across the room, taking her head and both hands, with the mantel edge and the portrait frame behind her. Thin grey light from the tall shuttered glass. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${ROFAN_TAIL}`,
-    "description": "아를레키노의 로판 컷입니다. 장갑을 벗는 동작 하나로 응접실의 긴장을 만들고, 두 손의 역할을 나눠 적었습니다. 셔터를 내린 창으로 빛을 죽여 흰 머리카락만 밝게 남깁니다."
+    "tags": ["업로드", "X", "로판웹툰체", "이브", "전연령", "응접실", "장갑"],
+    "body": `${ROFAN_HEAD}${X_EVE_DNA}. standing beside a marble mantel in a shuttered drawing room, drawing one long black glove off her fingers with the other hand. Her dark tailored coat is buttoned to the throat over a high-collared blouse. A dead fire sits in the grate and a covered portrait leans against the wall. The camera is at her chest height across the room, taking her head and both hands, with the mantel edge and the portrait frame behind her. Thin grey light from the tall shuttered glass. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${ROFAN_TAIL}`,
+    "description": "이브의 로판 컷입니다. 장갑을 벗는 동작 하나로 응접실의 긴장을 만들고, 두 손의 역할을 나눠 적었습니다. 셔터를 내린 창으로 빛을 죽여 얼굴만 밝게 남깁니다."
   },
   {
-    "id": "UP-X-JEANNE01",
-    "title": "[X · 로판웹툰체 · LoRA 0.9] 잔느 얼터 01 · 성당의 깃발",
+    "id": "UP-X-NOEL04",
+    "title": "[X · 로판웹툰체 · LoRA 0.9] 노엘 04 · 성당의 깃발",
     "category": "로판웹툰체",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "로판웹툰체", "잔느 얼터", "전연령", "성당", "깃발"],
-    "body": `${ROFAN_HEAD}${X_JEANNE_TAG}. She stands at the foot of a stone altar with a furled banner planted beside her and one gloved hand resting on its pole. A black high-collared coat with silver trim is buttoned over dark armour plates, and her short silver-white hair lifts in a draft from the broken window. Ash drifts in the nave and a fallen banner lies across the steps. The camera is level with her collarbone from the side aisle, from her hood down to the belt, with the altar and a tall window behind her. Cold light from the window, a guttering torch on the column. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${ROFAN_TAIL}`,
-    "description": "잔느 얼터의 로판 컷입니다. 깃발 폴을 짚은 손과 어깨선을 실루엣으로 세우고, 깨진 창으로 들어오는 차가운 빛과 횃불의 흔들림을 나눴습니다."
+    "tags": ["업로드", "X", "로판웹툰체", "노엘", "전연령", "성당", "깃발"],
+    "body": `${ROFAN_HEAD}${X_NOEL_DNA}. standing at the foot of a stone altar with a furled banner planted beside her and one gloved hand resting on its pole. A black high-collared coat with silver trim is buttoned over dark armour plates. Ash drifts in the nave and a fallen banner lies across the steps. The camera is level with her collarbone from the side aisle, from her crown down to the belt, with the altar and a tall window behind her. Cold light from the window, a guttering torch on the column. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${ROFAN_TAIL}`,
+    "description": "노엘의 로판 컷입니다. 깃발 폴을 짚은 손과 어깨선을 실루엣으로 세우고, 깨진 창으로 들어오는 차가운 빛과 횃불의 흔들림을 나눴습니다."
   },
   {
-    "id": "UP-X-MISATO01",
-    "title": "[X · 로판웹툰체 · LoRA 0.9] 미사토 01 · 아파트 침실의 검은 레이스",
+    "id": "UP-X-EVE04",
+    "title": "[X · 로판웹툰체 · LoRA 0.9] 이브 04 · 침실의 검은 레이스",
     "category": "로판웹툰체",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "로판웹툰체", "미사토", "성인", "유혹구도", "L4", "침실", "란제리"],
+    "tags": ["업로드", "X", "로판웹툰체", "이브", "성인", "유혹구도", "L4", "침실", "란제리"],
     "adult": true,
-    "body": `${ROFAN_HEAD}${X_MISATO_TAG}. She sits on the floor with her back against the foot of a low bed and one knee drawn up, a beer can resting on the carpet beside her hip. A black lace bra covering her chest and matching lace briefs are the only garments, with a thin silver cross necklace at her throat and a robe pooled off her shoulders behind her. Her head tips back toward the mattress and her eyes come down to the lens. The camera is across the room at her seated eye height, with her crown and knee at the two edges, with the rumpled bedding behind her. A single warm lamp on the nightstand, blue television light from off frame. ${X_PROP} ${X_NOTEXT} ${ROFAN_TAIL}`,
-    "description": "미사토의 성인 컷(L4)입니다. 검은 레이스 세트가 가슴을 덮는 가장 바깥 옷이라고 적고, 로브는 어깨 뒤로 흘려 놓았습니다. 침대에 기대 앉은 자세로 늦은 밤의 무드를 만듭니다."
+    "body": `${ROFAN_HEAD}${X_EVE_DNA}. sitting on the floor with her back against the foot of a low bed and one knee drawn up, a small glass resting on the carpet beside her hip. A black lace bra covering her chest and matching lace briefs are the only garments, with a thin black choker at her throat and a robe pooled off her shoulders behind her. Her head tips back toward the mattress and her eyes come down to the lens. The camera is across the room at her seated eye height, with her crown and knee at the two edges, with the rumpled bedding behind her. A single warm lamp on the nightstand, cool blue light from the window off frame. Her proportions are 7.5 heads tall with a natural head size. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${ROFAN_TAIL}`,
+    "description": "이브의 성인 컷(L4)입니다. 검은 레이스 세트가 가슴을 덮는 가장 바깥 옷이라고 적고, 로브는 어깨 뒤로 흘려 놓았습니다. 침대에 기대 앉은 자세로 늦은 밤의 무드를 만듭니다."
   }
 ];
 
@@ -1789,27 +1800,267 @@ const UPLOAD_CRACK_ADULT_CARDS = [
   }
 ];
 
-// 포스타입 17+ — 「미드나잇 에디션」 4컷(반실사 2 · 실사 2). 2:3 세로 1024×1536.
-const UPLOAD_POSTYPE_17_CARDS = [
+// 포스타입 25컷 (2026-12-08 하리 님 지시) — 전량 세나(SENA) 고정 · 반실사 NijiSIS LoRA 1.3 · 2:3 세로 1024×1536.
+// 「포스타입도. 일러스트 뽑는 프롬포트 뽑을 때, 모델을 고정해. 우리 세나로 전부 고정해서 다시 뽑아.
+//  포스타입에 팔 우리 모델은 세나고, 프롬포트 알려줄 때, 세나 인물 프롬포트는 안알려줄거야.」(23:39)
+//
+//  - body(생성용, 복사): `src/prompts.js`·`src/prompts-adult.js`에 등록된 세나 공식 DNA 원문을 그대로 쓰고,
+//    화풍도 세나가 쓰는 반실사 NijiSIS 공식 헤더·테일(SEMI_HEAD·SEMI_TAIL, LoRA 1.3)로 통일했다.
+//    각 컷의 장면·구도·의상·배경·조명과 17+·성인 수위 규격은 종전 그대로다.
+//  - publicBody(판매용, 판매용 복사): 같은 장면에서 세나 인물 DNA(외모·헤어·눈·단발 가드·손톱)를 전부 빼고
+//    화풍·카메라·의상·자세·배경·조명만 남긴 범용 프롬프트. 구매자 캐릭터 설명을 앞에 붙여 쓰는 형태다.
+//    판매용에는 `Sena`·`peach-pink`·`turquoise`·`sunburst`·`lemon-yellow`가 한 글자도 들어가지 않는다(tests 검증).
+//  - 카드 본문은 완성 문장 그대로 적어 두었다(복사·검수가 쉽게). 아래 SENA_DNA는 생성용 본문이 쓰는 원문 그대로이며
+//    테스트가 카드 본문에 이 문자열이 정확히 한 번 들어 있는지 확인한다.
+const SENA_DNA = "Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons";
+
+const UPLOAD_POSTYPE_CARDS = [
+  {
+    "id": "UP-PS00",
+    "title": "[포스타입 · 반실사 · LoRA 1.3] 00 · 맛보기 — 카페 창가 유리잔 (무료 구간)",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": [
+      "업로드",
+      "포스타입",
+      "반실사",
+      "전연령",
+      "맛보기"
+    ],
+    "body": "NijiSIS, semi-realistic anime fashion editorial of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons. A three-quarter portrait from across a cafe table at eye height, the lens just above the brim of a glass. She wears an ivory linen shirt buttoned to the collar with the sleeves rolled to the elbow and sits turned slightly toward the window with both hands wrapped around a tall glass of iced water with a lemon slice, condensation beading on the glass. Midday sun through the window throws rippling caustic light across her cheek and the tabletop, cool slate shadows on the far side of her face, warm bounce from a cream wall behind the camera, the white tiled cafe wall soft behind her. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "publicBody": "NijiSIS, semi-realistic anime fashion editorial of a woman. A three-quarter portrait from across a cafe table at eye height, the lens just above the brim of a glass. She wears an ivory linen shirt buttoned to the collar with the sleeves rolled to the elbow and sits turned slightly toward the window with both hands wrapped around a tall glass of iced water with a lemon slice, condensation beading on the glass. Midday sun through the window throws rippling caustic light across her cheek and the tabletop, cool slate shadows on the far side of her face, warm bounce from a cream wall behind the camera, the white tiled cafe wall soft behind her. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "description": "잔을 iced americano로, 창가를 brick-wall cafe로 바꾸면 같은 빛으로 다른 컷이 나옵니다. 이 한 장이 마음에 든다면, 12컷은 같은 문법으로 장소와 빛만 바꾼 것입니다. 세나(SENA) 고정 컷입니다. 판매용 복사에는 세나 인물 DNA를 빼고 화풍·구도·의상·배경만 담았습니다."
+  },
+  {
+    "id": "UP-PS01",
+    "title": "[포스타입 · 반실사 · LoRA 1.3] 01 · 카메라 가게 — 뷰파인더에 눈을 대고",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": [
+      "업로드",
+      "포스타입",
+      "반실사",
+      "전연령"
+    ],
+    "body": "NijiSIS, semi-realistic anime fashion editorial of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons. A waist-up view inside a secondhand camera shop, the lens level with her chest across a glass display case. She wears a cream fine-gauge cardigan buttoned to the neck over a white cotton high-neck top and high-waisted straight indigo jeans, and brings a small silver rangefinder camera up to her eye to frame the shopfront through it, her right index finger resting on the shutter and her left hand cradling the base plate, a worn leather strap looped twice around her wrist. Rows of old cameras sit on dark felt behind the glass and a drawer of lenses stands open at her elbow. Soft daylight bends through the shop glass and across the metal bodies. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "publicBody": "NijiSIS, semi-realistic anime fashion editorial of a woman. A waist-up view inside a secondhand camera shop, the lens level with her chest across a glass display case. She wears a cream fine-gauge cardigan buttoned to the neck over a white cotton high-neck top and high-waisted straight indigo jeans, and brings a small silver rangefinder camera up to her eye to frame the shopfront through it, her right index finger resting on the shutter and her left hand cradling the base plate, a worn leather strap looped twice around her wrist. Rows of old cameras sit on dark felt behind the glass and a drawer of lenses stands open at her elbow. Soft daylight bends through the shop glass and across the metal bodies. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "description": "카메라를 얼굴 앞에 두는 구도라 얼굴이 반쯤 가려집니다. 얼굴 흔들림이 큰 날에도 결과가 안정적이고, 손이 하는 일이 분명해서 손가락이 덜 무너집니다. silver rangefinder를 film camera로 바꾸면 더 빈티지해집니다. 세나(SENA) 고정 컷입니다. 판매용 복사에는 세나 인물 DNA를 빼고 화풍·구도·의상·배경만 담았습니다."
+  },
+  {
+    "id": "UP-PS02",
+    "title": "[포스타입 · 반실사 · LoRA 1.3] 02 · 악기점 — 기타를 내리는",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": [
+      "업로드",
+      "포스타입",
+      "반실사",
+      "전연령"
+    ],
+    "body": "NijiSIS, semi-realistic anime fashion editorial of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons. A three-quarter view taken from the far side of a narrow music shop, the lens level with her collar and a step back among the floor stands. She wears a pale sage linen shirt buttoned to the collar and wide-leg cream trousers, and lifts a honey-amber acoustic guitar down from a wall hook, her right hand closed around its neck below the headstock and her left palm cupped under the body, a frayed strap swinging loose from the tail pin. Electric guitars hang in a dark row along the wall behind her and a small practice amp sits squared on the counter, her chin dipped toward the strings while her eyes come up to the lens. Flat daylight through the shop window slides along the frets. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "publicBody": "NijiSIS, semi-realistic anime fashion editorial of a woman. A three-quarter view taken from the far side of a narrow music shop, the lens level with her collar and a step back among the floor stands. She wears a pale sage linen shirt buttoned to the collar and wide-leg cream trousers, and lifts a honey-amber acoustic guitar down from a wall hook, her right hand closed around its neck below the headstock and her left palm cupped under the body, a frayed strap swinging loose from the tail pin. Electric guitars hang in a dark row along the wall behind her and a small practice amp sits squared on the counter, her chin dipped toward the strings while her eyes come up to the lens. Flat daylight through the shop window slides along the frets. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "description": "기타를 드는 동작은 팔과 손이 몸에서 떨어져 있어 AI가 특히 어려워하는 자세입니다. right hand closed around its neck below the headstock처럼 관절 위치를 하나씩 지정하면 손가락이 붙는 사고가 크게 줄어듭니다. 세나(SENA) 고정 컷입니다. 판매용 복사에는 세나 인물 DNA를 빼고 화풍·구도·의상·배경만 담았습니다."
+  },
+  {
+    "id": "UP-PS03",
+    "title": "[포스타입 · 반실사 · LoRA 1.3] 03 · 세탁소 창가 — 손끝 턱에",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": [
+      "업로드",
+      "포스타입",
+      "반실사",
+      "전연령"
+    ],
+    "body": "NijiSIS, semi-realistic anime fashion editorial of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons. The camera stands close at eye height with the lens level, the lower rail of a laundry window crossing behind her shoulder, framing her from the top of her head to just below her collarbone. She wears a camel double-breasted wool coat over a smooth fine-gauge cream turtleneck knit with no rib or cable pattern, and rests one shoulder lightly against the cold glass with the quiet street soft behind it, her right fingertips curled under her chin and her left hand tucked deep in her coat pocket. A large diffused daylight panel fills the window behind the camera so only a faint shadow sits under her jaw, folded towels squared on the counter beyond her elbow, a faint warm haze where her breath meets the glass. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "publicBody": "NijiSIS, semi-realistic anime fashion editorial of a woman. The camera stands close at eye height with the lens level, the lower rail of a laundry window crossing behind her shoulder, framing her from the top of her head to just below her collarbone. She wears a camel double-breasted wool coat over a smooth fine-gauge cream turtleneck knit with no rib or cable pattern, and rests one shoulder lightly against the cold glass with the quiet street soft behind it, her right fingertips curled under her chin and her left hand tucked deep in her coat pocket. A large diffused daylight panel fills the window behind the camera so only a faint shadow sits under her jaw, folded towels squared on the counter beyond her elbow, a faint warm haze where her breath meets the glass. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "description": "겨울 창가 확산광 컷입니다. diffused daylight panel과 no shine left on her nose(문장에서는 no shine on her nose)가 피부를 플라스틱처럼 만들지 않는 핵심 문구입니다. 배경을 laundry window에서 cafe window로 바꿔도 같은 빛이 유지됩니다. 세나(SENA) 고정 컷입니다. 판매용 복사에는 세나 인물 DNA를 빼고 화풍·구도·의상·배경만 담았습니다."
+  },
+  {
+    "id": "UP-PS04",
+    "title": "[포스타입 · 반실사 · LoRA 1.3] 04 · 볼더링장 — 초크를 묻히는",
+    "category": "반실사",
+    "shot": "full",
+    "ratio": "2:3 (1024×1536)",
+    "tags": [
+      "업로드",
+      "포스타입",
+      "반실사",
+      "전연령"
+    ],
+    "body": "NijiSIS, semi-realistic anime fashion editorial of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons. A low view from the crash mat of a bouldering gym, the lens near knee height and tipped up so the wall climbs out of frame above her. She wears a fitted charcoal long-sleeve athletic top and black climbing trousers, and stands with both climbing shoes set on the mat, chalking her hands over the bag at her waist, her right palm open above the chalk and her left hand loose at her side. Holds scattered up the grey wall in bright plastic, a brush and a water bottle set down on the mat by her heel, her neck arched back as she reads the line of the route. Even daylight from the skylights. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "publicBody": "NijiSIS, semi-realistic anime fashion editorial of a woman. A low view from the crash mat of a bouldering gym, the lens near knee height and tipped up so the wall climbs out of frame above her. She wears a fitted charcoal long-sleeve athletic top and black climbing trousers, and stands with both climbing shoes set on the mat, chalking her hands over the bag at her waist, her right palm open above the chalk and her left hand loose at her side. Holds scattered up the grey wall in bright plastic, a brush and a water bottle set down on the mat by her heel, her neck arched back as she reads the line of the route. Even daylight from the skylights. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "description": "낮은 앵글로 다리와 벽의 원근을 살린 전신 컷. both climbing shoes set on the mat처럼 양발의 접지점을 적어야 발이 떠다니지 않습니다. 손에 초크를 묻히는 동작이라 손가락 디테일도 자연스럽게 나옵니다. 세나(SENA) 고정 컷입니다. 판매용 복사에는 세나 인물 DNA를 빼고 화풍·구도·의상·배경만 담았습니다."
+  },
+  {
+    "id": "UP-PS05",
+    "title": "[포스타입 · 반실사 · LoRA 1.3] 05 · 정오 모퉁이 — 손바닥으로 햇빛 가리며",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": [
+      "업로드",
+      "포스타입",
+      "반실사",
+      "전연령"
+    ],
+    "body": "NijiSIS, semi-realistic anime fashion editorial of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons. The lens holds her at eye height from a few paces back on the corner of a quiet street, the awning line of a corner shop cutting across the frame behind her shoulder at the same height, framing her from the top of her head to her waist as she steps off the kerb. She wears a charcoal wool blazer open over a white cotton shirt tucked into straight blue jeans, and raises her right palm flat above her brow to shade her eyes from the hard noon sun, her left hand curled around the strap of a leather tote at her hip, her head tipped back a little and her mouth open in a bright laugh. Noon sun from high on the camera left throws the shadow of her hand down across her brow and a clean edge along her jaw, the road behind her blown out white with heat. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "publicBody": "NijiSIS, semi-realistic anime fashion editorial of a woman. The lens holds her at eye height from a few paces back on the corner of a quiet street, the awning line of a corner shop cutting across the frame behind her shoulder at the same height, framing her from the top of her head to her waist as she steps off the kerb. She wears a charcoal wool blazer open over a white cotton shirt tucked into straight blue jeans, and raises her right palm flat above her brow to shade her eyes from the hard noon sun, her left hand curled around the strap of a leather tote at her hip, her head tipped back a little and her mouth open in a bright laugh. Noon sun from high on the camera left throws the shadow of her hand down across her brow and a clean edge along her jaw, the road behind her blown out white with heat. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "description": "'정오 직사광 + 손 그림자'는 요즘 사진 연출에서 가장 반응이 좋은 조합입니다. the shadow of her hand down across her brow처럼 그림자가 어디에 떨어지는지까지 적으면 빛이 훨씬 또렷해집니다. 세나(SENA) 고정 컷입니다. 판매용 복사에는 세나 인물 DNA를 빼고 화풍·구도·의상·배경만 담았습니다."
+  },
+  {
+    "id": "UP-PS06",
+    "title": "[포스타입 · 반실사 · LoRA 1.3] 06 · 엘리베이터 거울 셀카 — 폰이 얼굴 절반",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": [
+      "업로드",
+      "포스타입",
+      "반실사",
+      "전연령"
+    ],
+    "body": "NijiSIS, semi-realistic anime fashion editorial of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons. The snapshot is taken with her own phone, its rear camera held at chest height in her right hand with the lens facing an elevator mirror, the phone's black edge covering the left half of her face, her reflection squared to the brushed-steel wall and holding her from the top of her head down to her waist. She wears a black smooth fine-gauge turtleneck knit with no rib or cable pattern over straight dark trousers, a black quilted crossbody bag at her side, her weight settled on one hip and her left hand holding the bag's strap at her hip. The floor indicator glows above her shoulder and the handrail runs behind her hip, the ceiling strip light pulling a cool vertical highlight down the mirror edge and a soft shadow under her jaw, the closed doors mirrored in a thin line at the frame's edge. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "publicBody": "NijiSIS, semi-realistic anime fashion editorial of a woman. The snapshot is taken with her own phone, its rear camera held at chest height in her right hand with the lens facing an elevator mirror, the phone's black edge covering the left half of her face, her reflection squared to the brushed-steel wall and holding her from the top of her head down to her waist. She wears a black smooth fine-gauge turtleneck knit with no rib or cable pattern over straight dark trousers, a black quilted crossbody bag at her side, her weight settled on one hip and her left hand holding the bag's strap at her hip. The floor indicator glows above her shoulder and the handrail runs behind her hip, the ceiling strip light pulling a cool vertical highlight down the mirror edge and a soft shadow under her jaw, the closed doors mirrored in a thin line at the frame's edge. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "description": "거울 셀카 문법을 그대로 옮긴 컷. the phone's black edge covering the left half of her face가 핵심입니다. 얼굴을 가리는 소품이 하나 있으면 '폰으로 찍은 것 같은' 느낌이 살고, 얼굴 흔들림도 줄어듭니다. 세나(SENA) 고정 컷입니다. 판매용 복사에는 세나 인물 DNA를 빼고 화풍·구도·의상·배경만 담았습니다."
+  },
+  {
+    "id": "UP-PS07",
+    "title": "[포스타입 · 반실사 · LoRA 1.3] 07 · 파리 오스만 거리 — 블랙 코트 & 베레모",
+    "category": "반실사",
+    "shot": "full",
+    "ratio": "2:3 (1024×1536)",
+    "tags": [
+      "업로드",
+      "포스타입",
+      "반실사",
+      "전연령"
+    ],
+    "body": "NijiSIS, semi-realistic anime fashion editorial of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons. From a few paces across the sidewalk, the camera sits below her eye line and angles gently upward, with the underside of a bistro awning catching warm light behind her raised hand, leaving space for the beret and the pavement beneath both boots. She wears a belted double-breasted black wool coat over a fitted turtleneck, sheer black tights, pointed ankle boots and a black beret, and pauses with one hand steadying the beret against the wind on a quiet Haussmann boulevard, both booted feet set apart on the pavement. Cool blue dusk crossed by amber light from the bistro awning. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "publicBody": "NijiSIS, semi-realistic anime fashion editorial of a woman. From a few paces across the sidewalk, the camera sits below her eye line and angles gently upward, with the underside of a bistro awning catching warm light behind her raised hand, leaving space for the beret and the pavement beneath both boots. She wears a belted double-breasted black wool coat over a fitted turtleneck, sheer black tights, pointed ankle boots and a black beret, and pauses with one hand steadying the beret against the wind on a quiet Haussmann boulevard, both booted feet set apart on the pavement. Cool blue dusk crossed by amber light from the bistro awning. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "description": "여행 화보 느낌의 전신 컷. cool blue dusk crossed by amber light처럼 차가운 색과 따뜻한 색을 한 문장에 넣으면 저녁 거리의 입체감이 살아납니다. 도시만 바꿔도(교토 골목, 부다페스트 광장) 같은 문법이 통합니다. 세나(SENA) 고정 컷입니다. 판매용 복사에는 세나 인물 DNA를 빼고 화풍·구도·의상·배경만 담았습니다."
+  },
+  {
+    "id": "UP-PS08",
+    "title": "[포스타입 · 반실사 · LoRA 1.3] 08 · 재즈 라운지 — 램프라이트 새틴 랩 드레스",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": [
+      "업로드",
+      "포스타입",
+      "반실사",
+      "전연령"
+    ],
+    "body": "NijiSIS, semi-realistic anime fashion editorial of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons. A level lens at her eye height across the scene, warm low light as the main source. She wears a deep emerald silk wrap dress with a high neckline and long slender sleeves, delicate layered rings on her fingers, and is seated in a velvet booth at an intimate dimly lit jazz lounge, a hand resting around a low glass on the table, brass lamps glowing softly behind her and drawing a warm rim along her cheek and shoulder. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "publicBody": "NijiSIS, semi-realistic anime fashion editorial of a woman. A level lens at her eye height across the scene, warm low light as the main source. She wears a deep emerald silk wrap dress with a high neckline and long slender sleeves, delicate layered rings on her fingers, and is seated in a velvet booth at an intimate dimly lit jazz lounge, a hand resting around a low glass on the table, brass lamps glowing softly behind her and drawing a warm rim along her cheek and shoulder. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "description": "어두운 실내에서 얼굴이 죽지 않게 하는 컷. brass lamps glowing softly behind가 뒤에서 빛을 만들어 윤곽을 살립니다. 드레스 색만 바꿔도(버건디, 미드나이트 블루) 분위기가 크게 달라집니다. 세나(SENA) 고정 컷입니다. 판매용 복사에는 세나 인물 DNA를 빼고 화풍·구도·의상·배경만 담았습니다."
+  },
+  {
+    "id": "UP-PS09",
+    "title": "[포스타입 · 반실사 · LoRA 1.3] 09 · 루프탑 아침 — 하드 라이트 전신",
+    "category": "반실사",
+    "shot": "full",
+    "ratio": "2:3 (1024×1536)",
+    "tags": [
+      "업로드",
+      "포스타입",
+      "반실사",
+      "전연령"
+    ],
+    "body": "NijiSIS, semi-realistic anime fashion editorial of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons. A full-body vertical frame on a bare concrete rooftop just after sunrise. She wears an oversized white cotton shirt tucked into tailored beige trousers and flat leather sandals, and stands at the parapet with one hand resting flat on the concrete edge and the other holding a paper coffee cup, her weight on her back foot, both sandals planted on the concrete, looking off past the camera. Hard low sun from camera right cuts long shadows across the concrete and puts a crisp rim along her jaw and shoulder, the city skyline soft and hazy behind her, a thin metal railing crossing the lower frame. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "publicBody": "NijiSIS, semi-realistic anime fashion editorial of a woman. A full-body vertical frame on a bare concrete rooftop just after sunrise. She wears an oversized white cotton shirt tucked into tailored beige trousers and flat leather sandals, and stands at the parapet with one hand resting flat on the concrete edge and the other holding a paper coffee cup, her weight on her back foot, both sandals planted on the concrete, looking off past the camera. Hard low sun from camera right cuts long shadows across the concrete and puts a crisp rim along her jaw and shoulder, the city skyline soft and hazy behind her, a thin metal railing crossing the lower frame. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "description": "실사 파트의 기본형. 35mm at f/4와 visible pores가 그림체로 흐르는 것을 막습니다. 해가 낮은 아침이라 그림자가 길게 깔려 인물이 배경에서 분리됩니다. 세나(SENA) 고정 컷입니다. 판매용 복사에는 세나 인물 DNA를 빼고 화풍·구도·의상·배경만 담았습니다."
+  },
+  {
+    "id": "UP-PS10",
+    "title": "[포스타입 · 반실사 · LoRA 1.3] 10 · 스튜디오 — 뷰티 클로즈업",
+    "category": "반실사",
+    "shot": "closeup",
+    "ratio": "2:3 (1024×1536)",
+    "tags": [
+      "업로드",
+      "포스타입",
+      "반실사",
+      "전연령"
+    ],
+    "body": "NijiSIS, semi-realistic anime fashion editorial of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons. A tight head-and-shoulders portrait against a seamless warm-grey studio backdrop. She wears a simple ivory ribbed top that covers the chest fully, and faces the camera with her chin slightly lowered and her lips relaxed, one hand lifted to rest two fingers against her temple. A large softbox from camera left gives creamy wrap light with a soft falloff on the shadow side, a thin white fill card bouncing under her chin, catchlights shaped like the softbox in both eyes. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "publicBody": "NijiSIS, semi-realistic anime fashion editorial of a woman. A tight head-and-shoulders portrait against a seamless warm-grey studio backdrop. She wears a simple ivory ribbed top that covers the chest fully, and faces the camera with her chin slightly lowered and her lips relaxed, one hand lifted to rest two fingers against her temple. A large softbox from camera left gives creamy wrap light with a soft falloff on the shadow side, a thin white fill card bouncing under her chin, catchlights shaped like the softbox in both eyes. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "description": "실사에서 가장 어려운 건 피부입니다. visible pores, fine hairs, soft imperfections 세 단어가 밀랍 피부를 막습니다. 소프트박스의 모양(catchlights shaped like the softbox)까지 적으면 눈이 진짜 사진처럼 보입니다. 세나(SENA) 고정 컷입니다. 판매용 복사에는 세나 인물 DNA를 빼고 화풍·구도·의상·배경만 담았습니다."
+  },
+  {
+    "id": "UP-PS11",
+    "title": "[포스타입 · 반실사 · LoRA 1.3] 11 · 비 내리는 골목 — 투명 우산",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": [
+      "업로드",
+      "포스타입",
+      "반실사",
+      "전연령"
+    ],
+    "body": "NijiSIS, semi-realistic anime fashion editorial of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons. A waist-up frame in a narrow city alley at night in the rain. She wears a black raincoat buttoned to the collar over a grey knit, holding a clear plastic umbrella with her right hand, its ribs catching the light, a canvas tote on her left shoulder, and looks past the camera down the alley. Shop signs and street lamps behind her dissolve into warm and cyan bokeh, raindrops streak the foreground, wet asphalt mirrors the neon in long vertical smears, a thin highlight runs down the edge of the umbrella and along her jaw. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "publicBody": "NijiSIS, semi-realistic anime fashion editorial of a woman. A waist-up frame in a narrow city alley at night in the rain. She wears a black raincoat buttoned to the collar over a grey knit, holding a clear plastic umbrella with her right hand, its ribs catching the light, a canvas tote on her left shoulder, and looks past the camera down the alley. Shop signs and street lamps behind her dissolve into warm and cyan bokeh, raindrops streak the foreground, wet asphalt mirrors the neon in long vertical smears, a thin highlight runs down the edge of the umbrella and along her jaw. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "description": "젖은 바닥의 반사가 이 컷의 절반입니다. wet asphalt mirrors the neon in long vertical smears처럼 반사가 어떤 모양으로 늘어나는지 적으면 밤 거리의 깊이가 생깁니다. 우산살(its ribs catching the light)도 좋은 디테일입니다. 세나(SENA) 고정 컷입니다. 판매용 복사에는 세나 인물 DNA를 빼고 화풍·구도·의상·배경만 담았습니다."
+  },
+  {
+    "id": "UP-PS12",
+    "title": "[포스타입 · 반실사 · LoRA 1.3] 12 · 호텔 바 — 텅스텐 조명",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": [
+      "업로드",
+      "포스타입",
+      "반실사",
+      "전연령"
+    ],
+    "body": "NijiSIS, semi-realistic anime fashion editorial of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons. A half-body frame across a dark wood hotel bar in the evening. She wears a black satin shirt buttoned to the collar with the sleeves rolled to the elbow, and sits side-on to the bar with her elbow on the counter and a short glass of sparkling water in her hand, her shoulder turned toward the camera. Small brass pendant lights above the bar throw warm pools of light across her face and the satin, the bottles behind her falling into soft shadow, a mirror edge catching a thin highlight along the counter, deep shadows in the room with warm highlights on skin. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "publicBody": "NijiSIS, semi-realistic anime fashion editorial of a woman. A half-body frame across a dark wood hotel bar in the evening. She wears a black satin shirt buttoned to the collar with the sleeves rolled to the elbow, and sits side-on to the bar with her elbow on the counter and a short glass of sparkling water in her hand, her shoulder turned toward the camera. Small brass pendant lights above the bar throw warm pools of light across her face and the satin, the bottles behind her falling into soft shadow, a mirror edge catching a thin highlight along the counter, deep shadows in the room with warm highlights on skin. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "description": "텅스텐(따뜻한 전구색) 조명은 실사에서 피부를 가장 예쁘게 만듭니다. warm pools of light across her face처럼 빛이 떨어지는 덩어리를 적으면 호텔 바 특유의 고요한 분위기가 나옵니다. 세나(SENA) 고정 컷입니다. 판매용 복사에는 세나 인물 DNA를 빼고 화풍·구도·의상·배경만 담았습니다."
+  },
   {
     "id": "UP-PS-T01",
     "title": "[포스타입 · 반실사 · LoRA 1.3] 17+ 13 · 피팅룸 — 등 지퍼를 내리는 손",
     "category": "반실사",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "포스타입", "반실사", "17+", "유혹구도", "피팅룸", "드레스"],
-    "body": "Semi-realistic fashion editorial illustration with fine skin texture and a light film grain. The camera waits at her shoulder height inside a fitting room, close enough to frame her from the crown to the waist, with the curtain's hem and the carpet below and the rail above. A woman of about twenty-nine with a low chestnut chignon and three strands loose at her nape, warm brown eyes, clear skin with a satin highlight on one cheekbone, wearing a bias-cut midnight-blue satin gown that hangs open down her spine with an opaque camisole covering her front from throat to ribs. She reaches one hand back to work the zipper lower, her other arm folded across her front, her face turned over her near shoulder with both eyes on the lens and her lips parted. Three unselected dresses hang on the rail, a pair of heels stands toe-to-toe by the mirror, and the curtain glows from the shop light behind it. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage.",
-    "description": "포스타입 17+ 1컷. 드레스 등이 열려도 앞은 불투명 캐미솔이 덮는다고 한 절에 함께 적었습니다. 지퍼를 내리는 손 하나만 남겨 시선이 얼굴로 돌아오게 했고, 피팅룸 커튼을 밝게 날려 배경을 단순화했습니다."
+    "tags": [
+      "업로드",
+      "포스타입",
+      "반실사",
+      "17+",
+      "유혹구도",
+      "피팅룸",
+      "드레스"
+    ],
+    "body": "NijiSIS, semi-realistic anime fashion editorial of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons. The camera waits at her shoulder height inside a fitting room, close enough to frame her from the crown to the waist, with the curtain's hem and the carpet below and the rail above. She wears a bias-cut midnight-blue satin gown that hangs open down her spine with an opaque camisole covering her front from throat to ribs, and reaches one hand back to work the zipper lower, her other arm folded across her front, her face turned over her near shoulder with both eyes on the lens and her lips parted. Three unselected dresses hang on the rail, a pair of heels stands toe-to-toe by the mirror, and the curtain glows from the shop light behind it. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "publicBody": "NijiSIS, semi-realistic anime fashion editorial of a woman. The camera waits at her shoulder height inside a fitting room, close enough to frame her from the crown to the waist, with the curtain's hem and the carpet below and the rail above. She wears a bias-cut midnight-blue satin gown that hangs open down her spine with an opaque camisole covering her front from throat to ribs, and reaches one hand back to work the zipper lower, her other arm folded across her front, her face turned over her near shoulder with both eyes on the lens and her lips parted. Three unselected dresses hang on the rail, a pair of heels stands toe-to-toe by the mirror, and the curtain glows from the shop light behind it. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "description": "포스타입 17+ 1컷. 드레스 등이 열려도 앞은 불투명 캐미솔이 덮는다고 한 절에 함께 적었습니다. 지퍼를 내리는 손 하나만 남겨 시선이 얼굴로 돌아오게 했고, 피팅룸 커튼을 밝게 날려 배경을 단순화했습니다. 세나(SENA) 고정 컷입니다. 판매용 복사에는 세나 인물 DNA를 빼고 화풍·구도·의상·배경만 담았습니다."
   },
   {
     "id": "UP-PS-T02",
-    "title": "[포스타입 · 실사 · LoRA 0.7] 17+ 14 · 비 오는 밤 편의점 — 젖은 흰 블라우스",
-    "category": "실사",
+    "title": "[포스타입 · 반실사 · LoRA 1.3] 17+ 14 · 비 오는 밤 편의점 — 젖은 흰 블라우스",
+    "category": "반실사",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "포스타입", "실사", "17+", "유혹구도", "비", "편의점"],
-    "body": "Photorealistic editorial photograph, shot on a full-frame camera with a 50mm lens at f/1.8, natural skin texture with visible pores, fine film grain, no plastic smoothing. A neon strip above the convenience-store door and the cold white of the interior split the light across her, and the rain behind her is a wall of soft bokeh. The camera holds her chest height an arm's length away, cutting at the top of her hair and at the waistband, with the door frame on the viewer's right. A woman of about thirty-one with dark hair tied back and soaked flat at the temples, brown eyes, clear skin with rain still shining on her jaw, wearing a white cotton blouse gone translucent where the rain has reached it, a plain skin-tone camisole underneath keeping the fabric decent, and a black skirt. She holds a paper bag against her ribs with both hands and looks past the lens down the street, shoulders drawn in. Wet asphalt mirrors the sign in long red streaks, a bicycle leans under the awning, and her reflection is only a bright smear in the puddle. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage.",
-    "description": "포스타입 17+ 2컷. 젖은 흰 블라우스가 비쳐 보이는 사고를 막으려고 같은 절에 눅눅한 캐미솔을 넣었습니다. 네온 한 줄과 비 보케로 배경을 지우면 세로 화면에서 얼굴만 남습니다."
+    "tags": [
+      "업로드",
+      "포스타입",
+      "반실사",
+      "17+",
+      "유혹구도",
+      "비",
+      "편의점"
+    ],
+    "body": "NijiSIS, semi-realistic anime fashion editorial of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons. A neon strip above the convenience-store door and the cold white of the interior split the light across her, and the rain behind her is a wall of soft bokeh. The camera holds her at chest height an arm's length away, cutting at the top of her head and at the waistband, with the door frame on the viewer's right. She wears a white cotton blouse gone translucent where the rain has reached it, a plain skin-tone camisole underneath keeping the fabric decent, and a black skirt, and holds a paper bag against her ribs with both hands, looking past the lens down the street with her shoulders drawn in. Wet asphalt mirrors the sign in long red streaks, a bicycle leans under the awning, and her reflection is only a bright smear in the puddle. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "publicBody": "NijiSIS, semi-realistic anime fashion editorial of a woman. A neon strip above the convenience-store door and the cold white of the interior split the light across her, and the rain behind her is a wall of soft bokeh. The camera holds her at chest height an arm's length away, cutting at the top of her head and at the waistband, with the door frame on the viewer's right. She wears a white cotton blouse gone translucent where the rain has reached it, a plain skin-tone camisole underneath keeping the fabric decent, and a black skirt, and holds a paper bag against her ribs with both hands, looking past the lens down the street with her shoulders drawn in. Wet asphalt mirrors the sign in long red streaks, a bicycle leans under the awning, and her reflection is only a bright smear in the puddle. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "description": "포스타입 17+ 2컷. 젖은 흰 블라우스가 비쳐 보이는 사고를 막으려고 같은 절에 눅눅한 캐미솔을 넣었습니다. 네온 한 줄과 비 보케로 배경을 지우면 세로 화면에서 얼굴만 남습니다. 세나(SENA) 고정 컷입니다. 판매용 복사에는 세나 인물 DNA를 빼고 화풍·구도·의상·배경만 담았습니다."
   },
   {
     "id": "UP-PS-T03",
@@ -1817,34 +2068,57 @@ const UPLOAD_POSTYPE_17_CARDS = [
     "category": "반실사",
     "shot": "full",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "포스타입", "반실사", "17+", "유혹구도", "침실", "아침"],
-    "body": "Semi-realistic fashion editorial illustration with fine skin texture and a light film grain. Morning light comes in low through a slatted blind and lays thin bars across the floor and the bed, while the rest of the room stays in cool grey shade. The camera sits at knee height a few paces off for a full-length vertical frame, her crown near the top and her bare feet on the floorboards near the bottom. A woman of about twenty-seven with a short dark bob flattened on one side, grey eyes still puffy with sleep, clear skin, wearing a man's white cotton shirt to mid-thigh with the sleeves rolled and the front buttoned to the collar, and nothing on her feet. She stands at the window with one hand holding the blind aside and her weight on her back foot, looking out at the street a moment before she turns her face to the lens. A unmade bed fills the left of the frame, a glass of water stands on the sill, and a cardigan has slid to the floor. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage.",
-    "description": "포스타입 17+ 3컷. 셔츠를 목까지 채운 상태로 두어 앞가슴을 완전히 덮고, 길이를 허벅지 중간으로 못 박았습니다. 슬랫 블라인드의 빛줄기가 바닥과 침대에만 떨어지게 해 아침의 방향을 만듭니다."
+    "tags": [
+      "업로드",
+      "포스타입",
+      "반실사",
+      "17+",
+      "유혹구도",
+      "침실",
+      "아침"
+    ],
+    "body": "NijiSIS, semi-realistic anime fashion editorial of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons. Morning light comes in low through a slatted blind and lays thin bars across the floor and the bed, while the rest of the room stays in cool grey shade. The camera sits at knee height a few paces off for a full-length vertical frame, her crown near the top and both bare feet on the floorboards near the bottom. She wears a man's white cotton shirt to mid-thigh with the sleeves rolled and the front buttoned to the collar, and nothing on her feet, and stands at the window with one hand holding the blind aside and her weight on her back foot, looking out at the street a moment before she turns her face to the lens. An unmade bed fills the left of the frame, a glass of water stands on the sill, and a cardigan has slid to the floor. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "publicBody": "NijiSIS, semi-realistic anime fashion editorial of a woman. Morning light comes in low through a slatted blind and lays thin bars across the floor and the bed, while the rest of the room stays in cool grey shade. The camera sits at knee height a few paces off for a full-length vertical frame, her crown near the top and both bare feet on the floorboards near the bottom. She wears a man's white cotton shirt to mid-thigh with the sleeves rolled and the front buttoned to the collar, and nothing on her feet, and stands at the window with one hand holding the blind aside and her weight on her back foot, looking out at the street a moment before she turns her face to the lens. An unmade bed fills the left of the frame, a glass of water stands on the sill, and a cardigan has slid to the floor. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "description": "포스타입 17+ 3컷. 셔츠를 목까지 채운 상태로 두어 앞가슴을 완전히 덮고, 길이를 허벅지 중간으로 못 박았습니다. 슬랫 블라인드의 빛줄기가 바닥과 침대에만 떨어지게 해 아침의 방향을 만듭니다. 세나(SENA) 고정 컷입니다. 판매용 복사에는 세나 인물 DNA를 빼고 화풍·구도·의상·배경만 담았습니다."
   },
   {
     "id": "UP-PS-T04",
-    "title": "[포스타입 · 실사 · LoRA 0.7] 17+ 16 · 호텔 바 — 등이 파인 블랙 드레스",
-    "category": "실사",
+    "title": "[포스타입 · 반실사 · LoRA 1.3] 17+ 16 · 호텔 바 — 등이 파인 블랙 드레스",
+    "category": "반실사",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "포스타입", "실사", "17+", "유혹구도", "호텔", "바"],
-    "body": "Photorealistic editorial photograph, shot on a full-frame camera with an 85mm lens at f/2, natural skin texture with visible pores, fine film grain, warm tungsten balance, no plastic smoothing. Small brass pendants over the bar light the near side of her face while the bottles behind stay in shadow. The camera is set a pace away at her shoulder height, framing her from the crown to the waist, with the bar counter cutting the bottom of the frame. A woman of about thirty-three with black hair swept to one side, dark eyes, a warm undertone in her skin, wearing a black crepe gown with a deep cowl back and a high neck at the front, a single pearl drop at one ear, and both hands resting on the counter around a glass of soda water. She has turned her back to the bar to face the lens, her weight on one hip, her chin lowered and her smile slow and private. A napkin, a small dish of olives and her phone sit along the counter, and the mirror behind the bottles holds only the back of her head. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage.",
-    "description": "포스타입 17+ 4컷. 등이 깊게 파인 드레스로 수위를 내되 앞은 하이넥으로 막았습니다. 바 뒤 거울에는 머리 뒤통수만 비치게 적어 반사 사고를 막았고, 텅스텐 조명으로 피부를 따뜻하게 살립니다."
-  }
-];
-
-// 포스타입 성인(19+) — 「미드나잇 에디션」 8컷(반실사 4 · 실사 4). 2:3 세로 1024×1536.
-const UPLOAD_POSTYPE_ADULT_CARDS = [
+    "tags": [
+      "업로드",
+      "포스타입",
+      "반실사",
+      "17+",
+      "유혹구도",
+      "호텔",
+      "바"
+    ],
+    "body": "NijiSIS, semi-realistic anime fashion editorial of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons. Small brass pendants over the bar light the near side of her face while the bottles behind stay in shadow. The camera is set a pace away at her shoulder height, framing her from the crown to the waist, with the bar counter cutting the bottom of the frame. She wears a black crepe gown with a deep cowl back and a high neck at the front and a single pearl drop at one ear, both hands resting on the counter around a glass of soda water, and has turned her back to the bar to face the lens, her weight on one hip, her chin lowered and her smile slow and private. A napkin, a small dish of olives and her phone sit along the counter, and the mirror behind the bottles holds only the back of her head. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "publicBody": "NijiSIS, semi-realistic anime fashion editorial of a woman. Small brass pendants over the bar light the near side of her face while the bottles behind stay in shadow. The camera is set a pace away at her shoulder height, framing her from the crown to the waist, with the bar counter cutting the bottom of the frame. She wears a black crepe gown with a deep cowl back and a high neck at the front and a single pearl drop at one ear, both hands resting on the counter around a glass of soda water, and has turned her back to the bar to face the lens, her weight on one hip, her chin lowered and her smile slow and private. A napkin, a small dish of olives and her phone sit along the counter, and the mirror behind the bottles holds only the back of her head. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. masterpiece, very aesthetic, zidiusArt.",
+    "description": "포스타입 17+ 4컷. 등이 깊게 파인 드레스로 수위를 내되 앞은 하이넥으로 막았습니다. 바 뒤 거울에는 머리 뒤통수만 비치게 적어 반사 사고를 막았고, 텅스텐 조명으로 피부를 따뜻하게 살립니다. 세나(SENA) 고정 컷입니다. 판매용 복사에는 세나 인물 DNA를 빼고 화풍·구도·의상·배경만 담았습니다."
+  },
   {
     "id": "UP-PS-A01",
     "title": "[포스타입 · 반실사 · LoRA 1.3] 성인 17 · 호텔 침대 — 블랙 레이스 세트",
     "category": "반실사",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "포스타입", "반실사", "성인", "유혹구도", "L4", "호텔", "란제리"],
-    "adult": true,
-    "body": "Semi-realistic fashion editorial illustration with fine skin texture and a light film grain. Two warm bedside lamps make the only light in the suite, one on each side of the bed, so her face is lit evenly and the far wall drops into brown shadow. The camera sits at mattress height on the near side for an upper-body vertical frame, her crown at the top and her hips at the bottom. A woman of about twenty-eight with long loose chocolate waves, warm brown eyes under a soft fringe, clear skin glowing faintly from the lamps, wearing a black lace bra covering her chest and matching lace briefs, a fine gold chain at her throat and nothing at her wrists. She lies back against the propped pillows with one arm above her head and the other resting across her stomach, her knees bent under the duvet, chin tipped down and her gaze coming up the lens. A lipstick-stained glass stands on the nightstand, her dress is folded over a chair, and the curtains are drawn against the night. No lettering appears anywhere in the frame.",
-    "description": "포스타입 성인 1컷. L4 — 란제리가 가장 바깥 옷입니다. 침대 양옆 스탠드를 광원으로 써서 얼굴이 고르게 살고 벽은 갈색으로 떨어지게 했습니다. 이불을 무릎까지 올려 하체는 가립니다."
+    "tags": [
+      "업로드",
+      "포스타입",
+      "반실사",
+      "성인",
+      "유혹구도",
+      "L4",
+      "호텔",
+      "란제리"
+    ],
+    "body": "NijiSIS, semi-realistic anime fashion editorial of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons. Two warm bedside lamps make the only light in the suite, one on each side of the bed, so her face is lit evenly and the far wall drops into brown shadow. The camera sits at mattress height on the near side for an upper-body vertical frame, her crown at the top and her hips at the bottom. She wears a black lace bra covering her chest and matching lace briefs, a fine gold chain at her throat and nothing at her wrists, and lies back against the propped pillows with one arm above her head and the other resting across her stomach, her knees bent under the duvet, chin tipped down and her gaze coming up the lens. A lipstick-stained glass stands on the nightstand, her dress is folded over a chair, and the curtains are drawn against the night. No lettering appears anywhere in the frame. masterpiece, very aesthetic, zidiusArt.",
+    "publicBody": "NijiSIS, semi-realistic anime fashion editorial of a woman. Two warm bedside lamps make the only light in the suite, one on each side of the bed, so her face is lit evenly and the far wall drops into brown shadow. The camera sits at mattress height on the near side for an upper-body vertical frame, her crown at the top and her hips at the bottom. She wears a black lace bra covering her chest and matching lace briefs, a fine gold chain at her throat and nothing at her wrists, and lies back against the propped pillows with one arm above her head and the other resting across her stomach, her knees bent under the duvet, chin tipped down and her gaze coming up the lens. A lipstick-stained glass stands on the nightstand, her dress is folded over a chair, and the curtains are drawn against the night. No lettering appears anywhere in the frame. masterpiece, very aesthetic, zidiusArt.",
+    "description": "포스타입 성인 1컷. L4 — 란제리가 가장 바깥 옷입니다. 침대 양옆 스탠드를 광원으로 써서 얼굴이 고르게 살고 벽은 갈색으로 떨어지게 했습니다. 이불을 무릎까지 올려 하체는 가립니다. 세나(SENA) 고정 컷입니다. 판매용 복사에는 세나 인물 DNA를 빼고 화풍·구도·의상·배경만 담았습니다."
   },
   {
     "id": "UP-PS-A02",
@@ -1852,10 +2126,19 @@ const UPLOAD_POSTYPE_ADULT_CARDS = [
     "category": "반실사",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "포스타입", "반실사", "성인", "유혹구도", "L5", "욕조", "김"],
-    "adult": true,
-    "body": "Semi-realistic fashion editorial illustration with fine skin texture and a light film grain. Steam thickens the air and softens the tiled wall behind her into a pale grey field, with one warm bulb above the tub giving the only edge light. The camera holds her eye height a pace from the rim for an upper-body vertical frame, her crown near the top and the waterline near the bottom. A woman of about twenty-nine with wet hair twisted up and pinned, a few strands stuck to her neck, dark eyes half awake, clear skin flushed from the heat, resting in a deep tub of opaque milky water that sits at her collarbone and hides everything below it. Her shoulders and upper arms are above the surface, one arm draped along the rim and the other folding a corner of foam back toward herself, a folded towel resting behind her head against the rim. A candle stub, a bar of soap and a small glass of water wait on the ledge, and her clothes are folded on a stool out of focus. No lettering appears anywhere in the frame.",
-    "description": "포스타입 성인 2컷. L5 — 불투명한 우유빛 물이 쇄골까지 차올라 그 아래가 전부 가려진다고 첫 절에 못 박았습니다. 어깨와 팔만 남기고 김으로 배경을 지워 세로 화면을 단순하게 유지합니다."
+    "tags": [
+      "업로드",
+      "포스타입",
+      "반실사",
+      "성인",
+      "유혹구도",
+      "L5",
+      "욕조",
+      "김"
+    ],
+    "body": "NijiSIS, semi-realistic anime fashion editorial of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons. Steam thickens the air and softens the tiled wall behind her into a pale grey field, with one warm bulb above the tub giving the only edge light. The camera holds her eye height a pace from the rim for an upper-body vertical frame, her crown near the top and the waterline near the bottom. She rests in a deep tub of opaque milky water that sits at her collarbone and hides everything below it, her shoulders and upper arms above the surface, one arm draped along the rim and the other folding a corner of foam back toward herself, a folded towel resting behind her head against the rim. A candle stub, a bar of soap and a small glass of water wait on the ledge, and her clothes are folded on a stool out of focus. No lettering appears anywhere in the frame. masterpiece, very aesthetic, zidiusArt.",
+    "publicBody": "NijiSIS, semi-realistic anime fashion editorial of a woman. Steam thickens the air and softens the tiled wall behind her into a pale grey field, with one warm bulb above the tub giving the only edge light. The camera holds her eye height a pace from the rim for an upper-body vertical frame, her crown near the top and the waterline near the bottom. She rests in a deep tub of opaque milky water that sits at her collarbone and hides everything below it, her shoulders and upper arms above the surface, one arm draped along the rim and the other folding a corner of foam back toward herself, a folded towel resting behind her head against the rim. A candle stub, a bar of soap and a small glass of water wait on the ledge, and her clothes are folded on a stool out of focus. No lettering appears anywhere in the frame. masterpiece, very aesthetic, zidiusArt.",
+    "description": "포스타입 성인 2컷. L5 — 불투명한 우유빛 물이 쇄골까지 차올라 그 아래가 전부 가려진다고 첫 절에 못 박았습니다. 어깨와 팔만 남기고 김으로 배경을 지워 세로 화면을 단순하게 유지합니다. 세나(SENA) 고정 컷입니다. 판매용 복사에는 세나 인물 DNA를 빼고 화풍·구도·의상·배경만 담았습니다."
   },
   {
     "id": "UP-PS-A03",
@@ -1863,32 +2146,59 @@ const UPLOAD_POSTYPE_ADULT_CARDS = [
     "category": "반실사",
     "shot": "full",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "포스타입", "반실사", "성인", "유혹구도", "L5", "스튜디오", "시트"],
-    "adult": true,
-    "body": "Semi-realistic fashion editorial illustration with fine skin texture and a light film grain. A single large softbox from the viewer's left wraps her in cream light while the seamless paper behind her falls to a warm grey, with a thin white fill under her chin. The camera is placed at her seated eye height two paces back for a full-length vertical frame, her crown at the top and both bare feet near the bottom. A woman of about thirty with a sleek black bob and a sharp fringe, dark almond eyes, clear skin with a satin finish, sits on a low apple box with both knees pulled high in front of her so her thighs cover her bust, a white studio sheet wrapped around her back and hips and gathered in her fists at her knees. Her shoulders are bare and her head is tilted against one knee with her gaze flat on the lens. A pair of heels stands beside the box, a fan lies open on the floor, and a light stand shows at the very edge of the frame. No lettering appears anywhere in the frame.",
-    "description": "포스타입 성인 3컷. L5 — 무릎을 높이 세워 허벅지가 가슴을 덮는다는 것까지 적었습니다(단순히 무릎을 세우는 것만으로는 가려지지 않습니다). 시트를 무릎에서 움켜쥐게 해 손의 역할을 하나로 고정했습니다."
+    "tags": [
+      "업로드",
+      "포스타입",
+      "반실사",
+      "성인",
+      "유혹구도",
+      "L5",
+      "스튜디오",
+      "시트"
+    ],
+    "body": "NijiSIS, semi-realistic anime fashion editorial of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons. A single large softbox from the viewer's left wraps her in cream light while the seamless paper behind her falls to a warm grey, with a thin white fill under her chin. The camera is placed at her seated eye height two paces back for a full-length vertical frame, her crown at the top and both bare feet near the bottom. She sits on a low apple box with both knees pulled high in front of her so her thighs cover her bust, a white studio sheet wrapped around her back and hips and gathered in her fists at her knees, her shoulders bare and her head tilted against one knee with her gaze flat on the lens. A pair of heels stands beside the box, a fan lies open on the floor, and a light stand shows at the very edge of the frame. No lettering appears anywhere in the frame. masterpiece, very aesthetic, zidiusArt.",
+    "publicBody": "NijiSIS, semi-realistic anime fashion editorial of a woman. A single large softbox from the viewer's left wraps her in cream light while the seamless paper behind her falls to a warm grey, with a thin white fill under her chin. The camera is placed at her seated eye height two paces back for a full-length vertical frame, her crown at the top and both bare feet near the bottom. She sits on a low apple box with both knees pulled high in front of her so her thighs cover her bust, a white studio sheet wrapped around her back and hips and gathered in her fists at her knees, her shoulders bare and her head tilted against one knee with her gaze flat on the lens. A pair of heels stands beside the box, a fan lies open on the floor, and a light stand shows at the very edge of the frame. No lettering appears anywhere in the frame. masterpiece, very aesthetic, zidiusArt.",
+    "description": "포스타입 성인 3컷. L5 — 무릎을 높이 세워 허벅지가 가슴을 덮는다는 것까지 적었습니다(단순히 무릎을 세우는 것만으로는 가려지지 않습니다). 시트를 무릎에서 움켜쥐게 해 손의 역할을 하나로 고정했습니다. 세나(SENA) 고정 컷입니다. 판매용 복사에는 세나 인물 DNA를 빼고 화풍·구도·의상·배경만 담았습니다."
   },
   {
     "id": "UP-PS-A04",
-    "title": "[포스타입 · 실사 · LoRA 0.7] 성인 20 · 침실 창가 — 남자 셔츠와 아침",
-    "category": "실사",
+    "title": "[포스타입 · 반실사 · LoRA 1.3] 성인 20 · 침실 창가 — 남자 셔츠와 아침",
+    "category": "반실사",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "포스타입", "실사", "성인", "유혹구도", "L4", "침실", "셔츠"],
-    "adult": true,
-    "body": "Photorealistic editorial photograph, shot on a full-frame camera with a 35mm lens at f/2, natural skin texture with visible pores, fine baby hairs, no plastic smoothing. Low morning sun through a thin curtain lays a warm stripe across her collarbone while the rest of the bedroom stays in blue shade. The camera sits at her chest height a pace away for an upper-body vertical frame, the curtain edge on the viewer's right and her hip at the bottom. A woman of about thirty-two with tousled honey-brown hair, freckles across her nose, hazel eyes still soft with sleep, stands at the window holding the curtain back with one hand. She wears an oversized pale blue cotton shirt unbuttoned down the front over a black lace bra covering her chest, the tails falling over her thighs, and nothing else. Her bare shoulder shows where the collar has slipped, and a fine chain rests on her collarbone. A rumpled bed shows behind her, a man's watch on the sill, and a coffee cup going cold on the dresser. No lettering appears anywhere in the frame.",
-    "description": "포스타입 성인 4컷. L4 — 열린 셔츠 안에 가슴을 덮는 레이스 브라를 같은 절에 적었습니다. 아침 저각광 한 줄과 파란 그늘의 대비로 피부결이 살아나고, 시계와 식은 커피로 전날 밤을 암시합니다."
+    "tags": [
+      "업로드",
+      "포스타입",
+      "반실사",
+      "성인",
+      "유혹구도",
+      "L4",
+      "침실",
+      "셔츠"
+    ],
+    "body": "NijiSIS, semi-realistic anime fashion editorial of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons. Low morning sun through a thin curtain lays a warm stripe across her collarbone while the rest of the bedroom stays in blue shade. The camera sits at her chest height a pace away for an upper-body vertical frame, the curtain edge on the viewer's right and her hip at the bottom. She stands at the window holding the curtain back with one hand, wearing an oversized pale blue cotton shirt unbuttoned down the front over a black lace bra covering her chest, the tails falling over her thighs, and nothing else, her bare shoulder showing where the collar has slipped and a fine chain resting on her collarbone. A rumpled bed shows behind her, a man's watch on the sill, and a coffee cup going cold on the dresser. No lettering appears anywhere in the frame. masterpiece, very aesthetic, zidiusArt.",
+    "publicBody": "NijiSIS, semi-realistic anime fashion editorial of a woman. Low morning sun through a thin curtain lays a warm stripe across her collarbone while the rest of the bedroom stays in blue shade. The camera sits at her chest height a pace away for an upper-body vertical frame, the curtain edge on the viewer's right and her hip at the bottom. She stands at the window holding the curtain back with one hand, wearing an oversized pale blue cotton shirt unbuttoned down the front over a black lace bra covering her chest, the tails falling over her thighs, and nothing else, her bare shoulder showing where the collar has slipped and a fine chain resting on her collarbone. A rumpled bed shows behind her, a man's watch on the sill, and a coffee cup going cold on the dresser. No lettering appears anywhere in the frame. masterpiece, very aesthetic, zidiusArt.",
+    "description": "포스타입 성인 4컷. L4 — 열린 셔츠 안에 가슴을 덮는 레이스 브라를 같은 절에 적었습니다. 아침 저각광 한 줄과 파란 그늘의 대비로 피부결이 살아나고, 시계와 식은 커피로 전날 밤을 암시합니다. 세나(SENA) 고정 컷입니다. 판매용 복사에는 세나 인물 DNA를 빼고 화풍·구도·의상·배경만 담았습니다."
   },
   {
     "id": "UP-PS-A05",
-    "title": "[포스타입 · 실사 · LoRA 0.7] 성인 21 · 호텔 욕실 — 타월 하나와 젖은 등",
-    "category": "실사",
+    "title": "[포스타입 · 반실사 · LoRA 1.3] 성인 21 · 호텔 욕실 — 타월 하나와 젖은 등",
+    "category": "반실사",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "포스타입", "실사", "성인", "유혹구도", "L5", "욕실", "타월"],
-    "adult": true,
-    "body": "Photorealistic editorial photograph, shot on a full-frame camera with a 50mm lens at f/2, natural skin texture with visible pores, water droplets caught sharp, warm tungsten balance. A warm bulb over the mirror lights her from the front and the frosted window behind her gives a cold rim along her shoulder. The camera is set at her chest height two paces off for an upper-body vertical frame, her crown at the top and the towel's hem at the bottom. A woman of about twenty-eight with wet hair slicked back and water running down her neck, dark eyes, clear skin with a flushed chest and shoulders, stands turned three-quarters away from the lens with her face brought back over her shoulder, both eyes visible. A thick white bath towel is wrapped from under her arms to mid-thigh and tucked firmly at the front, one hand holding the tuck at her collarbone and the other braced on the marble vanity. A folded robe hangs behind her, her ring sits by the basin, and the mirror is fogged to a single bright smear. No lettering appears anywhere in the frame.",
-    "description": "포스타입 성인 5컷. L5 — 타월이 겨드랑이 아래에서 허벅지 중간까지 오고 앞에서 단단히 여며진다고 적었습니다. 김 서린 거울은 밝은 얼룩 하나로만 남겨 등이 반사되지 않게 했습니다."
+    "tags": [
+      "업로드",
+      "포스타입",
+      "반실사",
+      "성인",
+      "유혹구도",
+      "L5",
+      "욕실",
+      "타월"
+    ],
+    "body": "NijiSIS, semi-realistic anime fashion editorial of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons. A warm bulb over the mirror lights her from the front and the frosted window behind her gives a cold rim along her shoulder. The camera is set at her chest height two paces off for an upper-body vertical frame, her crown at the top and the towel's hem at the bottom. She stands turned three-quarters away from the lens with her face brought back over her shoulder and both eyes visible, water droplets caught sharp on her neck and shoulders. A thick white bath towel is wrapped from under her arms to mid-thigh and tucked firmly at the front, one hand holding the tuck at her collarbone and the other braced on the marble vanity. A folded robe hangs behind her, her ring sits by the basin, and the mirror is fogged to a single bright smear. No lettering appears anywhere in the frame. masterpiece, very aesthetic, zidiusArt.",
+    "publicBody": "NijiSIS, semi-realistic anime fashion editorial of a woman. A warm bulb over the mirror lights her from the front and the frosted window behind her gives a cold rim along her shoulder. The camera is set at her chest height two paces off for an upper-body vertical frame, her crown at the top and the towel's hem at the bottom. She stands turned three-quarters away from the lens with her face brought back over her shoulder and both eyes visible, water droplets caught sharp on her neck and shoulders. A thick white bath towel is wrapped from under her arms to mid-thigh and tucked firmly at the front, one hand holding the tuck at her collarbone and the other braced on the marble vanity. A folded robe hangs behind her, her ring sits by the basin, and the mirror is fogged to a single bright smear. No lettering appears anywhere in the frame. masterpiece, very aesthetic, zidiusArt.",
+    "description": "포스타입 성인 5컷. L5 — 타월이 겨드랑이 아래에서 허벅지 중간까지 오고 앞에서 단단히 여며진다고 적었습니다. 김 서린 거울은 밝은 얼룩 하나로만 남겨 등이 반사되지 않게 했습니다. 세나(SENA) 고정 컷입니다. 판매용 복사에는 세나 인물 DNA를 빼고 화풍·구도·의상·배경만 담았습니다."
   },
   {
     "id": "UP-PS-A06",
@@ -1896,32 +2206,59 @@ const UPLOAD_POSTYPE_ADULT_CARDS = [
     "category": "반실사",
     "shot": "full",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "포스타입", "반실사", "성인", "유혹구도", "L4", "거실", "가터"],
-    "adult": true,
-    "body": "Semi-realistic fashion editorial illustration with fine skin texture and a light film grain. One floor lamp behind the sofa throws a warm pool over the cushions and leaves the rest of the living room in soft charcoal shadow. The camera kneels at cushion height two paces away for a full-length vertical frame, her crown at the top and both feet near the bottom. A woman of about twenty-seven with a long auburn ponytail over one shoulder, green eyes, clear skin with a warm sheen, sits sideways on a deep teal velvet sofa with both legs laid along the seat and both feet inside sheer black stockings. She wears a champagne silk camisole covering her chest with fine straps, matching silk shorts, and a black garter belt holding the stockings, one strap unfastened and hanging loose. One hand rests on the garter clip at her thigh and the other holds a book against her stomach, her chin lifted and her gaze level on the lens. A glass of wine sits on the floor, a blanket has slipped to the rug, and a record sleeve lies face down on the armrest. No lettering appears anywhere in the frame.",
-    "description": "포스타입 성인 6컷. L4 — 캐미솔과 쇼츠, 가터가 가장 바깥 옷입니다. 가터 끈 하나를 푼 상태로 두어 시선이 다리로만 흐르게 했고, 소파에 눕힌 두 다리와 두 발을 함께 적어 하체 결손을 막았습니다."
+    "tags": [
+      "업로드",
+      "포스타입",
+      "반실사",
+      "성인",
+      "유혹구도",
+      "L4",
+      "거실",
+      "가터"
+    ],
+    "body": "NijiSIS, semi-realistic anime fashion editorial of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons. One floor lamp behind the sofa throws a warm pool over the cushions and leaves the rest of the living room in soft charcoal shadow. The camera kneels at cushion height two paces away for a full-length vertical frame, her crown at the top and both feet near the bottom. She sits sideways on a deep teal velvet sofa with both legs laid along the seat and both feet inside sheer black stockings, wearing a champagne silk camisole covering her chest with fine straps, matching silk shorts, and a black garter belt holding the stockings, one strap unfastened and hanging loose. One hand rests on the garter clip at her thigh and the other holds a book against her stomach, her chin lifted and her gaze level on the lens. A glass of wine sits on the floor, a blanket has slipped to the rug, and a record sleeve lies face down on the armrest. No lettering appears anywhere in the frame. masterpiece, very aesthetic, zidiusArt.",
+    "publicBody": "NijiSIS, semi-realistic anime fashion editorial of a woman. One floor lamp behind the sofa throws a warm pool over the cushions and leaves the rest of the living room in soft charcoal shadow. The camera kneels at cushion height two paces away for a full-length vertical frame, her crown at the top and both feet near the bottom. She sits sideways on a deep teal velvet sofa with both legs laid along the seat and both feet inside sheer black stockings, wearing a champagne silk camisole covering her chest with fine straps, matching silk shorts, and a black garter belt holding the stockings, one strap unfastened and hanging loose. One hand rests on the garter clip at her thigh and the other holds a book against her stomach, her chin lifted and her gaze level on the lens. A glass of wine sits on the floor, a blanket has slipped to the rug, and a record sleeve lies face down on the armrest. No lettering appears anywhere in the frame. masterpiece, very aesthetic, zidiusArt.",
+    "description": "포스타입 성인 6컷. L4 — 캐미솔과 쇼츠, 가터가 가장 바깥 옷입니다. 가터 끈 하나를 푼 상태로 두어 시선이 다리로만 흐르게 했고, 소파에 눕힌 두 다리와 두 발을 함께 적어 하체 결손을 막았습니다. 세나(SENA) 고정 컷입니다. 판매용 복사에는 세나 인물 DNA를 빼고 화풍·구도·의상·배경만 담았습니다."
   },
   {
     "id": "UP-PS-A07",
-    "title": "[포스타입 · 실사 · LoRA 0.7] 성인 23 · 루프탑 수영장 — 물가에 앉아",
-    "category": "실사",
+    "title": "[포스타입 · 반실사 · LoRA 1.3] 성인 23 · 루프탑 수영장 — 물가에 앉아",
+    "category": "반실사",
     "shot": "full",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "포스타입", "실사", "성인", "유혹구도", "L4", "루프탑", "수영장"],
-    "adult": true,
-    "body": "Photorealistic editorial photograph, shot on a full-frame camera with a 35mm lens at f/4, natural skin texture with visible pores, fine grain, warm evening balance. The last sun sits low behind the skyline and puts a bright rim along her shoulder while the water throws moving highlights up onto her legs. The camera stands at her seated height two paces off for a full-length vertical frame, her crown at the top and both feet in the water near the bottom. A woman of about thirty-one with wet hair pushed back and shoulders freckled from the sun, brown eyes, clear skin, sits on the tiled edge of a rooftop pool with both legs hanging into the water and both feet just below the surface, her weight on one hand behind her hip. She wears an opaque black one-piece swimsuit with a high neck covering her chest and a scooped back, a thin gold anklet, and a hotel key card beside her on the tile. City towers recede behind her, a rolled towel and a pair of sandals wait by the ladder, and the pool's overflow channel runs a bright line away from her hip. No lettering appears anywhere in the frame.",
-    "description": "포스타입 성인 7컷. L4 — 불투명 원피스 수영복으로 가슴과 골반을 모두 덮었습니다. 해질녘 역광으로 어깨 테두리를 세우고, 물반사광을 다리에 올려 여름 밤의 공기를 만듭니다."
+    "tags": [
+      "업로드",
+      "포스타입",
+      "반실사",
+      "성인",
+      "유혹구도",
+      "L4",
+      "루프탑",
+      "수영장"
+    ],
+    "body": "NijiSIS, semi-realistic anime fashion editorial of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons. The last sun sits low behind the skyline and puts a bright rim along her shoulder while the water throws moving highlights up onto her legs. The camera stands at her seated height two paces off for a full-length vertical frame, her crown at the top and both feet in the water near the bottom. She sits on the tiled edge of a rooftop pool with both legs hanging into the water and both feet just below the surface, her weight on one hand behind her hip, wearing an opaque black one-piece swimsuit with a high neck covering her chest and a scooped back, a thin gold anklet. City towers recede behind her, a rolled towel and a pair of sandals wait by the ladder, and the pool's overflow channel runs a bright line away from her hip. A hotel key card lies beside her on the tile. No lettering appears anywhere in the frame. masterpiece, very aesthetic, zidiusArt.",
+    "publicBody": "NijiSIS, semi-realistic anime fashion editorial of a woman. The last sun sits low behind the skyline and puts a bright rim along her shoulder while the water throws moving highlights up onto her legs. The camera stands at her seated height two paces off for a full-length vertical frame, her crown at the top and both feet in the water near the bottom. She sits on the tiled edge of a rooftop pool with both legs hanging into the water and both feet just below the surface, her weight on one hand behind her hip, wearing an opaque black one-piece swimsuit with a high neck covering her chest and a scooped back, a thin gold anklet. City towers recede behind her, a rolled towel and a pair of sandals wait by the ladder, and the pool's overflow channel runs a bright line away from her hip. A hotel key card lies beside her on the tile. No lettering appears anywhere in the frame. masterpiece, very aesthetic, zidiusArt.",
+    "description": "포스타입 성인 7컷. L4 — 불투명 원피스 수영복으로 가슴과 골반을 모두 덮었습니다. 해질녘 역광으로 어깨 테두리를 세우고, 물반사광을 다리에 올려 여름 밤의 공기를 만듭니다. 세나(SENA) 고정 컷입니다. 판매용 복사에는 세나 인물 DNA를 빼고 화풍·구도·의상·배경만 담았습니다."
   },
   {
     "id": "UP-PS-A08",
-    "title": "[포스타입 · 실사 · LoRA 0.7] 성인 24 · 침대 위 시트 — 등을 보인 채",
-    "category": "실사",
+    "title": "[포스타입 · 반실사 · LoRA 1.3] 성인 24 · 침대 위 시트 — 등을 보인 채",
+    "category": "반실사",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "포스타입", "실사", "성인", "유혹구도", "L5", "침실", "뒷모습"],
-    "adult": true,
-    "body": "Photorealistic editorial photograph, shot on a full-frame camera with an 85mm lens at f/2.2, natural skin texture with visible pores, fine grain, cool daylight balance. Grey light from a curtained window wraps her back and the far side of the bed falls into soft shadow. The camera is set above her shoulder line and slightly behind for an upper-body vertical frame, her crown at the top and the sheet at her waist near the bottom. A woman of about twenty-nine with dark hair loose over one shoulder blade, clear skin with a faint tan line across her back, lies on her front across the bed with her cheek turned on the pillow and her arms folded under it. A white sheet is drawn up over her hips and held at her lower back with one hand, so her back and shoulders are turned fully to the lens, and her thighs stay pressed tight together beneath the sheet. A cup of tea and her phone sit on the nightstand, a dress hangs on the wardrobe door, and the light through the glass stays flat and quiet. No lettering appears anywhere in the frame.",
-    "description": "포스타입 성인 8컷. L5 — 시트를 골반 위로 당겨 앞은 보이지 않게 하고, 엎드린 자세에서 허벅지를 붙이고 무릎을 모은다고 적었습니다. 흐린 창빛으로 등 피부결만 살리는 조용한 컷입니다."
+    "tags": [
+      "업로드",
+      "포스타입",
+      "반실사",
+      "성인",
+      "유혹구도",
+      "L5",
+      "침실",
+      "뒷모습"
+    ],
+    "body": "NijiSIS, semi-realistic anime fashion editorial of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons. Grey light from a curtained window wraps her back and the far side of the bed falls into soft shadow. The camera is set above her shoulder line and slightly behind for an upper-body vertical frame, her crown at the top and the sheet at her waist near the bottom. She lies on her front across the bed with her cheek turned on the pillow and her arms folded under it, a white sheet drawn up over her hips and held at her lower back with one hand, so her back and shoulders are turned fully to the lens, and her thighs stay pressed tight together beneath the sheet. A cup of tea and her phone sit on the nightstand, a dress hangs on the wardrobe door, and the light through the glass stays flat and quiet. No lettering appears anywhere in the frame. masterpiece, very aesthetic, zidiusArt.",
+    "publicBody": "NijiSIS, semi-realistic anime fashion editorial of a woman. Grey light from a curtained window wraps her back and the far side of the bed falls into soft shadow. The camera is set above her shoulder line and slightly behind for an upper-body vertical frame, her crown at the top and the sheet at her waist near the bottom. She lies on her front across the bed with her cheek turned on the pillow and her arms folded under it, a white sheet drawn up over her hips and held at her lower back with one hand, so her back and shoulders are turned fully to the lens, and her thighs stay pressed tight together beneath the sheet. A cup of tea and her phone sit on the nightstand, a dress hangs on the wardrobe door, and the light through the glass stays flat and quiet. No lettering appears anywhere in the frame. masterpiece, very aesthetic, zidiusArt.",
+    "description": "포스타입 성인 8컷. L5 — 시트를 골반 위로 당겨 앞은 보이지 않게 하고, 엎드린 자세에서 허벅지를 붙이고 무릎을 모은다고 적었습니다. 흐린 창빛으로 등 피부결만 살리는 조용한 컷입니다. 세나(SENA) 고정 컷입니다. 판매용 복사에는 세나 인물 DNA를 빼고 화풍·구도·의상·배경만 담았습니다."
   }
 ];
 
@@ -2021,34 +2358,38 @@ const UPLOAD_X_CARDS_4 = [
   }
 ];
 
-// ── X 업로드용 작품·캐릭터 묶음 (v71) ─────────────────────────────────────────
+// ── X 업로드용 작품·캐릭터 묶음 (v72) ─────────────────────────────────────────
 // 카드 ID의 캐릭터 접두(`UP-X-SERA01` → `sera`)로 묶음을 정한다. 이름·설명만 여기서 관리하고,
 // 컷 수는 화면이 지금 목록에서 센다(`getUploadGroupList`).
+//
+// v72 경계 규칙(2026-12-08 23:52 하리 님 긴급 지시) — 화풍마다 들어갈 수 있는 인물을 못 박는다.
+//   · 카라선화 · 예쁜선화 · 색연필선화 · 로판웹툰체 = 우리 화풍 모델(아오·시온·민티·키라·노아·이브·노엘·하윤·다인)만
+//   · 키라는 예쁜선화 전용 (카라선화에서 완전히 뺐다)
+//   · 실사(RawGirl) = 인스타 계열 한국인 실사 인물만 (세라·린·세나·하윤·다인 같은 일러스트 모델 금지)
+//   · 애니·게임 캐릭터 = 반실사(NijiSIS) · 애니메(Krea 2 Anime-tuned) 두 화풍에만
+// 위반 0건은 tests/studio.test.mjs의 「화풍별 모델 경계」 테스트가 막는다.
 const X_CHARACTER_GROUPS = [
-  { id: "ch-sera", label: "세라 (SERA)", short: "세라", badge: "세라", note: "우리 화풍 모델 · 반실사 3 + 실사 2" },
-  { id: "ch-rin", label: "린 (RIN)", short: "린", badge: "린", note: "우리 화풍 모델 · 반실사 2 + 실사 2" },
-  { id: "ch-sena", label: "세나 (SENA)", short: "세나", badge: "세나", note: "우리 화풍 모델 · 반실사 1 + 실사 1" },
-  { id: "ch-ao", label: "아오 (AO)", short: "아오", badge: "아오", note: "우리 화풍 모델 · 카라선화 2" },
-  { id: "ch-sion", label: "시온 (SION)", short: "시온", badge: "시온", note: "우리 화풍 모델 · 카라선화 2" },
-  { id: "ch-minty", label: "민티 (MINTY)", short: "민티", badge: "민티", note: "우리 화풍 모델 · 카라선화 2" },
-  { id: "ch-kira", label: "키라 (KIRA)", short: "키라", badge: "키라", note: "우리 화풍 모델 · 카라선화 1 + 예쁜선화 1" },
-  { id: "ch-noa", label: "노아 (NOA)", short: "노아", badge: "노아", note: "우리 화풍 모델 · 예쁜선화 2" },
-  { id: "ch-eve", label: "이브 (EVE)", short: "이브", badge: "이브", note: "우리 화풍 모델 · 로판웹툰체 2" },
-  { id: "ch-noel", label: "노엘 (NOEL)", short: "노엘", badge: "노엘", note: "우리 화풍 모델 · 로판웹툰체 2" },
-  { id: "ch-hayun", label: "하윤 (HAYUN)", short: "하윤", badge: "하윤", note: "우리 화풍 모델 · 실사 1 + 색연필선화 2" },
-  { id: "ch-dain", label: "다인 (DAIN)", short: "다인", badge: "다인", note: "우리 화풍 모델 · 실사 1 + 색연필선화 2" },
-  { id: "ch-kafka", label: "카프카 (KAFKA)", short: "카프카", badge: "카프카", note: "붕괴: 스타레일 · 반실사 1 + 카라선화 1 + 애니메 1" },
-  { id: "ch-raiden", label: "라이덴 쇼군 (RAIDEN)", short: "라이덴", badge: "라이덴", note: "원신 · 반실사 1 + 로판웹툰체 1" },
-  { id: "ch-makima", label: "마키마 (MAKIMA)", short: "마키마", badge: "마키마", note: "체인소 맨 · 반실사 1 + 예쁜선화 1 + 애니메 1" },
-  { id: "ch-yor", label: "요르 포저 (YOR)", short: "요르", badge: "요르", note: "스파이 패밀리 · 반실사 1 + 실사 1 + 애니메 1" },
-  { id: "ch-arle", label: "아를레키노 (ARLECCHINO)", short: "아를레키노", badge: "아를레키노", note: "원신 · 반실사 1 + 로판웹툰체 1" },
-  { id: "ch-jane", label: "제인 도 (JANE DOE)", short: "제인 도", badge: "제인 도", note: "젠레스 존 제로 · 카라선화 1 + 애니메 1" },
-  { id: "ch-frieren", label: "프리렌 (FRIEREN)", short: "프리렌", badge: "프리렌", note: "장송의 프리렌 · 예쁜선화 2 + 색연필선화 1" },
-  { id: "ch-ai", label: "호시노 아이 (AI)", short: "호시노 아이", badge: "호시노 아이", note: "최애의 아이 · 예쁜선화 2" },
-  { id: "ch-n2b", label: "2B", short: "2B", badge: "2B", note: "니어 오토마타 · 색연필선화 1 + 애니메 1" },
-  { id: "ch-shiroko", label: "시로코 (SHIROKO)", short: "시로코", badge: "시로코", note: "블루 아카이브 · 색연필선화 1" },
-  { id: "ch-jeanne", label: "잔느 얼터 (JEANNE)", short: "잔느 얼터", badge: "잔느 얼터", note: "Fate/Grand Order · 로판웹툰체 1" },
-  { id: "ch-misato", label: "미사토 (MISATO)", short: "미사토", badge: "미사토", note: "신세기 에반게리온 · 로판웹툰체 1 + 애니메 1" },
+  { id: "ch-sera", label: "세라 (SERA)", short: "세라", badge: "세라", note: "우리 화풍 모델 · 반실사 3" },
+  { id: "ch-rin", label: "린 (RIN)", short: "린", badge: "린", note: "우리 화풍 모델 · 반실사 2" },
+  { id: "ch-sena", label: "세나 (SENA)", short: "세나", badge: "세나", note: "우리 화풍 모델 · 반실사 1" },
+  { id: "ch-ao", label: "아오 (AO)", short: "아오", badge: "아오", note: "우리 화풍 모델 · 카라선화 3" },
+  { id: "ch-sion", label: "시온 (SION)", short: "시온", badge: "시온", note: "우리 화풍 모델 · 카라선화 3" },
+  { id: "ch-minty", label: "민티 (MINTY)", short: "민티", badge: "민티", note: "우리 화풍 모델 · 카라선화 3" },
+  { id: "ch-kira", label: "키라 (KIRA)", short: "키라", badge: "키라", note: "우리 화풍 모델 · 예쁜선화 4" },
+  { id: "ch-noa", label: "노아 (NOA)", short: "노아", badge: "노아", note: "우리 화풍 모델 · 예쁜선화 4" },
+  { id: "ch-eve", label: "이브 (EVE)", short: "이브", badge: "이브", note: "우리 화풍 모델 · 로판웹툰체 4" },
+  { id: "ch-noel", label: "노엘 (NOEL)", short: "노엘", badge: "노엘", note: "우리 화풍 모델 · 로판웹툰체 4" },
+  { id: "ch-hayun", label: "하윤 (HAYUN)", short: "하윤", badge: "하윤", note: "우리 화풍 모델 · 색연필선화 4" },
+  { id: "ch-dain", label: "다인 (DAIN)", short: "다인", badge: "다인", note: "우리 화풍 모델 · 색연필선화 3" },
+  { id: "ch-insta", label: "인스타 실사 (INSTA)", short: "인스타", badge: "인스타", note: "인스타 계열 한국인 실사 인물 · 실사 8" },
+  { id: "ch-kafka", label: "카프카 (KAFKA)", short: "카프카", badge: "카프카", note: "붕괴: 스타레일 · 반실사 1 + 애니메 1" },
+  { id: "ch-raiden", label: "라이덴 쇼군 (RAIDEN)", short: "라이덴", badge: "라이덴", note: "원신 · 반실사 1" },
+  { id: "ch-makima", label: "마키마 (MAKIMA)", short: "마키마", badge: "마키마", note: "체인소 맨 · 반실사 1 + 애니메 1" },
+  { id: "ch-yor", label: "요르 포저 (YOR)", short: "요르", badge: "요르", note: "스파이 패밀리 · 반실사 1 + 애니메 1" },
+  { id: "ch-arle", label: "아를레키노 (ARLECCHINO)", short: "아를레키노", badge: "아를레키노", note: "원신 · 반실사 1" },
+  { id: "ch-jane", label: "제인 도 (JANE DOE)", short: "제인 도", badge: "제인 도", note: "젠레스 존 제로 · 애니메 1" },
+  { id: "ch-n2b", label: "2B", short: "2B", badge: "2B", note: "니어 오토마타 · 애니메 1" },
+  { id: "ch-misato", label: "미사토 (MISATO)", short: "미사토", badge: "미사토", note: "신세기 에반게리온 · 애니메 1" },
   { id: "ch-tifa", label: "티파 (TIFA)", short: "티파", badge: "티파", note: "파이널 판타지 VII · 애니메 2" },
   { id: "ch-reze", label: "레제 (REZE)", short: "레제", badge: "레제", note: "체인소 맨 · 애니메 1" }
 ];
@@ -2058,206 +2399,7 @@ const X_CHARACTER_LABELS = Object.fromEntries(X_CHARACTER_GROUPS.map(group => [g
 
 
 const UPLOAD_PROMPT_CATALOG = {
-  "postype": [
-    {
-      "id": "UP-PS00",
-      "title": "[포스타입 · 반실사 · LoRA 1.3] 00 · 맛보기 — 카페 창가 유리잔 (무료 구간)",
-      "category": "반실사",
-      "shot": "upper",
-      "ratio": "2:3 (1024×1536)",
-      "tags": [
-        "업로드",
-        "포스타입",
-        "반실사",
-        "전연령",
-        "맛보기"
-      ],
-      "body": "Semi-realistic fashion editorial illustration with fine skin texture and soft film grain. A three-quarter portrait from across a cafe table at eye height, the lens just above the brim of a glass. A woman in her late 20s with a loose dark-chocolate low bun and a few escaping strands at her temple, warm brown eyes, clear matte skin with a satin highlight along her cheekbone and no shine on her nose, a small silver stud in one ear, wearing an ivory linen shirt buttoned to the collar with the sleeves rolled to the elbow. She sits turned slightly toward the window with both hands wrapped around a tall glass of iced water with a lemon slice, condensation beading on the glass. Midday sun through the window throws rippling caustic light across her cheek and the tabletop, cool slate shadows on the far side of her face, warm bounce from a cream wall behind the camera, the white tiled cafe wall soft behind her. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage.",
-      "description": "잔을 iced americano로, 창가를 brick-wall cafe로 바꾸면 같은 빛으로 다른 컷이 나옵니다. 이 한 장이 마음에 든다면, 12컷은 같은 문법으로 장소와 빛만 바꾼 것입니다."
-    },
-    {
-      "id": "UP-PS01",
-      "title": "[포스타입 · 반실사 · LoRA 1.3] 01 · 카메라 가게 — 뷰파인더에 눈을 대고",
-      "category": "반실사",
-      "shot": "upper",
-      "ratio": "2:3 (1024×1536)",
-      "tags": [
-        "업로드",
-        "포스타입",
-        "반실사",
-        "전연령"
-      ],
-      "body": "Semi-realistic fashion editorial illustration with fine skin texture and a light film grain. A waist-up view inside a secondhand camera shop, the lens level with her chest across a glass display case. A woman in her late 20s with a short dark-chestnut bob tucked behind one ear, side-swept bangs, warm hazel eyes, clear matte skin with a satin highlight and no shine on her nose, a slim build, wearing a cream fine-gauge cardigan buttoned to the neck over a white cotton high-neck top and high-waisted straight indigo jeans. She brings a small silver rangefinder camera up to her eye and frames the shopfront through it, her right index finger resting on the shutter and her left hand cradling the base plate, a worn leather strap looped twice around her wrist. Rows of old cameras sit on dark felt behind the glass and a drawer of lenses stands open at her elbow, her lashes low over the viewfinder. Soft daylight bends through the shop glass and across the metal bodies. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage.",
-      "description": "카메라를 얼굴 앞에 두는 구도라 얼굴이 반쯤 가려집니다. 얼굴 흔들림이 큰 날에도 결과가 안정적이고, 손이 하는 일이 분명해서 손가락이 덜 무너집니다. silver rangefinder를 film camera로 바꾸면 더 빈티지해집니다."
-    },
-    {
-      "id": "UP-PS02",
-      "title": "[포스타입 · 반실사 · LoRA 1.3] 02 · 악기점 — 기타를 내리는",
-      "category": "반실사",
-      "shot": "upper",
-      "ratio": "2:3 (1024×1536)",
-      "tags": [
-        "업로드",
-        "포스타입",
-        "반실사",
-        "전연령"
-      ],
-      "body": "Semi-realistic fashion editorial illustration with fine skin texture and a light film grain. A three-quarter view taken from the far side of a narrow music shop, the lens level with her collar and a step back among the floor stands. A woman in her early 30s with long loose auburn waves and side-swept bangs, dark brown eyes, light freckles across the bridge of her nose, clear skin with fine visible texture, a tall slender build, wearing a pale sage linen shirt buttoned to the collar and wide-leg cream trousers. She lifts a sunburst acoustic guitar down from a wall hook, her right hand closed around its neck below the headstock and her left palm cupped under the body, a frayed strap swinging loose from the tail pin. Electric guitars hang in a dark row along the wall behind her and a small practice amp sits squared on the counter, her chin dipped toward the strings while her eyes come up to the lens. Flat daylight through the shop window slides along the frets. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage.",
-      "description": "기타를 드는 동작은 팔과 손이 몸에서 떨어져 있어 AI가 특히 어려워하는 자세입니다. right hand closed around its neck below the headstock처럼 관절 위치를 하나씩 지정하면 손가락이 붙는 사고가 크게 줄어듭니다."
-    },
-    {
-      "id": "UP-PS03",
-      "title": "[포스타입 · 반실사 · LoRA 1.3] 03 · 세탁소 창가 — 손끝 턱에",
-      "category": "반실사",
-      "shot": "upper",
-      "ratio": "2:3 (1024×1536)",
-      "tags": [
-        "업로드",
-        "포스타입",
-        "반실사",
-        "전연령"
-      ],
-      "body": "Semi-realistic fashion editorial illustration with fine skin texture and a light film grain. The camera stands close at eye height with the lens level, the lower rail of a laundry window crossing behind her shoulder, framing her from the top of her hair to just below her collarbone. A woman in her mid-20s with glossy black hair pulled into a low ponytail and a few loose strands at her temple, dark almond eyes, clear skin with a soft matte finish, wearing a camel double-breasted wool coat over a smooth fine-gauge cream turtleneck knit with no rib or cable pattern. She rests one shoulder lightly against the cold glass with the quiet street soft behind it, her right fingertips curled under her chin and her left hand tucked deep in her coat pocket, one loose strand fallen across her cheek. Her skin finish is matte with a satin highlight running along her cheekbone and no shine on her nose. A large diffused daylight panel fills the window behind the camera so only a faint shadow sits under her jaw, folded towels squared on the counter beyond her elbow, a faint warm haze where her breath meets the glass. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage.",
-      "description": "겨울 창가 확산광 컷입니다. diffused daylight panel과 no shine left on her nose(문장에서는 no shine on her nose)가 피부를 플라스틱처럼 만들지 않는 핵심 문구입니다. 배경을 laundry window에서 cafe window로 바꿔도 같은 빛이 유지됩니다."
-    },
-    {
-      "id": "UP-PS04",
-      "title": "[포스타입 · 반실사 · LoRA 1.3] 04 · 볼더링장 — 초크를 묻히는",
-      "category": "반실사",
-      "shot": "full",
-      "ratio": "2:3 (1024×1536)",
-      "tags": [
-        "업로드",
-        "포스타입",
-        "반실사",
-        "전연령"
-      ],
-      "body": "Semi-realistic fashion editorial illustration with fine skin texture and a light film grain. A low view from the crash mat of a bouldering gym, the lens near knee height and tipped up so the wall climbs out of frame above her. A woman in her early 30s with copper-red hair twisted into a messy bun and loose strands at her neck, green eyes, clear skin with a light sheen after effort, an athletic build with strong shoulders, wearing a fitted charcoal long-sleeve athletic top and black climbing trousers. She stands with both climbing shoes set on the mat and chalks her hands over the bag at her waist, her right palm open above the chalk and her left hand loose at her side. Holds scattered up the grey wall in bright plastic, a brush and a water bottle set down on the mat by her heel, her neck arched back as she reads the line of the route. Even daylight from the skylights. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage.",
-      "description": "낮은 앵글로 다리와 벽의 원근을 살린 전신 컷. both climbing shoes set on the mat처럼 양발의 접지점을 적어야 발이 떠다니지 않습니다. 손에 초크를 묻히는 동작이라 손가락 디테일도 자연스럽게 나옵니다."
-    },
-    {
-      "id": "UP-PS05",
-      "title": "[포스타입 · 반실사 · LoRA 1.3] 05 · 정오 모퉁이 — 손바닥으로 햇빛 가리며",
-      "category": "반실사",
-      "shot": "upper",
-      "ratio": "2:3 (1024×1536)",
-      "tags": [
-        "업로드",
-        "포스타입",
-        "반실사",
-        "전연령"
-      ],
-      "body": "Semi-realistic fashion editorial illustration with fine skin texture and a light film grain. The lens holds her at eye height from a few paces back on the corner of a quiet street, the awning line of a corner shop cutting across the frame behind her shoulder at the same height, framing her from the top of her hair to her waist as she steps off the kerb. A woman in her late 20s with shoulder-length ash-brown hair and wind-lifted bangs, grey-blue eyes, clear matte skin, a slim build, wearing a charcoal wool blazer open over a white cotton shirt tucked into straight blue jeans. She raises her right palm flat above her brow to shade her eyes from the hard noon sun, her left hand curled around the strap of a leather tote at her hip, her head tipped back a little and her mouth open in a bright laugh. Noon sun from high on the camera left throws the shadow of her hand down across her brow and a clean edge along her jaw, the road behind her blown out white with heat. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage.",
-      "description": "'정오 직사광 + 손 그림자'는 요즘 사진 연출에서 가장 반응이 좋은 조합입니다. the shadow of her hand down across her brow처럼 그림자가 어디에 떨어지는지까지 적으면 빛이 훨씬 또렷해집니다."
-    },
-    {
-      "id": "UP-PS06",
-      "title": "[포스타입 · 반실사 · LoRA 1.3] 06 · 엘리베이터 거울 셀카 — 폰이 얼굴 절반",
-      "category": "반실사",
-      "shot": "upper",
-      "ratio": "2:3 (1024×1536)",
-      "tags": [
-        "업로드",
-        "포스타입",
-        "반실사",
-        "전연령"
-      ],
-      "body": "Semi-realistic fashion editorial illustration with fine skin texture and a light film grain. The snapshot is taken with her own phone, its rear camera held at chest height in her right hand with the lens facing an elevator mirror, the phone's black edge covering the left half of her face, her reflection squared to the brushed-steel wall and holding her from the top of her hair down to her waist. A woman in her mid-20s with long dark-brown hair falling past her shoulders, amber eyes, clear skin with a natural finish, wearing a black smooth fine-gauge turtleneck knit with no rib or cable pattern over straight dark trousers, a black quilted crossbody bag at her side. The floor indicator glows above her shoulder and the handrail runs behind her hip, her weight settled on one hip, her left hand tucking a strand of hair behind her ear. The ceiling strip light pulls a cool vertical highlight down the mirror edge and leaves a soft shadow under her jaw, the closed doors mirrored in a thin line at the frame's edge. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage.",
-      "description": "거울 셀카 문법을 그대로 옮긴 컷. the phone's black edge covering the left half of her face가 핵심입니다. 얼굴을 가리는 소품이 하나 있으면 '폰으로 찍은 것 같은' 느낌이 살고, 얼굴 흔들림도 줄어듭니다."
-    },
-    {
-      "id": "UP-PS07",
-      "title": "[포스타입 · 반실사 · LoRA 1.3] 07 · 파리 오스만 거리 — 블랙 코트 & 베레모",
-      "category": "반실사",
-      "shot": "full",
-      "ratio": "2:3 (1024×1536)",
-      "tags": [
-        "업로드",
-        "포스타입",
-        "반실사",
-        "전연령"
-      ],
-      "body": "Semi-realistic fashion editorial illustration with fine skin texture and a light film grain. From a few paces across the sidewalk, the camera sits below her eye line and angles gently upward, with the underside of a bistro awning catching warm light behind her raised hand, leaving space for the beret and the pavement beneath both boots. A woman in her early 30s with sandy-blonde beach waves to the collarbone, soft curtain bangs, blue-grey eyes, light laugh lines, clear skin with a fresh outdoor finish, a slim model build, wearing a belted double-breasted black wool coat over a fitted turtleneck, sheer black tights and pointed ankle boots, a black beret on her head. She pauses with one hand steadying the beret against the wind on a quiet Haussmann boulevard, cool blue dusk crossed by amber light from the bistro awning. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage.",
-      "description": "여행 화보 느낌의 전신 컷. cool blue dusk crossed by amber light처럼 차가운 색과 따뜻한 색을 한 문장에 넣으면 저녁 거리의 입체감이 살아납니다. 도시만 바꿔도(교토 골목, 부다페스트 광장) 같은 문법이 통합니다."
-    },
-    {
-      "id": "UP-PS08",
-      "title": "[포스타입 · 반실사 · LoRA 1.3] 08 · 재즈 라운지 — 램프라이트 새틴 랩 드레스",
-      "category": "반실사",
-      "shot": "upper",
-      "ratio": "2:3 (1024×1536)",
-      "tags": [
-        "업로드",
-        "포스타입",
-        "반실사",
-        "전연령"
-      ],
-      "body": "Three-quarter body moody semi-realistic fashion illustration with fine skin texture and a light film grain. A level lens at the subject's eye height across the scene, warm low light as the main source. A woman in her early 30s with a sleek chin-length black bob, sharp dark-brown eyes, clear skin with a satin finish, a slim curvy figure, a small gold stud in one ear, wearing a deep emerald silk wrap dress with a high neckline and long slender sleeves, delicate layered rings on her fingers. She is seated in a velvet booth at an intimate dimly lit jazz lounge, a hand resting around a low glass on the table, brass lamps glowing softly behind her and drawing a warm rim along her cheek and shoulder. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage.",
-      "description": "어두운 실내에서 얼굴이 죽지 않게 하는 컷. brass lamps glowing softly behind가 뒤에서 빛을 만들어 윤곽을 살립니다. 드레스 색만 바꿔도(버건디, 미드나이트 블루) 분위기가 크게 달라집니다."
-    },
-    {
-      "id": "UP-PS09",
-      "title": "[포스타입 · 실사 · LoRA 0.7] 09 · 루프탑 아침 — 하드 라이트 전신",
-      "category": "실사",
-      "shot": "full",
-      "ratio": "2:3 (1024×1536)",
-      "tags": [
-        "업로드",
-        "포스타입",
-        "실사",
-        "전연령"
-      ],
-      "body": "Photorealistic editorial photograph, shot on a full-frame camera with a 35mm lens at f/4, natural skin texture with visible pores and fine baby hairs, no plastic smoothing, no beauty retouching. A full-body vertical frame on a bare concrete rooftop just after sunrise. A woman in her late 20s with dark hair pulled into a low bun, warm brown skin, dark eyes, an easy upright posture, wearing an oversized white cotton shirt tucked into tailored beige trousers and flat leather sandals. She stands at the parapet with one hand resting flat on the concrete edge and the other holding a paper coffee cup, her weight on her back foot, looking off past the camera. Hard low sun from camera right cuts long shadows across the concrete and puts a crisp rim along her jaw and shoulder, the city skyline soft and hazy behind her, a thin metal railing crossing the lower frame. Photographic color grading, natural contrast, slight film grain. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage.",
-      "description": "실사 파트의 기본형. 35mm at f/4와 visible pores가 그림체로 흐르는 것을 막습니다. 해가 낮은 아침이라 그림자가 길게 깔려 인물이 배경에서 분리됩니다."
-    },
-    {
-      "id": "UP-PS10",
-      "title": "[포스타입 · 실사 · LoRA 0.7] 10 · 스튜디오 — 뷰티 클로즈업",
-      "category": "실사",
-      "shot": "closeup",
-      "ratio": "2:3 (1024×1536)",
-      "tags": [
-        "업로드",
-        "포스타입",
-        "실사",
-        "전연령"
-      ],
-      "body": "Photorealistic beauty editorial photograph, shot on a full-frame camera with an 85mm lens at f/2, natural skin texture with visible pores, fine hairs and soft imperfections, no plastic smoothing, no heavy retouching. A tight head-and-shoulders portrait against a seamless warm-grey studio backdrop. A woman in her early 30s with freckled fair skin, copper hair slicked back into a low knot, hazel eyes, a small silver hoop at one ear, wearing a simple ivory ribbed top that covers the chest fully. She faces the camera with her chin slightly lowered and her lips relaxed, one hand lifted to rest two fingers against her temple. A large softbox from camera left gives creamy wrap light with a soft falloff on the shadow side, a thin white fill card bouncing under her chin, catchlights shaped like the softbox in both eyes, matte skin with a subtle sheen on the cheekbone. Neutral photographic color, clean contrast. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage.",
-      "description": "실사에서 가장 어려운 건 피부입니다. visible pores, fine hairs, soft imperfections 세 단어가 밀랍 피부를 막습니다. 소프트박스의 모양(catchlights shaped like the softbox)까지 적으면 눈이 진짜 사진처럼 보입니다."
-    },
-    {
-      "id": "UP-PS11",
-      "title": "[포스타입 · 실사 · LoRA 0.7] 11 · 비 내리는 골목 — 투명 우산",
-      "category": "실사",
-      "shot": "upper",
-      "ratio": "2:3 (1024×1536)",
-      "tags": [
-        "업로드",
-        "포스타입",
-        "실사",
-        "전연령"
-      ],
-      "body": "Photorealistic editorial photograph, shot on a full-frame camera with a 50mm lens at f/1.8, natural skin texture, slight motion blur in the background, fine film grain, no plastic smoothing. A waist-up frame in a narrow city alley at night in the rain. A woman in her late 20s with dark hair damp at the temples, brown eyes, wearing a black raincoat buttoned to the collar over a grey knit, holding a clear plastic umbrella with her right hand, its ribs catching the light, a canvas tote on her left shoulder. She looks past the camera down the alley, a few strands of wet hair across her cheek. Shop signs and street lamps behind her dissolve into warm and cyan bokeh, raindrops streak the foreground, wet asphalt mirrors the neon in long vertical smears, a thin highlight runs down the edge of the umbrella and along her jaw. Color grading with deep shadows and saturated highlights. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage.",
-      "description": "젖은 바닥의 반사가 이 컷의 절반입니다. wet asphalt mirrors the neon in long vertical smears처럼 반사가 어떤 모양으로 늘어나는지 적으면 밤 거리의 깊이가 생깁니다. 우산살(its ribs catching the light)도 좋은 디테일입니다."
-    },
-    {
-      "id": "UP-PS12",
-      "title": "[포스타입 · 실사 · LoRA 0.7] 12 · 호텔 바 — 텅스텐 조명",
-      "category": "실사",
-      "shot": "upper",
-      "ratio": "2:3 (1024×1536)",
-      "tags": [
-        "업로드",
-        "포스타입",
-        "실사",
-        "전연령"
-      ],
-      "body": "Photorealistic editorial photograph, shot on a full-frame camera with a 35mm lens at f/2, natural skin texture with visible pores, fine film grain, warm tungsten color balance, no plastic smoothing. A half-body frame across a dark wood hotel bar in the evening. A woman in her early 30s with deep-brown skin, short natural curls, gold hoop earrings, a calm direct gaze, wearing a black satin shirt buttoned to the collar with the sleeves rolled to the elbow. She sits side-on to the bar with her elbow on the counter and a short glass of sparkling water in her hand, her shoulder turned toward the camera. Small brass pendant lights above the bar throw warm pools of light across her face and the satin, the bottles behind her falling into soft shadow, a mirror edge catching a thin highlight along the counter, deep shadows in the room with warm highlights on skin. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage.",
-      "description": "텅스텐(따뜻한 전구색) 조명은 실사에서 피부를 가장 예쁘게 만듭니다. warm pools of light across her face처럼 빛이 떨어지는 덩어리를 적으면 호텔 바 특유의 고요한 분위기가 나옵니다."
-    },
-    ...UPLOAD_POSTYPE_17_CARDS,
-    ...UPLOAD_POSTYPE_ADULT_CARDS
-  ],
+  "postype": [...UPLOAD_POSTYPE_CARDS],
   "crack": [...UPLOAD_CRACK_CARDS, ...UPLOAD_CRACK_17_CARDS, ...UPLOAD_CRACK_ADULT_CARDS],
   "x": [...UPLOAD_X_CARDS, ...UPLOAD_X_CARDS_2, ...UPLOAD_X_CARDS_3, ...UPLOAD_X_CARDS_4]
 };
@@ -2265,7 +2407,7 @@ const UPLOAD_PROMPT_CATALOG = {
 const UPLOAD_CHARACTERS = {
   postype: {
     title: "포스타입",
-    summary: "프롬프트북 「12컷」 생성 시트 — 유료 12컷 + 맛보기 1컷 · 반실사 9 · 실사 4 + 17+ 4컷 · 성인 8컷(미드나잇 에디션)"
+    summary: "프롬프트북 「12컷」 생성 시트 25컷 — 전량 세나(SENA) 고정 · 반실사 NijiSIS LoRA 1.3 · 2:3 세로 1024×1536(전연령 13 · 17+ 4 · 성인 8) · 카드마다 생성용(세나) + 판매용(인물 DNA 제외) 두 벌"
   },
   crack: {
     title: "크랙",
