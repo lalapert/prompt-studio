@@ -219,12 +219,11 @@ if (process.argv[1] && import.meta.url === new URL(`file://${process.argv[1]}`).
 
   const prompts = await load('prompts.js', ['PROMPT_CATALOG', 'WORK_CATALOG']);
   const adult = await load('prompts-adult.js', ['ADULT_PROMPT_CATALOG', 'ADULT_WORK_CATALOG']);
-  const serin = await load('prompts-serin.js', ['SERIN_PROMPT_CATALOG']);
   const wallpaper = await load('prompts-wallpaper.js', ['WALLPAPER_CATALOG', 'WALLPAPER_ADULT_CATALOG']);
   const upload = await load('prompts-upload.js', ['UPLOAD_PROMPT_CATALOG']);
 
   const general = [...groups(prompts.PROMPT_CATALOG), ...works(prompts.WORK_CATALOG), ...groups(wallpaper.WALLPAPER_CATALOG)];
-  const adultCards = [...groups(adult.ADULT_PROMPT_CATALOG), ...works(adult.ADULT_WORK_CATALOG), ...groups(serin.SERIN_PROMPT_CATALOG), ...groups(wallpaper.WALLPAPER_ADULT_CATALOG)];
+  const adultCards = [...groups(adult.ADULT_PROMPT_CATALOG), ...works(adult.ADULT_WORK_CATALOG), ...groups(wallpaper.WALLPAPER_ADULT_CATALOG)];
   const uploadCards = Object.values(upload.UPLOAD_PROMPT_CATALOG).flat();
 
   const violations = [
