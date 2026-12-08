@@ -260,8 +260,8 @@ const STYLE_RECIPES = {
     tip: "트리거 @irt_5433, irt_5433 style로 시작하고 soft rofan manhwa illustration, delicate cel shading, luminous anime eyes를 고정합니다. 네거티브는 쓰지 않습니다."
   },
   upload: {
-    label: "업로드용",
-    title: "업로드용 · 용도별 카드 (제목에 [용도 · 화풍 · LoRA 강도])",
+    label: "업로드 카드",
+    title: "업로드 카드 · 화풍별 공식 헤더·테일 (제목에 [용도 · 화풍 · LoRA 강도])",
     items: [
       { k: "제목 표기", v: "[용도 · 화풍 · LoRA 강도] 제목 — 예: [포스타입 · 반실사 · LoRA 1.3]" },
       { k: "베이스 · 샘플러", v: "Krea 2 Turbo · 8 steps · CFG 1.0 · euler / simple" },
@@ -270,7 +270,7 @@ const STYLE_RECIPES = {
       { k: "실사 카드", v: "RawGirl [Krea2] v3.0 0.70 + Real Skin 0.50~0.70" },
       { k: "네거티브", v: "비워 둠 (CFG 1.0에서는 사실상 무효)" }
     ],
-    tip: "제목의 LoRA 숫자는 CHECKPOINT_LORA_MATCHING.md §1의 화풍별 첫 LoRA 기본값입니다(반실사 1.3 · 실사 0.7 · 카라선화 1.5 · 예쁜선화 0.9 · 색연필선화 1.0 · 로판웹툰체 0.9 · 애니메 0.5). 카드 화풍에 맞춰 전체 LoRA 체인을 이 레시피에서 확인하세요. 포스타입은 유료 12장 + 맛보기 1장 + 17+ 4컷 · 성인 8컷, 크랙은 B안 36 + C안 42(`{{img::}}` 슬롯 전량) + 엔딩 12컷(1,005×1,490 세로 · 크롭 금지) + 17+ 6컷 · 성인 12컷, X는 31컷 + 17+ 8컷 · 성인 12컷입니다. 17+·성인 카드는 열자마자 함께 보이고, 상단 성인 포함 스위치로 19+ 카드만 걸러 볼 수 있습니다. 크랙은 작품별(B안 여사친 51 · C안 몰락 영지 57), X는 캐릭터별(고정 5명 15 · 1인 캐릭터 36)로 알약과 섹션 헤더로 나눠 봅니다."
+    tip: "제목의 LoRA 숫자는 CHECKPOINT_LORA_MATCHING.md §1의 화풍별 첫 LoRA 기본값입니다(반실사 1.3 · 실사 0.7 · 카라선화 1.5 · 예쁜선화 0.9 · 색연필선화 1.0 · 로판웹툰체 0.9 · 애니메 0.5). 카드 화풍에 맞춰 전체 LoRA 체인을 이 레시피에서 확인하세요. 포스타입은 유료 12장 + 맛보기 1장 + 17+ 4컷 · 성인 8컷, 크랙은 B안 36 + C안 42(`{{img::}}` 슬롯 전량) + 엔딩 12컷(1,005×1,490 세로 · 크롭 금지) + 17+ 6컷 · 성인 12컷입니다. X 업로드는 일반·성인 카탈로그 전체를 화풍 → 모델·캐릭터별로 모아 보고, 그 위에 X 전용 신작 60컷(전연령 38 · 17+ 12 · 성인 10)을 같은 화풍·캐릭터 밑에 더합니다. 17+·성인 카드는 열자마자 함께 보이고, 상단 성인 포함 스위치로 19+ 카드를 숨길 수 있습니다."
   }
 };
 
@@ -286,6 +286,9 @@ const state = {
   lastWallpaperSections: {},
   catalogReturn: null,
   filter: "all",
+  // X 업로드 화면의 두 축 — 화풍(1단)과 모델·캐릭터(2단). 화면을 열 때마다 초기화한다.
+  xStyle: "semireal",
+  xChar: "all",
   search: "",
   lastRandomPromptId: null,
   customModels: [],
@@ -325,9 +328,158 @@ function isUploadMenu() {
   return !isWallpaperPage() && state.style === "upload" && !!UPLOAD_PROMPT_CATALOG[state.section];
 }
 
+// ── X 업로드 (2026-12-08 전면 개편) ─────────────────────────────────────────────
+// 하리 님 지시: 「왜 크랙, X, 포스타입이 '업로드용'으로 묶여 있냐?」「X 업로드는 배경화면·크랙·
+// 포스타입을 제외한 전체 카탈로그를 화풍별 → 모델·캐릭터별로 골라 쓰는 화면이어야 한다.」
+// 그래서 X 화면은 세 출처를 한 화풍 아래 모아 보여 준다.
+//   ① 일반 카탈로그 `PROMPT_CATALOG[style]`  ② 성인 카탈로그 `ADULT_PROMPT_CATALOG[style]`
+//   ③ X 신작 `UPLOAD_PROMPT_CATALOG.x`(카드 category가 화풍 이름)
+const X_STYLES = [
+  ["semireal", "반실사"],
+  ["lineart", "카라선화"],
+  ["prettyline", "예쁜선화"],
+  ["anime", "애니메"],
+  ["colorline", "색연필선화"],
+  ["rofan", "로판웹툰체"],
+  ["insta", "실사"]
+];
+const X_STYLE_CATEGORY = Object.fromEntries(X_STYLES.map(([id, label]) => [id, label]));
+const X_STYLE_IDS = X_STYLES.map(([id]) => id);
+
+// 캐릭터 키 → 화면에 보이는 이름. 우리 화풍 모델은 카탈로그 섹션 id, 애니·게임 캐릭터는
+// 카드 DNA의 캐릭터 태그를 그대로 슬러그로 쓴다(이름을 지어내지 않는다).
+const X_CHAR_KOREAN = {
+  sera: "세라", rin: "린", sena: "세나", ao: "아오", sion: "시온", minty: "민티", kira: "키라",
+  noa: "노아", vera: "베라", hayun: "하윤", dain: "다인", eve: "이브", noel: "노엘",
+  others: "기타 모델", random: "랜덤 캐릭터", daily: "한국인 실사 일상",
+  kafka: "카프카", "raiden-shogun": "라이덴 쇼군", raiden: "라이덴 쇼군", makima: "마키마",
+  "yor-forger": "요르 포저", yor: "요르 포저",
+  reze: "레제", power: "파워", "2b": "2B", n2b: "2B", "tifa-lockhart": "티파", "jane-doe": "제인 도", jane: "제인 도",
+  arlecchino: "아를레키노", arle: "아를레키노", ai: "호시노 아이", furina: "푸리나", navia: "나비아", "hu-tao": "호두", ganyu: "감우",
+  mualani: "무알라니", "yae-miko": "야에 미코", "hoshimi-miyabi": "호시미 미야비",
+  "ellen-joe": "엘렌 조", "burnice-white": "버니스", "evelyn-chevalier": "에블린 슈발리에",
+  acheron: "아케론", "black-swan": "블랙 스완", firefly: "반디", robin: "로빈", sparkle: "스파클",
+  himeko: "히메코", "hoshino-ai": "호시노 아이", "kurokawa-akane": "쿠로카와 아카네",
+  frieren: "프리렌", fern: "페른", ubel: "위벨", "mikasa-ackerman": "미카사 아커만",
+  "artoria-pendragon": "아르토리아", ishtar: "이슈타르", "jeanne-d-arc": "잔느 얼터",
+  "jeanne-d-arc-alter": "잔느 얼터", "kochou-shinobu": "코쵸우 시노부", "kanroji-mitsuri": "칸로지 미츠리",
+  "kitagawa-marin": "키타가와 마린", "kusanagi-motoko": "쿠사나기 모토코", "faye-valentine": "페이 발렌타인",
+  camellya: "카멜리아", changli: "장리", yinlin: "음림", "the-shorekeeper": "쇼어키퍼",
+  surtr: "수르트", texas: "텍사스", aqua: "아쿠아", darkness: "다크니스", wiz: "위즈", yunyun: "융융",
+  "violet-evergarden": "바이올렛", "gotoh-hitori": "고토 히토리", "nishikigi-chisato": "니시키기 치사토",
+  maomao: "마오마오", "kugisaki-nobara": "쿠기사키 노바라", "zen-in-maki": "젠인 마키",
+  "niijima-makoto": "니지마 마코토", "asuna-sao": "아스나 (SAO)", "asuna-blue-archive": "아스나 (블루 아카이브)", asuna: "아스나",
+  "zero-two": "제로투", "jeanne-d-arc-alter": "잔느 얼터", "katsuragi-misato": "미사토",
+  shiroko: "시로코", "hoshino-blue-archive": "호시노 (블루 아카이브)", "misono-mika": "미카",
+  "asuma-toki": "토키", "hayase-yuuka": "유우카", "tsukatsuki-rio": "리오",
+  "souryuu-asuka-langley": "아스카", "ayanami-rei": "레이 아야나미", "katsuragi-misato": "미사토",
+  "fubuki-one-punch-man": "후부키", himeno: "히메노"
+};
+
+// 같은 캐릭터가 카드 문법마다 다른 키로 잡히지 않도록(태그 DNA / K2 자연어 DNA / X 신작 접두)
+// 별칭을 하나로 모은다.
+const X_CHAR_ALIASES = {
+  yor: "yor-forger", jane: "jane-doe", n2b: "2b", ai: "hoshino-ai", hoshino: "hoshino-blue-archive",
+  raiden: "raiden-shogun", arle: "arlecchino", misato: "katsuragi-misato", tifa: "tifa-lockhart",
+  fubuki: "fubuki-one-punch-man", "shinobu-kocho": "kochou-shinobu", jeanne: "jeanne-d-arc-alter"
+};
+
+function xSlug(text) {
+  return String(text).toLowerCase().replace(/\\/g, "").replace(/\([^)]*\)/g, " ")
+    .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+}
+
+function xAnimeCharacterKey(card) {
+  const nl = card.body.match(/^anime illustration of ([^,]+?)(?: from [^,]+)?, /);
+  const tag = card.body.match(/1girl, solo, ([^,]+)/);
+  const raw = (nl ? nl[1] : tag ? tag[1] : "").split(" from ")[0];
+  const key = xSlug(raw);
+  return X_CHAR_ALIASES[key] ?? (key || "others");
+}
+
+function xCharacterLabel(key) {
+  return X_CHAR_KOREAN[key] ?? key.replace(/-/g, " ").replace(/\b\w/g, letter => letter.toUpperCase());
+}
+
+let xRowCache = { key: "", rows: [] };
+
+// 화풍 하나의 X 목록 — 일반 + 성인 + X 신작을 카드 ID 중복 없이 합친다.
+function getXRows(style = state.xStyle) {
+  const cacheKey = `${style}|${state.adultMix}`;
+  if (xRowCache.key === cacheKey) return xRowCache.rows;
+  const rows = [];
+  const seen = new Set();
+  const push = (card, key) => {
+    if (!card?.body || !card.id || seen.has(card.id)) return;
+    seen.add(card.id);
+    card.group = `xch:${key}`;
+    card.character = xCharacterLabel(key);
+    rows.push({ card, key });
+  };
+  if (style === "anime") {
+    for (const work of WORK_CATALOG) for (const card of work.anime ?? []) push(card, xAnimeCharacterKey(card));
+    if (state.adultMix) for (const work of ADULT_WORK_CATALOG) for (const card of work.anime ?? []) push(card, xAnimeCharacterKey(card));
+  } else {
+    for (const [id, list] of Object.entries(PROMPT_CATALOG[style] ?? {})) {
+      if (id.endsWith("_training")) continue;
+      for (const card of list) push(card, id);
+    }
+    if (state.adultMix) {
+      for (const [id, list] of Object.entries(ADULT_PROMPT_CATALOG[style] ?? {})) {
+        for (const card of list) push(card, id);
+      }
+    }
+  }
+  for (const card of UPLOAD_PROMPT_CATALOG.x ?? []) {
+    if (card.category !== X_STYLE_CATEGORY[style]) continue;
+    if (!state.adultMix && isAdultRated(card)) continue;
+    // 카드 객체의 group은 아래 push가 `xch:<캐릭터>`로 덮어쓰므로, 캐릭터 키는 ID에서 다시 읽는다.
+    const key = card.id.replace(/^UP-X-/, "").replace(/\d+$/, "").toLowerCase();
+    push(card, X_CHAR_ALIASES[key] ?? key);
+  }
+  xRowCache = { key: cacheKey, rows };
+  return rows;
+}
+
+function getXStyleCounts() {
+  return Object.fromEntries(X_STYLE_IDS.map(id => [id, getXRows(id).length]));
+}
+
+// 지금 화풍에서 고를 수 있는 모델·캐릭터 — 처음 나온 순서를 그대로 쓴다.
+function getXCharacterList() {
+  const counts = new Map();
+  for (const { key } of getXRows()) counts.set(key, (counts.get(key) ?? 0) + 1);
+  return [...counts.entries()].map(([id, count]) => ({ id, label: xCharacterLabel(id), count }));
+}
+
+function selectXStyle(id) {
+  state.xStyle = id;
+  state.xChar = "all";
+  state.filter = "all";
+  renderNavigation(getSections(state.style));
+  renderFilters();
+  renderPrompts();
+}
+
+function selectXCharacter(id) {
+  state.xChar = id;
+  renderNavigation(getSections(state.style));
+  renderFilters();
+  renderPrompts();
+}
+
+function isXMenu() {
+  return !isWallpaperPage() && state.style === "upload" && state.section === "x";
+}
+
 // 성인 카드 표식: 19+는 `adult: true` + `성인` 태그, 17+는 `17+`/`17세급` 태그.
 function isAdultRated(card) {
-  return card.adult === true || (card.tags ?? []).includes("성인");
+  const tags = card.tags ?? [];
+  if (card.adult === true || tags.includes("성인")) return true;
+  // 업로드 17+ 카드도 L4/L5를 달기 때문에, 17+ 표식이 있으면 성인으로 세지 않는다.
+  if (tags.includes("17+") || tags.includes("17세급")) return false;
+  // 성인 카탈로그 카드는 `adult` 플래그 없이 레벨 태그(L4~L6)만 달고 있다.
+  return tags.some(tag => /^L[4-6]$/.test(tag));
 }
 
 function isSeventeenRated(card) {
@@ -376,6 +528,10 @@ function hasCustomPrompts(style, target, adult = state.adult) {
 
 // 업로드용 탭은 용도(포스타입·X·크랙) 묶음을 그대로 섹션으로 쓴다. 카드 수는 데이터에서 센다.
 function getUploadPrompts(id = state.section) {
+  if (id === "x" && isXMenu()) {
+    const char = state.xChar;
+    return getXRows().filter(({ key }) => char === "all" || key === char).map(({ card }) => card);
+  }
   const list = UPLOAD_PROMPT_CATALOG[id] ?? [];
   return state.adultMix ? list : list.filter(card => !isAdultRated(card));
 }
@@ -413,6 +569,7 @@ function selectUploadGroup(id) {
 
 // 전체 보기에서만 작품·캐릭터 섹션 헤더로 나눠 보여 준다(하나를 고르면 그 묶음만).
 function groupUploadPrompts(list) {
+  if (isXMenu()) return state.xChar === "all" ? xGroupBlocks(list) : null;
   if (!isUploadMenu() || activeUploadGroup()) return null;
   const groups = getUploadGroupList();
   if (!groups.length) return null;
@@ -427,6 +584,9 @@ function groupUploadPrompts(list) {
 }
 
 function uploadGroupBadge(item) {
+  if (isXMenu() && item.character) {
+    return `<span data-group-badge="${escapeHtml(String(item.group ?? "").replace(/^xch:/, ""))}" class="rounded-md bg-indigo-500/15 border border-indigo-500/30 px-1.5 py-0.5 text-[10px] font-bold text-indigo-300">${escapeHtml(item.character)}</span>`;
+  }
   if (!isUploadMenu() || !item.group) return "";
   const group = getUploadGroupMeta(item.group);
   if (!group) return "";
@@ -447,6 +607,34 @@ function renderUploadGroupHeader(group) {
         <p class="mt-1 text-[11px] text-slate-500">${escapeHtml(group.note ?? "")}</p>
       </div>
       <button type="button" onclick="selectUploadGroup('${escapeHtml(group.id)}')" class="rounded-xl border border-white/10 bg-surface-900 px-2.5 py-1 text-[11px] font-semibold text-slate-300 transition hover:bg-surface-800 hover:text-white">${escapeHtml(noun)}만 보기</button>
+    </div>
+  `;
+}
+
+// X는 카드 그룹(`xch:<캐릭터>`)을 그대로 섹션으로 쓴다 — 전체 보기에서 캐릭터별로 나뉜다.
+function xGroupBlocks(list) {
+  const order = [];
+  const map = new Map();
+  for (const item of list) {
+    const key = String(item.group ?? "").replace(/^xch:/, "");
+    if (!map.has(key)) {
+      map.set(key, []);
+      order.push(key);
+    }
+    map.get(key).push(item);
+  }
+  return order.map(key => ({ id: key, label: xCharacterLabel(key), count: map.get(key).length, items: map.get(key) }));
+}
+
+function renderXGroupHeader(group) {
+  return `
+    <div data-group-header="${escapeHtml(group.id)}" class="col-span-full mt-2 flex flex-wrap items-end justify-between gap-2 border-b border-white/10 pb-2">
+      <h3 class="flex flex-wrap items-center gap-2 text-sm font-bold text-white">
+        <span class="rounded-md bg-indigo-500/15 border border-indigo-500/30 px-1.5 py-0.5 text-[10px] font-bold text-indigo-300">캐릭터</span>
+        <span data-group-title>${escapeHtml(group.label)}</span>
+        <span class="font-semibold text-slate-400">· ${group.count}컷</span>
+      </h3>
+      <button type="button" onclick="selectXCharacter('${escapeHtml(group.id)}')" class="rounded-xl border border-white/10 bg-surface-900 px-2.5 py-1 text-[11px] font-semibold text-slate-300 transition hover:bg-surface-800 hover:text-white">캐릭터만 보기</button>
     </div>
   `;
 }
@@ -595,7 +783,7 @@ function setPage(page) {
 const MAIN_MENU_IDS = ["wallpaper", "crack", "postype", "x", "adult"];
 const MAIN_MENU_LABELS = {
   wallpaper: "배경화면 화보용",
-  crack: "크랙 업로드용",
+  crack: "크랙",
   postype: "포스타입",
   x: "X 업로드",
   adult: "성인 카탈로그"
@@ -665,6 +853,8 @@ function openMainMenu(id) {
   state.style = "upload";
   state.section = id;
   state.filter = "all";
+  state.xStyle = "semireal";
+  state.xChar = "all";
   renderAll();
   writeStored(STORAGE_KEYS.navigation, { style: "upload", section: id });
   window.scrollTo({ top: 0 });
@@ -754,7 +944,11 @@ function getVisibleStyles() {
   if (isWallpaperPage()) {
     return Object.keys(getWallpaperCatalog()).filter(style => Object.keys(getWallpaperSections(style)).length > 0);
   }
-  return Object.keys(STYLE_RECIPES).filter(style => Object.keys(getSections(style)).length > 0);
+  // 화풍 목록에는 순수 화풍만 둔다. `업로드용`은 화풍이 아니라 용도라서 상단 5대 메뉴가 맡는다
+  // (2026-12-08 하리 님 지시: 「왜 화풍에 업로드용이 들어가 있냐」).
+  return Object.keys(STYLE_RECIPES)
+    .filter(style => style !== "upload")
+    .filter(style => Object.keys(getSections(style)).length > 0);
 }
 
 function buildFullPrompt(item) {
@@ -844,7 +1038,7 @@ function copyConvertedPrompt(promptId, targetStyle) {
   copyText(converted, `[${item.id}] ${label} 변환 프롬프트가 복사되었습니다!`);
 }
 
-function renderPicker(id, items, selected, onSelect) {
+function renderPicker(id, items, selected, onSelect, large = false) {
   const picker = document.getElementById(id);
   const focusedValue = picker.contains(document.activeElement) ? document.activeElement.value : undefined;
   const buttons = items.map(([value, label]) => {
@@ -853,7 +1047,9 @@ function renderPicker(id, items, selected, onSelect) {
     button.value = value;
     button.textContent = label;
     button.setAttribute("aria-pressed", String(value === selected));
-    button.className = "min-h-9 max-w-full break-words rounded-xl border border-white/10 bg-surface-950 px-3 py-1.5 text-left text-xs font-semibold text-slate-300 transition hover:bg-surface-800 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-400 aria-pressed:border-indigo-500/60 aria-pressed:bg-indigo-600/25 aria-pressed:text-white";
+    button.className = large
+      ? "min-h-10 max-w-full break-words rounded-xl border border-white/10 bg-surface-950 px-4 py-2.5 text-left text-sm font-bold text-slate-300 transition hover:bg-surface-800 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-400 aria-pressed:border-rose-500/70 aria-pressed:bg-rose-600/30 aria-pressed:text-white"
+      : "min-h-9 max-w-full break-words rounded-xl border border-white/10 bg-surface-950 px-3 py-1.5 text-left text-xs font-semibold text-slate-300 transition hover:bg-surface-800 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-400 aria-pressed:border-indigo-500/60 aria-pressed:bg-indigo-600/25 aria-pressed:text-white";
     button.addEventListener("click", () => onSelect(value));
     return button;
   });
@@ -863,18 +1059,71 @@ function renderPicker(id, items, selected, onSelect) {
 
 function renderNavigation(sections) {
   const { style, section } = state;
+  const nav = document.getElementById("section-picker");
+  const styleRow = document.getElementById("nav-style-row");
+  const styleLabel = document.getElementById("style-picker-label");
+  const actorLabel = document.getElementById("actor-picker-label");
+  // 크랙·포스타입은 상단 메뉴가 이미 용도를 정했으므로 화풍·용도 서브메뉴를 두지 않는다
+  // (2026-12-08 하리 님 지시: 「왜 크랙·X·포스타입이 업로드용으로 묶여 있냐」).
+  if (isUploadMenu() && !isXMenu()) {
+    nav.hidden = true;
+    return;
+  }
+  nav.hidden = false;
+  styleRow.hidden = false;
+  if (isXMenu()) {
+    // X 업로드 — 1단 화풍, 2단 모델·캐릭터. 둘 다 최상단에서 크게 고른다.
+    styleLabel.textContent = "화풍";
+    actorLabel.textContent = "캐릭터";
+    const counts = getXStyleCounts();
+    const styles = X_STYLES.map(([id, label]) => [id, `${label} (${counts[id] ?? 0})`]);
+    renderPicker("style-picker", styles, state.xStyle, selectXStyle, true);
+    const chars = getXCharacterList();
+    const targets = [["all", `전체 캐릭터 (${chars.reduce((sum, char) => sum + char.count, 0)})`],
+      ...chars.map(char => [char.id, `${char.label} (${char.count})`])];
+    renderPicker("actor-picker", targets, state.xChar, selectXCharacter, true);
+    return;
+  }
   const styles = getVisibleStyles().map(id => [id, STYLE_RECIPES[id].label]);
   const targets = Object.entries(sections).map(([id, target]) => [id, target.title]);
   if (style === "semireal") {
     targets.push(...state.customModels.map(model => [model.id, model.name]));
   }
-  const pickerLabel = document.getElementById("actor-picker-label");
-  if (isWallpaperPage()) pickerLabel.textContent = "캐릭터";
-  else if (style === "upload") pickerLabel.textContent = "용도";
-  else if (style === "prettyline") pickerLabel.textContent = "목록";
-  else pickerLabel.textContent = WORK_STYLES.includes(style) ? "작품" : "배우";
+  if (isWallpaperPage()) actorLabel.textContent = "캐릭터";
+  else if (style === "prettyline") actorLabel.textContent = "목록";
+  else actorLabel.textContent = WORK_STYLES.includes(style) ? "작품" : "배우";
   renderPicker("style-picker", styles, style, selectStyle);
   renderPicker("actor-picker", targets, section, target => selectSection(style, target));
+}
+
+function renderXHeader(section) {
+  const recipe = STYLE_RECIPES.upload;
+  const list = getCurrentPrompts();
+  const styleLabel = X_STYLE_CATEGORY[state.xStyle] ?? "";
+  const charMeta = getXCharacterList().find(char => char.id === state.xChar);
+  const badge = document.getElementById("active-style-badge");
+  badge.textContent = charMeta ? `${styleLabel} · ${charMeta.label}` : `${styleLabel} · 전체 캐릭터`;
+  badge.className = "rounded-md bg-rose-500/15 border border-rose-500/30 px-2 py-0.5 text-[11px] font-bold text-rose-300";
+  document.getElementById("active-section-title").textContent = "X 업로드";
+  const description = document.getElementById("active-section-desc");
+  const adult = list.filter(isAdultRated).length;
+  const teen = list.filter(item => isSeventeenRated(item) && !isAdultRated(item)).length;
+  description.textContent = `${styleLabel} ${list.length}컷 (전연령 ${list.length - adult - teen} · 17+ ${teen} · 성인 19+ ${adult}) · 위에서 화풍과 캐릭터를 골라 바로 복사하세요. ${section?.summary ?? ""}`;
+  description.hidden = false;
+  document.getElementById("mobile-active-label").textContent = `X 업로드 · ${styleLabel}${charMeta ? ` · ${charMeta.label}` : ""}`;
+  document.getElementById("recipe-enhance-badge").hidden = true;
+  const switchBanner = document.getElementById("anime-switch-banner");
+  if (switchBanner) switchBanner.hidden = state.xStyle !== "anime";
+  document.getElementById("recipe-title").innerHTML = `<span class="h-2 w-2 rounded-full bg-rose-500"></span> ${recipe.title}`;
+  document.getElementById("recipe-grid").innerHTML = recipe.items.map(it => `
+    <div class="rounded-xl bg-surface-850 border border-white/5 px-3 py-2">
+      <div class="text-[10px] text-slate-400">${it.k}</div>
+      <div class="text-xs font-medium text-slate-100 mt-0.5 break-all">${it.v}</div>
+    </div>
+  `).join("");
+  document.getElementById("recipe-tip").textContent = recipe.tip;
+  document.getElementById("recipe-negative").hidden = true;
+  document.getElementById("recipe-negative-text").textContent = "";
 }
 
 function renderWallpaperHeader(section) {
@@ -913,6 +1162,7 @@ function renderWallpaperHeader(section) {
 
 function renderHeaderAndRecipe(section) {
   if (isWallpaperPage()) return renderWallpaperHeader(section);
+  if (isXMenu()) return renderXHeader(section);
   const isSemi = state.style === "semireal" || state.style === "korean" || state.style === "insta";
   const recipe = getActiveRecipe();
   const badge = document.getElementById("active-style-badge");
@@ -986,12 +1236,13 @@ function renderFilters() {
   }).filter(Boolean);
   const ratePills = isUploadMenu()
     ? [
+      { id: "rate:전연령", label: `전연령 (${list.filter(item => !isAdultRated(item) && !isSeventeenRated(item)).length})` },
       { id: "rate:17+", label: `17+ (${list.filter(item => isSeventeenRated(item) && !isAdultRated(item)).length})` },
       { id: "rate:성인", label: `성인 19+ (${list.filter(item => isAdultRated(item)).length})` }
     ].filter(pill => !pill.label.endsWith("(0)"))
     : [];
-  // 작품(크랙)·캐릭터(X) 알약 — 묶음이 있는 업로드 메뉴에서만 서고, 카드 수는 지금 목록 기준이다.
-  const groupPills = isUploadMenu()
+  // 작품 알약은 크랙에서만 쓴다. X는 화풍·캐릭터를 맨 위 두 줄에서 고르므로 여기에 또 두지 않는다.
+  const groupPills = isUploadMenu() && !isXMenu()
     ? getUploadGroupList().map(group => ({ id: `group:${group.id}`, label: `${group.short} (${group.count})` }))
     : [];
   const pills = [
@@ -1000,7 +1251,7 @@ function renderFilters() {
     ...ratePills,
     ...tagPills,
     ...Object.entries(SHOT_LABELS).filter(([id]) => shots.has(id)).map(([id, label]) => ({ id, label })),
-    ...cats.map(c => ({ id: "cat:" + c, label: c }))
+    ...(isXMenu() ? [] : cats.map(c => ({ id: "cat:" + c, label: c })))
   ];
   const activeCls = state.style === "semireal" ? "bg-rose-600 text-white border-rose-500" : "bg-indigo-600 text-white border-indigo-500";
   document.getElementById("filter-pills").innerHTML = pills.map(p => `
@@ -1030,6 +1281,7 @@ function getFilteredPrompts() {
     } else if (isUploadMenu()) {
       if (state.filter === "rate:성인" && !isAdultRated(item)) return false;
       if (state.filter === "rate:17+" && !(isSeventeenRated(item) && !isAdultRated(item))) return false;
+      if (state.filter === "rate:전연령" && (isAdultRated(item) || isSeventeenRated(item))) return false;
       if (state.filter.startsWith("group:") && item.group !== state.filter.slice(6)) return false;
       if (Object.hasOwn(SHOT_LABELS, state.filter) && item.shot !== state.filter) return false;
       if (state.filter.startsWith("cat:") && item.category !== state.filter.slice(4)) return false;
@@ -1237,8 +1489,9 @@ function renderPrompts() {
   }
 
   const blocks = groupUploadPrompts(list);
+  const header = isXMenu() ? renderXGroupHeader : renderUploadGroupHeader;
   grid.innerHTML = blocks
-    ? blocks.map(block => `${renderUploadGroupHeader(block)}${block.items.map(renderPromptCard).join("")}`).join("")
+    ? blocks.map(block => `${header(block)}${block.items.map(renderPromptCard).join("")}`).join("")
     : list.map(renderPromptCard).join("");
 }
 
@@ -1535,7 +1788,7 @@ function escapeHtml(str) {
 function renderAll() {
   const visibleStyles = getVisibleStyles();
   const navMap = isWallpaperPage() ? state.lastWallpaperSections : state.lastSections;
-  if (!visibleStyles.includes(state.style)) {
+  if (!visibleStyles.includes(state.style) && !isUploadMenu()) {
     state.style = visibleStyles[0];
     state.section = navMap[state.style];
     state.filter = "all";

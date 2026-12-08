@@ -1,4 +1,5 @@
-// 업로드용 통합 탭 카탈로그 — X 업로드용 · 크랙 업로드용 · 포스타입 업로드용.
+// 업로드 카탈로그 — X 업로드 · 크랙 · 포스타입. 세 용도는 각각 독립 메뉴이고, 이 파일은 그 카드만 담는다.
+// (화면에서 `업로드용`으로 묶는 헤더·서브메뉴는 2026-12-08 하리 님 지시로 없앴다.)
 //
 // 제목 규칙 (2026-12-07 세린 부장 확정): `[용도 · 화풍 · LoRA <강도>] 제목`
 //  - 용도: 포스타입 · X · 크랙
@@ -6,26 +7,23 @@
 //  - LoRA 강도: `CHECKPOINT_LORA_MATCHING.md` §1의 화풍별 첫 LoRA(화질·화풍 LoRA) 기본값만 쓴다.
 //    근거 없는 수치를 지어내지 않는다 — 아래 `UPLOAD_LORA_STRENGTH` 표가 유일한 기준이다.
 //
-// 포스타입 13장은 `products/postype-12cuts-for-gen.md`(포스타입 「12컷」 생성 시트)의 프롬프트를
+// 포스타입 25장은 `products/postype-12cuts-for-gen.md`(포스타입 「12컷」 생성 시트)의 프롬프트를
 // 한 글자도 바꾸지 않고 옮겼다. `description`은 같은 문서의 「포인트」·「팁」 원문이다.
-// 크랙 90장은 `collab/2026-12-07_크랙-B안-C안-v3.2-등록최종본.md`의 `{{img::}}` 슬롯 78개에
-// 엔딩 이미지 슬롯 12개(§B-5-4 6 + §C-5-4 6)를 더한 전량이다. 엔딩 12장만 `{{img::}}`가 아닌
-// 엔딩 화면 전용 필드라 규격이 2:3 세로(1,005×1,490) · 크롭 금지다.
-// v69(2026-12-08)에서 세 용도 모두에 17+와 성인(19+) 신작을 더했다 — 포스타입 17+ 4·성인 8,
-// 크랙 17+ 6·성인 12(2:3 세로 1,005×1,490 크롭 금지), X 17+ 8·성인 12. 신작 카드는
-// 화면에서 처음부터 함께 보이고, 상단 성인 포함 스위치로 19+만 걸러 볼 수 있다.
+// 크랙 108장은 `collab/2026-12-07_크랙-B안-C안-v3.2-등록최종본.md`의 `{{img::}}` 슬롯 78개에
+// 엔딩 이미지 슬롯 12개(§B-5-4 6 + §C-5-4 6)와 17+ 6·성인 12를 더한 전량이다.
 //
-// X 28장은 X 3·5·2계정·`@po00n77` 분석의 전신 비율 가드·입체 구도·광원 절을 적용한 신작이다
-// (로판·선화·애니 12장 + 반실사·실사 16장. 반실사·실사 16장 중 4장은 17세급으로,
-// `L4`/`L5` 태그와 긍정 가림 묘사를 달고 전연령 8장 사이에 간헐 배치한다.
-// v67(2026-12-08)에서 일일 트렌드 3장(`UP-X-IN09` 모텔방 1인칭 · `UP-X-IN10` 컴팩트 뷰티 ·
-// `UP-X-SR09` 지하철 승강장 크림슨 장갑)을 더해 X 업로드용은 31장(반실사 9 · 실사 10)이다.
-// 세 카드의 `description`에 포스타입 3단 문법(캐릭터 고정 / 취향껏 추가 1개 / 배경은 concept 문장으로 마무리)을 적었다.
+// X 60장(v71, 2026-12-08) — 하리 님 지시로 `영사실·세차장·노래방·피시방·1인 캐릭터` 같은 임의
+// 인물 프롬프트를 전부 걷어내고, **우리 화풍 모델·오리지널 캐릭터 + 애니·게임 캐릭터**만
+// 캐릭터별로 다시 썼다. 캐릭터 26명(우리 모델 12 + 애니·게임 14) 60컷, 화풍별 반실사 11 · 실사 8 ·
+// 로판웹툰체 8 · 카라선화 9 · 예쁜선화 8 · 색연필선화 7 · 애니메 9, 등급별 전연령 38 · 17+ 12 · 성인 10.
+// 인물 DNA는 `src/prompts.js`·`src/prompts-adult.js`에 이미 등록된 원문(단부루 태그 DNA / K2 자연어 DNA)만
+// 옮겼고, 원작 미성년 캐릭터는 성인 카탈로그 규칙대로 넣지 않았다. 카드 ID 접두가 곧 캐릭터 묶음이다
+// (`UP-X-KAFKA03` → `ch-kafka`).
 //
-// 수위: 포스타입·크랙은 전연령(잠금 문구·목선 가림 유지). X는 성민·화수 님 합의선
-// (은근한 상황·앞모습 가림·뒷모습 전체 노출·역바니걸까지) 안에서 쓰고,
+// 수위: 포스타입·크랙·X 전연령 카드는 잠금 문구·목선 가림을 유지한다. 17+와 성인(19+)은
+// 성민·화수 님 합의선(은근한 상황·앞모습 물리 가림·뒷모습 전체 노출·역바니걸까지) 안에서 쓰고,
 // 유두·성기의 직접 노출어는 어느 카드에도 넣지 않는다(CI `ADULT_GENITAL_FORBIDDEN`·`GENERAL_FORBIDDEN`).
-// X 17세급 4장은 §7-10대로 추상 잠금 문구 대신 수건·시트·팔·옷으로 가리는 긍정 묘사만 쓴다.
+
 
 // 화풍별 LoRA 기본 강도 (근거: CHECKPOINT_LORA_MATCHING.md §1 — 마스터피스/화풍 LoRA 기본값)
 const UPLOAD_LORA_STRENGTH = {
@@ -985,319 +983,597 @@ const UPLOAD_CRACK_CARDS = [
     // CRACK_CARDS_END
 ];
 
+// ── X 업로드용 (2026-12-08 전면 교체) ─────────────────────────────────────────
+// 하리 님 지시: `@kiro_anime_art`에 하루 6번 올리는 실제 업로드용. `영사실·세차장·노래방·피시방`
+// 같은 임의 인물 프롬프트를 모두 걷어내고, **우리 화풍 모델·오리지널 캐릭터 + 애니·게임 캐릭터**만
+// 캐릭터별로 묶는다. 카드 본문의 인물 DNA는 `src/prompts.js`·`src/prompts-adult.js`에 이미 등록된
+// 원문만 그대로 옮겼고, 없는 캐릭터는 만들지 않았다(원작 미성년 캐릭터 제외).
+//
+// 화풍 헤더·테일은 `PROMPT_WRITING_RULES.md` §6·§14와 `CHECKPOINT_LORA_MATCHING.md` §1 그대로다.
+// 업로드용 카드는 `buildFullPrompt()`가 화풍 접두사를 덧붙이지 않으므로(PROMPT_WRITING_RULES §14),
+// 카드 `body` 안에 화풍별 공식 헤더와 테일이 직접 들어가야 한다.
+const X_PHOTO_HEAD = "Photorealistic editorial photograph, shot on a full-frame body with a 55mm lens at f/2, natural skin texture with visible pores, fine grain.";
+const X_ANIME_HEAD = "anime illustration of ";
+const X_ANIME_TAIL = "no 3D look, -text, -watermark.";
+const X_LOCK = "Tasteful non-explicit framing, every garment stays fully in place and opaque.";
+const X_NECK = "Modest neckline with the chest fully covered, no visible cleavage.";
+const X_NOTEXT = "No lettering appears anywhere in the frame.";
+const X_PROP = "Her proportions are 7.5 heads tall with a natural head size.";
+
+// 우리 화풍 모델·오리지널 캐릭터 DNA — `src/prompts.js`·`src/prompts-adult.js` 원문.
+const X_SERA_DNA = "an early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings";
+const X_RIN_DNA = "a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, an athletic hourglass figure with a full bust and a defined waist";
+const X_SENA_DNA = "Sena, a 24-year-old woman with a short layered peach-pink bob, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, a narrow waist and glossy pastel lemon-yellow manicured nails";
+const X_AO_DNA = "Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, a curvy voluptuous figure with a large heavy bust, a narrow waist and a glamorous hourglass silhouette";
+const X_SION_DNA = "Sion, a calm reserved early-20s woman, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, a curvy voluptuous figure with a large heavy bust, a narrow waist, wide hips and a soft glamorous hourglass silhouette";
+const X_MINTY_DNA = "Minty, a playful mischievous early-20s adult woman, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, a slender build";
+const X_KIRA_DNA = "a mature mid-20s alluring woman with tall slender hourglass proportions, a voluptuous curvy figure, a large bust, a slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, a sharp defined jawline and hypnotic crimson-red eyes";
+const X_NOA_DNA = "a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, a curvy figure with a full bust and a narrow waist";
+const X_EVE_DNA = "Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs";
+const X_NOEL_DNA = "Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons";
+const X_HAYUN_DNA = "Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist";
+const X_DAIN_DNA = "Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, a slim waist, slim hips and long lean legs";
+
+// 애니·게임 캐릭터 DNA — `src/prompts.js`·`src/prompts-adult.js`의 태그 원문(단부루 표기 그대로).
+const X_KAFKA_TAG = "kafka \\(honkai: star rail\\), honkai: star rail, burgundy purple hair, magenta eyes, sunglasses on head";
+const X_RAIDEN_TAG = "raiden shogun, genshin impact, long braided purple hair, violet eyes, mole under eye, obi";
+const X_MAKIMA_TAG = "makima \\(chainsaw man\\), chainsaw man, red hair, braided ponytail, yellow ringed eyes";
+const X_YOR_TAG = "yor forger, spy x family, long straight black hair, red eyes, gold hairband";
+const X_ARLE_TAG = "arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils";
+const X_JANE_TAG = "jane doe \\(zenless zone zero\\), zenless zone zero, rat girl, small dark animal ears, ear piercing, short dark grey chin-length bob hair ending at her jaw, no long ponytail, no trailing hair ribbons, green eyes, choker, fingerless gloves, thin dark rat tail";
+const X_FRIEREN_TAG = "frieren, sousou no frieren, elf, pointy ears, white hair, twin tails, green eyes, white capelet, striped shirt";
+const X_AI_TAG = "hoshino ai, oshi no ko, long dark purple hair, magenta-violet eyes, star-shaped pupils, bunny hairclip, idol outfit";
+const X_N2B_TAG = "2b \\(nier:automata\\), nier:automata, short white hair, blindfold";
+const X_SHIROKO_TAG = "shiroko \\(blue archive\\), blue archive, wolf ears, short grey hair, side hairclip, clear natural cyan eyes, cyan halo";
+const X_JEANNE_TAG = "jeanne d'arc \\(alter\\) \\(fate\\), fate/grand order, short silver-white hair, golden-amber eyes, black headpiece";
+const X_MISATO_TAG = "katsuragi misato, neon genesis evangelion, long purple hair, brown eyes, silver cross necklace";
+
+// 애니메(Krea 2 Anime-tuned) 카드는 `anime illustration of ...` 자연어 DNA를 쓴다 — 같은 저장소의
+// K2 카드(`K2-MAKIMA04`·`K2-KAFKA-X01` 등)에 적힌 문장을 그대로 옮겼다.
+const X_KAFKA_NL = "Kafka from Honkai: Star Rail, an adult woman in her late twenties, long wavy purple hair falling past her waist, magenta eyes and a lazy half smile";
+const X_MAKIMA_NL = "Makima from Chainsaw Man, an adult woman with long red hair in a loose braid over one shoulder and pale yellow eyes with dark rings";
+const X_YOR_NL = "Yor Forger from Spy x Family, a graceful adult woman in her late twenties, her long straight black hair falling past her shoulder blades, soft side-swept bangs and deep red eyes";
+const X_JANE_NL = "Jane Doe from Zenless Zone Zero, an adult woman with long ash-grey hair, a pair of grey animal ears standing up from the top of her head and sharp red eyes";
+const X_MISATO_NL = "Katsuragi Misato from Neon Genesis Evangelion, an adult woman in her late twenties with long purple hair tied loosely at the nape of her neck, warm brown eyes and a small beauty mark beneath one eye";
+const X_TIFA_NL = "Tifa Lockhart from Final Fantasy VII, an adult woman with long dark brown hair falling down her back and deep red-brown eyes";
+const X_REZE_NL = "Reze from Chainsaw Man, an adult woman with dark purple hair gathered in a low bun, deep green eyes and a thin black choker with a small silver pull-pin ring";
+const X_N2B_NL = "2B from NieR:Automata, an adult woman with short white hair ending at her jaw, a straight fringe and pale grey eyes, no long ponytail and no trailing hair ribbons";
+
 const UPLOAD_X_CARDS = [
-    {
-      "id": "UP-X01",
-      "title": "[X · 로판웹툰체 · LoRA 0.9] X01 · 대연회장 계단의 백리스 드레스 뒷모습",
-      "category": "로판웹툰체",
-      "shot": "full",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "로판웹툰체", "뒷모습", "연회장", "드레스", "전신"],
-      "body": `${ROFAN_HEAD}a full-body view from the foot of a grand staircase in a candlelit ballroom, the camera a few steps back and below the first step so the whole flight rises behind her. ${X_NOBLE_DNA}, her hair caught in a low twist. She stands with her back to the viewer and her weight on one foot, one hand on the banister and her head turned just enough that her profile shows over her shoulder. She wears a floor-length slate-blue satin gown with a low back and long sleeves, its skirt pooling around both heels with a strip of marble floor beneath them. Tall windows and a chandelier blur above. low light from the upper left draws a long highlight down her spine and the satin. Tasteful non-explicit framing, every garment stays fully in place and opaque. no text. ${ROFAN_TAIL}`,
-      "description": "X 배포용 전신 카드입니다. 뒷모습 전체를 보여 주되 고개만 돌려 얼굴을 남겼습니다. 7.5등신과 natural head size를 넣어 원경에서도 비율이 무너지지 않게 했습니다."
-    },
-    {
-      "id": "UP-X02",
-      "title": "[X · 로판웹툰체 · LoRA 0.9] X02 · 비 오는 서재 창가의 남장 차림",
-      "category": "로판웹툰체",
-      "shot": "upper",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "로판웹툰체", "서재", "남장", "비", "편지"],
-      "body": `${ROFAN_HEAD}a three-quarter view inside a dark wood library on a rainy afternoon, the camera at her standing height a few paces away and framed from the top of her head to mid-thigh. ${X_NOBLE_DNA}, with a few loose strands worked free at her temple. She stands at a tall window with a letter held in both hands and her shoulders slightly turned, reading without looking up. She wears a tailored charcoal waistcoat over a white high-collared shirt buttoned to the throat, dark trousers and polished boots. Rain slides down the glass and shelves of books fall into shadow behind her. Cold grey daylight on her hands and face, a low fire warming the room behind. Tasteful non-explicit framing, every garment stays fully in place and opaque. no text. ${ROFAN_TAIL}`,
-      "description": "남장 차림은 단추를 목까지 채워 수위를 낮추고 실루엣으로만 당당함을 냅니다. 창가의 차가운 빛과 벽난로의 따뜻한 빛을 한 문장에 나눠 적었습니다."
-    },
-    {
-      "id": "UP-X03",
-      "title": "[X · 로판웹툰체 · LoRA 0.9] X03 · 눈 내리는 정원의 초록 망토 전신",
-      "category": "로판웹툰체",
-      "shot": "full",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "로판웹툰체", "겨울", "정원", "망토", "역광"],
-      "body": `${ROFAN_HEAD}a full-body shot in a snow-covered formal garden at dusk, the camera low and a few steps back so the hedges and the frozen fountain rise behind her. ${X_NOBLE_DNA}, snow settling in her hair. She walks toward the viewer with one gloved hand gathering a heavy deep-green wool cloak at her throat, the hem sweeping over the snow, both boots and a strip of trodden path visible beneath. Under the cloak she wears a high-necked black dress and dark gloves. Bare espalier trees and a stone bench line the path. Low winter sun behind her cuts a bright rim around her hood and shoulders while her face stays softly lit by snow bounce. Tasteful non-explicit framing, every garment stays fully in place and opaque. no text. ${ROFAN_TAIL}`,
-      "description": "겨울 전신은 역광으로 실루엣을 세우고 눈 반사광으로 얼굴을 살립니다. 망토 자락이 눈을 쓸게 해 걸음이 느껴지게 했습니다."
-    },
-    {
-      "id": "UP-X04",
-      "title": "[X · 로판웹툰체 · LoRA 0.9] X04 · 발코니 밤, 어깨에서 흘러내린 로브",
-      "category": "로판웹툰체",
-      "shot": "upper",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "로판웹툰체", "발코니", "밤", "로브"],
-      "body": `${ROFAN_HEAD}a three-quarter view on a stone balcony at night, the camera at her shoulder height and close enough to frame her from the hair to the hip, the balustrade and the dark garden beyond filling the right of the frame. ${X_NOBLE_DNA}, her hair hanging loose down her back. She leans one forearm on the balustrade and looks out over the garden, her chin lifted, a thin silk robe slipping from her right shoulder while an opaque ivory silk nightgown covers her from collarbone to wrist and throat. A single lantern burns at the far end of the balcony and night light falls across the stone. Cool night light on her shoulder, warm lantern glow on her cheek. Tasteful non-explicit framing, every garment stays fully in place and opaque. no text. ${ROFAN_TAIL}`,
-      "description": "어깨가 드러나는 컷은 안쪽에 불투명한 실크 나이트가운을 반드시 채워 가림을 유지했습니다. 달빛과 등불을 좌우로 나눠 입체를 만들었습니다."
-    },
-    {
-      "id": "UP-X05",
-      "title": "[X · 카라선화 · LoRA 1.5] X05 · 네온 골목의 가죽 재킷 전신",
-      "category": "카라선화",
-      "shot": "full",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "카라선화", "네온", "골목", "야경", "전신"],
-      "body": `${LINE_HEAD}, a full-body figure in a narrow back alley at night, the camera a few steps back and slightly low so the neon signs stack above her head. ${X_LINE_DNA}. She walks toward the viewer with her hands pushed into the pockets of a cropped black leather jacket, one hip forward, both boots and a strip of wet pavement beneath them. She wears the jacket over a grey cropped top that covers her fully, baggy cargo trousers and heavy boots. Layered signboards, a fire escape and a tangle of cables fill the alley behind her, and the wet ground repeats the neon in long vertical smears. Cyan sign light from the left, magenta from the right, a white highlight down one cheek. Tasteful non-explicit framing, every garment stays fully in place and opaque. no text, limited pop-art palette with explosive cyan and magenta accents.`,
-      "description": "네온 골목은 젖은 바닥의 세로 반사가 절반입니다. 7.5등신과 발끝 접지 문장을 넣어 원경 전신에서 다리가 떠다니지 않게 했습니다."
-    },
-    {
-      "id": "UP-X06",
-      "title": "[X · 카라선화 · LoRA 1.5] X06 · 옥상 난간의 역바니걸 뒷모습",
-      "category": "카라선화",
-      "shot": "full",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "카라선화", "옥상", "야경", "뒷모습", "역바니걸"],
-      "body": `${LINE_HEAD}, a full-body rear view on a rooftop at night, the camera set back at hip height so the whole skyline and the railing fit inside the frame. ${X_LINE_DNA}, the cuff catching the city light. She stands with her back to the viewer and one hand on the rooftop railing, her head turned a little to the side, her weight on her left leg, both heels and a strip of concrete beneath them. She wears a black satin bunnygirl bodysuit with a high-cut leg and a white collar bow, sheer black tights, white cuffs and a pair of tall bunny ears on a headband, her back bare from shoulder to waist. Glowing towers and traffic stack behind the railing, and a helicopter light crosses the sky. Cold blue city glow on her back, warm sodium light along one arm. Tasteful non-explicit framing, every garment stays fully in place and opaque. no text, limited pop-art palette with explosive electric-blue accents.`,
-      "description": "역바니걸 컷은 뒷모습 전체 노출로만 수위를 냈습니다. 앞가슴은 프레임 밖이고, 유두·성기 노출 어휘는 본문에 한 줄도 넣지 않았습니다."
-    },
-    {
-      "id": "UP-X07",
-      "title": "[X · 카라선화 · LoRA 1.5] X07 · 댄스 스튜디오 거울 앞 로우앵글",
-      "category": "카라선화",
-      "shot": "full",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "카라선화", "스튜디오", "거울", "로우앵글", "전신"],
-      "body": `${LINE_HEAD}, a full-body shot in an empty dance studio, the camera low near the floor and tipped up while a wall of mirrors doubles the room behind her. ${X_LINE_DNA}. She stands with her weight on her right leg and one arm lifted above her head, her reflection showing the line of her back, both feet bare on the wooden floor with a strip of floor visible beneath them. She wears a fitted black cropped long-sleeve top that covers her fully, grey leggings and leg warmers pushed down at the ankle. A barre runs along the mirrored wall and a bench with a towel sits at the edge of frame. Cool north light from the tall windows, a faint warm reflection on the floorboards. Tasteful non-explicit framing, every garment stays fully in place and opaque. no text, limited pop-art palette with explosive ice-blue accents.`,
-      "description": "거울이 있는 컷은 반사 속 인물을 문장으로 따로 지정해야 얼굴이 두 번 그려지지 않습니다. 카메라를 바닥 가까이 두어 다리 길이를 살렸습니다."
-    },
-    {
-      "id": "UP-X08",
-      "title": "[X · 예쁜선화 · LoRA 0.9] X08 · 흰 배경, 크림슨 우산 전신",
-      "category": "예쁜선화",
-      "shot": "full",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "예쁜선화", "우산", "순백배경", "전신"],
-      "body": `${PRETTY_HEAD}, a young woman standing alone on a blank white page. ${X_PRETTY_DNA}. Full body from head to toe, the camera at chest height a few steps away, both shoes and a short pencil-drawn floor line beneath them. She holds a crimson paper umbrella open over one shoulder with both hands on the handle, her weight on one foot and her chin turned toward the viewer. She wears a high-necked black long-sleeve dress with a pleated skirt that hides her legs to the ankle, and low black shoes. No background objects, only a few loose ink accent strokes around the umbrella. The only colour on the page is the umbrella and the hairpin in the same crimson. Tasteful non-explicit framing, every garment stays fully in place and opaque. no text. ${PRETTY_TAIL}`,
-      "description": "순백 배경 전신은 발밑 선 한 줄로 서 있는 자리를 만듭니다. 포인트 컬러를 우산과 머리핀 두 곳에만 써서 한 장의 인상이 선명해집니다."
-    },
-    {
-      "id": "UP-X09",
-      "title": "[X · 예쁜선화 · LoRA 0.9] X09 · 벚꽃 아래 앉은 상반신",
-      "category": "예쁜선화",
-      "shot": "upper",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "예쁜선화", "벚꽃", "앉은자세", "상반신"],
-      "body": `${PRETTY_HEAD}, a young woman seated on a low stone step under a cherry tree. ${X_PRETTY_DNA}. Framed from the top of her head to her knees, the camera at her seated eye height a step away, her hands folded around a paper cup in her lap. She wears a black high-necked long-sleeve top under a light cardigan that stays closed, and a pleated skirt spread over the step. Bare branches and a few drawn petals cross the white page behind her head, with no ground line. Pale spring light suggested by the white space and a single crimson petal falling past her shoulder. Tasteful non-explicit framing, every garment stays fully in place and opaque. no text. ${PRETTY_TAIL}`,
-      "description": "앉은 상반신은 무릎 위치를 프레임 아래 끝으로 잡아야 자세가 무너지지 않습니다. 벚꽃은 꽃잎 몇 점만 남기고 배경을 비웠습니다."
-    },
-    {
-      "id": "UP-X10",
-      "title": "[X · 색연필선화 · LoRA 1.0] X10 · 카페 창가의 파스텔 전신",
-      "category": "색연필선화",
-      "shot": "full",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "색연필선화", "카페", "창가", "파스텔", "전신"],
-      "body": `${COLOR_HEAD} a young woman standing at a cafe window. ${X_COLOR_DNA}. Full body from head to shoes, the camera at her chest height a few steps back, both sneakers and a strip of tiled floor beneath them. She holds a takeaway cup in one hand and a canvas tote on the other shoulder, her weight on one hip and her head tilted toward the glass. She wears an oversized cream knit sweater over a collared shirt, a soft blue midi skirt and white sneakers. The cafe interior is drawn in pale pencil blocks, the window frame and a row of cups kept loose, and pastel washes of butter yellow and dusty blue sit only on her sweater and skirt. Warm morning light through the glass in soft diagonal bands. Tasteful non-explicit framing, every garment stays fully in place and opaque. no text. ${COLOR_TAIL}`,
-      "description": "색연필 카드는 종이 결을 살리는 것이 핵심입니다. 배경을 연필 블록으로만 두고 인물의 옷에만 파스텔을 칠해 시선이 인물에 머물게 했습니다."
-    },
-    {
-      "id": "UP-X11",
-      "title": "[X · 색연필선화 · LoRA 1.0] X11 · 비 오는 길, 옆모습 전신",
-      "category": "색연필선화",
-      "shot": "full",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "색연필선화", "비", "우산", "옆모습", "전신"],
-      "body": `${COLOR_HEAD} a young woman walking along a wet street in the rain, seen from the side. ${X_COLOR_DNA}, her bob tucked behind one ear and her glasses blurred by drops. Head to boots with room to spare, the lens waits across the street at waist height, her boots and a strip of pavement inside the bottom of the frame. She holds a clear plastic umbrella low over her head with one hand and hugs a paper bag to her chest with the other, her coat collar turned up. She wears a long oatmeal trench coat buttoned to the throat over a rust knit, dark trousers and boots. The street is drawn in loose pencil blocks with a few pastel washes of rust and slate, and rain is suggested by thin diagonal strokes. Cold grey light from the sky, one warm shop glow in the distance. Tasteful non-explicit framing, every garment stays fully in place and opaque. no text. ${COLOR_TAIL}`,
-      "description": "옆모습 전신은 보폭을 적어야 걷는 그림이 됩니다. 투명 우산을 낮게 들게 해 얼굴이 가려지지 않으면서 비의 결이 살아납니다."
-    },
-    {
-      "id": "UP-X12",
-      "title": "[X · 애니메 · LoRA 0.5] X12 · 옥상 수영장, 별빛과 네온의 와이드",
-      "category": "애니메",
-      "shot": "wide",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "애니메", "옥상", "수영장", "야경", "와이드"],
-      "body": `anime illustration of a rooftop pool at night with the city glowing beyond it, the camera pulled back and set low at the water's edge so the whole pool and the skyline fit in one vertical frame. ${X_ANIME_DNA}. She sits on the pool's tiled rim with both feet in the water and her palms flat on the tiles behind her, her shoulders turned three-quarters toward the viewer. She wears a high-necked dark one-piece swimsuit that covers her fully, a thin gold anklet and nothing else, the wet tiles reflecting her legs. Neon towers, a plane crossing the sky and a bar of underwater lights fill the background. Cyan pool light from below, magenta neon from the city, star reflections on the water. Tasteful non-explicit framing, every garment stays fully in place and opaque. Dazzling rim lighting from the city behind her, no 3D look, -text, -watermark.`,
-      "description": "애니메 카드는 -text와 no 3D look으로 마감합니다. 수영장 조명을 아래에서 올려 물빛이 턱과 어깨에 닿게 한 것이 이 컷의 핵심입니다."
-    },
-    {
-      "id": "UP-X-SR01",
-      "title": "[X · 반실사 · LoRA 1.3] 01 · 영사실 — 필름을 거는 손",
-      "category": "반실사",
-      "shot": "upper",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "반실사", "전연령"],
-      "body": "Semi-realistic anime fashion editorial with fine skin texture, soft film grain and gentle halation. A red work lamp screwed to the wall is the only light, staining the bench, her forearms and the stacked reels crimson. The camera sits level with her sternum two paces back, cropping from her hairline to under her ribs with the rewind bench edge cutting the bottom. A woman of about thirty with a short black bob pushed behind the ear on the viewer's right, damp strands at her temple, grey eyes, clear matte skin sheened by the warm air, and a calm, absorbed face. She wears a fine-gauge charcoal turtleneck knit with no rib or cable pattern under a black canvas apron knotted at her waist, and exactly one silver ring catching the red light on her right hand. A strip of 35mm film runs from the projector gate through her right fingers into a take-up reel on her left, and she leans in to read the frame, her shoulders turned three-quarters to the lens while her chin dips. Above her the projector ticks and a thin beam escapes the porthole onto the dark cinema, splicing tape and scissors sit squared on the bench, and the red light draws a bright edge along her jaw and the apron strap. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. No lettering appears anywhere in the frame.",
-      "description": "X에서 저장이 붙는 단색 조명 컷입니다. 붉은 작업등 한 등만 쓰면 색이 흔들리지 않고, 세로 크롭에서는 리와인드 벤치 앞단을 화면 아래에 남겨 필름을 잡은 손이 잘리지 않게 잡으세요. 태그 추천: 반실사, AI일러스트, 프롬프트공유."
-    },
-    {
-      "id": "UP-X-SR02",
-      "title": "[X · 반실사 · LoRA 1.3] 02 · 새벽 셀프 세차장 — 물안개 속 전신",
-      "category": "반실사",
-      "shot": "full",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "반실사", "전연령"],
-      "body": "Semi-realistic anime fashion editorial with fine skin texture, mild grain and a cool cast. Fluorescent tubes run across the bay ceiling and a cold dawn sky leaks past the open shutter, so the key comes from above and a soft blue fill climbs off the street. The camera waits on a raised concrete ledge beside the pressure-washer stand above her eye line and tilted gently down, keeping her whole standing figure in frame with air above her hair and both boots planted on the wet floor. A woman of twenty-five, her wet black hair combed back off her face, dark eyes, clear matte skin beaded with water along the jaw, and a tired smile. Her proportions are 7.5 heads tall with a natural head size. She wears a navy cotton coverall with the sleeves knotted around her waist over a white ribbed tank, black rubber boots laced to the ankle, exactly one grey towel over her left shoulder, and her right hand closed on the pressure-washer wand. She stands with her weight on her left boot, her face tipped up into the mist. Fine spray turns each tube into a white halo, foam streaks the tiles, parked cars sit dark beyond the shutter, and her shadow pools short beneath her soles. Cool blue-grey palette with one amber bulb on the far wall. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. No lettering appears anywhere in the frame.",
-      "description": "전신 컷이라 7.5 heads tall 비율 가드와 부츠 접지를 함께 적어 다리 길이와 발이 무너지지 않게 했습니다. 물안개가 광원을 받아 배경을 지워 주니 세로 2:3에서 인물이 또렷하게 남습니다. 태그 추천: 반실사, AI일러스트, 프롬프트공유."
-    },
-    {
-      "id": "UP-X-SR03",
-      "title": "[X · 반실사 · LoRA 1.3] 03 · 노래방 복도 — 문이 열리는 순간",
-      "category": "반실사",
-      "shot": "upper",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "반실사", "전연령"],
-      "body": "Semi-realistic anime fashion editorial with fine skin texture, soft grain and a faint bloom around the light sources. A magenta and cyan neon strip runs the length of the corridor ceiling and drops colored spill across one cheek, while the open doorway throws a long warm patch down the carpet. The camera stands at eye height in the hall a step and a half back, cropping at her hairline above and at her waist below, with the door frame standing in the viewer's left of the picture. A woman of about twenty-four with a long dark-brown ponytail pulled over one shoulder, blunt bangs, amber eyes, clear skin at a natural finish, and a laugh that squeezes her eyes shut. She wears a black leather jacket over a fitted white tee tucked into straight black trousers, exactly two small silver hoops in her left ear, and a microphone held loosely in her right hand with its cord trailing back into the room. Her left palm is flat on the door panel as she leans her shoulder into the gap. Beyond her a small singing room glows green and pink around a low table and a half-finished pitcher, the hall carpet runs dark red underfoot, and the neon lands as one thin bright line along the shoulder of her jacket. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. No lettering appears anywhere in the frame.",
-      "description": "네온 두 색을 얼굴 한쪽과 복도 바닥에 나눠 떨어뜨리는 구성입니다. 문틀을 화면 왼쪽에 세우면 시선이 얼굴로 모이고, 어두운 복도가 배경 글자를 자연스럽게 지워 줍니다. 태그 추천: 반실사, AI일러스트, 프롬프트공유."
-    },
-    {
-      "id": "UP-X-SR04",
-      "title": "[X · 반실사 · LoRA 1.3] 04 · 피시방 — 모니터 불빛 클로즈업",
-      "category": "반실사",
-      "shot": "closeup",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "반실사", "전연령"],
-      "body": "Semi-realistic anime fashion editorial with fine skin texture, a light grain and a soft focus falloff. The only strong source is the glow of a monitor just below her face, its light climbing her throat and picking out the fine hairs at her temple, with one warm desk lamp far down the row behind her. The camera is close, level with her eyes, and holds a tight crop, her hairline at the top edge and her collarbone at the bottom, while the monitor's top edge sits soft in the foreground. A woman of about twenty-seven, dark hair clipped back in a loose half-up style, dark eyes rimmed blue from below, clear matte skin, and a focused face whose brows are barely uneven, one lifted a fraction. She wears an oversized grey hoodie with the hood down over a black high-neck top, a thin silver chain at her throat, and exactly one headset looped around her neck with the earcups turned inward. Her hands stay out of frame; her chin rests on her wrist at the bottom edge and her eyes track across the screen. Rows of monitors behind her dissolve into blue rectangles and empty chairs, a canned drink and a crumpled snack bag sit squared beside the keyboard, and dust drifts through the light spilling off the screen. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. No lettering appears anywhere in the frame.",
-      "description": "모니터 아래에서 올라오는 차가운 빛 하나로 얼굴을 만드는 클로즈업입니다. 손을 프레임 밖에 두면 손가락 뭉개짐을 피할 수 있고, 눈썹을 아주 살짝 비대칭으로 적으면 표정이 살아납니다. 태그 추천: 반실사, AI일러스트, 프롬프트공유."
-    },
-    {
-      "id": "UP-X-SR05",
-      "title": "[X · 반실사 · LoRA 1.3] 05 · 호텔 창가 — 새틴 슈미즈와 얇은 커튼 빛",
-      "category": "반실사",
-      "shot": "upper",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "반실사", "17세급", "L4", "유혹구도"],
-      "body": "Semi-realistic anime fashion editorial with fine skin texture, soft grain and a warm haze across the highlights. Late afternoon sun comes through a sheer curtain on the left and lays a soft band of light over her shoulder and collarbone, while the room behind her keeps its cool shade. The camera waits just above her eye line and a little to one side, the frame closing at her hairline and at mid-thigh, with the curtain's edge crossing the viewer's right. A woman of about twenty-nine with long loose chestnut waves spilling over one shoulder, hazel eyes, clear skin with a soft sheen along the collarbone, and a level, unreadable gaze turned to the lens. She wears a black satin chemise with thin straps and a lace edge at the neckline, its hem resting at mid-thigh, and exactly one thin gold bracelet on her left wrist. She stands with her weight on one hip, her right hand drawing the curtain back a hand's width and her left palm flat against the window frame. Past the glass the city is a pale wash of rooftops and haze, the bed and a single lamp fall away behind her, and her shadow stretches long over the carpet. Warm skin against a cool grey room. No lettering appears anywhere in the frame.",
-      "description": "17세급(L4) 컷입니다. 란제리가 가장 바깥 옷인 구도라 커튼을 잡은 손 하나로 시선을 옮기고, 창밖을 밝게 날려 배경을 단순화했습니다. 세로 크롭 시 무릎 위에서 끊으면 실루엣이 가장 안정적입니다. 태그 추천: 반실사, AI일러스트, 프롬프트공유."
-    },
-    {
-      "id": "UP-X-SR06",
-      "title": "[X · 반실사 · LoRA 1.3] 06 · 여관 욕실 — 김 서린 창가",
-      "category": "반실사",
-      "shot": "upper",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "반실사", "17세급", "L5", "유혹구도"],
-      "body": "Semi-realistic anime fashion editorial with fine skin texture, light grain and a soft bloom from the steam. A warm bulb over the basin and the cold grey of the frosted window split the light between them, and the steam takes the hard edge off everything in the small room. The camera holds chest height at the doorway, cropping from her hairline to mid-thigh, and the fogged window behind her keeps only the shape of one shoulder and a blur of hair. A woman of about twenty-five with wet dark hair slicked back, water still running from the ends onto her shoulder, dark eyes, clear skin flushed warm at the cheeks, and a quiet, tired face with her eyes lowered to the basin. A white bath towel is wrapped from under her arms to mid-thigh and tucked firmly at the front, and a smaller towel is folded in her right hand against her collarbone. Her left hand is braced flat on the chipped tile ledge as she stands at the basin. Steam curls against the ceiling and beads along the brass tap, a folded robe hangs on the hook by the door, and the warm bulb in the wet floor is the only color in the room. No lettering appears anywhere in the frame.",
-      "description": "17세급(L5) 컷입니다. 수건이 어깨 아래에서 허벅지 중간까지 온다는 범위를 못 박고, 김이 낀 창에는 어깨와 머리만 비치게 적어 반사 사고를 막았습니다. 김과 타일이 배경을 지워 주니 세로 화면에서 인물만 남습니다. 태그 추천: 반실사, AI일러스트, 프롬프트공유."
-    },
-    {
-      "id": "UP-X-SR07",
-      "title": "[X · 반실사 · LoRA 1.3] 07 · 12월 야시장 — 플래시 직광 3/4",
-      "category": "반실사",
-      "shot": "upper",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "반실사", "전연령"],
-      "body": "Semi-realistic anime fashion editorial with fine skin texture, mild grain and a hot bloom right where the flash lands. A phone flash fires straight at her from the lens and sets a hard white pool on her face and collar, while the market lane behind her keeps a warm string of bulbs far out of focus. The camera is held at chest height an arm's length away, the frame closing at her hairline above and her waist below, with a stall's striped canopy cutting into the viewer's left corner. A woman of about twenty-eight with long dark waves tucked behind both ears, a small silver hoop on the viewer's right, grey eyes, clear skin with a cold flush across the nose, and a level look down her nose at the lens with her chin lifted a fraction. She wears a black cashmere roll-neck under a charcoal wool coat that hangs open but stays on both shoulders, its collar turned up, and exactly one thin gold ring on her right hand closed around a paper cup of hot chocolate, the steam drifting across her jaw. Behind her the winter market runs away in bokeh, a wooden stall stacked with jars, a sagging line of warm bulbs above the lane, her breath faint in the cold. Hard flash against warm bulbs, crisp edge on the coat. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. No lettering appears anywhere in the frame.",
-      "description": "오늘 #ai모델 그리드의 야간 크리스마스 컷과 @fit_aitana의 직광 플래시를 그대로 옮긴 구성입니다. 플래시를 렌즈 위치에 두고 배경 불빛은 전부 보케로 날리면, 어두운 거리에서도 얼굴만 또렷하게 남습니다. 턱을 살짝 들고 아래로 내려다보는 시선이 이 계열의 표정 포인트입니다. 태그 추천: 반실사, AI일러스트, 프롬프트공유."
-    },
-    {
-      "id": "UP-X-SR08",
-      "title": "[X · 반실사 · LoRA 1.3] 08 · 소파에 기대 — 위에서 내려다본 얼굴 클로즈업",
-      "category": "반실사",
-      "shot": "closeup",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "반실사", "전연령"],
-      "body": "Semi-realistic anime fashion editorial with fine skin texture, soft grain and a gentle falloff around her face. Grey daylight drops from a tall window behind and above her and wraps her forehead and cheekbones, with the room falling away dark at the edges. The lens is directly above her face, a hand's width from her forehead and tilted straight down, holding a tight frame from her hairline to her collarbone and cutting her shoulders at both sides. A woman of about twenty-five with a copper bob fanned out across the cushion, freckles over the bridge of her nose, hazel eyes open and looking up into the lens, both eyes clearly visible, clear matte skin, and a small, unhurried smile. She lies back over the arm of a deep cream sofa with her head tipped back on the cushion, one hand tucked behind her head and the other resting across her ribs on the folded sleeve of an oversized oatmeal knit. Snow light fills the tall window above her, a radiator and a stack of magazines sit out of focus beyond the sofa, the ceiling drops away at the top edge, and a strand of hair lifts across her cheek. Cool window white with one warm lamp far behind. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. No lettering appears anywhere in the frame.",
-      "description": "오늘 #ai모델 그리드에서 반응이 좋았던 '정수리 위에서 내려다보는' 각도를 얼굴 클로즈업으로 바꾼 컷입니다. 카메라를 이마 바로 위에 두고 수직으로 내리면 배경이 저절로 지워지고, 눈을 위로 뜨게 해 두 눈이 살아 있게 적는 것이 핵심입니다. 세로 2:3에서 턱과 목선이 길게 빠집니다. 태그 추천: 반실사, AI일러스트, 프롬프트공유."
-    },
-    {
-      "id": "UP-X-IN01",
-      "title": "[X · 실사 · LoRA 0.7] 01 · 지하 주차장 경사로 — 헤드라이트 역광",
-      "category": "실사",
-      "shot": "upper",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "실사", "전연령"],
-      "body": "Photorealistic editorial photograph, shot on a full-frame body with a 35mm lens wide open at f/2.8, natural skin texture with visible pores, fine baby hairs and a little uneven tone, no plastic smoothing. A car's headlights behind her rim her in warm white against a cold fluorescent ceiling, and the beam falls away into the shadow of the ramp. The camera holds chest height a few paces down the slope, cropping at her hairline and at her waist, with a yellow edge stripe running away behind her hip. A woman of about thirty with dark hair in a low knot and loose strands at the nape, dark eyes, and exactly one small silver stud on the viewer's left nostril. She is in a long charcoal wool coat buttoned to the neck over a black turtleneck, a canvas tote on her shoulder, a set of car keys held in her right hand with the fob between two fingers. She stops mid-step and turns her head back over her shoulder, both eyes clearly visible, the hem of the coat swinging at her calf. Concrete columns recede into shadow, a bare bulb burns above an empty bay, and a damp patch under a leaking pipe mirrors the ceiling in long streaks. Cool grey palette with the one warm note of the headlights. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. No lettering appears anywhere in the frame.",
-      "description": "역광 림라이트로 어두운 주차장에서 인물 테두리만 살리는 실사 컷입니다. 코트를 목까지 채운 안감(터틀넥)을 명시해 이너가 임의로 생기지 않게 했고, 뒤돌아보기에서는 두 눈이 보이도록 적었습니다. 태그 추천: 실사, AI사진, 프롬프트공유."
-    },
-    {
-      "id": "UP-X-IN02",
-      "title": "[X · 실사 · LoRA 0.7] 02 · 해질녘 스케이트 공원 — 긴 그림자 전신",
-      "category": "실사",
-      "shot": "full",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "실사", "전연령"],
-      "body": "Photorealistic editorial photograph, shot on a full-frame body with a 24mm lens at f/4, natural skin texture with visible pores, no plastic smoothing. The sun sits low behind the bowl and throws a warm haze across the whole park. The camera is up on the walkway above her eye line and tilted gently down, holding her full figure inside the frame, head to shoes, with the bowl's curved lip and scuffed concrete spreading out below both sneakers. A woman of about twenty-eight with sun-bleached brown hair in a messy braid, freckles across the nose, and a squint of a smile. Her proportions are 7.5 heads tall with a natural head size. She wears a faded olive windbreaker over a white tee, wide black skate trousers and worn canvas sneakers, and exactly one board tucked under her right arm with the wheels turned out. She steps toward the camera with her weight rolling onto her right shoe, her free hand shading her eyes. Two skaters blur past the far ramp, a chain-link fence and a line of poplars stand against the orange sky, and her shadow stretches long and thin over the concrete. Photographic grading, warm highlights, deep shadows, a little grain. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. No lettering appears anywhere in the frame.",
-      "description": "해질녘 역광 전신입니다. 7.5 heads tall과 양발 접지를 함께 적어 다리와 신발이 무너지지 않게 했고, 하이앵글이라 넓은 콘크리트가 화면 아래를 채웁니다. 태그 추천: 실사, AI사진, 프롬프트공유."
-    },
-    {
-      "id": "UP-X-IN03",
-      "title": "[X · 실사 · LoRA 0.7] 03 · 꽃집 새벽 — 냉장 진열대 앞 클로즈업",
-      "category": "실사",
-      "shot": "closeup",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "실사", "전연령"],
-      "body": "Photorealistic beauty editorial photograph, shot on a full-frame body with an 85mm lens at f/1.8, natural skin texture with visible pores and fine downy hair, no heavy retouching. The cold white of a flower cooler glows at the left of the frame and a single warm shop lamp sits behind her shoulder, so one cheek takes blue and the other amber. The camera is close and level with her eyes and holds head and shoulders only, with the rim of a steel bucket soft at the bottom of frame. A woman of about thirty-two, dark hair tied low with a few strands stuck to her damp temple, brown eyes, and a soft, tired smile. She is in a moss-green canvas apron over a grey long-sleeve tee with the sleeves pushed to the elbow, a bead of condensation running down her forearm. Her hands stay out of frame below, and she turns her face toward the cooler with her eyes half closed against the cold. Water runs down the cooler glass, white ranunculus and pale eucalyptus crowd behind it, and a fine mist hangs in the cold air around her jaw. Cool white against warm amber, shallow depth of field. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. No lettering appears anywhere in the frame.",
-      "description": "실사 클로즈업은 피부 결이 전부입니다. visible pores와 fine downy hair, 냉장고 유리에 맺힌 물방울과 찬 공기의 미세한 김을 함께 적으면 밀랍 피부를 피할 수 있고, 차가운 흰빛과 따뜻한 앰버를 좌우로 나누면 얼굴 윤곽이 살아납니다. 태그 추천: 실사, AI사진, 프롬프트공유."
-    },
-    {
-      "id": "UP-X-IN04",
-      "title": "[X · 실사 · LoRA 0.7] 04 · 다리 아래 — 콘크리트 교각과 강바람",
-      "category": "실사",
-      "shot": "upper",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "실사", "전연령"],
-      "body": "Photorealistic editorial photograph, shot on a full-frame body with a 50mm lens at f/2, natural skin texture with visible pores, no plastic smoothing. Flat overcast light bounces off the water and fills the underside of the bridge evenly, so no hard shadow crosses her face. The camera holds eye height a few paces back, cropping from her hairline to her waist, with a concrete pier rising behind one shoulder and the river's grey band cutting the frame low. A woman of about twenty-seven with short black hair blown across the forehead, dark eyes, clear skin with a cold flush at the cheeks, and a direct, steady look at the lens. She wears an oversized grey wool blazer over a black crew-neck knit, loose black trousers and a single rust-red scarf knotted at her throat, both hands pushed deep into her pockets, a thin silver earring on the viewer's right. One shoulder rests against the pier, her chin lifted into the wind and her hair lifting off her collar. The bridge's steel girders repeat overhead into the distance, gulls wheel past the far bank, and the water below is dull pewter, its ripples breaking between the piers. Muted grey palette with one rust-red note. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. No lettering appears anywhere in the frame.",
-      "description": "흐린 날 물빛을 반사광으로 쓰는 컷입니다. 스팟컬러를 스카프 한 곳에만 두면 회색 화면에서 시선이 얼굴로 돌아오고, 교각을 등지게 하면 인물이 배경에서 분리됩니다. 태그 추천: 실사, AI사진, 프롬프트공유."
-    },
-    {
-      "id": "UP-X-IN05",
-      "title": "[X · 실사 · LoRA 0.7] 05 · 비 오는 밤 창가 — 남자 셔츠와 새틴 브라",
-      "category": "실사",
-      "shot": "upper",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "실사", "17세급", "L4", "유혹구도"],
-      "body": "Photorealistic editorial photograph, shot on a full-frame body with a 50mm lens at f/1.4, natural skin texture with visible pores, fine grain, no plastic smoothing. Streetlight and shop neon from the rain-wet street below climb through the glass in broken blue and orange. The camera holds chest height across the room and crops from just above her head down to one hip, with the wet pane behind her softening the city into color. A woman of about twenty-nine with damp auburn hair pushed back off her face, green eyes, fair skin with a faint flush at the cheeks, and a slow, knowing look toward the lens. She is in an oversized white dress shirt worn open over a black satin bra covering her bust, the sleeves hanging past her wrists, a thin silver chain at her throat. Her back is to the glass and one shoulder is dropped, her right hand holding the shirt's collar closed at her chest. Rain runs down the pane in long threads and turns the streetlights into vertical streaks, a cold radiator and a drying umbrella stand in the dark beside her, and the wet light catches along her shoulder. Cool blue shadows against warm skin. No lettering appears anywhere in the frame.",
-      "description": "17세급(L4) 실사 컷입니다. 열린 셔츠 아래 새틴 브라가 가슴을 덮는다는 문장을 같은 절에 붙였고, 한 손으로 깃을 여미는 동작이 가림을 한 번 더 잡아 줍니다. 비 오는 밤은 조명이 많아 배경이 지저분해지니 창을 화면 전체로 두지 마세요. 태그 추천: 실사, AI사진, 프롬프트공유."
-    },
-    {
-      "id": "UP-X-IN06",
-      "title": "[X · 실사 · LoRA 0.7] 06 · 다락방 — 시트를 끌어올린 오후",
-      "category": "실사",
-      "shot": "upper",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "실사", "17세급", "L5", "유혹구도"],
-      "body": "Photorealistic editorial photograph, shot on a full-frame body with a 35mm lens at f/2, natural skin texture with visible pores, no plastic smoothing. Hard afternoon sun comes through a dormer window and lays a bright parallelogram across the floorboards and the edge of the mattress. The camera holds eye height from the low end of the room and crops at her hairline and at mid-calf, with the sloped ceiling cutting the top corner of the frame. A woman of twenty-six or so, her long dark hair loose and a little tangled, brown eyes, clear skin with a faint pillow crease still on one cheek, and a sleepy, unguarded face. A white bedsheet is drawn up over her chest and falls to her knees, and her bare shoulders are the only skin above the fabric. She sits on a low mattress with both knees drawn up under the sheet. Her arms are crossed over her chest holding the fabric in place, and her chin rests on her wrist. Dust turns slowly in the beam, a stack of books and a small fan sit on the boards at the edge of the light, and the sheet glows white along its fold. Warm white sunlight with cool shadow in the corners. No lettering appears anywhere in the frame.",
-      "description": "17세급(L5) 컷입니다. 시트가 가슴을 덮고 무릎까지 내려온다는 범위를 문장으로 못 박고, 팔을 포갠 자세로 한 번 더 고정했습니다. 오후 햇빛의 사선과 먼지가 배경을 대신하니 벽지·소품은 최소로 두세요. 태그 추천: 실사, AI사진, 프롬프트공유."
-    },
-    {
-      "id": "UP-X-IN07",
-      "title": "[X · 실사 · LoRA 0.7] 07 · 겨울 오후 벽돌담 앞 — 카멜 코트 전신",
-      "category": "실사",
-      "shot": "full",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "실사", "전연령"],
-      "body": "Photorealistic editorial photograph, shot on a full-frame body with a 50mm lens at f/2, natural skin texture with visible pores and a little uneven tone, no plastic smoothing. Low winter sun rakes in from the left and lays long orange bands across the brick, while the shaded side of the wall drops to a cold blue. The camera stands level at her chest three paces back on the pavement and holds her whole figure, with clear air above her hair and both leather boots on the stone slabs, the shop's faded fascia running straight above her head. A woman of about twenty-nine with dark hair falling straight past her collarbone and tucked behind the ear on the viewer's right, brown eyes, pale skin with one flushed cheek, and a small closed-mouth smile. Her proportions are 7.5 heads tall with a natural head size. She wears a camel wool coat hanging open over a grey ribbed turtleneck and straight black trousers, a black leather shoulder bag on her left side, one brown glove pulled halfway onto her right hand and the other held loosely in her fingers. She stands with her weight on her left heel and her right toe turned in, her shoulders staying square to the wall as her chin comes round toward the lens. A bicycle leans by the shop door, a stack of crates and a chalkboard sit at the edge of the frame, and the low sun draws her shadow long across the pavement. Warm orange against blue shade, thin winter haze. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. No lettering appears anywhere in the frame.",
-      "description": "오늘 #데일리룩 상위에서 반복된 '질감 있는 벽면 앞 코트 전신' 문법입니다. 카메라를 가슴 높이에 두고 50mm로 세 걸음 물러나면 비율이 자연스럽고, 겨울 저녁의 낮은 해를 왼쪽에 두면 벽돌이 주황 띠로 갈라져 코트 색이 살아납니다. 발끝은 양발 모두 바닥에 닿은 것으로 적어야 신발이 떠 보이지 않습니다. 태그 추천: 실사, AI사진, 프롬프트공유."
-    },
-    {
-      "id": "UP-X-IN08",
-      "title": "[X · 실사 · LoRA 0.7] 08 · 현관 거울 셀카 — 휴대폰이 얼굴 아래를 가림",
-      "category": "실사",
-      "shot": "upper",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "실사", "전연령"],
-      "body": "Photorealistic editorial photograph, shot on a phone camera with a wide lens at f/2.2, natural skin texture with visible pores, a slight wide-angle stretch at the corners and a little sensor noise, no plastic smoothing. One cool fluorescent tube on the entry ceiling lights her flat from above and the mirror throws it back, while a warm kitchen light leaks through the doorway on the viewer's left. She stands square to the entryway mirror with the phone raised in her right hand at chin height, and the glass holds only her face above the phone and the pale wall behind her. The frame closes at her hairline above and at her hips below, with the top of a shoe rack sitting level at the bottom edge. A woman of about twenty-six with dark hair in a loose low ponytail and a scarf still looped at her neck, brown eyes, clear skin, and a neutral face as she checks the screen. She wears a cream quilted coat open over a black fine-knit top and dark jeans, a clear phone case in her right hand and a small tote hooked over her left forearm. The entry stays tidy around her, a key hook and a bundle of letters by the door, tile underfoot and a matte glass panel in the door behind, her breath still faint in the cold of the hall. Flat fluorescent white with one warm spill from the kitchen. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. No lettering appears anywhere in the frame.",
-      "description": "오늘 #데일리룩에서 현관·엘리베이터 거울 셀카가 두 건 나란히 상위에 있었습니다. 미러 컷은 '거울이 얼굴 위쪽만 담는다'는 문장을 꼭 넣어야 뒤쪽 벽이나 몸이 함께 비치는 사고를 막습니다. 형광등을 정면 위에 두고 넓은 렌즈를 쓰면 폰 사진 특유의 평평한 빛이 납니다. 태그 추천: 실사, AI사진, 프롬프트공유."
-    },
-    {
-      "id": "UP-X-IN09",
-      "title": "[X · 실사 · LoRA 0.7] 09 · 모텔 방 — 1인칭 시선의 전신",
-      "category": "실사",
-      "shot": "full",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "실사", "전연령"],
-      "body": "Photorealistic lifestyle snapshot taken on a phone camera with a 26mm lens at f/1.8, a little sensor noise in the darker corners and honest skin with visible pores, fine down and one small blemish, no retouching. The setting is a plain roadside motel room: tan wallpaper with a faint scroll pattern, a low double bed with the white duvet pulled smooth, a dark wall-mounted television on the left, a folding luggage stand beside the nightstand. The phone is propped at standing eye height on the far side of the bed three steps back, and it holds her whole figure with air above her head and both white socks on the grey carpet. Her proportions are 7.5 heads tall with a natural head size. A woman of about twenty-seven with long straight black hair clipped back off her face, dark eyes and a tiny mole under her left eyebrow. She wears an oversized plain black hoodie pushed to her elbows over grey running shorts, and holds a sweating can of iced coffee against her hip in her right hand while her left hand pulls one curtain aside. A warm bedside lamp throws amber across the duvet, cold white from the bathroom doorway cuts a stripe down the wallpaper, and the window shows a wet parking lot at dusk, styled as a quiet first-person travel diary entry. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. No lettering appears anywhere in the frame.",
-      "description": "오늘 #ai모델 상위에 있던 '모텔·여관방 1인칭 일상' 포맷입니다. 폰을 침대 건너편 눈높이에 세워 두고 찍은 것처럼 적으면 방이 좁아도 전신이 들어오고, 형광등 대신 스탠드 하나와 욕실 문틈 빛만 남기면 실제 숙소 사진의 색이 납니다. 포스타입 3단 문법으로는 캐릭터 블록(후드+반바지+양말)을 고정하고, 취향껏 추가는 아이스커피 캔이나 접이식 가방걸이 하나만, 배경 블록은 quiet first-person travel diary entry 문장으로 닫습니다. 태그 추천: 실사, AI사진, 프롬프트공유."
-    },
-    {
-      "id": "UP-X-IN10",
-      "title": "[X · 실사 · LoRA 0.7] 10 · 컴팩트를 볼 옆에 — 베리 톤 뷰티 클로즈업",
-      "category": "실사",
-      "shot": "closeup",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "실사", "전연령"],
-      "body": "Photorealistic beauty close-up shot on a full-frame camera with a 100mm macro lens at f/2.8, skin left honest with visible pores, fine peach fuzz along the jaw and a small freckle at the cheekbone, no smoothing. Grey daylight from a large studio window falls from her left, so the shadow side of her face keeps its shape and a soft highlight sits on one cheekbone. The frame holds her face from the crown of her head to the base of her throat, and she holds an open blush compact beside her cheek at chin height, the pressed berry powder and the small mirror both turned toward the lens, one fingertip resting on the hinge. A woman of about twenty-nine with dark auburn hair in a loose low knot and two strands falling past her ear, hazel eyes with a thin line of liner, lips in a soft berry tone that matches the powder. She wears an ivory cotton shirt buttoned to the collar with a thin gold chain resting on it, her left hand out of frame below. The compact case is blank and unbranded, the background a plain warm-grey paper sweep. Neutral photographic color with a berry accent. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. No lettering appears anywhere in the frame.",
-      "description": "픽시브 일일 랭킹 상위권에 화장품 팔레트를 얼굴 옆에 세운 메이크업 컷이 있었고, 오늘 #ai모델에도 제품을 턱 옆에 붙인 뷰티 컷이 올라와 있었습니다. 손가락은 경첩 위 한 개만 남겨 손 모양이 무너지지 않게 했고, 케이스를 blank·unbranded로 못 박아 글자가 새지 않게 했습니다. 취향껏 추가는 립 틴트나 파우치 하나까지, 배경은 warm-grey paper sweep 한 줄로 닫습니다. 태그 추천: 실사, AI사진, 뷰티, 프롬프트공유."
-    },
-    {
-      "id": "UP-X-SR09",
-      "title": "[X · 반실사 · LoRA 1.3] 09 · 지하철 승강장 — 크림슨 장갑 한 점",
-      "category": "반실사",
-      "shot": "full",
-      "ratio": "2:3 (1024×1536)",
-      "tags": ["업로드용", "X", "반실사", "전연령"],
-      "body": "Semi-realistic anime fashion editorial with fine skin texture and a light film grain. A woman in her mid-20s stands alone on an empty subway platform, the whole scene held in cool grey tones. Platform screen doors with a pale grey safety stripe run behind her, and a train waits on the far side of the glass with its windows dark. The lens is set on the stair landing above her eye line and tilted gently down, so her whole figure sits inside the frame and both black boots rest flat on the tiled floor, the polished top of the tiles drawing a clean line across the bottom. Her proportions are 7.5 heads tall with a natural head size. She has a chin-length black bob with airy bangs, cool grey eyes and a small silver hoop in her left ear, and she wears a fitted black long-sleeve top tucked into high-waisted light-wash denim, a knitted charcoal scarf wound at her neck, a long charcoal wool coat worn open over the top, and a pair of crimson leather gloves, her right hand hanging loose at her side and her left hand pushed into the coat pocket. She waits with her weight on her back foot and her chin lifted toward the far end of the platform. The frame stays monochrome except the crimson gloves and the pale grey line along the doors, and the tiled floor runs away in a clean grid. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage. No lettering appears anywhere in the frame.",
-      "description": "오늘 #ai모델 상위의 지하철 승강장 전신과, 픽시브 1위·X 프롬프트 계정의 '모노크롬에 한 점만 색' 문법을 합친 컷입니다. 크림슨 장갑 한 색만 남기고 나머지는 회색으로 두면 화면이 조용해지고 시선이 손으로 갑니다. 전신이라 카메라를 계단참 위에 두고 아래로 기울여 바닥 타일 윗면을 화면 아래에 남겼습니다. 캐릭터 블록은 고정(코트·장갑 양쪽), 취향껏 추가는 스카프 색이나 이어링 하나만, 배경은 empty platform, cool grey tones 문장으로 닫습니다. 태그 추천: 반실사, AI일러스트, 프롬프트공유."
-    },
-    // X_CARDS_END
+  // ── 반실사 (11) ──────────────────────────────────────────────────────────
+  {
+    "id": "UP-X-SERA01",
+    "title": "[X · 반실사 · LoRA 1.3] 세라 01 · 비 오는 서재의 지도",
+    "category": "반실사",
+    "shot": "full",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "반실사", "세라", "전연령", "서재", "비", "전신"],
+    "body": `${SEMI_HEAD}${X_SERA_DNA}, standing at the end of a narrow aisle in a private library while rain slides down the tall arched glass behind her. A leather atlas lies open on the reading desk at her hip and her right index finger holds the page flat. She wears a high-necked ivory silk blouse buttoned to the throat, a charcoal sleeveless dress falling to mid-calf and low black heels. The camera waits on the third step of a rolling ladder, above her eye line and tilted gently down along the aisle, with the top edge of the bookshelf and the parquet under both heels carrying the angle. A brass lamp drops a warm pool onto the desk while cold daylight comes off the wet pane. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${SEMI_TAIL}`,
+    "description": "X 업로드용 반실사 전신입니다. 전신은 매뉴얼 v3대로 하이앵글(사다리 셋째 단에서 아래로)로 잡고, 책장 윗면과 마루가 각도를 받치게 적었습니다. 창밖 비를 밝게 날려 어두운 서재에서도 얼굴이 살아납니다. 태그 추천: 반실사, AI일러스트, 프롬프트공유."
+  },
+  {
+    "id": "UP-X-SERA02",
+    "title": "[X · 반실사 · LoRA 1.3] 세라 02 · 옥상 파라펫, 블루아워의 백리스 백",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "반실사", "세라", "17+", "유혹구도", "L4", "옥상", "뒷모습"],
+    "body": `${SEMI_HEAD}${X_SERA_DNA}, standing at a stone parapet on a rooftop at blue hour with her back to the lens and her chin turned over her near shoulder so one ruby eye catches the sky. A black satin dress has come loose down the back, its long V opening to the small of her back while the front panel and both straps stay on her shoulders and cover her chest. One hand rests on the parapet and the other gathers the skirt against her thigh. The camera sits at her shoulder height a step behind her, keeping her head and one hip inside the picture, with the rooftop water tank and a violet skyline beyond. Cold dusk light from above, a warm stairwell bulb behind her. ${X_PROP} ${X_NOTEXT} ${SEMI_TAIL}`,
+    "description": "X 17+ 1컷입니다. 등만 열고 앞판·어깨끈이 가슴을 덮는다는 것을 한 문장에 고정해 노출이 앞으로 번지지 않게 했습니다. 블루아워의 차가운 위쪽 빛과 계단 전구의 따뜻한 빛을 나눠 등선을 세웁니다. 태그 추천: 반실사, AI일러스트, 17+."
+  },
+  {
+    "id": "UP-X-SERA03",
+    "title": "[X · 반실사 · LoRA 1.3] 세라 03 · 호텔 침대 끝, 검은 레이스",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "반실사", "세라", "성인", "유혹구도", "L4", "호텔", "란제리"],
+    "adult": true,
+    "body": `${SEMI_HEAD}${X_SERA_DNA}, sitting on the edge of a hotel bed with her knees drawn together under a thin white duvet. She wears a black lace bra covering her chest and a matching pair of lace briefs, one strap eased to her upper arm, and a single thin gold bracelet. Her weight is on one hip, her left palm flat on the sheet behind her and her chin lifted toward a bedside lamp. The camera is just above her eye line at the foot of the bed, the frame closing at her crown and at her knees, with the padded headboard behind her. The room past the lamp falls into brown shadow. ${X_PROP} ${X_NOTEXT} ${SEMI_TAIL}`,
+    "description": "X 성인 1컷(L4)입니다. 레이스 브라가 가슴을 덮는 가장 바깥 옷이라고 적고, 이불을 무릎까지 올려 하체는 화면에서 닫았습니다. 램프 하나만 남기고 방을 어둡게 두어 시선이 쇄골과 얼굴로 모입니다."
+  },
+  {
+    "id": "UP-X-RIN01",
+    "title": "[X · 반실사 · LoRA 1.3] 린 01 · 정비고의 작업 지시서",
+    "category": "반실사",
+    "shot": "full",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "반실사", "린", "전연령", "정비고", "전신"],
+    "body": `${SEMI_HEAD}${X_RIN_DNA}, standing beside a matte-black sports car in an open garage with the bay door rolled up behind her. A torque wrench hangs loose in her right hand and a folded work order sits in her left, her weight settled on her left boot. She wears a fitted charcoal coverall with the sleeves pushed to her elbows over a white ribbed tank at the open collar, and black lace-up boots. The camera is on a raised step by the tool wall, higher than her eyes and leaning down, with the flat top of the car hood and the swept concrete under both boots carrying the angle. Cool morning daylight from the bay, a warm work lamp on the rear wall. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${SEMI_TAIL}`,
+    "description": "린의 반실사 전신입니다. 손에 든 두 소품을 서로 다른 높이에 두어 팔이 몸에서 떨어지게 했고, 전신은 하이앵글로 보닛 윗면·콘크리트가 각도를 받칩니다. 태그 추천: 반실사, AI일러스트, 정비고."
+  },
+  {
+    "id": "UP-X-RIN02",
+    "title": "[X · 반실사 · LoRA 1.3] 린 02 · 세면대 앞, 수건 한 장",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "반실사", "린", "성인", "유혹구도", "L5", "욕실", "수건"],
+    "adult": true,
+    "body": `${SEMI_HEAD}${X_RIN_DNA}, standing at a basin in a tiled bathroom with her wet hair pushed back and water still running down her neck. A thick white towel wraps from under her arms to mid-thigh and is tucked firmly at the front, covering her chest, and a smaller towel is folded in her right hand against her collarbone. Her left palm is braced on the chipped ledge. The camera holds her at chest height from the doorway, the frame closing at her crown and at mid-thigh, with the fogged mirror and a brass tap behind her. Warm bulb light from the basin, cold grey daylight from a small high window. ${X_PROP} ${X_NOTEXT} ${SEMI_TAIL}`,
+    "description": "X 성인 2컷(L5)입니다. 수건이 겨드랑이 아래에서 허벅지 중간까지 오고 앞에서 단단히 여며진다고 못 박았습니다. 김이 낀 거울은 반사를 지워 배경을 단순하게 만듭니다."
+  },
+  {
+    "id": "UP-X-SENA01",
+    "title": "[X · 반실사 · LoRA 1.3] 세나 01 · 꽃집 마감, 흰 라넌큘러스",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "반실사", "세나", "전연령", "꽃집", "마감"],
+    "body": `${SEMI_HEAD}${X_SENA_DNA}, standing behind the waist-high counter of a flower shop at closing time and wrapping a bundle of white ranunculus in brown paper. She wears a pale lemon cardigan buttoned over an ivory high-neck top and a dark green apron tied at the waist. Both hands work at the paper, her shoulders turned three-quarters to the lens, and one peony sits behind her ear beside a gold clip. The camera stands across the counter with the lens level at her chin, with her crown at the top edge and the waistband at the bottom, with buckets of stock and a hanging bulb softening behind her. Warm pendant light above her hands, blue dusk through the shop glass. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${SEMI_TAIL}`,
+    "description": "세나의 반실사 상반신입니다. 두 손이 종이를 다루는 동작이라 손가락이 자연스럽고, 카운터를 사이에 두어 원경에서도 시선이 손과 얼굴로 모입니다. 태그 추천: 반실사, AI일러스트, 꽃집."
+  },
+  {
+    "id": "UP-X-KAFKA01",
+    "title": "[X · 반실사 · LoRA 1.3] 카프카 01 · 폐역 승강장의 대기",
+    "category": "반실사",
+    "shot": "full",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "반실사", "카프카", "전연령", "폐역", "전신"],
+    "body": `${SEMI_HEAD}${X_KAFKA_NL}, seated sideways on a slatted bench on an abandoned platform while a train light sweeps the tunnel mouth far behind her. She wears a long dark burgundy coat over a white collared shirt buttoned to the throat, dark trousers and tall boots. One ankle rests on the opposite knee and her hands are folded over the coat at her waist. The camera stands on the platform edge four paces off, well above her eye line, angled toward the floor, with the bench seat and the tiled platform floor carrying the angle. Cold tunnel light ahead of her, one amber lamp overhead. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${SEMI_TAIL}`,
+    "description": "카프카를 세라·린과 같은 반실사 라인으로 옮긴 컷입니다. 앉은 자세는 벤치 판과 타일 바닥이 하이앵글의 근거가 되고, 터널 빛과 호박색 등 하나로 얼굴과 코트 결을 나눕니다. 태그 추천: 반실사, AI일러스트, 카프카."
+  },
+  {
+    "id": "UP-X-RAIDEN01",
+    "title": "[X · 반실사 · LoRA 1.3] 라이덴 쇼군 01 · 다다미방의 기모노",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "반실사", "라이덴 쇼군", "17+", "유혹구도", "L4", "다다미", "기모노"],
+    "body": `${SEMI_HEAD}${X_RAIDEN_TAG}, kneeling on the tatami of a quiet room at night with her braid drawn over one shoulder. The lavender kimono has been pulled from her collar and fallen to her upper arms, a white silk under-layer tied at the waist covering her chest completely while the obi still holds the sash. One hand rests on her knee and the other holds the loose collar at her throat. The camera waits at her seated eye height across the room, framing her from the crown to the hip, with the shoji screen and a low table behind her. A paper lamp beside her, blue night past the screen. ${X_PROP} ${X_NOTEXT} ${SEMI_TAIL}`,
+    "description": "X 17+ 2컷입니다. 기모노가 어깨로 흘러내려도 흰 속적삼이 가슴을 덮고 오비가 허리를 잡는다는 것을 함께 적어 노출을 막았습니다. 다다미 결을 배경에 두어 앉은 자세의 원근이 살아납니다."
+  },
+  {
+    "id": "UP-X-MAKIMA01",
+    "title": "[X · 반실사 · LoRA 1.3] 마키마 01 · 야간 사무실의 넥타이",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "반실사", "마키마", "성인", "유혹구도", "L4", "사무실", "넥타이"],
+    "adult": true,
+    "body": `${SEMI_HEAD}${X_MAKIMA_NL}, leaning back against the edge of a desk in a darkened office with the city windows behind her. Her white dress shirt falls open around a black lace bra that covers her chest, the loosened tie still knotted at her collar, and a pencil skirt sits at her waist. She braces both palms on the desk behind her hip and looks down at the lens through her lashes. The camera sits below her shoulder line a step away, cropped between her crown and mid-thigh, with the desk edge cutting the bottom. A single desk lamp at the far end, cold tower light on her shoulder. ${X_PROP} ${X_NOTEXT} ${SEMI_TAIL}`,
+    "description": "X 성인 3컷(L4)입니다. 셔츠가 열려도 레이스 브라가 가슴을 덮는 가장 바깥 옷이라고 적었습니다. 책상 모서리를 화면 아래에 두어 몸을 기울인 각도와 허리선이 살아납니다."
+  },
+  {
+    "id": "UP-X-YOR01",
+    "title": "[X · 반실사 · LoRA 1.3] 요르 01 · 아침 부엌의 도시락",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "반실사", "요르 포저", "전연령", "부엌", "아침"],
+    "body": `${SEMI_HEAD}${X_YOR_NL}, standing at a kitchen counter early in the morning and pressing a rice ball into shape between both palms. She wears a cream knit sweater with the sleeves pushed to her elbows and a pale blue apron tied over it, her hair tied back with the gold hairband. A lunch box sits open beside the cutting board and a kettle steams at the edge of the frame. The camera holds her at chest height from the far side of the counter, from the part in her hair to the seam of her sleeve, with the tiled splashback and a hanging pan rack behind her. Warm morning daylight from the window over the sink, one under-cabinet lamp. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${SEMI_TAIL}`,
+    "description": "요르의 반실사 일상 컷입니다. 손으로 주먹밥을 쥐는 동작을 넣어 손가락이 자연스럽게 읽히고, 아침 창빛과 조리대 아래 램프로 얼굴과 손을 나눠 밝힙니다. 태그 추천: 반실사, AI일러스트, 요르."
+  },
+  {
+    "id": "UP-X-ARLE01",
+    "title": "[X · 반실사 · LoRA 1.3] 아를레키노 01 · 셔터 내린 대저택 계단",
+    "category": "반실사",
+    "shot": "full",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "반실사", "아를레키노", "전연령", "대저택", "전신"],
+    "body": `${SEMI_HEAD}${X_ARLE_TAG}, standing at the foot of a marble staircase in a shuttered townhouse with one gloved hand on the newel post. She wears a white and black tailored coat buttoned to the throat over a high-collared black shirt, straight black trousers and heeled boots. Her weight rests on her back foot and her chin is level with the lens. The camera is on the landing three steps up, a head above her, angling down, with the polished stair treads and the chequered marble under both heels carrying the angle. Thin grey light from the tall shuttered glass, a chandelier unlit above her. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${SEMI_TAIL}`,
+    "description": "아를레키노를 반실사로 옮긴 전신입니다. 계단참 위에서 내려다보는 하이앵글로, 대리석 계단 디딤판과 바닥이 각도를 받칩니다. 코트를 목까지 채워 수위를 낮추고 실루엣으로만 압박감을 냅니다."
+  },
+  // ── 실사 (8) ────────────────────────────────────────────────────────────
+  {
+    "id": "UP-X-SERA04",
+    "title": "[X · 실사 · LoRA 0.7] 세라 04 · 비 젖은 골목의 검은 트렌치",
+    "category": "실사",
+    "shot": "full",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "실사", "세라", "전연령", "골목", "밤", "전신"],
+    "body": `${X_PHOTO_HEAD} ${X_SERA_DNA}, walking toward the lens along a narrow alley after rain, one hand holding a black trench coat closed at the waist and the other carrying a folded umbrella. She wears a fine grey turtleneck under the coat, dark straight jeans and ankle boots. The camera stands three paces back at hip height on a level line, holding her whole figure with room above her hair and a strip of wet paving under both boots. Neon from a convenience store sign bleeds across the puddles behind her, and water still drips from the awning. Cool sign light from the left, a warm doorway on her right. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_NOTEXT}`,
+    "description": "세라의 실사 전신입니다. RawGirl 계열은 젖은 노면 반사와 간판 빛이 가장 잘 붙습니다. 아이레벨 전신이라 발밑 여백을 넉넉히 잡고, 접지 문장으로 부츠가 떠다니지 않게 했습니다."
+  },
+  {
+    "id": "UP-X-SERA05",
+    "title": "[X · 실사 · LoRA 0.7] 세라 05 · 창가의 시트, 등을 보인 채",
+    "category": "실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "실사", "세라", "성인", "유혹구도", "L5", "호텔", "시트"],
+    "adult": true,
+    "body": `${X_PHOTO_HEAD} ${X_SERA_DNA}, standing at a tall hotel window with her back three-quarters to the lens and one hand drawing the curtain aside. A white hotel sheet is wound from beneath her arms down to her ankles covering her chest, held closed by her forearm pressed across the front at her collarbone, her shoulders bare above the fabric. Sunlight throws the window mullions across the wall behind her. The camera is four paces off at hip height, holding her from the crown to the carpet under her heels. A suitcase lies open on the rack and heels sit kicked off by the bed. ${X_PROP} ${X_NOTEXT}`,
+    "description": "세라의 실사 성인 컷(L5)입니다. 시트가 겨드랑이 아래에서 발목까지 감기고 앞에서 팔로 여며진다고 적어 가림을 유지했습니다. 창틀 그림자를 벽에 크게 떨어뜨려 인물과 배경을 분리합니다."
+  },
+  {
+    "id": "UP-X-RIN03",
+    "title": "[X · 실사 · LoRA 0.7] 린 03 · 오후 카페의 창가 자리",
+    "category": "실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "실사", "린", "전연령", "카페", "오후"],
+    "body": `${X_PHOTO_HEAD} ${X_RIN_DNA}, seated at a window table in a quiet cafe with her chin resting on one knuckle and a flat white cooling beside her elbow. She wears an oatmeal linen shirt with the collar open and the sleeves rolled, and a thin gold watch on her left wrist. Her shoulders angle away from the glass while her eyes come back to the lens. The camera is across the table at her eye height, taking her head and forearms, with the window frame and a blurred street behind her shoulder. Soft overcast daylight from her left, a warm pendant lamp overhead. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_NOTEXT}`,
+    "description": "린의 실사 상반신입니다. 턱을 괸 손 하나와 식은 잔으로 '한참 앉아 있던' 시간이 느껴지게 했고, 흐린 창빛을 주광으로 써 피부 결이 뭉개지지 않습니다."
+  },
+  {
+    "id": "UP-X-RIN04",
+    "title": "[X · 실사 · LoRA 0.7] 린 04 · 헬스장 거울 앞, 크롭 후디",
+    "category": "실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "실사", "린", "17+", "유혹구도", "L4", "헬스장", "스포츠"],
+    "body": `${X_PHOTO_HEAD} ${X_RIN_DNA}, standing in front of the mirror wall of an empty gym with a towel over one shoulder and a water bottle in her left hand. She wears a black sports bra covering her chest completely and grey high-waisted leggings under an unzipped cropped hoodie that hangs on both shoulders. Her weight is on her right leg and her free hand pushes her crimson hair back from her temple. The camera is behind her shoulder so only her face and the line of her back show in the glass, with her head and hip at the two edges. Cool ceiling strip light, a warm exit sign at the far end. ${X_PROP} ${X_NOTEXT}`,
+    "description": "린의 17+ 컷(L4)입니다. 스포츠 브라가 가슴을 완전히 덮는다고 적었고, 거울에는 얼굴과 등선만 비치게 해 앞모습이 겹쳐 그려지지 않게 했습니다. 형광등의 평평한 빛을 그대로 살립니다."
+  },
+  {
+    "id": "UP-X-SENA02",
+    "title": "[X · 실사 · LoRA 0.7] 세나 02 · 세탁소 창가의 손끝",
+    "category": "실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "실사", "세나", "전연령", "세탁소", "겨울"],
+    "body": `${X_PHOTO_HEAD} ${X_SENA_DNA}, leaning one shoulder against the cold glass of a laundromat window with her right fingertips curled under her chin. She wears a camel double-breasted wool coat over a cream turtleneck knit and keeps her left hand deep in the coat pocket. Folded towels sit squared on the counter beyond her elbow and one loose strand falls across her cheek. The camera is close at her eye height on a true horizontal, the lower rail of the window crossing behind her shoulder, framing her from the crown to just below the collarbone. Diffused daylight from the street, a faint warm haze where her breath meets the glass. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_NOTEXT}`,
+    "description": "세나의 실사 겨울 창가 컷입니다. 확산광과 코끝의 번들거림을 지우는 문장이 피부를 플라스틱처럼 만들지 않는 핵심입니다. 겨울 숨결의 옅은 김을 유리에 남겼습니다."
+  },
+  {
+    "id": "UP-X-HAYUN01",
+    "title": "[X · 실사 · LoRA 0.7] 하윤 01 · 도서관 서가의 사서",
+    "category": "실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "실사", "하윤", "전연령", "도서관", "서가"],
+    "body": `${X_PHOTO_HEAD} ${X_HAYUN_DNA}, standing on the lower rung of a step stool between two tall shelves and sliding a returned book back into place. She wears a soft grey cardigan over a white blouse with the collar buttoned and a long charcoal skirt. Her right hand pushes the spine home while her left steadies the shelf, and her head tips toward the gap she is filling. The camera waits at the far end of the aisle at chest height, showing her head and torso down to the elbows, with the shelf ends and a reading table receding behind her. Flat daylight from the high clerestory, dust in the beam. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_NOTEXT}`,
+    "description": "하윤의 실사 도서관 컷입니다. 발판 위에서 손을 뻗는 자세라 팔·손가락의 위치를 하나씩 지정했고, 복도 끝에서 잡아 서가가 원근을 만듭니다."
+  },
+  {
+    "id": "UP-X-DAIN01",
+    "title": "[X · 실사 · LoRA 0.7] 다인 01 · 미술관 앞 유리 회랑",
+    "category": "실사",
+    "shot": "full",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "실사", "다인", "전연령", "미술관", "전신"],
+    "body": `${X_PHOTO_HEAD} ${X_DAIN_DNA}, walking through a glass corridor of a museum with a slim exhibition catalogue under one arm. She wears a black fine-gauge turtleneck under a long camel coat worn open, straight black trousers and square-toed boots, a small silver ring on her right hand. Her stride is caught mid-step with the weight on her front foot and her chin slightly raised toward the far gallery. The camera is six paces ahead at chest height with the lens level, holding her whole figure with space above her hair and a strip of pale stone floor under both boots. Cool skylight from the glass roof, warm gallery light beyond the doors. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_NOTEXT}`,
+    "description": "다인의 실사 전신입니다. 하이앵글 대신 아이레벨로 두어 미술관 회랑의 수직선이 살고, 보폭과 앞발 접지를 적어 걷는 그림으로 읽힙니다."
+  },
+  {
+    "id": "UP-X-YOR02",
+    "title": "[X · 실사 · LoRA 0.7] 요르 02 · 발코니 밤, 실크 로브",
+    "category": "실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "실사", "요르 포저", "성인", "유혹구도", "L4", "발코니", "밤"],
+    "adult": true,
+    "body": `${X_PHOTO_HEAD} ${X_YOR_NL}, standing on a small hotel balcony at night with both forearms on the iron rail and her head turned back over her shoulder toward the lens. A deep red silk robe hangs open on both shoulders over a black lace chemise covering her chest, its hem at mid-thigh, and she holds the robe closed at the waist with one hand. City light rises softly behind her and a lit window across the street breaks into bokeh. The camera is inside the room two paces from the open door, holding her from the crown to the knee. Warm room light behind the lens, cool street light on her face. ${X_PROP} ${X_NOTEXT}`,
+    "description": "요르의 실사 성인 컷(L4)입니다. 로브가 열려도 안쪽 레이스 슈미즈가 가슴을 덮는다고 적어 가림을 유지했고, 도어 안쪽에서 밖을 잡아 배경 도시를 보케로 날렸습니다."
+  }
 ];
+
+const UPLOAD_X_CARDS_2 = [
+  // ── 카라선화 (9) ─────────────────────────────────────────────────────────
+  {
+    "id": "UP-X-AO01",
+    "title": "[X · 카라선화 · LoRA 1.5] 아오 01 · 옥상 농구장의 코발트",
+    "category": "카라선화",
+    "shot": "full",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "카라선화", "아오", "전연령", "옥상", "농구", "전신"],
+    "body": `${LINE_HEAD}, ${X_AO_DNA}, standing at the free-throw line of a rooftop basketball court at night with a ball balanced on her right hip. She wears a cropped cobalt-blue bomber jacket open over a white fitted tee, wide black track trousers and chunky white sneakers. Her weight is on her back leg and one hand shields her eyes from a floodlight. The camera waits behind the baseline at hip height with a low tilt upward, holding her full figure with the hoop and the chain fence above her head and both soles on the painted concrete. Cold floodlight from the pole, magenta city glow beyond the fence. ${X_LOCK} ${X_NECK} no text, limited pop-art palette with explosive cobalt-blue accents. ${X_PROP}`,
+    "description": "아오의 카라선화 전신입니다. 굵은 검은 선과 흰 하이라이트가 이 화풍의 핵심이라, 코발트 한 색만 남기고 나머지는 무채색으로 적었습니다. 골대와 철망이 위쪽 여백을 채워 세로 화면이 빕니다."
+  },
+  {
+    "id": "UP-X-AO02",
+    "title": "[X · 카라선화 · LoRA 1.5] 아오 02 · 미술관 계단의 백리스 톱",
+    "category": "카라선화",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "카라선화", "아오", "17+", "유혹구도", "L4", "미술관", "뒷모습"],
+    "body": `${LINE_HEAD}, ${X_AO_DNA}, pausing on the wide staircase of a modern gallery with her back turned and her chin brought over one shoulder so one blue spiral eye shows over her shoulder. She wears a black knitted backless top whose front panel covers her chest completely, high-waisted white trousers and pointed flats, with her ponytail swung across one shoulder blade. One hand trails on the steel handrail and her hip is cocked. The camera is below her on the next flight, tilted up, framing her head, shoulders and hip with the gallery's white wall and a hanging canvas behind. Cool skylight from the atrium, one cobalt wall panel. no text, limited pop-art palette with explosive cobalt-blue accents. ${X_PROP}`,
+    "description": "아오의 17+ 컷(L4)입니다. 백리스 톱은 앞판이 가슴을 완전히 덮는다고 못 박고, 로우앵글로 계단과 다리의 원근을 살렸습니다. 흰 벽면이 굵은 선을 또렷하게 받쳐 줍니다."
+  },
+  {
+    "id": "UP-X-SION01",
+    "title": "[X · 카라선화 · LoRA 1.5] 시온 01 · 밤 버스 정류장의 비",
+    "category": "카라선화",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "카라선화", "시온", "전연령", "정류장", "비"],
+    "body": `${LINE_HEAD}, ${X_SION_DNA}, standing under the glass shelter of a bus stop in the rain with a closed folding umbrella in both hands in front of her. She wears a charcoal duffel coat buttoned to the neck over a black turtleneck, a pale grey scarf and straight dark trousers. Her shoulders are squared to the lens and her eyes stay level while rain streaks past the far side of the glass. The camera is across the pavement at her eye height, framing her from the crown to the coat hem, with the shelter frame and a lit timetable behind her. Cold white shelter light from above, a warm passing van in the wet street. ${X_LOCK} ${X_NECK} no text, limited pop-art palette with explosive ice-blue accents.`,
+    "description": "시온의 카라선화 상반신입니다. 접은 우산을 앞에 모아 쥐게 해 손이 단정하게 겹치고, 유리에 걸린 빗줄기가 배경의 글자를 지워 줍니다. 아이스 시안 한 색만 남깁니다."
+  },
+  {
+    "id": "UP-X-SION02",
+    "title": "[X · 카라선화 · LoRA 1.5] 시온 02 · 호텔 욕조, 수면까지",
+    "category": "카라선화",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "카라선화", "시온", "성인", "유혹구도", "L5", "호텔", "욕조"],
+    "adult": true,
+    "body": `${LINE_HEAD}, ${X_SION_DNA}, sitting in a deep hotel bathtub with the water up to her collarbone and her hair pinned loosely above her neck. Both knees break the surface of the water and one hand holds a folded hand towel against her collarbone, the bath foam drawn across her chest. Steam curls against the tiled wall and a lit candle sits on the ledge beyond her shoulder. The camera is at the far end of the tub at her eye height, with her crown and the waterline as the two edges and the brass tap and a folded robe behind her. Warm sconce light on the tiles, cool light from the frosted pane. no text, limited pop-art palette with explosive ice-blue accents.`,
+    "description": "시온의 성인 컷(L5)입니다. 수면이 쇄골까지 오고 거품이 가슴을 덮는다는 두 겹의 가림을 적었습니다. 김이 낀 타일과 촛불 하나로 욕실의 공기를 만들고, 툭 트인 어깨선만 남깁니다."
+  },
+  {
+    "id": "UP-X-MINTY01",
+    "title": "[X · 카라선화 · LoRA 1.5] 민티 01 · 오락실 인형뽑기 앞",
+    "category": "카라선화",
+    "shot": "full",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "카라선화", "민티", "전연령", "오락실", "인형뽑기", "전신"],
+    "body": `${LINE_HEAD}, ${X_MINTY_DNA}, standing at a claw machine in a late-night arcade with both hands on the joystick and her cheek pressed near the prize chute. She wears a mint zip cardigan over a dark fitted tee, straight black jeans and canvas sneakers, one twin bun coming loose at her ear. Her hip is cocked against the machine and a small plush drops inside the glass. The camera is behind her at chest height with a low angle, holding her full figure with the machine's lit top above her head and both shoes on the speckled floor. Mint neon from the machine, magenta from the racing cabinets. ${X_LOCK} ${X_NECK} no text, limited pop-art palette with explosive mint-green accents. ${X_PROP}`,
+    "description": "민티의 카라선화 전신입니다. 손이 조이스틱과 버튼에 나뉘어 있어 실루엣이 단순해지지 않고, 기계의 민트 네온이 얼굴 옆에색을 떨어뜨립니다. 발밑까지 담아 장소의 스케일을 살렸습니다."
+  },
+  {
+    "id": "UP-X-MINTY02",
+    "title": "[X · 카라선화 · LoRA 1.5] 민티 02 · 옥상 튜브풀의 오픈 셔츠",
+    "category": "카라선화",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "카라선화", "민티", "17+", "유혹구도", "L4", "옥상", "수영장"],
+    "body": `${LINE_HEAD}, ${X_MINTY_DNA}, sitting on the inflated rim of a rooftop tube pool with her legs crossed at the ankle in the water. She wears a mint bikini whose top covers her chest completely, and a white open shirt hanging from both shoulders over it, its sleeves rolled. One hand holds a canned drink at her knee and the other pushes her wet fringe aside. The camera is at the waterline a step away, tilted slightly up, holding her from the crown to the knee with the city and a string of bulbs behind her. Cold pool light from below, warm bulb string above. no text, limited pop-art palette with explosive mint-green accents.`,
+    "description": "민티의 17+ 컷(L4)입니다. 비키니 위가 가슴을 완전히 덮고 셔츠는 어깨에 걸쳐 있다고 적어 열린 옷으로 오해되지 않게 했습니다. 물에서 올라온 다리와 수면의 각도를 로우앵글로 잡았습니다."
+  },
+  {
+    "id": "UP-X-KIRA01",
+    "title": "[X · 카라선화 · LoRA 1.5] 키라 01 · 재즈바 부스의 붉은 조명",
+    "category": "카라선화",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "카라선화", "키라", "전연령", "재즈바", "밤"],
+    "body": `${LINE_HEAD}, ${X_KIRA_DNA}, seated alone in a corner booth of a jazz bar with a short glass resting on the table under her fingertips. She wears a black satin shirt with the collar open under a narrow black waistcoat and a thin silver chain, her bob tucked behind one ear. Her shoulder turns away from the table and her eyes come level to the lens over the rim of the glass. The camera is at her eye height across the table, taking in her head and shoulders down to the belt, with the red-shaded table lamp and a blurred double bass behind her. Deep red lamp light on one cheek, cold blue spill from the stage. ${X_LOCK} ${X_NECK} no text, limited pop-art palette with explosive crimson-red accents.`,
+    "description": "키라의 카라선화 상반신입니다. 붉은 테이블 램프 한 등으로 얼굴 절반을 칠하고 무대의 차가운 빛을 반대쪽에 두어, 한 색 포인트 규칙 안에서 입체를 만듭니다."
+  },
+  {
+    "id": "UP-X-KAFKA02",
+    "title": "[X · 카라선화 · LoRA 1.5] 카프카 02 · 고층 바의 창가",
+    "category": "카라선화",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "카라선화", "카프카", "전연령", "바", "야경"],
+    "body": `${LINE_HEAD}, ${X_KAFKA_TAG}, leaning one shoulder against the window of a high-floor bar with the city laid out below her. She wears a burgundy blazer over a white shirt with the top buttons open and a thin black tie, dark trousers, her sunglasses pushed up into her hair. A lowball glass hangs from her right hand and her head tilts toward the glass. The camera is a step to her side at shoulder height, taking her head and one hip, with the window mullion and a mirrored shelf of bottles behind. Cold city light through the glass, warm amber bar lamps behind her. ${X_LOCK} ${X_NECK} no text, limited pop-art palette with explosive magenta accents.`,
+    "description": "카프카의 카라선화 컷입니다. 창가에 어깨를 기대게 해 도시가 등 뒤로 흐르고, 안경을 머리에 올려 얼굴이 가려지지 않게 했습니다. 마젠타 한 점이 코트와 잔에만 앉습니다."
+  },
+  {
+    "id": "UP-X-JANE01",
+    "title": "[X · 카라선화 · LoRA 1.5] 제인 도 01 · 야간 주차장의 가죽 재킷",
+    "category": "카라선화",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "카라선화", "제인 도", "17+", "유혹구도", "L4", "주차장", "가죽"],
+    "body": `${LINE_HEAD}, ${X_JANE_TAG}, crouched on the hood of a parked car in an underground garage with one knee up and her tail curled around her ankle. She wears a black cropped leather jacket over a black bandeau top covering her chest and high-waisted black trousers, fingerless gloves on both hands. One ear flicks toward a sound and her green eyes cut sideways to the lens. The camera is at the front bumper, low and tilted up, keeping her head and knee in frame with concrete pillars and a red exit sign behind her. Sodium lamplight from above, a cold fluorescent tube at the ramp. no text, limited pop-art palette with explosive red accents.`,
+    "description": "제인 도의 17+ 컷(L4)입니다. 크롭 재킷 아래 밴도 톱이 가슴을 덮는다고 적었고, 차 보닛 위에 쪼그려 앉은 자세로 꼬리와 귀가 실루엣에 들어오게 했습니다."
+  },
+  // ── 예쁜선화 (8) ─────────────────────────────────────────────────────────
+  {
+    "id": "UP-X-KIRA02",
+    "title": "[X · 예쁜선화 · LoRA 0.9] 키라 02 · 흰 종이 위의 검은 코트와 종이학",
+    "category": "예쁜선화",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "예쁜선화", "키라", "전연령", "순백배경", "종이학"],
+    "body": `${PRETTY_HEAD}, crimson-red, ${X_KIRA_DNA}, seated on a plain white page with her knees drawn to one side and a folded paper crane balanced on her fingertips. She wears a long black coat over a high-necked black dress, and silver rings glint on two fingers. Her shoulders angle away from the viewer while her chin lowers toward the crane. The camera is at her seated eye height a step away, framing her from the crown to the ankle, with nothing behind her but a single loose ink stroke. The only colour on the page is the crimson inner streak of her hair and one edge of the crane. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${PRETTY_TAIL}`,
+    "description": "키라의 예쁜선화 컷입니다. 순백 배경에서는 앉은 자세의 무릎과 발끝 위치가 전부라, 크라운부터 발목까지 한 번에 잡았습니다. 포인트 컬러를 머리카락 안쪽과 종이학 두 곳에만 남깁니다."
+  },
+  {
+    "id": "UP-X-NOA01",
+    "title": "[X · 예쁜선화 · LoRA 0.9] 노아 01 · 벚꽃 아래 무릎 꿇은 자세",
+    "category": "예쁜선화",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "예쁜선화", "노아", "전연령", "벚꽃", "봄"],
+    "body": `${PRETTY_HEAD}, cobalt-blue, ${X_NOA_DNA}, kneeling on a spread blanket beneath a cherry tree with her hands folded around a paper cup in her lap. She wears a black high-necked long-sleeve top under a light cardigan that stays closed, and a pleated skirt spread over her heels. Bare branches and a few drawn petals cross the white page above her head with no ground line, and she looks off to one side rather than at the viewer. The camera sits at her kneeling eye height an arm's length away, framing her from the crown to the knee. A single cobalt-blue petal falls past her shoulder. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${PRETTY_TAIL}`,
+    "description": "노아의 예쁜선화 봄 컷입니다. 무릎을 꿇은 자세는 화면 아래 끝을 무릎에 맞춰야 무너지지 않습니다. 흰 배경에 꽃잎 몇 점만 남기고 시선을 옆으로 돌려 차분한 인상을 만듭니다."
+  },
+  {
+    "id": "UP-X-NOA02",
+    "title": "[X · 예쁜선화 · LoRA 0.9] 노아 02 · 창가의 시스루 블라우스",
+    "category": "예쁜선화",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "예쁜선화", "노아", "17+", "유혹구도", "L4", "창가", "시스루"],
+    "body": `${PRETTY_HEAD}, cobalt-blue, ${X_NOA_DNA}, standing side-on at a tall window with one forearm lifted against the frame and her forehead nearly touching the glass. She wears a sheer ivory blouse with the sleeves pushed to the elbow over an opaque black camisole covering her chest, and a black skirt at the knee. Her wavy hair spills over the shoulder nearest the viewer and one ankle crosses the other. The camera is at her waist height below the sill, tilted up, keeping her crown and near hip in view with a loose ink line marking the window. Cold paper-white light from beyond the glass. ${X_PROP} ${X_NOTEXT} ${PRETTY_TAIL}`,
+    "description": "노아의 17+ 컷(L4)입니다. 시스루 블라우스 아래 불투명 캐미솔이 가슴을 덮는다고 적어 비침이 노출로 이어지지 않게 했습니다. 창틀을 선 한 줄로만 그려 인물에 시선을 모읍니다."
+  },
+  {
+    "id": "UP-X-FRIEREN01",
+    "title": "[X · 예쁜선화 · LoRA 0.9] 프리렌 01 · 초원의 지팡이와 마법서",
+    "category": "예쁜선화",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "예쁜선화", "프리렌", "전연령", "초원", "마법서"],
+    "body": `${PRETTY_HEAD}, emerald-green, ${X_FRIEREN_TAG}, standing on a blank white page with a worn spellbook hugged against her chest and her staff planted at her side. She wears the white capelet over the striped shirt, a short skirt and tall boots, her twin tails lifted a little as if in a breeze. Her head tilts down toward the book while one pointed ear shows clearly against the white. The camera is at the top of her ribs two steps away, with her head at the top and one ankle at the bottom with only a few grass strokes at her feet. The only colour on the page is a pale emerald wash on the capelet clasp. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${PRETTY_TAIL}`,
+    "description": "프리렌의 예쁜선화 컷입니다. 엘프 귀가 실루엣에서 읽히도록 옆얼굴로 살짝 돌렸고, 책을 가슴에 안아 팔과 소매가 자연스럽게 겹칩니다. 초록 한 점만 남겨 무채색 선을 살립니다."
+  },
+  {
+    "id": "UP-X-FRIEREN02",
+    "title": "[X · 예쁜선화 · LoRA 0.9] 프리렌 02 · 마법서고의 사다리",
+    "category": "예쁜선화",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "예쁜선화", "프리렌", "전연령", "서고", "사다리"],
+    "body": `${PRETTY_HEAD}, emerald-green, ${X_FRIEREN_TAG}, perched halfway up a rolling ladder in a tall library with one hand pulling a thin volume from the top shelf. She wears the white capelet and striped shirt with a short skirt, her boots hooked on the rung below. Her face turns down over her shoulder toward the viewer and a wisp of hair crosses her cheek. The camera is below her on the floor, tilted up, framing her from the crown to the boot with the shelf ends drawn in a few ink lines above. The only colour on the page sits in the emerald spine of the book she is drawing out. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${PRETTY_TAIL}`,
+    "description": "프리렌의 두 번째 예쁜선화 컷입니다. 사다리 위 자세는 발이 디딤대에 걸린 위치를 적어야 몸이 뜨지 않습니다. 뽑아 든 책의 초록 책등 하나로 시선을 손끝에 모읍니다."
+  },
+  {
+    "id": "UP-X-AI01",
+    "title": "[X · 예쁜선화 · LoRA 0.9] 호시노 아이 01 · 무대 뒤의 토끼핀",
+    "category": "예쁜선화",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "예쁜선화", "호시노 아이", "전연령", "무대뒤", "아이돌"],
+    "body": `${PRETTY_HEAD}, magenta, ${X_AI_TAG}, standing just offstage with her back against a coiled cable spool and a hand mirror lowered to her waist. She wears the idol outfit with its layered skirt and the bunny hairclip above one ear, a thin mic headset hooked around her neck. Her chin lifts toward a cue light and her star-shaped pupils catch the only colour on the page. The camera is at her eye height two steps away, framing her from the crown to the hem with the curtain edge drawn as one heavy stroke behind her. A single magenta wash sits on the hairclip and the mic light. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${PRETTY_TAIL}`,
+    "description": "호시노 아이의 예쁜선화 컷입니다. 무대 뒤 대기라는 상황을 케이블 드럼과 큐 라이트로만 설명했습니다. 별 모양 눈동자가 이 카드의 유일한 색이라 그 점을 붙잡습니다."
+  },
+  {
+    "id": "UP-X-AI02",
+    "title": "[X · 예쁜선화 · LoRA 0.9] 호시노 아이 02 · 유카타와 부채",
+    "category": "예쁜선화",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "예쁜선화", "호시노 아이", "전연령", "유카타", "여름"],
+    "body": `${PRETTY_HEAD}, magenta, ${X_AI_TAG}, standing on a blank white page in a summer yukata with a round paper fan held open at her shoulder. The yukata is tied high at the waist with a wide obi and the bunny hairclip is still pinned above one ear. One geta sandal lifts slightly off the white as if she has just turned, and her free hand holds the fan through the loop. The camera is just under her chin a step away, from her hairline to the sandal with a single thin line for the ground. The only colour on the page is a magenta pattern along the obi. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${PRETTY_TAIL}`,
+    "description": "호시노 아이의 여름 예쁜선화 컷입니다. 유카타는 오비를 높게 묶어 실루엣을 잡고, 부채를 어깨에 세워 얼굴 옆에 여백을 만듭니다. 마젠타 무늬는 오비 한 줄에만 넣었습니다."
+  },
+  {
+    "id": "UP-X-MAKIMA02",
+    "title": "[X · 예쁜선화 · LoRA 0.9] 마키마 02 · 붉은 계단의 검은 레이스",
+    "category": "예쁜선화",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "예쁜선화", "마키마", "성인", "유혹구도", "L4", "계단", "란제리"],
+    "adult": true,
+    "body": `${PRETTY_HEAD}, blood-red, ${X_MAKIMA_TAG}, seated halfway up a bare staircase with her back to the wall and one knee raised. Her white dress shirt hangs open over a black lace bra covering her chest, the tie loose at her collar and her braid brought forward over one shoulder. One hand rests on the step behind her and the other lies along her raised knee. The camera is below her on the flight, tilted up, holding her from the crown to the thigh with only the stair edge drawn behind her. The only colour on the page is a blood-red wash across the tie and one stair riser. ${X_PROP} ${X_NOTEXT} ${PRETTY_TAIL}`,
+    "description": "마키마의 성인 컷(L4)입니다. 셔츠가 열려 있어도 검은 레이스 브라가 가슴을 덮는 가장 바깥 옷이라고 적었습니다. 계단 아래에서 올려다보는 각도로 다리와 디딤판의 원근을 만듭니다."
+  }
+];
+
+const UPLOAD_X_CARDS_3 = [
+  // ── 색연필선화 (7) ───────────────────────────────────────────────────────
+  {
+    "id": "UP-X-HAYUN02",
+    "title": "[X · 색연필선화 · LoRA 1.0] 하윤 02 · 꽃시장의 물통",
+    "category": "색연필선화",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "색연필선화", "하윤", "전연령", "꽃시장", "아침"],
+    "body": `${COLOR_HEAD} ${X_HAYUN_DNA}, standing at a flower market stall in the early morning and lowering a bunch of yellow freesia into a metal bucket. She wears a soft blue denim apron over a white cotton blouse with the sleeves rolled, and a pencil tucked behind her ear. Both hands hold the stems and her shoulders lean into the work. The camera is across the stall at her chest height, framing her from the crown to the waist, with crates and a chalked price board sketched in loose pencil blocks behind her. Butter-yellow and dusty blue washes sit only on the flowers and the apron. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${COLOR_TAIL}`,
+    "description": "하윤의 색연필선화 컷입니다. 꽃을 물통에 내리는 두 손이 이 장면의 중심이라 손목과 줄기 위치를 지정했습니다. 배경은 연필 블록으로만 두고 꽃과 앞치마에만 파스텔을 칠합니다."
+  },
+  {
+    "id": "UP-X-HAYUN03",
+    "title": "[X · 색연필선화 · LoRA 1.0] 하윤 03 · 여름 창가의 크롭 니트",
+    "category": "색연필선화",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "색연필선화", "하윤", "17+", "유혹구도", "L4", "창가", "여름"],
+    "body": `${COLOR_HEAD} ${X_HAYUN_DNA}, leaning against the frame of an open window on a hot afternoon with a glass of iced tea held against her cheek. She wears a cropped ribbed knit top that covers her chest completely and high-waisted shorts, with an unbuttoned linen shirt hanging from both shoulders over them. One knee bends and her bare foot rests on the sill, her hair lifted slightly by the draft. The camera is at her hip height inside the room, tilted up, with her head at the top and her knees near the bottom with the window frame and a curtain sketched behind her. Peach and pale green washes sit only on the tea and the curtain edge. ${X_PROP} ${X_NOTEXT} ${COLOR_TAIL}`,
+    "description": "하윤의 17+ 컷(L4)입니다. 크롭 니트가 가슴을 완전히 덮고 셔츠는 어깨에 걸쳐 있다고 적었습니다. 창틀에 발을 올린 자세로 여름의 공기를 만들고, 색은 잔과 커튼 두 곳에만 씁니다."
+  },
+  {
+    "id": "UP-X-DAIN02",
+    "title": "[X · 색연필선화 · LoRA 1.0] 다인 02 · 레코드숍의 헤드폰",
+    "category": "색연필선화",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "색연필선화", "다인", "전연령", "레코드숍", "음악"],
+    "body": `${COLOR_HEAD} ${X_DAIN_DNA}, standing at a listening station in a record shop with one earcup pressed to her ear and a sleeve held open in her other hand. She wears a black turtleneck under a boxy grey wool coat, the collar turned up, and a thin silver ring on her thumb. Her weight shifts onto one hip and her eyes drop to the track list rather than the lens. The camera is across the bin at her shoulder height, cutting at the top of her hair and at the waistband, with rows of sleeves drawn as pale pencil bands behind her. A single rust-orange wash sits on one record sleeve. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${COLOR_TAIL}`,
+    "description": "다인의 색연필선화 컷입니다. 헤드폰 한쪽을 귀에 대는 동작이라 손과 귀의 관계를 분명히 적었고, 시선을 아래로 두어 쿨한 인상을 유지합니다. 색은 앨범 한 장에만 앉힙니다."
+  },
+  {
+    "id": "UP-X-DAIN03",
+    "title": "[X · 색연필선화 · LoRA 1.0] 다인 03 · 아침 침대의 리넨 시트",
+    "category": "색연필선화",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "색연필선화", "다인", "성인", "유혹구도", "L5", "침실", "시트"],
+    "adult": true,
+    "body": `${COLOR_HEAD} ${X_DAIN_DNA}, sitting up on the edge of a low bed with a plain white sheet wrapped from under her arms to her knees, covering her chest and held closed by one forearm across the front. Her hair is loose and one shoulder is bare above the linen. A cup of water and a folded newspaper sit on the floor beside her heel, and morning light falls across the sheet. The camera is a step back at her seated shoulder height, taking her head, shoulders and both knees, with the headboard and a bare wall sketched behind. A single slate-blue wash sits on the sheet fold. ${X_PROP} ${X_NOTEXT} ${COLOR_TAIL}`,
+    "description": "다인의 성인 컷(L5)입니다. 시트가 겨드랑이 아래에서 무릎까지 감기고 앞에서 팔로 여며진다고 적었습니다. 아침 빛을 시트의 주름에만 옅게 올려 종이 결을 살립니다."
+  },
+  {
+    "id": "UP-X-FRIEREN03",
+    "title": "[X · 색연필선화 · LoRA 1.0] 프리렌 03 · 눈 내리는 마을길",
+    "category": "색연필선화",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "색연필선화", "프리렌", "전연령", "겨울", "마을"],
+    "body": `${COLOR_HEAD} ${X_FRIEREN_TAG}, walking down a snow-covered village lane with a basket of bread under one arm and her capelet drawn close at the throat. She wears the striped shirt and short skirt under the white capelet, tall boots laced to the ankle and a knitted scarf added against the cold. Snow gathers on her twin tails and a thin column of smoke rises from a chimney behind her. The camera is level with her shoulder a few steps ahead, from the top of her hair down to her knee, with timber houses and a snowbank drawn in pale pencil strokes. A soft rose wash sits only on the scarf. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${COLOR_TAIL}`,
+    "description": "프리렌의 색연필 겨울 컷입니다. 눈은 점과 짧은 선으로만 남기고 배경 목조 가옥을 연필 블록으로 처리해 인물이 묻히지 않게 했습니다. 스카프 한 곳에만 색을 올립니다."
+  },
+  {
+    "id": "UP-X-N2B01",
+    "title": "[X · 색연필선화 · LoRA 1.0] 2B 01 · 폐허 예배당의 달빛",
+    "category": "색연필선화",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "색연필선화", "2B", "전연령", "폐허", "예배당"],
+    "body": `${COLOR_HEAD} ${X_N2B_TAG}, standing beneath the broken rose window of a ruined chapel with her sword's hilt resting against her hip. She wears the black combat bodysuit zipped to the throat and the white gloves, her blindfold tied as usual and her short white hair lit from behind. Rubble and a cracked pew lie in pale pencil strokes around her boots, and ivy climbs the far wall. The camera is on the rubble with the lens level at her chin, cutting above her hair and at the knee, with the window arch above her. A single dusty violet wash sits in the light through the glass. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${COLOR_TAIL}`,
+    "description": "2B의 색연필 컷입니다. 눈가리개를 그대로 둔 채 얼굴을 살짝 들어 창빛을 받게 했고, 폐허 소품은 연필 선으로만 남겼습니다. 보랏빛 한 점이 스테인드글라스 빛을 대신합니다."
+  },
+  {
+    "id": "UP-X-SHIROKO01",
+    "title": "[X · 색연필선화 · LoRA 1.0] 시로코 01 · 강변 자전거길의 새벽",
+    "category": "색연필선화",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "색연필선화", "시로코", "전연령", "자전거", "새벽"],
+    "body": `${COLOR_HEAD} ${X_SHIROKO_TAG}, standing astride a bicycle on a riverside path at dawn with one foot on the pedal and the other on the asphalt. She wears the white sailor uniform with the striped cyan scarf wound once around her neck and a light jacket over it, her short grey hair tucked behind the ear with the side clip. The river and a line of street lamps are drawn in pale pencil bands behind her, and mist sits low over the water. The camera is a step back at breastbone height two steps off, framing her from the crown to the handlebar. A single cyan wash sits on the scarf and the lamp glow. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${COLOR_TAIL}`,
+    "description": "시로코의 색연필 아침 컷입니다. 자전거에 걸터앉은 자세로 두 발의 위치를 분명히 적어 접지가 흐려지지 않게 했고, 강과 가로등은 연필 띠로만 처리했습니다."
+  },
+  // ── 로판웹툰체 (8) ───────────────────────────────────────────────────────
+  {
+    "id": "UP-X-EVE01",
+    "title": "[X · 로판웹툰체 · LoRA 0.9] 이브 01 · 겨울 궁전의 벨벳 드레스",
+    "category": "로판웹툰체",
+    "shot": "full",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "로판웹툰체", "이브", "전연령", "궁전", "벨벳", "전신"],
+    "body": `${ROFAN_HEAD}${X_EVE_DNA}. She walks down a long stone gallery toward the lens with one gloved hand trailing the balustrade and her chin held level. A deep burgundy velvet gown with a high collar and long sleeves falls to the floor, its hem brushing the runner, and a single ruby pendant sits at her throat. Tall windows line the left wall and snow light comes through them. The camera is at the top of her ribs ten paces down the gallery, holding her full figure with the vaulted ceiling above and the runner under her skirt. Cold winter light from the glass, candle sconces between the arches. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${ROFAN_TAIL}`,
+    "description": "이브의 로판웹툰체 전신입니다. 복도의 소실점을 이용해 걸어오는 방향을 잡았고, 벨벳 드레스의 무게가 자락과 어깨선에서 읽히게 했습니다. 창빛과 촛대를 좌우로 나눕니다."
+  },
+  {
+    "id": "UP-X-EVE02",
+    "title": "[X · 로판웹툰체 · LoRA 0.9] 이브 02 · 침실의 시스루 나이트가운",
+    "category": "로판웹툰체",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "로판웹툰체", "이브", "17+", "유혹구도", "L4", "침실", "나이트가운"],
+    "body": `${ROFAN_HEAD}${X_EVE_DNA}. She sits sideways on a wide bed with one knee drawn up and a hairbrush resting in her lap. A sheer burgundy nightgown with a lace edge has slipped from one shoulder while an opaque ivory silk chemise underneath covers her chest, and her bare arm folds across her raised knee. Heavy curtains hang half drawn behind her and a single candelabra stands on the nightstand. The camera is at her seated shoulder height a step away, showing her whole upper body and one knee, with the carved headboard behind her. Low firelight from the hearth, blue night at the curtain gap. ${X_PROP} ${X_NOTEXT} ${ROFAN_TAIL}`,
+    "description": "이브의 17+ 컷(L4)입니다. 시스루 가운 아래 불투명 실크 슈미즈가 가슴을 덮는다고 적었습니다. 무릎을 세운 자세로 팔을 겹치게 해 실루엣을 단순하게 유지했습니다."
+  },
+  {
+    "id": "UP-X-NOEL01",
+    "title": "[X · 로판웹툰체 · LoRA 0.9] 노엘 01 · 비 오는 악보 가게",
+    "category": "로판웹툰체",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "로판웹툰체", "노엘", "전연령", "악보", "비"],
+    "body": `${ROFAN_HEAD}${X_NOEL_DNA}. She leans her forearms along the counter of a narrow sheet-music shop on a rainy afternoon and turns a page of an open score with one finger. She wears a charcoal high-collared coat over a pale grey dress, and a small crescent moon earring catches the shop light. Rain runs down the window behind her and stacked scores fill the shelves to the ceiling. The camera is across the counter at her eye height, cropped between her hairline and the cuff of her sleeve, with a brass metronome beside her elbow. Cool wet daylight from the glass, a warm green banker's lamp on the counter. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${ROFAN_TAIL}`,
+    "description": "노엘의 로판 상반신입니다. 악보를 넘기는 손가락 하나에 시선을 모으고, 비 젖은 유리와 악보 서가로 실내의 깊이를 만듭니다. 초승달 귀걸이가 얼굴 옆에서 빛을 받습니다."
+  },
+  {
+    "id": "UP-X-NOEL02",
+    "title": "[X · 로판웹툰체 · LoRA 0.9] 노엘 02 · 음악실의 리넨 시트",
+    "category": "로판웹툰체",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "로판웹툰체", "노엘", "성인", "유혹구도", "L5", "음악실", "시트"],
+    "adult": true,
+    "body": `${ROFAN_HEAD}${X_NOEL_DNA}. She kneels between a chair and a music stand in a practice room, a linen sheet wrapped from under her arms to her ankles, covering her chest and gathered closed at her collarbone by one hand. A violin rests on the chair seat beside her and a sheet of music has slid to the parquet. Her head turns over her shoulder toward the lens and her curls fall forward. The camera is low near the floor, tilted up, with her crown and the sheet hem at the edges and the tall window behind her behind her. Grey afternoon daylight through the glass, a single warm desk lamp on the piano. ${X_PROP} ${X_NOTEXT} ${ROFAN_TAIL}`,
+    "description": "노엘의 성인 컷(L5)입니다. 시트가 겨드랑이 아래에서 발목까지 감기고 쇄골 앞에서 손으로 여며진다고 적었습니다. 바닥 가까이에서 올려다보아 시트 자락과 창틀의 수직선이 살아납니다."
+  },
+  {
+    "id": "UP-X-RAIDEN02",
+    "title": "[X · 로판웹툰체 · LoRA 0.9] 라이덴 쇼군 02 · 벚꽃 정원의 기모노",
+    "category": "로판웹툰체",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "로판웹툰체", "라이덴 쇼군", "전연령", "벚꽃", "정원"],
+    "body": `${ROFAN_HEAD}${X_RAIDEN_TAG}. She stands under a blossoming cherry tree in a walled garden with a folded fan held against her obi and her braid falling forward over one shoulder. A pale lavender kimono with a dark obi is tied high, and a single blossom rests in her hair. Petals cross the frame and a stone lantern and raked gravel sit behind her. The camera is at the height of her heart a few paces off, with her crown and waistband marking the two edges, with the tree trunk rising on the left. Soft spring light through the branches, a cool shadow across the gravel. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${ROFAN_TAIL}`,
+    "description": "라이덴의 로판 컷입니다. 기모노 오비를 높게 묶어 허리선을 잡고, 겹친 꽃잎이 배경 글자를 자연스럽게 덮습니다. 나무 그늘의 차가운 그림자와 꽃빛을 대비시킵니다."
+  },
+  {
+    "id": "UP-X-ARLE02",
+    "title": "[X · 로판웹툰체 · LoRA 0.9] 아를레키노 02 · 응접실의 장갑",
+    "category": "로판웹툰체",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "로판웹툰체", "아를레키노", "전연령", "응접실", "장갑"],
+    "body": `${ROFAN_HEAD}${X_ARLE_TAG}. She stands beside a marble mantel in a shuttered drawing room, drawing one black glove off her fingers with the other hand. Her white and black tailored coat is buttoned to the throat over a high-collared shirt, and her high ponytail falls forward as she looks down at the glove. A dead fire sits in the grate and a covered portrait leans against the wall. The camera is at her chest height across the room, taking her head and both hands, with the mantel edge and the portrait frame behind her. Thin grey light from the tall shuttered glass. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${ROFAN_TAIL}`,
+    "description": "아를레키노의 로판 컷입니다. 장갑을 벗는 동작 하나로 응접실의 긴장을 만들고, 두 손의 역할을 나눠 적었습니다. 셔터를 내린 창으로 빛을 죽여 흰 머리카락만 밝게 남깁니다."
+  },
+  {
+    "id": "UP-X-JEANNE01",
+    "title": "[X · 로판웹툰체 · LoRA 0.9] 잔느 얼터 01 · 성당의 깃발",
+    "category": "로판웹툰체",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "로판웹툰체", "잔느 얼터", "전연령", "성당", "깃발"],
+    "body": `${ROFAN_HEAD}${X_JEANNE_TAG}. She stands at the foot of a stone altar with a furled banner planted beside her and one gloved hand resting on its pole. A black high-collared coat with silver trim is buttoned over dark armour plates, and her short silver-white hair lifts in a draft from the broken window. Ash drifts in the nave and a fallen banner lies across the steps. The camera is level with her collarbone from the side aisle, from her hood down to the belt, with the altar and a tall window behind her. Cold light from the window, a guttering torch on the column. ${X_LOCK} ${X_NECK} ${X_NOTEXT} ${X_LOCK} ${X_NECK} ${ROFAN_TAIL}`,
+    "description": "잔느 얼터의 로판 컷입니다. 깃발 폴을 짚은 손과 어깨선을 실루엣으로 세우고, 깨진 창으로 들어오는 차가운 빛과 횃불의 흔들림을 나눴습니다."
+  },
+  {
+    "id": "UP-X-MISATO01",
+    "title": "[X · 로판웹툰체 · LoRA 0.9] 미사토 01 · 아파트 침실의 검은 레이스",
+    "category": "로판웹툰체",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "로판웹툰체", "미사토", "성인", "유혹구도", "L4", "침실", "란제리"],
+    "adult": true,
+    "body": `${ROFAN_HEAD}${X_MISATO_TAG}. She sits on the floor with her back against the foot of a low bed and one knee drawn up, a beer can resting on the carpet beside her hip. A black lace bra covering her chest and matching lace briefs are the only garments, with a thin silver cross necklace at her throat and a robe pooled off her shoulders behind her. Her head tips back toward the mattress and her eyes come down to the lens. The camera is across the room at her seated eye height, with her crown and knee at the two edges, with the rumpled bedding behind her. A single warm lamp on the nightstand, blue television light from off frame. ${X_PROP} ${X_NOTEXT} ${ROFAN_TAIL}`,
+    "description": "미사토의 성인 컷(L4)입니다. 검은 레이스 세트가 가슴을 덮는 가장 바깥 옷이라고 적고, 로브는 어깨 뒤로 흘려 놓았습니다. 침대에 기대 앉은 자세로 늦은 밤의 무드를 만듭니다."
+  }
+];
+
 
 // ── 17+ · 성인(19+) 신작 카탈로그 (v69, 2026-12-08 하리 님 지시) ───────────────
 //
@@ -1387,7 +1663,7 @@ const UPLOAD_CRACK_ADULT_CARDS = [
     "ratio": "2:3 (1,005×1,490)",
     "tags": ["업로드용", "크랙", "반실사", "성인", "유혹구도", "L4", "여사친", "호텔", "란제리"],
     "adult": true,
-    "body": `${SEMI_HEAD}${B_DNA}. She wears a black lace bra covering her chest and matching lace briefs, a long unbuttoned white hotel shirt hanging from her shoulders and sliding down her arms, and nothing on her feet. She kneels on the turned-down bed with her weight on one hip, one hand pressed into the mattress and the other lifting a strand of hair from her cheek, her chin down and her eyes raised to the lens. The camera stands at the foot of the bed for an upright full-length frame, her knees and the crumpled sheet at the bottom and the padded headboard at the top. A room-service tray with two glasses sits on the nightstand, her coat is flung over the armchair, and one stiletto lies on its side by the door. No lettering appears anywhere in the frame. Warm wall sconces on the left, cold city glow on the right, ${SEMI_TAIL}`,
+    "body": `${SEMI_HEAD}${B_DNA}. She wears a black lace bra over her chest with briefs cut to match, a long unbuttoned white hotel shirt hanging from her shoulders and sliding down her arms, and nothing on her feet. She kneels on the turned-down bed with her weight on one hip, one hand pressed into the mattress and the other lifting a strand of hair from her cheek, her chin down and her eyes raised to the lens. The camera stands at the foot of the bed for an upright full-length frame, her knees and the crumpled sheet at the bottom and the padded headboard at the top. A room-service tray with two glasses sits on the nightstand, her coat is flung over the armchair, and one stiletto lies on its side by the door. No lettering appears anywhere in the frame. Warm wall sconces on the left, cold city glow on the right, ${SEMI_TAIL}`,
     "description": "크랙 성인 확장팩 1컷. 2:3 세로(1,005×1,490) 크롭 금지 규격입니다. 란제리가 가장 바깥 옷인 L4 컷으로, 흘러내린 호텔 셔츠는 어깨에만 걸쳐 두었습니다. 침대 끝에서 정면으로 잡아 전신이 세로로 길게 빠집니다."
   },
   {
@@ -1508,7 +1784,7 @@ const UPLOAD_CRACK_ADULT_CARDS = [
     "ratio": "2:3 (1,005×1,490)",
     "tags": ["업로드용", "크랙", "로판웹툰체", "성인", "유혹구도", "L4", "몰락 영지", "발코니", "로브"],
     "adult": true,
-    "body": `${ROFAN_HEAD}${CZ_ISABEL_DNA}. Her hair is loose and blowing across her cheek. She wears a plum silk bra covering her chest and matching briefs under a thin sheer robe that hangs open from her shoulders, the robe's sash still knotted at her waist and the fabric gathered in one hand at her hip. She leans her forearms on the stone balustrade with her weight forward and her chin lifted toward the lens, both eyes level and a tired smile at the corner of her mouth. The camera stands at her chest height on the balcony for an upright frame, the dark sky and the tower beyond at the top, the balustrade and her hands at the bottom. The garden below is in shadow, one lit window shows in the far wing, and a goblet stands on the rail. No lettering appears anywhere in the frame. Warm light from the window behind her, cold night air in front, ${ROFAN_TAIL}`,
+    "body": `${ROFAN_HEAD}${CZ_ISABEL_DNA}. Her hair is loose and blowing across her cheek. She wears a plum silk bra covering her chest and matching briefs under a thin sheer robe that hangs open from her shoulders, the robe's sash still knotted at her waist and the fabric gathered in one hand at her hip. She leans her forearms on the stone balustrade with her weight forward and her chin lifted toward the lens, both eyes level and a tired smile at the corner of her mouth. The camera stands at her shoulder height on the balcony for an upright frame, the dark sky and the tower beyond at the top, the balustrade and her hands at the bottom. The garden below is in shadow, one lit window shows in the far wing, and a goblet stands on the rail. No lettering appears anywhere in the frame. Warm light from the window behind her, cold night air in front, ${ROFAN_TAIL}`,
     "description": "성인 L4 발코니 컷. 시스루 로브 아래에 브라와 브리프가 있다는 것을 먼저 적고, 로브는 어깨에서 열린 상태로만 두었습니다. 허리 끈을 잡은 손 하나로 시선을 고정합니다. 2:3 세로 1,005×1,490, 크롭 금지."
   }
 ];
@@ -1532,7 +1808,7 @@ const UPLOAD_POSTYPE_17_CARDS = [
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
     "tags": ["업로드용", "포스타입", "실사", "17+", "유혹구도", "비", "편의점"],
-    "body": "Photorealistic editorial photograph, shot on a full-frame camera with a 50mm lens at f/1.8, natural skin texture with visible pores, fine film grain, no plastic smoothing. A neon strip above the convenience-store door and the cold white of the interior split the light across her, and the rain behind her is a wall of soft bokeh. The camera holds her chest height an arm's length away, framing her from the crown to the waist, with the door frame on the viewer's right. A woman of about thirty-one with dark hair tied back and soaked flat at the temples, brown eyes, clear skin with rain still shining on her jaw, wearing a white cotton blouse gone translucent where the rain has reached it, a plain skin-tone camisole underneath keeping the fabric decent, and a black skirt. She holds a paper bag against her ribs with both hands and looks past the lens down the street, shoulders drawn in. Wet asphalt mirrors the sign in long red streaks, a bicycle leans under the awning, and her reflection is only a bright smear in the puddle. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage.",
+    "body": "Photorealistic editorial photograph, shot on a full-frame camera with a 50mm lens at f/1.8, natural skin texture with visible pores, fine film grain, no plastic smoothing. A neon strip above the convenience-store door and the cold white of the interior split the light across her, and the rain behind her is a wall of soft bokeh. The camera holds her chest height an arm's length away, cutting at the top of her hair and at the waistband, with the door frame on the viewer's right. A woman of about thirty-one with dark hair tied back and soaked flat at the temples, brown eyes, clear skin with rain still shining on her jaw, wearing a white cotton blouse gone translucent where the rain has reached it, a plain skin-tone camisole underneath keeping the fabric decent, and a black skirt. She holds a paper bag against her ribs with both hands and looks past the lens down the street, shoulders drawn in. Wet asphalt mirrors the sign in long red streaks, a bicycle leans under the awning, and her reflection is only a bright smear in the puddle. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage.",
     "description": "포스타입 17+ 2컷. 젖은 흰 블라우스가 비쳐 보이는 사고를 막으려고 같은 절에 눅눅한 캐미솔을 넣었습니다. 네온 한 줄과 비 보케로 배경을 지우면 세로 화면에서 얼굴만 남습니다."
   },
   {
@@ -1651,225 +1927,134 @@ const UPLOAD_POSTYPE_ADULT_CARDS = [
 
 // X 업로드 17+ — 8컷(반실사 4 · 실사 4). 2:3 세로 1024×1536.
 // X 합의선(매뉴얼 v3 §2-4): 은근한 상황·앞모습 물리 가림·뒷모습 전체 노출·역바니걸까지. 유두·성기 직접 노출 없음.
-const UPLOAD_X_17_CARDS = [
+const UPLOAD_X_CARDS_4 = [
+  // ── 애니메 (Krea 2 Anime-tuned, 9) ───────────────────────────────────────
   {
-    "id": "UP-X-T01",
-    "title": "[X · 반실사 · LoRA 1.3] 17+ T01 · 스튜디오 폴 — 백리스 톱과 등을 보인 채",
-    "category": "반실사",
+    "id": "UP-X-KAFKA03",
+    "title": "[X · 애니메 · LoRA 0.5] 카프카 03 · 고가도로 아래의 비",
+    "category": "애니메",
     "shot": "full",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드용", "X", "반실사", "17+", "유혹구도", "스튜디오", "폴", "뒷모습"],
-    "body": "Semi-realistic anime fashion editorial with fine skin texture, soft grain and a hard key light from the top left of the set. A black studio backdrop and one bare bulb strip make the whole room, and the floor is scuffed grey concrete. Shot tall from a low tripod three paces out, the picture runs from the top of her bun to the soles of her feet, scuffed concrete filling the lower edge. A woman near twenty-eight with a tight black bun and a few wet strands at her temple, sharp grey eyes, clear skin, one thin silver cuff at her wrist, turns her back to the lens and reaches one hand high up the steel pole, her hips shifted and her head turned so only a sliver of her cheek shows. She wears a black knitted backless top whose front panel covers her chest completely, high-waisted black trousers, and nothing on her feet. A folded towel and a water bottle sit at the base of the pole, and the backdrop swallows everything past her. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
-    "description": "X 17+ 1컷. 백리스 톱은 등만 열고 앞판이 가슴을 덮는다고 명시해 노출이 앞으로 번지지 않게 했습니다. 폴을 잡은 팔과 돌린 얼굴로 등선과 옆얼굴만 남깁니다. 태그 추천: 반실사, AI일러스트, 프롬프트공유."
+    "tags": ["업로드용", "X", "애니메", "카프카", "전연령", "비", "고가도로", "전신"],
+    "body": `${X_ANIME_HEAD}${X_KAFKA_NL}, standing under a concrete overpass with one shoulder against a pillar and an unlit cigarette between two fingers. She wears a long burgundy coat left open over a black high-neck top, dark trousers and heeled boots, and rain sheets past the far edge of the shelter. The camera waits across the road at hip height, holding her full figure with the bridge underside above her and both heels on the wet asphalt. Headlights sweep the puddles behind her and the underside of the overpass fills the top of the frame. ${X_PROP} Cool night light from the street, a warm sodium lamp above her shoulder. ${X_LOCK} ${X_NECK} ${X_ANIME_TAIL}`,
+    "description": "카프카의 애니메 전신입니다. Krea 2 Anime-tuned는 `anime illustration of ...` 문장으로 시작해야 색이 뭉치지 않습니다. 다리 밑 윗면이 하이앵글 대신 아이레벨에서 위쪽 여백을 채워 세로 2:3이 안정적입니다."
   },
   {
-    "id": "UP-X-T02",
-    "title": "[X · 반실사 · LoRA 1.3] 17+ T02 · 호텔 침대 — 시트를 가슴 앞에 두르고",
-    "category": "반실사",
+    "id": "UP-X-MAKIMA03",
+    "title": "[X · 애니메 · LoRA 0.5] 마키마 03 · 영화관 로비의 표",
+    "category": "애니메",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드용", "X", "반실사", "17+", "유혹구도", "호텔", "시트", "아침"],
-    "body": "Semi-realistic anime fashion editorial with fine skin texture, gentle grain and a low warm lamp behind the pillows. The room beyond the bed holds a cold blue tone from the curtain gap, so the frame reads warm at the centre and cool at the corners. A tight vertical crop taken a step from the mattress sits between her crown and her hips, the headboard behind her. A woman of about twenty-six with long copper waves mussed over one shoulder, amber eyes, clear skin with a faint flush along her cheek, sits up against the headboard with her knees drawn together under the bedding. A thick white sheet is wound from her armpits to her hips and held closed by both forearms crossed over her front, her chin resting on one wrist and her eyes lifting to the lens. A phone and a room card lie on the far pillow, a blouse has dropped to the carpet, and the ceiling fan blurs at the top of the frame. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
-    "description": "X 17+ 2컷. 시트를 겨드랑이 아래에서 골반까지 감고 두 팔로 앞을 여민 상태를 한 문장에 고정했습니다. 따뜻한 램프와 차가운 커튼 빛을 좌우로 나눠 침대 위의 공기를 만듭니다."
+    "tags": ["업로드용", "X", "애니메", "마키마", "전연령", "영화관", "로비"],
+    "body": `${X_ANIME_HEAD}${X_MAKIMA_NL}, standing in the lobby of an old cinema with two tickets held between her fingers and her braid over one shoulder. She wears a black high-collared coat over a white shirt and a thin black tie, the coat buttoned to the throat. A brass ticket booth and a standee glow behind her, and the carpet carries a faded pattern. The camera is just below her collarbone a step away, cutting at her hairline and at the elbows, with the booth counter cutting in behind her shoulder. Warm lobby light from the booth, cool blue from the street beyond the doors. ${X_LOCK} ${X_NECK} ${X_ANIME_TAIL}`,
+    "description": "마키마의 애니메 상반신입니다. 표를 든 손 하나로 이야기를 만들고, 낡은 영화관 로비의 따뜻한 빛과 유리문 밖 파란 거리를 나눠 인물을 띄웁니다."
   },
   {
-    "id": "UP-X-T03",
-    "title": "[X · 반실사 · LoRA 1.3] 17+ T03 · 유리 샤워 부스 — 김 뒤의 실루엣",
-    "category": "반실사",
+    "id": "UP-X-YOR03",
+    "title": "[X · 애니메 · LoRA 0.5] 요르 03 · 거실 소파의 검은 새틴",
+    "category": "애니메",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드용", "X", "반실사", "17+", "유혹구도", "욕실", "샤워", "실루엣"],
-    "body": "Semi-realistic anime fashion editorial with fine skin texture, a soft bloom through fogged glass and cool grey shadows everywhere else. A small window high on the wall gives flat daylight, and the steam turns the glass into a pale screen with a warm bulb glowing behind her. Held at shoulder level from the doorway, the frame is cut off under her collarbone and below her waist, the shower frame crossing the viewer's left. A woman near thirty with wet hair smoothed back, features softened by the glass, stands behind the fogged panel with one palm flat on it at her shoulder height. Only her shoulders, the line of her back and the shape of one hip read through the steam; below her waist the glass turns solid white. A second towel hangs over the rail, a razor sits on the ledge, and water beads run down the outside of the pane. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
-    "description": "X 17+ 3컷. 김 서린 유리 뒤 실루엣만 남기는 구도라 몸의 윤곽도 허리 아래에서는 완전히 흰색으로 지워진다고 적었습니다. 손바닥 하나를 유리에 붙여 사람이 있다는 신호만 남깁니다."
+    "tags": ["업로드용", "X", "애니메", "요르 포저", "17+", "유혹구도", "L4", "거실", "새틴"],
+    "body": `${X_ANIME_HEAD}${X_YOR_NL}, sitting sideways on a sofa in a dark apartment with one elbow on the armrest and a book closed in her lap. She wears a black satin camisole covering her chest, a sheer red knit cardigan hanging from both shoulders over it and soft grey trousers, her hair loose over her back. One knee is drawn up under her and her chin turns toward a lamp. The camera is at her seated eye height across the coffee table, keeping her head and knees inside the frame, with the curtained balcony door behind her. Warm lamp light on her face, blue night through the curtain. ${X_ANIME_TAIL}`,
+    "description": "요르의 17+ 컷(L4)입니다. 새틴 캐미솔이 가슴을 덮고 시스루 가디건은 어깨에 걸쳐 있다고 적었습니다. 소파에 비스듬히 앉아 무릎을 세우게 해 실루엣을 만들었습니다."
   },
   {
-    "id": "UP-X-T04",
-    "title": "[X · 반실사 · LoRA 1.3] 17+ T04 · 옥상 난간 — 시스루 블라우스와 브라",
-    "category": "반실사",
+    "id": "UP-X-JANE02",
+    "title": "[X · 애니메 · LoRA 0.5] 제인 도 02 · 코인세탁방의 새벽",
+    "category": "애니메",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "애니메", "제인 도", "전연령", "세탁방", "새벽"],
+    "body": `${X_ANIME_HEAD}${X_JANE_NL}, perched on top of a rumbling front-load washing machine in an empty laundromat before dawn with her heels drumming the metal door. She wears a cropped black leather jacket over a grey tank that covers her chest and dark track trousers. Both of her animal ears swivel toward the machine and her tail hangs over the drum. The camera is at the far end of the row a step back at breastbone height, from her hairline down to the bent knee, with the row of machines and a flickering tube light behind her. Cold fluorescent light from above, a warm vending machine panel at the wall. ${X_LOCK} ${X_NECK} ${X_ANIME_TAIL}`,
+    "description": "제인 도의 애니메 컷입니다. 세탁기 위에 앉은 자세로 발이 드럼을 두드리는 소리가 들릴 듯하게 적었고, 형광등과 자판기 빛을 좌우로 나눴습니다."
+  },
+  {
+    "id": "UP-X-MISATO02",
+    "title": "[X · 애니메 · LoRA 0.5] 미사토 02 · 옥상 철망 앞의 맥주",
+    "category": "애니메",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "애니메", "미사토", "전연령", "옥상", "야경"],
+    "body": `${X_ANIME_HEAD}${X_MISATO_NL}, standing at the chain fence of a rooftop with a cold can in one hand and her jacket over her shoulders. She wears a red sleeveless top that covers her chest under the open jacket and dark shorts, the silver cross at her throat. The city blurs below and a warning light blinks on a distant tower. The camera is at the top of her ribs from the stairwell housing, from the top of her head to the hip bone, with the fence wire and the skyline behind her. Cold city glow along the fence, a warm bulb over the stairwell door. ${X_LOCK} ${X_NECK} ${X_ANIME_TAIL}`,
+    "description": "미사토의 애니메 컷입니다. 어깨에 걸친 재킷과 손의 캔으로 퇴근 직후의 시간을 만들고, 철망 너머 도시를 보케로 날려 인물을 살립니다."
+  },
+  {
+    "id": "UP-X-TIFA01",
+    "title": "[X · 애니메 · LoRA 0.5] 티파 01 · 선술집 계단의 마감",
+    "category": "애니메",
     "shot": "full",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드용", "X", "반실사", "17+", "유혹구도", "옥상", "야경", "시스루"],
-    "body": "Semi-realistic anime fashion editorial with fine skin texture, grainy night tones and the city behind her melted into coloured bokeh. Red aircraft lights blink on a distant tower while a cold white floodlight from the stairwell rim her from the left. A low, back-set camera three paces out keeps her whole body inside the tall picture, heels planted on the gravel at the lower edge. A woman close to twenty-seven with a black hime cut and blunt fringe, icy blue eyes, clear skin, one angular silver ear cuff, leans back against the rooftop rail with both hands gripping it behind her, one leg crossed over the other. She wears a sheer ivory blouse with the sleeves pushed to her elbows over a black lace bra covering her chest, a short black skirt, and strappy heels. Wind lifts the blouse away from her body. A drying rack and a water tank sit at the far corner of the roof. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
-    "description": "X 17+ 4컷. 시스루 블라우스는 안에 가슴을 덮는 레이스 브라가 있다는 것을 같은 절에 적어 비침이 노출로 이어지지 않게 했습니다. 로우앵글로 다리와 난간의 원근을 살립니다."
+    "tags": ["업로드용", "X", "애니메", "티파", "전연령", "선술집", "계단", "전신"],
+    "body": `${X_ANIME_HEAD}${X_TIFA_NL}, standing at the foot of a wooden staircase in a closed tavern with a crate of glasses balanced on her hip. She wears a white fitted crop tank top that covers her chest, a black mini skirt and dark fingerless gloves, a bar towel over one shoulder. Her weight rests on her back foot and her free hand holds the rail. The camera waits at the top of the stairs, above her eye line and tilted down, with the treads and the plank floor under both boots carrying the angle. Warm hanging lamps over the bar, cold light from the shuttered window. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_ANIME_TAIL}`,
+    "description": "티파의 애니메 전신입니다. 계단 위에서 내려다보는 하이앵글로 디딤판이 각도를 받치게 했고, 상자를 든 팔과 난간을 잡은 손으로 두 팔의 역할을 나눴습니다."
   },
   {
-    "id": "UP-X-T05",
-    "title": "[X · 실사 · LoRA 0.7] 17+ T05 · 호텔 복도 — 목욕 가운과 맨발",
-    "category": "실사",
-    "shot": "full",
-    "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드용", "X", "실사", "17+", "유혹구도", "호텔", "복도", "가운"],
-    "body": "Photorealistic editorial photograph, shot on a full-frame body with a 35mm lens at f/2, natural skin texture with visible pores, fine grain, cool corridor balance. A row of ceiling downlights lays pools of warm light down the carpet while the far end of the hall goes dark, and one wall sconce catches the side of her face. Held at waist level from several paces down the hall, the frame takes in everything from her crown to her bare feet on the patterned carpet. A woman around thirty with damp dark hair combed back and no makeup, dark eyes, clear skin with a flush at the cheeks, walks toward the lens holding a white hotel robe closed at the waist with one hand and a key card in the other. The robe is thick terry cloth tied firmly at the waist and it covers her from throat to knees. Her slippers are carried in one hand and her bare feet press into the patterned carpet, the hem swinging at her shins. Room service trays sit outside two doors and a lift indicator glows at the far end. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
-    "description": "X 17+ 5컷. 목욕 가운을 허리에서 단단히 묶어 목에서 무릎까지 덮는다고 적어 노출을 막고, 맨발과 슬리퍼를 든 손으로 '방금 나왔다'는 상황만 남겼습니다. 복도 조명을 등간격으로 떨어뜨려 원근을 만듭니다."
-  },
-  {
-    "id": "UP-X-T06",
-    "title": "[X · 실사 · LoRA 0.7] 17+ T06 · 폭우 정류장 — 흰 티셔츠",
-    "category": "실사",
+    "id": "UP-X-TIFA02",
+    "title": "[X · 애니메 · LoRA 0.5] 티파 02 · 호텔 발코니의 크롭 탱크",
+    "category": "애니메",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드용", "X", "실사", "17+", "유혹구도", "비", "정류장", "티셔츠"],
-    "body": "Photorealistic editorial photograph, shot on a full-frame body with a 50mm lens at f/1.8, natural skin texture with visible pores, rain drops sharp in the foreground, no plastic smoothing. A bus shelter panel behind her burns cold white and the street lamps beyond dissolve into orange bloom, so her face is lit from the back and filled by a soft bounce off the wet pavement. Framed close and upright from the crown of her head to her waist, the shelter rail cutting the bottom of the picture. A woman of twenty-nine with dark hair plastered to her forehead by rain, brown eyes, clear skin streaming with water, wears a white cotton t-shirt soaked through with a plain skin-tone sports bra underneath keeping it decent, a denim jacket hanging from one shoulder, and a phone in her hand. She laughs at something off camera with her chin tucked, water flicking from her fringe. Buses blur past behind her, the timetable board is unreadable through the rain, and her reflection breaks apart in the puddles. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
-    "description": "X 17+ 6컷. 젖은 흰 티셔츠에 불투명 스포츠 브라를 한 겹 적어 비침을 처리했습니다. 등 뒤에서 오는 셸터 빛과 젖은 노면 반사로 얼굴을 채우고, 앞쪽 빗방울을 살려 장면을 만듭니다."
+    "tags": ["업로드용", "X", "애니메", "티파", "17+", "유혹구도", "L4", "발코니", "밤"],
+    "body": `${X_ANIME_HEAD}${X_TIFA_NL}, standing on a hotel balcony at night with both hands on the rail and her head turned back toward the room. She wears a white ribbed crop tank that covers her chest and loose dark shorts, a thin chain at her waist, her hair falling over one shoulder. The sea lies dark beyond the rail and a string of harbour lights runs along the coast. The camera is inside the room at her hip height by the open door, cutting at her hair and at the hip with the curtain edge at the frame's side. Warm room light behind the lens, cold sea light on her shoulder. ${X_ANIME_TAIL}`,
+    "description": "티파의 17+ 컷(L4)입니다. 크롭 탱크가 가슴을 덮는다고 적었고, 발코니 난간에 두 손을 올린 뒷모습으로 등선과 바다를 함께 담았습니다."
   },
   {
-    "id": "UP-X-T07",
-    "title": "[X · 실사 · LoRA 0.7] 17+ T07 · 피팅룸 거울 — 옷을 걸친 채 셀카",
-    "category": "실사",
+    "id": "UP-X-REZE01",
+    "title": "[X · 애니메 · LoRA 0.5] 레제 01 · 여름 소나기의 젖은 셔츠",
+    "category": "애니메",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드용", "X", "실사", "17+", "유혹구도", "피팅룸", "셀카", "거울"],
-    "body": "Photorealistic editorial photograph, shot on a full-frame body with a 28mm lens at f/2.8, natural skin texture with visible pores, slight edge softness, no plastic smoothing. Fluorescent tubes in the fitting room ceiling flatten the light and a black curtain behind the mirror keeps the frame tight and dark. The phone's lens points up into the mirror and stops at her crown above and her waist below, its dark edge covering the lower half of her face. A woman of twenty-seven with a long dark ponytail over one shoulder, dark eyes visible above the phone, clear skin, stands square to the mirror in an unbuttoned white shirt over a black bra that covers her chest and dark jeans, one thumb resting on the shutter. Two dresses hang on the hook behind her, three hangers lie stacked on the bench, and the mirror shows only her and the curtain. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
-    "description": "X 17+ 7컷. 피팅룸 셀카 문법으로 폰 뒷면이 얼굴 절반을 가리게 했습니다. 셔츠는 단추를 푼 채 어깨에 남아 있고 안에는 가슴을 덮는 브라가 있다는 문장을 넣었습니다. 형광등의 평평한 빛을 그대로 살립니다."
+    "tags": ["업로드용", "X", "애니메", "레제", "17+", "유혹구도", "L4", "비", "셔츠"],
+    "body": `${X_ANIME_HEAD}${X_REZE_NL}, caught in a summer sunshower beneath a glass bus shelter with a soaked white shirt clinging to her arms. The shirt is unbuttoned to the sternum over an opaque black camisole that covers her chest, and she wrings the hem out with one hand while the other pushes her wet fringe aside. Water beads on her collarbone and her cheeks are flushed. The camera sits at her collarbone an arm's length off, keeping her head and torso inside the picture, with the shelter's steel frame and a sunlit street squall behind her. Hard summer light through the rain, a warm reflection off the wet pavement. ${X_ANIME_TAIL}`,
+    "description": "레제의 17+ 컷(L4)입니다. 젖은 흰 셔츠 아래 불투명 캐미솔을 한 겹 적어 비침을 처리했고, 여름 소나기의 역광으로 물방울을 살렸습니다."
   },
   {
-    "id": "UP-X-T08",
-    "title": "[X · 실사 · LoRA 0.7] 17+ T08 · 호텔 수영장 가장자리 — 물에서 올라와",
-    "category": "실사",
+    "id": "UP-X-N2B02",
+    "title": "[X · 애니메 · LoRA 0.5] 2B 02 · 폐허 계단의 새벽",
+    "category": "애니메",
     "shot": "full",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드용", "X", "실사", "17+", "유혹구도", "수영장", "비키니", "여름"],
-    "body": "Photorealistic editorial photograph, shot on a full-frame body with a 70mm lens at f/4, natural skin texture with visible pores, water beads sharp, fine grain, bright midday balance. Hard sun from above puts a small shadow under her chin and the pool turns the light into moving bands on the tiles behind her. From just above the waterline the vertical picture carries her from hairline to the feet still hanging in the pool. A woman of thirty-one with wet hair slicked back, sun freckles across her shoulders, brown eyes, climbs out of the pool with both hands on the coping and one knee on the tile. She wears an opaque black bikini whose top covers her chest completely and a high waist bottom, with a thin gold chain at her ankle. Water sheets off her arms, a rolled towel and sunglasses wait on a lounger, and the pool ladder gleams at the edge of the frame. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
-    "description": "X 17+ 8컷. 비키니는 위아래 모두 불투명하고 가슴을 완전히 덮는다고 적었습니다. 물에서 올라오는 동작은 두 손과 한 무릎의 위치를 지정해야 팔이 꼬이지 않습니다. 한낮 직사광과 물반사로 몸의 윤곽을 세웁니다."
+    "tags": ["업로드용", "X", "애니메", "2B", "전연령", "폐허", "계단", "전신"],
+    "body": `${X_ANIME_HEAD}${X_N2B_NL}, standing on a broken concrete stair in a collapsed building with her sword resting point-down on the step beside her. The black combat bodysuit is zipped to the throat and the white gloves sit at her wrists, her blindfold tied as always. Rubble spills down the flight and pale dawn comes through the shattered wall behind her. The camera is on the landing above, above her eye line and tilted down, with the stair treads and the rubble under both boots carrying the angle. ${X_PROP} Pale morning light from the torn wall, cold shadow on the steps. ${X_LOCK} ${X_NECK} ${X_ANIME_TAIL}`,
+    "description": "2B의 애니메 전신입니다. 검을 디딤판에 세워 손을 자연스럽게 내리고, 무너진 벽으로 들어오는 새벽 빛을 유일한 광원으로 두었습니다."
   }
 ];
 
-// X 업로드 성인(19+) — 12컷(반실사 5 · 실사 5 · 로판 2). 2:3 세로 1024×1536.
-// X 정책상 유두·성기의 직접 노출은 쓰지 않고, 란제리·시트·수건·각도로 수위를 낸다.
-const UPLOAD_X_ADULT_CARDS = [
-  {
-    "id": "UP-X-A01",
-    "title": "[X · 반실사 · LoRA 1.3] 성인 A01 · 침대 위 — 블랙 레이스 세트",
-    "category": "반실사",
-    "shot": "upper",
-    "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드용", "X", "반실사", "성인", "유혹구도", "L4", "침실", "란제리"],
-    "adult": true,
-    "body": "Semi-realistic anime fashion editorial with fine skin texture, soft grain and a single warm lamp making a pool on the pillows. The rest of the bedroom sits in brown shadow, and a thin strip of hallway light crosses the far wall. The picture starts at her crown and ends at her hips, taken from just over her shoulder with the lamp at the top edge. A woman of twenty-six with long platinum hair spread across the sheet, pale grey eyes, clear luminous skin, a fine silver chain at her collarbone, lies back with one arm bent above her head. She wears a black lace bra covering her chest and matching lace briefs, one strap eased down to her upper arm, and her knees are bent under a thin duvet. Her chin turns toward the lamp and her gaze slides back to the lens with a lazy smile. A lipstick tube and a phone sit on the nightstand, and her dress lies across a chair. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
-    "description": "X 성인 1컷. L4 란제리 컷입니다. 어깨끈 하나만 내리고 나머지는 그대로 두어 시선이 얼굴과 쇄골로 돌아오게 했습니다. 이불을 무릎까지 올려 하체 노출은 없습니다. 태그 추천: 반실사, AI일러스트, 프롬프트공유."
-  },
-  {
-    "id": "UP-X-A02",
-    "title": "[X · 반실사 · LoRA 1.3] 성인 A02 · 창가 — 시트를 두르고 서서",
-    "category": "반실사",
-    "shot": "full",
-    "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드용", "X", "반실사", "성인", "유혹구도", "L5", "호텔", "시트"],
-    "adult": true,
-    "body": "Semi-realistic anime fashion editorial with fine skin texture, grainy late-afternoon light and cool shadows across the carpet. Sun comes through a tall window on her left and throws the window's mullions across the wall behind her. A tall crop from the top of her head down to the carpet under her heels, shot from four paces at hip height. A woman of twenty-nine with a long dark braid over one shoulder, amber eyes, clear skin warm from the sun, stands at the window with one hand holding the curtain aside. A white hotel sheet is wrapped from her armpits to her ankles, covering her chest and held closed by one forearm pressed across the front at her collarbone, her shoulders bare above the fabric, her weight on her back foot. A suitcase lies open on the luggage rack, heels are kicked off by the bed, and the city outside is a pale blur. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
-    "description": "X 성인 2컷. L5 — 시트가 겨드랑이 아래에서 발목까지 감기고 앞에서 팔로 여며진다고 적었습니다. 창틀 그림자를 벽에 크게 떨어뜨려 인물과 배경을 분리합니다."
-  },
-  {
-    "id": "UP-X-A03",
-    "title": "[X · 반실사 · LoRA 1.3] 성인 A03 · 의자 — 가터벨트와 스타킹",
-    "category": "반실사",
-    "shot": "full",
-    "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드용", "X", "반실사", "성인", "유혹구도", "L4", "부두아르", "가터"],
-    "adult": true,
-    "body": "Semi-realistic anime fashion editorial with fine skin texture, deep grain and two candles burning on the dressing table. The room behind her keeps a magenta-dark tone and a mirror catches only the back of the chair. The whole seated figure fits the narrow picture, from her crown to the stockinged toes on the stool. A woman near thirty with a sleek black bob and a crimson ribbon at her throat, dark fox eyes, clear skin, sits on a velvet vanity chair with both legs crossed at the knee and both feet resting on a low stool. She wears a burgundy satin bra covering her chest, matching satin briefs, and a black garter belt holding sheer black stockings, one strap unfastened and hanging down her thigh. Her hands work the loose strap and her eyes stay on the lens. A pearl necklace lies across the table, gloves have dropped to the floor, and the window is shut. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
-    "description": "X 성인 3컷. L4 — 브라·브리프·가터가 가장 바깥 옷입니다. 끈 하나를 푼 상태로 두고 다리를 꼰 자세를 쓰면 가터가 자연스럽게 보입니다. 거울에는 의자 등만 비치게 적어 반사를 막았습니다."
-  },
-  {
-    "id": "UP-X-A04",
-    "title": "[X · 반실사 · LoRA 1.3] 성인 A04 · 욕실 — 타월과 김, 젖은 어깨",
-    "category": "반실사",
-    "shot": "upper",
-    "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드용", "X", "반실사", "성인", "유혹구도", "L5", "욕실", "타월"],
-    "adult": true,
-    "body": "Semi-realistic anime fashion editorial with fine skin texture, a hazy bloom from the steam and one cool window high above the tub. The wall tiles fade into white steam past her shoulder and the wet floor reflects the window as a bright slab. Close in at chin level, the picture runs from her crown to the edge of the towel and no lower. A woman of twenty-six with silver-grey hair pinned up and damp at the nape, violet eyes, clear skin pink from the heat, stands at the basin with her weight on one hip. The towel runs from beneath her arms to mid-thigh, its edge folded over and covering her chest, held by one hand while the other wipes a circle in the fogged mirror. Her shoulders and collarbone stay bare above the towel. A brush and a jar sit on the ledge, and a robe hangs out of focus behind her. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
-    "description": "X 성인 4컷. L5 — 수건이 겨드랑이 아래에서 허벅지 중간까지 오고 앞에서 여며진다고 못 박았습니다. 김으로 벽을 지우고 젖은 바닥 반사 한 줄만 남겨 욕실의 공기를 만듭니다."
-  },
-  {
-    "id": "UP-X-A05",
-    "title": "[X · 반실사 · LoRA 1.3] 성인 A05 · 엎드린 등 — 시트를 허리에",
-    "category": "반실사",
-    "shot": "upper",
-    "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드용", "X", "반실사", "성인", "유혹구도", "L5", "침실", "뒷모습"],
-    "adult": true,
-    "body": "Semi-realistic anime fashion editorial with fine skin texture, cool morning grain and the bed linen the only bright thing in the room. Grey light through half-open blinds draws a few thin lines down her spine and leaves the corners deep. The view looks down her back from above her shoulder blades and ends at the sheet across her hips. A woman of twenty-eight with short ash-blonde hair mussed against the pillow, grey eyes turned back over her shoulder, clear skin with faint freckles across her back, lies face down with her arms folded beneath the pillow. A white sheet is pulled over her hips and held at the small of her back with one hand, so her bare back and shoulders face the lens and her thighs stay pressed tight together beneath the sheet. A book lies open on the floor, a mug sits on the nightstand, and the room beyond the bed is soft grey. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
-    "description": "X 성인 5컷. L5 — 시트를 허리에 당기고 허벅지를 붙여 엎드린 자세를 고정했습니다. 블라인드 빛줄기를 척추에만 떨어뜨려 등 피부결을 살리고, 방은 회색으로 비워 둡니다."
-  },
-  {
-    "id": "UP-X-A06",
-    "title": "[X · 실사 · LoRA 0.7] 성인 A06 · 호텔 침대 — 남자 셔츠와 검정 브라",
-    "category": "실사",
-    "shot": "upper",
-    "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드용", "X", "실사", "성인", "유혹구도", "L4", "호텔", "셔츠"],
-    "adult": true,
-    "body": "Photorealistic editorial photograph, shot on a full-frame body with a 50mm lens at f/2, natural skin texture with visible pores, fine grain, warm tungsten balance. One bedside lamp lights her from the side and the television off-screen throws a faint blue flicker across the sheet. A mattress-level crop in portrait format, from the top of her hair to the duvet at her waist. A woman of thirty-one with long dark waves pushed back from her face, brown eyes, clear skin with a slept-in flush, sits up against the headboard with one knee up under the duvet. She wears a man's white dress shirt open down the front over a black lace bra covering her chest, the sleeves rolled to her elbows, and a thin gold necklace. One hand holds the shirt closed at her ribs and the other turns a phone face down on the sheet. A glass of water, a watch and a crumpled tie sit on the nightstand. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
-    "description": "X 성인 6컷. L4 — 열린 셔츠 안에 가슴을 덮는 레이스 브라를 같은 절에 적었습니다. 침대 옆 램프 하나와 TV의 푸른 반짝임으로 실내를 나눠 어두운 호텔 방의 질감을 만듭니다."
-  },
-  {
-    "id": "UP-X-A07",
-    "title": "[X · 실사 · LoRA 0.7] 성인 A07 · 샤워 뒤 — 타월 하나, 젖은 머리",
-    "category": "실사",
-    "shot": "upper",
-    "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드용", "X", "실사", "성인", "유혹구도", "L5", "욕실", "타월"],
-    "adult": true,
-    "body": "Photorealistic editorial photograph, shot on a full-frame body with an 85mm lens at f/2, natural skin texture with visible pores, water still beaded on her shoulders, soft grain. A diffused ceiling light spreads evenly over the small bathroom and the frosted glass door behind her glows a warm white. The vertical picture holds her from hairline to the towel's hem, taken from a step away across the mat. A woman of twenty-nine with wet hair twisted into a knot with the ends dripping down her neck, dark eyes, clear skin flushed across the chest, faces the lens with her weight on one foot. The bath towel sits under her arms and reaches mid-thigh, folded shut and covering her chest, one hand pressing it at her collarbone and the other holding a smaller towel against her hair. Her shoulders are bare above the fabric. A shower cap, a bottle and a folded mat wait behind her. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
-    "description": "X 성인 7컷. L5 — 수건의 위아래 범위와 앞 여밈을 한 문장으로 고정했습니다. 젖은 머리끝과 어깨의 물방울을 살려 샤워 직후의 시간을 만들고, 흐린 유리문 빛으로 배경을 지웁니다."
-  },
-  {
-    "id": "UP-X-A08",
-    "title": "[X · 실사 · LoRA 0.7] 성인 A08 · 소파 — 란제리와 커피",
-    "category": "실사",
-    "shot": "full",
-    "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드용", "X", "실사", "성인", "유혹구도", "L4", "거실", "란제리"],
-    "adult": true,
-    "body": "Photorealistic editorial photograph, shot on a full-frame body with a 35mm lens at f/2.8, natural skin texture with visible pores, warm morning grain, no plastic smoothing. Sun through a linen curtain floods the living room from the left and the shadows of the fabric fall across the sofa and her legs. From knee height three paces off, the picture takes in her crown at the upper edge and both feet on the rug below. A woman of thirty-two with short honey waves and a bare face, grey-green eyes, clear skin, sits back on a worn cream sofa with both legs folded to one side and both feet tucked under her. She wears a pale pink lace camisole covering her chest with thin straps, matching lace briefs, and an oversized cardigan hanging open off her shoulders. One hand wraps a mug on her knee and the other rests behind her neck. A newspaper and a plate with crumbs sit on the floor, and a cat sleeps on the chair beyond. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
-    "description": "X 성인 8컷. L4 — 캐미솔과 브리프가 가장 바깥 옷이고 가디건은 어깨에만 걸쳤습니다. 커튼 그림자를 소파와 다리에 걸쳐 놓아 낮의 실내를 만들고, 고양이와 신문으로 생활감을 더합니다."
-  },
-  {
-    "id": "UP-X-A09",
-    "title": "[X · 실사 · LoRA 0.7] 성인 A09 · 시트 — 등을 보이고 눕다",
-    "category": "실사",
-    "shot": "upper",
-    "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드용", "X", "실사", "성인", "유혹구도", "L5", "침실", "뒷모습"],
-    "adult": true,
-    "body": "Photorealistic editorial photograph, shot on a full-frame body with a 50mm lens at f/2.2, natural skin texture with visible pores, soft grey grain. Late light through a window behind the bed fills the room with a flat silver tone and puts a small bright edge along her shoulder. Shot from above and behind at a slant, the picture stops at her crown and at the sheet over her hips. A woman of twenty-eight with long strawberry-blonde hair spread across the pillow, her face turned away with one cheek in shadow, clear skin with a faint mark from the sheet on her back, lies on her side with her back to the lens and one arm tucked under the pillow. The sheet is drawn up over her hips and one shoulder so her back and shoulder blades face the camera, and her knees stay together under it. A phone glows face down, a glass of water sits by the bed, and the curtain sways slightly. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
-    "description": "X 성인 9컷. L5 — 시트를 골반과 한쪽 어깨까지 올려 등만 보이게 했고, 무릎을 모은 상태를 명시했습니다. 창빛을 등 뒤에서 받아 어깨선에 얇은 하이라이트만 남깁니다."
-  },
-  {
-    "id": "UP-X-A10",
-    "title": "[X · 실사 · LoRA 0.7] 성인 A10 · 거울 앞 — 브라와 셔츠, 얼굴만 비치게",
-    "category": "실사",
-    "shot": "upper",
-    "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드용", "X", "실사", "성인", "유혹구도", "L4", "거실", "거울"],
-    "adult": true,
-    "body": "Photorealistic editorial photograph, shot on a full-frame body with a 35mm lens at f/2.5, natural skin texture with visible pores, warm afternoon grain. A tall window behind the camera fills the room with soft daylight and the mirror throws a second, weaker light back onto her shoulder. A three-quarter view into the glass, cropped between her crown and her waist. A woman of thirty with a dark bob tucked behind both ears, dark eyes meeting her own reflection, clear skin, stands with her back three-quarters to the lens. A black lace bra covering her chest sits beneath an unbuttoned white shirt that hangs from both shoulders, the cuffs loose at her wrists. One hand lifts her hair off her neck and the other rests at her hip. The mirror shows only her face and one shoulder, the rest of the glass reflecting a bare wall. A chair with a dress over it stands to the side. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
-    "description": "X 성인 10컷. L4 — 거울 구도라 반사 범위를 얼굴과 한쪽 어깨로 제한하고 나머지 유리에는 빈 벽만 비친다고 적었습니다. 머리를 들어 올린 손 하나로 목선과 쇄골을 살립니다."
-  },
-  {
-    "id": "UP-X-A11",
-    "title": "[X · 로판웹툰체 · LoRA 0.9] 성인 A11 · 부두아르 — 실크 브라와 얇은 로브",
-    "category": "로판웹툰체",
-    "shot": "upper",
-    "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드용", "X", "로판웹툰체", "성인", "유혹구도", "L4", "로판", "부두아르"],
-    "adult": true,
-    "body": `${ROFAN_HEAD}${X_NOBLE_DNA}. She sits at a dressing table before a tall mirror with her back three-quarters turned, her long ash-silver hair gathered over one shoulder, wearing a black silk bra covering her chest and matching silk briefs under a thin cream robe that has slid off both shoulders and pools at her elbows. One hand lifts a silver hairpin, the other keeps the robe from dropping past her hip. In the glass only her face and the crown of one shoulder appear, the rest of it catching a dark room. Taken at seated eye height from the side, the picture stops at her crown and at her waist, the candles and the velvet drape filling the edges. A perfume bottle and a fan lie open on the table, and the bed behind her is turned down. No lettering appears anywhere in the frame. Warm candle flame on the near side, deep shadow beyond, ${ROFAN_TAIL}`,
-    "description": "X 성인 11컷. L4 — 실크 브라와 브리프가 가장 바깥 옷이고 로브는 어깨에서 흘러내린 상태로만 두었습니다. 거울에는 얼굴과 어깨 위만 비치게 제한하고, 촛불을 한쪽에만 두어 등선을 살립니다."
-  },
-  {
-    "id": "UP-X-A12",
-    "title": "[X · 로판웹툰체 · LoRA 0.9] 성인 A12 · 커튼 뒤 — 시트를 두르고 돌아보기",
-    "category": "로판웹툰체",
-    "shot": "full",
-    "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드용", "X", "로판웹툰체", "성인", "유혹구도", "L5", "로판", "커튼"],
-    "adult": true,
-    "body": `${ROFAN_HEAD}${X_NOBLE_DNA}. She stands half behind a heavy crimson curtain with one hand holding it aside, her body three-quarters turned away and her head brought back over her near shoulder so both eyes find the lens. A broad ivory sheet runs from beneath her arms down to her ankles, covering her chest and pinned at her collarbone by her forearm, her shoulders and upper back bare above the fabric, her bare feet set together on the cold stone. A low camera a few paces off holds her full height in the tall frame, the curtain rail at the top and the stone floor at the bottom. A guttering branch of candles stands on the chest by the window and the bed is still made behind the curtain. No lettering appears anywhere in the frame. Warm candle glow on her back, blue night pressing in from the shuttered glass, ${ROFAN_TAIL}`,
-    "description": "X 성인 12컷. L5 — 시트가 겨드랑이 아래에서 발목까지 감기고 팔로 앞을 여민다고 적었습니다. 커튼을 반쯤 몸에 걸쳐 천의 결만 보이게 하고, 로우앵글로 커튼 레일까지 살려 세로 길이를 냅니다."
-  }
+// ── X 업로드용 작품·캐릭터 묶음 (v71) ─────────────────────────────────────────
+// 카드 ID의 캐릭터 접두(`UP-X-SERA01` → `sera`)로 묶음을 정한다. 이름·설명만 여기서 관리하고,
+// 컷 수는 화면이 지금 목록에서 센다(`getUploadGroupList`).
+const X_CHARACTER_GROUPS = [
+  { id: "ch-sera", label: "세라 (SERA)", short: "세라", badge: "세라", note: "우리 화풍 모델 · 반실사 3 + 실사 2" },
+  { id: "ch-rin", label: "린 (RIN)", short: "린", badge: "린", note: "우리 화풍 모델 · 반실사 2 + 실사 2" },
+  { id: "ch-sena", label: "세나 (SENA)", short: "세나", badge: "세나", note: "우리 화풍 모델 · 반실사 1 + 실사 1" },
+  { id: "ch-ao", label: "아오 (AO)", short: "아오", badge: "아오", note: "우리 화풍 모델 · 카라선화 2" },
+  { id: "ch-sion", label: "시온 (SION)", short: "시온", badge: "시온", note: "우리 화풍 모델 · 카라선화 2" },
+  { id: "ch-minty", label: "민티 (MINTY)", short: "민티", badge: "민티", note: "우리 화풍 모델 · 카라선화 2" },
+  { id: "ch-kira", label: "키라 (KIRA)", short: "키라", badge: "키라", note: "우리 화풍 모델 · 카라선화 1 + 예쁜선화 1" },
+  { id: "ch-noa", label: "노아 (NOA)", short: "노아", badge: "노아", note: "우리 화풍 모델 · 예쁜선화 2" },
+  { id: "ch-eve", label: "이브 (EVE)", short: "이브", badge: "이브", note: "우리 화풍 모델 · 로판웹툰체 2" },
+  { id: "ch-noel", label: "노엘 (NOEL)", short: "노엘", badge: "노엘", note: "우리 화풍 모델 · 로판웹툰체 2" },
+  { id: "ch-hayun", label: "하윤 (HAYUN)", short: "하윤", badge: "하윤", note: "우리 화풍 모델 · 실사 1 + 색연필선화 2" },
+  { id: "ch-dain", label: "다인 (DAIN)", short: "다인", badge: "다인", note: "우리 화풍 모델 · 실사 1 + 색연필선화 2" },
+  { id: "ch-kafka", label: "카프카 (KAFKA)", short: "카프카", badge: "카프카", note: "붕괴: 스타레일 · 반실사 1 + 카라선화 1 + 애니메 1" },
+  { id: "ch-raiden", label: "라이덴 쇼군 (RAIDEN)", short: "라이덴", badge: "라이덴", note: "원신 · 반실사 1 + 로판웹툰체 1" },
+  { id: "ch-makima", label: "마키마 (MAKIMA)", short: "마키마", badge: "마키마", note: "체인소 맨 · 반실사 1 + 예쁜선화 1 + 애니메 1" },
+  { id: "ch-yor", label: "요르 포저 (YOR)", short: "요르", badge: "요르", note: "스파이 패밀리 · 반실사 1 + 실사 1 + 애니메 1" },
+  { id: "ch-arle", label: "아를레키노 (ARLECCHINO)", short: "아를레키노", badge: "아를레키노", note: "원신 · 반실사 1 + 로판웹툰체 1" },
+  { id: "ch-jane", label: "제인 도 (JANE DOE)", short: "제인 도", badge: "제인 도", note: "젠레스 존 제로 · 카라선화 1 + 애니메 1" },
+  { id: "ch-frieren", label: "프리렌 (FRIEREN)", short: "프리렌", badge: "프리렌", note: "장송의 프리렌 · 예쁜선화 2 + 색연필선화 1" },
+  { id: "ch-ai", label: "호시노 아이 (AI)", short: "호시노 아이", badge: "호시노 아이", note: "최애의 아이 · 예쁜선화 2" },
+  { id: "ch-n2b", label: "2B", short: "2B", badge: "2B", note: "니어 오토마타 · 색연필선화 1 + 애니메 1" },
+  { id: "ch-shiroko", label: "시로코 (SHIROKO)", short: "시로코", badge: "시로코", note: "블루 아카이브 · 색연필선화 1" },
+  { id: "ch-jeanne", label: "잔느 얼터 (JEANNE)", short: "잔느 얼터", badge: "잔느 얼터", note: "Fate/Grand Order · 로판웹툰체 1" },
+  { id: "ch-misato", label: "미사토 (MISATO)", short: "미사토", badge: "미사토", note: "신세기 에반게리온 · 로판웹툰체 1 + 애니메 1" },
+  { id: "ch-tifa", label: "티파 (TIFA)", short: "티파", badge: "티파", note: "파이널 판타지 VII · 애니메 2" },
+  { id: "ch-reze", label: "레제 (REZE)", short: "레제", badge: "레제", note: "체인소 맨 · 애니메 1" }
 ];
+
+const X_CHARACTER_LABELS = Object.fromEntries(X_CHARACTER_GROUPS.map(group => [group.id, group.label]));
+
 
 
 const UPLOAD_PROMPT_CATALOG = {
@@ -2074,21 +2259,21 @@ const UPLOAD_PROMPT_CATALOG = {
     ...UPLOAD_POSTYPE_ADULT_CARDS
   ],
   "crack": [...UPLOAD_CRACK_CARDS, ...UPLOAD_CRACK_17_CARDS, ...UPLOAD_CRACK_ADULT_CARDS],
-  "x": [...UPLOAD_X_CARDS, ...UPLOAD_X_17_CARDS, ...UPLOAD_X_ADULT_CARDS]
+  "x": [...UPLOAD_X_CARDS, ...UPLOAD_X_CARDS_2, ...UPLOAD_X_CARDS_3, ...UPLOAD_X_CARDS_4]
 };
 
 const UPLOAD_CHARACTERS = {
   postype: {
-    title: "포스타입 업로드용",
+    title: "포스타입",
     summary: "프롬프트북 「12컷」 생성 시트 — 유료 12컷 + 맛보기 1컷 · 반실사 9 · 실사 4 + 17+ 4컷 · 성인 8컷(미드나잇 에디션)"
   },
   crack: {
-    title: "크랙 업로드용",
+    title: "크랙",
     summary: "작품별 2편 — B안 『여사친이 계약연애를 제안했다』 51컷 · C안 『몰락 영지의 영주가 되었다』 57컷 = 108컷 · {{img::}} 슬롯 전량(1:1) + 엔딩 12컷(2:3 세로 1,005×1,490 크롭 금지) + 17+ 6컷 · 성인 12컷"
   },
   x: {
-    title: "X 업로드용",
-    summary: "캐릭터별 — 고정 캐릭터 5명 15컷(은발 영애 6 · 히메컷 4 · 크림슨 2 · 안경 보브 2 · 바이올렛 1) + 1인 캐릭터 36컷 = 51컷(17+ 8 · 성인 12) · 2:3 전신·입체 구도"
+    title: "X 업로드",
+    summary: "화풍 → 모델·캐릭터별 — 우리 화풍 모델과 애니·게임 캐릭터 신작 60컷(전연령 38 · 17+ 12 · 성인 10) · 2:3 세로 1024×1536"
   }
 };
 
@@ -2119,113 +2304,22 @@ const UPLOAD_GROUPS = {
       note: "C안 · 로판웹툰체 LoRA 0.9 · 1:1 슬롯 42 + 엔딩 6 + 17+ 3 + 성인 6"
     }
   ],
-  x: [
-    {
-      id: "ch-noble",
-      label: "은발 영애",
-      short: "은발 영애",
-      badge: "은발 영애",
-      note: "로판웹툰체 고정 DNA(은발 물결 · 호박안) · X01~04 + 성인 A11·A12"
-    },
-    {
-      id: "ch-hime",
-      label: "히메컷",
-      short: "히메컷",
-      badge: "히메컷",
-      note: "카라선화 고정 DNA(블랙 히메컷 · 아이스 블루) · X05~07 + 17+ T04"
-    },
-    {
-      id: "ch-ribbon",
-      label: "크림슨 머리핀",
-      short: "크림슨",
-      badge: "크림슨",
-      note: "예쁜선화 고정 DNA(검은 단발 · 크림슨 머리핀) · X08·X09"
-    },
-    {
-      id: "ch-glasses",
-      label: "안경 보브",
-      short: "안경 보브",
-      badge: "안경 보브",
-      note: "색연필선화 고정 DNA(갈색 보브 · 둥근 안경) · X10·X11"
-    },
-    {
-      id: "ch-violet",
-      label: "바이올렛",
-      short: "바이올렛",
-      badge: "바이올렛",
-      note: "애니메 고정 DNA(보랏빛 장발 · 별 하이라이트) · X12"
-    },
-    {
-      id: "ch-solo",
-      label: "1인 캐릭터",
-      short: "1인 캐릭터",
-      badge: "1인",
-      note: "카드마다 다른 인물 — 반실사·실사 신작 36컷(17+ 7 · 성인 10 포함)"
-    }
-  ]
+  x: X_CHARACTER_GROUPS
 };
 
-// 화풍별 고정 DNA를 실제로 쓰는 카드 — 파일 73~78행의 상수 정의와 카드 본문으로 확인한 목록.
-const X_FIXED_CHARACTER_IDS = {
-  "ch-noble": ["UP-X01", "UP-X02", "UP-X03", "UP-X04", "UP-X-A11", "UP-X-A12"],
-  "ch-hime": ["UP-X05", "UP-X06", "UP-X07", "UP-X-T04"],
-  "ch-ribbon": ["UP-X08", "UP-X09"],
-  "ch-glasses": ["UP-X10", "UP-X11"],
-  "ch-violet": ["UP-X12"]
-};
-
-// 1인 캐릭터 36컷의 표시 이름 — 카드 본문의 인물 묘사(나이·머리·눈·특징)만 줄여 적는다.
-const X_SOLO_CHARACTER_LABELS = {
-  "UP-X-SR01": "흑발 단발·회안",
-  "UP-X-SR02": "젖은 흑발·흑안",
-  "UP-X-SR03": "갈색 포니·호안",
-  "UP-X-SR04": "하프업 흑발·흑안",
-  "UP-X-SR05": "밤색 웨이브·헤이즐",
-  "UP-X-SR06": "젖은 흑발·흑안",
-  "UP-X-SR07": "흑발 웨이브·회안",
-  "UP-X-SR08": "구리 보브·주근깨",
-  "UP-X-SR09": "회색 톤·크림슨 장갑",
-  "UP-X-IN01": "낮은 묶음·흑안",
-  "UP-X-IN02": "땋은 갈색·주근깨",
-  "UP-X-IN03": "낮은 묶음·갈안",
-  "UP-X-IN04": "짧은 흑발·흑안",
-  "UP-X-IN05": "적갈색 머리·녹안",
-  "UP-X-IN06": "긴 흑발·갈안",
-  "UP-X-IN07": "긴 흑발·갈안",
-  "UP-X-IN08": "낮은 포니·갈안",
-  "UP-X-IN09": "긴 흑발·흑안",
-  "UP-X-IN10": "적갈색 묶음·헤이즐",
-  "UP-X-T01": "흑발 묶음·회안",
-  "UP-X-T02": "구리 웨이브·호안",
-  "UP-X-T03": "젖은 머리·김 서림",
-  "UP-X-T05": "젖은 흑발·흑안",
-  "UP-X-T06": "젖은 흑발·갈안",
-  "UP-X-T07": "긴 포니테일·흑안",
-  "UP-X-T08": "젖은 머리·주근깨",
-  "UP-X-A01": "백금발·회안",
-  "UP-X-A02": "흑발 땋기·호안",
-  "UP-X-A03": "검은 보브·붉은 리본",
-  "UP-X-A04": "은회색 머리·보라안",
-  "UP-X-A05": "애쉬블론드·회안",
-  "UP-X-A06": "흑발 웨이브·갈안",
-  "UP-X-A07": "젖은 묶음·흑안",
-  "UP-X-A08": "허니 웨이브·회록안",
-  "UP-X-A09": "딸기 금발·옆얼굴",
-  "UP-X-A10": "검은 보브·흑안"
-};
-
+// 크랙은 카드 ID 접두(B/C)와 태그(여사친 / 몰락 영지)로 작품을 가른다.
 for (const card of UPLOAD_PROMPT_CATALOG.crack) {
-  // 작품 판정 — 17+·성인 카드는 ID에 B/C가 없어 태그(여사친 / 몰락 영지)로 먼저 가른다.
   const tags = card.tags ?? [];
   const isC = tags.includes("몰락 영지") || tags.includes("몰락영지") || /^UP-CR-C/.test(card.id);
   const work = isC ? "work-c" : "work-b";
   card.group = work;
   card.work = UPLOAD_GROUPS.crack.find(group => group.id === work).label;
 }
+
+// 카드 ID의 캐릭터 접두(`UP-X-SERA01` → `sera`)로 캐릭터 묶음을 정한다. 이름은 X_CHARACTER_GROUPS에서
+// 가져오고, 카드 배지에도 같은 이름을 쓴다.
 for (const card of UPLOAD_PROMPT_CATALOG.x) {
-  const fixed = Object.keys(X_FIXED_CHARACTER_IDS).find(id => X_FIXED_CHARACTER_IDS[id].includes(card.id));
-  card.group = fixed ?? "ch-solo";
-  card.character = fixed
-    ? UPLOAD_GROUPS.x.find(group => group.id === fixed).label
-    : X_SOLO_CHARACTER_LABELS[card.id] ?? "1인 캐릭터";
+  const prefix = card.id.replace(/^UP-X-/, "").replace(/\d+$/, "");
+  card.group = "ch-" + prefix.toLowerCase();
+  card.character = X_CHARACTER_LABELS[card.group] ?? prefix;
 }
