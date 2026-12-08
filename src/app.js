@@ -82,9 +82,9 @@ const SECTIONS = {
       summary: "붉은 브레이드 · 고리 눈 · 일상 5컷",
       tip: "기성 애니·게임 캐릭터는 일반 모드 전용입니다. 성인 카탈로그에는 넣지 않습니다."
     },
-    reze: { title: "레제 (REZE)", summary: "보랏빛 보브 · 초록 눈 · 일상 5컷" },
+    reze: { title: "레제 (REZE)", summary: "보랏빛 묶은 머리 · 초록 눈 · 일상 5컷" },
     shiroko: { title: "시로코 (SHIROKO)", summary: "은발 · 늑대 귀 · 일상 5컷" },
-    jane: { title: "제인 도 (JANE DOE)", summary: "애쉬핑크 보브 · 금안 · 일상 5컷" }
+    jane: { title: "제인 도 (JANE DOE)", summary: "애쉬그레이 장발 · 붉은 눈 · 일상 5컷" }
   },
   insta: {
     daily: { title: "한국인 실사(인스타) 일상 40", summary: "한국인 20대 여성 · 아이스 아메리카노·밤거리 플래시·거울 셀카·0.5배 하이앵글·코인세탁방·한복 산책·야구장 · 인스타 업로드용" }
