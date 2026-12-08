@@ -1476,7 +1476,7 @@ test('협업 TASK-06 색연필선화 20장이 일반 35장·세린 150장으로 
   assert.equal(generalHayun.length, 6, '일반 하윤 6장');
   assert.deepEqual(generalDain.slice(-6).map(card => card.id), generalIds.slice(0, 6), '일반 다인 배열 순서');
   assert.deepEqual(generalHayun.map(card => card.id), generalIds.slice(6), '일반 하윤 배열 순서');
-  assert.equal(Object.values(PROMPT_CATALOG.colorline).flat().length, 15, '일반 색연필 15장(애니 캐릭터 20장은 카라 애니메로 이동)');
+  assert.equal(Object.values(PROMPT_CATALOG.colorline).flat().length, 35, '일반 색연필 35장(다인 9 · 하윤 6 · 애니 캐릭터 4명 각 5장)');
   const generalCards = [...generalDain.slice(-6), ...generalHayun];
   for (const item of generalCards) {
     const who = item.tags.includes('HAYUN') ? 'hayun' : 'dain';
@@ -1627,7 +1627,7 @@ test('협업 TASK-07 반실사 20장이 일반 412장·세린 234장으로 통�
   assert.equal(generalSenaCards.length, 65, '일반 세나 65장');
   assert.equal(generalRinCards.length, 67, '일반 린 67장');
   assert.equal(Object.values(PROMPT_CATALOG.semireal).flat().length, 415, '일반 반실사 415장');
-  assert.equal(Object.values(PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).length, 1345, '일반 카탈로그 1345장(카라 애니메로 옮긴 색연필 20컷 제외)');
+  assert.equal(Object.values(PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).length, 1365, '일반 카탈로그 1365장');
   assert.equal(Object.values(PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).filter(card => 'serin' in card).length, 0, '일반 카드에 세린 전용 표식이 남아 있지 않다');
   assert.deepEqual(generalSenaCards.filter(card => generalSena.includes(card.id)).map(card => card.id), generalSena, '일반 세나 배열 순서');
   assert.deepEqual(generalRinCards.filter(card => generalRin.includes(card.id)).map(card => card.id), generalRin, '일반 린 배열 순서');
@@ -1798,7 +1798,7 @@ test('협업 TASK-08 카라선화 20장이 일반 634장·성인 lineart 301장�
   assert.equal(PROMPT_CATALOG.lineart.sion.length, 178, '일반 카라선화 시온 178장');
   assert.equal(PROMPT_CATALOG.lineart.minty.length, 188, '일반 카라선화 민티 188장');
   assert.equal(Object.values(PROMPT_CATALOG.lineart).flat().length, 634, '일반 카라선화 634장');
-  assert.equal(Object.values(PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).length, 1345, '일반 카탈로그 1345장(카라 애니메로 옮긴 색연필 20컷 제외)');
+  assert.equal(Object.values(PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).length, 1365, '일반 카탈로그 1365장');
   assert.equal(Object.values(PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).filter(card => 'serin' in card).length, 0, '일반 카드에 세린 전용 표식이 남아 있지 않다');
   assert.deepEqual(PROMPT_CATALOG.lineart.ao.slice(-4).map(card => card.id), generalAo, '일반 아오 배열 순서');
   assert.deepEqual(PROMPT_CATALOG.lineart.sion.slice(-4).map(card => card.id), generalSion, '일반 시온 배열 순서');
@@ -2497,7 +2497,7 @@ test('협업 TASK-10 로판웹툰체 20장이 일반 17장·세린 63장으로 �
   assert.equal(adultCards.length, 63, '세린 로판 63장');
   assert.equal(SR_PROMPT_CATALOG.rofan.eve.length, 31, '세린 로판 이브 31장');
   assert.equal(SR_PROMPT_CATALOG.rofan.noel.length, 32, '세린 로판 노엘 32장');
-  assert.equal(Object.values(PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).length, 1345, '일반 카탈로그 1345장(카라 애니메로 옮긴 색연필 20컷 제외)');
+  assert.equal(Object.values(PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).length, 1365, '일반 카탈로그 1365장');
   assert.equal(Object.values(PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).filter(card => 'serin' in card).length, 0, '일반 카드에 세린 전용 표식이 남아 있지 않다');
   assert.equal(Object.values(SR_PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).length, 853, '세린 카탈로그 853장');
   // 레벨 분포 L4 3 · L5 3 · L6 2, 전부 유혹구도(행위묘사 0)
@@ -2838,7 +2838,7 @@ test('예쁜선화 노아·베라·키라는 검정·흰색·시그니처 3색�
   assert.match(veraDna, /fine silver chain necklace/);
 });
 
-test('색연필선화에 있던 애니·게임 캐릭터 4명 20장은 카라 애니메 규격으로 옮겨졌다', async () => {
+test('색연필선화에 있던 애니·게임 캐릭터 4명 20장은 카라 애니메로 옮겨졌고, v74에 일반 일상 20장을 새로 넣었다', async () => {
   const files = await readdir(dist);
   const loadBundle = async (prefix, names) => {
     const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
@@ -2848,10 +2848,12 @@ test('색연필선화에 있던 애니·게임 캐릭터 4명 20장은 카라 �
   const { PROMPT_CATALOG } = await loadBundle('prompts.', ['PROMPT_CATALOG']);
   const { SR_PROMPT_CATALOG } = await loadSr(loadBundle);
   const colorline = PROMPT_CATALOG.colorline;
-  assert.deepEqual(Object.keys(colorline), ['dain', 'hayun'], '색연필선화 일반은 우리 모델만');
+  assert.deepEqual(Object.keys(colorline), ['dain', 'hayun', 'makima', 'reze', 'shiroko', 'jane'],
+    '색연필선화 일반은 오리지널 2명 + 일상 전용 애니 캐릭터 4명');
   assert.equal(colorline.dain.length, 9);
   assert.equal(colorline.hayun.length, 6);
-  assert.equal(Object.values(colorline).flat().length, 15, '색연필 일반 15장');
+  for (const group of ['makima', 'reze', 'shiroko', 'jane']) assert.equal(colorline[group].length, 5, `${group} 일상 5장`);
+  assert.equal(Object.values(colorline).flat().length, 35, '색연필 일반 35장');
 
   // 옮겨진 20장은 카라 애니메 공식 규격과 잠금 문구를 그대로 쓴다.
   const anime = await loadBundle('prompts-anime-v73.', ['ANIME_V73_WORKS']);
@@ -2873,6 +2875,98 @@ test('색연필선화에 있던 애니·게임 캐릭터 4명 20장은 카라 �
   const dainDna = SR_PROMPT_CATALOG.colorline.dain[0].body;
   assert.match(dainDna, /delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner/);
   assert.match(dainDna, /clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut/);
+});
+
+test('색연필선화 애니 캐릭터 4명 일상 20장이 규격·DNA·태그·발 묘사를 지키고 화면에서 복사된다', async t => {
+  const files = await readdir(dist);
+  const loadBundle = async (prefix, names) => {
+    const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
+    assert.ok(name, `${prefix} 번들이 있어야 한다`);
+    const source = await readFile(new URL(name, dist), 'utf8');
+    return new Function(source + `; return { ${names.join(', ')} };`)();
+  };
+  const { PROMPT_CATALOG } = await loadBundle('prompts.', ['PROMPT_CATALOG']);
+
+  const head = 'Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. ';
+  const tail = 'loose colored pencil contour lines with visible paper grain and soft graphite shading. ';
+  const lock = 'tasteful non-explicit framing, every garment stays fully in place and opaque';
+  const neck = 'Modest neckline with the chest fully covered, no visible cleavage.';
+  const groups = {
+    makima: {
+      tag: 'MAKIMA',
+      accent: 'brick-red',
+      dna: 'Makima, a composed woman in her late 20s with long straight strawberry-red hair in a low braid over one shoulder, pale gold eyes with fine rings around the pupils, a thin black choker',
+      ids: ['CL-MK06', 'CL-MK07', 'CL-MK08', 'CL-MK09', 'CL-MK10']
+    },
+    reze: {
+      tag: 'REZE',
+      accent: 'burnt-orange',
+      dna: 'Reze, a sly woman in her early 20s with dark purple hair gathered in a low bun, deep green eyes, a thin black choker with a small silver pull-pin ring',
+      ids: ['CL-RZ06', 'CL-RZ07', 'CL-RZ08', 'CL-RZ09', 'CL-RZ10']
+    },
+    shiroko: {
+      tag: 'SHIROKO',
+      accent: 'mint',
+      dna: 'Shiroko, a quiet reserved young woman with long silver-white hair, soft wolf-ear tufts and a faint pale-blue halo floating above her head, bright blue eyes',
+      ids: ['CL-SK06', 'CL-SK07', 'CL-SK08', 'CL-SK09', 'CL-SK10']
+    },
+    jane: {
+      tag: 'JANE DOE',
+      accent: 'magenta',
+      dna: 'Jane Doe, a playful young woman with long ash-grey hair past her shoulders, a pair of grey animal ears standing up from her head and a long grey tail curling behind her, sharp red eyes, black fingerless gloves',
+      ids: ['CL-JD06', 'CL-JD07', 'CL-JD08', 'CL-JD09', 'CL-JD10']
+    }
+  };
+  const feet = /bare feet|sneakers|boots|loafers|heels|shoes|toes/i;
+  for (const [group, spec] of Object.entries(groups)) {
+    const cards = PROMPT_CATALOG.colorline[group];
+    assert.ok(cards, `${group} 그룹`);
+    assert.deepEqual(cards.map(card => card.id), spec.ids, `${group} 카드 순서`);
+    for (const card of cards) {
+      assert.ok(card.body.startsWith(head), `${card.id} 헤더`);
+      assert.ok(card.body.endsWith(`${tail}${neck}`), `${card.id} 테일·목선 가드`);
+      assert.equal(card.body.split(lock).length - 1, 1, `${card.id} 잠금 문구 1회`);
+      assert.equal(card.body.split('loose colored pencil contour lines').length - 1, 1, `${card.id} 테일 1회`);
+      assert.ok(card.body.includes(spec.dna), `${card.id} DNA`);
+      assert.ok(card.body.includes(spec.accent), `${card.id} 포인트 컬러`);
+      assert.equal(card.category, '일상 화보', card.id);
+      assert.equal(card.tags[0], '일반', `${card.id} 태그 첫 항목`);
+      assert.ok(card.tags.includes('색연필선화'), card.id);
+      assert.equal(card.tags.filter(tag => ['MAKIMA', 'REZE', 'SHIROKO', 'JANE DOE'].includes(tag)).join(','), spec.tag, `${card.id} 캐릭터 태그 1개`);
+      assert.deepEqual(card.tags, [...new Set(card.tags)], `${card.id} 태그 중복 없음`);
+      assert.equal(card.tags.filter(tag => /^L[456]$/.test(tag)).length, 0, `${card.id} 일반 카드 레벨 태그 없음`);
+      assert.ok(!card.tags.includes('세린'), `${card.id} 세린 태그 없음`);
+      assert.ok(['upper', 'full', 'closeup', 'wide'].includes(card.shot), card.id);
+      assert.match(card.ratio, /^2:3/, card.id);
+      assert.doesNotMatch(card.body, /\b(?:nude|naked|lingerie|topless|braless|nipples?|bikini|swimsuit)\b/i, card.id);
+      assert.doesNotMatch(card.body, /window light|candlelight|moonlight|qipao|cheongsam|windowsill|dutch angle|half-closed eyes/i, card.id);
+      if (card.shot === 'full' || card.shot === 'wide') assert.match(card.body, feet, `${card.id} 발 묘사`);
+    }
+  }
+  // ID는 일반 카탈로그 전체에서 한 번씩만 쓴다(카라 애니메로 옮긴 20장과도 다르다).
+  const allIds = Object.values(PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).map(card => card.id);
+  const newIds = Object.values(groups).flatMap(spec => spec.ids);
+  for (const id of newIds) assert.equal(allIds.filter(other => other === id).length, 1, `${id} 일반 카탈로그 1회`);
+  assert.equal(new Set(allIds).size, allIds.length, '일반 카탈로그 중복 ID 없음');
+
+  const context = await openContext(t);
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+  await page.locator('#style-picker button[value="colorline"]').click();
+  for (const [group, spec] of Object.entries(groups)) {
+    await page.locator('#actor-picker').getByRole('button', { name: new RegExp(spec.tag === 'JANE DOE' ? '제인' : group === 'makima' ? '마키마' : group === 'reze' ? '레제' : '시로코') }).click();
+    assert.equal(await page.locator('#prompt-grid article').count(), 5, `${group} 화면 5장`);
+    assert.deepEqual(await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts(), spec.ids);
+  }
+  const last = page.locator('#prompt-grid article').last();
+  const lastBody = await last.locator('.prompt-box').innerText();
+  assert.ok(lastBody.includes(lock) && lastBody.includes(head));
+  await last.getByRole('button', { name: '복사', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, lastBody);
+  assert.deepEqual(errors, []);
 });
 
 test('로판웹툰체 이브는 고양이 귀·과체중 표현 없이 슬림 체형과 아몬드형 눈을 쓴다', async () => {
@@ -3076,7 +3170,7 @@ test('v57 데일리 트렌드 반실사 3장(세나 37·린 40·린 41)이 일�
   assert.equal(PROMPT_CATALOG.semireal.sena.length, 65, '일반 세나 65장');
   assert.equal(PROMPT_CATALOG.semireal.rin.length, 67, '일반 린 67장');
   assert.equal(Object.values(PROMPT_CATALOG.semireal).flat().length, 415, '일반 반실사 415장');
-  assert.equal(Object.values(PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).length, 1345, '일반 카탈로그 1345장(카라 애니메로 옮긴 색연필 20컷 제외)');
+  assert.equal(Object.values(PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).length, 1365, '일반 카탈로그 1365장');
   assert.equal(Object.values(PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).filter(card => 'serin' in card).length, 0, '일반 카드에 세린 전용 표식이 남아 있지 않다');
   assert.equal(Object.values(SR_PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat()).length, 853, '세린 카탈로그 853장 그대로');
 
@@ -3947,7 +4041,7 @@ test('전체 프롬프트 카탈로그는 v3 최종 재점검에서 위반 0건�
     ...animeExtra.ANIME_V73_ADULT_WORKS.flatMap(work => work.anime)];
   const uploadCards = Object.values(upload.UPLOAD_PROMPT_CATALOG).flat();
 
-  assert.equal(general.length, 2542, '일반 2,542장');
+  assert.equal(general.length, 2562, '일반 2,562장');
   assert.equal(adultCards.length, 2202, '성인 2,202장');
   assert.equal(uploadCards.length, 193, '업로드 카드 193장(포스타입 25 + 크랙 108 + X 60)');
 
@@ -4404,15 +4498,30 @@ test('화풍 경계 — 카라선화에 키라 0건, 다른 화풍에 애니·�
   assert.equal(lineartCards.filter(card => /kira|키라/i.test(`${card.title} ${(card.tags ?? []).join(' ')}`)).length, 0, '카라선화에 키라 0건');
   assert.equal(lineartCards.filter(card => card.id.startsWith('KL-')).length, 0, '카라선화에 KL- 키라 카드 0건');
 
+  // 2026-12-09(v74, 세린 님 요청): 일반 색연필선화 일상 카탈로그에는 §7-6대로 마키마·레제·시로코·제인 도
+  // 일상 5장씩(CL-MK06~10 · CL-RZ06~10 · CL-SK06~10 · CL-JD06~10)만 애니·게임 캐릭터로 둔다. ID로만
+  // 예외를 열어 두고, 성인 카탈로그·X 업로드·나머지 화풍은 v72 경계 그대로 0건이다.
+  const COLORLINE_ANIME_DAILY = new Set([
+    'CL-MK06', 'CL-MK07', 'CL-MK08', 'CL-MK09', 'CL-MK10',
+    'CL-RZ06', 'CL-RZ07', 'CL-RZ08', 'CL-RZ09', 'CL-RZ10',
+    'CL-SK06', 'CL-SK07', 'CL-SK08', 'CL-SK09', 'CL-SK10',
+    'CL-JD06', 'CL-JD07', 'CL-JD08', 'CL-JD09', 'CL-JD10'
+  ]);
   for (const style of ['lineart', 'prettyline', 'colorline', 'rofan']) {
     const cards = [...Object.values(PROMPT_CATALOG[style] ?? {}).flat(), ...Object.values(ADULT_PROMPT_CATALOG[style] ?? {}).flat()];
     for (const card of cards) {
+      if (style === 'colorline' && COLORLINE_ANIME_DAILY.has(card.id)) continue;
       assert.doesNotMatch(card.body, ANIME_FORBIDDEN_IN_OTHER_STYLES, `${card.id} ${style}에 애니·게임 캐릭터 DNA 0건`);
       for (const tag of ['MAKIMA', 'REZE', 'SHIROKO', 'JANE DOE', 'RAIDEN', 'ARLECCHINO', 'KAFKA', '2B', 'TIFA', 'YOR']) {
         assert.ok(!(card.tags ?? []).includes(tag), `${card.id} ${style}에 ${tag} 태그 0건`);
       }
     }
   }
+  const colorlineDaily = Object.values(PROMPT_CATALOG.colorline ?? {}).flat();
+  assert.deepEqual(colorlineDaily.map(card => card.id).filter(id => COLORLINE_ANIME_DAILY.has(id)), [...COLORLINE_ANIME_DAILY],
+    '일반 색연필선화 애니 캐릭터는 20장 예외뿐');
+  assert.equal(colorlineDaily.filter(card => COLORLINE_ANIME_DAILY.has(card.id) && Object.values(ADULT_PROMPT_CATALOG.colorline ?? {}).flat().some(adult => adult.id === card.id)).length, 0,
+    '색연필선화 애니 캐릭터 일상 카드는 성인 카탈로그에 없다');
   const instaCards = Object.values(PROMPT_CATALOG.insta ?? {}).flat();
   for (const card of instaCards) {
     assert.doesNotMatch(card.body, /NijiSIS|zidiusArt|anime illustration|1girl, solo|\\b(?:KIRA|NOA|VERA|SERA|RIN|SENA)\\b/i, `${card.id} 실사에 일러스트 DNA 0건`);
