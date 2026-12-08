@@ -3,7 +3,7 @@
 //
 // 제목 규칙 (2026-12-07 세린 부장 확정): `[용도 · 화풍 · LoRA <강도>] 제목`
 //  - 용도: 포스타입 · X · 크랙
-//  - 화풍: 반실사 · 실사 · 카라선화 · 예쁜선화 · 색연필선화 · 로판웹툰체 · 애니메
+//  - 화풍: 반실사 · 실사 · 카라선화 · 예쁜선화 · 색연필선화 · 로판웹툰체 · 카라 애니메
 //  - LoRA 강도: `CHECKPOINT_LORA_MATCHING.md` §1의 화풍별 첫 LoRA(화질·화풍 LoRA) 기본값만 쓴다.
 //    근거 없는 수치를 지어내지 않는다 — 아래 `UPLOAD_LORA_STRENGTH` 표가 유일한 기준이다.
 //
@@ -16,13 +16,13 @@
 // X 60장(v71, 2026-12-08) — 하리 님 지시로 `영사실·세차장·노래방·피시방·1인 캐릭터` 같은 임의
 // 인물 프롬프트를 전부 걷어내고, **우리 화풍 모델·오리지널 캐릭터 + 애니·게임 캐릭터**만
 // 캐릭터별로 다시 썼다. 60컷, 화풍별 반실사 11 · 실사 8 · 로판웹툰체 8 · 카라선화 9 · 예쁜선화 8 ·
-// 색연필선화 7 · 애니메 9, 등급별 전연령 38 · 17+ 12 · 성인 10.
+// 색연필선화 7 · 카라 애니메 9, 등급별 전연령 38 · 17+ 12 · 성인 10.
 //
 // X 60장을 v72(2026-12-08 23:52 하리 님 긴급 지시)에서 화풍별 모델 경계로 다시 정리했다 — 모델만 바꾸고
 // 컷 수·화풍 구성·등급 구성은 그대로다. 카라선화·예쁜선화·색연필선화·로판웹툰체에는 우리 화풍 모델만
 // (카라 9 = 아오·시온·민티 3씩, 예쁜 8 = 키라·노아 4씩, 색연필 7 = 하윤 4·다인 3, 로판 8 = 이브·노엘 4씩),
 // 키라는 예쁜선화 전용, 실사 8은 인스타 계열 한국인 실사 인물(인스타 01~08)만, 애니·게임 캐릭터는
-// 반실사·애니메 두 화풍에만 둔다. 캐릭터 23명(우리 모델 13 + 애니·게임 10).
+// 반실사·카라 애니메 두 화풍에만 둔다. 캐릭터 23명(우리 모델 13 + 애니·게임 10).
 // 인물 DNA는 `src/prompts.js`·`src/prompts-adult.js`에 이미 등록된 원문(단부루 태그 DNA / K2 자연어 DNA)만
 // 옮겼고, 원작 미성년 캐릭터는 성인 카탈로그 규칙대로 넣지 않았다. 카드 ID 접두가 곧 캐릭터 묶음이다
 // (`UP-X-KAFKA03` → `ch-kafka`).
@@ -40,7 +40,7 @@ const UPLOAD_LORA_STRENGTH = {
   "예쁜선화": "0.9",    // 화질미감강화_마스터피스 0.9
   "색연필선화": "1.0",  // Colorful_Line_Art_Krea2 1.00
   "로판웹툰체": "0.9",  // irt_5433 style Krea2 v1 EP8 0.9 (단독)
-  "애니메": "0.5"       // 카라2-애니메 + 마스터피스 0.5 단독
+  "카라 애니메": "0.5"       // 카라2-애니메 + 마스터피스 0.5 단독
 };
 
 // 크랙 업로드용 — B안 『여사친이 계약연애를 제안했다』 · C안 『몰락 영지의 영주가 되었다』
@@ -1030,7 +1030,7 @@ const X_KAFKA_TAG = "kafka \\(honkai: star rail\\), honkai: star rail, burgundy 
 const X_RAIDEN_TAG = "raiden shogun, genshin impact, long braided purple hair, violet eyes, mole under eye, obi";
 const X_MAKIMA_TAG = "makima \\(chainsaw man\\), chainsaw man, red hair, braided ponytail, yellow ringed eyes";
 const X_YOR_TAG = "yor forger, spy x family, long straight black hair, red eyes, gold hairband";
-const X_ARLE_TAG = "arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, high ponytail, black eyes with red x-shaped pupils";
+const X_ARLE_TAG = "arlecchino \\(genshin impact\\), genshin impact, white hair with black streaks, low ponytail, black eyes with red x-shaped pupils";
 const X_JANE_TAG = "jane doe \\(zenless zone zero\\), zenless zone zero, rat girl, small dark animal ears, ear piercing, short dark grey chin-length bob hair ending at her jaw, no long ponytail, no trailing hair ribbons, green eyes, choker, fingerless gloves, thin dark rat tail";
 const X_FRIEREN_TAG = "frieren, sousou no frieren, elf, pointy ears, white hair, twin tails, green eyes, white capelet, striped shirt";
 const X_AI_TAG = "hoshino ai, oshi no ko, long dark purple hair, magenta-violet eyes, star-shaped pupils, bunny hairclip, idol outfit";
@@ -1039,7 +1039,7 @@ const X_SHIROKO_TAG = "shiroko \\(blue archive\\), blue archive, wolf ears, shor
 const X_JEANNE_TAG = "jeanne d'arc \\(alter\\) \\(fate\\), fate/grand order, short silver-white hair, golden-amber eyes, black headpiece";
 const X_MISATO_TAG = "katsuragi misato, neon genesis evangelion, long purple hair, brown eyes, silver cross necklace";
 
-// 애니메(Krea 2 Anime-tuned) 카드는 `anime illustration of ...` 자연어 DNA를 쓴다 — 같은 저장소의
+// 카라 애니메(Krea 2 Anime-tuned) 카드는 `anime illustration of ...` 자연어 DNA를 쓴다 — 같은 저장소의
 // K2 카드(`K2-MAKIMA04`·`K2-KAFKA-X01` 등)에 적힌 문장을 그대로 옮겼다.
 const X_KAFKA_NL = "Kafka from Honkai: Star Rail, an adult woman in her late twenties, long wavy purple hair falling past her waist, magenta eyes and a lazy half smile";
 const X_MAKIMA_NL = "Makima from Chainsaw Man, an adult woman with long red hair in a loose braid over one shoulder and pale yellow eyes with dark rings";
@@ -2265,96 +2265,96 @@ const UPLOAD_POSTYPE_CARDS = [
 // X 업로드 17+ — 8컷(반실사 4 · 실사 4). 2:3 세로 1024×1536.
 // X 합의선(매뉴얼 v3 §2-4): 은근한 상황·앞모습 물리 가림·뒷모습 전체 노출·역바니걸까지. 유두·성기 직접 노출 없음.
 const UPLOAD_X_CARDS_4 = [
-  // ── 애니메 (Krea 2 Anime-tuned, 9) ───────────────────────────────────────
+  // ── 카라 애니메 (Krea 2 Anime-tuned, 9) ───────────────────────────────────────
   {
     "id": "UP-X-KAFKA03",
-    "title": "[X · 애니메 · LoRA 0.5] 카프카 03 · 고가도로 아래의 비",
-    "category": "애니메",
+    "title": "[X · 카라 애니메 · LoRA 0.5] 카프카 03 · 고가도로 아래의 비",
+    "category": "카라 애니메",
     "shot": "full",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "애니메", "카프카", "전연령", "비", "고가도로", "전신"],
+    "tags": ["업로드", "X", "카라 애니메", "카프카", "전연령", "비", "고가도로", "전신"],
     "body": `${X_ANIME_HEAD}${X_KAFKA_NL}, standing under a concrete overpass with one shoulder against a pillar and an unlit cigarette between two fingers. She wears a long burgundy coat left open over a black high-neck top, dark trousers and heeled boots, and rain sheets past the far edge of the shelter. The camera waits across the road at hip height, holding her full figure with the bridge underside above her and both heels on the wet asphalt. Headlights sweep the puddles behind her and the underside of the overpass fills the top of the frame. ${X_PROP} Cool night light from the street, a warm sodium lamp above her shoulder. ${X_LOCK} ${X_NECK} ${X_ANIME_TAIL}`,
-    "description": "카프카의 애니메 전신입니다. Krea 2 Anime-tuned는 `anime illustration of ...` 문장으로 시작해야 색이 뭉치지 않습니다. 다리 밑 윗면이 하이앵글 대신 아이레벨에서 위쪽 여백을 채워 세로 2:3이 안정적입니다."
+    "description": "카프카의 카라 애니메 전신입니다. Krea 2 Anime-tuned는 `anime illustration of ...` 문장으로 시작해야 색이 뭉치지 않습니다. 다리 밑 윗면이 하이앵글 대신 아이레벨에서 위쪽 여백을 채워 세로 2:3이 안정적입니다."
   },
   {
     "id": "UP-X-MAKIMA03",
-    "title": "[X · 애니메 · LoRA 0.5] 마키마 03 · 영화관 로비의 표",
-    "category": "애니메",
+    "title": "[X · 카라 애니메 · LoRA 0.5] 마키마 03 · 영화관 로비의 표",
+    "category": "카라 애니메",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "애니메", "마키마", "전연령", "영화관", "로비"],
+    "tags": ["업로드", "X", "카라 애니메", "마키마", "전연령", "영화관", "로비"],
     "body": `${X_ANIME_HEAD}${X_MAKIMA_NL}, standing in the lobby of an old cinema with two tickets held between her fingers and her braid over one shoulder. She wears a black high-collared coat over a white shirt and a thin black tie, the coat buttoned to the throat. A brass ticket booth and a standee glow behind her, and the carpet carries a faded pattern. The camera is just below her collarbone a step away, cutting at her hairline and at the elbows, with the booth counter cutting in behind her shoulder. Warm lobby light from the booth, cool blue from the street beyond the doors. ${X_LOCK} ${X_NECK} ${X_ANIME_TAIL}`,
-    "description": "마키마의 애니메 상반신입니다. 표를 든 손 하나로 이야기를 만들고, 낡은 영화관 로비의 따뜻한 빛과 유리문 밖 파란 거리를 나눠 인물을 띄웁니다."
+    "description": "마키마의 카라 애니메 상반신입니다. 표를 든 손 하나로 이야기를 만들고, 낡은 영화관 로비의 따뜻한 빛과 유리문 밖 파란 거리를 나눠 인물을 띄웁니다."
   },
   {
     "id": "UP-X-YOR03",
-    "title": "[X · 애니메 · LoRA 0.5] 요르 03 · 거실 소파의 검은 새틴",
-    "category": "애니메",
+    "title": "[X · 카라 애니메 · LoRA 0.5] 요르 03 · 거실 소파의 검은 새틴",
+    "category": "카라 애니메",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "애니메", "요르 포저", "17+", "유혹구도", "L4", "거실", "새틴"],
+    "tags": ["업로드", "X", "카라 애니메", "요르 포저", "17+", "유혹구도", "L4", "거실", "새틴"],
     "body": `${X_ANIME_HEAD}${X_YOR_NL}, sitting sideways on a sofa in a dark apartment with one elbow on the armrest and a book closed in her lap. She wears a black satin camisole covering her chest, a sheer red knit cardigan hanging from both shoulders over it and soft grey trousers, her hair loose over her back. One knee is drawn up under her and her chin turns toward a lamp. The camera is at her seated eye height across the coffee table, keeping her head and knees inside the frame, with the curtained balcony door behind her. Warm lamp light on her face, blue night through the curtain. ${X_ANIME_TAIL}`,
     "description": "요르의 17+ 컷(L4)입니다. 새틴 캐미솔이 가슴을 덮고 시스루 가디건은 어깨에 걸쳐 있다고 적었습니다. 소파에 비스듬히 앉아 무릎을 세우게 해 실루엣을 만들었습니다."
   },
   {
     "id": "UP-X-JANE02",
-    "title": "[X · 애니메 · LoRA 0.5] 제인 도 02 · 코인세탁방의 새벽",
-    "category": "애니메",
+    "title": "[X · 카라 애니메 · LoRA 0.5] 제인 도 02 · 코인세탁방의 새벽",
+    "category": "카라 애니메",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "애니메", "제인 도", "전연령", "세탁방", "새벽"],
+    "tags": ["업로드", "X", "카라 애니메", "제인 도", "전연령", "세탁방", "새벽"],
     "body": `${X_ANIME_HEAD}${X_JANE_NL}, perched on top of a rumbling front-load washing machine in an empty laundromat before dawn with her heels drumming the metal door. She wears a cropped black leather jacket over a grey tank that covers her chest and dark track trousers. Both of her animal ears swivel toward the machine and her tail hangs over the drum. The camera is at the far end of the row a step back at breastbone height, from her hairline down to the bent knee, with the row of machines and a flickering tube light behind her. Cold fluorescent light from above, a warm vending machine panel at the wall. ${X_LOCK} ${X_NECK} ${X_ANIME_TAIL}`,
-    "description": "제인 도의 애니메 컷입니다. 세탁기 위에 앉은 자세로 발이 드럼을 두드리는 소리가 들릴 듯하게 적었고, 형광등과 자판기 빛을 좌우로 나눴습니다."
+    "description": "제인 도의 카라 애니메 컷입니다. 세탁기 위에 앉은 자세로 발이 드럼을 두드리는 소리가 들릴 듯하게 적었고, 형광등과 자판기 빛을 좌우로 나눴습니다."
   },
   {
     "id": "UP-X-MISATO02",
-    "title": "[X · 애니메 · LoRA 0.5] 미사토 02 · 옥상 철망 앞의 맥주",
-    "category": "애니메",
+    "title": "[X · 카라 애니메 · LoRA 0.5] 미사토 02 · 옥상 철망 앞의 맥주",
+    "category": "카라 애니메",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "애니메", "미사토", "전연령", "옥상", "야경"],
+    "tags": ["업로드", "X", "카라 애니메", "미사토", "전연령", "옥상", "야경"],
     "body": `${X_ANIME_HEAD}${X_MISATO_NL}, standing at the chain fence of a rooftop with a cold can in one hand and her jacket over her shoulders. She wears a red sleeveless top that covers her chest under the open jacket and dark shorts, the silver cross at her throat. The city blurs below and a warning light blinks on a distant tower. The camera is at the top of her ribs from the stairwell housing, from the top of her head to the hip bone, with the fence wire and the skyline behind her. Cold city glow along the fence, a warm bulb over the stairwell door. ${X_LOCK} ${X_NECK} ${X_ANIME_TAIL}`,
-    "description": "미사토의 애니메 컷입니다. 어깨에 걸친 재킷과 손의 캔으로 퇴근 직후의 시간을 만들고, 철망 너머 도시를 보케로 날려 인물을 살립니다."
+    "description": "미사토의 카라 애니메 컷입니다. 어깨에 걸친 재킷과 손의 캔으로 퇴근 직후의 시간을 만들고, 철망 너머 도시를 보케로 날려 인물을 살립니다."
   },
   {
     "id": "UP-X-TIFA01",
-    "title": "[X · 애니메 · LoRA 0.5] 티파 01 · 선술집 계단의 마감",
-    "category": "애니메",
+    "title": "[X · 카라 애니메 · LoRA 0.5] 티파 01 · 선술집 계단의 마감",
+    "category": "카라 애니메",
     "shot": "full",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "애니메", "티파", "전연령", "선술집", "계단", "전신"],
+    "tags": ["업로드", "X", "카라 애니메", "티파", "전연령", "선술집", "계단", "전신"],
     "body": `${X_ANIME_HEAD}${X_TIFA_NL}, standing at the foot of a wooden staircase in a closed tavern with a crate of glasses balanced on her hip. She wears a white fitted crop tank top that covers her chest, a black mini skirt and dark fingerless gloves, a bar towel over one shoulder. Her weight rests on her back foot and her free hand holds the rail. The camera waits at the top of the stairs, above her eye line and tilted down, with the treads and the plank floor under both boots carrying the angle. Warm hanging lamps over the bar, cold light from the shuttered window. ${X_PROP} ${X_LOCK} ${X_NECK} ${X_ANIME_TAIL}`,
-    "description": "티파의 애니메 전신입니다. 계단 위에서 내려다보는 하이앵글로 디딤판이 각도를 받치게 했고, 상자를 든 팔과 난간을 잡은 손으로 두 팔의 역할을 나눴습니다."
+    "description": "티파의 카라 애니메 전신입니다. 계단 위에서 내려다보는 하이앵글로 디딤판이 각도를 받치게 했고, 상자를 든 팔과 난간을 잡은 손으로 두 팔의 역할을 나눴습니다."
   },
   {
     "id": "UP-X-TIFA02",
-    "title": "[X · 애니메 · LoRA 0.5] 티파 02 · 호텔 발코니의 크롭 탱크",
-    "category": "애니메",
+    "title": "[X · 카라 애니메 · LoRA 0.5] 티파 02 · 호텔 발코니의 크롭 탱크",
+    "category": "카라 애니메",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "애니메", "티파", "17+", "유혹구도", "L4", "발코니", "밤"],
+    "tags": ["업로드", "X", "카라 애니메", "티파", "17+", "유혹구도", "L4", "발코니", "밤"],
     "body": `${X_ANIME_HEAD}${X_TIFA_NL}, standing on a hotel balcony at night with both hands on the rail and her head turned back toward the room. She wears a white ribbed crop tank that covers her chest and loose dark shorts, a thin chain at her waist, her hair falling over one shoulder. The sea lies dark beyond the rail and a string of harbour lights runs along the coast. The camera is inside the room at her hip height by the open door, cutting at her hair and at the hip with the curtain edge at the frame's side. Warm room light behind the lens, cold sea light on her shoulder. ${X_ANIME_TAIL}`,
     "description": "티파의 17+ 컷(L4)입니다. 크롭 탱크가 가슴을 덮는다고 적었고, 발코니 난간에 두 손을 올린 뒷모습으로 등선과 바다를 함께 담았습니다."
   },
   {
     "id": "UP-X-REZE01",
-    "title": "[X · 애니메 · LoRA 0.5] 레제 01 · 여름 소나기의 젖은 셔츠",
-    "category": "애니메",
+    "title": "[X · 카라 애니메 · LoRA 0.5] 레제 01 · 여름 소나기의 젖은 셔츠",
+    "category": "카라 애니메",
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "애니메", "레제", "17+", "유혹구도", "L4", "비", "셔츠"],
+    "tags": ["업로드", "X", "카라 애니메", "레제", "17+", "유혹구도", "L4", "비", "셔츠"],
     "body": `${X_ANIME_HEAD}${X_REZE_NL}, caught in a summer sunshower beneath a glass bus shelter with a soaked white shirt clinging to her arms. The shirt is unbuttoned to the sternum over an opaque black camisole that covers her chest, and she wrings the hem out with one hand while the other pushes her wet fringe aside. Water beads on her collarbone and her cheeks are flushed. The camera sits at her collarbone an arm's length off, keeping her head and torso inside the picture, with the shelter's steel frame and a sunlit street squall behind her. Hard summer light through the rain, a warm reflection off the wet pavement. ${X_ANIME_TAIL}`,
     "description": "레제의 17+ 컷(L4)입니다. 젖은 흰 셔츠 아래 불투명 캐미솔을 한 겹 적어 비침을 처리했고, 여름 소나기의 역광으로 물방울을 살렸습니다."
   },
   {
     "id": "UP-X-N2B02",
-    "title": "[X · 애니메 · LoRA 0.5] 2B 02 · 폐허 계단의 새벽",
-    "category": "애니메",
+    "title": "[X · 카라 애니메 · LoRA 0.5] 2B 02 · 폐허 계단의 새벽",
+    "category": "카라 애니메",
     "shot": "full",
     "ratio": "2:3 (1024×1536)",
-    "tags": ["업로드", "X", "애니메", "2B", "전연령", "폐허", "계단", "전신"],
+    "tags": ["업로드", "X", "카라 애니메", "2B", "전연령", "폐허", "계단", "전신"],
     "body": `${X_ANIME_HEAD}${X_N2B_NL}, standing on a broken concrete stair in a collapsed building with her sword resting point-down on the step beside her. The black combat bodysuit is zipped to the throat and the white gloves sit at her wrists, her blindfold tied as always. Rubble spills down the flight and pale dawn comes through the shattered wall behind her. The camera is on the landing above, above her eye line and tilted down, with the stair treads and the rubble under both boots carrying the angle. ${X_PROP} Pale morning light from the torn wall, cold shadow on the steps. ${X_LOCK} ${X_NECK} ${X_ANIME_TAIL}`,
-    "description": "2B의 애니메 전신입니다. 검을 디딤판에 세워 손을 자연스럽게 내리고, 무너진 벽으로 들어오는 새벽 빛을 유일한 광원으로 두었습니다."
+    "description": "2B의 카라 애니메 전신입니다. 검을 디딤판에 세워 손을 자연스럽게 내리고, 무너진 벽으로 들어오는 새벽 빛을 유일한 광원으로 두었습니다."
   }
 ];
 
@@ -2366,7 +2366,7 @@ const UPLOAD_X_CARDS_4 = [
 //   · 카라선화 · 예쁜선화 · 색연필선화 · 로판웹툰체 = 우리 화풍 모델(아오·시온·민티·키라·노아·이브·노엘·하윤·다인)만
 //   · 키라는 예쁜선화 전용 (카라선화에서 완전히 뺐다)
 //   · 실사(RawGirl) = 인스타 계열 한국인 실사 인물만 (세라·린·세나·하윤·다인 같은 일러스트 모델 금지)
-//   · 애니·게임 캐릭터 = 반실사(NijiSIS) · 애니메(Krea 2 Anime-tuned) 두 화풍에만
+//   · 애니·게임 캐릭터 = 반실사(NijiSIS) · 카라 애니메(Krea 2 Anime-tuned) 두 화풍에만
 // 위반 0건은 tests/studio.test.mjs의 「화풍별 모델 경계」 테스트가 막는다.
 const X_CHARACTER_GROUPS = [
   { id: "ch-sera", label: "세라 (SERA)", short: "세라", badge: "세라", note: "우리 화풍 모델 · 반실사 3" },
@@ -2382,16 +2382,16 @@ const X_CHARACTER_GROUPS = [
   { id: "ch-hayun", label: "하윤 (HAYUN)", short: "하윤", badge: "하윤", note: "우리 화풍 모델 · 색연필선화 4" },
   { id: "ch-dain", label: "다인 (DAIN)", short: "다인", badge: "다인", note: "우리 화풍 모델 · 색연필선화 3" },
   { id: "ch-insta", label: "인스타 실사 (INSTA)", short: "인스타", badge: "인스타", note: "인스타 계열 한국인 실사 인물 · 실사 8" },
-  { id: "ch-kafka", label: "카프카 (KAFKA)", short: "카프카", badge: "카프카", note: "붕괴: 스타레일 · 반실사 1 + 애니메 1" },
+  { id: "ch-kafka", label: "카프카 (KAFKA)", short: "카프카", badge: "카프카", note: "붕괴: 스타레일 · 반실사 1 + 카라 애니메 1" },
   { id: "ch-raiden", label: "라이덴 쇼군 (RAIDEN)", short: "라이덴", badge: "라이덴", note: "원신 · 반실사 1" },
-  { id: "ch-makima", label: "마키마 (MAKIMA)", short: "마키마", badge: "마키마", note: "체인소 맨 · 반실사 1 + 애니메 1" },
-  { id: "ch-yor", label: "요르 포저 (YOR)", short: "요르", badge: "요르", note: "스파이 패밀리 · 반실사 1 + 애니메 1" },
+  { id: "ch-makima", label: "마키마 (MAKIMA)", short: "마키마", badge: "마키마", note: "체인소 맨 · 반실사 1 + 카라 애니메 1" },
+  { id: "ch-yor", label: "요르 포저 (YOR)", short: "요르", badge: "요르", note: "스파이 패밀리 · 반실사 1 + 카라 애니메 1" },
   { id: "ch-arle", label: "아를레키노 (ARLECCHINO)", short: "아를레키노", badge: "아를레키노", note: "원신 · 반실사 1" },
-  { id: "ch-jane", label: "제인 도 (JANE DOE)", short: "제인 도", badge: "제인 도", note: "젠레스 존 제로 · 애니메 1" },
-  { id: "ch-n2b", label: "2B", short: "2B", badge: "2B", note: "니어 오토마타 · 애니메 1" },
-  { id: "ch-misato", label: "미사토 (MISATO)", short: "미사토", badge: "미사토", note: "신세기 에반게리온 · 애니메 1" },
-  { id: "ch-tifa", label: "티파 (TIFA)", short: "티파", badge: "티파", note: "파이널 판타지 VII · 애니메 2" },
-  { id: "ch-reze", label: "레제 (REZE)", short: "레제", badge: "레제", note: "체인소 맨 · 애니메 1" }
+  { id: "ch-jane", label: "제인 도 (JANE DOE)", short: "제인 도", badge: "제인 도", note: "젠레스 존 제로 · 카라 애니메 1" },
+  { id: "ch-n2b", label: "2B", short: "2B", badge: "2B", note: "니어 오토마타 · 카라 애니메 1" },
+  { id: "ch-misato", label: "미사토 (MISATO)", short: "미사토", badge: "미사토", note: "신세기 에반게리온 · 카라 애니메 1" },
+  { id: "ch-tifa", label: "티파 (TIFA)", short: "티파", badge: "티파", note: "파이널 판타지 VII · 카라 애니메 2" },
+  { id: "ch-reze", label: "레제 (REZE)", short: "레제", badge: "레제", note: "체인소 맨 · 카라 애니메 1" }
 ];
 
 const X_CHARACTER_LABELS = Object.fromEntries(X_CHARACTER_GROUPS.map(group => [group.id, group.label]));
