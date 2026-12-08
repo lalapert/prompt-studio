@@ -526,3 +526,14 @@ X 업로드용 · 크랙 업로드용 · 포스타입 업로드용 카드를 한
 - **첫 수록분**: 포스타입 「12컷」 생성 시트(`products/postype-12cuts-for-gen.md`)의 유료 **12컷 + 무료 맛보기 1컷 = 13장**(반실사 9 · 실사 4). 본문은 발행본과 같은 문장이고, `description`은 같은 문서의 「포인트」·「팁」 원문이다. ID는 `UP-PS00`~`UP-PS12`다.
 - **빌드·테스트**: `scripts/build.mjs` 자산 목록과 `index.html` 스크립트 목록에 `prompts-upload.js`가 들어가므로 `tests/studio.test.mjs`의 자산 기대값(`./prompts-upload.hash.js`)을 함께 유지한다. 테스트는 「업로드용 탭은 [용도 · 화풍 · LoRA 강도] 제목 규칙과 포스타입 12컷+맛보기 1컷을 보여준다」.
 - **세린 카드·업로드용 탭**: `src/app.js`의 `getSections()`가 `style === "upload"`를 먼저 처리하고, v62부터 업로드용 탭은 두 모드 모두에서 항상 보인다. `getPrompts()`는 `UPLOAD_PROMPT_CATALOG`에서 바로 읽으므로 `buildFullPrompt()`의 화풍 접두사(`NijiSIS, masterpiece, …`)를 덧붙이지 않는다.
+
+## 15. 업로드 3용도 17+ · 성인 확장과 '성인 포함' 스위치 (v69, 2026-12-08)
+
+하리 님 지시로 포스타입·크랙·X 업로드용 모두에 **17+**(아슬아슬한 그라비아·란제리·젖은 셔츠·관능 포즈)와 **성인(19+)** 프롬프트를 함께 넣고, 메뉴를 열면 처음부터 같이 보이게 바꿨다.
+
+- **두 축을 분리한다**: `state.adult`는 '성인 카탈로그' 화면 자체(상단 `성인` 버튼), `state.adultMix`는 화보·업로드 3용도에서 19+ 카드를 함께 보는 스위치(`sera_studio_adult_mix_v1`, 기본 ON)다. `openMainMenu('wallpaper'|'crack'|'postype'|'x')`는 더 이상 `state.adult`를 강제로 끄지 않는다.
+- **표식**: 17+ 카드는 `tags`에 `17+`(기존 X 카드는 `17세급` 유지), 성인 카드는 `adult: true` + 태그 `성인` + 레벨 `L4`(란제리·실크 브라가 가장 바깥 옷)·`L5`(시트·수건·물로 가린 알몸) 중 하나. 화면 배지는 `17+`(주황)·`🔞 성인`(로즈)이고, 화보 카드는 `성인 L4~L6`을 쓴다.
+- **스위치 의미**: 화보·업로드에서는 `성인 포함 ON/OFF`(ON이 기본). OFF는 19+만 숨기고 17+는 그대로 둔다. 일반 화풍 카탈로그에서는 기존 `성인 ON/OFF`(성인 카탈로그) 그대로다. 화보는 ON일 때 전연령 40 + 성인 12 = 52장, OFF면 40장이다.
+- **수위**: 업로드 카드에는 `nude`·`naked`·`topless`·`bottomless`·`no bra`를 쓰지 않고(직접 노출은 `성인` 폴더·성인 카탈로그 몫), 유두·유륜·성기 어휘는 부정어 형태로도 0건이다. 가림은 `covering her chest`, `the sheet drawn up over her chest`, `the towel runs from beneath her arms to mid-thigh` 같은 긍정 묘사로만 적는다(§7-3·§7-5·§7-10).
+- **크랙 신작 규격**: 엔딩 이미지와 같은 `2:3 (1,005×1,490)` 세로·크롭 금지. 설명에 규격과 크롭 금지를 함께 적는다.
+- **검수**: `npm run check`가 업로드 184장 전수에 `auditAdultCards`·`auditAdultNudity`를 돌리고, `npm test`가 수량·ID·표식·기본 노출·`성인 포함` 스위치·필터 알약·화보 52/40장 전환을 검사한다. 새 카드의 장면은 화풍 헤더·DNA·잠금 문구를 걷어 낸 뒤 8단어 묶음 겹침 2개 미만·90자 공통 구절 0건을 지킨다(현재 0건).

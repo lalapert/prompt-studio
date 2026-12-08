@@ -124,7 +124,8 @@ const STORAGE_KEYS = {
   models: "sera_studio_models_v1",
   prompts: "sera_studio_custom_prompts_v3",
   checked: "sera_studio_checked_v2",
-  adult: "sera_studio_adult_v1"
+  adult: "sera_studio_adult_v1",
+  adultMix: "sera_studio_adult_mix_v1"
 };
 
 const WALLPAPER_PURPOSE_FILTERS = [
@@ -269,7 +270,7 @@ const STYLE_RECIPES = {
       { k: "실사 카드", v: "RawGirl [Krea2] v3.0 0.70 + Real Skin 0.50~0.70" },
       { k: "네거티브", v: "비워 둠 (CFG 1.0에서는 사실상 무효)" }
     ],
-    tip: "제목의 LoRA 숫자는 CHECKPOINT_LORA_MATCHING.md §1의 화풍별 첫 LoRA 기본값입니다(반실사 1.3 · 실사 0.7 · 카라선화 1.5 · 예쁜선화 0.9 · 색연필선화 1.0 · 로판웹툰체 0.9 · 애니메 0.5). 카드 화풍에 맞춰 전체 LoRA 체인을 이 레시피에서 확인하세요. 포스타입은 유료 12장 + 무료 맛보기 1장, 크랙은 B안 36컷 + C안 42컷(`{{img::}}` 슬롯 전량) + 엔딩 이미지 12컷(1,005×1,490 세로 · 크롭 금지), X는 로판·선화·애니 12컷 + 반실사·실사 19컷 = 31컷입니다."
+    tip: "제목의 LoRA 숫자는 CHECKPOINT_LORA_MATCHING.md §1의 화풍별 첫 LoRA 기본값입니다(반실사 1.3 · 실사 0.7 · 카라선화 1.5 · 예쁜선화 0.9 · 색연필선화 1.0 · 로판웹툰체 0.9 · 애니메 0.5). 카드 화풍에 맞춰 전체 LoRA 체인을 이 레시피에서 확인하세요. 포스타입은 유료 12장 + 맛보기 1장 + 17+ 4컷 · 성인 8컷, 크랙은 B안 36 + C안 42(`{{img::}}` 슬롯 전량) + 엔딩 12컷(1,005×1,490 세로 · 크롭 금지) + 17+ 6컷 · 성인 12컷, X는 31컷 + 17+ 8컷 · 성인 12컷입니다. 17+·성인 카드는 열자마자 함께 보이고, 상단 성인 포함 스위치로 19+ 카드만 걸러 볼 수 있습니다."
   }
 };
 
@@ -278,6 +279,9 @@ const state = {
   section: "sera",
   page: "catalog",
   adult: false,
+  // 성인(19+) 카드를 함께 보는 스위치. 화보·업로드 3용도에서는 기본 ON이고,
+  // `state.adult`는 '성인 카탈로그' 화면 자체를 뜻한다(두 값은 서로 다른 축이다).
+  adultMix: true,
   lastSections: {},
   lastWallpaperSections: {},
   catalogReturn: null,
@@ -293,13 +297,50 @@ function isWallpaperPage() {
   return state.page === "wallpaper";
 }
 
-// 화보·배경화면 페이지는 전연령 40장과 성인 세트 12장을 성인 토글로 나눠 보여 준다.
+// 화보·배경화면 페이지는 전연령 40장과 성인 세트 12장을 처음부터 함께 보여 준다.
+// `성인 포함` 스위치를 끄면 전연령 40장만 남는다(v69, 2026-12-08 하리 님 지시).
+const WALLPAPER_MIXED_CATALOG = (() => {
+  const merged = {};
+  for (const source of [WALLPAPER_CATALOG, WALLPAPER_ADULT_CATALOG]) {
+    for (const [style, groups] of Object.entries(source)) {
+      merged[style] ??= {};
+      for (const [section, list] of Object.entries(groups)) {
+        merged[style][section] = [...(merged[style][section] ?? []), ...list];
+      }
+    }
+  }
+  return merged;
+})();
+
 function getWallpaperCatalog() {
-  return state.adult ? WALLPAPER_ADULT_CATALOG : WALLPAPER_CATALOG;
+  return state.adultMix ? WALLPAPER_MIXED_CATALOG : WALLPAPER_CATALOG;
 }
 
 function getWallpaperCharacters() {
-  return state.adult ? WALLPAPER_ADULT_CHARACTERS : WALLPAPER_CHARACTERS;
+  return WALLPAPER_CHARACTERS;
+}
+
+// 업로드 3용도(포스타입·크랙·X)에 있는가 — 여기서는 성인 카드가 늘 기본으로 함께 보인다.
+function isUploadMenu() {
+  return !isWallpaperPage() && state.style === "upload" && !!UPLOAD_PROMPT_CATALOG[state.section];
+}
+
+// 성인 카드 표식: 19+는 `adult: true` + `성인` 태그, 17+는 `17+`/`17세급` 태그.
+function isAdultRated(card) {
+  return card.adult === true || (card.tags ?? []).includes("성인");
+}
+
+function isSeventeenRated(card) {
+  return (card.tags ?? []).some(tag => tag === "17+" || tag === "17세급");
+}
+
+// 지금 화면에서 '성인 포함' 스위치가 의미 있는 자리인가(화보·업로드 3용도).
+function showsAdultTogether() {
+  return isWallpaperPage() || isUploadMenu();
+}
+
+function adultContentOn() {
+  return showsAdultTogether() ? state.adultMix : state.adult;
 }
 
 function getWallpaperSections(style = state.style) {
@@ -334,9 +375,15 @@ function hasCustomPrompts(style, target, adult = state.adult) {
 }
 
 // 업로드용 탭은 용도(포스타입·X·크랙) 묶음을 그대로 섹션으로 쓴다. 카드 수는 데이터에서 센다.
+function getUploadPrompts(id = state.section) {
+  const list = UPLOAD_PROMPT_CATALOG[id] ?? [];
+  return state.adultMix ? list : list.filter(card => !isAdultRated(card));
+}
+
 function getUploadSections() {
   const sections = {};
-  for (const [id, list] of Object.entries(UPLOAD_PROMPT_CATALOG)) {
+  for (const id of Object.keys(UPLOAD_PROMPT_CATALOG)) {
+    const list = getUploadPrompts(id);
     if (!list.length) continue;
     const meta = UPLOAD_CHARACTERS[id] ?? {};
     sections[id] = {
@@ -421,6 +468,8 @@ function loadState() {
   state.customPrompts = readPrompts();
   state.checked = readChecks();
   state.adult = readStored(STORAGE_KEYS.adult) === true;
+  // 저장된 값이 없으면 기본 ON — 업로드·화보를 열면 성인 카드가 처음부터 함께 보인다.
+  state.adultMix = readStored(STORAGE_KEYS.adultMix) !== false;
 
   state.page = readStored(STORAGE_KEYS.page) === "wallpaper" ? "wallpaper" : "catalog";
   const saved = readStored(isWallpaperPage() ? STORAGE_KEYS.wallpaperNavigation : STORAGE_KEYS.navigation);
@@ -501,18 +550,15 @@ function renderMainMenu() {
 
 function openMainMenu(id) {
   if (id === "wallpaper") {
-    // 5대 메뉴의 화보 버튼은 전연령 화보 카탈로그로 연다. 성인 화보는 화보 화면의 성인 스위치로 본다.
-    if (state.adult) {
-      state.adult = false;
-      writeStored(STORAGE_KEYS.adult, false);
-    }
+    // 5대 메뉴의 화보 버튼은 전연령 40장 + 성인 세트 12장을 함께 연다(성인 포함 기본 ON).
     if (!isWallpaperPage()) setPage("wallpaper");
     else renderAll();
     window.scrollTo({ top: 0 });
     return;
   }
   if (id === "adult") {
-    const leaving = state.adult && !isWallpaperPage();
+    // 업로드 3용도에서 누르면 성인 카탈로그를 새로 연다(성인 포함 스위치와 다른 축).
+    const leaving = state.adult && !isWallpaperPage() && state.style !== "upload";
     if (isWallpaperPage()) setPage("catalog");
     if (!leaving && state.style === "upload") {
       state.style = "semireal";
@@ -543,8 +589,8 @@ function openMainMenu(id) {
   }
   if (!UPLOAD_PROMPT_CATALOG[id]) return;
   if (isWallpaperPage()) setPage("catalog");
-  state.adult = false;
-  writeStored(STORAGE_KEYS.adult, false);
+  // v69: 용도를 열 때 state.adult를 강제로 끄지 않는다. 성인·17+ 카드는 카탈로그에 그대로 있고
+  // `성인 포함` 스위치(state.adultMix, 기본 ON)가 화면에 함께 보여 준다.
   state.style = "upload";
   state.section = id;
   state.filter = "all";
@@ -576,7 +622,7 @@ function toggleMobileSidebar(force) {
 
 function getPrompts(style, section) {
   if (isWallpaperPage()) return getWallpaperPrompts(style, section);
-  if (style === "upload") return UPLOAD_PROMPT_CATALOG[section] ?? [];
+  if (style === "upload") return getUploadPrompts(section);
   const target = style === "semireal" && !Object.hasOwn(SECTIONS[style], section) ? "sera" : section;
   const userAdded = state.customPrompts.filter(prompt =>
     prompt.style === style && prompt.target === target && !!prompt.adult === state.adult);
@@ -596,28 +642,40 @@ function getActiveRecipe() {
 }
 
 function checkKey(promptId) {
-  if (isWallpaperPage()) return `wp_${state.adult ? "adult_" : ""}${state.style}_${state.section}_${promptId}`;
-  const prefix = state.adult ? "adult:" : "";
+  // 한 카드의 체크는 보기 방식(성인 포함·성인 카탈로그)과 무관하게 같은 키를 쓴다.
+  if (isWallpaperPage()) return `wp_${state.style}_${state.section}_${promptId}`;
+  const prefix = state.adult && !isUploadMenu() ? "adult:" : "";
   return `${prefix}${state.section}_${state.style}_${promptId}`;
 }
 
-function setAdultMode(adult) {
-  if (adult === state.adult) return;
-  state.adult = adult;
-  state.filter = "all";
-  writeStored(STORAGE_KEYS.adult, adult);
-  renderAll();
-  if (isWallpaperPage()) {
-    showToast(adult ? "성인 배경화면 세트만 표시합니다." : "전연령 배경화면 카드만 표시합니다.");
+function setAdultMode(on) {
+  if (showsAdultTogether()) {
+    if (on === state.adultMix) return;
+    state.adultMix = on;
+    state.filter = "all";
+    writeStored(STORAGE_KEYS.adultMix, on);
+    renderAll();
+    showToast(on
+      ? "성인(19+) 카드까지 함께 표시합니다."
+      : "성인(19+) 카드를 숨겼습니다. 17+ 카드는 그대로 보입니다.");
     return;
   }
-  showToast(adult ? "성인 프롬프트만 표시합니다." : "일반 프롬프트만 표시합니다.");
+  if (on === state.adult) return;
+  state.adult = on;
+  state.filter = "all";
+  writeStored(STORAGE_KEYS.adult, on);
+  renderAll();
+  showToast(on ? "성인 프롬프트만 표시합니다." : "일반 프롬프트만 표시합니다.");
 }
 
 function renderAdultToggle() {
+  const mixed = showsAdultTogether();
+  const on = mixed ? state.adultMix : state.adult;
   for (const button of document.querySelectorAll("[data-adult-toggle]")) {
-    button.setAttribute("aria-checked", String(state.adult));
-    button.querySelector("[data-adult-label]").textContent = state.adult ? "성인 ON" : "성인 OFF";
+    button.setAttribute("aria-checked", String(on));
+    button.querySelector("[data-adult-label]").textContent = mixed
+      ? (on ? "성인 포함 ON" : "성인 포함 OFF")
+      : (on ? "성인 ON" : "성인 OFF");
   }
 }
 
@@ -752,17 +810,18 @@ function renderWallpaperHeader(section) {
   const recipe = STYLE_RECIPES[state.style];
   const meta = getWallpaperCharacters()[state.style]?.[state.section] ?? {};
   const cards = getWallpaperPrompts();
+  const adultCards = cards.filter(card => (card.tags ?? []).includes("성인"));
   const sets = [...new Set(cards.map(card => card.setName))];
   const badge = document.getElementById("active-style-badge");
-  badge.textContent = state.adult ? `${recipe.label} · 성인 화보` : `${recipe.label} · 화보`;
-  badge.className = state.adult
+  badge.textContent = adultCards.length ? `${recipe.label} · 화보 + 성인` : `${recipe.label} · 화보`;
+  badge.className = adultCards.length
     ? "rounded-md bg-rose-500/15 border border-rose-500/30 px-2 py-0.5 text-[11px] font-bold text-rose-300"
     : "rounded-md bg-amber-500/15 border border-amber-500/30 px-2 py-0.5 text-[11px] font-bold text-amber-300";
-  document.getElementById("active-section-title").textContent = `${meta.title ?? state.section} ${state.adult ? "성인 " : ""}화보·배경화면`;
+  document.getElementById("active-section-title").textContent = `${meta.title ?? state.section} 화보·배경화면`;
   const description = document.getElementById("active-section-desc");
-  description.textContent = `${meta.summary ?? ""} · ${cards.length}장 · 추천 세트 ${sets.length}개 (${sets.join(", ")})${state.adult ? " · 성인 L4~L6 세트" : ""}`;
+  description.textContent = `${meta.summary ?? ""} · ${cards.length}장 (전연령 ${cards.length - adultCards.length} + 성인 L4~L6 ${adultCards.length}) · 추천 세트 ${sets.length}개 (${sets.join(", ")})`;
   description.hidden = false;
-  document.getElementById("mobile-active-label").textContent = `${state.adult ? "성인 " : ""}화보·배경화면 · ${meta.title ?? state.section}`;
+  document.getElementById("mobile-active-label").textContent = `화보·배경화면 · ${meta.title ?? state.section}`;
   document.getElementById("recipe-enhance-badge").hidden = true;
   const switchBanner = document.getElementById("anime-switch-banner");
   if (switchBanner) switchBanner.hidden = true;
@@ -774,8 +833,8 @@ function renderWallpaperHeader(section) {
       <div class="text-xs font-medium text-slate-100 mt-0.5 break-all">${it.v}</div>
     </div>
   `).join("");
-  document.getElementById("recipe-tip").textContent = state.adult
-    ? `${section?.tip ?? ""} 성인 세트는 L4~L6 규칙(물리적 가림 장치 필수·금지어 0건)을 따르고, 판매용이라 네거티브 프롬프트는 쓰지 않습니다. 위젯·아이콘 자리는 비워 두었습니다.`
+  document.getElementById("recipe-tip").textContent = adultCards.length
+    ? `${section?.tip ?? ""} 성인 세트는 L4~L6 규칙(물리적 가림 장치 필수·금지어 0건)을 따르고, 판매용이라 네거티브 프롬프트는 쓰지 않습니다. 위젯·아이콘 자리는 비워 두었습니다. 성인 카드만 따로 보려면 상단 성인 포함 스위치를 끄고 검색·태그로 골라 주세요.`
     : `${section?.tip ?? ""} 판매용 카드라 네거티브 프롬프트는 쓰지 않습니다. 잠금화면·바탕화면은 인물이 위젯·아이콘 자리를 비우도록 구도를 잡았습니다.`;
   document.getElementById("recipe-negative").hidden = true;
   document.getElementById("recipe-negative-text").textContent = "";
@@ -824,10 +883,19 @@ function renderHeaderAndRecipe(section) {
 function renderWallpaperFilters() {
   const list = getWallpaperPrompts();
   const activeCls = "bg-amber-600 text-white border-amber-500";
-  const pills = WALLPAPER_PURPOSE_FILTERS.map(([id, label]) => {
-    const count = id === "all" ? list.length : list.filter(card => card.purpose === id).length;
-    return { id: "purpose:" + id, label: `${label} (${count})`, count };
-  }).filter(pill => pill.id === "purpose:all" || pill.count > 0);
+  const adultCount = list.filter(card => isAdultRated(card)).length;
+  const generalCount = list.length - adultCount;
+  const ratePills = [
+    { id: "rate:all", label: `전연령만 (${generalCount})`, count: generalCount },
+    { id: "rate:adult", label: `성인만 (${adultCount})`, count: adultCount }
+  ].filter(pill => pill.count > 0);
+  const pills = [
+    ...WALLPAPER_PURPOSE_FILTERS.map(([id, label]) => {
+      const count = id === "all" ? list.length : list.filter(card => card.purpose === id).length;
+      return { id: "purpose:" + id, label: `${label} (${count})`, count };
+    }).filter(pill => pill.id === "purpose:all" || pill.count > 0),
+    ...ratePills
+  ];
   document.getElementById("filter-pills").innerHTML = pills.map(p => `
     <button onclick="setFilter('${escapeHtml(p.id)}')"
       class="rounded-xl border px-3 py-1.5 text-xs font-semibold transition ${state.filter === p.id ? activeCls : 'border-white/10 bg-surface-900 text-slate-300 hover:bg-surface-800 hover:text-white'}">
@@ -845,8 +913,15 @@ function renderFilters() {
     const count = list.filter(item => (item.tags || []).includes(tag)).length;
     return count ? { id: "tag:" + tag, label: `${tag} (${count})` } : null;
   }).filter(Boolean);
+  const ratePills = isUploadMenu()
+    ? [
+      { id: "rate:17+", label: `17+ (${list.filter(item => isSeventeenRated(item) && !isAdultRated(item)).length})` },
+      { id: "rate:성인", label: `성인 19+ (${list.filter(item => isAdultRated(item)).length})` }
+    ].filter(pill => !pill.label.endsWith("(0)"))
+    : [];
   const pills = [
     { id: "all", label: `전체 (${list.length})` },
+    ...ratePills,
     ...tagPills,
     ...Object.entries(SHOT_LABELS).filter(([id]) => shots.has(id)).map(([id, label]) => ({ id, label })),
     ...cats.map(c => ({ id: "cat:" + c, label: c }))
@@ -874,6 +949,14 @@ function getFilteredPrompts() {
   return list.filter(item => {
     if (isWallpaperPage()) {
       if (state.filter.startsWith("purpose:") && state.filter !== "purpose:all" && item.purpose !== state.filter.slice(8)) return false;
+      if (state.filter === "rate:adult" && !isAdultRated(item)) return false;
+      if (state.filter === "rate:all" && isAdultRated(item)) return false;
+    } else if (isUploadMenu()) {
+      if (state.filter === "rate:성인" && !isAdultRated(item)) return false;
+      if (state.filter === "rate:17+" && !(isSeventeenRated(item) && !isAdultRated(item))) return false;
+      if (Object.hasOwn(SHOT_LABELS, state.filter) && item.shot !== state.filter) return false;
+      if (state.filter.startsWith("cat:") && item.category !== state.filter.slice(4)) return false;
+      if (state.filter.startsWith("tag:") && !(item.tags || []).includes(state.filter.slice(4))) return false;
     } else {
       if (Object.hasOwn(SHOT_LABELS, state.filter) && item.shot !== state.filter) return false;
       if (state.filter.startsWith("cat:") && item.category !== state.filter.slice(4)) return false;
@@ -985,7 +1068,8 @@ function renderPageChrome() {
   const count = document.getElementById("wallpaper-banner-count");
   if (count) {
     const totals = wallpaperCounts();
-    count.textContent = `${state.adult ? "성인 세트 " : ""}전체 ${totals.total}장 · 모바일 9:16 ${totals.mobile}장 · PC·태블릿 16:9 ${totals.desktop}장 · 화보집 2:3 ${totals.photobook}장 · 추천 세트 ${totals.sets}개`;
+    const hidden = state.adultMix ? "" : " (전연령만)";
+    count.textContent = `전체 ${totals.total}장${hidden} · 모바일 9:16 ${totals.mobile}장 · PC·태블릿 16:9 ${totals.desktop}장 · 화보집 2:3 ${totals.photobook}장 · 추천 세트 ${totals.sets}개 · 성인 세트 ${state.adultMix ? "12장 포함" : "숨김"}`;
   }
   document.getElementById("progress-title").textContent = wallpaper ? "팩 구성 · 체크 현황" : "수집 · 체크 현황";
   document.getElementById("stat-closeup-label").textContent = wallpaper ? "모바일 9:16" : "클로즈업";
@@ -997,9 +1081,9 @@ function renderPageChrome() {
   if (sidebarNote) sidebarNote.hidden = !wallpaper;
   renderMainMenu();
   document.getElementById("progress-tip").innerHTML = wallpaper
-    ? (state.adult
-      ? "성인 세트는 카드마다 <strong class=\"text-slate-200\">L4(란제리)·L5(가린 알몸)·L6(뒷모습)</strong> 중 하나의 레벨과 물리적 가림 장치가 들어 있습니다. 위젯·아이콘 자리는 비워 두었고, 체크박스로 실제로 뽑은 컷을 표시해 두세요."
-      : "카드 오른쪽 위 <strong class=\"text-slate-200\">🎁 세트명</strong>으로 시리즈를 묶어 팔 수 있습니다. 위젯·아이콘 자리는 비워 두었고, 체크박스로 실제로 뽑은 컷을 표시해 두세요.")
+    ? (state.adultMix
+      ? "성인 세트는 카드마다 <strong class=\"text-slate-200\">L4(란제리)·L5(가린 알몸)·L6(뒷모습)</strong> 중 하나의 레벨과 물리적 가림 장치가 들어 있고, 전연령 카드와 같은 화면에 섞여 있습니다. 위젯·아이콘 자리는 비워 두었고, 체크박스로 실제로 뽑은 컷을 표시해 두세요."
+      : "지금은 전연령 카드만 보고 있습니다. <strong class=\"text-slate-200\">성인 포함</strong> 스위치를 켜면 성인 세트 12장이 같은 화면에 함께 나타납니다. 카드 오른쪽 위 🎁 세트명으로 시리즈를 묶어 팔 수 있습니다.")
     : "팁: 좌측 사이드바에서 <strong class=\"text-slate-200\">+ 새 프롬프트 직접 추가</strong>를 누르면 현재 탭에 나만의 프롬프트를 저장할 수 있습니다.";
 }
 
@@ -1091,6 +1175,8 @@ function renderPrompts() {
                 <div class="flex flex-wrap items-center gap-1.5 mb-1">
                   <span class="font-mono text-[11px] font-bold text-slate-400">${escapeHtml(item.id)}</span>
                   ${item.isCustom ? `<span class="rounded bg-fuchsia-500/20 px-1.5 py-0.5 text-[10px] font-bold text-fuchsia-300">직접 추가</span>` : ""}
+                  ${isAdultRated(item) ? `<span data-rate-badge="성인" class="rounded-md bg-rose-500/20 border border-rose-500/40 px-1.5 py-0.5 text-[10px] font-bold text-rose-200">🔞 성인</span>` : ""}
+                  ${!isAdultRated(item) && isSeventeenRated(item) ? `<span data-rate-badge="17+" class="rounded-md bg-orange-500/20 border border-orange-500/40 px-1.5 py-0.5 text-[10px] font-bold text-orange-200">17+</span>` : ""}
                   ${shotLabel ? `<span class="rounded-md bg-surface-800 px-1.5 py-0.5 text-[10px] text-slate-300">${shotLabel}</span>` : ""}
                   <span class="rounded-md bg-surface-800 px-1.5 py-0.5 text-[10px] text-slate-400">${escapeHtml(item.ratio)}</span>
                 </div>
@@ -1194,7 +1280,8 @@ function exportPrompts() {
   const list = getFilteredPrompts();
   if (isWallpaperPage()) {
     const meta = getWallpaperCharacters()[state.style]?.[state.section] ?? {};
-    const heading = `${state.adult ? "성인 " : ""}화보·배경화면 · ${meta.title ?? state.section}`;
+    const adultCount = list.filter(card => isAdultRated(card)).length;
+    const heading = `화보·배경화면 · ${meta.title ?? state.section} (전연령 ${list.length - adultCount} + 성인 ${adultCount})`;
     const lines = [`# ${heading} (${list.length}장)`, ""];
     for (const item of list) {
       lines.push(`### [${item.id}] ${item.title} · ${item.setName} · ${item.ratio} ${item.resolution}`, item.body, "");
@@ -1202,7 +1289,7 @@ function exportPrompts() {
     const blob = new Blob([lines.join("\n")], { type: "text/plain;charset=utf-8" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
-    a.href = url; a.download = `wallpaper_${state.adult ? "adult_" : ""}${state.style}_${state.section}_prompts.txt`;
+    a.href = url; a.download = `wallpaper_${state.style}_${state.section}_prompts.txt`;
     document.body.appendChild(a); a.click(); document.body.removeChild(a); URL.revokeObjectURL(url);
     showToast(`${list.length}장을 TXT로 저장했습니다.`);
     return;
@@ -1220,7 +1307,7 @@ function exportPrompts() {
   const blob = new Blob([lines.join("\n")], { type: "text/plain;charset=utf-8" });
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
-  a.href = url; a.download = `${state.adult ? "adult_" : ""}${state.style}_${section.replace(/[<>:"/\\|?*]/g, "_")}_prompts.txt`;
+  a.href = url; a.download = `${state.adult && !isUploadMenu() ? "adult_" : ""}${state.style}_${section.replace(/[<>:"/\\|?*]/g, "_")}_prompts.txt`;
   document.body.appendChild(a); a.click(); document.body.removeChild(a); URL.revokeObjectURL(url);
   showToast(`${list.length}개 프롬프트를 TXT로 저장했습니다.`);
 }
@@ -1380,6 +1467,10 @@ window.addEventListener("storage", event => {
     renderPrompts();
   } else if (event.key === STORAGE_KEYS.adult) {
     state.adult = readStored(STORAGE_KEYS.adult) === true;
+    state.filter = "all";
+    renderAll();
+  } else if (event.key === STORAGE_KEYS.adultMix) {
+    state.adultMix = readStored(STORAGE_KEYS.adultMix) !== false;
     state.filter = "all";
     renderAll();
   } else if (event.key === STORAGE_KEYS.prompts || event.key === STORAGE_KEYS.models) {
