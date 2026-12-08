@@ -270,7 +270,7 @@ const STYLE_RECIPES = {
       { k: "실사 카드", v: "RawGirl [Krea2] v3.0 0.70 + Real Skin 0.50~0.70" },
       { k: "네거티브", v: "비워 둠 (CFG 1.0에서는 사실상 무효)" }
     ],
-    tip: "제목의 LoRA 숫자는 CHECKPOINT_LORA_MATCHING.md §1의 화풍별 첫 LoRA 기본값입니다(반실사 1.3 · 실사 0.7 · 카라선화 1.5 · 예쁜선화 0.9 · 색연필선화 1.0 · 로판웹툰체 0.9 · 애니메 0.5). 카드 화풍에 맞춰 전체 LoRA 체인을 이 레시피에서 확인하세요. 포스타입은 유료 12장 + 맛보기 1장 + 17+ 4컷 · 성인 8컷, 크랙은 B안 36 + C안 42(`{{img::}}` 슬롯 전량) + 엔딩 12컷(1,005×1,490 세로 · 크롭 금지) + 17+ 6컷 · 성인 12컷, X는 31컷 + 17+ 8컷 · 성인 12컷입니다. 17+·성인 카드는 열자마자 함께 보이고, 상단 성인 포함 스위치로 19+ 카드만 걸러 볼 수 있습니다."
+    tip: "제목의 LoRA 숫자는 CHECKPOINT_LORA_MATCHING.md §1의 화풍별 첫 LoRA 기본값입니다(반실사 1.3 · 실사 0.7 · 카라선화 1.5 · 예쁜선화 0.9 · 색연필선화 1.0 · 로판웹툰체 0.9 · 애니메 0.5). 카드 화풍에 맞춰 전체 LoRA 체인을 이 레시피에서 확인하세요. 포스타입은 유료 12장 + 맛보기 1장 + 17+ 4컷 · 성인 8컷, 크랙은 B안 36 + C안 42(`{{img::}}` 슬롯 전량) + 엔딩 12컷(1,005×1,490 세로 · 크롭 금지) + 17+ 6컷 · 성인 12컷, X는 31컷 + 17+ 8컷 · 성인 12컷입니다. 17+·성인 카드는 열자마자 함께 보이고, 상단 성인 포함 스위치로 19+ 카드만 걸러 볼 수 있습니다. 크랙은 작품별(B안 여사친 51 · C안 몰락 영지 57), X는 캐릭터별(고정 5명 15 · 1인 캐릭터 36)로 알약과 섹션 헤더로 나눠 봅니다."
   }
 };
 
@@ -378,6 +378,77 @@ function hasCustomPrompts(style, target, adult = state.adult) {
 function getUploadPrompts(id = state.section) {
   const list = UPLOAD_PROMPT_CATALOG[id] ?? [];
   return state.adultMix ? list : list.filter(card => !isAdultRated(card));
+}
+
+// 업로드 메뉴의 작품·캐릭터 구분 (v70, 2026-12-08 하리 님 지시: 크랙=작품별 · X=캐릭터별).
+// 포스타입은 한 권짜리 프롬프트북이라 묶음이 없다.
+const UPLOAD_GROUP_NOUNS = { crack: "작품", x: "캐릭터" };
+
+function uploadGroupNoun() {
+  return UPLOAD_GROUP_NOUNS[state.section] ?? "";
+}
+
+function getUploadGroupMeta(id) {
+  return UPLOAD_GROUPS?.[state.section]?.find(group => group.id === id) ?? null;
+}
+
+function getUploadGroupList(section = state.section) {
+  const groups = UPLOAD_GROUPS?.[section];
+  if (!groups) return [];
+  const cards = getUploadPrompts(section);
+  return groups
+    .map(group => ({ ...group, count: cards.filter(card => card.group === group.id).length }))
+    .filter(group => group.count > 0);
+}
+
+function activeUploadGroup() {
+  return state.filter.startsWith("group:") ? state.filter.slice(6) : null;
+}
+
+function selectUploadGroup(id) {
+  state.filter = activeUploadGroup() === id ? "all" : `group:${id}`;
+  renderFilters();
+  renderPrompts();
+}
+
+// 전체 보기에서만 작품·캐릭터 섹션 헤더로 나눠 보여 준다(하나를 고르면 그 묶음만).
+function groupUploadPrompts(list) {
+  if (!isUploadMenu() || activeUploadGroup()) return null;
+  const groups = getUploadGroupList();
+  if (!groups.length) return null;
+  const byGroup = new Map(groups.map(group => [group.id, []]));
+  for (const item of list) {
+    if (byGroup.has(item.group)) byGroup.get(item.group).push(item);
+  }
+  const blocks = groups
+    .map(group => ({ ...group, items: byGroup.get(group.id) }))
+    .filter(group => group.items.length > 0);
+  return blocks.length ? blocks : null;
+}
+
+function uploadGroupBadge(item) {
+  if (!isUploadMenu() || !item.group) return "";
+  const group = getUploadGroupMeta(item.group);
+  if (!group) return "";
+  const label = state.section === "x" ? item.character ?? group.label : group.badge;
+  return `<span data-group-badge="${escapeHtml(group.id)}" class="rounded-md bg-indigo-500/15 border border-indigo-500/30 px-1.5 py-0.5 text-[10px] font-bold text-indigo-300">${escapeHtml(label)}</span>`;
+}
+
+function renderUploadGroupHeader(group) {
+  const noun = uploadGroupNoun();
+  return `
+    <div data-group-header="${escapeHtml(group.id)}" class="col-span-full mt-2 flex flex-wrap items-end justify-between gap-2 border-b border-white/10 pb-2">
+      <div class="min-w-0">
+        <h3 class="flex flex-wrap items-center gap-2 text-sm font-bold text-white">
+          <span class="rounded-md bg-indigo-500/15 border border-indigo-500/30 px-1.5 py-0.5 text-[10px] font-bold text-indigo-300">${escapeHtml(noun)}</span>
+          <span data-group-title>${escapeHtml(group.label)}</span>
+          <span class="font-semibold text-slate-400">· ${group.count}컷</span>
+        </h3>
+        <p class="mt-1 text-[11px] text-slate-500">${escapeHtml(group.note ?? "")}</p>
+      </div>
+      <button type="button" onclick="selectUploadGroup('${escapeHtml(group.id)}')" class="rounded-xl border border-white/10 bg-surface-900 px-2.5 py-1 text-[11px] font-semibold text-slate-300 transition hover:bg-surface-800 hover:text-white">${escapeHtml(noun)}만 보기</button>
+    </div>
+  `;
 }
 
 function getUploadSections() {
@@ -919,8 +990,13 @@ function renderFilters() {
       { id: "rate:성인", label: `성인 19+ (${list.filter(item => isAdultRated(item)).length})` }
     ].filter(pill => !pill.label.endsWith("(0)"))
     : [];
+  // 작품(크랙)·캐릭터(X) 알약 — 묶음이 있는 업로드 메뉴에서만 서고, 카드 수는 지금 목록 기준이다.
+  const groupPills = isUploadMenu()
+    ? getUploadGroupList().map(group => ({ id: `group:${group.id}`, label: `${group.short} (${group.count})` }))
+    : [];
   const pills = [
     { id: "all", label: `전체 (${list.length})` },
+    ...groupPills,
     ...ratePills,
     ...tagPills,
     ...Object.entries(SHOT_LABELS).filter(([id]) => shots.has(id)).map(([id, label]) => ({ id, label })),
@@ -954,6 +1030,7 @@ function getFilteredPrompts() {
     } else if (isUploadMenu()) {
       if (state.filter === "rate:성인" && !isAdultRated(item)) return false;
       if (state.filter === "rate:17+" && !(isSeventeenRated(item) && !isAdultRated(item))) return false;
+      if (state.filter.startsWith("group:") && item.group !== state.filter.slice(6)) return false;
       if (Object.hasOwn(SHOT_LABELS, state.filter) && item.shot !== state.filter) return false;
       if (state.filter.startsWith("cat:") && item.category !== state.filter.slice(4)) return false;
       if (state.filter.startsWith("tag:") && !(item.tags || []).includes(state.filter.slice(4))) return false;
@@ -967,7 +1044,8 @@ function getFilteredPrompts() {
     if (onlyUnchecked && state.checked[key]) return false;
 
     if (state.search) {
-      const hay = `${item.id} ${item.title} ${item.category} ${(item.tags||[]).join(" ")} ${buildFullPrompt(item)} ${item.caption ?? ""}`.toLowerCase();
+      const group = isUploadMenu() && item.group ? getUploadGroupMeta(item.group) : null;
+      const hay = `${item.id} ${item.title} ${item.category} ${(item.tags||[]).join(" ")} ${buildFullPrompt(item)} ${item.caption ?? ""} ${item.work ?? ""} ${item.character ?? ""} ${group?.label ?? ""}`.toLowerCase();
       if (!hay.includes(state.search)) return false;
     }
     return true;
@@ -1158,83 +1236,89 @@ function renderPrompts() {
     return;
   }
 
-  grid.innerHTML = list.map(item => {
-    const key = checkKey(item.id);
-    const isChecked = !!state.checked[key];
-    const fullPrompt = buildFullPrompt(item);
-    const shotLabel = SHOT_LABELS[item.shot];
+  const blocks = groupUploadPrompts(list);
+  grid.innerHTML = blocks
+    ? blocks.map(block => `${renderUploadGroupHeader(block)}${block.items.map(renderPromptCard).join("")}`).join("")
+    : list.map(renderPromptCard).join("");
+}
 
-    return `
-      <article class="rounded-2xl border transition-all flex flex-col justify-between p-4 ${isChecked ? 'border-emerald-500/40 bg-emerald-950/15' : 'border-white/10 bg-surface-900/90 hover:border-white/20'}">
-        <div>
-          <div class="flex items-start justify-between gap-2 mb-2.5">
-            <label class="flex items-start gap-2.5 cursor-pointer select-none flex-1">
-              <input type="checkbox" ${isChecked ? "checked" : ""} onchange="toggleCheck('${item.id}')"
-                class="mt-0.5 h-4 w-4 rounded border-white/20 bg-surface-800 text-emerald-500 cursor-pointer" />
+function renderPromptCard(item) {
+  const key = checkKey(item.id);
+  const isChecked = !!state.checked[key];
+  const fullPrompt = buildFullPrompt(item);
+  const shotLabel = SHOT_LABELS[item.shot];
+
+  return `
+    <article class="rounded-2xl border transition-all flex flex-col justify-between p-4 ${isChecked ? 'border-emerald-500/40 bg-emerald-950/15' : 'border-white/10 bg-surface-900/90 hover:border-white/20'}">
+      <div>
+        <div class="flex items-start justify-between gap-2 mb-2.5">
+          <label class="flex items-start gap-2.5 cursor-pointer select-none flex-1">
+            <input type="checkbox" ${isChecked ? "checked" : ""} onchange="toggleCheck('${item.id}')"
+              class="mt-0.5 h-4 w-4 rounded border-white/20 bg-surface-800 text-emerald-500 cursor-pointer" />
+            <div>
+              <div class="flex flex-wrap items-center gap-1.5 mb-1">
+                <span class="font-mono text-[11px] font-bold text-slate-400">${escapeHtml(item.id)}</span>
+                ${uploadGroupBadge(item)}
+                ${item.isCustom ? `<span class="rounded bg-fuchsia-500/20 px-1.5 py-0.5 text-[10px] font-bold text-fuchsia-300">직접 추가</span>` : ""}
+                ${isAdultRated(item) ? `<span data-rate-badge="성인" class="rounded-md bg-rose-500/20 border border-rose-500/40 px-1.5 py-0.5 text-[10px] font-bold text-rose-200">🔞 성인</span>` : ""}
+                ${!isAdultRated(item) && isSeventeenRated(item) ? `<span data-rate-badge="17+" class="rounded-md bg-orange-500/20 border border-orange-500/40 px-1.5 py-0.5 text-[10px] font-bold text-orange-200">17+</span>` : ""}
+                ${shotLabel ? `<span class="rounded-md bg-surface-800 px-1.5 py-0.5 text-[10px] text-slate-300">${shotLabel}</span>` : ""}
+                <span class="rounded-md bg-surface-800 px-1.5 py-0.5 text-[10px] text-slate-400">${escapeHtml(item.ratio)}</span>
+              </div>
+              <h4 class="text-sm font-bold ${isChecked ? 'text-emerald-200 line-through decoration-emerald-500/50' : 'text-white'} leading-snug">
+                ${escapeHtml(item.title)}
+              </h4>
+            </div>
+          </label>
+          <div class="flex items-center gap-1.5 shrink-0">
+            ${item.isCustom ? `<button onclick="deleteCustomPrompt('${item.id}')" class="rounded-xl bg-white/5 hover:bg-red-600/80 text-slate-400 hover:text-white px-2.5 py-1.5 text-xs">삭제</button>` : ""}
+            <button onclick="copyPrompt('${item.id}')" class="rounded-xl bg-white/10 hover:bg-rose-600 text-white px-3 py-1.5 text-xs font-semibold transition">${item.caption ? "프롬프트 복사" : "복사"}</button>
+          </div>
+        </div>
+        ${item.description ? `<p class="mb-2 text-xs leading-relaxed text-slate-400">${escapeHtml(plainNote(item.description))}</p>` : ""}
+        <div class="prompt-box rounded-xl border border-white/5 bg-surface-950 p-3 max-h-36 overflow-y-auto">
+          <p class="font-mono text-[11px] leading-relaxed text-slate-300 select-all">${escapeHtml(fullPrompt)}</p>
+        </div>
+        ${state.style === "anime" ? `
+          <div class="mt-2">
+            <button type="button" onclick="toggleConvertPanel('${item.id}')" aria-expanded="false" data-convert-toggle="${item.id}" class="w-full flex items-center justify-between rounded-xl border border-indigo-500/25 bg-indigo-950/25 hover:bg-indigo-900/35 px-3 py-1.5 text-[11px] font-semibold text-indigo-200 transition">
+              <span>🎨 화풍 변환 (반실사 · 예쁜선화)</span>
+              <span class="convert-arrow text-[10px] text-indigo-300">▼ 열기</span>
+            </button>
+            <div id="convert-panel-${item.id}" hidden class="mt-2 space-y-2 rounded-xl border border-indigo-500/20 bg-surface-950/90 p-2.5">
               <div>
-                <div class="flex flex-wrap items-center gap-1.5 mb-1">
-                  <span class="font-mono text-[11px] font-bold text-slate-400">${escapeHtml(item.id)}</span>
-                  ${item.isCustom ? `<span class="rounded bg-fuchsia-500/20 px-1.5 py-0.5 text-[10px] font-bold text-fuchsia-300">직접 추가</span>` : ""}
-                  ${isAdultRated(item) ? `<span data-rate-badge="성인" class="rounded-md bg-rose-500/20 border border-rose-500/40 px-1.5 py-0.5 text-[10px] font-bold text-rose-200">🔞 성인</span>` : ""}
-                  ${!isAdultRated(item) && isSeventeenRated(item) ? `<span data-rate-badge="17+" class="rounded-md bg-orange-500/20 border border-orange-500/40 px-1.5 py-0.5 text-[10px] font-bold text-orange-200">17+</span>` : ""}
-                  ${shotLabel ? `<span class="rounded-md bg-surface-800 px-1.5 py-0.5 text-[10px] text-slate-300">${shotLabel}</span>` : ""}
-                  <span class="rounded-md bg-surface-800 px-1.5 py-0.5 text-[10px] text-slate-400">${escapeHtml(item.ratio)}</span>
+                <div class="mb-1 flex items-center justify-between gap-2">
+                  <span class="text-[11px] font-semibold text-rose-300">반실사 (니지시스) 변환</span>
+                  <button type="button" onclick="copyConvertedPrompt('${item.id}', 'semireal')" class="rounded-lg bg-white/10 hover:bg-rose-600 px-2 py-1 text-[10px] font-semibold text-white transition">반실사 복사</button>
                 </div>
-                <h4 class="text-sm font-bold ${isChecked ? 'text-emerald-200 line-through decoration-emerald-500/50' : 'text-white'} leading-snug">
-                  ${escapeHtml(item.title)}
-                </h4>
+                <p data-converted="semireal" class="font-mono text-[10.5px] leading-relaxed text-slate-300 max-h-24 overflow-y-auto select-all">${escapeHtml(convertAnimeToSemireal(fullPrompt))}</p>
               </div>
-            </label>
-            <div class="flex items-center gap-1.5 shrink-0">
-              ${item.isCustom ? `<button onclick="deleteCustomPrompt('${item.id}')" class="rounded-xl bg-white/5 hover:bg-red-600/80 text-slate-400 hover:text-white px-2.5 py-1.5 text-xs">삭제</button>` : ""}
-              <button onclick="copyPrompt('${item.id}')" class="rounded-xl bg-white/10 hover:bg-rose-600 text-white px-3 py-1.5 text-xs font-semibold transition">${item.caption ? "프롬프트 복사" : "복사"}</button>
+              <div class="border-t border-white/10 pt-2">
+                <div class="mb-1 flex items-center justify-between gap-2">
+                  <span class="text-[11px] font-semibold text-sky-300">예쁜선화 변환</span>
+                  <button type="button" onclick="copyConvertedPrompt('${item.id}', 'prettyline')" class="rounded-lg bg-white/10 hover:bg-sky-600 px-2 py-1 text-[10px] font-semibold text-white transition">예쁜선화 복사</button>
+                </div>
+                <p data-converted="prettyline" class="font-mono text-[10.5px] leading-relaxed text-slate-300 max-h-24 overflow-y-auto select-all">${escapeHtml(convertAnimeToPrettyline(fullPrompt))}</p>
+              </div>
             </div>
           </div>
-          ${item.description ? `<p class="mb-2 text-xs leading-relaxed text-slate-400">${escapeHtml(plainNote(item.description))}</p>` : ""}
-          <div class="prompt-box rounded-xl border border-white/5 bg-surface-950 p-3 max-h-36 overflow-y-auto">
-            <p class="font-mono text-[11px] leading-relaxed text-slate-300 select-all">${escapeHtml(fullPrompt)}</p>
+        ` : ""}
+        ${item.caption ? `
+          <div class="mt-2 rounded-xl border border-white/5 bg-surface-950 p-3">
+            <div class="mb-1 flex items-center justify-between gap-2">
+              <span class="text-xs font-semibold text-slate-300">학습 캡션 초안</span>
+              <button onclick="copyPrompt('${item.id}', true)" class="rounded-xl bg-white/10 px-2.5 py-1.5 text-xs font-semibold text-white hover:bg-rose-600">캡션 복사</button>
+            </div>
+            <p class="font-mono text-[11px] leading-relaxed text-slate-300 select-all">${escapeHtml(item.caption)}</p>
           </div>
-          ${state.style === "anime" ? `
-            <div class="mt-2">
-              <button type="button" onclick="toggleConvertPanel('${item.id}')" aria-expanded="false" data-convert-toggle="${item.id}" class="w-full flex items-center justify-between rounded-xl border border-indigo-500/25 bg-indigo-950/25 hover:bg-indigo-900/35 px-3 py-1.5 text-[11px] font-semibold text-indigo-200 transition">
-                <span>🎨 화풍 변환 (반실사 · 예쁜선화)</span>
-                <span class="convert-arrow text-[10px] text-indigo-300">▼ 열기</span>
-              </button>
-              <div id="convert-panel-${item.id}" hidden class="mt-2 space-y-2 rounded-xl border border-indigo-500/20 bg-surface-950/90 p-2.5">
-                <div>
-                  <div class="mb-1 flex items-center justify-between gap-2">
-                    <span class="text-[11px] font-semibold text-rose-300">반실사 (니지시스) 변환</span>
-                    <button type="button" onclick="copyConvertedPrompt('${item.id}', 'semireal')" class="rounded-lg bg-white/10 hover:bg-rose-600 px-2 py-1 text-[10px] font-semibold text-white transition">반실사 복사</button>
-                  </div>
-                  <p data-converted="semireal" class="font-mono text-[10.5px] leading-relaxed text-slate-300 max-h-24 overflow-y-auto select-all">${escapeHtml(convertAnimeToSemireal(fullPrompt))}</p>
-                </div>
-                <div class="border-t border-white/10 pt-2">
-                  <div class="mb-1 flex items-center justify-between gap-2">
-                    <span class="text-[11px] font-semibold text-sky-300">예쁜선화 변환</span>
-                    <button type="button" onclick="copyConvertedPrompt('${item.id}', 'prettyline')" class="rounded-lg bg-white/10 hover:bg-sky-600 px-2 py-1 text-[10px] font-semibold text-white transition">예쁜선화 복사</button>
-                  </div>
-                  <p data-converted="prettyline" class="font-mono text-[10.5px] leading-relaxed text-slate-300 max-h-24 overflow-y-auto select-all">${escapeHtml(convertAnimeToPrettyline(fullPrompt))}</p>
-                </div>
-              </div>
-            </div>
-          ` : ""}
-          ${item.caption ? `
-            <div class="mt-2 rounded-xl border border-white/5 bg-surface-950 p-3">
-              <div class="mb-1 flex items-center justify-between gap-2">
-                <span class="text-xs font-semibold text-slate-300">학습 캡션 초안</span>
-                <button onclick="copyPrompt('${item.id}', true)" class="rounded-xl bg-white/10 px-2.5 py-1.5 text-xs font-semibold text-white hover:bg-rose-600">캡션 복사</button>
-              </div>
-              <p class="font-mono text-[11px] leading-relaxed text-slate-300 select-all">${escapeHtml(item.caption)}</p>
-            </div>
-          ` : ""}
-        </div>
-        <div class="mt-2.5 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-400">
-          <div class="flex flex-wrap gap-1">${(item.tags||[]).map(t => `<span class="rounded bg-surface-850 px-1.5 py-0.5 text-[10px]">#${escapeHtml(t)}</span>`).join("")}</div>
-          <span class="text-[10px] text-slate-500">${escapeHtml(item.category)}</span>
-        </div>
-      </article>
-    `;
-  }).join("");
+        ` : ""}
+      </div>
+      <div class="mt-2.5 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-400">
+        <div class="flex flex-wrap gap-1">${(item.tags||[]).map(t => `<span class="rounded bg-surface-850 px-1.5 py-0.5 text-[10px]">#${escapeHtml(t)}</span>`).join("")}</div>
+        <span class="text-[10px] text-slate-500">${escapeHtml(item.category)}</span>
+      </div>
+    </article>
+  `;
 }
 
 function copyPrompt(promptId, caption = false) {
@@ -1296,10 +1380,26 @@ function exportPrompts() {
   }
   const { label, negative } = getActiveRecipe();
   const work = state.section.startsWith("work:") ? getSections(state.style)[state.section] : undefined;
-  const section = work?.title ?? state.section;
+  // 업로드 메뉴는 섹션 ID(crack·x) 대신 화면과 같은 이름(크랙 업로드용·X 업로드용)을 제목에 쓴다.
+  const section = work?.title
+    ?? (isUploadMenu() ? UPLOAD_CHARACTERS[state.section]?.title : undefined)
+    ?? state.section;
   const lines = [`# ${label} - ${section} (${list.length}개)`, ""];
   if (negative) lines.push("## 네거티브 프롬프트", negative, "");
-  for (const item of list) {
+  // 업로드 메뉴는 카탈로그 순서가 B→C→엔딩 식으로 섮여 있어서, 내보낼 때도 작품·캐릭터 묶음끼리 모아 놓는다.
+  const exportList = isUploadMenu() && getUploadGroupList().length
+    ? getUploadGroupList().flatMap(group => list.filter(item => item.group === group.id))
+    : list;
+  let lastGroup = null;
+  for (const item of exportList) {
+    // 업로드 메뉴는 작품·캐릭터 묶음마다 소제목을 하나씩 둔다.
+    if (isUploadMenu() && item.group && item.group !== lastGroup) {
+      const group = getUploadGroupMeta(item.group);
+      if (group) {
+        lines.push(`## ${uploadGroupNoun()} · ${group.label}`, "");
+        lastGroup = item.group;
+      }
+    }
     lines.push(`### [${item.id}] ${item.title} (${item.ratio})`, buildFullPrompt(item));
     if (item.caption) lines.push("", "학습 캡션 초안", item.caption);
     lines.push("");
@@ -1307,7 +1407,7 @@ function exportPrompts() {
   const blob = new Blob([lines.join("\n")], { type: "text/plain;charset=utf-8" });
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
-  a.href = url; a.download = `${state.adult && !isUploadMenu() ? "adult_" : ""}${state.style}_${section.replace(/[<>:"/\\|?*]/g, "_")}_prompts.txt`;
+  a.href = url; a.download = `${state.adult && !isUploadMenu() ? "adult_" : ""}${state.style}_${(isUploadMenu() ? state.section : section).replace(/[<>:"/\\|?*]/g, "_")}_prompts.txt`;
   document.body.appendChild(a); a.click(); document.body.removeChild(a); URL.revokeObjectURL(url);
   showToast(`${list.length}개 프롬프트를 TXT로 저장했습니다.`);
 }
