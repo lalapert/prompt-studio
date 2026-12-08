@@ -1541,7 +1541,7 @@ function renderPromptCard(item) {
           <div class="mt-2 rounded-xl border border-emerald-500/25 bg-emerald-950/15 p-3">
             <div class="mb-1 flex items-center justify-between gap-2">
               <span class="text-[11px] font-semibold text-emerald-300">판매용 · 세나 인물 DNA 제외</span>
-              <button onclick="copyPublicPrompt('${item.id}')" class="rounded-lg bg-emerald-500/15 hover:bg-emerald-600 text-emerald-100 px-2.5 py-1 text-[11px] font-semibold transition">판매용 복사</button>
+              <span class="text-[10px] text-slate-500">위 <b class="text-emerald-200">판매용 복사 (인물 제외)</b> 버튼으로 복사</span>
             </div>
             <p data-public-prompt="${item.id}" class="font-mono text-[11px] leading-relaxed text-slate-300 max-h-28 overflow-y-auto select-all">${escapeHtml(item.publicBody)}</p>
             <p class="mt-1 text-[10.5px] leading-relaxed text-slate-500">포스타입 구매자에게 알려줄 벌입니다. 인물 설명 없이 화풍·구도·의상·배경만 있으니, 맨 앞 a woman 자리에 구매자 캐릭터 설명을 붙여 넣으면 됩니다.</p>
