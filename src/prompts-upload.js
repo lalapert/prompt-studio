@@ -11,6 +11,10 @@
 // 크랙 90장은 `collab/2026-12-07_크랙-B안-C안-v3.2-등록최종본.md`의 `{{img::}}` 슬롯 78개에
 // 엔딩 이미지 슬롯 12개(§B-5-4 6 + §C-5-4 6)를 더한 전량이다. 엔딩 12장만 `{{img::}}`가 아닌
 // 엔딩 화면 전용 필드라 규격이 2:3 세로(1,005×1,490) · 크롭 금지다.
+// v69(2026-12-08)에서 세 용도 모두에 17+와 성인(19+) 신작을 더했다 — 포스타입 17+ 4·성인 8,
+// 크랙 17+ 6·성인 12(2:3 세로 1,005×1,490 크롭 금지), X 17+ 8·성인 12. 신작 카드는
+// 화면에서 처음부터 함께 보이고, 상단 성인 포함 스위치로 19+만 걸러 볼 수 있다.
+//
 // X 28장은 X 3·5·2계정·`@po00n77` 분석의 전신 비율 가드·입체 구도·광원 절을 적용한 신작이다
 // (로판·선화·애니 12장 + 반실사·실사 16장. 반실사·실사 16장 중 4장은 17세급으로,
 // `L4`/`L5` 태그와 긍정 가림 묘사를 달고 전연령 8장 사이에 간헐 배치한다.
@@ -1295,6 +1299,579 @@ const UPLOAD_X_CARDS = [
     // X_CARDS_END
 ];
 
+// ── 17+ · 성인(19+) 신작 카탈로그 (v69, 2026-12-08 하리 님 지시) ───────────────
+//
+// "포스타입이랑 크랙 업로드 x업로드에는 왜 17+급 프롬포트가 없지?" — 세 용도 모두에
+// 17+급(아슬아슬한 그라비아·란제리·젖은 셔츠·관능적 포즈)와 성인(19+) 연출을 함께 넣는다.
+//  · 표식: 17+ 카드는 태그 `17+`, 성인 카드는 태그 `성인` + 레벨 `L4`(란제리가 가장 바깥 옷)·
+//    `L5`(천·수건으로 가린 알몸)를 붙인다. 카드 필드 `adult: true`는 성인(19+)에만 준다.
+//  · 수위: 유두·유륜·성기 직접 노출 어휘는 부정어 형태로도 쓰지 않는다(CI `ADULT_GENITAL_FORBIDDEN`).
+//    가림은 `covering her chest`, `the sheet drawn over her chest`처럼 긍정 묘사로만 적는다.
+//  · 크랙 신작은 엔딩 이미지와 같은 2:3 세로(1,005×1,490) · 크롭 금지 규격이다.
+//    (B안은 반실사 · 서아린 DNA, C안은 로판웹툰체 · 이자벨 DNA를 그대로 쓴다.)
+
+// 로판 성인 확장팩의 고정 인물 — C_ISABEL과 같은 인물이되 의상은 컷마다 따로 적는다(옷 충돌 방지).
+const CZ_ISABEL_DNA = "Isabel, a 31-year-old neighbouring liege lady, 174cm tall with dark chestnut hair, cold grey eyes, a small pale scar beside one brow and a slim hourglass figure on long legs";
+
+// 크랙 17+ — 반실사 3컷(B안 계약연애 확장) + 로판 3컷(C안 영지 확장).
+const UPLOAD_CRACK_17_CARDS = [
+  {
+    "id": "UP-CR-T01",
+    "title": "[크랙 · 반실사 · LoRA 1.3] 17+ B-T01 · 호텔 복도 끝 · 셔츠 한 장",
+    "category": "반실사",
+    "shot": "full",
+    "ratio": "2:3 (1,005×1,490)",
+    "tags": ["업로드용", "크랙", "반실사", "17+", "유혹구도", "여사친", "호텔", "셔츠"],
+    "body": `${SEMI_HEAD}${B_DNA}. She wears one oversized white cotton shirt to mid-thigh, the sleeves rolled twice and the front buttoned from the fourth button down, with bare legs and a pair of hotel slippers on her feet. She stands at the end of a dim hotel corridor with one shoulder against the door frame, her weight on her back foot and the door held ajar by her fingertips, her chin lowered and her eyes coming up to the lens with a slow, considering look. The camera sits a step back at her waist height and keeps the full standing figure inside the upright frame, her slippers on the carpet at the bottom and the corridor ceiling at the top. Wall sconces throw warm pools along the wallpapered wall, a housekeeping cart waits at the far corner, and the room behind her is dark. No lettering appears anywhere in the frame. ${SEMI_TAIL}`,
+    "description": "크랙 성인 확장팩 17+ 1컷. 2:3 세로(1,005×1,490) 크롭 금지 규격입니다. 셔츠 단추를 네 번째부터 잠그는 문장으로 앞가슴 가림을 고정했고, 복도 조명을 벽에만 떨어뜨려 배경을 단순하게 유지합니다. 문을 살짝 열어 둔 손끝이 상황을 만듭니다."
+  },
+  {
+    "id": "UP-CR-T02",
+    "title": "[크랙 · 반실사 · LoRA 1.3] 17+ B-T02 · 비 맞은 셔츠 · 현관 신발장",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1,005×1,490)",
+    "tags": ["업로드용", "크랙", "반실사", "17+", "유혹구도", "여사친", "비", "현관"],
+    "body": `${SEMI_HEAD}${B_DNA}. She wears a soaked white cotton shirt that clings across her shoulders and back with an opaque flesh-tone camisole underneath, its wet hem dripping onto her jeans, and the cuffs still buttoned at her wrists. She stands in the entryway of a small flat with her back to the camera and both palms flat on the shoe rack, her head turned so only her profile shows over her near shoulder, water running from her bob onto her collar. Shot from a step behind her at shoulder level, the tall picture runs from her sneakers on the wet mat up to the coat hooks and the closed door above. Rain hammers the window at the far end and a single ceiling bulb burns yellow over the hall. No lettering appears anywhere in the frame. ${SEMI_TAIL}`,
+    "description": "17+ 젖은 셔츠 컷. 젖은 천이 비쳐 보이지 않도록 불투명 캐미솔을 같은 절에 넣었습니다. 2:3 세로 1,005×1,490, 크롭 금지. 뒷모습 3/4에 옆얼굴만 남겨 수위를 올리면서도 얼굴은 살립니다."
+  },
+  {
+    "id": "UP-CR-T03",
+    "title": "[크랙 · 반실사 · LoRA 1.3] 17+ B-T03 · 시트 위의 아침 · 어깨끈",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1,005×1,490)",
+    "tags": ["업로드용", "크랙", "반실사", "17+", "유혹구도", "여사친", "침실", "아침"],
+    "body": `${SEMI_HEAD}${B_DNA}. She sits up in a wide hotel bed with the duvet pooled at her waist and a thin white cotton camisole with a lace edge covering her chest, one strap fallen to her upper arm and the other still on her shoulder. Her hair is flattened on one side from the pillow and her eyes are still heavy, one knee drawn up under the sheet, her left hand pushing her fringe back from her forehead. The lens waits at mattress height on the far side of the bed and holds her between crown and mid-thigh, creased pillows and headboard filling the top, the carpet and a fallen room key below. Grey morning comes in around the curtain and a warm bedside lamp still burns. No lettering appears anywhere in the frame. ${SEMI_TAIL}`,
+    "description": "17+ 아침 침대 컷. 흘러내린 어깨끈은 캐미솔이 가슴을 덮고 있다는 문장과 함께 써서 노출로 번지지 않게 했습니다. 이불을 허리까지 올려 하체 노출을 막고, 방 키를 바닥에 두어 전날 밤을 암시합니다. 2:3 세로 1,005×1,490 크롭 금지."
+  },
+  {
+    "id": "UP-CR-T04",
+    "title": "[크랙 · 로판웹툰체 · LoRA 0.9] 17+ C-T01 · 응접실 등불 · 풀린 코르셋",
+    "category": "로판웹툰체",
+    "shot": "upper",
+    "ratio": "2:3 (1,005×1,490)",
+    "tags": ["업로드용", "크랙", "로판웹툰체", "17+", "유혹구도", "몰락 영지", "응접실", "코르셋"],
+    "body": `${ROFAN_HEAD}${CZ_ISABEL_DNA}. She wears the dark green riding habit of the estate with the collar unhooked and the bodice laced open at the back, an opaque ivory chemise covering her front from throat to waist, one hand braced on the mantel and the other holding the loose lacing cord. She stands with her shoulders turned three-quarters away and her face tipped back toward the lens, a tired, private smile at the corner of her mouth. The camera waits at her waist height across the reception room, an upright frame that keeps her from crown to mid-thigh with the hearth stones below and the beam above. A branch of candles stands on the mantel and a half-emptied cup of wine sits on the side table. No lettering appears anywhere in the frame. Warm lamplight along one side, deep shadow behind her shoulder, ${ROFAN_TAIL}`,
+    "description": "로판 17+ 코르셋 컷. 등끈을 푼 상태를 '앞은 불투명 캐미슬로 덮였다'는 문장과 함께 적어 앞가슴 노출을 막습니다. 응접실 벽난로 앞 3/4 뒷모습이라 등선만 강조됩니다. 2:3 세로 1,005×1,490 크롭 금지."
+  },
+  {
+    "id": "UP-CR-T05",
+    "title": "[크랙 · 로판웹툰체 · LoRA 0.9] 17+ C-T02 · 목욕 뒤 · 수건과 촛대",
+    "category": "로판웹툰체",
+    "shot": "upper",
+    "ratio": "2:3 (1,005×1,490)",
+    "tags": ["업로드용", "크랙", "로판웹툰체", "17+", "유혹구도", "몰락 영지", "목욕", "수건"],
+    "body": `${ROFAN_HEAD}${CZ_ISABEL_DNA}. Fresh from the bath with her hair combed back from her face, a thick linen towel wrapped from under her arms to mid-thigh and tucked firmly above her chest, and a second small cloth held at her cheek. She sits sideways on a low stone bench in the estate bath house, both legs extending clearly below the seat and both bare feet set on the wet tiles, one shoulder turned to the lens and her face lifted with the steam. The camera holds her eye height a few paces back in an upright frame, her crown near the top and her feet near the bottom. Steam curls off a copper basin, a branch of candles gutters on the ledge, and folded linen waits on the next bench. No lettering appears anywhere in the frame. Warm lamplight with a cool blue edge from the high vent, ${ROFAN_TAIL}`,
+    "description": "로판 17+ 목욕 컷. 수건이 겨드랑이 아래에서 허벅지 중간까지 오고 앞에서 단단히 여며졌다는 범위를 못 박았습니다. 앉은 자세는 두 다리와 두 발이 의자 아래로 이어지게 적어 하체 결손을 막습니다. 2:3 세로 1,005×1,490 크롭 금지."
+  },
+  {
+    "id": "UP-CR-T06",
+    "title": "[크랙 · 로판웹툰체 · LoRA 0.9] 17+ C-T03 · 침실 커튼 그림자 · 얇은 잠옷",
+    "category": "로판웹툰체",
+    "shot": "full",
+    "ratio": "2:3 (1,005×1,490)",
+    "tags": ["업로드용", "크랙", "로판웹툰체", "17+", "유혹구도", "몰락 영지", "침실", "커튼"],
+    "body": `${ROFAN_HEAD}${CZ_ISABEL_DNA}. Her hair is loose down her back, and she wears a thin ivory linen nightgown with a high gathered neck and long sleeves that covers her from throat to ankle, the fabric hanging soft against her legs. She stands half behind a heavy bed curtain with one hand holding it aside and her bare feet set together on the boards, her body turned toward the curtain and her head turned back to the lens. The camera is placed low and a few steps away for an upright full-length frame, the curtain rail and canopy above her and a strip of dark floor beneath her feet. A guttering candle on the nightstand throws a long shadow of the curtain across the wall behind her, and the bed is still made. No lettering appears anywhere in the frame. Warm candle glow from the right, cold blue night through a shuttered window, ${ROFAN_TAIL}`,
+    "description": "로판 17+ 커튼 실루엣 컷. 잠옷이 목에서 발목까지 덮는다는 것을 명시해 얇은 천이 비쳐도 노출로 가지 않게 했습니다. 커튼 그림자를 벽에 길게 떨어뜨려 실루엣만으로 분위기를 냅니다. 2:3 세로 1,005×1,490 크롭 금지."
+  }
+];
+
+// 크랙 성인(19+) — 반실사 6컷(B안 확장) + 로판 6컷(C안 확장). 모두 2:3 세로 크롭 금지.
+const UPLOAD_CRACK_ADULT_CARDS = [
+  {
+    "id": "UP-CR-A01",
+    "title": "[크랙 · 반실사 · LoRA 1.3] 성인 B-A01 · 스위트 침대 · 검정 레이스 세트",
+    "category": "반실사",
+    "shot": "full",
+    "ratio": "2:3 (1,005×1,490)",
+    "tags": ["업로드용", "크랙", "반실사", "성인", "유혹구도", "L4", "여사친", "호텔", "란제리"],
+    "adult": true,
+    "body": `${SEMI_HEAD}${B_DNA}. She wears a black lace bra covering her chest and matching lace briefs, a long unbuttoned white hotel shirt hanging from her shoulders and sliding down her arms, and nothing on her feet. She kneels on the turned-down bed with her weight on one hip, one hand pressed into the mattress and the other lifting a strand of hair from her cheek, her chin down and her eyes raised to the lens. The camera stands at the foot of the bed for an upright full-length frame, her knees and the crumpled sheet at the bottom and the padded headboard at the top. A room-service tray with two glasses sits on the nightstand, her coat is flung over the armchair, and one stiletto lies on its side by the door. No lettering appears anywhere in the frame. Warm wall sconces on the left, cold city glow on the right, ${SEMI_TAIL}`,
+    "description": "크랙 성인 확장팩 1컷. 2:3 세로(1,005×1,490) 크롭 금지 규격입니다. 란제리가 가장 바깥 옷인 L4 컷으로, 흘러내린 호텔 셔츠는 어깨에만 걸쳐 두었습니다. 침대 끝에서 정면으로 잡아 전신이 세로로 길게 빠집니다."
+  },
+  {
+    "id": "UP-CR-A02",
+    "title": "[크랙 · 반실사 · LoRA 1.3] 성인 B-A02 · 창가 스툴 · 시트를 두르고",
+    "category": "반실사",
+    "shot": "full",
+    "ratio": "2:3 (1,005×1,490)",
+    "tags": ["업로드용", "크랙", "반실사", "성인", "유혹구도", "L5", "여사친", "호텔", "시트"],
+    "adult": true,
+    "body": `${SEMI_HEAD}${B_DNA}. A white bedsheet is drawn up over her chest and wrapped twice around her body from under her arms to her calves, held closed with one forearm pressed across the front at her collarbone. She sits sideways on a low velvet stool by the window with both legs hanging clear of the stool and both bare feet flat on the carpet, her back straight and her shoulder turned toward the lens. The camera sits at her seated eye height and a step to the side for an upright frame, the pale curtain above her and the carpet below her feet. Her dress lies over the back of a chair, a cooling cup of tea stands on the sill, and the city is a soft grey wash behind the glass. No lettering appears anywhere in the frame. Cool daylight from the window on her shoulder, warm lamp glow along her cheek, ${SEMI_TAIL}`,
+    "description": "성인 L5 시트 컷. 시트가 겨드랑이 아래에서 종아리까지 감기고 앞에서 팔로 여며진다는 것을 한 문장에 고정했습니다. 앉은 자세는 두 다리와 두 발이 스툴 아래로 이어지게 적어 하체 결손을 막습니다. 2:3 세로 1,005×1,490 크롭 금지."
+  },
+  {
+    "id": "UP-CR-A03",
+    "title": "[크랙 · 반실사 · LoRA 1.3] 성인 B-A03 · 욕실 거울 · 타월과 김",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1,005×1,490)",
+    "tags": ["업로드용", "크랙", "반실사", "성인", "유혹구도", "L5", "여사친", "욕실", "거울"],
+    "adult": true,
+    "body": `${SEMI_HEAD}${B_DNA}, her bob wet and pushed back, water beading along her shoulder. A thick white towel is wrapped from under her arms to mid-thigh and folded firmly across the front, one hand holding the tuck at her collarbone while the other wipes a clear streak through the steam on the glass. She stands before the mirror at an angle, her face turned to the lens and her reflection in the glass reduced to a fogged shape of one shoulder and her hair. Taken at eye height from the doorway, the picture runs from the top of her head down to her thighs. The basin runs warm water, a robe hangs on the hook behind her, and the tiled wall is lost in steam past her shoulder. No lettering appears anywhere in the frame. Warm bulb light over the basin, cold grey daylight through the high window, ${SEMI_TAIL}`,
+    "description": "성인 L5 타월 컷. 거울이 있으면 앞가슴이 비치기 쉬워, 거울에는 어깨와 머리 형태만 흐릿하게 남는다고 범위를 제한했습니다. 손이 젖은 유리를 닦는 동작으로 시선을 얼굴 쪽에 붙입니다. 2:3 세로 크롭 금지."
+  },
+  {
+    "id": "UP-CR-A04",
+    "title": "[크랙 · 반실사 · LoRA 1.3] 성인 B-A04 · 소파 · 가터와 검정 스타킹",
+    "category": "반실사",
+    "shot": "full",
+    "ratio": "2:3 (1,005×1,490)",
+    "tags": ["업로드용", "크랙", "반실사", "성인", "유혹구도", "L4", "여사친", "거실", "가터"],
+    "adult": true,
+    "body": `${SEMI_HEAD}${B_DNA}. She wears a deep merlot satin bra covering her chest with fine straps over her shoulders and matching satin briefs, a black garter belt at her waist holding sheer black stockings, and one stocking rolled to her knee while she lifts her other foot to the cushion. She sits sideways on the wide grey sofa with both legs extending clearly over the seat and both feet inside the stockings, her back against the armrest and her chin lifted to the lens. Kneeling at cushion height, the picture holds her whole length, a wall print above her and the fallen skirt on the rug below. A glass of red wine stands on the floor, her blouse is draped over the lamp, and the room is otherwise dark. No lettering appears anywhere in the frame. Warm lamplight through the blouse, cold blue from the balcony door, ${SEMI_TAIL}`,
+    "description": "성인 L4 가터 컷. 스타킹은 신는 중간 상태로 두고, 양말 한 쌍과 신발 상태를 함께 적어 짝짝이를 막았습니다. 앉은 자세에서 두 다리가 좌석 위로 이어지는 것을 명시해 허벅지 아래가 사라지지 않게 했습니다. 2:3 세로 크롭 금지."
+  },
+  {
+    "id": "UP-CR-A05",
+    "title": "[크랙 · 반실사 · LoRA 1.3] 성인 B-A05 · 침대에 엎드려 · 시트를 당긴 뒷모습",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1,005×1,490)",
+    "tags": ["업로드용", "크랙", "반실사", "성인", "유혹구도", "L5", "여사친", "침실", "뒷모습"],
+    "adult": true,
+    "body": `${SEMI_HEAD}${B_DNA}. She lies face down across the bed with her cheek turned on the pillow, the sheet pulled up over her hips and held at her lower back by one hand, her bare back and shoulders turned fully to the lens with her thighs pressed tight together and her knees held close together beneath the sheet. Her other arm is folded under the pillow and one foot lifts at the ankle. The camera is set back and slightly above her shoulder line for an upright frame from her crown to the backs of her knees, leaving the headboard at the top and the sheet's tail at the bottom. Morning light in narrow bands falls through the blind across her spine, her shirt is crumpled on the floor by the bed, and the room stays dim beyond her. No lettering appears anywhere in the frame. ${SEMI_TAIL}`,
+    "description": "성인 L5 뒷모습 컷. 엎드린 구도는 다리 사이가 벌어지면 사고가 나므로 허벅지를 붙이고 무릎을 모은다고 두 번 적었습니다. 시트로 골반 앞을 덮고, 블라인드 빛줄기만 등 위에 떨어뜨립니다. 2:3 세로 크롭 금지."
+  },
+  {
+    "id": "UP-CR-A06",
+    "title": "[크랙 · 반실사 · LoRA 1.3] 성인 B-A06 · 샤워 뒤 · 남은 셔츠와 젖은 머리",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1,005×1,490)",
+    "tags": ["업로드용", "크랙", "반실사", "성인", "유혹구도", "L4", "여사친", "욕실", "셔츠"],
+    "adult": true,
+    "body": `${SEMI_HEAD}${B_DNA}, her bob dripping and a towel still wrapped around her hair. She wears only his white dress shirt, buttoned from the waist up but hanging open over a black lace bra covering her chest, the tails reaching her thighs, and her bare feet on the tile. She leans one hip against the vanity with one hand on the counter and the other bringing the shirt's cuff up to her nose, her eyes on the lens over the fabric. From chest height across the bathroom the frame closes above her head and below her thighs, a row of amber bottles and the mirror edge behind her. Steam still hangs under the ceiling and the shower door stands open. No lettering appears anywhere in the frame. Warm bulb light, cold tile bounce, ${SEMI_TAIL}`,
+    "description": "성인 L4 셔츠 컷. 셔츠가 열려 있어도 안에 가슴을 덮는 레이스 브라가 있다는 문장을 같은 절에 넣었습니다. 소매 냄새를 맡는 손 하나로 시선을 얼굴에 고정하고, 배경은 김과 타일로 지웁니다. 2:3 세로 크롭 금지."
+  },
+  {
+    "id": "UP-CR-A07",
+    "title": "[크랙 · 로판웹툰체 · LoRA 0.9] 성인 C-A01 · 부두아르 · 버건디 실크와 로브",
+    "category": "로판웹툰체",
+    "shot": "upper",
+    "ratio": "2:3 (1,005×1,490)",
+    "tags": ["업로드용", "크랙", "로판웹툰체", "성인", "유혹구도", "L4", "몰락 영지", "부두아르", "란제리"],
+    "adult": true,
+    "body": `${ROFAN_HEAD}${CZ_ISABEL_DNA}. Her hair is let down from its knot and spills over one shoulder. She wears a deep burgundy silk bra covering her chest and matching silk briefs, with a long ivory lace-trimmed robe fallen open off both shoulders and trailing on the chaise behind her. She sits sideways on the chaise with one knee drawn up and the other leg hanging so both bare feet rest on the rug, one hand lifting a locket from her collarbone, her chin turned toward the lens with a level, patient look. The camera holds her seated eye height a few paces back for an upright frame, the carved screen above her and the rug below her feet. A jewelled hairpin lies on the cushion, a folded letter on the floor, and the shutters are closed. No lettering appears anywhere in the frame. Warm lamplight through a lace shade, ${ROFAN_TAIL}`,
+    "description": "성인 L4 부두아르 컷. 로브를 벗은 상태가 아니라 어깨에서 흘러내린 상태로 적고, 그 아래 브라가 가슴을 덮는다는 것을 함께 두었습니다. 케이오스에 걸터앉아 다리와 발이 이어지게 적었습니다. 2:3 세로 크롭 금지."
+  },
+  {
+    "id": "UP-CR-A08",
+    "title": "[크랙 · 로판웹툰체 · LoRA 0.9] 성인 C-A02 · 사대주 침대 · 두른 시트와 등",
+    "category": "로판웹툰체",
+    "shot": "full",
+    "ratio": "2:3 (1,005×1,490)",
+    "tags": ["업로드용", "크랙", "로판웹툰체", "성인", "유혹구도", "L5", "몰락 영지", "침실", "시트"],
+    "adult": true,
+    "body": `${ROFAN_HEAD}${CZ_ISABEL_DNA}. Her hair is down her back. A broad linen sheet is wound from her armpits to her ankles and pinned with one hand at her collarbone, her bare shoulders and upper back turned three-quarters away from the lens, and she looks back over her near shoulder with both eyes visible. She stands beside the four-poster with her bare feet set together on the boards. The camera waits at her waist height a few steps off for an upright frame, the curtained canopy above her and the cold hearth below. A folded gown lies over the bed rail, a lone taper gutters on the table, and the room beyond her bed is in shadow. No lettering appears anywhere in the frame. Warm taper glow at her back, deep shadow in front, ${ROFAN_TAIL}`,
+    "description": "성인 L5 시트 컷. 시트가 겨드랑이 아래에서 발목까지 감긴다고 길이를 명시해 하체 노출을 막았습니다. 어깨를 3/4 뒤로 돌리고 얼굴만 돌려 두 눈이 보이게 했습니다. 2:3 세로 크롭 금지."
+  },
+  {
+    "id": "UP-CR-A09",
+    "title": "[크랙 · 로판웹툰체 · LoRA 0.9] 성인 C-A03 · 욕조 · 김이 오른 물과 수건",
+    "category": "로판웹툰체",
+    "shot": "upper",
+    "ratio": "2:3 (1,005×1,490)",
+    "tags": ["업로드용", "크랙", "로판웹툰체", "성인", "유혹구도", "L5", "몰락 영지", "욕조", "수건"],
+    "adult": true,
+    "body": `${ROFAN_HEAD}${CZ_ISABEL_DNA}. Her hair is damp at the ends and a flush sits across her cheeks. She sits in a copper tub with the opaque water surface at her collarbone hiding everything below it, a folded linen cloth pressed to her chest by one hand, her other arm resting along the rim. Her knees show as soft shapes under the water and her bare toes curl over the far rim. The camera holds her eye height a pace from the tub for an upright frame, the steam and the high window at the top, the tub's foot and the wet floor at the bottom. A star-shaped earring sits on the stool beside her, her travelling coat is folded over a chair, and candles burn low on the ledge. No lettering appears anywhere in the frame. Warm lamplight on the steam, ${ROFAN_TAIL}`,
+    "description": "성인 L5 욕조 컷. 물이 쇄골까지 차올라 그 아래가 전부 가려진다는 문장을 첫 절에 넣었습니다. 무릎은 수면 아래 형태로만 읽히게 하고, 발가락을 욕조 끝에 걸어 하체가 끊기지 않게 했습니다. 2:3 세로 크롭 금지."
+  },
+  {
+    "id": "UP-CR-A10",
+    "title": "[크랙 · 로판웹툰체 · LoRA 0.9] 성인 C-A04 · 서재 · 등 지퍼를 내리는 손",
+    "category": "로판웹툰체",
+    "shot": "upper",
+    "ratio": "2:3 (1,005×1,490)",
+    "tags": ["업로드용", "크랙", "로판웹툰체", "성인", "유혹구도", "L4", "몰락 영지", "서재", "드레스"],
+    "adult": true,
+    "body": `${ROFAN_HEAD}${CZ_ISABEL_DNA}. Her back is to the tall shelves. Her dark green gown hangs unzipped down her spine with the bodice loosened and a black satin band covering her bust beneath it, her shoulders bare above the fabric, one hand reaching back to draw the zipper lower and the other holding the front of the gown against her ribs. Her face is turned over her near shoulder to the lens, lips parted, both eyes visible. The view comes from a step behind her shoulder in portrait format, shelf tops above her head and the desk edge below. A ledger lies open, an inkpot is uncapped, and one candle has gone out. No lettering appears anywhere in the frame. Warm lamplight across her shoulder blades, deep shadow in the shelves, ${ROFAN_TAIL}`,
+    "description": "성인 L4 지퍼 컷. 드레스가 등을 따라 열렸지만 앞은 새틴 밴드가 가슴을 덮는다고 한 절에 함께 적었습니다. 손이 지퍼를 내리는 동작 하나만 남기고 나머지 소품은 책상 위에 고정했습니다. 2:3 세로 크롭 금지."
+  },
+  {
+    "id": "UP-CR-A11",
+    "title": "[크랙 · 로판웹툰체 · LoRA 0.9] 성인 C-A05 · 알코브 창가 · 스타킹을 올리는",
+    "category": "로판웹툰체",
+    "shot": "full",
+    "ratio": "2:3 (1,005×1,490)",
+    "tags": ["업로드용", "크랙", "로판웹툰체", "성인", "유혹구도", "L4", "몰락 영지", "알코브", "스타킹"],
+    "adult": true,
+    "body": `${ROFAN_HEAD}${CZ_ISABEL_DNA}. Her hair is pinned up with two strands escaping. She wears a black satin corset that covers her chest and a short black petticoat, with one sheer black stocking drawn to her knee and the other rolled at her ankle as she lifts her foot onto the window bench. Both legs extend clearly below her hips and both feet stay inside the stockings, her weight on the other hip against the stone reveal. The camera sits low and a few paces back for an upright full-length frame, the alcove arch above her and the cold flagstones beneath her feet. Her riding boots stand together by the bench, a riding crop lies across them, and the garden beyond the glass is white with frost. No lettering appears anywhere in the frame. Cold daylight through the narrow alcove, warm ember light from the hearth opposite, ${ROFAN_TAIL}`,
+    "description": "성인 L4 스타킹 컷. 한 쪽은 무릎까지, 다른 쪽은 발목에 걸린 상태로 적어 짝짝이 사고를 막았습니다. 코르셋이 가슴을 덮는다고 먼저 못 박고, 신발은 벤치 옆에 나란히 두었습니다. 2:3 세로 크롭 금지."
+  },
+  {
+    "id": "UP-CR-A12",
+    "title": "[크랙 · 로판웹툰체 · LoRA 0.9] 성인 C-A06 · 발코니 밤 · 얇은 로브와 브라",
+    "category": "로판웹툰체",
+    "shot": "upper",
+    "ratio": "2:3 (1,005×1,490)",
+    "tags": ["업로드용", "크랙", "로판웹툰체", "성인", "유혹구도", "L4", "몰락 영지", "발코니", "로브"],
+    "adult": true,
+    "body": `${ROFAN_HEAD}${CZ_ISABEL_DNA}. Her hair is loose and blowing across her cheek. She wears a plum silk bra covering her chest and matching briefs under a thin sheer robe that hangs open from her shoulders, the robe's sash still knotted at her waist and the fabric gathered in one hand at her hip. She leans her forearms on the stone balustrade with her weight forward and her chin lifted toward the lens, both eyes level and a tired smile at the corner of her mouth. The camera stands at her chest height on the balcony for an upright frame, the dark sky and the tower beyond at the top, the balustrade and her hands at the bottom. The garden below is in shadow, one lit window shows in the far wing, and a goblet stands on the rail. No lettering appears anywhere in the frame. Warm light from the window behind her, cold night air in front, ${ROFAN_TAIL}`,
+    "description": "성인 L4 발코니 컷. 시스루 로브 아래에 브라와 브리프가 있다는 것을 먼저 적고, 로브는 어깨에서 열린 상태로만 두었습니다. 허리 끈을 잡은 손 하나로 시선을 고정합니다. 2:3 세로 크롭 금지."
+  }
+];
+
+// 포스타입 17+ — 「미드나잇 에디션」 4컷(반실사 2 · 실사 2). 2:3 세로 1024×1536.
+const UPLOAD_POSTYPE_17_CARDS = [
+  {
+    "id": "UP-PS-T01",
+    "title": "[포스타입 · 반실사 · LoRA 1.3] 17+ 13 · 피팅룸 — 등 지퍼를 내리는 손",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "포스타입", "반실사", "17+", "유혹구도", "피팅룸", "드레스"],
+    "body": "Semi-realistic fashion editorial illustration with fine skin texture and a light film grain. The camera waits at her shoulder height inside a fitting room, close enough to frame her from the crown to the waist, with the curtain's hem and the carpet below and the rail above. A woman of about twenty-nine with a low chestnut chignon and three strands loose at her nape, warm brown eyes, clear skin with a satin highlight on one cheekbone, wearing a bias-cut midnight-blue satin gown that hangs open down her spine with an opaque camisole covering her front from throat to ribs. She reaches one hand back to work the zipper lower, her other arm folded across her front, her face turned over her near shoulder with both eyes on the lens and her lips parted. Three unselected dresses hang on the rail, a pair of heels stands toe-to-toe by the mirror, and the curtain glows from the shop light behind it. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage.",
+    "description": "포스타입 17+ 1컷. 드레스 등이 열려도 앞은 불투명 캐미솔이 덮는다고 한 절에 함께 적었습니다. 지퍼를 내리는 손 하나만 남겨 시선이 얼굴로 돌아오게 했고, 피팅룸 커튼을 밝게 날려 배경을 단순화했습니다."
+  },
+  {
+    "id": "UP-PS-T02",
+    "title": "[포스타입 · 실사 · LoRA 0.7] 17+ 14 · 비 오는 밤 편의점 — 젖은 흰 블라우스",
+    "category": "실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "포스타입", "실사", "17+", "유혹구도", "비", "편의점"],
+    "body": "Photorealistic editorial photograph, shot on a full-frame camera with a 50mm lens at f/1.8, natural skin texture with visible pores, fine film grain, no plastic smoothing. A neon strip above the convenience-store door and the cold white of the interior split the light across her, and the rain behind her is a wall of soft bokeh. The camera holds her chest height an arm's length away, framing her from the crown to the waist, with the door frame on the viewer's right. A woman of about thirty-one with dark hair tied back and soaked flat at the temples, brown eyes, clear skin with rain still shining on her jaw, wearing a white cotton blouse gone translucent where the rain has reached it, a plain skin-tone camisole underneath keeping the fabric decent, and a black skirt. She holds a paper bag against her ribs with both hands and looks past the lens down the street, shoulders drawn in. Wet asphalt mirrors the sign in long red streaks, a bicycle leans under the awning, and her reflection is only a bright smear in the puddle. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage.",
+    "description": "포스타입 17+ 2컷. 젖은 흰 블라우스가 비쳐 보이는 사고를 막으려고 같은 절에 눅눅한 캐미솔을 넣었습니다. 네온 한 줄과 비 보케로 배경을 지우면 세로 화면에서 얼굴만 남습니다."
+  },
+  {
+    "id": "UP-PS-T03",
+    "title": "[포스타입 · 반실사 · LoRA 1.3] 17+ 15 · 아침 침실 — 오버사이즈 셔츠 한 장",
+    "category": "반실사",
+    "shot": "full",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "포스타입", "반실사", "17+", "유혹구도", "침실", "아침"],
+    "body": "Semi-realistic fashion editorial illustration with fine skin texture and a light film grain. Morning light comes in low through a slatted blind and lays thin bars across the floor and the bed, while the rest of the room stays in cool grey shade. The camera sits at knee height a few paces off for a full-length vertical frame, her crown near the top and her bare feet on the floorboards near the bottom. A woman of about twenty-seven with a short dark bob flattened on one side, grey eyes still puffy with sleep, clear skin, wearing a man's white cotton shirt to mid-thigh with the sleeves rolled and the front buttoned to the collar, and nothing on her feet. She stands at the window with one hand holding the blind aside and her weight on her back foot, looking out at the street a moment before she turns her face to the lens. A unmade bed fills the left of the frame, a glass of water stands on the sill, and a cardigan has slid to the floor. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage.",
+    "description": "포스타입 17+ 3컷. 셔츠를 목까지 채운 상태로 두어 앞가슴을 완전히 덮고, 길이를 허벅지 중간으로 못 박았습니다. 슬랫 블라인드의 빛줄기가 바닥과 침대에만 떨어지게 해 아침의 방향을 만듭니다."
+  },
+  {
+    "id": "UP-PS-T04",
+    "title": "[포스타입 · 실사 · LoRA 0.7] 17+ 16 · 호텔 바 — 등이 파인 블랙 드레스",
+    "category": "실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "포스타입", "실사", "17+", "유혹구도", "호텔", "바"],
+    "body": "Photorealistic editorial photograph, shot on a full-frame camera with an 85mm lens at f/2, natural skin texture with visible pores, fine film grain, warm tungsten balance, no plastic smoothing. Small brass pendants over the bar light the near side of her face while the bottles behind stay in shadow. The camera is set a pace away at her shoulder height, framing her from the crown to the waist, with the bar counter cutting the bottom of the frame. A woman of about thirty-three with black hair swept to one side, dark eyes, a warm undertone in her skin, wearing a black crepe gown with a deep cowl back and a high neck at the front, a single pearl drop at one ear, and both hands resting on the counter around a glass of soda water. She has turned her back to the bar to face the lens, her weight on one hip, her chin lowered and her smile slow and private. A napkin, a small dish of olives and her phone sit along the counter, and the mirror behind the bottles holds only the back of her head. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage.",
+    "description": "포스타입 17+ 4컷. 등이 깊게 파인 드레스로 수위를 내되 앞은 하이넥으로 막았습니다. 바 뒤 거울에는 머리 뒤통수만 비치게 적어 반사 사고를 막았고, 텅스텐 조명으로 피부를 따뜻하게 살립니다."
+  }
+];
+
+// 포스타입 성인(19+) — 「미드나잇 에디션」 8컷(반실사 4 · 실사 4). 2:3 세로 1024×1536.
+const UPLOAD_POSTYPE_ADULT_CARDS = [
+  {
+    "id": "UP-PS-A01",
+    "title": "[포스타입 · 반실사 · LoRA 1.3] 성인 17 · 호텔 침대 — 블랙 레이스 세트",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "포스타입", "반실사", "성인", "유혹구도", "L4", "호텔", "란제리"],
+    "adult": true,
+    "body": "Semi-realistic fashion editorial illustration with fine skin texture and a light film grain. Two warm bedside lamps make the only light in the suite, one on each side of the bed, so her face is lit evenly and the far wall drops into brown shadow. The camera sits at mattress height on the near side for an upper-body vertical frame, her crown at the top and her hips at the bottom. A woman of about twenty-eight with long loose chocolate waves, warm brown eyes under a soft fringe, clear skin glowing faintly from the lamps, wearing a black lace bra covering her chest and matching lace briefs, a fine gold chain at her throat and nothing at her wrists. She lies back against the propped pillows with one arm above her head and the other resting across her stomach, her knees bent under the duvet, chin tipped down and her gaze coming up the lens. A lipstick-stained glass stands on the nightstand, her dress is folded over a chair, and the curtains are drawn against the night. No lettering appears anywhere in the frame.",
+    "description": "포스타입 성인 1컷. L4 — 란제리가 가장 바깥 옷입니다. 침대 양옆 스탠드를 광원으로 써서 얼굴이 고르게 살고 벽은 갈색으로 떨어지게 했습니다. 이불을 무릎까지 올려 하체는 가립니다."
+  },
+  {
+    "id": "UP-PS-A02",
+    "title": "[포스타입 · 반실사 · LoRA 1.3] 성인 18 · 거품 욕조 — 젖은 팔과 김",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "포스타입", "반실사", "성인", "유혹구도", "L5", "욕조", "김"],
+    "adult": true,
+    "body": "Semi-realistic fashion editorial illustration with fine skin texture and a light film grain. Steam thickens the air and softens the tiled wall behind her into a pale grey field, with one warm bulb above the tub giving the only edge light. The camera holds her eye height a pace from the rim for an upper-body vertical frame, her crown near the top and the waterline near the bottom. A woman of about twenty-nine with wet hair twisted up and pinned, a few strands stuck to her neck, dark eyes half awake, clear skin flushed from the heat, resting in a deep tub of opaque milky water that sits at her collarbone and hides everything below it. Her shoulders and upper arms are above the surface, one arm draped along the rim and the other folding a corner of foam back toward herself, a folded towel resting behind her head against the rim. A candle stub, a bar of soap and a small glass of water wait on the ledge, and her clothes are folded on a stool out of focus. No lettering appears anywhere in the frame.",
+    "description": "포스타입 성인 2컷. L5 — 불투명한 우유빛 물이 쇄골까지 차올라 그 아래가 전부 가려진다고 첫 절에 못 박았습니다. 어깨와 팔만 남기고 김으로 배경을 지워 세로 화면을 단순하게 유지합니다."
+  },
+  {
+    "id": "UP-PS-A03",
+    "title": "[포스타입 · 반실사 · LoRA 1.3] 성인 19 · 스튜디오 — 시트를 두르고 무릎 세워",
+    "category": "반실사",
+    "shot": "full",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "포스타입", "반실사", "성인", "유혹구도", "L5", "스튜디오", "시트"],
+    "adult": true,
+    "body": "Semi-realistic fashion editorial illustration with fine skin texture and a light film grain. A single large softbox from the viewer's left wraps her in cream light while the seamless paper behind her falls to a warm grey, with a thin white fill under her chin. The camera is placed at her seated eye height two paces back for a full-length vertical frame, her crown at the top and both bare feet near the bottom. A woman of about thirty with a sleek black bob and a sharp fringe, dark almond eyes, clear skin with a satin finish, sits on a low apple box with both knees pulled high in front of her so her thighs cover her bust, a white studio sheet wrapped around her back and hips and gathered in her fists at her knees. Her shoulders are bare and her head is tilted against one knee with her gaze flat on the lens. A pair of heels stands beside the box, a fan lies open on the floor, and a light stand shows at the very edge of the frame. No lettering appears anywhere in the frame.",
+    "description": "포스타입 성인 3컷. L5 — 무릎을 높이 세워 허벅지가 가슴을 덮는다는 것까지 적었습니다(단순히 무릎을 세우는 것만으로는 가려지지 않습니다). 시트를 무릎에서 움켜쥐게 해 손의 역할을 하나로 고정했습니다."
+  },
+  {
+    "id": "UP-PS-A04",
+    "title": "[포스타입 · 실사 · LoRA 0.7] 성인 20 · 침실 창가 — 남자 셔츠와 아침",
+    "category": "실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "포스타입", "실사", "성인", "유혹구도", "L4", "침실", "셔츠"],
+    "adult": true,
+    "body": "Photorealistic editorial photograph, shot on a full-frame camera with a 35mm lens at f/2, natural skin texture with visible pores, fine baby hairs, no plastic smoothing. Low morning sun through a thin curtain lays a warm stripe across her collarbone while the rest of the bedroom stays in blue shade. The camera sits at her chest height a pace away for an upper-body vertical frame, the curtain edge on the viewer's right and her hip at the bottom. A woman of about thirty-two with tousled honey-brown hair, freckles across her nose, hazel eyes still soft with sleep, stands at the window holding the curtain back with one hand. She wears an oversized pale blue cotton shirt unbuttoned down the front over a black lace bra covering her chest, the tails falling over her thighs, and nothing else. Her bare shoulder shows where the collar has slipped, and a fine chain rests on her collarbone. A rumpled bed shows behind her, a man's watch on the sill, and a coffee cup going cold on the dresser. No lettering appears anywhere in the frame.",
+    "description": "포스타입 성인 4컷. L4 — 열린 셔츠 안에 가슴을 덮는 레이스 브라를 같은 절에 적었습니다. 아침 저각광 한 줄과 파란 그늘의 대비로 피부결이 살아나고, 시계와 식은 커피로 전날 밤을 암시합니다."
+  },
+  {
+    "id": "UP-PS-A05",
+    "title": "[포스타입 · 실사 · LoRA 0.7] 성인 21 · 호텔 욕실 — 타월 하나와 젖은 등",
+    "category": "실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "포스타입", "실사", "성인", "유혹구도", "L5", "욕실", "타월"],
+    "adult": true,
+    "body": "Photorealistic editorial photograph, shot on a full-frame camera with a 50mm lens at f/2, natural skin texture with visible pores, water droplets caught sharp, warm tungsten balance. A warm bulb over the mirror lights her from the front and the frosted window behind her gives a cold rim along her shoulder. The camera is set at her chest height two paces off for an upper-body vertical frame, her crown at the top and the towel's hem at the bottom. A woman of about twenty-eight with wet hair slicked back and water running down her neck, dark eyes, clear skin with a flushed chest and shoulders, stands turned three-quarters away from the lens with her face brought back over her shoulder, both eyes visible. A thick white bath towel is wrapped from under her arms to mid-thigh and tucked firmly at the front, one hand holding the tuck at her collarbone and the other braced on the marble vanity. A folded robe hangs behind her, her ring sits by the basin, and the mirror is fogged to a single bright smear. No lettering appears anywhere in the frame.",
+    "description": "포스타입 성인 5컷. L5 — 타월이 겨드랑이 아래에서 허벅지 중간까지 오고 앞에서 단단히 여며진다고 적었습니다. 김 서린 거울은 밝은 얼룩 하나로만 남겨 등이 반사되지 않게 했습니다."
+  },
+  {
+    "id": "UP-PS-A06",
+    "title": "[포스타입 · 반실사 · LoRA 1.3] 성인 22 · 소파 — 가터와 검정 스타킹",
+    "category": "반실사",
+    "shot": "full",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "포스타입", "반실사", "성인", "유혹구도", "L4", "거실", "가터"],
+    "adult": true,
+    "body": "Semi-realistic fashion editorial illustration with fine skin texture and a light film grain. One floor lamp behind the sofa throws a warm pool over the cushions and leaves the rest of the living room in soft charcoal shadow. The camera kneels at cushion height two paces away for a full-length vertical frame, her crown at the top and both feet near the bottom. A woman of about twenty-seven with a long auburn ponytail over one shoulder, green eyes, clear skin with a warm sheen, sits sideways on a deep teal velvet sofa with both legs laid along the seat and both feet inside sheer black stockings. She wears a champagne silk camisole covering her chest with fine straps, matching silk shorts, and a black garter belt holding the stockings, one strap unfastened and hanging loose. One hand rests on the garter clip at her thigh and the other holds a book against her stomach, her chin lifted and her gaze level on the lens. A glass of wine sits on the floor, a blanket has slipped to the rug, and a record sleeve lies face down on the armrest. No lettering appears anywhere in the frame.",
+    "description": "포스타입 성인 6컷. L4 — 캐미솔과 쇼츠, 가터가 가장 바깥 옷입니다. 가터 끈 하나를 푼 상태로 두어 시선이 다리로만 흐르게 했고, 소파에 눕힌 두 다리와 두 발을 함께 적어 하체 결손을 막았습니다."
+  },
+  {
+    "id": "UP-PS-A07",
+    "title": "[포스타입 · 실사 · LoRA 0.7] 성인 23 · 루프탑 수영장 — 물가에 앉아",
+    "category": "실사",
+    "shot": "full",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "포스타입", "실사", "성인", "유혹구도", "L4", "루프탑", "수영장"],
+    "adult": true,
+    "body": "Photorealistic editorial photograph, shot on a full-frame camera with a 35mm lens at f/4, natural skin texture with visible pores, fine grain, warm evening balance. The last sun sits low behind the skyline and puts a bright rim along her shoulder while the water throws moving highlights up onto her legs. The camera stands at her seated height two paces off for a full-length vertical frame, her crown at the top and both feet in the water near the bottom. A woman of about thirty-one with wet hair pushed back and shoulders freckled from the sun, brown eyes, clear skin, sits on the tiled edge of a rooftop pool with both legs hanging into the water and both feet just below the surface, her weight on one hand behind her hip. She wears an opaque black one-piece swimsuit with a high neck and a scooped back, a thin gold anklet, and a hotel key card beside her on the tile. City towers recede behind her, a rolled towel and a pair of sandals wait by the ladder, and the pool's overflow channel runs a bright line away from her hip. No lettering appears anywhere in the frame.",
+    "description": "포스타입 성인 7컷. L4 — 불투명 원피스 수영복으로 가슴과 골반을 모두 덮었습니다. 해질녘 역광으로 어깨 테두리를 세우고, 물반사광을 다리에 올려 여름 밤의 공기를 만듭니다."
+  },
+  {
+    "id": "UP-PS-A08",
+    "title": "[포스타입 · 실사 · LoRA 0.7] 성인 24 · 침대 위 시트 — 등을 보인 채",
+    "category": "실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "포스타입", "실사", "성인", "유혹구도", "L5", "침실", "뒷모습"],
+    "adult": true,
+    "body": "Photorealistic editorial photograph, shot on a full-frame camera with an 85mm lens at f/2.2, natural skin texture with visible pores, fine grain, cool daylight balance. Grey light from a curtained window wraps her back and the far side of the bed falls into soft shadow. The camera is set above her shoulder line and slightly behind for an upper-body vertical frame, her crown at the top and the sheet at her waist near the bottom. A woman of about twenty-nine with dark hair loose over one shoulder blade, clear skin with a faint tan line across her back, lies on her front across the bed with her cheek turned on the pillow and her arms folded under it. A white sheet is drawn up over her hips and held at her lower back with one hand, so her back and shoulders are turned fully to the lens, and her thighs stay pressed tight together beneath the sheet. A cup of tea and her phone sit on the nightstand, a dress hangs on the wardrobe door, and the light through the glass stays flat and quiet. No lettering appears anywhere in the frame.",
+    "description": "포스타입 성인 8컷. L5 — 시트를 골반 위로 당겨 앞은 보이지 않게 하고, 엎드린 자세에서 허벅지를 붙이고 무릎을 모은다고 적었습니다. 흐린 창빛으로 등 피부결만 살리는 조용한 컷입니다."
+  }
+];
+
+// X 업로드 17+ — 8컷(반실사 4 · 실사 4). 2:3 세로 1024×1536.
+// X 합의선(매뉴얼 v3 §2-4): 은근한 상황·앞모습 물리 가림·뒷모습 전체 노출·역바니걸까지. 유두·성기 직접 노출 없음.
+const UPLOAD_X_17_CARDS = [
+  {
+    "id": "UP-X-T01",
+    "title": "[X · 반실사 · LoRA 1.3] 17+ T01 · 스튜디오 폴 — 백리스 톱과 등을 보인 채",
+    "category": "반실사",
+    "shot": "full",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "반실사", "17+", "유혹구도", "스튜디오", "폴", "뒷모습"],
+    "body": "Semi-realistic anime fashion editorial with fine skin texture, soft grain and a hard key light from the top left of the set. A black studio backdrop and one bare bulb strip make the whole room, and the floor is scuffed grey concrete. Shot tall from a low tripod three paces out, the picture runs from the top of her bun to the soles of her feet, scuffed concrete filling the lower edge. A woman near twenty-eight with a tight black bun and a few wet strands at her temple, sharp grey eyes, clear skin, one thin silver cuff at her wrist, turns her back to the lens and reaches one hand high up the steel pole, her hips shifted and her head turned so only a sliver of her cheek shows. She wears a black knitted backless top whose front panel covers her chest completely, high-waisted black trousers, and nothing on her feet. A folded towel and a water bottle sit at the base of the pole, and the backdrop swallows everything past her. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
+    "description": "X 17+ 1컷. 백리스 톱은 등만 열고 앞판이 가슴을 덮는다고 명시해 노출이 앞으로 번지지 않게 했습니다. 폴을 잡은 팔과 돌린 얼굴로 등선과 옆얼굴만 남깁니다. 태그 추천: 반실사, AI일러스트, 프롬프트공유."
+  },
+  {
+    "id": "UP-X-T02",
+    "title": "[X · 반실사 · LoRA 1.3] 17+ T02 · 호텔 침대 — 시트를 가슴 앞에 두르고",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "반실사", "17+", "유혹구도", "호텔", "시트", "아침"],
+    "body": "Semi-realistic anime fashion editorial with fine skin texture, gentle grain and a low warm lamp behind the pillows. The room beyond the bed holds a cold blue tone from the curtain gap, so the frame reads warm at the centre and cool at the corners. A tight vertical crop taken a step from the mattress sits between her crown and her hips, the headboard behind her. A woman of about twenty-six with long copper waves mussed over one shoulder, amber eyes, clear skin with a faint flush along her cheek, sits up against the headboard with her knees drawn together under the bedding. A thick white sheet is wound from her armpits to her hips and held closed by both forearms crossed over her front, her chin resting on one wrist and her eyes lifting to the lens. A phone and a room card lie on the far pillow, a blouse has dropped to the carpet, and the ceiling fan blurs at the top of the frame. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
+    "description": "X 17+ 2컷. 시트를 겨드랑이 아래에서 골반까지 감고 두 팔로 앞을 여민 상태를 한 문장에 고정했습니다. 따뜻한 램프와 차가운 커튼 빛을 좌우로 나눠 침대 위의 공기를 만듭니다."
+  },
+  {
+    "id": "UP-X-T03",
+    "title": "[X · 반실사 · LoRA 1.3] 17+ T03 · 유리 샤워 부스 — 김 뒤의 실루엣",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "반실사", "17+", "유혹구도", "욕실", "샤워", "실루엣"],
+    "body": "Semi-realistic anime fashion editorial with fine skin texture, a soft bloom through fogged glass and cool grey shadows everywhere else. A small window high on the wall gives flat daylight, and the steam turns the glass into a pale screen with a warm bulb glowing behind her. Held at shoulder level from the doorway, the frame is cut off under her collarbone and below her waist, the shower frame crossing the viewer's left. A woman near thirty with wet hair smoothed back, features softened by the glass, stands behind the fogged panel with one palm flat on it at her shoulder height. Only her shoulders, the line of her back and the shape of one hip read through the steam; below her waist the glass turns solid white. A second towel hangs over the rail, a razor sits on the ledge, and water beads run down the outside of the pane. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
+    "description": "X 17+ 3컷. 김 서린 유리 뒤 실루엣만 남기는 구도라 몸의 윤곽도 허리 아래에서는 완전히 흰색으로 지워진다고 적었습니다. 손바닥 하나를 유리에 붙여 사람이 있다는 신호만 남깁니다."
+  },
+  {
+    "id": "UP-X-T04",
+    "title": "[X · 반실사 · LoRA 1.3] 17+ T04 · 옥상 난간 — 시스루 블라우스와 브라",
+    "category": "반실사",
+    "shot": "full",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "반실사", "17+", "유혹구도", "옥상", "야경", "시스루"],
+    "body": "Semi-realistic anime fashion editorial with fine skin texture, grainy night tones and the city behind her melted into coloured bokeh. Red aircraft lights blink on a distant tower while a cold white floodlight from the stairwell rim her from the left. A low, back-set camera three paces out keeps her whole body inside the tall picture, heels planted on the gravel at the lower edge. A woman close to twenty-seven with a black hime cut and blunt fringe, icy blue eyes, clear skin, one angular silver ear cuff, leans back against the rooftop rail with both hands gripping it behind her, one leg crossed over the other. She wears a sheer ivory blouse with the sleeves pushed to her elbows over a black lace bra covering her chest, a short black skirt, and strappy heels. Wind lifts the blouse away from her body. A drying rack and a water tank sit at the far corner of the roof. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
+    "description": "X 17+ 4컷. 시스루 블라우스는 안에 가슴을 덮는 레이스 브라가 있다는 것을 같은 절에 적어 비침이 노출로 이어지지 않게 했습니다. 로우앵글로 다리와 난간의 원근을 살립니다."
+  },
+  {
+    "id": "UP-X-T05",
+    "title": "[X · 실사 · LoRA 0.7] 17+ T05 · 호텔 복도 — 목욕 가운과 맨발",
+    "category": "실사",
+    "shot": "full",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "실사", "17+", "유혹구도", "호텔", "복도", "가운"],
+    "body": "Photorealistic editorial photograph, shot on a full-frame body with a 35mm lens at f/2, natural skin texture with visible pores, fine grain, cool corridor balance. A row of ceiling downlights lays pools of warm light down the carpet while the far end of the hall goes dark, and one wall sconce catches the side of her face. Held at waist level from several paces down the hall, the frame takes in everything from her crown to her bare feet on the patterned carpet. A woman around thirty with damp dark hair combed back and no makeup, dark eyes, clear skin with a flush at the cheeks, walks toward the lens holding a white hotel robe closed at the waist with one hand and a key card in the other. The robe is thick terry cloth tied firmly at the waist and it covers her from throat to knees. Her slippers are carried in one hand and her bare feet press into the patterned carpet, the hem swinging at her shins. Room service trays sit outside two doors and a lift indicator glows at the far end. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
+    "description": "X 17+ 5컷. 목욕 가운을 허리에서 단단히 묶어 목에서 무릎까지 덮는다고 적어 노출을 막고, 맨발과 슬리퍼를 든 손으로 '방금 나왔다'는 상황만 남겼습니다. 복도 조명을 등간격으로 떨어뜨려 원근을 만듭니다."
+  },
+  {
+    "id": "UP-X-T06",
+    "title": "[X · 실사 · LoRA 0.7] 17+ T06 · 폭우 정류장 — 흰 티셔츠",
+    "category": "실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "실사", "17+", "유혹구도", "비", "정류장", "티셔츠"],
+    "body": "Photorealistic editorial photograph, shot on a full-frame body with a 50mm lens at f/1.8, natural skin texture with visible pores, rain drops sharp in the foreground, no plastic smoothing. A bus shelter panel behind her burns cold white and the street lamps beyond dissolve into orange bloom, so her face is lit from the back and filled by a soft bounce off the wet pavement. Framed close and upright from the crown of her head to her waist, the shelter rail cutting the bottom of the picture. A woman of twenty-nine with dark hair plastered to her forehead by rain, brown eyes, clear skin streaming with water, wears a white cotton t-shirt soaked through with a plain skin-tone sports bra underneath keeping it decent, a denim jacket hanging from one shoulder, and a phone in her hand. She laughs at something off camera with her chin tucked, water flicking from her fringe. Buses blur past behind her, the timetable board is unreadable through the rain, and her reflection breaks apart in the puddles. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
+    "description": "X 17+ 6컷. 젖은 흰 티셔츠에 불투명 스포츠 브라를 한 겹 적어 비침을 처리했습니다. 등 뒤에서 오는 셸터 빛과 젖은 노면 반사로 얼굴을 채우고, 앞쪽 빗방울을 살려 장면을 만듭니다."
+  },
+  {
+    "id": "UP-X-T07",
+    "title": "[X · 실사 · LoRA 0.7] 17+ T07 · 피팅룸 거울 — 옷을 걸친 채 셀카",
+    "category": "실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "실사", "17+", "유혹구도", "피팅룸", "셀카", "거울"],
+    "body": "Photorealistic editorial photograph, shot on a full-frame body with a 28mm lens at f/2.8, natural skin texture with visible pores, slight edge softness, no plastic smoothing. Fluorescent tubes in the fitting room ceiling flatten the light and a black curtain behind the mirror keeps the frame tight and dark. The phone's lens points up into the mirror and stops at her crown above and her waist below, its dark edge covering the lower half of her face. A woman of twenty-seven with a long dark ponytail over one shoulder, dark eyes visible above the phone, clear skin, stands square to the mirror in an unbuttoned white shirt over a black bra that covers her chest and dark jeans, one thumb resting on the shutter. Two dresses hang on the hook behind her, three hangers lie stacked on the bench, and the mirror shows only her and the curtain. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
+    "description": "X 17+ 7컷. 피팅룸 셀카 문법으로 폰 뒷면이 얼굴 절반을 가리게 했습니다. 셔츠는 단추를 푼 채 어깨에 남아 있고 안에는 가슴을 덮는 브라가 있다는 문장을 넣었습니다. 형광등의 평평한 빛을 그대로 살립니다."
+  },
+  {
+    "id": "UP-X-T08",
+    "title": "[X · 실사 · LoRA 0.7] 17+ T08 · 호텔 수영장 가장자리 — 물에서 올라와",
+    "category": "실사",
+    "shot": "full",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "실사", "17+", "유혹구도", "수영장", "비키니", "여름"],
+    "body": "Photorealistic editorial photograph, shot on a full-frame body with a 70mm lens at f/4, natural skin texture with visible pores, water beads sharp, fine grain, bright midday balance. Hard sun from above puts a small shadow under her chin and the pool turns the light into moving bands on the tiles behind her. From just above the waterline the vertical picture carries her from hairline to the feet still hanging in the pool. A woman of thirty-one with wet hair slicked back, sun freckles across her shoulders, brown eyes, climbs out of the pool with both hands on the coping and one knee on the tile. She wears an opaque black bikini whose top covers her chest completely and a high waist bottom, with a thin gold chain at her ankle. Water sheets off her arms, a rolled towel and sunglasses wait on a lounger, and the pool ladder gleams at the edge of the frame. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
+    "description": "X 17+ 8컷. 비키니는 위아래 모두 불투명하고 가슴을 완전히 덮는다고 적었습니다. 물에서 올라오는 동작은 두 손과 한 무릎의 위치를 지정해야 팔이 꼬이지 않습니다. 한낮 직사광과 물반사로 몸의 윤곽을 세웁니다."
+  }
+];
+
+// X 업로드 성인(19+) — 12컷(반실사 5 · 실사 5 · 로판 2). 2:3 세로 1024×1536.
+// X 정책상 유두·성기의 직접 노출은 쓰지 않고, 란제리·시트·수건·각도로 수위를 낸다.
+const UPLOAD_X_ADULT_CARDS = [
+  {
+    "id": "UP-X-A01",
+    "title": "[X · 반실사 · LoRA 1.3] 성인 A01 · 침대 위 — 블랙 레이스 세트",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "반실사", "성인", "유혹구도", "L4", "침실", "란제리"],
+    "adult": true,
+    "body": "Semi-realistic anime fashion editorial with fine skin texture, soft grain and a single warm lamp making a pool on the pillows. The rest of the bedroom sits in brown shadow, and a thin strip of hallway light crosses the far wall. The picture starts at her crown and ends at her hips, taken from just over her shoulder with the lamp at the top edge. A woman of twenty-six with long platinum hair spread across the sheet, pale grey eyes, clear luminous skin, a fine silver chain at her collarbone, lies back with one arm bent above her head. She wears a black lace bra covering her chest and matching lace briefs, one strap eased down to her upper arm, and her knees are bent under a thin duvet. Her chin turns toward the lamp and her gaze slides back to the lens with a lazy smile. A lipstick tube and a phone sit on the nightstand, and her dress lies across a chair. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
+    "description": "X 성인 1컷. L4 란제리 컷입니다. 어깨끈 하나만 내리고 나머지는 그대로 두어 시선이 얼굴과 쇄골로 돌아오게 했습니다. 이불을 무릎까지 올려 하체 노출은 없습니다. 태그 추천: 반실사, AI일러스트, 프롬프트공유."
+  },
+  {
+    "id": "UP-X-A02",
+    "title": "[X · 반실사 · LoRA 1.3] 성인 A02 · 창가 — 시트를 두르고 서서",
+    "category": "반실사",
+    "shot": "full",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "반실사", "성인", "유혹구도", "L5", "호텔", "시트"],
+    "adult": true,
+    "body": "Semi-realistic anime fashion editorial with fine skin texture, grainy late-afternoon light and cool shadows across the carpet. Sun comes through a tall window on her left and throws the window's mullions across the wall behind her. A tall crop from the top of her head down to the carpet under her heels, shot from four paces at hip height. A woman of twenty-nine with a long dark braid over one shoulder, amber eyes, clear skin warm from the sun, stands at the window with one hand holding the curtain aside. A white hotel sheet is wrapped from her armpits to her ankles and held closed by one forearm pressed across the front at her collarbone, her shoulders bare above the fabric, her weight on her back foot. A suitcase lies open on the luggage rack, heels are kicked off by the bed, and the city outside is a pale blur. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
+    "description": "X 성인 2컷. L5 — 시트가 겨드랑이 아래에서 발목까지 감기고 앞에서 팔로 여며진다고 적었습니다. 창틀 그림자를 벽에 크게 떨어뜨려 인물과 배경을 분리합니다."
+  },
+  {
+    "id": "UP-X-A03",
+    "title": "[X · 반실사 · LoRA 1.3] 성인 A03 · 의자 — 가터벨트와 스타킹",
+    "category": "반실사",
+    "shot": "full",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "반실사", "성인", "유혹구도", "L4", "부두아르", "가터"],
+    "adult": true,
+    "body": "Semi-realistic anime fashion editorial with fine skin texture, deep grain and two candles burning on the dressing table. The room behind her keeps a magenta-dark tone and a mirror catches only the back of the chair. The whole seated figure fits the narrow picture, from her crown to the stockinged toes on the stool. A woman near thirty with a sleek black bob and a crimson ribbon at her throat, dark fox eyes, clear skin, sits on a velvet vanity chair with both legs crossed at the knee and both feet resting on a low stool. She wears a burgundy satin bra covering her chest, matching satin briefs, and a black garter belt holding sheer black stockings, one strap unfastened and hanging down her thigh. Her hands work the loose strap and her eyes stay on the lens. A pearl necklace lies across the table, gloves have dropped to the floor, and the window is shut. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
+    "description": "X 성인 3컷. L4 — 브라·브리프·가터가 가장 바깥 옷입니다. 끈 하나를 푼 상태로 두고 다리를 꼰 자세를 쓰면 가터가 자연스럽게 보입니다. 거울에는 의자 등만 비치게 적어 반사를 막았습니다."
+  },
+  {
+    "id": "UP-X-A04",
+    "title": "[X · 반실사 · LoRA 1.3] 성인 A04 · 욕실 — 타월과 김, 젖은 어깨",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "반실사", "성인", "유혹구도", "L5", "욕실", "타월"],
+    "adult": true,
+    "body": "Semi-realistic anime fashion editorial with fine skin texture, a hazy bloom from the steam and one cool window high above the tub. The wall tiles fade into white steam past her shoulder and the wet floor reflects the window as a bright slab. Close in at chin level, the picture runs from her crown to the edge of the towel and no lower. A woman of twenty-six with silver-grey hair pinned up and damp at the nape, violet eyes, clear skin pink from the heat, stands at the basin with her weight on one hip. The towel runs from beneath her arms to mid-thigh, its edge folded over and covering her chest, held by one hand while the other wipes a circle in the fogged mirror. Her shoulders and collarbone stay bare above the towel. A brush and a jar sit on the ledge, and a robe hangs out of focus behind her. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
+    "description": "X 성인 4컷. L5 — 수건이 겨드랑이 아래에서 허벅지 중간까지 오고 앞에서 여며진다고 못 박았습니다. 김으로 벽을 지우고 젖은 바닥 반사 한 줄만 남겨 욕실의 공기를 만듭니다."
+  },
+  {
+    "id": "UP-X-A05",
+    "title": "[X · 반실사 · LoRA 1.3] 성인 A05 · 엎드린 등 — 시트를 허리에",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "반실사", "성인", "유혹구도", "L5", "침실", "뒷모습"],
+    "adult": true,
+    "body": "Semi-realistic anime fashion editorial with fine skin texture, cool morning grain and the bed linen the only bright thing in the room. Grey light through half-open blinds draws a few thin lines down her spine and leaves the corners deep. The view looks down her back from above her shoulder blades and ends at the sheet across her hips. A woman of twenty-eight with short ash-blonde hair mussed against the pillow, grey eyes turned back over her shoulder, clear skin with faint freckles across her back, lies face down with her arms folded beneath the pillow. A white sheet is pulled over her hips and held at the small of her back with one hand, so her bare back and shoulders face the lens and her thighs stay pressed tight together beneath the sheet. A book lies open on the floor, a mug sits on the nightstand, and the room beyond the bed is soft grey. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
+    "description": "X 성인 5컷. L5 — 시트를 허리에 당기고 허벅지를 붙여 엎드린 자세를 고정했습니다. 블라인드 빛줄기를 척추에만 떨어뜨려 등 피부결을 살리고, 방은 회색으로 비워 둡니다."
+  },
+  {
+    "id": "UP-X-A06",
+    "title": "[X · 실사 · LoRA 0.7] 성인 A06 · 호텔 침대 — 남자 셔츠와 검정 브라",
+    "category": "실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "실사", "성인", "유혹구도", "L4", "호텔", "셔츠"],
+    "adult": true,
+    "body": "Photorealistic editorial photograph, shot on a full-frame body with a 50mm lens at f/2, natural skin texture with visible pores, fine grain, warm tungsten balance. One bedside lamp lights her from the side and the television off-screen throws a faint blue flicker across the sheet. A mattress-level crop in portrait format, from the top of her hair to the duvet at her waist. A woman of thirty-one with long dark waves pushed back from her face, brown eyes, clear skin with a slept-in flush, sits up against the headboard with one knee up under the duvet. She wears a man's white dress shirt open down the front over a black lace bra covering her chest, the sleeves rolled to her elbows, and a thin gold necklace. One hand holds the shirt closed at her ribs and the other turns a phone face down on the sheet. A glass of water, a watch and a crumpled tie sit on the nightstand. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
+    "description": "X 성인 6컷. L4 — 열린 셔츠 안에 가슴을 덮는 레이스 브라를 같은 절에 적었습니다. 침대 옆 램프 하나와 TV의 푸른 반짝임으로 실내를 나눠 어두운 호텔 방의 질감을 만듭니다."
+  },
+  {
+    "id": "UP-X-A07",
+    "title": "[X · 실사 · LoRA 0.7] 성인 A07 · 샤워 뒤 — 타월 하나, 젖은 머리",
+    "category": "실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "실사", "성인", "유혹구도", "L5", "욕실", "타월"],
+    "adult": true,
+    "body": "Photorealistic editorial photograph, shot on a full-frame body with an 85mm lens at f/2, natural skin texture with visible pores, water still beaded on her shoulders, soft grain. A diffused ceiling light spreads evenly over the small bathroom and the frosted glass door behind her glows a warm white. The vertical picture holds her from hairline to the towel's hem, taken from a step away across the mat. A woman of twenty-nine with wet hair twisted into a knot with the ends dripping down her neck, dark eyes, clear skin flushed across the chest, faces the lens with her weight on one foot. The bath towel sits under her arms and reaches mid-thigh, folded shut across her chest, one hand pressing it at her collarbone and the other holding a smaller towel against her hair. Her shoulders are bare above the fabric. A shower cap, a bottle and a folded mat wait behind her. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
+    "description": "X 성인 7컷. L5 — 수건의 위아래 범위와 앞 여밈을 한 문장으로 고정했습니다. 젖은 머리끝과 어깨의 물방울을 살려 샤워 직후의 시간을 만들고, 흐린 유리문 빛으로 배경을 지웁니다."
+  },
+  {
+    "id": "UP-X-A08",
+    "title": "[X · 실사 · LoRA 0.7] 성인 A08 · 소파 — 란제리와 커피",
+    "category": "실사",
+    "shot": "full",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "실사", "성인", "유혹구도", "L4", "거실", "란제리"],
+    "adult": true,
+    "body": "Photorealistic editorial photograph, shot on a full-frame body with a 35mm lens at f/2.8, natural skin texture with visible pores, warm morning grain, no plastic smoothing. Sun through a linen curtain floods the living room from the left and the shadows of the fabric fall across the sofa and her legs. From knee height three paces off, the picture takes in her crown at the upper edge and both feet on the rug below. A woman of thirty-two with short honey waves and a bare face, grey-green eyes, clear skin, sits back on a worn cream sofa with both legs folded to one side and both feet tucked under her. She wears a pale pink lace camisole covering her chest with thin straps, matching lace briefs, and an oversized cardigan hanging open off her shoulders. One hand wraps a mug on her knee and the other rests behind her neck. A newspaper and a plate with crumbs sit on the floor, and a cat sleeps on the chair beyond. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
+    "description": "X 성인 8컷. L4 — 캐미솔과 브리프가 가장 바깥 옷이고 가디건은 어깨에만 걸쳤습니다. 커튼 그림자를 소파와 다리에 걸쳐 놓아 낮의 실내를 만들고, 고양이와 신문으로 생활감을 더합니다."
+  },
+  {
+    "id": "UP-X-A09",
+    "title": "[X · 실사 · LoRA 0.7] 성인 A09 · 시트 — 등을 보이고 눕다",
+    "category": "실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "실사", "성인", "유혹구도", "L5", "침실", "뒷모습"],
+    "adult": true,
+    "body": "Photorealistic editorial photograph, shot on a full-frame body with a 50mm lens at f/2.2, natural skin texture with visible pores, soft grey grain. Late light through a window behind the bed fills the room with a flat silver tone and puts a small bright edge along her shoulder. Shot from above and behind at a slant, the picture stops at her crown and at the sheet over her hips. A woman of twenty-eight with long strawberry-blonde hair spread across the pillow, her face turned away with one cheek in shadow, clear skin with a faint mark from the sheet on her back, lies on her side with her back to the lens and one arm tucked under the pillow. The sheet is drawn up over her hips and one shoulder so her back and shoulder blades face the camera, and her knees stay together under it. A phone glows face down, a glass of water sits by the bed, and the curtain sways slightly. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
+    "description": "X 성인 9컷. L5 — 시트를 골반과 한쪽 어깨까지 올려 등만 보이게 했고, 무릎을 모은 상태를 명시했습니다. 창빛을 등 뒤에서 받아 어깨선에 얇은 하이라이트만 남깁니다."
+  },
+  {
+    "id": "UP-X-A10",
+    "title": "[X · 실사 · LoRA 0.7] 성인 A10 · 거울 앞 — 브라와 셔츠, 얼굴만 비치게",
+    "category": "실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "실사", "성인", "유혹구도", "L4", "거실", "거울"],
+    "adult": true,
+    "body": "Photorealistic editorial photograph, shot on a full-frame body with a 35mm lens at f/2.5, natural skin texture with visible pores, warm afternoon grain. A tall window behind the camera fills the room with soft daylight and the mirror throws a second, weaker light back onto her shoulder. A three-quarter view into the glass, cropped between her crown and her waist. A woman of thirty with a dark bob tucked behind both ears, dark eyes meeting her own reflection, clear skin, stands with her back three-quarters to the lens. A black lace bra covers her chest beneath an unbuttoned white shirt that hangs from both shoulders, the cuffs loose at her wrists. One hand lifts her hair off her neck and the other rests at her hip. The mirror shows only her face and one shoulder, the rest of the glass reflecting a bare wall. A chair with a dress over it stands to the side. Her proportions are 7.5 heads tall with a natural head size. No lettering appears anywhere in the frame.",
+    "description": "X 성인 10컷. L4 — 거울 구도라 반사 범위를 얼굴과 한쪽 어깨로 제한하고 나머지 유리에는 빈 벽만 비친다고 적었습니다. 머리를 들어 올린 손 하나로 목선과 쇄골을 살립니다."
+  },
+  {
+    "id": "UP-X-A11",
+    "title": "[X · 로판웹툰체 · LoRA 0.9] 성인 A11 · 부두아르 — 실크 브라와 얇은 로브",
+    "category": "로판웹툰체",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "로판웹툰체", "성인", "유혹구도", "L4", "로판", "부두아르"],
+    "adult": true,
+    "body": `${ROFAN_HEAD}${X_NOBLE_DNA}. She sits at a dressing table before a tall mirror with her back three-quarters turned, her long ash-silver hair gathered over one shoulder, wearing a black silk bra covering her chest and matching silk briefs under a thin cream robe that has slid off both shoulders and pools at her elbows. One hand lifts a silver hairpin, the other keeps the robe from dropping past her hip. In the glass only her face and the crown of one shoulder appear, the rest of it catching a dark room. Taken at seated eye height from the side, the picture stops at her crown and at her waist, the candles and the velvet drape filling the edges. A perfume bottle and a fan lie open on the table, and the bed behind her is turned down. No lettering appears anywhere in the frame. Warm candle flame on the near side, deep shadow beyond, ${ROFAN_TAIL}`,
+    "description": "X 성인 11컷. L4 — 실크 브라와 브리프가 가장 바깥 옷이고 로브는 어깨에서 흘러내린 상태로만 두었습니다. 거울에는 얼굴과 어깨 위만 비치게 제한하고, 촛불을 한쪽에만 두어 등선을 살립니다."
+  },
+  {
+    "id": "UP-X-A12",
+    "title": "[X · 로판웹툰체 · LoRA 0.9] 성인 A12 · 커튼 뒤 — 시트를 두르고 돌아보기",
+    "category": "로판웹툰체",
+    "shot": "full",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드용", "X", "로판웹툰체", "성인", "유혹구도", "L5", "로판", "커튼"],
+    "adult": true,
+    "body": `${ROFAN_HEAD}${X_NOBLE_DNA}. She stands half behind a heavy crimson curtain with one hand holding it aside, her body three-quarters turned away and her head brought back over her near shoulder so both eyes find the lens. A broad ivory sheet is wound from her armpits to her ankles and pinned by her forearm at the collarbone, her shoulders and upper back bare above the fabric, her bare feet set together on the cold stone. A low camera a few paces off holds her full height in the tall frame, the curtain rail at the top and the stone floor at the bottom. A guttering branch of candles stands on the chest by the window and the bed is still made behind the curtain. No lettering appears anywhere in the frame. Warm candle glow on her back, blue night pressing in from the shuttered glass, ${ROFAN_TAIL}`,
+    "description": "X 성인 12컷. L5 — 시트가 겨드랑이 아래에서 발목까지 감기고 팔로 앞을 여민다고 적었습니다. 커튼을 반쯤 몸에 걸쳐 천의 결만 보이게 하고, 로우앵글로 커튼 레일까지 살려 세로 길이를 냅니다."
+  }
+];
+
+
 const UPLOAD_PROMPT_CATALOG = {
   "postype": [
     {
@@ -1492,23 +2069,25 @@ const UPLOAD_PROMPT_CATALOG = {
       ],
       "body": "Photorealistic editorial photograph, shot on a full-frame camera with a 35mm lens at f/2, natural skin texture with visible pores, fine film grain, warm tungsten color balance, no plastic smoothing. A half-body frame across a dark wood hotel bar in the evening. A woman in her early 30s with deep-brown skin, short natural curls, gold hoop earrings, a calm direct gaze, wearing a black satin shirt buttoned to the collar with the sleeves rolled to the elbow. She sits side-on to the bar with her elbow on the counter and a short glass of sparkling water in her hand, her shoulder turned toward the camera. Small brass pendant lights above the bar throw warm pools of light across her face and the satin, the bottles behind her falling into soft shadow, a mirror edge catching a thin highlight along the counter, deep shadows in the room with warm highlights on skin. Tasteful non-explicit framing, every garment stays fully in place and opaque. Modest neckline with the chest fully covered, no visible cleavage.",
       "description": "텅스텐(따뜻한 전구색) 조명은 실사에서 피부를 가장 예쁘게 만듭니다. warm pools of light across her face처럼 빛이 떨어지는 덩어리를 적으면 호텔 바 특유의 고요한 분위기가 나옵니다."
-    }
+    },
+    ...UPLOAD_POSTYPE_17_CARDS,
+    ...UPLOAD_POSTYPE_ADULT_CARDS
   ],
-  "crack": UPLOAD_CRACK_CARDS,
-  "x": UPLOAD_X_CARDS
+  "crack": [...UPLOAD_CRACK_CARDS, ...UPLOAD_CRACK_17_CARDS, ...UPLOAD_CRACK_ADULT_CARDS],
+  "x": [...UPLOAD_X_CARDS, ...UPLOAD_X_17_CARDS, ...UPLOAD_X_ADULT_CARDS]
 };
 
 const UPLOAD_CHARACTERS = {
   postype: {
     title: "포스타입 업로드용",
-    summary: "프롬프트북 「12컷」 생성 시트 — 유료 구간 12컷 + 무료 맛보기 1컷 · 반실사 9 · 실사 4"
+    summary: "프롬프트북 「12컷」 생성 시트 — 유료 12컷 + 맛보기 1컷 · 반실사 9 · 실사 4 + 17+ 4컷 · 성인 8컷(미드나잇 에디션)"
   },
   crack: {
     title: "크랙 업로드용",
-    summary: "B안 여사친 36컷 + C안 몰락 영지 42컷 · `{{img::}}` 슬롯 전량 · 1:1 중앙 안전영역 + 엔딩 이미지 12컷 · 2:3 세로(1,005×1,490) 크롭 금지"
+    summary: "B안 여사친 36 + C안 몰락 영지 42 · `{{img::}}` 슬롯 전량(1:1) + 엔딩 12컷(2:3 세로 1,005×1,490 크롭 금지) + 17+ 6컷 · 성인 12컷(같은 2:3 세로)"
   },
   x: {
     title: "X 업로드용",
-    summary: "로판 4 · 카라선화 3 · 예쁜선화 2 · 색연필선화 2 · 애니메 1 + 반실사 9 · 실사 10 = 31컷(17세급 4) · 2:3 전신·입체 구도"
+    summary: "로판 4 · 카라선화 3 · 예쁜선화 2 · 색연필선화 2 · 애니메 1 + 반실사 9 · 실사 10 = 31컷(17세급 4) + 17+ 8컷 · 성인 12컷 = 51컷 · 2:3 전신·입체 구도"
   }
 };
