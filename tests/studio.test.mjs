@@ -4034,3 +4034,160 @@ test('UP-X-SR09는 X 반실사 하이앵글·헤더로, UP-X-IN10 설명은 순�
   assert.doesNotMatch(byId['UP-X-IN10'].description, /\d+\s*위/, '픽시브 순위 수치는 완곡하게 적는다');
   assert.match(byId['UP-X-IN10'].description, /상위권/);
 });
+
+test('크랙은 작품별, X는 캐릭터별로 묶여 알약·섹션 헤더·카드 배지로 보인다', async t => {
+  // 1) 데이터 — 카드 한 장도 빠짐없이 작품·캐릭터 묶음에 들어간다.
+  const files = await readdir(dist);
+  const name = files.find(file => file.startsWith('prompts-upload.') && file.endsWith('.js'));
+  assert.ok(name, 'dist에 prompts-upload 번들이 있어야 한다');
+  const source = await readFile(new URL(name, dist), 'utf8');
+  const { UPLOAD_PROMPT_CATALOG, UPLOAD_GROUPS } = new Function(
+    source + '; return { UPLOAD_PROMPT_CATALOG, UPLOAD_GROUPS };'
+  )();
+  const crack = UPLOAD_PROMPT_CATALOG.crack;
+  const x = UPLOAD_PROMPT_CATALOG.x;
+
+  assert.deepEqual(UPLOAD_GROUPS.crack.map(group => group.label), [
+    '여사친이 계약연애를 제안했다', '몰락 영지의 영주가 되었다'
+  ], '크랙은 작품 2편');
+  const idsOf = (list, group) => list.filter(card => card.group === group).map(card => card.id);
+  assert.equal(idsOf(crack, 'work-b').length, 51, 'B안 51컷');
+  assert.equal(idsOf(crack, 'work-c').length, 57, 'C안 57컷');
+  assert.ok(crack.every(card => card.work === (card.group === 'work-b'
+    ? '여사친이 계약연애를 제안했다' : '몰락 영지의 영주가 되었다')), '카드마다 실제 작품명');
+  // 17+·성인 신작은 ID에 B/C가 없어 태그로 작품을 가른다 — 제목 표기(B-T01/C-T01)와도 맞는다.
+  assert.deepEqual(idsOf(crack, 'work-b').filter(id => /^UP-CR-[TA]/.test(id)), [
+    'UP-CR-T01', 'UP-CR-T02', 'UP-CR-T03',
+    'UP-CR-A01', 'UP-CR-A02', 'UP-CR-A03', 'UP-CR-A04', 'UP-CR-A05', 'UP-CR-A06'
+  ]);
+  assert.deepEqual(idsOf(crack, 'work-c').filter(id => /^UP-CR-[TA]/.test(id)), [
+    'UP-CR-T04', 'UP-CR-T05', 'UP-CR-T06',
+    'UP-CR-A07', 'UP-CR-A08', 'UP-CR-A09', 'UP-CR-A10', 'UP-CR-A11', 'UP-CR-A12'
+  ]);
+  for (const card of crack) {
+    assert.match(card.title, card.group === 'work-b' ? /여사친| B-[TA]\d{2}/ : /몰락 영지| C-[TA]\d{2}/, `${card.id} 작품 표기`);
+  }
+  // 포스타입은 한 권짜리라 묶음이 없다.
+  assert.equal(UPLOAD_PROMPT_CATALOG.postype.filter(card => card.group).length, 0, '포스타입은 묶음 없음');
+
+  assert.deepEqual(UPLOAD_GROUPS.x.map(group => group.label), [
+    '은발 영애', '히메컷', '크림슨 머리핀', '안경 보브', '바이올렛', '1인 캐릭터'
+  ], 'X는 고정 캐릭터 5명 + 1인 캐릭터');
+  assert.deepEqual(['ch-noble', 'ch-hime', 'ch-ribbon', 'ch-glasses', 'ch-violet', 'ch-solo']
+    .map(group => idsOf(x, group).length), [6, 4, 2, 2, 1, 36], 'X 캐릭터 구성 6·4·2·2·1·36');
+  assert.deepEqual(idsOf(x, 'ch-noble'), ['UP-X01', 'UP-X02', 'UP-X03', 'UP-X04', 'UP-X-A11', 'UP-X-A12']);
+  assert.deepEqual(idsOf(x, 'ch-hime'), ['UP-X05', 'UP-X06', 'UP-X07', 'UP-X-T04']);
+  assert.ok(x.every(card => card.character && card.character !== '1인 캐릭터' || card.group === 'ch-solo'), '카드마다 캐릭터 표기');
+  // 고정 캐릭터 카드는 화풍별 DNA 상수를 실제로 쓴다(이름을 지어내지 않은 근거).
+  const noble = x.filter(card => card.group === 'ch-noble');
+  assert.ok(noble.every(card => /ash-silver hair/.test(card.body)), '은발 영애는 고정 DNA 카드만');
+  assert.ok(x.filter(card => card.group === 'ch-hime').every(card => /hime cut/.test(card.body)), '히메컷은 히메컷 DNA 카드만');
+  // 1인 캐릭터 배지는 카드 본문의 외형 묘사에서만 가져온다.
+  for (const card of x.filter(item => item.group === 'ch-solo')) {
+    assert.match(card.character, /·| /, `${card.id} 1인 캐릭터 배지`);
+    assert.doesNotMatch(card.character, /UP-X/, `${card.id} 배지에 ID를 넣지 않는다`);
+  }
+
+  // 2) 화면 — 묶음 알약 · 섹션 헤더 · 배지 · 필터 조합
+  const context = await openContext(t);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+
+  await page.locator('[data-main-menu="crack"]').click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 108, '크랙 108컷');
+  assert.deepEqual(await page.locator('[data-group-header] [data-group-title]').allInnerTexts(), [
+    '여사친이 계약연애를 제안했다', '몰락 영지의 영주가 되었다'
+  ], '전체 보기에 작품 섹션 헤더 2개');
+  assert.match(await page.locator('[data-group-header="work-b"]').innerText(), /· 51컷/);
+  assert.match(await page.locator('[data-group-header="work-c"]').innerText(), /· 57컷/);
+  assert.equal(await page.locator('[data-group-badge="work-b"]').count(), 51, 'B안 카드 배지 51장');
+  assert.deepEqual(
+    (await page.locator('#filter-pills button').allInnerTexts()).slice(0, 3),
+    ['전체 (108)', '여사친 (51)', '몰락 영지 (57)'],
+    '작품 알약이 전체 다음에 선다'
+  );
+
+  // 작품 알약 — 그 작품만, 헤더 없이 카드 순서는 카탈로그 그대로
+  await page.locator('#filter-pills').getByRole('button', { name: '여사친 (51)' }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 51);
+  assert.equal(await page.locator('[data-group-header]').count(), 0, '한 작품만 볼 때는 헤더 없음');
+  assert.equal(await page.locator('[data-group-badge]').count(), 51, '배지는 그대로');
+  const firstCard = page.locator('#prompt-grid article').first();
+  assert.equal(await firstCard.locator('.font-mono.font-bold').innerText(), 'UP-CR-B01');
+  await firstCard.getByRole('button', { name: '복사' }).click();
+
+  // 다른 화풍 필터를 걸어도 작품 헤더가 유지된다(로판 = C안 57컷 한 덩어리)
+  await page.locator('#filter-pills').getByRole('button', { name: /^로판웹툰체/ }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 57);
+  assert.deepEqual(await page.locator('[data-group-header] [data-group-title]').allInnerTexts(), ['몰락 영지의 영주가 되었다']);
+
+  // 17+ · 성인 19+ 알약도 작품 헤더와 함께 동작한다
+  await page.locator('#filter-pills').getByRole('button', { name: /^17\+/ }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 6, '크랙 17+ 6컷');
+  assert.deepEqual(await page.locator('[data-group-header] [data-group-title]').allInnerTexts(), [
+    '여사친이 계약연애를 제안했다', '몰락 영지의 영주가 되었다'
+  ], '17+ 6컷도 작품별로 나뉜다');
+  await page.locator('#filter-pills').getByRole('button', { name: /^성인 19\+/ }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 12, '크랙 성인 12컷');
+  assert.equal(await page.locator('[data-group-header]').count(), 2);
+
+  // 성인 포함 스위치를 끄면 성인 카드가 빠지고 작품 묶음 수는 그대로다
+  await page.locator('#filter-pills').getByRole('button', { name: /^전체/ }).click();
+  await page.locator('#adult-toggle').click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 96, '성인 12컷 제외');
+  assert.match(await page.locator('#filter-pills').getByRole('button', { name: /^여사친/ }).innerText(), /45/);
+  assert.equal(await page.locator('[data-group-header]').count(), 2);
+  await page.locator('#adult-toggle').click();
+
+  // 섹션 헤더의 '작품만 보기' 버튼
+  await page.locator('[data-group-header="work-c"]').getByRole('button', { name: '작품만 보기' }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 57);
+  assert.equal(await page.locator('[data-group-header]').count(), 0);
+
+  // X — 캐릭터 알약·헤더·배지
+  await page.locator('[data-main-menu="x"]').click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 51, 'X 51컷');
+  assert.deepEqual(await page.locator('[data-group-header] [data-group-title]').allInnerTexts(), [
+    '은발 영애', '히메컷', '크림슨 머리핀', '안경 보브', '바이올렛', '1인 캐릭터'
+  ], '전체 보기에 캐릭터 헤더 6개');
+  assert.match(await page.locator('[data-group-header="ch-solo"]').innerText(), /· 36컷/);
+  assert.equal(await page.locator('[data-group-badge="ch-solo"]').count(), 36);
+  assert.deepEqual(
+    (await page.locator('#filter-pills button').allInnerTexts()).slice(0, 7),
+    ['전체 (51)', '은발 영애 (6)', '히메컷 (4)', '크림슨 (2)', '안경 보브 (2)', '바이올렛 (1)', '1인 캐릭터 (36)'],
+    '캐릭터 알약'
+  );
+  await page.locator('#filter-pills').getByRole('button', { name: '히메컷 (4)' }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 4);
+  assert.equal(await page.locator('[data-group-header]').count(), 0);
+  assert.match(await page.locator('[data-group-header]').count() === 0 ? 'ok' : 'x', /ok/);
+
+  // 검색도 캐릭터 이름으로 걸린다
+  await page.locator('#filter-pills').getByRole('button', { name: /^전체/ }).click();
+  await page.locator('#search-input').fill('은발 영애');
+  assert.equal(await page.locator('#prompt-grid article').count(), 6, '캐릭터 이름 검색 6컷');
+  await page.locator('#clear-search-btn').click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 51);
+  assert.deepEqual(errors, []);
+});
+
+test('업로드용 TXT 내보내기는 작품·캐릭터 소제목을 넣는다', async t => {
+  const context = await openContext(t);
+  const page = await context.newPage();
+  await page.goto(url);
+  await page.locator('[data-main-menu="crack"]').click();
+  const [download] = await Promise.all([
+    page.waitForEvent('download'),
+    page.getByRole('button', { name: /TXT 저장/ }).first().click()
+  ]);
+  const stream = await download.createReadStream();
+  let text = '';
+  for await (const chunk of stream) text += chunk.toString('utf8');
+  assert.match(text, /^# 업로드용 - 크랙 업로드용 \(108개\)/, '제목 줄');
+  assert.match(text, /## 작품 · 여사친이 계약연애를 제안했다/, 'B안 소제목');
+  assert.match(text, /## 작품 · 몰락 영지의 영주가 되었다/, 'C안 소제목');
+  assert.equal((text.match(/^## 작품 · /gm) ?? []).length, 2, '작품 소제목 2개');
+  assert.equal((text.match(/^### \[/gm) ?? []).length, 108, '카드 108장');
+});

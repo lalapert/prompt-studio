@@ -2084,10 +2084,148 @@ const UPLOAD_CHARACTERS = {
   },
   crack: {
     title: "크랙 업로드용",
-    summary: "B안 여사친 36 + C안 몰락 영지 42 · `{{img::}}` 슬롯 전량(1:1) + 엔딩 12컷(2:3 세로 1,005×1,490 크롭 금지) + 17+ 6컷 · 성인 12컷(같은 2:3 세로)"
+    summary: "작품별 2편 — B안 『여사친이 계약연애를 제안했다』 51컷 · C안 『몰락 영지의 영주가 되었다』 57컷 = 108컷 · {{img::}} 슬롯 전량(1:1) + 엔딩 12컷(2:3 세로 1,005×1,490 크롭 금지) + 17+ 6컷 · 성인 12컷"
   },
   x: {
     title: "X 업로드용",
-    summary: "로판 4 · 카라선화 3 · 예쁜선화 2 · 색연필선화 2 · 애니메 1 + 반실사 9 · 실사 10 = 31컷(17세급 4) + 17+ 8컷 · 성인 12컷 = 51컷 · 2:3 전신·입체 구도"
+    summary: "캐릭터별 — 고정 캐릭터 5명 15컷(은발 영애 6 · 히메컷 4 · 크림슨 2 · 안경 보브 2 · 바이올렛 1) + 1인 캐릭터 36컷 = 51컷(17+ 8 · 성인 12) · 2:3 전신·입체 구도"
   }
 };
+
+// ── 업로드용 작품 · 캐릭터 구분 (v70, 2026-12-08 하리 님 지시) ───────────────────
+// 「크랙 업로드용은 작품별로 구분 / X 업로드용은 캐릭터 별로 구분 해.」(2026-12-08 22:30)
+//
+// 카드 스키마에는 원래 작품·캐릭터 필드가 없다. 그래서 아래 두 가지, 곧 카탈로그 안에 이미 있는
+// 근거만으로 `group`(묶음 ID)과 `work`/`character`(카드에 보이는 이름)를 판정해 붙인다.
+//  - 크랙: 카드 ID 접두(B/C)와 태그(여사친/몰락영지), 제목 접두(`여사친 B01`·`몰락 영지 C01`),
+//    그리고 파일 상단 41행의 작품명 주석. 없는 작품명은 만들지 않는다.
+//  - X: 화풍별 고정 DNA 상수(X_NOBLE_DNA~X_ANIME_DNA)를 실제로 쓰는 카드만 그 캐릭터로 묶고,
+//    나머지 신작은 카드마다 다른 인물이라 각자의 외형(머리·눈)을 그대로 짧게 적어 `character`로 둔다.
+//    (이름을 지어내지 않는다 — 데이터에 있는 외형 묘사만 옮긴다.)
+const UPLOAD_GROUPS = {
+  crack: [
+    {
+      id: "work-b",
+      label: "여사친이 계약연애를 제안했다",
+      short: "여사친",
+      badge: "B안 여사친",
+      note: "B안 · 반실사 LoRA 1.3 · 1:1 슬롯 36 + 엔딩 6 + 17+ 3 + 성인 6"
+    },
+    {
+      id: "work-c",
+      label: "몰락 영지의 영주가 되었다",
+      short: "몰락 영지",
+      badge: "C안 몰락 영지",
+      note: "C안 · 로판웹툰체 LoRA 0.9 · 1:1 슬롯 42 + 엔딩 6 + 17+ 3 + 성인 6"
+    }
+  ],
+  x: [
+    {
+      id: "ch-noble",
+      label: "은발 영애",
+      short: "은발 영애",
+      badge: "은발 영애",
+      note: "로판웹툰체 고정 DNA(은발 물결 · 호박안) · X01~04 + 성인 A11·A12"
+    },
+    {
+      id: "ch-hime",
+      label: "히메컷",
+      short: "히메컷",
+      badge: "히메컷",
+      note: "카라선화 고정 DNA(블랙 히메컷 · 아이스 블루) · X05~07 + 17+ T04"
+    },
+    {
+      id: "ch-ribbon",
+      label: "크림슨 머리핀",
+      short: "크림슨",
+      badge: "크림슨",
+      note: "예쁜선화 고정 DNA(검은 단발 · 크림슨 머리핀) · X08·X09"
+    },
+    {
+      id: "ch-glasses",
+      label: "안경 보브",
+      short: "안경 보브",
+      badge: "안경 보브",
+      note: "색연필선화 고정 DNA(갈색 보브 · 둥근 안경) · X10·X11"
+    },
+    {
+      id: "ch-violet",
+      label: "바이올렛",
+      short: "바이올렛",
+      badge: "바이올렛",
+      note: "애니메 고정 DNA(보랏빛 장발 · 별 하이라이트) · X12"
+    },
+    {
+      id: "ch-solo",
+      label: "1인 캐릭터",
+      short: "1인 캐릭터",
+      badge: "1인",
+      note: "카드마다 다른 인물 — 반실사·실사 신작 36컷(17+ 7 · 성인 10 포함)"
+    }
+  ]
+};
+
+// 화풍별 고정 DNA를 실제로 쓰는 카드 — 파일 73~78행의 상수 정의와 카드 본문으로 확인한 목록.
+const X_FIXED_CHARACTER_IDS = {
+  "ch-noble": ["UP-X01", "UP-X02", "UP-X03", "UP-X04", "UP-X-A11", "UP-X-A12"],
+  "ch-hime": ["UP-X05", "UP-X06", "UP-X07", "UP-X-T04"],
+  "ch-ribbon": ["UP-X08", "UP-X09"],
+  "ch-glasses": ["UP-X10", "UP-X11"],
+  "ch-violet": ["UP-X12"]
+};
+
+// 1인 캐릭터 36컷의 표시 이름 — 카드 본문의 인물 묘사(나이·머리·눈·특징)만 줄여 적는다.
+const X_SOLO_CHARACTER_LABELS = {
+  "UP-X-SR01": "흑발 단발·회안",
+  "UP-X-SR02": "젖은 흑발·흑안",
+  "UP-X-SR03": "갈색 포니·호안",
+  "UP-X-SR04": "하프업 흑발·흑안",
+  "UP-X-SR05": "밤색 웨이브·헤이즐",
+  "UP-X-SR06": "젖은 흑발·흑안",
+  "UP-X-SR07": "흑발 웨이브·회안",
+  "UP-X-SR08": "구리 보브·주근깨",
+  "UP-X-SR09": "회색 톤·크림슨 장갑",
+  "UP-X-IN01": "낮은 묶음·흑안",
+  "UP-X-IN02": "땋은 갈색·주근깨",
+  "UP-X-IN03": "낮은 묶음·갈안",
+  "UP-X-IN04": "짧은 흑발·흑안",
+  "UP-X-IN05": "적갈색 머리·녹안",
+  "UP-X-IN06": "긴 흑발·갈안",
+  "UP-X-IN07": "긴 흑발·갈안",
+  "UP-X-IN08": "낮은 포니·갈안",
+  "UP-X-IN09": "긴 흑발·흑안",
+  "UP-X-IN10": "적갈색 묶음·헤이즐",
+  "UP-X-T01": "흑발 묶음·회안",
+  "UP-X-T02": "구리 웨이브·호안",
+  "UP-X-T03": "젖은 머리·김 서림",
+  "UP-X-T05": "젖은 흑발·흑안",
+  "UP-X-T06": "젖은 흑발·갈안",
+  "UP-X-T07": "긴 포니테일·흑안",
+  "UP-X-T08": "젖은 머리·주근깨",
+  "UP-X-A01": "백금발·회안",
+  "UP-X-A02": "흑발 땋기·호안",
+  "UP-X-A03": "검은 보브·붉은 리본",
+  "UP-X-A04": "은회색 머리·보라안",
+  "UP-X-A05": "애쉬블론드·회안",
+  "UP-X-A06": "흑발 웨이브·갈안",
+  "UP-X-A07": "젖은 묶음·흑안",
+  "UP-X-A08": "허니 웨이브·회록안",
+  "UP-X-A09": "딸기 금발·옆얼굴",
+  "UP-X-A10": "검은 보브·흑안"
+};
+
+for (const card of UPLOAD_PROMPT_CATALOG.crack) {
+  // 작품 판정 — 17+·성인 카드는 ID에 B/C가 없어 태그(여사친 / 몰락 영지)로 먼저 가른다.
+  const tags = card.tags ?? [];
+  const isC = tags.includes("몰락 영지") || tags.includes("몰락영지") || /^UP-CR-C/.test(card.id);
+  const work = isC ? "work-c" : "work-b";
+  card.group = work;
+  card.work = UPLOAD_GROUPS.crack.find(group => group.id === work).label;
+}
+for (const card of UPLOAD_PROMPT_CATALOG.x) {
+  const fixed = Object.keys(X_FIXED_CHARACTER_IDS).find(id => X_FIXED_CHARACTER_IDS[id].includes(card.id));
+  card.group = fixed ?? "ch-solo";
+  card.character = fixed
+    ? UPLOAD_GROUPS.x.find(group => group.id === fixed).label
+    : X_SOLO_CHARACTER_LABELS[card.id] ?? "1인 캐릭터";
+}
