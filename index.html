@@ -65,11 +65,16 @@
           <span aria-hidden="true">🔞</span><span>성인</span>
         </button>
       </nav>
-      <div class="flex items-center justify-between gap-2 lg:shrink-0 lg:justify-start">
-        <span id="main-menu-active-label" class="truncate text-[10px] font-semibold text-slate-400 lg:hidden">일반 화풍 카탈로그</span>
+      <div class="flex min-w-0 items-center gap-2 lg:shrink-0 lg:justify-start">
+        <span id="main-menu-active-label" class="min-w-0 flex-1 truncate text-[10px] font-semibold text-slate-400 lg:hidden">일반 화풍 카탈로그</span>
         <button id="catalog-link" type="button" aria-pressed="true" onclick="openMainMenu('catalog')" title="일반 화풍별 카탈로그"
             class="whitespace-nowrap rounded-lg border border-white/5 bg-transparent px-2 py-1 text-[10px] font-semibold text-slate-400 transition hover:bg-surface-850 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-slate-400 aria-pressed:border-white/20 aria-pressed:text-slate-200 sm:text-[11px]">
           일반 화풍 카탈로그
+        </button>
+        <!-- 성민 님 전용 프롬프트 제작실 — 상단 5대 메뉴 밖, 우측 전용 버튼 -->
+        <button id="workspace-link" type="button" aria-pressed="false" onclick="toggleWorkspace()" title="성민 님 전용 프롬프트 제작실 (브라우저 로컬 저장 전용)"
+            class="whitespace-nowrap rounded-lg border border-fuchsia-500/30 bg-fuchsia-500/10 px-2 py-1 text-[10px] font-semibold text-fuchsia-200 transition hover:bg-fuchsia-500/20 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-fuchsia-400 aria-pressed:border-fuchsia-400/70 aria-pressed:bg-fuchsia-600/30 aria-pressed:text-white sm:text-[11px]">
+          🛠️ 제작실
         </button>
       </div>
     </div>
@@ -128,7 +133,8 @@
     <div id="sidebar-backdrop" onclick="toggleMobileSidebar()" class="fixed inset-0 z-40 hidden bg-black/60 lg:hidden"></div>
 
     <!-- Main Content -->
-    <main class="flex-1 min-w-0 px-4 sm:px-6 lg:px-8 py-5 space-y-5 max-w-6xl mx-auto">
+    <main class="flex-1 min-w-0 px-4 sm:px-6 lg:px-8 py-5 max-w-6xl mx-auto">
+    <div id="catalog-page" class="space-y-5">
 
       <!-- 화보·배경화면 판매 카탈로그 안내 -->
       <div id="wallpaper-banner" hidden class="rounded-2xl border border-amber-400/40 bg-amber-500/10 px-4 py-3 text-xs font-semibold leading-relaxed text-amber-100">
@@ -263,6 +269,105 @@
 
       <!-- Prompt Grid -->
       <section id="prompt-grid" class="grid grid-cols-1 xl:grid-cols-2 gap-4 pb-12"></section>
+    </div>
+
+    <!-- 성민 님 전용 프롬프트 제작실 (2026-12-09) — 브라우저 localStorage 전용, 카탈로그와 분리 -->
+    <section id="workspace-page" hidden class="space-y-4 pb-12">
+      <div class="rounded-2xl border border-fuchsia-400/30 bg-gradient-to-br from-fuchsia-500/10 via-surface-900 to-indigo-500/10 p-4 sm:p-5">
+        <div class="flex flex-col gap-3 lg:flex-row lg:items-start lg:justify-between">
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-2">
+              <h2 class="text-base font-bold text-white sm:text-lg">🛠️ 성민 님 프롬프트 제작실</h2>
+              <span class="rounded-md border border-fuchsia-400/40 bg-fuchsia-500/15 px-2 py-0.5 text-[11px] font-bold text-fuchsia-200">개인 전용</span>
+            </div>
+            <p class="mt-1 text-xs leading-relaxed text-slate-300">직접 쓴 프롬프트를 이 브라우저에만 저장하는 개인 작업실입니다. 상단 5대 메뉴(배경화면 화보용 · 크랙 · 포스타입 · X 업로드 · 성인)와 카탈로그 데이터에는 섞이지 않습니다.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="workspace-new-btn" type="button" onclick="openWorkspaceForm()"
+              class="rounded-xl bg-gradient-to-r from-fuchsia-600 to-indigo-600 px-3 py-2 text-xs font-bold text-white shadow transition hover:opacity-95">+ 새 프롬프트</button>
+            <button id="workspace-export-btn" type="button" onclick="exportWorkspace()"
+              class="rounded-xl border border-white/10 bg-surface-900 px-3 py-2 text-xs font-semibold text-slate-200 transition hover:bg-surface-800">JSON 내보내기</button>
+            <button id="workspace-import-btn" type="button" onclick="pickWorkspaceFile()"
+              class="rounded-xl border border-white/10 bg-surface-900 px-3 py-2 text-xs font-semibold text-slate-200 transition hover:bg-surface-800">JSON 불러오기</button>
+            <input id="workspace-import-file" type="file" accept="application/json,.json" class="hidden" onchange="importWorkspaceFile(this)" />
+          </div>
+        </div>
+        <p id="workspace-guard-badge" class="mt-3 inline-flex max-w-full items-center gap-1.5 rounded-lg border border-fuchsia-400/25 bg-fuchsia-500/10 px-2.5 py-1 text-[10.5px] font-semibold leading-relaxed text-fuchsia-100">
+          🔒 성민 님 전용 개인 제작실 — 브라우저 로컬 저장 전용 · AI/비서 열람 및 수정 금지
+        </p>
+      </div>
+
+      <!-- 작성 · 수정 폼 -->
+      <form id="workspace-form" hidden onsubmit="saveWorkspacePrompt(event)" class="space-y-3 rounded-2xl border border-white/10 bg-surface-900/90 p-4 text-sm">
+        <div class="flex items-center justify-between gap-2">
+          <h3 id="workspace-form-title" class="text-sm font-bold text-white">새 프롬프트 작성</h3>
+          <span class="text-[10px] text-slate-500">이 브라우저에만 저장됩니다</span>
+        </div>
+        <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+          <div>
+            <label for="ws-title" class="mb-1 block text-xs font-semibold text-slate-300">제목</label>
+            <input id="ws-title" type="text" required placeholder="예: 은발 글래머 바닷가 선셋"
+              class="w-full rounded-xl border border-white/10 bg-surface-950 px-3 py-2 text-xs text-white placeholder-slate-500 focus:border-fuchsia-500 focus:outline-none" />
+          </div>
+          <div>
+            <label for="ws-category" class="mb-1 block text-xs font-semibold text-slate-300">카테고리 · 화풍 태그</label>
+            <input id="ws-category" type="text" list="ws-category-options" placeholder="예: 반실사 · 세라"
+              class="w-full rounded-xl border border-white/10 bg-surface-950 px-3 py-2 text-xs text-white placeholder-slate-500 focus:border-fuchsia-500 focus:outline-none" />
+            <datalist id="ws-category-options">
+              <option value="반실사"></option>
+              <option value="카라 애니메"></option>
+              <option value="카라선화"></option>
+              <option value="예쁜선화"></option>
+              <option value="색연필선화"></option>
+              <option value="로판웹툰체"></option>
+              <option value="한국인 실사"></option>
+              <option value="크랙"></option>
+              <option value="포스타입"></option>
+              <option value="X 업로드"></option>
+              <option value="기타"></option>
+            </datalist>
+          </div>
+        </div>
+        <div>
+          <label for="ws-tags" class="mb-1 block text-xs font-semibold text-slate-300">태그 (쉼표 구분)</label>
+          <input id="ws-tags" type="text" placeholder="은발, 바닷가, 선셋"
+            class="w-full rounded-xl border border-white/10 bg-surface-950 px-3 py-2 text-xs text-white placeholder-slate-500 focus:border-fuchsia-500 focus:outline-none" />
+        </div>
+        <div>
+          <label for="ws-memo" class="mb-1 block text-xs font-semibold text-slate-300">메모</label>
+          <textarea id="ws-memo" rows="2" placeholder="세팅 · 시드 · 수정 메모"
+            class="w-full rounded-xl border border-white/10 bg-surface-950 px-3 py-2 text-xs text-slate-200 placeholder-slate-500 focus:border-fuchsia-500 focus:outline-none"></textarea>
+        </div>
+        <div>
+          <label for="ws-body" class="mb-1 block text-xs font-semibold text-slate-300">프롬프트 본문</label>
+          <textarea id="ws-body" rows="5" required placeholder="NijiSIS, masterpiece, very aesthetic, ..."
+            class="w-full rounded-xl border border-white/10 bg-surface-950 px-3 py-2 font-mono text-xs text-slate-200 placeholder-slate-500 focus:border-fuchsia-500 focus:outline-none"></textarea>
+        </div>
+        <div class="flex items-center justify-end gap-2">
+          <button type="button" onclick="closeWorkspaceForm()"
+            class="rounded-xl border border-white/10 px-4 py-2 text-xs font-semibold text-slate-300 transition hover:bg-surface-800">취소</button>
+          <button id="workspace-save-btn" type="submit"
+            class="rounded-xl bg-fuchsia-600 px-4 py-2 text-xs font-semibold text-white shadow transition hover:bg-fuchsia-500">저장</button>
+        </div>
+      </form>
+
+      <!-- 검색 · 필터 -->
+      <div class="space-y-2.5 rounded-2xl border border-white/10 bg-surface-900/80 px-4 py-3">
+        <div class="flex flex-col gap-2 sm:flex-row sm:items-center">
+          <div class="relative w-full sm:max-w-sm">
+            <input id="workspace-search" type="text" oninput="handleWorkspaceSearch(this.value)" placeholder="제목 · 카테고리 · 태그 · 본문 검색..."
+              class="w-full rounded-xl border border-white/10 bg-surface-950 px-3 py-2 pr-8 text-sm text-white placeholder-slate-400 focus:border-fuchsia-500 focus:outline-none" />
+            <button id="workspace-clear-search" type="button" onclick="clearWorkspaceSearch()" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-xs text-slate-400 hover:text-white">✕</button>
+          </div>
+          <span id="workspace-count" class="text-xs font-semibold text-slate-300 sm:ml-auto">0개</span>
+        </div>
+        <div id="workspace-filter-pills" class="flex flex-wrap items-center gap-1.5"></div>
+      </div>
+
+      <p class="text-[11px] leading-relaxed text-slate-500">이 제작실의 프롬프트는 카탈로그 검색 · 복사 · TXT 내보내기에 섞이지 않습니다. 백업은 <b class="text-slate-300">JSON 내보내기</b>로 받아 두세요. 저장 위치는 이 브라우저의 <code class="rounded bg-surface-850 px-1">localStorage</code> 하나뿐이고 외부로 전송하지 않습니다.</p>
+
+      <div id="workspace-grid" class="grid grid-cols-1 gap-4 xl:grid-cols-2"></div>
+    </section>
     </main>
   </div>
 

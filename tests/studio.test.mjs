@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
-import { readFile, readdir } from 'node:fs/promises';
+import { mkdtemp, readFile, readdir, writeFile } from 'node:fs/promises';
 import { createServer } from 'node:http';
-import { extname } from 'node:path';
+import { tmpdir } from 'node:os';
+import { extname, join } from 'node:path';
 import { after, before, test } from 'node:test';
 import { chromium } from 'playwright';
 import {
@@ -4894,4 +4895,153 @@ test('v77 목선 가드를 전 카탈로그에서 폐지하고 세라 모발을 
   for (const card of [...general, ...adultCards, ...uploadCards]) {
     assert.doesNotMatch(card.body, /hair reaching mid-back|medium-long straight pale|cut cleanly at mid-back/i, `${card.id} 장발 드리프트 없음`);
   }
+});
+
+// 2026-12-09 성민 님 지시: 성민 님 전용 '프롬프트 제작실'. 브라우저 localStorage 하나에만 저장하고
+// 카탈로그·업로드 데이터와 섞지 않는다. 비서·AI는 저장 내용을 열람하지 않는다(§20).
+test('성민 님 전용 프롬프트 제작실 — 로컬 저장으로 작성·수정·복사·검색·삭제·JSON 내보내기·불러오기를 처리한다', async t => {
+  const context = await openContext(t);
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+
+  // 상단 우측 전용 버튼(5대 메뉴 밖)으로 열린다.
+  const entry = page.locator('#workspace-link');
+  assert.equal((await entry.innerText()).trim(), '🛠️ 제작실');
+  assert.equal(await page.locator('#main-menu [data-main-menu]').count(), 5, '5대 메뉴 구조는 그대로');
+  assert.equal(await page.locator('#workspace-page').isVisible(), false);
+  await entry.click();
+  assert.equal(await page.locator('#workspace-page').isVisible(), true);
+  assert.equal(await page.locator('#catalog-page').isVisible(), false);
+  assert.equal(await entry.getAttribute('aria-pressed'), 'true');
+  assert.match(
+    (await page.locator('#workspace-guard-badge').innerText()).replace(/\s+/g, ' '),
+    /성민 님 전용 개인 제작실 — 브라우저 로컬 저장 전용 · AI\/비서 열람 및 수정 금지/
+  );
+  assert.equal(await page.locator('#workspace-grid article').count(), 0);
+  assert.match(await page.locator('#workspace-grid').innerText(), /아직 저장한 프롬프트가 없습니다/);
+
+  // 작성 — 제목·카테고리/화풍 태그·태그·메모·본문
+  await page.locator('#workspace-new-btn').click();
+  assert.equal(await page.locator('#workspace-form').isVisible(), true);
+  await page.locator('#ws-title').fill('은발 글래머 바닷가 선셋');
+  await page.locator('#ws-category').fill('반실사');
+  await page.locator('#ws-tags').fill('은발, 바닷가, 선셋');
+  await page.locator('#ws-memo').fill('노을 15시 역광 · 시드 1234');
+  const firstBody = 'NijiSIS, masterpiece, very aesthetic, silver-haired woman on a beach at sunset, wind-blown hair, 35mm film grain.';
+  await page.locator('#ws-body').fill(firstBody);
+  await page.locator('#workspace-save-btn').click();
+  assert.equal(await page.locator('#workspace-form').isVisible(), false);
+  assert.equal(await page.locator('#workspace-grid article').count(), 1);
+  const firstCard = page.locator('#workspace-grid article').filter({ hasText: '은발 글래머 바닷가 선셋' });
+  assert.equal(await firstCard.locator('.prompt-box').innerText(), firstBody);
+  assert.equal(await firstCard.getByText('노을 15시 역광 · 시드 1234').count(), 1);
+  assert.equal(await page.locator('#workspace-count').innerText(), '1개');
+
+  // 새로고침해도 브라우저에 남는다.
+  await page.reload();
+  assert.equal(await page.locator('#workspace-page').isVisible(), true, '제작실 화면이 새로고침 뒤에도 열린다');
+  assert.equal(await page.locator('#workspace-grid article').count(), 1);
+
+  // 원클릭 복사
+  await firstCard.getByRole('button', { name: '복사', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, firstBody);
+
+  // 두 번째 프롬프트(다른 카테고리)
+  await page.locator('#workspace-new-btn').click();
+  await page.locator('#ws-title').fill('크랙 B안 1:1 슬롯');
+  await page.locator('#ws-category').fill('크랙');
+  await page.locator('#ws-body').fill('crack B slot prompt body');
+  await page.locator('#workspace-save-btn').click();
+  assert.equal(await page.locator('#workspace-grid article').count(), 2);
+
+  // 카테고리 필터
+  await page.locator('#workspace-filter-pills').getByRole('button', { name: '크랙 (1)' }).click();
+  assert.equal(await page.locator('#workspace-grid article').count(), 1);
+  assert.equal(await page.locator('#workspace-grid article').getByText('크랙 B안 1:1 슬롯').count(), 1);
+  await page.locator('#workspace-filter-pills').getByRole('button', { name: '전체 (2)' }).click();
+  assert.equal(await page.locator('#workspace-grid article').count(), 2);
+
+  // 검색(카테고리·태그·메모·본문 포함)
+  await page.locator('#workspace-search').fill('바닷가');
+  assert.equal(await page.locator('#workspace-grid article').count(), 1);
+  await page.locator('#workspace-search').fill('시드 1234');
+  assert.equal(await page.locator('#workspace-grid article').count(), 1);
+  await page.locator('#workspace-search').fill('없는 키워드');
+  assert.match(await page.locator('#workspace-grid').innerText(), /검색 조건에 맞는 프롬프트가 없습니다/);
+  await page.locator('#workspace-clear-search').click();
+  assert.equal(await page.locator('#workspace-grid article').count(), 2);
+
+  // 수정 — 값이 미리 채워지고 저장하면 카드가 바뀐다.
+  await firstCard.getByRole('button', { name: '수정' }).click();
+  assert.equal(await page.locator('#workspace-form-title').innerText(), '프롬프트 수정');
+  assert.equal(await page.locator('#ws-title').inputValue(), '은발 글래머 바닷가 선셋');
+  assert.equal(await page.locator('#ws-body').inputValue(), firstBody);
+  await page.locator('#ws-title').fill('은발 글래머 바닷가 선셋 v2');
+  await page.locator('#workspace-save-btn').click();
+  const editedCard = page.locator('#workspace-grid article').filter({ hasText: '은발 글래머 바닷가 선셋 v2' });
+  assert.equal(await editedCard.count(), 1);
+  assert.equal(await page.locator('#workspace-grid article').count(), 2, '수정은 새 카드를 만들지 않는다');
+
+  // JSON 내보내기
+  const [download] = await Promise.all([
+    page.waitForEvent('download'),
+    page.locator('#workspace-export-btn').click()
+  ]);
+  assert.match(download.suggestedFilename(), /^seongmin_prompt_workshop_\d{4}-\d{2}-\d{2}\.json$/);
+  const exported = JSON.parse(await readFile(await download.path(), 'utf8'));
+  assert.equal(exported.items.length, 2);
+  assert.ok(exported.items.some(item => item.title === '은발 글래머 바닷가 선셋 v2' && item.body === firstBody && item.category === '반실사'));
+
+  // JSON 불러오기 — 새 1개, 이미 있는 1개는 건너뛴다.
+  const dir = await mkdtemp(join(tmpdir(), 'workspace-import-'));
+  const importPath = join(dir, 'workshop.json');
+  await writeFile(importPath, JSON.stringify({
+    app: 'prompt-studio-workspace',
+    version: 1,
+    items: [
+      { title: '불러온 프롬프트', category: '로판웹툰체', tags: ['불러오기'], memo: '', body: 'imported rofan prompt body' },
+      { title: '은발 글래머 바닷가 선셋 v2', body: firstBody }
+    ]
+  }));
+  await page.locator('#workspace-import-file').setInputFiles(importPath);
+  await page.waitForFunction(() => document.querySelectorAll('#workspace-grid article').length === 3);
+  const importedCard = page.locator('#workspace-grid article').filter({ hasText: '불러온 프롬프트' });
+  assert.equal(await importedCard.count(), 1);
+  assert.equal(await importedCard.getByText('로판웹툰체').count(), 1);
+  assert.equal(await page.locator('#workspace-grid article').filter({ hasText: '은발 글래머 바닷가 선셋 v2' }).count(), 1, '중복은 늘지 않는다');
+
+  // 삭제 — 확인 대화상자 뒤 카드가 사라진다.
+  page.once('dialog', dialog => dialog.accept());
+  await page.locator('#workspace-grid article').filter({ hasText: '크랙 B안 1:1 슬롯' }).getByRole('button', { name: '삭제' }).click();
+  await page.waitForFunction(() => document.querySelectorAll('#workspace-grid article').length === 2);
+  await page.reload();
+  assert.equal(await page.locator('#workspace-grid article').count(), 2, '삭제도 저장된다');
+
+  // 카탈로그와 데이터가 섞이지 않는다 — 5대 메뉴로 나가면 카탈로그는 그대로다.
+  await page.locator('[data-main-menu="crack"]').click();
+  assert.equal(await page.locator('#workspace-page').isVisible(), false);
+  assert.equal(await page.locator('#catalog-page').isVisible(), true);
+  assert.equal(await entry.getAttribute('aria-pressed'), 'false');
+  assert.equal(await page.locator('#prompt-grid article').count(), 108, '크랙 108컷은 그대로');
+  assert.equal(await page.locator('#prompt-grid').getByText('불러온 프롬프트').count(), 0);
+  const stored = await page.evaluate(() => JSON.parse(localStorage.getItem('sera_studio_workspace_v1')));
+  assert.equal(stored.items.length, 2);
+  assert.equal(stored.version, 1);
+  const catalogCustom = await page.evaluate(() => JSON.parse(localStorage.getItem('sera_studio_custom_prompts_v3') || '[]'));
+  assert.equal(catalogCustom.length, 0, '제작실 프롬프트는 카탈로그 직접 추가와 분리 저장');
+  assert.equal(await page.locator('#sidebar').isVisible(), true, '카탈로그에서는 사이드바가 다시 보인다');
+
+  // 모바일에서도 상단 버튼으로 열리고 화면 폭을 넘지 않는다.
+  await page.setViewportSize({ width: 390, height: 844 });
+  await entry.click();
+  assert.equal(await page.locator('#workspace-page').isVisible(), true);
+  const linkBox = await entry.boundingBox();
+  assert.ok(linkBox && linkBox.x >= 0 && linkBox.x + linkBox.width <= 390, '제작실 버튼이 화면 안');
+  for (const box of [await page.locator('#workspace-page').boundingBox(), await page.locator('#workspace-grid article').first().boundingBox()]) {
+    assert.ok(box && box.x >= 0 && box.x + box.width <= 390.5, `모바일 화면 폭 안 (${box?.width})`);
+  }
+  assert.deepEqual(errors, []);
 });
