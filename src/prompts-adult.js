@@ -2935,7 +2935,160 @@ const ADULT_PROMPT_CATALOG = {
           "노천탕"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of an early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist, shot from above, tilted down at a private open-air bath. She perches on the stone rim with both legs in the water and her head back, an apron tied at her bare back. She sags back against the wall, a wet footprint at the edge. Her expression slack and warm, blinds cut the moon into stripes."
-      }
+      },
+      {
+        "id": "SERA-X53",
+        "title": "세라 성인 53 · 문 닫은 아이스크림 가게 작업대 · 아이스크림 스쿱 트레이를 든 채",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SERA",
+          "반실사",
+          "L4",
+          "유혹구도",
+          "아이스크림 가게",
+          "작업대",
+          "마감 후"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical 2:3 frame.\n\nTwo paces off the counter, the lens set at hip level and angled up with a 35mm; the shot opens on her crown and closes at the kickplate under her bare feet, the counter lip slicing just above her knee.\n\nAn early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, a sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, a delicate silver cross pendant necklace and exactly two thin silver rings, and a voluptuous curvy S-line hourglass figure with a full bust and a slim narrow waist.\n\nShe wears an unbuttoned short-sleeve camp shirt in washed white cotton over a black satin bra and matching high-cut briefs, the shirt hanging open off both shoulders; she has swung herself up onto the stainless counter and sits with both legs hanging clear of the floor. Her right hand presses a folded apron flat against her thigh, and her left tips a steel scoop tray so the last of the water runs off it into the wash sink beside her knee.\n\nHer mouth stays shut with one corner caught in her teeth, chin aimed at the scoop tray, and her eyes rest on the drain.\n\nBehind her the prep line runs deep and empty — six steel tubs in a receding row, a rack of stacked waffle cones, one hanging scale swinging still, and the back wall left as bare pale tile so the room reads its own depth.\n\nA single fluorescent tube over the prep line bands both forearms white, and the brushed counter front throws it back as one bright smear. Steel grey and bone white carry everything; the ruby sits only on the syrup jar lid.\n\nHer proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "SERA-X54",
+        "title": "세라 성인 54 · 호텔 리넨실 선반 사이 · 시트를 떨어뜨린 채",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SERA",
+          "반실사",
+          "L4",
+          "유혹구도",
+          "리넨실",
+          "선반",
+          "호텔"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical 9:16 frame.\n\nWedged low between the trolley and the shelf upright, the lens at navel height with a 50mm, angled slightly up across the stacked linen; her hair crowns the top of the picture and the trolley wheel closes it, a shelf edge trimming the right.\n\nAn early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, a sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, a delicate silver cross pendant necklace and exactly two thin silver rings, and a voluptuous curvy S-line hourglass figure with a full bust and a slim narrow waist.\n\nShe wears a charcoal silk chemise ending at mid-thigh under a long black satin robe left hanging open from her shoulders, and grey hotel slippers on the tile. A folded sheet has just come loose from the shelf above her; it is falling across her forearms while her right hand still holds the shelf edge and her left is turned palm-up to catch it.\n\nHer lips part a breath, her chin lifts toward the falling cotton, and her eyes fix on the sheet corner rather than the camera.\n\nThe room runs back in rows of white bundles tied with tape — two shelves of duvets to her left, a stack of pillowcases squared on the trolley, and the far end of the aisle left bare so the overhead tube has room to stretch.\n\nA bare tube at the aisle end pools cool light up the shelf faces, and the chrome trolley rail snaps it into a broken line across the sheet. Charcoal and white frame the shot, a single ruby at the tape roll core.\n\nHer proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "SERA-X55",
+        "title": "세라 성인 55 · 눈 내리는 산장 건조실 · 시트를 핀으로 여민 채",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SERA",
+          "반실사",
+          "L5",
+          "유혹구도",
+          "산장",
+          "건조실",
+          "겨울"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical 2:3 frame.\n\nLooking through the drying frame from the doorway: an 85mm flattening the laundry into pale bands, the lens level with her shoulder, her hairline at the top and her knees below, the wooden frame barring her chest.\n\nAn early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, a sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, a delicate silver cross pendant necklace and exactly two thin silver rings, and a voluptuous curvy S-line hourglass figure with a full bust and a slim narrow waist.\n\nShe stands behind a washed linen sheet that is pinned across her front from her collarbones to her shins, her shoulders and the outer edge of one arm bare where the cotton slips aside, a pair of wooden pegs still between her fingers. Her right hand holds the sheet's top corner closed at her shoulder, and her left is lifting the next peg from the rail.\n\nHer mouth is shut, chin dipped to the peg rail, eyes travelling the fabric instead of the lens.\n\nBeyond the drying frame the room narrows to a stone wall and a bench of wet boots — a wood stove with its door ajar, a basket of kindling squared beneath it, and the ceiling left plain so the steam has somewhere to rise.\n\nOne low stove mouth glows up the sheet folds, and the frosted window repeats it as a dim band on the left. Undyed linen and stove iron take the palette, the ruby given only to a dropped mitten.\n\nHer proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "SERA-X56",
+        "title": "세라 성인 56 · 항구 조타 공방 다락 · 돛 위에 무릎 꿇은 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SERA",
+          "반실사",
+          "L6",
+          "유혹구도",
+          "조타 공방",
+          "다락",
+          "뒤태"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical 9:16 frame.\n\nFrom the loft ladder landing, a step above her hips and tilted gently down, a 28mm dragging the roof beams into both corners; her head starts the frame and the folded canvas under her knees ends it, floorboards running off beneath.\n\nAn early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, a sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, a delicate silver cross pendant necklace and exactly two thin silver rings, and a voluptuous curvy S-line hourglass figure with a full bust and a slim narrow waist.\n\nShe kneels over a half-mended sail, the bare back, waist and buttocks all given to the camera while her front stays down on the canvas. A leather sailmaker's palm is strapped to her right hand where it holds the needle, and her left spreads the cloth flat beside her knee.\n\nChin turned just enough for the profile to show past her shoulder, lips closed, eyes on the stitch line.\n\nThe loft runs long under its pitched roof — a bolt of canvas standing on end, a bench of waxed thread spools, a hatch open over the harbour below — and the far gable is left empty for the daylight to fill.\n\nA high skylight drops one pale shaft across the shoulder blades, and the varnished boards give it back as a thin warm line beneath her knees. Canvas cream and tarred timber, with one ruby accent at the thread spool.\n\nHer proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "SERA-X57",
+        "title": "세라 성인 57 · 폐관 후 미술관 대리석 계단참 · 난간 로프에 손을 얹고",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SERA",
+          "반실사",
+          "L4",
+          "유혹구도",
+          "미술관",
+          "계단참",
+          "마감 후"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical 9:16 frame.\n\nFrom the step under the landing, the lens knee-high and rising along the balustrade with a 24mm; her hairline sits at the top edge, the marble step seam at the bottom, and the brass stanchion cuts the lower right.\n\nAn early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, a sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, a delicate silver cross pendant necklace and exactly two thin silver rings, and a voluptuous curvy S-line hourglass figure with a full bust and a slim narrow waist.\n\nShe wears a black lace bra and matching high-cut briefs under a white tailored shirt left unbuttoned to the waist, the tails falling past her hips, and a pleated charcoal skirt pushed up to one hip by the press of the balustrade. Her right palm rests on the velvet rope, and her left gathers the shirt's front closed at her waist.\n\nLips together, chin tipped back a fraction, her gaze climbing past the top of the stairwell.\n\nThe stair hall opens above her in three turns of marble, a roped-off gallery door at the landing, one plaster cast standing under sheeting, and the upper wall left blank so the balustrade's line carries the eye.\n\nA gallery sconce above the landing washes the marble in a soft cone, and the polished floor at the stair foot answers with one long reflected stripe. Marble white and charcoal, the ruby kept to the velvet rope cord.\n\nHer proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "SERA-X58",
+        "title": "세라 성인 58 · 도예 공방 반죽대 · 앞치마로 앞을 가린 채",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SERA",
+          "반실사",
+          "L5",
+          "유혹구도",
+          "도예 공방",
+          "반죽대",
+          "흙"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical 2:3 frame.\n\nSeated on a low stool across the wedging table, the lens square to the board at sternum height with a 40mm; her hairline begins it and the near table edge ends it, that lip cutting across her hips.\n\nAn early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, a sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, a delicate silver cross pendant necklace and exactly two thin silver rings, and a voluptuous curvy S-line hourglass figure with a full bust and a slim narrow waist.\n\nShe stands at the wedging table with a stiff canvas apron tied over her chest and falling to mid-thigh, her shoulders, arms and the fall of her back bare on either side of the straps, and clay dust grey across her forearms. Her right hand presses a wedge of clay flat against the board while her left holds the cutting wire taut between two fingers.\n\nHer lips hold a straight line, chin down at the wire, eyes following the cut.\n\nBehind her the studio runs back to a shelf of greenware — six unglazed bowls upside down, a bucket of clay water with its lid askew, a cloth draped over the wheel head — and the far wall is left white and bare.\n\nA north studio pane gives the table an even wash, and the damp clay under her hands returns it as a soft sheen along the cut face. Clay grey and canvas, one ruby accent on the wire handle.\n\nHer proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "SERA-X59",
+        "title": "세라 성인 59 · 문 닫은 이발소 의자 · 세면대에 목을 기댄 채",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SERA",
+          "반실사",
+          "L4",
+          "유혹구도",
+          "이발소",
+          "의자",
+          "클로즈업"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical 9:16 frame.\n\nHanging above the basin rim, a hand's width from her cheekbone with a 60mm and a shallow focus that keeps only her jaw sharp; the frame starts at her hairline, stops at the robe collar, and the porcelain edge crosses under her chin.\n\nAn early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, a sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, a delicate silver cross pendant necklace and exactly two thin silver rings, and a voluptuous curvy S-line hourglass figure with a full bust and a slim narrow waist.\n\nShe wears a striped white-and-black silk robe hanging open off both shoulders over a black satin bra, the tie gone slack at her waist, and she has let her head fall back into the basin's curve. Her right hand holds the robe's lapel at her collarbone, and her left rests on the chair's chrome arm below the frame.\n\nHer lips are parted, the basin has lifted her chin, and her eyes are up on the ceiling panels.\n\nBehind the chair the shop stays narrow and closed — a mirror with its bulbs cold, a shelf of tonic bottles in a single row, and the window blind pulled down so the street only shows as a bright seam.\n\nOne bulb in the mirror's lower row throws a warm wedge up her throat, and the basin spout answers with a thin silver tick. Porcelain white and barber black, the ruby on the tonic bottle by her shoulder.\n\nHer proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "SERA-X60",
+        "title": "세라 성인 60 · 수족관 수조 뒤 관리 통로 · 유리에 손바닥을 얹은 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SERA",
+          "반실사",
+          "L6",
+          "유혹구도",
+          "수족관",
+          "수조",
+          "뒤태"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical 9:16 frame.\n\nFive paces down the service corridor, the lens level with the small of her back on a 35mm floor-level stretch; her head tops the image and the wet concrete under both feet bottoms it, the tank seam slicing across her shoulder.\n\nAn early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, a sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, a delicate silver cross pendant necklace and exactly two thin silver rings, and a voluptuous curvy S-line hourglass figure with a full bust and a slim narrow waist.\n\nFacing the tank with her back to the camera, she shows nothing but the long bare line of her back from the nape down, front and reflection both lost in the water. Her right palm is pressed flat on the glass above her head, and her left holds a torch switched off against her thigh, its strap hanging loose.\n\nHer chin has come round barely far enough to show the edge of her jaw, lips closed, eyes out into the blue.\n\nThe corridor runs on under its pipe work — a valve wheel at knee height, a bucket and mop squared by the hatch, a coil of hose on a hook — and the far end is left dark so the tank does all the lighting.\n\nA tank lamp deep in the water lights the whole wall a slow blue, and the wet floor spreads it as a soft ladder of ripples under her heels. Tank blue and wet concrete, one ruby on the torch switch.\n\nHer proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "SERA-X61",
+        "title": "세라 성인 61 · 꽃집 냉장고 안 · 입김 서린 채 코트를 걸친",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SERA",
+          "반실사",
+          "L4",
+          "유혹구도",
+          "꽃집",
+          "냉장고",
+          "새벽"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical 2:3 frame.\n\nOn the shelf of buckets just inside the cooler door, the lens beside her collarbone at a 50mm, the flower buckets stacking into bands behind; the frame begins at her hairline and ends at the rubber seal by her hip.\n\nAn early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, a sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, a delicate silver cross pendant necklace and exactly two thin silver rings, and a voluptuous curvy S-line hourglass figure with a full bust and a slim narrow waist.\n\nShe wears a black silk chemise with a narrow strap slipped off one shoulder under a long grey wool coat worn open, and her breath has fogged the air in front of her lips. Her right hand holds the coat's lapel back off her shoulder, and her left is lifting a wrapped bouquet clear of the bucket at her knee.\n\nHer mouth is closed against the cold, chin toward the bouquet, eyes on the paper wrap.\n\nThe cooler narrows behind her to a wall of buckets — white tulips packed in one row, a shelf of eucalyptus bundles, a price card dropped on the floor — and the rear panel is left plain so the frost reads as depth.\n\nA caged bulb in the cooler ceiling stripes the plastic curtain cold white, and the fogged door glass returns it as a dim halo at the edge. Tulip white and cooler grey, the ruby given to the bouquet ribbon.\n\nHer proportions are 7.5 heads tall with a natural head size."
+      },
     ],
     "rin": [
       {
@@ -5109,7 +5262,160 @@ const ADULT_PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist, a rear view from inside an empty aircraft hangar, From the hangar's high gantry the camera looks down the vast concrete, her bare feet and long shadow below her. She stands with both bare feet apart and her bare back, waist and hips turned whole to the lens, her arms wrapped across her front, both palms closing on the opposite elbows, her layered deep-crimson hair gathered forward over one shoulder so the broad plane of her back stays bare, a small propeller plane under a canvas tarp kept in faint outline far ahead of her, the hangar doors open behind the camera and their white light laid flat across the floor, her head turned only enough to show one ear."
-      }
+      },
+      {
+        "id": "RIN-X27",
+        "title": "린 성인 27 · 권투장 링 코너 · 핸드랩 감은 채 로프에 팔을 얹고",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "RIN",
+          "반실사",
+          "L4",
+          "유혹구도",
+          "권투장",
+          "링",
+          "핸드랩"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical 9:16 frame.\n\nOutside the ropes at the corner post, the lens waist-high and slightly up on a 35mm that bows the top rope across the frame; her hairline opens the shot, the rope line at her hip closes it, and the padded post trims the left.\n\nA woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, and an athletic hourglass figure with a full bust and a defined waist.\n\nShe leans through the corner with her elbows hooked over the top rope, wearing a black satin sports bra and matching briefs under an open grey hoodie pushed back off her shoulders, and a length of white hand wrap still wound around her right fist. Her left hand hangs loose with the wrap's tail through her fingers, and her weight is on the near foot.\n\nLips closed, chin resting on the taped wrist, gaze out across the empty ring.\n\nThe gym behind her is closed and dim — a heavy bag hanging still, a bench of dumbbells along the wall, a towel dropped at the ring's skirt — and the far wall is left bare so the ropes can carry the frame.\n\nA caged lamp over the ring apron burns a warm pool on her shoulders, and the floor beyond the ropes streaks it long and dull. Gym grey and chalk white, with one amber note at the wrap's worn edge.\n\nHer proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "RIN-X28",
+        "title": "린 성인 28 · 화물차 휴게소 샤워칸 · 수건을 겨드랑이에 낀 채",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "RIN",
+          "반실사",
+          "L5",
+          "유혹구도",
+          "휴게소",
+          "샤워칸",
+          "증기"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical 2:3 frame.\n\nIn past the half-open stall door, square on at her shoulder with a 45mm that mists the tiled wall behind; from wet hair to the towel hem at mid-thigh, the door edge trimming the right.\n\nA woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, and an athletic hourglass figure with a full bust and a defined waist.\n\nShe stands under the shower head with a white terry towel wrapped from beneath her arms to mid-thigh, her shoulders and the whole length of her back bare where the steam has opened the gap, and a second towel over her wet hair. Her right hand holds the towel's tucked corner at her chest, and her left is pushing the hair towel back off her forehead.\n\nMouth shut, chin lifted a little, eyes down on the drain at her feet.\n\nBeyond the stall the washroom reads in two tones — a row of pegs with a duffel bag hanging heavy, a squeegee propped in the corner, a boot print dark on the wet tile — and the far wall stays plain so the steam does the work.\n\nA caged bulb above the mirror smears warm light down the tiles, and the wet floor beneath her doubles it in broken pieces. Tile white and steam grey, amber kept to the duffel buckle.\n\nHer proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "RIN-X29",
+        "title": "린 성인 29 · 타이어 가게 정렬 베이 · 타이어 더미 위에 걸터앉아",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "RIN",
+          "반실사",
+          "L4",
+          "유혹구도",
+          "타이어 가게",
+          "베이",
+          "정비"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical 9:16 frame.\n\nOn the alignment bay step, knee-high and looking up through a 28mm wide enough to hold the half-open bay door; her head at the top, the oil-stained concrete between her boots at the bottom, a tire tread cutting the lower left.\n\nA woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, and an athletic hourglass figure with a full bust and a defined waist.\n\nShe has climbed onto a stack of three tires and sits with her ankles crossed, wearing an unbuttoned red-and-black flannel shirt over a black satin bra and denim cut-offs left open at the waist. Her right hand holds a torque wrench upright against her knee, and her left is hooked in the shirt's open front at her ribs.\n\nHer lips stay shut, chin toward the wrench, her eyes on its dial.\n\nThe bay opens behind her onto a yard of stacked tires and a roller door half down — a compressor hose coiled on a reel, a clipboard on the tool cart, a fan turning slow in the corner — and the wall above the bench is left cleared.\n\nA work lamp clamped to the bay frame throws a hard cone over her hip and the tire wall, and the wrench chrome needles it back. Tire black and bay grey, a single amber check on the flannel.\n\nHer proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "RIN-X30",
+        "title": "린 성인 30 · 새벽 모텔 얼음기 옆 · 티셔츠를 어깨에 건 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "RIN",
+          "반실사",
+          "L6",
+          "유혹구도",
+          "모텔",
+          "얼음기",
+          "뒤태"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical 9:16 frame.\n\nAt the walkway end, four paces off and level with her hips on a 40mm even draw; her hair fills the top, the wet concrete under both feet the bottom, and the ice machine squares off the right side.\n\nA woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, and an athletic hourglass figure with a full bust and a defined waist.\n\nHer spine is bare to the walkway as she faces the ice machine, a white T-shirt hanging from her right shoulder by its collar. Her right hand is pressed flat to the machine's door, and her left holds a plastic bucket against her outer thigh.\n\nHer chin has swung just past the shoulder, lips closed, eyes down into the ice bin.\n\nThe walkway runs back along two rows of doors — a stack of folded towels on a housekeeping cart, one curtain drawn shut, a soda machine humming at the far end — and the night beyond the rail is left black and empty.\n\nOne bare bulb above the machine drops a cold circle around her feet, and the machine steel stretches it into a white rectangle across her side. Steel grey and night black, amber only at the soda slot.\n\nHer proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "RIN-X31",
+        "title": "린 성인 31 · 새벽 산샘 물웅덩이 · 물에 쇄골까지 잠긴 채",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "RIN",
+          "반실사",
+          "L5",
+          "유혹구도",
+          "산샘",
+          "물웅덩이",
+          "새벽"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical 2:3 frame.\n\nOn the bank stones at the waterline, a 50mm held just over her collarbone and level across the surface, the far trees flattened to a band; her hairline begins it, the waterline across her chest ends it, a wet rock below right.\n\nA woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, and an athletic hourglass figure with a full bust and a defined waist.\n\nShe stands in the spring pool with the water up to her collarbones, her shoulders bare and her hair pinned up wet, the tie of a white shirt hanging from a rock beside her where she left it. Both hands are under the surface, one cupped and lifting a little water toward her shoulder, the other braced on the rock at her hip.\n\nHer lips part with the cold, chin up a fraction, eyes off across the pool.\n\nBehind her the bank rises into ferns and a fallen trunk — a coil of rope on a branch, a folded jacket on the flat stone, a thermos standing open by the path — and the far ridge is left misted and blank.\n\nOne early shaft off the ridge lays a warm stripe on her shoulder, and the pool scatters it into white flecks around her arms. Moss grey and water black, with one amber at the thermos cap.\n\nHer proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "RIN-X32",
+        "title": "린 성인 32 · 도장 부스 · 작업복을 허리까지 내린 채 마스크를 목에 걸고",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "RIN",
+          "반실사",
+          "L4",
+          "유혹구도",
+          "도장 부스",
+          "작업복",
+          "정비"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical 9:16 frame.\n\nAt the booth filter wall, square to the plastic sheeting at chest height with a 35mm that folds the hanging sheets on both sides; her hairline starts it and the waistband knot ends it.\n\nA woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, and an athletic hourglass figure with a full bust and a defined waist.\n\nShe wears navy coveralls peeled down to her waist with the sleeves knotted at her hips, a black satin bra beneath, and a respirator hanging around her neck by one strap. Her right hand holds a spray gun pointed down at the sheeting, and her left is rolling the cuff of the coveralls a turn lower.\n\nMouth closed behind the mask strap, chin lifting, gaze toward the extraction duct.\n\nThe booth is white plastic on every side and reads in soft vertical creases — a mixing cup on the floor, a tack cloth folded on a stand, a test panel leaning by the door — and the rear sheet is left blank.\n\nThe booth light floods the sheeting evenly, and wet overspray gives it back as a faint bright bloom past her shoulder. Booth white and coverall navy, amber on the spray gun adjuster.\n\nHer proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "RIN-X33",
+        "title": "린 성인 33 · 철도 조차장 빈 무개화차 · 철판에 몸을 기댄 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "RIN",
+          "반실사",
+          "L6",
+          "유혹구도",
+          "조차장",
+          "화차",
+          "뒤태"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical 9:16 frame.\n\nOn the ballast beside the car, hip-high and a touch up on a 30mm that carries the rails and yard lights; her head to the steel deck under both boots, the car wall cutting across her waist.\n\nA woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, and an athletic hourglass figure with a full bust and a defined waist.\n\nLeaning her front into the car corner post, she leaves her bare back and shoulders to the yard, belt unbuckled and jeans riding low. Her right hand grips the post above her head, and her left is braced flat on the steel beside her.\n\nHer chin is turned a little toward the shoulder, lips closed, eyes down the track.\n\nThe yard stretches behind her into rows of parked freight — a signal gantry lit at the far end, a stack of sleepers squared on the ballast, a lantern set burning on the coupling platform — and the sky is left wide and empty above.\n\nA gantry lamp throws cold light along the car flank, and the polished rail answers in one long gleam under her boot. Rail steel and night black, amber at the signal lamp.\n\nHer proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "RIN-X34",
+        "title": "린 성인 34 · 국도 모텔 발코니 접이의자 · 실크 시미즈에 봄버 재킷",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "RIN",
+          "반실사",
+          "L4",
+          "유혹구도",
+          "모텔",
+          "발코니",
+          "밤"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical 2:3 frame.\n\nIn the open doorway behind her, a 55mm just off square and level with her shoulder, the road flattened to a bright band; her hairline at the top, the chair's canvas seat at the bottom, the balcony rail crossing her ribs.\n\nA woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, and an athletic hourglass figure with a full bust and a defined waist.\n\nShe sits back in a folding chair with one boot up on the rail, wearing a black silk chemise that ends at mid-thigh under a black bomber jacket hanging open off her shoulders. Her right hand holds a bottle by its neck against her knee, and her left is pushed into the jacket's pocket, dragging it wider open.\n\nHer lips are together, chin turned to the road, eyes out over the rail.\n\nBehind her the balcony runs along two motel doors — a bucket of ice on the table, a towel over the rail, the corridor light humming at the far end — and the night sky beyond is left bare above the road.\n\nA sodium lamp at the sign washes warm along the balcony floor, and the door glass behind her returns a dull orange rectangle. Asphalt grey and night black, one amber at the sign glow.\n\nHer proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "RIN-X35",
+        "title": "린 성인 35 · 야간 페리 차량 갑판 · 소금바람에 재킷이 들린 채",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "RIN",
+          "반실사",
+          "L4",
+          "유혹구도",
+          "페리",
+          "갑판",
+          "밤바다"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical 9:16 frame.\n\nLow against a lashed motorbike, the lens thigh-high and tilted up through a 24mm; her hair to the wet deck under both boots, the ramp chain dragging across the lower left.\n\nA woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, and an athletic hourglass figure with a full bust and a defined waist.\n\nShe stands between two parked cars in an open black leather jacket blown back from her shoulders, a black satin bra and matching briefs beneath, jeans left behind in the car. Her right hand holds the jacket's collar closed at her throat, and her left is flat on the car's cold roof for balance.\n\nLips pressed shut against the wind, chin up, gaze out over the bow.\n\nThe deck runs forward into a row of lashed vehicles and a lit stair housing — a coil of mooring rope on the bulkhead, a warning cone knocked on its side, the sea visible past the rail — and the horizon is left wide and dark.\n\nA deck floodlight above the stair housing cuts a hard white field on the steel, and the wet plates break it into a ladder under her boots. Deck grey and sea black, amber at the housing lamp.\n\nHer proportions are 7.5 heads tall with a natural head size."
+      },
     ],
     "sena": [
       {
@@ -7218,7 +7524,160 @@ const ADULT_PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons, a rear view from the doorway of an empty engine shed, From the yard's high signal post the view falls from over her head to the ballast, her bare feet and the rails running away. She stands with both bare feet set apart on the sleepers and her back, waist and hips offered entire to the lens, both forearms folded across her front, each hand clasped on the opposite elbow, so nothing of her chest or lap shows past the curve of her ribs, a signal lamp set down square beside the rail and a maintenance trolley parked in the dark beyond, white daylight from the shed doors making one long stripe across the ballast, her head turned only until her jawline shows at the edge of the frame."
-      }
+      },
+      {
+        "id": "SENA-X26",
+        "title": "세나 성인 26 · 새벽 빵집 발효실 · 반죽 트레이를 든 채",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SENA",
+          "반실사",
+          "L4",
+          "유혹구도",
+          "빵집",
+          "발효실",
+          "새벽"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical 2:3 frame.\n\nAt the rack's end, square across the trays at collarbone height with a 45mm, the racks stacking into shelves behind her; her hairline opens it, the tray edge at her waist closes it, one rack upright on the left.\n\nSena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, a narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons.\n\nShe wears an open short-sleeve pajama shirt in pale cotton over a peach satin bra, the shirt slipping off one shoulder, with a flour-dusted apron tied loose at her hips. Both hands are lifting a proving tray clear of the rack, her right thumb under the rim and her left flat beneath the tray's far edge.\n\nHer lips hold a small line, chin toward the tray, eyes on the risen dough.\n\nThe proving room runs back in racks and warm air — six trays of covered dough in a receding row, a timer clipped to the shelf, a jug of water standing on the floor — and the far wall is left pale and plain.\n\nA warm bulb behind the top shelf glows down through the tray covers, and brushed steel returns it as a honeyed band at her shoulder. Flour white and peach satin, lemon-yellow at the timer dial.\n\nHer proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "SENA-X27",
+        "title": "세나 성인 27 · 목욕탕 세신대 · 작은 의자에 앉아 수건을 무릎에 얹고",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SENA",
+          "반실사",
+          "L5",
+          "유혹구도",
+          "목욕탕",
+          "세신대",
+          "증기"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical 9:16 frame.\n\nOn the tiled ledge opposite, knee-high and level on a 35mm that brings wet tiles into the corners; her hairline to the stool's wooden legs, the shower hose crossing behind her calf.\n\nSena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, a narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons.\n\nShe sits on a low plastic stool with her knees together, a small white towel held across her lap and a second folded square laid over her chest, her shoulders and upper back bare in the steam. Her right hand holds the towel's edge at her ribs, and her left rests palm-up on her knee with a scrubbing cloth in it.\n\nHer lips are closed, chin down toward the cloth, eyes on her own hands.\n\nThe wash room recedes into misted tiles and taps — a row of low shower heads along the wall, a bucket upside down on the floor, a wooden stool pushed back beside hers — and the far wall is left blank behind the steam.\n\nA dim fixture over the mirror wall spreads a soft glow through the steam, and the wet floor answers with a pale shine under the stool. Tile white and warm steam, lemon-yellow at a bath basket.\n\nHer proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "SENA-X28",
+        "title": "세나 성인 28 · 문방구 창고 · 실크 시미즈에 카디건이 흘러내린",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SENA",
+          "반실사",
+          "L4",
+          "유혹구도",
+          "문방구",
+          "창고",
+          "클로즈업"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical 9:16 frame.\n\nClose at the shelf beside her head, level with her mouth a hand's width off on an 85mm that melts the stock boxes; brow to chemise collar, a cardboard edge crossing the top right.\n\nSena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, a narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons.\n\nShe wears a cream silk chemise with a thin strap slipped down her arm under a peach knit cardigan left hanging off one shoulder, and a strip of paper tape is stuck to her wrist. Her right hand holds a box of envelopes against her chest, and her left is lifting the cardigan's cuff back up her arm.\n\nLips slightly apart on a caught breath, chin toward the shelf, her gaze lifting past the camera's shoulder.\n\nBehind her the stockroom narrows into cartons and bundled paper — a stack of notebooks tied with string, a roll of wrapping paper standing on end, a lamp knocked askew on the shelf — and the wall above is left bare.\n\nA pull-cord bulb hangs close above her, warming one side of her throat, and the shrink-wrapped carton returns it as a beaded highlight. Paper cream and peach knit, lemon-yellow at the tape core.\n\nHer proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "SENA-X29",
+        "title": "세나 성인 29 · 복숭아 선과장 · 상자 사이에 무릎 꿇은 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SENA",
+          "반실사",
+          "L6",
+          "유혹구도",
+          "선과장",
+          "과수원",
+          "뒤태"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical 9:16 frame.\n\nOn a low crate behind her, a head above her hips and tilted down the spine with a 28mm that pulls the roof trusses in; her hair starts it, the sawdust under her knees ends it, a crate corner cutting the lower right.\n\nSena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, a narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons.\n\nShe kneels between two rows of peach crates, a knotted shirt pushed down at her waist and her bare back and shoulders to the camera, front turned into the crate she is filling. Her right hand lays a peach into the straw, and her left holds the crate's paper liner open.\n\nHer chin is turned far enough to show one cheek, lips closed, eyes down in the straw.\n\nThe packing house runs long behind her — stacked crates in two rows, a hanging scale with its pan still, a broom leaning by the open loading door — and the daylight beyond the door is left blown and open.\n\nA hanging work lamp circles the crate tops warmly, and dust in the air catches it as a pale haze across her shoulder. Straw gold and crate wood, lemon-yellow at the crate label.\n\nHer proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "SENA-X30",
+        "title": "세나 성인 30 · 문 닫은 네일숍 페디큐어 의자 · 가운이 벌어진 채",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SENA",
+          "반실사",
+          "L4",
+          "유혹구도",
+          "네일숍",
+          "의자",
+          "마감 후"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical 2:3 frame.\n\nOn the floor in front of the pedicure chair, shin-high and tipping up through a 40mm; her hairline at the top, the footbath rim at the bottom, a towel rail crossing behind her knees.\n\nSena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, a narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons.\n\nShe sits low in the pedicure chair with a white cotton robe hanging open from her shoulders over a lemon-yellow satin bra and matching briefs, one foot up on the basin's edge and the other on the floor. Her right hand holds a small glass bottle of polish, and her left is spread on her raised knee with a separator between two toes.\n\nLips pressed together in concentration, chin down at her toes, eyes on the polish.\n\nThe salon behind her is shut for the night — four empty pedicure stations in a row, a shelf of polish bottles in a graded line, a mop bucket left by the mirror — and the window is blanked by a pulled blind.\n\nOne lamp over the nearest station pools clean light on her raised foot, and the basin chrome draws a thin bright line under her heel. Robe white and lemon satin, turquoise at the station towel.\n\nHer proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "SENA-X31",
+        "title": "세나 성인 31 · 한옥 툇마루 · 이불을 어깨부터 감은 채",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SENA",
+          "반실사",
+          "L5",
+          "유혹구도",
+          "한옥",
+          "툇마루",
+          "아침"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical 9:16 frame.\n\nOn the courtyard stones three paces from the veranda, level with the boards at hip height on a 35mm; her hairline begins it, the wooden step edge ends it, one column trimming the right.\n\nSena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, a narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons.\n\nShe kneels on the veranda boards inside a thick cotton quilt drawn from beneath her arms to her bare feet, the quilt gathered in her right fist at her chest and her left hand reaching out to set a teacup down on the step. A strand of hair sticks to her cheek where the quilt has slipped off her shoulder.\n\nLips closed, chin toward the courtyard, her gaze following the steam off the cup.\n\nThe courtyard behind her is swept and quiet — a low stone wall with a maple leaning over it, a pair of sandals squared at the step, a brass basin turned upside down by the door — and the morning sky above the wall is left empty.\n\nOne low sun over the roof lays a warm strip on the veranda edge, and the varnished boards sheen it softly toward her knees. Quilt cream and timber brown, turquoise at the cup glaze.\n\nHer proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "SENA-X32",
+        "title": "세나 성인 32 · 심야 시내버스 맨 뒷자리 · 창가에 기대 앉아",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SENA",
+          "반실사",
+          "L4",
+          "유혹구도",
+          "버스",
+          "뒷자리",
+          "심야"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical 9:16 frame.\n\nIn the seat across the aisle, square on at her shoulder with a 40mm that holds vinyl and window in one plane; hairline to the chrome grab bar, the window's rubber seal crossing her cheek.\n\nSena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, a narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons.\n\nShe sits sideways against the window in an open oversized shirt over a peach satin camisole and a short cotton skirt, one knee drawn up on the seat. Her right hand holds the window's frame above her head, and her left rests on the seat back with her ticket between two fingers.\n\nHer lips are closed, chin turned to the glass, eyes out at the passing lights.\n\nThe bus is empty behind her — two rows of vacated seats, a strap handle swinging still, a lit route sign at the far end — and the dark beyond the window is left open so the lights can streak.\n\nOne aisle strip makes a flat white line down her arm, and the window glass doubles it faintly at her reflection edge. Vinyl grey and night black, lemon-yellow at the stop button ring.\n\nHer proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "SENA-X33",
+        "title": "세나 성인 33 · 옥상 온실 토마토 덩굴 사이 · 물조기 든 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SENA",
+          "반실사",
+          "L6",
+          "유혹구도",
+          "옥상 온실",
+          "토마토",
+          "뒤태"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical 9:16 frame.\n\nAmong the planter boxes four paces off, level with the small of her back, a 30mm wide enough to take in the greenhouse ridge; her hair to the wet concrete under both feet, a vine trellis trimming the left.\n\nSena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, a narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons.\n\nReaching up to tie a vine, she faces the trellis and leaves her bare back and shoulders to the lens, the shirt unbuttoned and hanging off her arms. Her right hand holds a twist tie at the wire, and her left grips a small watering can by its spout.\n\nHer chin is turned a little past the shoulder, lips closed, eyes on the tomato truss.\n\nThe greenhouse runs to a ridge of fogged panels overhead — three planter boxes layered in green, a coil of drip line along the near box, a stack of empty pots by the door — and the city beyond the panels is left as a wash.\n\nA late sun through fogged roof panels spreads flat warmth over the leaves, and puddles along the planter edge give it back in bright pieces around her feet. Leaf green and wet grey, lemon-yellow at the watering can body.\n\nHer proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "SENA-X34",
+        "title": "세나 성인 34 · 영사실 · 영사기를 넘어 기대 앉아",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "SENA",
+          "반실사",
+          "L4",
+          "유혹구도",
+          "영사실",
+          "영사기",
+          "클로즈업"
+        ],
+        "body": "NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical 9:16 frame.\n\nOn the rewind bench beside the projector, level with her collarbone and a hair up on a 55mm; brow to the waist tie, the projector reel crossing behind her shoulder.\n\nSena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, a narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons.\n\nShe sits on the projector's bench with her back against the port, a black silk chemise ending at mid-thigh under a mint cardigan left open on one arm. Her right hand rests flat over the port's warm glass, and her left holds a reel of film by its hub against her lap.\n\nHer lips are parted a little, chin toward the beam slot, eyes on the light itself.\n\nThe booth behind her is narrow and hot — two reels on a rack, a splicer with its tape, a fan turning slow toward the wall — and the far corner is left dark so the port's glow reads.\n\nLight through the port glass lays a warm square on cheek and shoulder, and the splicer plate answers with a small hard glint. Film black and port amber, lemon-yellow at the splicer tape.\n\nHer proportions are 7.5 heads tall with a natural head size."
+      },
     ],
     "others": [
       {
@@ -9317,7 +9776,160 @@ const ADULT_PROMPT_CATALOG = {
           "드라이독"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette, At the bottom of a drained dry dock, the lens waits far behind her at hip height, she stands alone on the dock floor with her weight even on both bare feet, the broad plane of her back and her rounded buttocks given to the lens and her front kept from sight behind the steel hull, her right hand holding a coiled rope low at her thigh and her left hand pressed flat on the riveted plate, her ponytail lifted off her nape by the harbor wind, scaffolding and block supports receding into the dark around her, she turns her head just enough to meet the lens with a cool challenge, limited pop-art palette with explosive cobalt-blue accents and cold work-lamp shadows. Her proportions are 7.5 heads tall with a natural head size."
-      }
+      },
+      {
+        "id": "AO-X49",
+        "title": "아오 성인 49 · 폐점 후 오락실 인형뽑기 통로 · 앞치마를 벗어 든 채",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "아오",
+          "카라선화",
+          "L4",
+          "유혹구도",
+          "오락실",
+          "인형뽑기",
+          "폐점 후"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, vertical 9:16 frame.\n\nThe shot is taken from inside the prize chute, a 28mm at waist height squared to the aisle, cabinet glass bowing into both edges; her crown tops it, the tiled floor between both boots closes it, the steel lip cutting her hip.\n\nAo, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette.\n\nShe stands in the narrow aisle between two lit claw machines in a black satin bra, high-cut briefs and an open short-sleeve work shirt with a name tag still pinned to it, the shirt slipping off both shoulders. Her right hand holds a small plush toy up by one ear, and her left is pulling the shirt's hem straight down over her hip.\n\nHer lips hold a flat line, chin toward the plush, eyes on the toy.\n\nThe arcade reads to the back wall in bands of lit cabinets and dark aisle — three more claw machines in a receding row, a change machine glowing at the end, a dropped token on the tile — while the background stays in desaturated greys and bone white.\n\nCabinet light spills up from below her waist in a hard white field, and the chute chrome edges her thigh with a thin bright rim. Cabinet grey and bone white take the frame, cobalt-blue kept to the plush ribbon.\n\nlimited pop-art palette with explosive cobalt-blue accents. Her bare feet are set on the arcade tile, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "AO-X50",
+        "title": "아오 성인 50 · 대중목욕탕 탈의실 · 수건을 가슴 앞에 든 채",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "아오",
+          "카라선화",
+          "L5",
+          "유혹구도",
+          "목욕탕",
+          "탈의실",
+          "수건"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, vertical 9:16 frame.\n\nAcross the change room on a wooden bench, a 40mm flat across the lockers at rib height, metal doors stacking behind; hairline to the towel hem, a handle trimming the right edge.\n\nAo, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette.\n\nShe stands at the open locker in the middle of undressing, one hand holding a white towel across the front of her chest and the other lifting her hair off her neck, her shoulders bare and a towel rail of folded linens behind her. Her right hand pins the towel's corner at her collarbone, and her left scrunchies her ponytail higher.\n\nMouth shut, chin up at the ceiling vent, eyes on the steam above the door.\n\nThe changing room runs back in metal and tile — a row of lockers with one door swinging, a basket of used towels squared on the bench, a slipper rack by the step — and the far wall stays a plain pale grey.\n\nOne long ceiling fixture washes the lockers evenly cold, and the tiled floor ahead ends in a pale square at her toes. Steel grey and towel white, cobalt-blue only on the slipper basket rim.\n\nlimited pop-art palette with explosive cobalt-blue accents. Her bare feet are set on the wet tile, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "AO-X51",
+        "title": "아오 성인 51 · 역 유실물 보관소 · 우산 꽂이에 손을 얹고",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "아오",
+          "카라선화",
+          "L4",
+          "유혹구도",
+          "유실물 보관소",
+          "우산",
+          "역"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, vertical 9:16 frame.\n\nAt the counter's far end, a 50mm at sternum height turned slightly across the room, shelves compressing behind her head; hairline down to the counter edge, the umbrella stand low left.\n\nAo, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette.\n\nShe leans her hip on the counter in a black satin strapless bra and a long charcoal trench coat left unfastened and open down the front, one boot planted forward. Her right hand rests on the handle of a black umbrella standing in the rack, and her left flips the page of a lost-property ledger on the counter.\n\nLips together, chin dropped to the ledger, gaze down the page.\n\nThe store room behind her is shelved to the ceiling with tagged items — three clear bags of umbrellas in a row, a box of gloves on the middle shelf, a luggage cart parked askew — and the wall above is left bare grey.\n\nA tube over the counter lays a flat band along the coat's open edge, and the ledger sleeve shines dull under the page. Coat grey and paper white, cobalt-blue at the luggage tag by her hand.\n\nlimited pop-art palette with explosive cobalt-blue accents. Her boots are set on the lino floor, both toes pointing forward. Her proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "AO-X52",
+        "title": "아오 성인 52 · 밤의 인쇄 공장 롤러 앞 · 인쇄지를 든 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "아오",
+          "카라선화",
+          "L6",
+          "유혹구도",
+          "인쇄 공장",
+          "롤러",
+          "뒤태"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, vertical 9:16 frame.\n\nBetween two idle presses, a 24mm at hip height running level down the aisle, machine frames bent toward the corners; hair to the inked floor under both boots, a paper roll low right.\n\nAo, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette.\n\nHer back is given to the camera as she faces the press, shirt dragged off and hanging from one elbow, spine and shoulders bare. Her right hand lifts a fresh sheet to the inspection lamp, and her left rests on the guard rail.\n\nHer chin turns only far enough to show the cheek line, lips closed, eyes on the sheet.\n\nThe press hall runs away in iron and paper — stacked pallets of blank stock, a trolley of ink tins, an air hose coiled at the wall — while the whole background stays in desaturated greys and bone white.\n\nAn inspection lamp under the guard lights the sheet from beneath, and the polished cylinder curves a white streak above her shoulder. Press grey and paper white, cobalt-blue on the ink tin lid.\n\nlimited pop-art palette with explosive cobalt-blue accents. Her bare feet are set on the inked concrete, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "AO-X53",
+        "title": "아오 성인 53 · 스키장 부츠 보관실 · 패딩 조끼를 반쯤 벗은 채",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "아오",
+          "카라선화",
+          "L4",
+          "유혹구도",
+          "스키장",
+          "부츠룸",
+          "겨울"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, vertical 9:16 frame.\n\nDown among the boot racks, a 35mm at knee height angled steeply up; hairline at the top, the shelf at her thigh at the bottom, a boot heel low left.\n\nAo, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette.\n\nShe sits on the drying bench with a puffer vest unzipped to the waist over a black satin bra and thermal briefs, one leg crossed over the other, snow melting off a boot beside her. Her right hand pulls the vest's shoulder down her arm, and her left holds a boot by its heel against the bench.\n\nLips pressed flat, chin down at the boot, eyes on the laces.\n\nThe boot room is all warm racks and drying pipes — rows of rental boots upside down on pegs, a chalkboard of sizes, a glove box turned on its side — and the wall behind is plain grey.\n\nA heater pipe above the rack lays a warm strip across her shoulder, and the wet boot shell returns a soft dull gleam. Boot black and rack grey, cobalt-blue at the rental tag on the peg.\n\nlimited pop-art palette with explosive cobalt-blue accents. Her bare feet are set on the rubber mat, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "AO-X54",
+        "title": "아오 성인 54 · 모텔 야외 수영장 사다리 · 물에 쇄골까지 잠긴 채",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "아오",
+          "카라선화",
+          "L5",
+          "유혹구도",
+          "모텔",
+          "수영장",
+          "밤"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, vertical 9:16 frame.\n\nOn the coping just above the water, the lens a hand's width over the surface at collarbone height on a 50mm, far lights banked soft; hairline to the waterline across her chest, the ladder rail left.\n\nAo, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette.\n\nShe hangs in the water at the ladder with her arms hooked over the top rail, the pool surface moving at her shoulders, a thin white hotel towel dropped on the coping behind her. Her right hand gathers her wet hair off her cheek, and her left stays curled over the rail beside her elbow.\n\nLips parted a little, chin up, gaze out across the water.\n\nBehind her the pool deck runs to a low fence and two lit windows — a stack of folded towels on a lounger, a soda can sweating on the coping, a life ring hung on the fence — while everything stays desaturated grey.\n\nA far pool lamp draws one long white line down the water, and the surface breaks it into flecks around her arms. Water grey and tile white, cobalt-blue at the towel's stitched edge.\n\nlimited pop-art palette with explosive cobalt-blue accents. Her bare shoulders break the water at chest height, the rest submerged. Her proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "AO-X55",
+        "title": "아오 성인 55 · 패션쇼 백스테이지 의상 랙 · 로브가 한쪽으로 흘러내린",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "아오",
+          "카라선화",
+          "L4",
+          "유혹구도",
+          "백스테이지",
+          "의상 랙",
+          "거울"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, vertical 9:16 frame.\n\nAmong the garment bags, a 45mm at collarbone height and a little below, a hanger stack crossing the top right; hairline to the robe knot, a rail of looks behind her.\n\nAo, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette.\n\nShe stands half-turned at the mirror in a black satin bra and high-cut briefs under a white silk robe slipping down one shoulder, a row of pinned numbers in her fist. Her right hand holds the robe's lapel against her arm, and her left is smoothing the number tag flat on her thigh.\n\nLips stay closed, chin toward the mirror, eyes on the reflection's edge.\n\nBackstage reads as rails and tape marks — three racks of half-dressed looks, a steamer hissing on the floor, a makeup chair pushed into the corner — and the mirror behind holds only the back of her head and one shoulder.\n\nOne bare bulb at the makeup mirror washes her cheek, and the silvering answers with a small square near her jaw. Robe white and rail grey, cobalt-blue on the number tag pin.\n\nlimited pop-art palette with explosive cobalt-blue accents. Her bare feet are set on the taped floor, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "AO-X56",
+        "title": "아오 성인 56 · 버스 차고지 · 버스 옆면에 몸을 기댄 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "아오",
+          "카라선화",
+          "L6",
+          "유혹구도",
+          "차고지",
+          "버스",
+          "뒤태"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, vertical 9:16 frame.\n\nLow by the inspection pit, a 24mm at knee height tipped up, the bus flank running away to the bay door; hair to the oil-dark concrete under both boots, a wheel arch low right.\n\nAo, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette.\n\nShe leans her front into the bus, back open to the yard, her top hooked on one elbow. Her right hand is flat on the panel above her head, and her left holds a key ring at her hip.\n\nChin turned a little toward the shoulder, lips closed, eyes down the depot.\n\nThe depot yawns behind her in grey — four buses nose-in at the wall, a fuel hose coiled on its hook, a bucket and broom squared by the pit — and the far door is left as bare light.\n\nA bay lamp high on the girder bands the flank white, and the paint smears a second line beside her arm. Bus grey and pit black, cobalt-blue at the key ring tag.\n\nlimited pop-art palette with explosive cobalt-blue accents. Her boots are set on the concrete, both toes forward. Her proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "AO-X57",
+        "title": "아오 성인 57 · 미완성 쇼플랫 · 비닐 시트 사이의 플로어 램프",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "아오",
+          "카라선화",
+          "L4",
+          "유혹구도",
+          "쇼플랫",
+          "비닐 시트",
+          "공사 중"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, vertical 9:16 frame.\n\nFrom the unit doorway, a 35mm at waist height and level, hanging sheeting filling both sides; her head tops it, the screed under both boots bottoms it, a paint tin low left.\n\nAo, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette.\n\nShe stands in the middle of the empty flat in a black satin bra and matching briefs under an open painter's overall with the sleeves knotted at her waist, dust across her forearms. Her right hand holds a roller by its frame against her thigh, and her left is pulling one plastic sheet aside to let the lamp through.\n\nLips together, chin up at the bare conduit, gaze along the corridor of sheeting.\n\nThe flat is all bare screed and sheeting — a stack of tiles squared by the wall, a step ladder opened under the ceiling rose, an extension reel trailing across the floor — and the windows are taped over in grey.\n\nA bare floor lamp in the corner throws a warm wedge that the sheeting doubles across her hip. Screed grey and sheeting white, cobalt-blue at the extension socket.\n\nlimited pop-art palette with explosive cobalt-blue accents. Her bare feet are set on the bare screed, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size."
+      },
     ],
     "sion": [
       {
@@ -10638,7 +11250,160 @@ const ADULT_PROMPT_CATALOG = {
           "수문"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette, In a concrete sluice control room above the canal, the lens stands directly behind her at hip height, she stands at the wide window with both bare feet set apart on the iron floor, her bare back and bare buttocks turned squarely to the lens and her front facing the canal gates, her right hand on the crank wheel and her left hand flat on the window sill, a single electric-cyan lamp above the dead control panel, black water sliding under the raised gates beyond the glass, her head turned only far enough to show one ear, limited pop-art palette with explosive electric-cyan accents and one cyan lamp against the night. Her proportions are 7.5 heads tall with a natural head size."
-      }
+      },
+      {
+        "id": "SI-X47",
+        "title": "시온 성인 47 · 천체투영관 좌석 사이 · 등을 대고 누운 채",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "시온",
+          "카라선화",
+          "L4",
+          "유혹구도",
+          "천체투영관",
+          "돔",
+          "밤"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, vertical 9:16 frame.\n\nAbove the seat bank looking straight down, a 24mm at seat-back height with the dome curve bent into the top corners; her hair on the carpet starts it, the row in front ends it, a seat arm low left.\n\nSion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette.\n\nShe has slid down off the reclined seat onto the carpeted aisle and lies back across it in a black satin bra and briefs beneath an unbuttoned white shirt spread under her, her arms folded behind her head and one knee raised. Her right hand cradles the back of her skull, and her left rests palm-up on the carpet beside her hip.\n\nLips closed, chin tipped back, eyes up into the projected dark.\n\nThe dome above is scattered with faint points, and the seat bank recedes in arcs — two rows of folded seats, a dropped jacket over one armrest, the aisle light at the far curve — while everything below the projection stays desaturated grey.\n\nA dim aisle strip runs cold along the seat feet, and the projection scatters pale points over her collarbone. Dome black and carpet grey, electric-cyan at the strip casing.\n\nlimited pop-art palette with explosive electric-cyan accents. Her bare feet are set on the aisle carpet, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "SI-X48",
+        "title": "시온 성인 48 · 여관 목욕탕 새벽 · 나무 울퉁불퉁한 물동이를 든 채",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "시온",
+          "카라선화",
+          "L5",
+          "유혹구도",
+          "여관",
+          "목욕탕",
+          "새벽"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, vertical 9:16 frame.\n\nOn the wet washing ledge, a 40mm at hip height level across the water, steam softening the far wall; hairline to the ledge under her knees, a wooden bucket right.\n\nSion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette.\n\nShe kneels on the tiled washing floor with a small white towel spread across the front of her chest and another laid over her lap, her shoulders and back bare and her hair pinned high. Her right hand tips a wooden bucket so the last of the water runs over her shoulder, and her left holds the towel's corner at her collarbone.\n\nMouth closed, chin down, eyes on the water leaving her arm.\n\nThe bath behind her is still and old — a row of low taps along the tiled wall, a wooden stool pushed in beside hers, steam curling off the deep bath — and the far wall keeping only a flat pale grey behind the mist.\n\nA small fixture over the taps warms a band through the steam, and the wet tiles smear it under her knees. Tile white and steam grey, electric-cyan at the tap collar.\n\nlimited pop-art palette with explosive electric-cyan accents. Her knees and toes are set on the wet tile, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "SI-X49",
+        "title": "시온 성인 49 · 다도실 · 하오리를 어깨에 건 채 다기를 정리하고",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "시온",
+          "카라선화",
+          "L4",
+          "유혹구도",
+          "다도실",
+          "다기",
+          "다다미"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, vertical 9:16 frame.\n\nLow on the tatami, a 45mm at knee height and slightly up, shoji laid into pale panels behind; hairline to the mat at her thighs, a tea bowl low right.\n\nSion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette.\n\nShe kneels at the tea table in a black satin bra with a long charcoal haori hanging off both shoulders, her knees together on the mat. Her right hand turns a tea bowl a quarter turn, and her left holds a bamboo whisk upright above the bowl's rim.\n\nLips stay closed, chin down at the bowl, eyes in its shallows.\n\nThe room reads in mats and paper — a hanging scroll on the far wall, a kettle set in the hearth, a lacquer tray squared beside her knee — while the shoji let the daylight in as an even grey.\n\nA low paper lamp beside the hearth warms her throat, and the lacquer tray returns a slow glossy oval under her hand. Mat straw and paper white, electric-cyan at the tray edge.\n\nlimited pop-art palette with explosive electric-cyan accents. Her knees are set on the tatami, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "SI-X50",
+        "title": "시온 성인 50 · 얼어붙은 호수 나무 부두 · 난간에 기댄 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "시온",
+          "카라선화",
+          "L6",
+          "유혹구도",
+          "얼음 호수",
+          "부두",
+          "뒤태"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, vertical 9:16 frame.\n\nOut on the ice six paces from the pier, a 30mm at shoulder height level with the posts, the far shore held in; hair to the ice at the pier foot, a rope coil low left.\n\nSion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette.\n\nHer coat has fallen to her elbows and her blouse is open away from the spine, the whole bare line of her back to the lake. Her right hand rests on the frozen rail, her left holds a scarf at her hip.\n\nHer chin is past the shoulder far enough to catch the lashes, lips closed, eyes out over the ice.\n\nThe lake beyond lies flat and white into a stand of bare birches — a woodpile under a tarpaulin on the near bank, a single lamp on the far landing, a row of ice-fishing stakes — and the sky above is left wide and empty.\n\nA shore lamp behind her bands the ice warmly, and the frozen surface mirrors it dully under the pier. Ice white and birch grey, electric-cyan at the far landing lamp.\n\nlimited pop-art palette with explosive electric-cyan accents. Her boots are set on the frosted boards, both toes forward. Her proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "SI-X51",
+        "title": "시온 성인 51 · 고서 복원실 · 습기 조절기 앞에 앉아",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "시온",
+          "카라선화",
+          "L4",
+          "유혹구도",
+          "복원실",
+          "고서",
+          "클로즈업"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, vertical 9:16 frame.\n\nOn the worktable's far edge, an 85mm at mouth height and very close, the humidifier softened to a pale block; brow to the open book, a bone folder low left.\n\nSion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette.\n\nShe leans over the table in a black satin strapless bra under a linen work coat hanging open off her shoulders, her sleeves rolled and her hair tucked behind one ear. Her right hand presses a strip of repair tissue flat with the folder, and her left holds a scalpel steady above the spine.\n\nLips barely apart with concentration, chin at the page, eyes on the tear.\n\nThe restoration lab reads as white and dustless — a humidifier breathing at the wall, a press standing open, three stacked volumes tied with tape — while the room keeps to flat greys and unshaded paper white.\n\nA long-armed lamp pools clean light over the page, and the press glass holds a small hard highlight. Paper white and lab grey, electric-cyan at the humidifier dial.\n\nlimited pop-art palette with explosive electric-cyan accents. Her bare feet are set on the lab floor, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "SI-X52",
+        "title": "시온 성인 52 · 옥상 양봉장 · 방망이 모자를 쓴 채 셔츠를 벗겨",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "시온",
+          "카라선화",
+          "L4",
+          "유혹구도",
+          "옥상 양봉장",
+          "벌통",
+          "해질녘"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, vertical 9:16 frame.\n\nBehind a hive box, a 40mm at chest height level, three hive roofs crossing the middle distance; hairline to the hive lid at her hip, the smoker can right.\n\nSion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette.\n\nShe wears a veiled beekeeper's jacket with its front unbuttoned away over a black satin bra, the veil pushed back on her head, and long gloves on both hands. Her right hand lifts a frame of honeycomb clear of its box, and her left holds the smoker's bellows with one gloved thumb.\n\nLips closed, chin toward the frame, eyes on the bees.\n\nThe rooftop apiary runs to a low parapet with five more hives in a line — a spare lid propped on end, a bucket of burr comb, a water tray set for the bees — and the city beyond the parapet is left as flat grey shapes.\n\nLate sun across the parapet lights the smoke in the air, and the tin lid smears a small hot patch by her glove. Hive grey and honeycomb white, electric-cyan at the smoker collar.\n\nlimited pop-art palette with explosive electric-cyan accents. Her boots are set on the gravel roof, both toes forward. Her proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "SI-X53",
+        "title": "시온 성인 53 · 간조 암반 웅덩이 · 물에 쇄골까지 잠긴 채",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "시온",
+          "카라선화",
+          "L5",
+          "유혹구도",
+          "암반",
+          "웅덩이",
+          "간조"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, vertical 9:16 frame.\n\nOn the rock shelf above the water, a 55mm level with her collarbone, misted far rocks banked soft; hairline to the waterline at her chest, weed low right.\n\nSion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette.\n\nShe stands in the rock pool with the surface at her collarbones, hair loose and wet along her neck, sandals left on the dry rock behind her. Her right hand trails under the surface, and her left is braced on the weed-covered stone by her hip.\n\nLips shut, chin up a fraction, gaze out across the shelf.\n\nThe shore around her is all shelf and gull cries — a crate of gear left on the dry rock, a towel dropped over a stone, the tide line marked dark across everything — while the far headland fades to flat grey.\n\nA low sun through haze sheets the water top, and the pool scatters white pieces over her collarbone. Rock grey and sea white, electric-cyan at the crate rope.\n\nlimited pop-art palette with explosive electric-cyan accents. Her bare shoulders break the water at chest height, the rest submerged. Her proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "SI-X54",
+        "title": "시온 성인 54 · 어획 얼음 창고 · 얼음 더미 앞의 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "시온",
+          "카라선화",
+          "L6",
+          "유혹구도",
+          "얼음 창고",
+          "어획",
+          "뒤태"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, vertical 9:16 frame.\n\nAt the chute mouth, a 28mm at hip height level, the ice heap dragged into the corners; hair to the wet slats under both boots, a shovel low left.\n\nSion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette.\n\nFacing the ice with her bare back to the camera, sweater and shirt dragged off one wrist in the cold. Her right hand is flat on a block, her left holds short gloves at her hip.\n\nChin just past the shoulder, lips closed, eyes down at the fish boxes.\n\nThe store runs into mist and slats — stacked fish boxes along one wall, a plastic curtain hanging in the chute, a temperature gauge by the door — while everything stays in desaturated grey with the breath in the air turning white.\n\nA caged bulb above the chute lays a hard circle on the ice, and the wet slats break it under her boots. Ice white and slat grey, electric-cyan at the gauge needle.\n\nlimited pop-art palette with explosive electric-cyan accents. Her boots are set on the wet slats, both toes forward. Her proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "SI-X55",
+        "title": "시온 성인 55 · 천문대 돔 슬릿 앞 · 망원경에 손을 얹고",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "시온",
+          "카라선화",
+          "L4",
+          "유혹구도",
+          "천문대",
+          "망원경",
+          "밤"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, vertical 9:16 frame.\n\nOn the catwalk ring outside the slit, a 30mm at shoulder height level, dome ribs bending overhead; hair to the steel plate under both boots, the slit frame right.\n\nSion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob with blunt bangs, hypnotic ice-cyan spiral eyes, black teardrop earrings and a studded black choker, curvy voluptuous figure with large breasts, a large heavy bust, narrow waist, wide hips and soft glamorous hourglass silhouette.\n\nShe stands at the telescope in a black satin bra and briefs under an open fleece jacket and a long scarf, the dome slit open behind the tube. Her right hand rests on the counterweight, and her left is turning the focus knob a fraction.\n\nLips stay closed, chin lifted to the eyepiece, gaze up along the tube.\n\nThe dome around her is all ribs and shadow — a chart table with a red-covered lamp, a case of eyepieces open on the floor grating, the slit's shutter track running overhead — while the walls stay a flat desaturated grey.\n\nA chart-table lamp lights her cheek narrowly, and the painted tube draws a thin bright line along its length. Dome grey and tube white, electric-cyan at the eyepiece latch.\n\nlimited pop-art palette with explosive electric-cyan accents. Her boots are set on the steel grating, both toes forward. Her proportions are 7.5 heads tall with a natural head size."
+      },
     ],
     "minty": [
       {
@@ -11657,7 +12422,160 @@ const ADULT_PROMPT_CATALOG = {
           "사탕 공장"
         ],
         "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build, On the stopped conveyor of a candy factory, the lens sits at belt height across the line, she lies back along the wide stainless belt with both legs stretched together along it and both sneakers braced on the far edge, wearing just a narrow white adhesive bandage strip laid diagonally across her chest and a mint satin brief, both arms folded over her chest covering her bust, her hands tucked flat under her opposite arms, her head tipped back among scattered mint candies, she laughs up at the lens with a bright teasing grin, limited pop-art palette with explosive seafoam-mint accents and long rows of fluorescent tubes overhead. Her proportions are 7.5 heads tall with a natural head size."
-      }
+      },
+      {
+        "id": "MN-X38",
+        "title": "민티 성인 38 · 오락실 경품 교환대 · 봉제인형을 안은 채",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "민티",
+          "카라선화",
+          "L4",
+          "유혹구도",
+          "오락실",
+          "경품",
+          "인형"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, vertical 9:16 frame.\n\nOn the prize counter itself, a 55mm at nose height and very close, the plush wall going soft; hairline to the counter laminate, a keychain top left.\n\nMinty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build.\n\nShe leans over the counter in a black satin bra and a short pleated skirt, a varsity jacket sliding down off one shoulder, an armful of plush toys against her chest. Her right hand holds up a small mint plush by one paw, and her left is digging in a paper ticket roll for the next stub.\n\nLips press in a pleased line, chin toward the plush, eyes on its stitched face.\n\nBehind the counter the prize wall climbs in rows of plush in clear bags — a shelf of keychains, a stack of spare bags, a price chart taped crooked — while everything stays desaturated grey and bone white.\n\nA bare tube above the counter lights the plush from above, and the laminate blooms white under her elbows. Counter grey and plush white, mint-green at the small plush paw.\n\nlimited pop-art palette with explosive mint-green accents. Her bare feet are set on the arcade tile, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "MN-X39",
+        "title": "민티 성인 39 · 실내수영장 탈의 부스 · 커튼을 반쯤 열고",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "민티",
+          "카라선화",
+          "L5",
+          "유혹구도",
+          "수영장",
+          "탈의 부스",
+          "커튼"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, vertical 9:16 frame.\n\nIn from the corridor past the curtain edge, a 35mm square on at chest height, curtain folds filling the right; hairline to the bench edge, a towel hook top left.\n\nMinty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build.\n\nShe stands inside the booth with a white towel held across the front of her chest and a wet swimsuit bunched in her other hand, her shoulders and arms bare, the curtain pulled aside by her elbow. Her right hand pins the towel at her collarbone, and her left wrings the suit out over the floor drain.\n\nHer mouth is open around a word she has not said, chin toward the corridor, gaze off sideways.\n\nThe booth behind her is small and tiled — a bench with a folded towel, a hook with a plastic bag hanging, a drain dark in the corner — and the corridor beyond fades to plain grey.\n\nA corridor strip spills a hard wedge through the curtain gap onto her shoulder, and wet tile smears it bright at her knee. Tile white and curtain grey, mint-green at the bag handle.\n\nlimited pop-art palette with explosive mint-green accents. Her bare feet are set on the wet tile, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "MN-X40",
+        "title": "민티 성인 40 · 만화방 맨 안쪽 칸 · 책장에 기대 앉아",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "민티",
+          "카라선화",
+          "L4",
+          "유혹구도",
+          "만화방",
+          "책장",
+          "칸"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, vertical 9:16 frame.\n\nOn the facing cubicle cushion, a 45mm at knee height level, book spines striping the top of the frame; hairline to the cushion under her knees, a curtain tie left.\n\nMinty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build.\n\nShe sits with her back to the shelf in a black satin bra and an open oversized cardigan, a volume open across her knees, one sock pulled off and left on the floor. Her right hand holds the page flat, and her left is tucked in the cardigan's cuff at her chin.\n\nLips closed on a held breath, chin at the page, eyes on the panel.\n\nThe cubicle is shelved to the ceiling on both sides — a stack of returned volumes on the floor, a can of soda sweating on the ledge, the curtain's ring track overhead — and the aisle beyond is a flat grey.\n\nA clip lamp on the shelf warms an oval on the page, and the plastic jacket gleams along the spine. Page white and shelf grey, mint-green on the soda can.\n\nlimited pop-art palette with explosive mint-green accents. Her bare feet are tucked on the cushion, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "MN-X41",
+        "title": "민티 성인 41 · 강변 불꽃축제 · 유카타가 어깨에서 흘러내린 뒤태",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "민티",
+          "카라선화",
+          "L6",
+          "유혹구도",
+          "축제",
+          "유카타",
+          "뒤태"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, vertical 9:16 frame.\n\nOn the river path two paces below her, a 28mm at hip height tipped up with sky in the frame; hair to the sandals under both feet, a stall pole left.\n\nMinty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build.\n\nTurned to the water, her bare back to the camera, yukata pulled off both shoulders and hanging at her waist with the obi still tied. Her right hand bunches the fabric at her hip, her left lifts a paper fan.\n\nChin turned far enough for one cheek, lips closed, eyes up at the burst.\n\nThe festival runs along the bank behind her — two stalls with their awnings half down, a rope line of lanterns, a dropped sandal by the kerb — while the crowd beyond is only flat grey shapes.\n\nThe burst above the river whitens everything for a moment, and the wet path mirrors it pale under her feet. Night grey and yukata white, mint-green on the fan rib.\n\nlimited pop-art palette with explosive mint-green accents. Her sandals are set on the wet path, both toes forward. Her proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "MN-X42",
+        "title": "민티 성인 42 · 버블티 가게 마감 후 · 컵을 든 채 카운터에 기대",
+        "shot": "closeup",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "민티",
+          "카라선화",
+          "L4",
+          "유혹구도",
+          "버블티",
+          "카운터",
+          "클로즈업"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, vertical 9:16 frame.\n\nBeside the cup sealer on the counter, a 50mm level with her mouth a hand's width off, the syrup rack blurred behind; brow to the dome lid, empty cups low left.\n\nMinty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build.\n\nShe leans on the counter in a black satin bra under a mint shop apron cut low at the front, a straw between her teeth. Her right hand holds a sealed cup up near her chin, and her left is tapping a lid flat onto the next cup.\n\nLips part around the straw, chin at the cup's pearls, eyes on the drink.\n\nThe shop behind her is narrow and shut — a rack of syrup bottles in a graded row, a cooler humming under the counter, a mop leaning by the shutter — while the wall stays a desaturated grey.\n\nAn under-cabinet lamp lights her hands from below, and the sealer face curves a bright line over the counter. Counter steel and cup white, mint-green at the apron tie.\n\nlimited pop-art palette with explosive mint-green accents. Her bare feet are set on the wet floor, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "MN-X43",
+        "title": "민티 성인 43 · 옥상 조립식 풀 · 물에 쇄골까지 잠긴 채",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "민티",
+          "카라선화",
+          "L5",
+          "유혹구도",
+          "옥상",
+          "풀",
+          "밤"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, vertical 9:16 frame.\n\nOn the roof's raised edge above the pool, a 35mm slightly over her collarbone and tipped down, the plastic rim crossing the bottom; hairline to the waterline at her chest, the ladder right.\n\nMinty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build.\n\nShe sits in the shallow inflatable pool up to her collarbones, hair pinned off her neck, a soda can resting on the rim beside her. Her right hand turns the can a quarter turn, and her left trails under the surface at her knee.\n\nLips shut in a small line, chin up at the neighbouring roofs, gaze over the parapet.\n\nThe roof behind her is cluttered and grey — a water tank on legs, a line of potted plants, a folding chair with a towel over its back — and the skyline past the parapet is left as flat dark shapes.\n\nA stair-housing lamp throws a warm patch on the plastic wall, and the water wobbles a white ring around her arms. Roof grey and plastic white, mint-green on the soda can.\n\nlimited pop-art palette with explosive mint-green accents. Her shoulders break the water at chest height, the rest submerged. Her proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "MN-X44",
+        "title": "민티 성인 44 · 즉석사진 부스 안 · 커튼을 잡고 나온 채",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "민티",
+          "카라선화",
+          "L4",
+          "유혹구도",
+          "사진 부스",
+          "커튼",
+          "스티커"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, vertical 9:16 frame.\n\nOn the booth bench facing her, a 28mm at chin height and very close, the curtain rod bowing across the top; hairline to the vinyl edge, photo stickers low right.\n\nMinty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build.\n\nShe kneels up on the bench in a black satin bra with matching high-cut briefs and an open oversized shirt, one curtain hook still in her hand and the curtain pulled back. Her right hand holds a strip of four photo stickers up beside her face, and her left keeps the curtain open a hand's width.\n\nLips pursed around a held pose, chin toward the lens side, eyes on the sticker strip.\n\nThe booth's interior is lined with sample strips in a grid — a bench worn shiny at the edge, a coin slot lit below, the curtain's hem dragging the floor — and the corridor beyond the gap reads as plain grey.\n\nA ring light around the lens lays even white on her face, and the mirror panel softens a second glow behind her shoulder. Sticker white and booth grey, mint-green on the strip border.\n\nlimited pop-art palette with explosive mint-green accents. Her knees are set on the bench vinyl, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "MN-X45",
+        "title": "민티 성인 45 · 아이스크림 트럭 안 · 냉동고에 기대 앉아",
+        "shot": "full",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "민티",
+          "카라선화",
+          "L6",
+          "유혹구도",
+          "아이스크림 트럭",
+          "냉동고",
+          "뒤태"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, vertical 9:16 frame.\n\nOn the serving hatch counter looking in, a 24mm at shoulder height level, both freezer walls inside the frame; hair to the ribbed floor under both feet, the hatch frame squaring it.\n\nMinty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build.\n\nCrouched away from the hatch, her bare back to the camera, top discarded on the freezer lid while she digs in the stock. Her right hand reaches between two boxes, her left braces on the rim.\n\nChin a little toward the shoulder, lips closed, eyes on the tubs.\n\nThe truck's interior is packed and narrow — stacked tubs in a receding line, a row of cones in a holder, a price list taped beside the hatch — while the metal stays in desaturated grey and bone white.\n\nA hatch lamp drops a warm square down her spine, and the freezer trim draws a short bright line by her hip. Freezer grey and truck white, mint-green on the tub lid.\n\nlimited pop-art palette with explosive mint-green accents. Her bare feet are set on the ribbed floor, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size."
+      },
+      {
+        "id": "MN-X46",
+        "title": "민티 성인 46 · 고속도로 휴게소 안마의자 코너 · 다리를 뻗은 채",
+        "shot": "upper",
+        "ratio": "9:16",
+        "category": "유혹·그라비아",
+        "tags": [
+          "민티",
+          "카라선화",
+          "L4",
+          "유혹구도",
+          "휴게소",
+          "안마의자",
+          "밤"
+        ],
+        "body": "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, vertical 9:16 frame.\n\nOn the table beside the machine, a 50mm at shoulder height just off square, empty chairs stacking behind; hairline to the armrest under her elbow, a drink can low left.\n\nMinty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build.\n\nShe lies back in a coin massage chair in a black satin bra and short skirt with a thin jacket hanging open off both shoulders, one leg stretched out along the footrest. Her right hand holds the chair's remote by its cord, and her left rests on the armrest's worn vinyl.\n\nLips closed in a lazy line, chin rolled to the window, gaze out at the forecourt.\n\nThe rest stop behind her is a wide empty hall — a row of chairs with their covers worn, a vending machine lit at the wall, a bin overflowing by the pillar — and the windows are flat grey with the night beyond.\n\nA strip light above the chairs lays a long white line on her collarbone, and the window beads the forecourt lamps behind her head. Hall grey and vinyl white, mint-green on the remote button.\n\nlimited pop-art palette with explosive mint-green accents. Her bare feet are set on the footrest, five toes on each foot. Her proportions are 7.5 heads tall with a natural head size."
+      },
     ],
     "others": [
       {
@@ -14595,7 +15513,160 @@ const ADULT_PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, a cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and narrow waist, Kneeling on the wide seat of an empty first-class cabin and framed from her folded calves to her chin, both knees on the cushion with her weight back on her heels as she faces the camera obliquely, a folded white airline blanket laid across her lap and hips, a narrow white adhesive bandage strip running flat across her bust, her right forearm pressed over her chest above it while her left hand grips the seat back beside her shoulder, her long black hair sliding over one shoulder, seat rows and the aisle receding in thin ink lines behind her with a closed tray table squared on the seat opposite, the camera level with her collarbone from the aisle, white daylight through the oval windows lying in soft bands across the seat, clean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette"
-      }
+      },
+      {
+        "id": "NOA-X27",
+        "title": "노아 성인 27 · 막차 지나간 지하철 승강장 · 코트를 걸친 채 벤치에",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "L4",
+          "유혹구도",
+          "지하철",
+          "승강장",
+          "막차 후"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, vertical 2:3 frame.\n\nAt the platform edge, a 50mm flat at shoulder height, the tunnel mouth stacked behind her head; her hairline begins the picture, the bench steel under her thigh ends it, a pillar trimming the left.\n\nA cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and a narrow waist.\n\nShe sits back on the platform bench with a long charcoal wool coat hanging open over a black satin bra and high-cut briefs, one leg crossed over the other. Her right hand rests on the coat's lapel, holding it just off her shoulder, and her left turns a folded newspaper on the seat beside her.\n\nLips stay closed, chin turned to the tunnel mouth, gaze down the empty rails.\n\nThe platform runs away in tiled columns and dark tunnel — a hanging sign board above the far end, a dropped ticket on the tile, a fire hose cabinet squared in the wall — while everything holds to paper white and charcoal grey.\n\nA ceiling strip lays one hard bar along the bench, and the polished tile mirrors it in a single pale line under her heel. Charcoal and paper white, cobalt-blue only on the route band overhead.\n\nclean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "NOA-X28",
+        "title": "노아 성인 28 · 호텔 린넨 클로짓 · 수건을 앞에 든 채",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "L5",
+          "유혹구도",
+          "호텔",
+          "린넨실",
+          "수건"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, vertical 2:3 frame.\n\nOn a stack of folded sheets just inside the door, a 40mm square on at chest height, shelf uprights striping both sides; hairline to the towel hem at her thigh, a folded sheet low left.\n\nA cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and a narrow waist.\n\nShe stands between the shelves holding a thick white towel across the front of her chest with both hands, her shoulders and the long line of her back bare, a linen cart at her hip. Her right hand pins the towel's corner at her collarbone, and her left catches a falling sheet against the cart's edge.\n\nMouth shut, chin down at the sheet, eyes following the fabric.\n\nThe closet runs back in white bundles and steel shelves — three rows of wrapped linens, a hanging clipboard, a stack of pillows squared on the top shelf — with the wall behind left blank paper white.\n\nA bare bulb at the aisle end pools the shelf faces, and the steel cart breaks a thin glint at her hip. Sheet white and steel grey, cobalt-blue on the clipboard clip.\n\nclean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "NOA-X29",
+        "title": "노아 성인 29 · 도서관 카드 목록 서랍 앞 · 셔츠가 흘러내린",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "L4",
+          "유혹구도",
+          "도서관",
+          "카드 목록",
+          "클로즈업"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, vertical 2:3 frame.\n\nSet into the next drawer bay, a 60mm at mouth height and very close, brass handles repeating behind; brow to the drawer front at her wrist, a pulled drawer low right.\n\nA cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and a narrow waist.\n\nShe leans over an open card catalogue drawer in a black silk chemise with a thin strap slipped off her shoulder under a white shirt hanging open down her back, one bare arm braced on the cabinet. Her right hand walks a card forward on its rod, and her left holds the drawer's front against her hip.\n\nLips parted on a held word, chin at the card, eyes on the handwriting.\n\nThe catalogue hall recedes in bays of narrow drawers — a brass lamp on a reading stand, a stack of returned cards squared on top, the worn marble floor running under everything — while the walls stay paper white.\n\nA reading-stand lamp lights the card sideways, and the brass pull by her hand tightens to a small gleam. Cabinet charcoal and card white, cobalt-blue at the label frame.\n\nclean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "NOA-X30",
+        "title": "노아 성인 30 · 창고 메자닌 · 팔레트 랙 사이의 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "L6",
+          "유혹구도",
+          "창고",
+          "메자닌",
+          "뒤태"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, vertical 2:3 frame.\n\nFrom the mezzanine steel stair, a step above her hips and tilted gently down on a 28mm, pallet racks in both corners; hair to the grating under both feet, the stair rail low left.\n\nA cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and a narrow waist.\n\nHer shoulders and spine are bare to the camera as she works at the rack, a shirt hanging from one wrist. Her right hand holds a clipboard to the upright, her left lies flat on a wrapped pallet.\n\nChin just past the shoulder, lips closed, gaze along the aisle.\n\nThe warehouse rises behind her in grey levels — pallets stacked three high, a strip of floor tape running away, a hanging cage light at the aisle's end — while the far wall stays paper white and bare.\n\nA cage light above the aisle circles her shoulder blades, and the shrink wrap folds it bright near her hand. Pallet grey and paper white, cobalt-blue on the clipboard clip.\n\nclean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "NOA-X31",
+        "title": "노아 성인 31 · 폐관 후 조각장 · 대리석 받침에 기대",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "L4",
+          "유혹구도",
+          "미술관",
+          "조각장",
+          "마감 후"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, vertical 2:3 frame.\n\nAt the gallery rope line, a 35mm waist-high and tipped a touch up, the plinth squared behind her; hairline to the plinth edge under her palm, a stanchion low right.\n\nA cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and a narrow waist.\n\nShe leans her hip on a marble plinth in a black satin strapless bra and a long charcoal skirt left unfastened and sitting low, a white shirt hanging open off both shoulders. Her right hand rests flat on the plinth's top, and her left holds the shirt's cuff closed at her wrist.\n\nLips together, chin lifted at the skylight, gaze above the lens.\n\nThe sculpture court opens behind her in white — three covered plinths in a receding line, a bench squared against the wall, the tall windows blanked for the night — and the far end stays paper white.\n\nA skylight strip lays a clean vertical band down her arm, and the marble floor stretches it long at her feet. Marble grey and paper white, cobalt-blue at the rope cord.\n\nclean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "NOA-X32",
+        "title": "노아 성인 32 · 타일 욕실 욕조 · 물에 쇄골까지 잠긴 채",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "L5",
+          "유혹구도",
+          "욕실",
+          "욕조",
+          "물"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, vertical 2:3 frame.\n\nOn the bath's far edge, a 45mm a hand's width over the water at collarbone height, tiles stacking behind; hairline to the waterline at her chest, the spout left.\n\nA cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and a narrow waist.\n\nShe lies back in the bath with the water at her collarbones, her shoulders and knees breaking the surface, her hair gathered up wet into a loose knot. Her right hand rests on the bath's rim by her shoulder, and her left is under the water at her knee.\n\nLips closed and slightly pressed, chin up at the ceiling, gaze on the far wall.\n\nThe bathroom behind her is tiled floor to ceiling — a folded towel on the stool, a bottle squared on the ledge, the door's frosted panel pale with the corridor beyond — and the grout lines carry the perspective.\n\nA fixture over the mirror spreads soft light down the tiles, and the water wavers a white line across her shoulders. Tile white and grout grey, cobalt-blue on the bottle cap.\n\nclean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "NOA-X33",
+        "title": "노아 성인 33 · 재단실 피팅 단상 · 핀을 문 채",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "L4",
+          "유혹구도",
+          "재단실",
+          "피팅 단상",
+          "거울"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, vertical 2:3 frame.\n\nOn the cutting table across the room, a 40mm knee-high and rising to the platform, the mirror's lower edge in shot; hairline to the platform lip, a tape measure trailing off the table.\n\nA cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and a narrow waist.\n\nShe stands on the fitting platform in a black satin bra and high-cut briefs with a half-built bodice pinned around her middle, the muslin hanging open, and a pincushion strapped to her wrist. Her right hand holds three pins between her lips' corner, and her left smooths the muslin flat at her waist.\n\nLips parted around the pins, chin at the seam, eyes on the fabric.\n\nThe atelier behind her is all paper and calico — a dress form with its cover half on, a rack of half-finished pieces, shears squared on the table — while the room stays paper white.\n\nA long-armed work lamp lights the muslin sideways, and the mirror edge draws a narrow silver line beside her. Calico white and table charcoal, cobalt-blue on the pincushion band.\n\nclean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "NOA-X34",
+        "title": "노아 성인 34 · 촬영 스튜디오 배경지 앞 · 등진 채 스탠드를 잡고",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "L6",
+          "유혹구도",
+          "스튜디오",
+          "배경지",
+          "뒤태"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, vertical 2:3 frame.\n\nBeside the light stand at the seamless edge, a 30mm at hip height level, the paper's curve kept inside; hair to the taped floor under both feet, the seamless roll low.\n\nA cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and a narrow waist.\n\nHer back and shoulders are bare to the camera against the white paper, a robe pushed to her elbows. Her right hand grips the stand column above her head, her left bunches the robe at her hip.\n\nChin turned enough for the jaw and one ear, lips closed, gaze along the paper.\n\nThe studio behind her is stripped down — a rolled seamless leaning at the wall, an apple box squared by the stand, a cable taped flat across the floor — while everything stays paper white and grey.\n\nA soft box behind the column edges her spine, and the seamless floor pales a reflection under her feet. Paper white and stand grey, cobalt-blue on a clapper board by the apple box.\n\nclean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "NOA-X35",
+        "title": "노아 성인 35 · 역 코인 로커 통로 · 문을 연 채 돌아보고",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "L4",
+          "유혹구도",
+          "역",
+          "코인 로커",
+          "통로"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, cobalt-blue, vertical 2:3 frame.\n\nIn the aisle between locker banks, a 35mm at shoulder height off to one side, doors striping into the back; hairline to the handle at her hip, an open door edge on the right.\n\nA cool confident early-20s woman, long glossy jet-black wavy hair with airy wispy bangs, sharp cobalt-blue eyes, thin silver chain earrings, clear porcelain skin, curvy figure with a full bust and a narrow waist.\n\nShe has one locker open and turned half back toward the aisle, a charcoal trench coat over a black satin bra, hanging open above a short skirt left unfastened. Her right hand holds the locker door's edge, and her left presses a folded coat receipt into her pocket.\n\nLips closed, chin over her shoulder, gaze back down the corridor.\n\nThe locker bank runs away in grey doors — a bench with a dropped scarf, a change machine lit at the end, a numbered plate on every door — and the far exit is left blank with daylight.\n\nA ceiling panel bands the doors coolly, and the polished floor repeats it in a soft line under her heel. Locker grey and paper white, cobalt-blue on the change machine slot.\n\nclean ink contours with cobalt-blue accent shadows, limited monochrome and cobalt-blue color palette."
+      },
     ],
     "vera": [
       {
@@ -16778,7 +17849,160 @@ const ADULT_PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, a poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and narrow waist, Seen strictly from behind inside the riding arena of an empty equestrian club, she stands with both bare feet on the raked pale sand and her full bare back, waist and hips to the camera, her front turned away beyond the curve of her body with both arms folded across it so only her shoulders and the line of her spine show, her long platinum hair falling down the middle of her back, a black rail fence running level across the frame beyond her with a black leather saddle resting on it, tall windows above the rail letting white daylight lie in long bands across the sand, her head turned a little to the left so only her ear and the edge of her jaw show, the camera level with the middle of her back several paces behind, clean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette"
-      }
+      },
+      {
+        "id": "VERA-X27",
+        "title": "베라 성인 27 · 연회장 긴 식탁 · 의자에 다리를 꼬고",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "L4",
+          "유혹구도",
+          "연회장",
+          "식탁",
+          "마감 후"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, vertical 2:3 frame.\n\nAt the long table's far end, an 85mm down the cloth at chest height, empty chairs compressed into bands; hairline to the table edge at her lap, a candelabra arm top left.\n\nA poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and a narrow waist.\n\nShe sits at the head of the table with one leg crossed over the other in a black satin strapless bra, a long black satin skirt split high on the thigh, a white dinner jacket hanging open off her shoulders. Her right hand rests on the stem of a single glass, and her left turns a folded napkin on its edge.\n\nLips closed, chin toward the tall windows, gaze out past the glass.\n\nThe banquet hall behind her recedes in white cloth and dark chairs — three settings cleared to the crumb, a folded menu left open, the parquet running away beneath it all, the walls left paper white.\n\nA chandelier lays a wide soft field on the cloth, and the silverware breaks it into small bright pieces by her hand. Cloth white and chair charcoal, emerald-green on the glass stem.\n\nclean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "VERA-X28",
+        "title": "베라 성인 28 · 대리석 욕탕 · 물에 쇄골까지 잠긴 채",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "L5",
+          "유혹구도",
+          "욕탕",
+          "대리석",
+          "증기"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, vertical 2:3 frame.\n\nOn the bath's marble steps, a 50mm a little above her collarbone and level, steam gathered to a pale wall; the picture opening at her hairline and closing where the water crosses her chest, the basin rim low right.\n\nA poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and a narrow waist.\n\nShe stands in the steaming bath with the surface at her collarbones, hair pinned up and shoulders bare above it, a folded towel set on the marble beside her. Her right hand cups water toward her shoulder, and her left rests flat on the bath's edge.\n\nLips shut, chin lifted a fraction, gaze on the steam past the far basin.\n\nThe bath hall opens behind her in marble — a row of basins along the wall, a brass tap at each, steam drifting under the vaulted ceiling — and the far end fades into pale mist.\n\nA high window shaft cuts the steam and lands on her shoulder, and the water pools it white around her. Marble white and steam grey, emerald-green on the towel border.\n\nclean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "VERA-X29",
+        "title": "베라 성인 29 · 보석 공방 작업대 · 루페를 낀 채",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "L4",
+          "유혹구도",
+          "보석 공방",
+          "루페",
+          "클로즈업"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, vertical 2:3 frame.\n\nOn the bench peg's shadow, a 60mm at cheek height and very close, the tool rack soft behind; brow to the stone tray at her hands, tweezers low left.\n\nA poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and a narrow waist.\n\nShe leans over the bench in a black satin bra with a white work apron tied over it, a loupe clipped over one eye, her hair tied back. Her right hand holds a claw setting steady with tweezers, and her left turns a small screwdriver into a prong.\n\nLips pressed in a fine line, chin at the setting, gaze through the loupe.\n\nThe workshop behind her is all small drawers and steel — a rack of files in a graded row, a tray of loose stones sorted into squares, a lamp's arm folded down over the bench — while the walls stay paper white.\n\nA bench lamp drops a hard circle on the setting, and the polished tray makes a bright spot under the tweezers. Bench grey and paper white, emerald-green on the loose stone.\n\nclean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "VERA-X30",
+        "title": "베라 성인 30 · 눈 덮인 저택 발코니 · 난간에 등을 기댄 채",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "L6",
+          "유혹구도",
+          "저택",
+          "발코니",
+          "겨울"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, vertical 2:3 frame.\n\nIn the open French door behind her, a 30mm at shoulder height level with the iron rail and snow beyond; hair to the drift at her heels, the door frame squaring the left.\n\nA poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and a narrow waist.\n\nHer gown is unzipped down the spine and held at the hips, the bare back open to the cold. Her right hand holds the waist, her left rests on the snow-dusted rail.\n\nChin just past the shoulder, lips closed, gaze down into the garden.\n\nThe estate beyond the rail lies white and still — a hedge line under snow, two bare trees along the drive, a lamp on the far gate — while the sky is left blank paper white.\n\nA lamp behind her throws a warm rectangle through the door onto her back, and the snow below pales it at her feet. Snow white and iron grey, emerald-green on the lining at her hip.\n\nclean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "VERA-X31",
+        "title": "베라 성인 31 · 대저택 계단참 · 난간을 짚고 돌아선",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "L4",
+          "유혹구도",
+          "저택",
+          "계단참",
+          "샹들리에"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, vertical 2:3 frame.\n\nFrom the step under the landing, a 35mm hip-high and rising along the banister, the chandelier's lower tier in shot; hairline to the carpeted stair nose, the newel on the right.\n\nA poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and a narrow waist.\n\nShe has paused halfway up the stair with one hand on the banister, a black satin bra and high-cut briefs under a floor-length opera coat hanging open from her shoulders. Her right hand holds the rail, and her left gathers the coat's front at her waist.\n\nLips together, chin over her shoulder, gaze down the stairwell.\n\nThe hall below her is empty marble — a console table with a single vase, a runner squared along the stair's centre, the front door's fanlight pale above — while the walls hold to paper white and grey.\n\nA chandelier above the landing scatters broad soft light down the steps, and the waxed banister stretches it along its curve. Marble white and banister charcoal, emerald-green on the vase below.\n\nclean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "VERA-X32",
+        "title": "베라 성인 32 · 옥상 수영장 · 물에 쇄골까지 잠긴 채",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "L5",
+          "유혹구도",
+          "옥상",
+          "수영장",
+          "밤"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, vertical 2:3 frame.\n\nOn the coping above the water, a 45mm level with her collarbone, the skyline flattened to shapes; the picture opens at her hairline and closes at the waterline over her chest, the pool edge low left.\n\nA poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and a narrow waist.\n\nShe stands at the deep end with the surface at her collarbones, shoulders bare, wet hair along her neck, a black satin wrap left on the coping behind her. Her right hand rests on the deck's edge, and her left floats at her side under the surface.\n\nLips closed, chin up at the towers, gaze on the lit windows.\n\nThe roof behind her is a flat plane of paving — a row of loungers folded and stacked, a lamp standard at the corner, the parapet cutting the skyline — and the towers beyond stay pale grey shapes.\n\nA corner lamp lays a bright strip across the water, and the surface breaks it into a white ladder toward her arms. Paving grey and water white, emerald-green on the wrap cord.\n\nclean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "VERA-X33",
+        "title": "베라 성인 33 · 미술관 화이트 큐브 · 조각 받침 곁에",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "L4",
+          "유혹구도",
+          "미술관",
+          "화이트 큐브",
+          "조각"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, vertical 2:3 frame.\n\nAgainst the far wall, a 50mm at shoulder height square to the corner, both white walls meeting behind her; hairline to the plinth's mid-height, a sculpture edge on the right.\n\nA poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and a narrow waist.\n\nShe stands beside a white plinth in a black satin bra and a charcoal pencil skirt left unfastened and low on her hips, a white shirt hanging open off one shoulder. Her right hand rests on the plinth's edge, and her left holds a printed gallery sheet folded against her thigh.\n\nLips stay closed, chin toward the sculpture, gaze resting on it.\n\nThe gallery is bare and bright around her — one more plinth down the wall, a bench squared in the corner, a fire exit plate above the door — while every wall stays paper white.\n\nA ceiling track fields the corner evenly, and the polished concrete fades a pale reflection at her feet. Wall white and plinth grey, emerald-green on the gallery sheet tab.\n\nclean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "VERA-X34",
+        "title": "베라 성인 34 · 마구간 마구실 · 담요를 든 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "L6",
+          "유혹구도",
+          "마구간",
+          "마구실",
+          "뒤태"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, vertical 2:3 frame.\n\nIn the stable aisle, a 28mm at hip height level, stall doors receding on both sides; hair to the straw under both boots, a hanging bridle on the left.\n\nA poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and a narrow waist.\n\nHer blouse is open and dragged off her shoulders, the bare back to the tack rail. Her right hand lifts a folded blanket down, her left holds a curry comb at her hip.\n\nChin turned enough to show the cheek, lips closed, gaze on the stall door.\n\nThe tack room is all leather and iron — bridles in a row on their pegs, a saddle on its stand, straw scattered across the boards — while the stone walls stay grey and the daylight at the door is blank.\n\nA lantern by the rail bands her spine warmly, and the saddle leather softens a small oval below her hand. Leather charcoal and straw pale, emerald-green on the blanket ribbon.\n\nclean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "VERA-X35",
+        "title": "베라 성인 35 · 음악실 하프 옆 · 페달에 발을 얹고",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "L4",
+          "유혹구도",
+          "음악실",
+          "하프",
+          "클로즈업"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, emerald-green, vertical 2:3 frame.\n\nOn the music stand's shelf, a 55mm at collarbone height turned across the harp column, strings repeating into pale lines; hairline to the soundboard at her lap, a pedal rod low right.\n\nA poised elegant mid-20s woman, long straight pale platinum-blonde hair with airy see-through bangs, vivid emerald-green eyes, emerald drop earrings and a fine silver chain necklace, clear porcelain skin, curvy figure with a full bust and a narrow waist.\n\nShe sits at the harp in a black satin bra and a long charcoal skirt with a high slit, a cashmere cardigan hanging open off one shoulder. Her right hand plucks a string near the column, and her left rests on the soundboard's edge.\n\nLips closed and slightly pressed, chin toward the strings, gaze on the vibration.\n\nThe music room recedes behind her in sheet stands and shadow — a second harp under a cover, a stack of scores squared on the bench, a tall window with its curtain half drawn — while the walls are left paper white.\n\nA tall window lights the column sideways, and the varnished soundboard bands it long under her hand. Varnish charcoal and paper white, emerald-green on the score ribbon.\n\nclean ink contours with emerald-green accent shadows, limited monochrome and emerald-green color palette."
+      },
     ],
     "random": [
       {
@@ -20157,7 +21381,160 @@ const ADULT_PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A rear view from the top of the empty bleachers, with the camera set low on the track below, Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist, she stands with both bare feet apart on the concrete tier and her bare back, waist and hips given whole to the lens, one arm crossed high over her chest and the other folded in beneath it, both hands each closing on the opposite elbow so her front stays hidden past the curve of her shoulder, her long wheat-blonde hair gathered forward over one shoulder so the whole of her back shows, the tiers of empty seats stepping away beneath her and a painted lane marker squared on the track, her head turned just until her profile thins to a line at the edge of the frame, white daylight lying across the concrete, coral-orange warming the lane marker and the top rail, loose colored pencil contour lines with visible paper grain and soft graphite shading."
-      }
+      },
+      {
+        "id": "HAYUN-X01",
+        "title": "하윤 성인 01 · 문 닫은 우체국 창구 · 저울 위에 손을 얹고",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "HAYUN",
+          "색연필선화",
+          "L4",
+          "유혹구도",
+          "우체국",
+          "창구",
+          "마감 후"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background, vertical 2:3 frame.\n\nBehind the customer side of the counter, a 45mm flat across the grille at chest height, pigeonholes laid into a grid; hairline to the brass edge at her waist, a stamp drawer low left.\n\nHayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist.\n\nShe leans on the counter in a black satin bra and a short charcoal skirt, a white postal shirt hanging open down her front and slipping off both shoulders. Her right hand rests on the counter's weighing pan, and her left shuffles a bundle of envelopes square against the edge.\n\nLips closed, chin at the envelopes, gaze along the stack.\n\nThe office behind her is shuttered and quiet — a wall of pigeonholes with a few letters left, a stamp drawer pulled half out, the counter's pen chained to its stand — while the wall stays clean white space.\n\nA low pendant over the counter drops a warm circle on the scale, and the brass pan curves a small bright line under her palm. Counter grey and paper white, coral-orange on the letter stamp.\n\nloose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "HAYUN-X02",
+        "title": "하윤 성인 02 · 강가 목욕 오두막 · 수건을 가슴에 든 채",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "HAYUN",
+          "색연필선화",
+          "L5",
+          "유혹구도",
+          "오두막",
+          "목욕",
+          "강가"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background, vertical 2:3 frame.\n\nOn the bench at the hut door, a 50mm at collarbone height level with the plank wall, river light coming over her shoulder; hairline to the towel hem at her hip, the stove pipe right.\n\nHayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist.\n\nShe stands by the wooden tub holding a thin white towel across her chest with both hands, her shoulders and back bare, her hair pinned up loosely. Her right hand pins the towel at her collarbone, and her left is still wet where it hangs at her side.\n\nMouth shut, chin toward the open door, gaze on the river.\n\nThe hut behind her is planks and steam — a wood stove with a kettle on it, a bench with a folded shirt, a dipper hanging on a nail — while the wall opens to white space above the door.\n\nA small window above the tub bars daylight across her shoulder, and the wet boards break it pale under her feet. Plank white and steam grey, coral-orange on the dipper handle.\n\nloose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "HAYUN-X03",
+        "title": "하윤 성인 03 · 제본 공방 · 실을 꿴 바늘을 든 채",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "HAYUN",
+          "색연필선화",
+          "L4",
+          "유혹구도",
+          "제본",
+          "공방",
+          "클로즈업"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background, vertical 2:3 frame.\n\nOn the press arm, a 60mm held a hand's width from her chin, the bench clutter falling away; brow to the open signature at her hands, a bone folder low right.\n\nHayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist.\n\nShe leans over the bench in a black satin bra under a linen apron tied at her waist, its bib folded down, and her hair tied back with a pencil through it. Her right hand holds a needle threaded with linen cord, and her left presses a folded signature open along the spine.\n\nLips pressed with concentration, chin at the thread, gaze on the stitch hole.\n\nThe bindery behind her is all paper and glue — a stack of folded signatures squared up, a pot of paste with its brush across it, a sewing frame standing at the wall, the rest left to white paper.\n\nA short-armed bench lamp lights the signature sideways, and the paste tin lifts a small dull gleam. Paper white and linen grey, coral-orange on the thread spool.\n\nloose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "HAYUN-X04",
+        "title": "하윤 성인 04 · 논마당 볏가리 · 등진 채 이삭을 추리고",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "HAYUN",
+          "색연필선화",
+          "L6",
+          "유혹구도",
+          "논마당",
+          "볏가리",
+          "뒤태"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background, vertical 2:3 frame.\n\nAt the yard's stone wall, a 30mm at hip height level, drying racks carried across the frame; hair to the straw at her feet, a rake leaning low left.\n\nHayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist.\n\nHer shirt hangs open off her arms, the bare back to the yard as she works the rack. Her right hand lifts a sheaf, her left steadies the frame.\n\nChin turned enough for one cheek, lips closed, gaze on the sheaf.\n\nThe yard runs back to a low shed and two drying racks — a stack of sacks squared by the wall, a winnowing basket upturned on a post, the hills dissolving into white paper space.\n\nA late sun across the yard lights the dust in the air, and the packed earth bands it warm under her feet. Straw white and shed grey, coral-orange on the basket rim.\n\nloose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "HAYUN-X05",
+        "title": "하윤 성인 05 · 마을회관 부엌 · 국자를 든 채 돌아보고",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "HAYUN",
+          "색연필선화",
+          "L4",
+          "유혹구도",
+          "마을회관",
+          "부엌",
+          "저녁"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background, vertical 2:3 frame.\n\nOn the long table's near end, a 40mm waist-high and rising across the stove, the ladle rack repeating behind; hairline to the table edge under her elbow, a stack of bowls low right.\n\nHayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist.\n\nShe stands at the stove with her body half turned back to the room, a black satin bra under a loose cardigan that has come open and slipped off one shoulder, her apron strings loose at her hip. Her right hand holds a ladle up clear of the pot, and her left rests on the pot's handle.\n\nLips parted around a word, chin over her shoulder, gaze to the doorway.\n\nThe hall kitchen runs back in steel and tile — two pots on the range, a rack of ladles on the wall, crates of vegetables squared by the door — while the far wall is left as bare paper.\n\nA tube above the range warms a band on her collarbone, and the pot lid flattens a bright disc by her hand. Steel white and tile grey, coral-orange on the apron tie.\n\nloose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "HAYUN-X06",
+        "title": "하윤 성인 06 · 모텔 욕실 · 물에 쇄골까지 잠긴 채",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "HAYUN",
+          "색연필선화",
+          "L5",
+          "유혹구도",
+          "모텔",
+          "욕실",
+          "물"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background, vertical 2:3 frame.\n\nOn the bath's near rim, a 45mm a hand's width over the water at collarbone height, tiles stacking behind; hairline to the waterline at her chest, the curtain hem on the left.\n\nHayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist.\n\nShe lies back in the bath with the water at her collarbones, her knees breaking the surface and her hair gathered up wet. Her right hand rests on the bath's edge by her shoulder, and her left is under the water at her knee.\n\nLips closed and pressed, chin up at the ceiling, gaze on the far tiles.\n\nThe bathroom behind her is small and tiled — a towel folded on the lid of the toilet, a bottle squared on the ledge, the curtain half drawn on its rail — while the grout lines carry the depth.\n\nA fixture over the mirror washes the wall flatly, and the water wavers a white line across her arms. Tile white and chrome grey, coral-orange on the bottle cap.\n\nloose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "HAYUN-X07",
+        "title": "하윤 성인 07 · 간이역 대합실 · 난로 옆 긴 의자에",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "HAYUN",
+          "색연필선화",
+          "L4",
+          "유혹구도",
+          "간이역",
+          "대합실",
+          "난로"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background, vertical 2:3 frame.\n\nBy the timetable board, a 35mm knee-high and level across the room, the stove and window inside the frame; hair to the boards under both feet, a suitcase low left.\n\nHayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist.\n\nShe sits along the long bench with her legs stretched out, a black satin bra and a short skirt under a wool coat hanging open off both shoulders, a scarf loose around her neck. Her right hand holds a paper ticket up toward the stove's glow, and her left is tucked under her thigh.\n\nLips together, chin at the ticket, gaze on the printed time.\n\nThe waiting room behind her is plain and cold — a stove with its door open, a timetable board on the wall, a bench with a folded newspaper — while the window shows only white paper space.\n\nAn open stove door throws a low warm rectangle on the floor, and the worn boards reflect it in a soft band under her heels. Board grey and coat white, coral-orange on the ticket print.\n\nloose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "HAYUN-X08",
+        "title": "하윤 성인 08 · 헛간 다락 · 건초 위에 무릎 꿇은 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "HAYUN",
+          "색연필선화",
+          "L6",
+          "유혹구도",
+          "헛간",
+          "다락",
+          "뒤태"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background, vertical 2:3 frame.\n\nOn the ladder's top rung, a step above her hips and tilted gently down on a 28mm, roof beams in both corners; hair to the hay under her knees, a pitchfork on the left.\n\nHayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist.\n\nHer blouse is caught on one wrist, the bare back to the loft as she works. Her right hand spreads a burlap sack, her left holds a length of twine.\n\nChin just past the shoulder, lips closed, gaze on the loft door.\n\nThe loft runs back under its rafters — bales stacked in a stepped wall, a rope hung on a beam, a small square of daylight at the hatch — while the far gable stays white paper space.\n\nA shaft through the hatch lands across her spine, and the dust turns it into a pale column to her knees. Hay white and beam grey, coral-orange on the twine spool.\n\nloose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "HAYUN-X09",
+        "title": "하윤 성인 09 · 아파트 옥상 빨랫줄 · 시트를 널다 돌아보고",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "HAYUN",
+          "색연필선화",
+          "L4",
+          "유혹구도",
+          "옥상",
+          "빨랫줄",
+          "아침"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background, vertical 2:3 frame.\n\nAmong the lines as if hung out with the wash, a 50mm at shoulder height level, two sheets filling the sides; hairline to the laundry basket at her hip, a peg bag low right.\n\nHayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist.\n\nShe stands between the lines reaching up to peg a sheet, a black satin bra under a loose cotton shirt worn open, the sleeves pushed to her elbows, and a short skirt. Her right hand pins the sheet's corner above her head, and her left holds a second peg between two fingers.\n\nLips closed, chin over her shoulder, gaze back along the roof.\n\nThe roof behind her is clothes and sky — three more lines in a row, a basket of laundry at her feet, a water tank on its frame — while the city beyond is left as clean white space.\n\nA morning sun comes low so the sheet glows from behind, and the wet concrete pales a sheet of its own. Sheet white and concrete grey, coral-orange on the peg bag strap.\n\nloose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
     ],
     "dain": [
       {
@@ -21445,7 +22822,160 @@ const ADULT_PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. A chest-height view along a leather workshop bench, Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons, she stands at the bench with both bare feet on the concrete and her weight on one hip, a sheer black lace bra covering her chest, high-cut black briefs, and a leather apron hung from her neck with its bib covering her front down to her thigh, her right hand pressing a hole punch through a strap while her left hand holds the strap flat against a cutting mat, awls and wooden mallets laid in a row on the pegboard behind her and a stack of hides squared on the shelf, her head down on the strap but her eyes flicking up to the lens, white daylight from the workshop window falling along the bench, slate-blue in the apron's stitched edge and the punch's steel shaft, loose colored pencil contour lines with visible paper grain and soft graphite shading."
-      }
+      },
+      {
+        "id": "DAIN-X01",
+        "title": "다인 성인 01 · 암실 인화통 앞 · 집게를 든 채",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "DAIN",
+          "색연필선화",
+          "L4",
+          "유혹구도",
+          "암실",
+          "인화",
+          "클로즈업"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background, vertical 2:3 frame.\n\nOn the enlarger baseboard, a 60mm at chin height and very close, developing trays repeating behind; brow to the tray lip at her hands, a timer dial low left.\n\nDain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons.\n\nShe leans over the tray in a black satin bra under a dark work apron tied at her waist, her sleeves rolled and her hair pushed back with a clip. Her right hand lifts a print from the developer with tongs, and her left holds the tray's edge steady.\n\nLips pressed thin, chin at the print, gaze on the image surfacing.\n\nThe darkroom behind her is all trays and pegs — three developing trays in a row, a line of prints hung on a wire, the enlarger standing tall at the wall — while the room dissolves into white paper space.\n\nA safelight above the trays lights her hands sideways, and the developer dulls it to an oval under the tongs. Tray grey and paper white, slate-blue on the timer dial.\n\nloose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "DAIN-X02",
+        "title": "다인 성인 02 · 사우나 세면대 · 수건을 앞에 두른 채",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "DAIN",
+          "색연필선화",
+          "L5",
+          "유혹구도",
+          "사우나",
+          "세면대",
+          "증기"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background, vertical 2:3 frame.\n\nOn the tiled ledge beside the basin, a 45mm square on at chest height, steam blurring the far bench; hairline to the towel hem at her thigh, a wooden bucket low right.\n\nDain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons.\n\nShe stands at the basin with a white towel wrapped from beneath her arms to mid-thigh, her shoulders bare, her hair damp and pushed back. Her right hand wipes a clear streak across the fogged mirror, and her left holds a small towel against her neck.\n\nLips closed, chin toward the wiped streak, gaze inside the glass.\n\nThe room behind her is tiled and hot — a wooden bench along the wall, a bucket and ladle squared on the floor, steam drifting under the ceiling — while the far wall fades into pale mist.\n\nA fixture above the basin glows through the steam, and the wet tiles fade a reflection under her feet. Tile white and steam grey, slate-blue on the ladle handle.\n\nloose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "DAIN-X03",
+        "title": "다인 성인 03 · 서예 공방 · 붓을 든 채 먹을 갈고",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "DAIN",
+          "색연필선화",
+          "L4",
+          "유혹구도",
+          "서예",
+          "공방",
+          "붓"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background, vertical 2:3 frame.\n\nAcross the low table, a 40mm knee-high and level on the mat, the paper edge cutting the bottom; hairline to the ink stone at her hand, a brush roll on the left.\n\nDain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons.\n\nShe kneels at the low table in a black satin bra with a long charcoal wrap skirt, a white work shirt hanging open off both shoulders, and one hand inking a brush. Her right hand rolls the brush's tip to a point on the stone's rim, and her left holds the paper flat at its corner.\n\nLips pressed together, chin at the stone, gaze on the brush point.\n\nThe studio behind her is paper and ink — a rack of hanging brushes in graded sizes, a stack of practice sheets weighted down, a scroll drying on the wall — while the room stays clean white space.\n\nA window strip from the left bands the table, and the wet stone darkens a small gleam by her hand. Paper white and ink grey, slate-blue on the brush roll tie.\n\nloose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "DAIN-X04",
+        "title": "다인 성인 04 · 옥상 헬리패드 · 마킹 위에 선 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "DAIN",
+          "색연필선화",
+          "L6",
+          "유혹구도",
+          "옥상",
+          "헬리패드",
+          "뒤태"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background, vertical 2:3 frame.\n\nAt the pad's edge lamp, a 28mm at hip height level, the painted circle running away under her feet; hair to the marks by her heels, the parapet corner on the right.\n\nDain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons.\n\nHer coat is pushed off her shoulders and her blouse opened away from the spine, the bare back to the roof. Her right hand holds the coat at her hip, her left lifts a document against the wind.\n\nChin turned enough for the jaw, lips closed, gaze on the skyline.\n\nThe roof behind her is flat and grey — a stair housing with its door propped, an antenna mast, a length of cable taped down across the pad — while the towers beyond dissolve into white paper space.\n\nAn edge lamp bands the paint hard, and the damp concrete pales a streak beneath her heels. Concrete grey and coat white, slate-blue on the document folder.\n\nloose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "DAIN-X05",
+        "title": "다인 성인 05 · 편집실 · 모니터 불빛 앞에서",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "DAIN",
+          "색연필선화",
+          "L4",
+          "유혹구도",
+          "편집실",
+          "모니터",
+          "야근"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background, vertical 2:3 frame.\n\nOn the desk's second monitor, a 50mm at collarbone height slightly across, the timeline glow over her shoulder; hairline to the fader bank, a headphone cable low right.\n\nDain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons.\n\nShe sits back in the editing chair with a black satin bra under a shirt hanging open off her shoulders and a pair of headphones around her neck. Her right hand rests on the console's fader, and her left rubs the back of her neck under her hair.\n\nLips closed, chin at the screen, gaze on the frame.\n\nThe suite behind her is dark and narrow — a second monitor mounted high, a stack of drives on the shelf, a coffee cup ringed on a coaster — while the wall stays clean white space above the desk.\n\nA monitor behind her fields her shoulder blades coolly, and the console face bands it soft under her wrist. Console grey and screen white, slate-blue on the headphone pad.\n\nloose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "DAIN-X06",
+        "title": "다인 성인 06 · 산장 노천탕 · 물에 쇄골까지 잠긴 채",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "DAIN",
+          "색연필선화",
+          "L5",
+          "유혹구도",
+          "산장",
+          "노천탕",
+          "눈"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background, vertical 2:3 frame.\n\nLow on the wet rocks at the pool's edge, a 50mm a hand's width above the surface at collarbone height, steam rising past a snow bank; hairline to the waterline over her chest, a folded towel on the rock low right.\n\nDain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons.\n\nShe stands in the stone pool with the surface at her collarbones, shoulders bared to the cold air, her hair knotted up. Her right hand rests on a snow-capped rock, and her left trails under the water.\n\nHer lips are closed against the cold, her chin is lifted, and her gaze is up at the falling snow.\n\nThe deck runs back into snow and stone — a wooden bucket set on the rocks, a lantern under a small eave, the mountain dissolving into white paper space.\n\nA lantern under the eave throws a low warm field across the steam, and the water holds it as a soft white ring around her arms. Stone grey and snow white, slate-blue on the bucket hoop.\n\nloose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "DAIN-X07",
+        "title": "다인 성인 07 · 목공 작업대 · 끌을 든 채 나무를 눌러",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "DAIN",
+          "색연필선화",
+          "L4",
+          "유혹구도",
+          "목공",
+          "작업대",
+          "끌"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background, vertical 2:3 frame.\n\nOn the bench's far end, a 45mm flat along the board at chest height, the tool wall striping behind her head; hairline to the shavings at her hands, a mallet low left.\n\nDain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons.\n\nOver the bench she wears a black satin bra beneath a canvas apron tied at the waist, sleeves rolled, a pencil behind one ear. Her right hand drives a chisel along the grain, and her left holds the board flat against the bench dog.\n\nLips pressed in a line, chin at the cut, gaze on the curling shaving.\n\nThe workshop behind her is all bench and tool — a rack of chisels in graded sizes, a stack of boards squared by the wall, a plane resting on its side — while the far wall stays clean white space.\n\nA clamped bench lamp lights the cut, and the chisel back edges it with a thin bright line. Wood pale and bench grey, slate-blue on the pencil band.\n\nloose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "DAIN-X08",
+        "title": "다인 성인 08 · 미술관 수장고 · 포장된 그림 사이의 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "DAIN",
+          "색연필선화",
+          "L6",
+          "유혹구도",
+          "수장고",
+          "미술관",
+          "뒤태"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background, vertical 2:3 frame.\n\nIn the aisle between racks, a 30mm at hip height level, sliding racks running away on both sides; hair to the concrete under both feet, a corner guard on the left.\n\nDain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons.\n\nHer shirt is unbuttoned and pulled off her shoulders, the spine bare to the store. Her right hand turns a rack handle, her left holds a condition report to the frame.\n\nChin a little past the shoulder, lips closed, gaze on the wrapped canvas.\n\nThe store behind her is all rack and crate — wrapped paintings standing in rows, a crate of packing foam, a clipboard hung on the rack's end — while the walls stay in clean white space.\n\nA ceiling strip bands the rack faces coldly, and the concrete stretches it long under her heels. Crate grey and canvas white, slate-blue on the report clip.\n\nloose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
+      {
+        "id": "DAIN-X09",
+        "title": "다인 성인 09 · 새벽 편의점 창고 · 박스를 든 채",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "DAIN",
+          "색연필선화",
+          "L4",
+          "유혹구도",
+          "편의점",
+          "창고",
+          "새벽"
+        ],
+        "body": "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background, vertical 2:3 frame.\n\nOn the stockroom's steel shelf, a 35mm waist-high and tipped up, shelf brackets cutting the corners; hairline to the box at her hip, a case of drinks low right.\n\nDain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, with delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, clean bare skin, no tattoos, no skin markings, a slim waist, slim hips and long lean legs, no long ponytail, no trailing hair ribbons.\n\nShe stands in the narrow stockroom with a black satin bra under an open grey work shirt, a box braced against her hip and one knee bent to take the weight. Her right hand holds the box's underside, and her left presses a delivery docket flat on the shelf.\n\nLips closed, chin at the docket, gaze on the printed line.\n\nThe room behind her is shelf and carton — cases stacked three high, a hand truck leaning by the door, a strip of floor tape running away — while the wall beyond stays clean white space.\n\nA bare tube above the shelf bands the cartons, and the plastic wrap tops it with a cold gleam. Carton white and shelf grey, slate-blue on the docket tab.\n\nloose colored pencil contour lines with visible paper grain and soft graphite shading."
+      },
     ]
   },
   "rofan": {
@@ -21968,7 +23498,160 @@ const ADULT_PROMPT_CATALOG = {
         ],
         "caption": "음악은 꺼 두자. 지금은 다른 소리가 필요해.",
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs, the music room of a townhouse is quiet with the piano closed, and she is seen strictly from behind at the tall window, the whole of her front turned away to the glass, the camera set at hip height from the middle of the room, a black evening gown pulled down to her hips and gathered in her left fist, her bare back, bare hips and the round of her buttocks open to the room while her right hand rests on the window latch, the pale winter street beyond the panes and the chandelier unlit above her, a silk shawl dropped on the carpet beside her heel, the last grey daylight edging the curve of her shoulder, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
-      }
+      },
+      {
+        "id": "EVE-X01",
+        "title": "이브 성인 01 · 막간의 오페라 박스 · 난간에 팔을 얹고",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "L4",
+          "유혹구도",
+          "오페라극장",
+          "박스",
+          "막간"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, vertical 2:3 frame.\n\nFrom the adjoining box, a 55mm across the partition at shoulder height, the empty house banked into tiers; hairline to the velvet balustrade under her arm, a dropped programme low left.\n\nEve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs.\n\nShe leans on the box's velvet rail with her back half turned to the house, a black satin corset laced over a sheer black blouse left open at the throat, and a burgundy opera coat slipping down her arms. Her right hand holds the rail, and her left lifts a lorgnette by its chain.\n\nLips together, chin toward the stalls, gaze on the lowered curtain.\n\nThe house beyond her is all empty tiers and shadow — three more boxes with their lamps off, a chandelier dimmed above, the orchestra pit's chairs stacked — while the far walls keep the warm gradient of the dark.\n\nA box lamp behind her gives a warm half-light on her shoulder, and the brass rail dulls a small gleam at her arm. Velvet black and house gold, burgundy on the coat lining.\n\nsoft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "EVE-X02",
+        "title": "이브 성인 02 · 대리석 욕실 · 수건을 어깨에 건 채",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "L5",
+          "유혹구도",
+          "욕실",
+          "대리석",
+          "증기"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, vertical 2:3 frame.\n\nOn the marble steps below the bath, a 45mm at collarbone height level, steam softening the columns behind; hairline to the towel hem at her hip, a brass tap on the right.\n\nEve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs.\n\nShe stands at the bath's edge with a thick white towel held loosely across the front of her chest, its end draped over one shoulder, and her hair pinned up wet. Her right hand pins the towel at her breastbone, and her left holds a small jar of bath salts against her hip.\n\nMouth shut, chin toward the tall window, gaze on the steam.\n\nThe bath hall behind her is marble and brass — a sunken basin with its water still, a column at each corner, a ledge of folded towels — while the far tiles dissolve into warm haze.\n\nA window above the basin lets a column of light through the steam, and the water pales an oval under her elbows. Marble white and steam grey, burgundy on the jar lid.\n\nsoft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "EVE-X03",
+        "title": "이브 성인 03 · 호텔 필경실 · 편지에 봉인을 찍는 손",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "L4",
+          "유혹구도",
+          "필경실",
+          "편지",
+          "클로즈업"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, vertical 2:3 frame.\n\nOn the writing desk's inkstand, a 60mm at mouth height and very close, bookcases falling soft behind; brow to the letter at her hand, a wax taper low right.\n\nEve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs.\n\nShe leans over the desk in a black satin bra under a burgundy velvet jacket hanging open off her shoulders, a quill in her left hand. Her right hand presses a brass seal into the wax, and her left steadies the letter's corner against the blotter.\n\nLips parted a breath, chin at the seal, gaze on the wax.\n\nThe writing room behind her is dark wood and paper — two bookcases with their ladders, a globe on a stand by the window, a tray of answered letters squared up — while the far wall keeps the warm gradient of lamplight.\n\nA green-shaded desk lamp pools the blotter, and the brass seal brightens a small face in her hand. Wood brown and paper cream, burgundy on the jacket cuff.\n\nsoft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "EVE-X04",
+        "title": "이브 성인 04 · 별빛 테라스 · 난간에 등을 기댄 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "L6",
+          "유혹구도",
+          "테라스",
+          "별빛",
+          "뒤태"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, vertical 2:3 frame.\n\nInside the open salon doors, a 30mm at shoulder height level across the terrace, balustrade and garden carried in; hair to the stone tiles at her heels, a planter low left.\n\nEve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs.\n\nThe gown is unclasped at the spine and held at the hips, the long bare back open to the night. Her right hand holds the waist, her left rests on the stone rail.\n\nChin just past the shoulder, lips closed, gaze down over the garden.\n\nThe terrace runs to a low balustrade and dark hedges — two stone planters at the corners, a lantern left lit on the step, the paths below drawn in gravel — while the sky above stays a deep warm gradient.\n\nA lantern on the terrace step washes her back lowly, and the polished stone doubles it softly. Stone grey and night brown, burgundy on the gown's inner seam.\n\nsoft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "EVE-X05",
+        "title": "이브 성인 05 · 골동 의상실 피팅실 · 코르셋 끈을 풀다 만",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "L4",
+          "유혹구도",
+          "의상실",
+          "피팅실",
+          "코르셋"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, vertical 2:3 frame.\n\nBehind the fitting screen's edge, a 50mm at chest height slightly across, the mirror repeating the shop; hairline to the lowest hook at her waist, ribbon spool low right.\n\nEve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs.\n\nShe stands before the tall mirror with a black satin corset loose at the back, its laces trailing through her fingers, a sheer black blouse open over it. Her right hand pulls one lace free, and her left holds the corset's front against her ribs.\n\nLips closed, chin toward the mirror's edge, gaze on her own shoulder in the glass.\n\nThe shop behind her is bolts and gowns — shelves of ribbon in graded rows, three gowns on a rail, a sewing table with its pins — while the mirror holds only the back of her head and one shoulder.\n\nA tall lamp beside the mirror lights her sideways, and the silvering draws a narrow pale line along her arm. Silk cream and shop brown, burgundy on the ribbon spool.\n\nsoft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "EVE-X06",
+        "title": "이브 성인 06 · 욕조 · 물에 쇄골까지 잠긴 채",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "L5",
+          "유혹구도",
+          "욕조",
+          "물",
+          "밤"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, vertical 2:3 frame.\n\nOn the freestanding tub's rim, a 45mm a hand's width over the water at collarbone height, the tiled wall stacking behind; hairline to the waterline at her chest, a towel low left.\n\nEve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs.\n\nShe lies back in the tub with the water at her collarbones, her knees just breaking the surface and her hair caught up loose. Her right hand holds the tub's rim by her shoulder, and her left rests under the water at her knee.\n\nLips closed, chin lifted at the ceiling, gaze on the far tiles.\n\nThe bathroom behind her is tiled and narrow — a shelf of bottles squared in a row, a stool with a robe folded on it, the door's panels warm with the hall's lamplight — while the far corner fades into warm shadow.\n\nA sconce above the shelf warms a low band on the tiles, and the water wavers an oval around her arms. Tile cream and brass brown, burgundy on the robe trim.\n\nsoft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "EVE-X07",
+        "title": "이브 성인 07 · 극장 무대 뒤 · 매달린 배경을 올려다보며",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "L4",
+          "유혹구도",
+          "극장",
+          "무대 뒤",
+          "배경"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, vertical 2:3 frame.\n\nLow on the bare boards, a 28mm at knee height tipped steeply up, fly bars and hanging flats held overhead; hairline to the tape line at her feet, a sandbag rope right.\n\nEve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs.\n\nShe stands under a half-lowered backdrop in a black satin bra and a long charmeuse skirt, a velvet tailcoat hanging open off her shoulders. Her right hand pulls the backdrop's rope down a hand's width, and her left holds a folded cue sheet against her hip.\n\nLips closed, chin tipped back, gaze up at the hanging scenery.\n\nThe stage behind her is all rope and canvas — three more flats on their bars, a prop table squared at the wing, a single work light on a stand — while the house beyond is left in warm darkness.\n\nA wing work light throws a hard low angle across her throat, and the painted canvas dulls a warm field above. Canvas cream and stage brown, burgundy on the tailcoat lining.\n\nsoft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "EVE-X08",
+        "title": "이브 성인 08 · 분장실 병풍 뒤 · 드레스가 등에서 벗겨진",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "L6",
+          "유혹구도",
+          "분장실",
+          "병풍",
+          "뒤태"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, vertical 2:3 frame.\n\nAt the dressing room's far end, a 30mm at hip height level, the folding screen carried across the frame; hair to the rug under both feet, a vanity stool low left.\n\nEve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs.\n\nHer gown is slipped to the waist, the bare back and shoulders lit between the screen's panels. Her right hand holds the gown at her hip, her left lifts a hairpin from the tray.\n\nChin past the shoulder, lips closed, gaze on the mirror's edge.\n\nThe dressing room is all screens and bulbs — a vanity crowded with pots, three gowns on a rail, a rug worn thin at the centre — while the mirror on the vanity holds only a bright edge.\n\nA row of vanity bulbs burns warm across the screen edge, and the mirror softens a repeated glow at her shoulder. Powder cream and wood brown, burgundy on the gown sash.\n\nsoft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "EVE-X09",
+        "title": "이브 성인 09 · 문 닫은 호텔 바 · 카운터에 팔꿈치를 얹고",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "L4",
+          "유혹구도",
+          "호텔 바",
+          "카운터",
+          "마감 후"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, vertical 2:3 frame.\n\nAt the bar's far end, a 55mm down the counter at chest height, empty stools stacked into a row; hairline to the brass rail at her waist, a coupe glass low right.\n\nEve, a 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs.\n\nShe leans on the counter with one elbow planted, a black satin strapless bra under a tuxedo jacket hanging open off her shoulders, the satin bow undone at her throat. Her right hand turns a coupe glass by its stem, and her left rests on the bar's brass rail.\n\nLips closed, chin toward the bottles, gaze on the glass.\n\nThe bar behind her is dark and shut — three shelves of bottles in a graded row, a mirror gone dim, a rag folded on the sink's edge — while the far end of the room keeps the warm gradient of the last lamp.\n\nA pendant above the counter cones warm light on the glass, and the polished counter runs an amber-brown line to her wrist. Walnut brown and brass gold, burgundy on the glass rim.\n\nsoft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
     ],
     "noel": [
       {
@@ -22507,7 +24190,160 @@ const ADULT_PROMPT_CATALOG = {
         ],
         "caption": "등을 돌려. 지금은 그게 다야.",
         "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Noel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons, a country-house laundry with copper tubs holds the steam of washing day, and she is seen strictly from behind before the high window with her arms lifted to the drying rack, the camera set low behind her at the level of the tub rims, a plain grey dress unfastened and fallen to her waist, her bare back and the round of her buttocks catching the steam-softened light while the whole of her front stays hidden against the window, her right hand pinning a sheet to the rack and her left hand steadying the line, a wicker basket of linen set square on the boards beside her heel, the white light of the window dimming the room behind her, soft rofan manhwa rendering with warm gradient tones, clean expressive linework"
-      }
+      },
+      {
+        "id": "NOEL-X01",
+        "title": "노엘 성인 01 · 시계탑 기계실 · 톱니에 손을 얹고",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "NOEL",
+          "로판웹툰체",
+          "L4",
+          "유혹구도",
+          "시계탑",
+          "기계실",
+          "톱니"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, vertical 2:3 frame.\n\nOn the maintenance catwalk, a 40mm at shoulder height slightly across, the great gear wheel filling the space behind; hairline to the tool belt at her waist, a rag low left.\n\nNoel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons.\n\nShe stands on the catwalk in a black satin bra and a long charcoal skirt, a linen work shirt hanging open off one shoulder and a leather tool belt loose at her hip. Her right hand rests on the gear's hub, and her left holds an oil can by its spout.\n\nLips closed, chin toward the escapement, gaze on the swinging pendulum.\n\nThe tower room rises behind her in iron — the gear train climbing to the bell cage, a coil of chain on its hook, a barometer hanging askew — while the walls keep a warm brown shadow.\n\nA caged lamp above the catwalk fields the iron lowly, and the polished teeth scatter small bright points. Iron grey and oil brown, silver on the oil can seam.\n\nsoft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "NOEL-X02",
+        "title": "노엘 성인 02 · 여관 목욕간 · 물동이를 기울인 채",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "NOEL",
+          "로판웹툰체",
+          "L5",
+          "유혹구도",
+          "여관",
+          "목욕간",
+          "증기"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, vertical 2:3 frame.\n\nOn the ledge across the washing floor, a 45mm at hip height level, steam blurring the far wall; hairline to the boards under her knees, a wooden bucket right.\n\nNoel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons.\n\nShe kneels on the boards with a small white cloth held across the front of her chest and a second laid over her lap, her shoulders bare and her hair pinned up. Her right hand tips a wooden basin so the water runs down her shoulder, and her left holds the cloth's corner at her collarbone.\n\nLips shut, chin down, gaze on the water leaving her arm.\n\nThe bath behind her is wood and steam — a row of low taps along the wall, a stool pushed in beside hers, a kettle set on the edge of the deep tub — while the far wall fades into warm mist.\n\nA small lamp above the taps glows through the steam, and the wet boards band it warm under her knees. Board brown and cloth cream, silver on the tap handle.\n\nsoft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "NOEL-X03",
+        "title": "노엘 성인 03 · 펜싱 연습실 · 마스크를 벗어 든 채",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "NOEL",
+          "로판웹툰체",
+          "L4",
+          "유혹구도",
+          "펜싱",
+          "연습실",
+          "마스크"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, vertical 2:3 frame.\n\nOn the bench along the wall, a 45mm flat down the strip at chest height, the mirror repeating the hall's beams; hairline to the glove at her hand, a fencing mask low right.\n\nNoel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons.\n\nShe stands at the piste's end with her fencing jacket unzipped and pushed open off her shoulders over a black satin bra, her hair damp at her temples. Her right hand holds the mask by its bib, and her left hangs a foil by the bell guard at her side.\n\nLips closed, chin toward the mirror, gaze on her own guard position.\n\nThe salle behind her is all white paint and beams — a row of foils on the rack, a scoreboard with its lamps dark, a bench with a towel dropped — while the mirror holds only her shoulder and the back of her head.\n\nA skylight above the strip fields the floor coldly, and the polished boards sheen it pale under her heel. Whitewash and oak brown, silver on the foil bell.\n\nsoft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "NOEL-X04",
+        "title": "노엘 성인 04 · 겨울 정원 온실 · 화분 사이의 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "NOEL",
+          "로판웹툰체",
+          "L6",
+          "유혹구도",
+          "온실",
+          "겨울 정원",
+          "뒤태"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, vertical 2:3 frame.\n\nAt the far end of the glass walk, a 30mm at hip height level, iron frames repeating into the distance; hair to the tiled walk under both feet, a watering can low left.\n\nNoel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons.\n\nHer blouse is untied and dragged off her arms, the bare back showing between the winter leaves. Her right hand lifts a fern frond aside, her left holds shears at her hip.\n\nChin turned enough for the cheek, lips closed, gaze on the fern.\n\nThe conservatory runs long with the glass walk — six pots of ferns in a graded row, a stool with a trowel, frost thick on the panes above — while the far glass fades into warm grey mist.\n\nA low sun through frosted panes lays a pale grid on the tiles, and the wet floor breaks it into a lattice. Glass white and fern brown, silver on the shears.\n\nsoft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "NOEL-X05",
+        "title": "노엘 성인 05 · 약국 조제실 · 저울을 들여다보며",
+        "shot": "closeup",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "NOEL",
+          "로판웹툰체",
+          "L4",
+          "유혹구도",
+          "약국",
+          "조제실",
+          "클로즈업"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, vertical 2:3 frame.\n\nOn the dispensing counter, a 60mm at mouth height and very close, the drawer wall blurred behind; brow to the balance pan at her hand, a spatula low left.\n\nNoel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons.\n\nShe leans over the counter in a black satin bra under a white apothecary coat hanging open off her shoulders, her sleeves rolled, a pair of scales in front of her. Her right hand slides a small weight along the beam, and her left holds a folded paper packet square.\n\nLips pressed in a fine line, chin at the beam, gaze on the needle.\n\nThe dispensary behind her is all drawers and glass — a wall of labelled drawers, a mortar on the shelf, a tray of stoppered bottles squared up — while the room stays in warm shadow.\n\nA metal-shaded lamp lights the balance sideways, and the brass beam brightens a thin line above her hand. Drawer brown and paper cream, silver on the balance pan.\n\nsoft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "NOEL-X06",
+        "title": "노엘 성인 06 · 호숫가 물가 · 물에 쇄골까지 잠긴 채",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "NOEL",
+          "로판웹툰체",
+          "L5",
+          "유혹구도",
+          "호수",
+          "물가",
+          "새벽"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, vertical 2:3 frame.\n\nLow on the stone steps into the water, a 50mm a hand's width above the surface at collarbone height, the far shore banked soft; hairline to the waterline at her chest, a robe low right.\n\nNoel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons.\n\nShe stands in the lake with the water at her collarbones, her shoulders bare and her hair wet along her neck, one hand raised to push it back. Her right hand gathers the wet curls from her cheek, and her left rests on the stone step beside her.\n\nLips closed, chin lifted a fraction, gaze out across the water.\n\nThe shore behind her is stones and reeds — a robe folded on the step, a towel over a stone, mist lying along the far bank — while the treeline fades into warm grey.\n\nAn early light across the mist catches the surface, and the water scatters pale flecks around her shoulders. Water grey and stone brown, silver on the robe cord.\n\nsoft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "NOEL-X07",
+        "title": "노엘 성인 07 · 꼭대기층 부엌 · 조리대에 기대 서서",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "NOEL",
+          "로판웹툰체",
+          "L4",
+          "유혹구도",
+          "부엌",
+          "조리대",
+          "야식"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, vertical 2:3 frame.\n\nOn the island's far side, a 40mm waist-high and slightly up across the marble, the dark window filling the back; hairline to the marble edge under her elbow, a pan low left.\n\nNoel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons.\n\nShe leans her hip on the island in a black satin bra under an open silk robe, a short night skirt below, a fork in one hand. Her right hand turns the fork over an open pan, and her left rests flat on the marble beside her.\n\nLips closed, chin toward the window, gaze out over the city lights.\n\nThe kitchen behind her is marble and brass — a row of copper pans on their rail, a bowl of fruit squared on the counter, a tall window gone dark above the sink — while the room keeps a warm low tone.\n\nA pendant above the island cones warm light on the marble, and the polished stone glows a second time under her wrist. Marble cream and copper brown, silver on the fork handle.\n\nsoft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "NOEL-X08",
+        "title": "노엘 성인 08 · 도서관 회랑 · 난간에 손을 얹은 뒤태",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "NOEL",
+          "로판웹툰체",
+          "L6",
+          "유혹구도",
+          "도서관",
+          "회랑",
+          "뒤태"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, vertical 2:3 frame.\n\nOn the gallery's far landing, a 28mm at hip height level along the rail, bookcases carried away below her; hair to the carpet under both feet, a reading stand on the right.\n\nNoel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons.\n\nHer gown is unfastened down the spine and fallen to the elbows, the bare back given to the hall. Her right hand rests on the rail, her left holds a closed book at her hip.\n\nChin past the shoulder, lips closed, gaze down into the reading room.\n\nThe library falls away behind her in tiers — shelves to the gallery floor, a long table with its lamps, a ladder left standing against the stacks — while the high ceiling keeps a warm brown shadow.\n\nA lamp on the table below glows up the shelves, and the polished rail draws a narrow warm gleam. Leather brown and page cream, silver on the book clasp.\n\nsoft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "NOEL-X09",
+        "title": "노엘 성인 09 · 지하 저장고 · 단지 사이에 쪼그려 앉아",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·그라비아",
+        "tags": [
+          "NOEL",
+          "로판웹툰체",
+          "L4",
+          "유혹구도",
+          "저장고",
+          "단지",
+          "겨울"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, vertical 2:3 frame.\n\nOn a low shelf of jars, a 35mm knee-high and level along the floor, the stone vault curving over her; hairline to the flagstones under her knees, a jar lid low right.\n\nNoel, a 25-year-old cool, self-contained woman with short platinum-silver curls ending at her jaw, grey-green eyes, a small crescent moon earring and a lithe figure with a full bust and a slim waist, no long ponytail, no trailing hair ribbons.\n\nShe crouches among the stone jars in a black satin bra and long wool skirt, a knitted shawl slipping off both shoulders, a cloth in one hand. Her right hand wipes the rim of a jar, and her left holds a wooden lid against her knee.\n\nLips closed, chin at the jar, gaze on the preserve inside.\n\nThe cellar behind her is stone and shelf — three rows of sealed jars in graded sizes, a crock of salt with its board, a lantern hung on a nail — while the vault fades into warm darkness.\n\nA lantern by the shelf fields the flagstones lowly, and the glass jars dull a row of small highlights. Stone grey and jar brown, silver on the lid band.\n\nsoft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
     ]
   }
 };
