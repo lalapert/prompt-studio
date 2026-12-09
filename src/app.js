@@ -432,25 +432,29 @@ function getXRows(style = state.xStyle) {
   const cacheKey = `${style}|${state.adultMix}`;
   if (xRowCache.key === cacheKey) return xRowCache.rows;
   const rows = [];
+  // 중복 판정은 (출처, ID)로 한다. 성인 카탈로그가 일반 카탈로그와 같은 카드 ID를
+  // 쓰기 때문에(예: 일반 SA06 · 성인 SA06) ID만으로 거르면 성인 카드가 조용히 사라진다.
   const seen = new Set();
-  const push = (card, key) => {
-    if (!card?.body || !card.id || seen.has(card.id)) return;
-    seen.add(card.id);
+  const push = (card, key, source = "") => {
+    if (!card?.body || !card.id) return;
+    const dedupeKey = `${source}:${card.id}`;
+    if (seen.has(dedupeKey)) return;
+    seen.add(dedupeKey);
     card.group = `xch:${key}`;
     card.character = xCharacterLabel(key);
     rows.push({ card, key });
   };
   if (style === "anime") {
-    for (const work of WORK_CATALOG) for (const card of work.anime ?? []) push(card, xAnimeCharacterKey(card));
-    if (state.adultMix) for (const work of ADULT_WORK_CATALOG) for (const card of work.anime ?? []) push(card, xAnimeCharacterKey(card));
+    for (const work of WORK_CATALOG) for (const card of work.anime ?? []) push(card, xAnimeCharacterKey(card), "work");
+    if (state.adultMix) for (const work of ADULT_WORK_CATALOG) for (const card of work.anime ?? []) push(card, xAnimeCharacterKey(card), "adult-work");
   } else {
     for (const [id, list] of Object.entries(PROMPT_CATALOG[style] ?? {})) {
       if (id.endsWith("_training")) continue;
-      for (const card of list) push(card, id);
+      for (const card of list) push(card, id, "catalog");
     }
     if (state.adultMix) {
       for (const [id, list] of Object.entries(ADULT_PROMPT_CATALOG[style] ?? {})) {
-        for (const card of list) push(card, id);
+        for (const card of list) push(card, id, "adult");
       }
     }
   }
@@ -459,7 +463,7 @@ function getXRows(style = state.xStyle) {
     if (!state.adultMix && isAdultRated(card)) continue;
     // 카드 객체의 group은 아래 push가 `xch:<캐릭터>`로 덮어쓰므로, 캐릭터 키는 ID에서 다시 읽는다.
     const key = card.id.replace(/^UP-X-/, "").replace(/\d+$/, "").toLowerCase();
-    push(card, X_CHAR_ALIASES[key] ?? key);
+    push(card, X_CHAR_ALIASES[key] ?? key, "xnew");
   }
   xRowCache = { key: cacheKey, rows };
   return rows;
