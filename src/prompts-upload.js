@@ -681,7 +681,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "upper",
       "ratio": "1:1 (1024×1024)",
       "tags": ["소피아_진지", "업로드", "크랙", "로판웹툰체", "몰락영지", "소피아", "진지"],
-      "body": `${ROFAN_HEAD}${C_SOFIA}. Her face has lost its smirk and her eyes are steady and dark, her back straight and both hands folded on the table in front of her, the blue glow gone from her fingers. The square frame is a chest-up view from directly in front at her seated height, her still face centred, a map and two candles on the table below her. Low low light from one side, the rest of the war room in shadow. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
+      "body": `${ROFAN_HEAD}${C_SOFIA}. Her face has lost its smirk and her eyes are steady and dark, her back straight and both hands folded on the table in front of her, the blue glow gone from her fingers. The square frame is a chest-up view from directly in front at her seated height, her still face centred, a map and two candles on the table below her. Low light from one side, the rest of the war room in shadow. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
       "description": "이 컷에서는 잔광이 꺼져 있어야 합니다. 존댓말로 돌아간 얼굴, 즉 장난을 내려놓은 표정과 곧은 등을 함께 지시하세요."
     },
     {
@@ -1021,9 +1021,9 @@ const X_NOEL_DNA = "Noel, a 25-year-old cool, self-contained woman with short pl
 const X_HAYUN_DNA = "Hayun, a 22-year-old gentle, soft-spoken woman with long light wheat-blonde hair and airy curtain bangs, warm coral-brown eyes, thin gold hoop earrings, clean bare skin, no tattoos, no skin markings, clear ivory skin, a curvy hourglass figure with a full bust and a narrow waist";
 const X_DAIN_DNA = "Dain, a gorgeous young Korean woman in her mid-20s, cool-tempered and quietly self-possessed, delicate refined facial features, symmetrical anime beauty, large expressive dark ash-grey eyes with subtle wing eyeliner, a small mole under one eye, clear luminous skin, sleek glossy jet-black chin-length bob with a soft undercut, a slim waist, slim hips and long lean legs";
 // 실사(RawGirl) X 신작 — 인스타 계열 한국인 실사 인물 3인. 일러스트 모델·애니 캐릭터 DNA는 실사에 쓰지 않는다.
-const X_INSTA_A_DNA = "a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, exactly one small silver ear stud on the viewer's right earlobe and one thin silver necklace, natural minimal makeup, a slim balanced figure, 7.5 heads tall with a natural head size, clean bare skin, no tattoos, no skin markings";
-const X_INSTA_B_DNA = "a Korean woman in her mid-20s with warm ivory skin, shoulder-length dark brown hair with airy curtain bangs tucked behind one ear, soft brown eyes, a small mole under her right eye, natural minimal makeup, a slim figure, 7.5 heads tall with a natural head size, clean bare skin, no tattoos, no skin markings";
-const X_INSTA_C_DNA = "a Korean woman in her late 20s with clear porcelain skin, a short black bob ending at her jaw with wispy bangs, sharp dark eyes, natural minimal makeup, a slim balanced figure, 7.5 heads tall with a natural head size, clean bare skin, no tattoos, no skin markings";
+const X_INSTA_A_DNA = "a Korean woman in her early 20s with clear cool-tone pale skin, long glossy black hair with see-through bangs, exactly one small silver ear stud on the viewer's right earlobe and one thin silver necklace, natural minimal makeup, a slim balanced figure, clean bare skin, no tattoos, no skin markings";
+const X_INSTA_B_DNA = "a Korean woman in her mid-20s with warm ivory skin, shoulder-length dark brown hair with airy curtain bangs tucked behind one ear, soft brown eyes, a small mole under her right eye, natural minimal makeup, a slim figure, clean bare skin, no tattoos, no skin markings";
+const X_INSTA_C_DNA = "a Korean woman in her late 20s with clear porcelain skin, a short black bob ending at her jaw with wispy bangs, sharp dark eyes, natural minimal makeup, a slim balanced figure, clean bare skin, no tattoos, no skin markings";
 
 // 애니·게임 캐릭터 DNA — `src/prompts.js`·`src/prompts-adult.js`의 태그 원문(단부루 표기 그대로).
 const X_KAFKA_TAG = "kafka \\(honkai: star rail\\), honkai: star rail, burgundy purple hair, magenta eyes, sunglasses on head";
