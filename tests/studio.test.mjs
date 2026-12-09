@@ -5324,3 +5324,109 @@ test('제작실 레퍼런스 — 화풍별 접두·접미와 애니메 캐릭터
   }
   assert.deepEqual(errors, []);
 });
+
+// 2026-12-09 성민 님 지시: "새 프롬포트 작성에서 화풍과 캐릭터를 고를려면 너무 아래로 내려가야 하는데
+// 화풍 검색 및 선택 가능하게 해주고 캐릭터도 검색 및 선택 가능하게 해."
+// 작성 폼 안에서 화풍·캐릭터를 검색·선택해 접두·접미와 정본 묘사를 확인·삽입·복사하는지 검사한다.
+test('제작실 작성 폼 — 화풍·캐릭터를 폼 안에서 검색·선택해 접두·접미와 정본 묘사를 넣는다 (v79)', async t => {
+  const context = await openContext(t);
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+  await page.locator('#workspace-link').click();
+  await page.locator('#workspace-new-btn').click();
+
+  // 1) 빠른 레퍼런스는 작성 폼 안, 제목 입력보다 위에 있다 — 아래 전체 레퍼런스까지 내려가지 않아도 된다.
+  const quick = page.locator('#workspace-form #workspace-quick-ref');
+  assert.equal(await quick.count(), 1, '빠른 레퍼런스가 작성 폼 안에 있다');
+  const quickTop = (await quick.boundingBox()).y;
+  const titleTop = (await page.locator('#ws-title').boundingBox()).y;
+  const styleCardsTop = (await page.locator('#workspace-style-cards').boundingBox()).y;
+  assert.ok(quickTop < titleTop, '작성 폼 맨 위에 있다');
+  assert.ok(styleCardsTop - quickTop > 600, '아래 전체 레퍼런스 목록과 멀리 떨어져 있다');
+
+  // 2) 화풍을 검색해 고르면 접두·접미·LoRA가 보인다.
+  assert.equal(await page.locator('#ws-style-quick-list button').count(), 10, '화풍 10종을 바로 고를 수 있다');
+  await page.locator('#ws-style-quick-search').fill('카라 애니메');
+  assert.equal(await page.locator('#ws-style-quick-list button').count(), 1, '화풍 이름 검색');
+  await page.locator('#ws-style-quick-list button').first().click();
+  const styleDetail = page.locator('#ws-style-quick-detail');
+  const prefix = (await styleDetail.locator('p[data-part="prefix"]').innerText()).trim();
+  const suffix = (await styleDetail.locator('p[data-part="suffix"]').innerText()).trim();
+  assert.ok(prefix.length > 10 && suffix.length > 20, '접두·접미 미리보기');
+  assert.match(await styleDetail.innerText(), /LoRA/, 'LoRA 요약');
+
+  // 3) 접두+접미를 한 번에 넣는다. 같은 문장은 두 번 붙지 않는다.
+  await styleDetail.getByRole('button', { name: '접두+접미 한 번에 넣기' }).click();
+  let body = await page.locator('#ws-body').inputValue();
+  assert.ok(body.startsWith(prefix) && body.trimEnd().endsWith(suffix), '접두는 앞, 접미는 뒤');
+  await styleDetail.getByRole('button', { name: '접두+접미 한 번에 넣기' }).click();
+  assert.equal(await page.locator('#ws-body').inputValue(), body, '같은 접두·접미는 두 번 붙지 않는다');
+
+  // 4) 접두만 / 접미만 넣기
+  await page.locator('#ws-style-quick-search').fill('로판');
+  await page.locator('#ws-style-quick-list button').first().click();
+  const rofanPrefix = (await styleDetail.locator('p[data-part="prefix"]').innerText()).trim();
+  const rofanSuffix = (await styleDetail.locator('p[data-part="suffix"]').innerText()).trim();
+  await page.locator('#ws-body').fill('');
+  await styleDetail.getByRole('button', { name: '접두 넣기' }).click();
+  const onlyPrefix = await page.locator('#ws-body').inputValue();
+  assert.ok(onlyPrefix.startsWith(rofanPrefix) && !onlyPrefix.includes(rofanSuffix), '접두만 들어간다');
+  await styleDetail.getByRole('button', { name: '접미 넣기' }).click();
+  assert.ok((await page.locator('#ws-body').inputValue()).trimEnd().endsWith(rofanSuffix), '접미만 뒤에 붙는다');
+
+  // 5) 캐릭터를 이름·작품으로 검색해 정본 묘사를 미리보기·복사·삽입한다.
+  await page.locator('#ws-body').fill('');
+  await page.locator('#ws-char-quick-search').fill('마키마');
+  assert.equal(await page.locator('#ws-char-quick-list button').count(), 1, '캐릭터 이름 검색');
+  await page.locator('#ws-char-quick-list button').first().click();
+  const charDetail = page.locator('#ws-char-quick-detail');
+  const dna = (await charDetail.locator('p[data-part="dna"]').innerText()).trim();
+  assert.match(dna, /strawberry-red hair/, '정본 묘사 미리보기');
+  await charDetail.getByRole('button', { name: '복사' }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()).trim() === expected, dna);
+  await charDetail.getByRole('button', { name: '묘사 넣기' }).click();
+  assert.ok((await page.locator('#ws-body').inputValue()).includes(dna), '본문에 정본 묘사 삽입');
+  await page.locator('#ws-char-quick-search').fill('원신');
+  assert.ok(await page.locator('#ws-char-quick-list button').count() >= 9, '작품명 검색');
+
+  // 6) 만든 프롬프트에 그대로 남는다.
+  await page.locator('#ws-title').fill('빠른 레퍼런스 테스트');
+  await page.locator('#workspace-save-btn').click();
+  const saved = await page.locator('#workspace-grid article .prompt-box').innerText();
+  assert.ok(saved.includes(dna), '저장 본문에 캐릭터 묘사');
+
+  // 7) 390px — 가로 스크롤 없이, 폼을 열면 빠른 레퍼런스가 첫 화면 안에 있다.
+  const mobile = await context.newPage();
+  await mobile.setViewportSize({ width: 390, height: 844 });
+  const mobileErrors = [];
+  mobile.on('pageerror', error => mobileErrors.push(error.message));
+  await mobile.goto(url);
+  // 같은 컨텍스트라 화면 상태(제작실)가 저장되어 있을 수 있다. 닫혀 있을 때만 연다.
+  if (!(await mobile.locator('#workspace-page').isVisible())) await mobile.locator('#workspace-link').click();
+  await mobile.locator('#workspace-new-btn').click();
+  const refBox = await mobile.locator('#workspace-quick-ref').boundingBox();
+  assert.ok(refBox && refBox.y >= -1 && refBox.y < 844, `폼을 열면 첫 화면 안 (y=${refBox?.y})`);
+  await mobile.locator('#ws-style-quick-search').fill('예쁜');
+  assert.equal(await mobile.locator('#ws-style-quick-list button').count(), 1);
+  await mobile.locator('#ws-style-quick-list button').first().click();
+  await mobile.locator('#ws-style-quick-detail').getByRole('button', { name: '접두+접미 한 번에 넣기' }).click();
+  const mobileBody = await mobile.locator('#ws-body').inputValue();
+  assert.ok(mobileBody.split(/\s+/).length > 10, '390px에서도 접두·접미가 들어간다');
+  await mobile.locator('#ws-char-quick-search').fill('마키마');
+  await mobile.locator('#ws-char-quick-list button').first().click();
+  await mobile.locator('#ws-char-quick-detail').getByRole('button', { name: '묘사 넣기' }).click();
+  const widths = await mobile.evaluate(() => ({
+    scroll: document.documentElement.scrollWidth,
+    client: document.documentElement.clientWidth
+  }));
+  assert.ok(widths.scroll <= widths.client + 1, `가로 스크롤 없음 (${widths.scroll}/${widths.client})`);
+  for (const selector of ['#workspace-quick-ref', '#ws-style-quick-search', '#ws-char-quick-search', '#ws-style-quick-detail', '#ws-char-quick-detail']) {
+    const box = await mobile.locator(selector).boundingBox();
+    assert.ok(box && box.x >= 0 && box.x + box.width <= 390.5, `${selector} 폭 (${box?.width})`);
+  }
+  assert.deepEqual(errors, []);
+  assert.deepEqual(mobileErrors, []);
+});
