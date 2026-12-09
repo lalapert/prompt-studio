@@ -170,7 +170,7 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
     nodes => nodes.map(node => node.getAttribute('src') ?? node.getAttribute('href'))
   );
   assert.deepEqual(assets.map(name => name.replace(/\.[a-f0-9]{12}(?=\.)/, '.hash')), [
-    './styles.hash.css', './prompts.hash.js', './prompts-adult.hash.js', './prompts-wallpaper.hash.js', './prompts-upload.hash.js', './prompts-anime-v73.hash.js', './prompts-anime-v75.hash.js', './prompts-oc-v76.hash.js', './prompts-comic.hash.js', './studio-reference.hash.js', './app.hash.js'
+    './styles.hash.css', './prompts.hash.js', './prompts-adult.hash.js', './prompts-wallpaper.hash.js', './prompts-upload.hash.js', './prompts-anime-v73.hash.js', './prompts-anime-v75.hash.js', './prompts-oc-v76.hash.js', './prompts-comic.hash.js', './prompts-format.hash.js', './studio-reference.hash.js', './app.hash.js'
   ]);
   assert.equal(await page.locator('#prompt-grid').evaluate(el => getComputedStyle(el).display), 'grid');
   assert.equal(await page.locator('#add-prompt-modal').isVisible(), false);
@@ -5989,4 +5989,150 @@ test('v83 전 카탈로그 프롬프트가 문단(\\n\\n)으로 나뉘고 복사
   const copied = page.getByRole('button', { name: '복사', exact: true }).first();
   await copied.click();
   await page.waitForFunction(async () => (await navigator.clipboard.readText()).includes('\n\n'));
+});
+
+// ── 「포맷 템플릿」 (v85, 2026-12-10) — X 레퍼런스 2곳 분석분 ──────────────────
+// ① @CrazystarXu 「캐릭터 의상 분해도」 7단계 ② @VoxcatAI 「화풍 공식(Style and tone)」
+// ③ @VoxcatAI 「은밀 관찰 앵글」. 본문은 원문 복제가 아니라 우리 기준 재작성이고,
+// 문단 규격(빈 줄)과 안전 가드(성인·완전 착장·공공장소)를 카드 전수로 검사한다.
+test('v85 포맷 템플릿 — 의상 분해도 7단계·화풍 공식·은밀 관찰 앵글 카드가 문단 규격과 안전 가드를 지킨다', async () => {
+  const files = await readdir(dist);
+  const name = files.find(file => file.startsWith('prompts-format.') && file.endsWith('.js'));
+  assert.ok(name, 'prompts-format.js가 dist에 있다');
+  const source = await readFile(new URL(name, dist), 'utf8');
+  const raw = evalModule(source + '; return { FORMAT_GROUPS, FORMAT_CARDS, FORMAT_SLOTS, FORMAT_SLOT_ORDER: Object.keys(FORMAT_SLOTS), buildFormatPrompt, formatCardSlots };', true)();
+
+  assert.deepEqual(raw.FORMAT_GROUPS.map(group => group.id), ['outfit', 'style', 'candid'], '그룹 3종');
+  assert.equal(raw.FORMAT_CARDS.length, 11, '카드 11장 (의상 4 · 화풍 4 · 관찰 3)');
+  assert.equal(new Set(raw.FORMAT_CARDS.map(card => card.id)).size, 11, 'ID 중복 없음');
+  for (const card of raw.FORMAT_CARDS) {
+    assert.match(card.id, /^FMT-(?:OB|ST|CA)-\d{2}$/, `${card.id} ID 규격`);
+    assert.ok(card.title && card.subtitle, `${card.id} 제목·부제`);
+    // 문단 규격: 빈 줄로 나뉜 5문단 이상, 경계 공백·마크다운 기호 없음.
+    assert.ok(card.body.includes('\n\n'), `${card.id} 문단 없음`);
+    assert.doesNotMatch(card.body, /\n\n\n|\s\n\n|\n\n\s|^\n|\n$/, `${card.id} 문단 경계 공백`);
+    assert.doesNotMatch(card.body, /\*\*|`|__/, `${card.id} 마크다운 기호`);
+    assert.ok(card.body.split('\n\n').length >= 5, `${card.id} 5문단 이상`);
+    // 안전 가드: 성인·완전 착장.
+    assert.match(card.body, /clearly adult/, `${card.id} 성인 명시`);
+    if (card.group !== 'style') assert.match(card.body, /fully clothed/, `${card.id} 착장 가드`);
+    // 사용하는 슬롯은 슬롯 표에 있다.
+    for (const slot of raw.formatCardSlots(card)) assert.ok(raw.FORMAT_SLOTS[slot], `${card.id} 슬롯 ${slot}`);
+  }
+
+  const outfit = raw.FORMAT_CARDS.filter(card => card.group === 'outfit');
+  assert.equal(outfit.length, 4);
+  assert.equal(raw.FORMAT_GROUPS.find(group => group.id === 'outfit').stages.length, 7, '의상 분해도 7단계');
+  for (const card of outfit) {
+    assert.match(card.body, /full-body|full body/, `${card.id} 중앙 전신`);
+    assert.match(card.body, /left/, `${card.id} 좌측 착장 분해`);
+    assert.match(card.body, /face panel|expression|smile|laughing|head/, `${card.id} 우측 표정 패널`);
+    assert.match(card.body, /arrow/, `${card.id} 손그림 화살표`);
+    assert.doesNotMatch(card.body, /\b(?:school|student|uniform|cheerleader)\b/i, `${card.id} 교복·학생 설정 금지`);
+    assert.doesNotMatch(card.body, /\b(?:lingerie|panties|bralette)\b/i, `${card.id} 속옷 단어 금지`);
+    assert.ok(card.skeleton, `${card.id} 구조 뼈대`);
+  }
+
+  const style = raw.FORMAT_CARDS.filter(card => card.group === 'style');
+  assert.equal(style.length, 4);
+  assert.match(style[0].body, /^Style and tone: \[STYLE_VECTOR\]\./, '빌더는 화풍 벡터 슬롯으로 시작');
+  for (const card of style) {
+    assert.match(card.body, /Style and tone: /, `${card.id} 4단 화풍 벡터 머리`);
+    if (card.id !== 'FMT-ST-01') assert.match(card.body, /× /, `${card.id} × 연결 벡터`);
+    assert.match(card.body, /\[CHARACTER\]/, `${card.id} 캐릭터 슬롯`);
+  }
+
+  const candid = raw.FORMAT_CARDS.filter(card => card.group === 'candid');
+  assert.equal(candid.length, 3);
+  for (const card of candid) {
+    assert.match(card.body, /public/, `${card.id} 공공장소 한정`);
+    assert.match(card.body, /\[LOCATION\]/, `${card.id} 장소 슬롯`);
+    assert.match(card.body, /staged fiction/, `${card.id} 가상 연출 명시`);
+    assert.match(card.body, /avoid[^.]*private|never isolate/i, `${card.id} 사적 공간·신체 프레이밍 금지`);
+  }
+
+  // 슬롯 치환 — 값이 있으면 대괄호가 사라지고, 없으면 그대로 남는다.
+  const builder = style[0];
+  assert.match(raw.buildFormatPrompt(builder.body, {}), /\[CHARACTER\]/);
+  const filled = raw.buildFormatPrompt(builder.body, {
+    CHARACTER: 'Kafka (Honkai: Star Rail)',
+    STYLE_VECTOR: 'ink action × minimal opera colour × one stroke × large negative space'
+  });
+  assert.ok(filled.includes('Kafka (Honkai: Star Rail)'));
+  assert.ok(filled.includes('ink action × minimal opera colour'));
+  assert.ok(!filled.includes('[CHARACTER]') && !filled.includes('[STYLE_VECTOR]'));
+});
+
+test('v85 포맷 템플릿 화면 — 🧩 템플릿에서 그룹을 고르고 값을 채워 문단 그대로 복사한다', async t => {
+  const context = await openContext(t);
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+
+  const menus = await page.locator('[data-main-menu]').evaluateAll(nodes => nodes.map(node => node.dataset.mainMenu));
+  assert.deepEqual(menus, ['wallpaper', 'comic', 'crack', 'postype', 'x', 'adult'], '기존 6버튼은 그대로');
+  assert.match(await page.locator('#format-link').innerText(), /템플릿/);
+
+  await page.locator('#format-link').click();
+  assert.equal(await page.locator('#format-page').isVisible(), true);
+  assert.equal(await page.locator('#catalog-page').isHidden(), true);
+  assert.equal(await page.locator('#sidebar').isHidden(), true, '포맷 템플릿은 카탈로그 사이드바를 감춘다');
+  assert.equal(await page.locator('#format-link').getAttribute('aria-pressed'), 'true');
+  assert.match(await page.textContent('#format-stat'), /템플릿 11/);
+  assert.equal(await page.locator('[data-format-card]').count(), 4, '의상 분해도 4장');
+  assert.equal(await page.locator('#format-inputs input').count(), 2, '캐릭터 · 의상 슬롯');
+
+  // 7단계 칩과 문단 수가 카드에 보인다.
+  const card01 = page.locator('[data-format-card="FMT-OB-01"]');
+  const cardText = await card01.innerText();
+  for (const stage of ['1. 얼굴·헤어', '3. 의상 설계', '7. 화풍·가드']) assert.match(cardText, new RegExp(stage.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
+  assert.match(cardText, /8문단/);
+
+  // 슬롯 입력이 본문에 즉시 반영된다.
+  await page.fill('#format-input-CHARACTER', 'Kafka (Honkai: Star Rail)');
+  await page.fill('#format-input-OUTFIT', 'camel wool coat');
+  await page.waitForFunction(() => document.querySelector('[data-format-body="FMT-OB-01"]').textContent.includes('Kafka (Honkai: Star Rail)'));
+  const shown = await page.textContent('[data-format-body="FMT-OB-01"]');
+  assert.ok(shown.includes('camel wool coat'));
+  assert.ok(!shown.includes('[CHARACTER]') && !shown.includes('[OUTFIT]'));
+
+  await card01.getByRole('button', { name: '프롬프트 복사' }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, shown);
+  const copied = await page.evaluate(() => navigator.clipboard.readText());
+  assert.ok(copied.split('\n\n').length >= 7, '복사본에 7문단 이상');
+  assert.ok(copied.startsWith('Photorealistic character outfit breakdown board'));
+
+  await card01.getByRole('button', { name: '구조만 복사' }).click();
+  await page.waitForFunction(async () => (await navigator.clipboard.readText()).includes('7 화풍·가드'));
+
+  // 그룹 전환 — 화풍 공식 4 · 은밀 관찰 3.
+  await page.locator('[data-format-group="style"]').click();
+  assert.equal(await page.locator('[data-format-card]').count(), 4);
+  assert.match(await page.textContent('#format-note'), /Style and tone/);
+  assert.equal(await page.locator('#format-inputs input').count(), 2, '화풍 벡터 입력이 선다');
+  assert.ok((await page.textContent('[data-format-body="FMT-ST-01"]')).includes('[STYLE_VECTOR]'), '비운 슬롯은 대괄호로 남는다');
+
+  await page.locator('[data-format-group="candid"]').click();
+  assert.equal(await page.locator('[data-format-card]').count(), 3);
+  assert.equal(await page.locator('#format-input-STYLE_VECTOR').count(), 0, '관찰 그룹에는 화풍 벡터 입력이 없다');
+
+  // 390px 모바일 — 가로 스크롤 없이 카드가 선다.
+  await page.setViewportSize({ width: 390, height: 844 });
+  const widths = await page.evaluate(() => ({
+    scroll: document.documentElement.scrollWidth,
+    client: document.documentElement.clientWidth
+  }));
+  assert.ok(widths.scroll <= widths.client + 1, `포맷 템플릿 가로 스크롤 없음 (${widths.scroll}/${widths.client})`);
+  const box = await page.locator('[data-format-card="FMT-CA-01"]').boundingBox();
+  assert.ok(box && box.x >= 0 && box.x + box.width <= 390.5, '390px 카드 폭');
+
+  // 다른 메뉴를 누르면 카탈로그로 돌아가고, 새로고침하면 카탈로그부터.
+  await page.locator('[data-main-menu="postype"]').click();
+  assert.equal(await page.locator('#format-page').isHidden(), true);
+  assert.equal(await page.locator('#prompt-grid').isVisible(), true);
+  await page.goto(url);
+  assert.equal(await page.locator('#format-page').isHidden(), true);
+  assert.deepEqual(errors, []);
 });

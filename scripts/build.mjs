@@ -23,6 +23,7 @@ const assets = [
   ['prompts-anime-v75.js', readFileSync(new URL('src/prompts-anime-v75.js', root))],
   ['prompts-oc-v76.js', readFileSync(new URL('src/prompts-oc-v76.js', root))],
   ['prompts-comic.js', readFileSync(new URL('src/prompts-comic.js', root))],
+  ['prompts-format.js', readFileSync(new URL('src/prompts-format.js', root))],
   ['studio-reference.js', readFileSync(new URL('src/studio-reference.js', root))],
   ['app.js', readFileSync(new URL('src/app.js', root))]
 ];

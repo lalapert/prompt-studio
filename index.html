@@ -16,6 +16,7 @@
   <script defer src="./prompts-anime-v75.js"></script>
   <script defer src="./prompts-oc-v76.js"></script>
   <script defer src="./prompts-comic.js"></script>
+  <script defer src="./prompts-format.js"></script>
   <script defer src="./studio-reference.js"></script>
   <script defer src="./app.js"></script>
 </head>
@@ -76,6 +77,11 @@
         <button id="catalog-link" type="button" aria-pressed="true" onclick="openMainMenu('catalog')" title="일반 화풍별 카탈로그"
             class="whitespace-nowrap rounded-lg border border-white/5 bg-transparent px-2 py-1 text-[10px] font-semibold text-slate-400 transition hover:bg-surface-850 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-slate-400 aria-pressed:border-white/20 aria-pressed:text-slate-200 sm:text-[11px]">
           일반 화풍 카탈로그
+        </button>
+        <!-- 포맷 템플릿 — 상단 5대 메뉴 밖, X 레퍼런스 2곳 분석분(2026-12-10 v85) -->
+        <button id="format-link" type="button" aria-pressed="false" onclick="toggleFormatPage()" title="포맷 템플릿 — 의상 분해도 · 화풍 공식 · 은밀 관찰 앵글"
+            class="whitespace-nowrap rounded-lg border border-amber-400/30 bg-amber-500/10 px-2 py-1 text-[10px] font-semibold text-amber-200 transition hover:bg-amber-500/20 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber-400 aria-pressed:border-amber-400/70 aria-pressed:bg-amber-600/30 aria-pressed:text-white sm:text-[11px]">
+          🧩 템플릿
         </button>
         <!-- 성민 님 전용 프롬프트 제작실 — 상단 5대 메뉴 밖, 우측 전용 버튼 -->
         <button id="workspace-link" type="button" aria-pressed="false" onclick="toggleWorkspace()" title="성민 님 전용 프롬프트 제작실 (브라우저 로컬 저장 전용)"
@@ -307,6 +313,44 @@
         <div id="comic-style-detail" class="mt-2"></div>
       </div>
       <div id="comic-board" class="space-y-4"></div>
+    </section>
+
+    <!-- 포맷 템플릿 (v85, 2026-12-10) — X 레퍼런스 2곳 분석분. 의상 분해도 · 화풍 공식 · 은밀 관찰 앵글 -->
+    <section id="format-page" hidden class="space-y-4 pb-12">
+      <div class="rounded-2xl border border-amber-400/30 bg-gradient-to-br from-amber-500/10 via-surface-900 to-sky-500/10 p-4 sm:p-5">
+        <div class="flex flex-col gap-3 lg:flex-row lg:items-start lg:justify-between">
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-2">
+              <h2 class="text-base font-bold text-white sm:text-lg">🧩 포맷 템플릿</h2>
+              <span class="rounded-md border border-amber-400/40 bg-amber-500/15 px-2 py-0.5 text-[11px] font-bold text-amber-200">v85 · X 레퍼런스 분석</span>
+            </div>
+            <p class="mt-1 text-xs leading-relaxed text-slate-300">
+              X에서 확인한 두 계정의 <b class="text-slate-100">구조</b>를 우리 화풍·캐릭터에 바로 쓰도록 다시 쓴 복사용 템플릿입니다 —
+              <b class="text-slate-100">의상 분해도 7단계</b>(@CrazystarXu) · <b class="text-slate-100">화풍 공식 4단 벡터</b>와
+              <b class="text-slate-100">은밀 관찰 앵글</b>(@VoxcatAI). 카드의 대괄호 자리는 아래 입력으로 채워집니다.
+            </p>
+          </div>
+          <div class="flex shrink-0 flex-col items-start gap-1 lg:items-end">
+            <span id="format-stat" class="rounded-xl border border-white/10 bg-surface-950/60 px-2.5 py-1 text-[11px] font-semibold text-slate-300">템플릿 0</span>
+            <span class="text-[10px] text-slate-500">성인 캐릭터 전용 · 문단(빈 줄) 규격 · 복사 즉시 사용</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="format-group-pills" class="flex flex-wrap items-center gap-1.5"></div>
+
+      <div class="rounded-2xl border border-white/10 bg-surface-900/70 p-3.5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="text-[13px] font-bold text-white">✏️ 값 채우기</h3>
+          <button type="button" onclick="resetFormatValues()"
+            class="rounded-lg border border-white/10 bg-surface-950 px-2 py-1 text-[10.5px] font-semibold text-slate-300 transition hover:bg-surface-800 hover:text-white">입력 비우기</button>
+        </div>
+        <p class="mt-0.5 text-[10.5px] leading-relaxed text-slate-400">카드의 <code class="text-amber-200">[CHARACTER]</code> 같은 자리를 아래 값이 바꿉니다. 비워 두면 대괄호가 그대로 남아 채울 자리가 보입니다. 프롬프트 본문은 영어이므로 영문으로 적는 편이 좋습니다.</p>
+        <div id="format-inputs" class="mt-2 grid grid-cols-1 gap-2 md:grid-cols-2"></div>
+      </div>
+
+      <div id="format-note" class="rounded-2xl border border-white/10 bg-surface-900/50 p-3 text-[11px] leading-relaxed text-slate-400"></div>
+      <div id="format-board" class="space-y-3"></div>
     </section>
 
     <!-- 성민 님 전용 프롬프트 제작실 (2026-12-09) — 브라우저 localStorage 전용, 카탈로그와 분리 -->

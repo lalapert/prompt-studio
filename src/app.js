@@ -390,7 +390,10 @@ const state = {
   workspaceRef: { styleFilter: "all", charWork: "all", charSearch: "", quickStyle: "", quickStyleSearch: "", quickChar: "", quickCharSearch: "" },
   // 「만화 연재」 화면 상태 — 고른 시리즈와 접어 둔 회차, 테스트 화풍. 카탈로그·제작실과 분리된 네 번째 화면이다.
   // `style`이 비어 있으면 시리즈 기본 화풍, 값이 있으면 `COMIC_STYLE_PRESETS`의 태그를 쓴다.
-  comic: { series: "wizotaku", closedEps: [], style: "" }
+  comic: { series: "wizotaku", closedEps: [], style: "" },
+  // 「포맷 템플릿」 화면 상태(v85) — 고른 그룹과 슬롯 입력값. 본문의 [CHARACTER] 같은
+  // 대괄호 자리를 이 값이 바꿔 복사된다. 입력값은 저장하지 않고 화면에만 둔다.
+  format: { group: "outfit", values: { CHARACTER: "", OUTFIT: "", STYLE_VECTOR: "", LOCATION: "" } }
 };
 
 function isWallpaperPage() {
@@ -405,6 +408,11 @@ function isWorkspacePage() {
 // 「만화 연재(만화 제작실)」 화면인가. 2026-12-09 하리 님 지시로 상단 메뉴에 신설했다.
 function isComicPage() {
   return state.page === "comic";
+}
+
+// 「포맷 템플릿」 화면인가(v85, 2026-12-10). 카탈로그·제작실·만화와 별개의 화면이다.
+function isFormatPage() {
+  return state.page === "format";
 }
 
 // 화보·배경화면 페이지는 전연령 40장과 성인 세트 12장을 처음부터 함께 보여 준다.
@@ -913,6 +921,7 @@ const MAIN_MENU_IDS = ["wallpaper", "comic", "crack", "postype", "x", "adult"];
 const MAIN_MENU_LABELS = {
   wallpaper: "배경화면 화보용",
   comic: "만화 연재",
+  format: "포맷 템플릿",
   crack: "크랙",
   postype: "포스타입",
   x: "X 업로드",
@@ -923,6 +932,7 @@ const MAIN_MENU_LABELS = {
 
 function currentMainMenu() {
   if (isWorkspacePage()) return "workspace";
+  if (isFormatPage()) return "format";
   if (isComicPage()) return "comic";
   if (isWallpaperPage()) return "wallpaper";
   if (state.style === "upload") return UPLOAD_PROMPT_CATALOG[state.section] ? state.section : "";
@@ -939,6 +949,8 @@ function renderMainMenu() {
   if (catalogLink) catalogLink.setAttribute("aria-pressed", String(!active));
   const workspaceLink = document.getElementById("workspace-link");
   if (workspaceLink) workspaceLink.setAttribute("aria-pressed", String(active === "workspace"));
+  const formatLink = document.getElementById("format-link");
+  if (formatLink) formatLink.setAttribute("aria-pressed", String(active === "format"));
   const activeLabel = document.getElementById("main-menu-active-label");
   if (activeLabel) activeLabel.textContent = MAIN_MENU_LABELS[active] ?? "일반 화풍 카탈로그";
 }
@@ -952,6 +964,7 @@ function openMainMenu(id) {
     return;
   }
   if (isComicPage()) leaveComic();
+  if (isFormatPage()) leaveFormat();
   if (id === "wallpaper") {
     // 5대 메뉴의 화보 버튼은 전연령 40장 + 성인 세트 12장을 함께 연다(성인 포함 기본 ON).
     if (!isWallpaperPage()) setPage("wallpaper");
@@ -2039,18 +2052,22 @@ function formatWorkspaceTime(value) {
 function renderPageVisibility() {
   const workspace = isWorkspacePage();
   const comic = isComicPage();
+  const format = isFormatPage();
   const catalog = document.getElementById("catalog-page");
-  if (catalog) catalog.hidden = workspace || comic;
+  if (catalog) catalog.hidden = workspace || comic || format;
   const page = document.getElementById("workspace-page");
   if (page) page.hidden = !workspace;
   const comicPage = document.getElementById("comic-page");
   if (comicPage) comicPage.hidden = !comic;
+  const formatPage = document.getElementById("format-page");
+  if (formatPage) formatPage.hidden = !format;
   const sidebar = document.getElementById("sidebar");
-  if (sidebar) sidebar.classList.toggle("hidden", workspace || comic);
+  if (sidebar) sidebar.classList.toggle("hidden", workspace || comic || format);
   const backdrop = document.getElementById("sidebar-backdrop");
   if (backdrop) backdrop.classList.add("hidden");
   document.body.classList.toggle("page-workspace", workspace);
   document.body.classList.toggle("page-comic", comic);
+  document.body.classList.toggle("page-format", format);
 }
 
 function openWorkspace() {
@@ -2961,9 +2978,210 @@ async function importWorkspaceFile(input) {
   showToast(`${added.length}개를 불러왔습니다.${skipped ? ` (${skipped})` : ""}`);
 }
 
+// ── 포맷 템플릿(v85, 2026-12-10) — X 레퍼런스 2곳 분석분 ────────────────────
+// 데이터는 `src/prompts-format.js`(FORMAT_GROUPS · FORMAT_CARDS · buildFormatPrompt).
+// 카드 1장이 곧 프롬프트 1개이고, 입력한 값이 본문의 대괄호 자리를 바꾼다.
+// 화면 구조: 그룹 알약 → 값 채우기 → 그룹 설명 → 카드(본문 + 복사 + 구조만 복사).
+const FORMAT_ACCENTS = {
+  amber: {
+    pill: "border-amber-400/70 bg-amber-500/25 text-white",
+    chip: "border-amber-400/25 bg-amber-500/10 text-amber-200",
+    button: "border-amber-400/30 bg-amber-500/10 text-amber-100 hover:bg-amber-500/20"
+  },
+  violet: {
+    pill: "border-violet-400/70 bg-violet-500/25 text-white",
+    chip: "border-violet-400/25 bg-violet-500/10 text-violet-200",
+    button: "border-violet-400/30 bg-violet-500/10 text-violet-100 hover:bg-violet-500/20"
+  },
+  sky: {
+    pill: "border-sky-400/70 bg-sky-500/25 text-white",
+    chip: "border-sky-400/25 bg-sky-500/10 text-sky-200",
+    button: "border-sky-400/30 bg-sky-500/10 text-sky-100 hover:bg-sky-500/20"
+  }
+};
+
+function formatGroupById(id) {
+  return FORMAT_GROUPS.find(group => group.id === id) ?? FORMAT_GROUPS[0];
+}
+
+function openFormatPage(groupId) {
+  if (isWorkspacePage()) leaveWorkspace();
+  if (isComicPage()) leaveComic();
+  if (!isFormatPage()) {
+    state.catalogReturn = { page: isWallpaperPage() ? "wallpaper" : "catalog", style: state.style, section: state.section };
+    writeStored(STORAGE_KEYS.catalogReturn, state.catalogReturn);
+  }
+  state.page = "format";
+  writeStored(STORAGE_KEYS.page, "format");
+  if (FORMAT_GROUPS.some(group => group.id === groupId)) state.format.group = groupId;
+  renderAll();
+  window.scrollTo({ top: 0 });
+}
+
+function leaveFormat() {
+  if (!isFormatPage()) return;
+  const back = readStored(STORAGE_KEYS.catalogReturn);
+  state.page = back?.page === "wallpaper" ? "wallpaper" : "catalog";
+  if (back && Object.hasOwn(STYLE_RECIPES, back.style)) {
+    state.style = back.style;
+    state.section = back.section;
+  }
+  state.filter = "all";
+}
+
+function toggleFormatPage() {
+  if (isFormatPage()) {
+    leaveFormat();
+    showToast("카탈로그로 돌아왔습니다.");
+  } else {
+    openFormatPage();
+  }
+  renderAll();
+  window.scrollTo({ top: 0 });
+}
+
+function setFormatGroup(groupId) {
+  if (!FORMAT_GROUPS.some(group => group.id === groupId)) return;
+  state.format.group = groupId;
+  renderFormatGroups();
+  renderFormatInputs();
+  renderFormatNote();
+  renderFormatBoard();
+  window.scrollTo({ top: 0 });
+}
+
+// 입력은 화면만 갱신한다(카드 본문 교체) — 입력 창을 다시 그리지 않아 커서가 튀지 않는다.
+function setFormatValue(slot, value) {
+  if (!FORMAT_SLOTS[slot]) return;
+  state.format.values[slot] = String(value ?? "");
+  renderFormatBoard();
+}
+
+function resetFormatValues() {
+  for (const slot of Object.keys(FORMAT_SLOTS)) state.format.values[slot] = "";
+  renderFormatInputs();
+  renderFormatBoard();
+  showToast("입력을 비웠습니다. 대괄호 자리가 그대로 보입니다.");
+}
+
+function renderFormatPage() {
+  renderPageVisibility();
+  renderMainMenu();
+  const mobileLabel = document.getElementById("mobile-active-label");
+  if (mobileLabel) mobileLabel.textContent = "포맷 템플릿 · 의상 분해도 · 화풍 공식";
+  const stat = document.getElementById("format-stat");
+  if (stat) {
+    const group = formatGroupById(state.format.group);
+    stat.textContent = `템플릿 ${FORMAT_CARDS.length} · ${group.short} ${group.cards.length}`;
+  }
+  renderFormatGroups();
+  renderFormatInputs();
+  renderFormatNote();
+  renderFormatBoard();
+}
+
+function renderFormatGroups() {
+  const pills = document.getElementById("format-group-pills");
+  if (!pills) return;
+  pills.innerHTML = FORMAT_GROUPS.map(group => {
+    const active = state.format.group === group.id;
+    const tone = FORMAT_ACCENTS[group.accent] ?? FORMAT_ACCENTS.amber;
+    return `
+      <button type="button" data-format-group="${escapeHtml(group.id)}" aria-pressed="${active}" onclick="setFormatGroup('${escapeHtml(group.id)}')"
+        class="rounded-xl border px-2.5 py-1.5 text-left text-[11px] font-semibold transition ${active ? tone.pill : "border-white/10 bg-surface-900 text-slate-300 hover:bg-surface-800 hover:text-white"}">
+        ${escapeHtml(group.short)}<span class="ml-1 font-normal text-slate-400">${group.cards.length}</span>
+      </button>`;
+  }).join("");
+}
+
+function renderFormatInputs() {
+  const box = document.getElementById("format-inputs");
+  if (!box) return;
+  const group = formatGroupById(state.format.group);
+  box.innerHTML = group.slots.map(slotKey => {
+    const slot = FORMAT_SLOTS[slotKey];
+    if (!slot) return "";
+    const tone = FORMAT_ACCENTS[slot.tone] ?? FORMAT_ACCENTS.amber;
+    return `
+      <label class="block min-w-0 rounded-xl border border-white/10 bg-surface-950/60 p-2">
+        <span class="flex flex-wrap items-center gap-1.5">
+          <span class="text-[11px] font-bold text-slate-200">${escapeHtml(slot.label)}</span>
+          <span class="rounded border ${tone.chip} px-1 py-0.5 font-mono text-[9.5px]">[${escapeHtml(slot.key)}]</span>
+        </span>
+        <input id="format-input-${escapeHtml(slot.key)}" type="text" autocomplete="off" value="${escapeHtml(state.format.values[slotKey] ?? "")}"
+          placeholder="${escapeHtml(slot.hint)}" oninput="setFormatValue('${escapeHtml(slot.key)}', this.value)"
+          class="mt-1 w-full rounded-lg border border-white/10 bg-surface-950 px-2.5 py-1.5 text-xs text-white placeholder-slate-500 focus:border-amber-500 focus:outline-none" />
+      </label>`;
+  }).join("");
+}
+
+function renderFormatNote() {
+  const box = document.getElementById("format-note");
+  if (!box) return;
+  const group = formatGroupById(state.format.group);
+  box.innerHTML = `
+    <p class="text-[11.5px] font-semibold text-slate-200">${escapeHtml(group.name)}</p>
+    <p class="mt-1 text-[10.5px] leading-relaxed text-slate-400">${escapeHtml(group.note)}</p>
+    <p class="mt-1 text-[10px] leading-relaxed text-slate-500">레퍼런스 · ${escapeHtml(group.source)}</p>`;
+}
+
+function formatCardText(card) {
+  return buildFormatPrompt(card.body, state.format.values);
+}
+
+function renderFormatBoard() {
+  const board = document.getElementById("format-board");
+  if (!board) return;
+  const group = formatGroupById(state.format.group);
+  const tone = FORMAT_ACCENTS[group.accent] ?? FORMAT_ACCENTS.amber;
+  board.innerHTML = formatCardsByGroup(group.id).map(card => {
+    const slots = formatCardSlots(card);
+    const slotHtml = slots.map(key => `<span class="rounded border border-white/10 bg-surface-950/60 px-1 py-0.5 font-mono text-[9.5px] text-slate-300">[${escapeHtml(key)}]</span>`).join("");
+    const stageHtml = (group.stages ?? []).map((stage, index) => `<span class="rounded border ${tone.chip} px-1.5 py-0.5 text-[9.5px] font-semibold">${index + 1}. ${escapeHtml(stage)}</span>`).join("");
+    return `
+      <article data-format-card="${escapeHtml(card.id)}" class="rounded-2xl border border-white/10 bg-surface-900/70 p-3.5">
+        <div class="flex flex-col gap-1.5 sm:flex-row sm:items-start sm:justify-between">
+          <div class="min-w-0">
+            <h3 class="text-[13px] font-bold text-white"><span class="mr-1 font-mono text-[10px] font-normal text-slate-500">${escapeHtml(card.id)}</span>${escapeHtml(card.title)}</h3>
+            <p class="mt-0.5 text-[11px] leading-relaxed text-slate-400">${escapeHtml(card.subtitle)}</p>
+          </div>
+          <span class="shrink-0 self-start rounded-lg border border-white/10 bg-surface-950/60 px-2 py-0.5 text-[10px] font-semibold text-slate-300">${escapeHtml(card.ratio)}</span>
+        </div>
+        <div class="mt-1.5 flex flex-wrap items-center gap-1">${stageHtml}</div>
+        <div class="mt-1.5 flex flex-wrap items-center gap-1">
+          ${(card.tags ?? []).map(tag => `<span class="rounded-lg border border-white/10 bg-surface-950/60 px-1.5 py-0.5 text-[9.5px] text-slate-400">${escapeHtml(tag)}</span>`).join("")}
+          ${slotHtml}
+        </div>
+        <pre data-format-body="${escapeHtml(card.id)}" class="mt-2 max-h-60 overflow-y-auto whitespace-pre-wrap break-words rounded-xl border border-white/5 bg-surface-950 p-2.5 font-mono text-[10.5px] leading-relaxed text-slate-300 select-all">${escapeHtml(formatCardText(card))}</pre>
+        <div class="mt-2 flex flex-wrap items-center gap-1.5">
+          <button type="button" onclick="copyFormatCard('${escapeHtml(card.id)}')" class="rounded-xl border ${tone.button} px-2.5 py-1.5 text-[11px] font-bold transition">프롬프트 복사</button>
+          ${card.skeleton ? `<button type="button" onclick="copyFormatSkeleton('${escapeHtml(card.id)}')" class="rounded-xl border border-white/10 bg-surface-900 px-2.5 py-1.5 text-[11px] font-semibold text-slate-200 transition hover:bg-surface-800">구조만 복사</button>` : ""}
+          <span class="text-[10px] text-slate-500">${(card.body.match(/\n\n/g) ?? []).length + 1}문단 · 빈 줄(\\n\\n) 규격</span>
+        </div>
+      </article>`;
+  }).join("");
+}
+
+function copyFormatCard(id) {
+  const card = formatCardById(id);
+  if (!card) return;
+  const text = formatCardText(card);
+  copyText(text, `${card.title} 프롬프트를 복사했습니다. (${(text.match(/\n\n/g) ?? []).length + 1}문단)`);
+}
+
+function copyFormatSkeleton(id) {
+  const card = formatCardById(id);
+  if (!card?.skeleton) return;
+  copyText(card.skeleton, `${card.title} 구조(빈칸 채우기용)를 복사했습니다.`);
+}
+
 function renderAll() {
   if (isWorkspacePage()) {
     renderWorkspacePage();
+    return;
+  }
+  if (isFormatPage()) {
+    renderFormatPage();
     return;
   }
   if (isComicPage()) {
