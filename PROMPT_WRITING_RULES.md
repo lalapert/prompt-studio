@@ -262,7 +262,7 @@ X 프롬프트 공유 계정(`@kcollopwobhtuos`·`@_harulune`·`@munzi__00`)과 
 - **비율 가드**: 자연어 카드(Krea 2·인스타·카라2-애니메)는 DNA 뒤에 `Her proportions are 7.5 heads tall with a natural head size.`, NAI 태그 카드는 `7.5 heads tall, natural head size,`를 넣는다. 두상 확대·등신 붕괴를 막는다.
 - **`exactly N` 수량 고정**: 셀 수 있는 소품·표식은 `exactly one <소품>` / `exactly two <소품>`으로 못 박는다. `a single`·`a few`·`some`는 수량을 모델에 맡기는 표현이라 가드가 아니다(예: `exactly one rose in the foreground`, `exactly one small silver ear stud`).
 - **관찰자 기준 좌우**: 거울·셀카·옆모습처럼 컷마다 좌우가 뒤집히는 장면은 `on the viewer's right`로 적는다. 인물 기준(`her right`)은 몸 기준 지시라 결과가 화면에서 미러된다(§9 §3-5).
-- **`no text` 가드 삭제 (v75, 2026-12-09 Min 님 지시)**: 카드 끝에 붙이던 `No lettering appears anywhere in the frame.`(NAI `no text.`) 문장을 **성인 카탈로그·X 업로드 카드에서 모두 삭제**했다(§18). 문서·테스트에서도 이 문장을 강제하지 않는다. 카라2-애니메의 `-text` 태그는 화풍 문법이라 그대로 둔다.
+- **`no text` 가드 삭제 (v75, 2026-12-09 Min 님 지시)**: 카드 끝에 붙이던 `No lettering appears anywhere in the frame.`(NAI `no text.`) 문장을 **성인 카탈로그·X 업로드 카드에서 모두 삭제**했다(§18). 문서·테스트에서도 이 문장을 강제하지 않는다. 카라2-애니메의 `-text` 태그는 화풍 문법이라 그대로 둔다. 작품 카탈로그(`ADULT_WORK_CATALOG`) 525장에 남아 있던 NAI 꼬리 `, no text` 320건은 v79에서 지웠다(§23).
 - **적용 범위 (2026-12-07 v61, v75 갱신)**: 비율 가드·`exactly N`·관찰자 좌우 3종의 원래 적용 범위는 `prompts-adult.js` 1077장 · `prompts.js` 인스타 40장 · `prompts-wallpaper.js` 52장이었다. v75에서 `no text` 가드를 빼면서 903장에서 그 문장만 지웠고, 같은 작업에서 X 업로드 카드의 목선 가드 44장도 지웠다(§18). CI 보호 카드 9종(`FRIEREN01/10`·`REZE01/10`·`ELLEN01/10`·`FIREFLY01/10`·`SABER01`)은 그대로다.
 
 ### 7-6. 예쁜선화 순백 종이 피부 · 색연필 성인/일반 분리 · 한국인 실사 (v38 · v39)
@@ -697,3 +697,14 @@ Min(@karina) 님 비서 세린 님 전달로 하리 님 측이 v73 카라 애니
 - **안전·DNA**: `MINOR_CHARACTERS`(원작 미성년·학생)의 일상 화보 구도와 성인 컷 0 규칙, DNA 원문, 부정어 0건, `-text` 화풍 테일은 그대로다.
 - **검증**: `node scripts/invariants.mjs` 위반 0(일반 2,562 · 성인 2,514 · 업로드 193) · `npm test` 60개 전부 통과 · `npm run build` 성공 · `node scripts/verify-anime-v73.mjs` 위반 0.
 - **남은 것(범위 밖)**: v73 성인 카드 263장(`KA-*X*`)은 이번 지시 범위가 아니라 구 카메라 문장 7종을 그대로 쓴다. 같은 기준으로 재집필하려면 별도 지시가 필요하다.
+
+## 23. v79 — 성인 작품 카탈로그 525장 `no text` 꼬리 제거 (2026-12-09)
+
+Min(@karina) 님 비서 세린 님 확정 기준으로, `src/prompts-adult.js`의 `ADULT_WORK_CATALOG`(원작 캐릭터 성인 작품 카탈로그 18작품)에 남아 있던 글자 가드 잔재를 지웠다. §7-11·§18에서 글자 가드(`No lettering appears anywhere in the frame.`)를 폐지할 때 성인 프롬프트 카탈로그(`ADULT_PROMPT_CATALOG`)에서는 903장을 지웠지만, 작품 카탈로그 쪽 320장의 NAI 꼬리 `, no text`가 점검에서 빠져 있었다.
+
+- **치환 (320장)**: 문장 끝 `no 3D look, no text.` → **`no 3D look.`**. `no 3D look`(2D 유지용)은 반드시 남기고 `, no text`만 지운다. 카드 제목·ID·태그·`shot`·`ratio`·`category`·배열 순서는 한 줄도 바꾸지 않았다(본문 변경 320 · 그 외 변경 0).
+- **대상 확인**: 점검 목록(`deliverables/adult-no-text-tail-scan-2026-12-09.txt`)의 320개 ID와 실제 변경된 카드 320장이 **완전 일치**한다(목록에 없는 카드 변경 0 · 목록 카드 누락 0). 치환은 `no 3D look, no text.` 문자열이 320건일 때만 적용하고, 그 외 `no text` 표기는 0건임을 먼저 확인했다.
+- **결과**: `ADULT_WORK_CATALOG` 525장 **전부 `no text` 0건** · **전부 `no 3D look` 포함**. 꼬리가 `no 3D look.`로 끝나는 카드 205장(기존) → **502장**.
+- **예외 23장(카라2-애니메 `K2-*`)**: `K2-MAKIMA-X01`~`X05`·`K2-REZE-X04`·`X05`·`K2-JANEDOE-X07`·`X08`·`K2-KAFKA-X01`~`X03`·`K2-MISATO-X09`·`X10`·`K2-YAE-X01`~`X03`·`K2-TIFA-X01`~`X03`·`K2-2B-X01`~`X03`은 `no 3D look.` 뒤에 화풍 제외 태그 `-3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature`가 붙는다. 이 `-text`는 문장형 글자 가드가 아니라 §7-11이 "화풍 문법이라 그대로 둔다"고 정한 NijiSIS 제외 태그라 이번에도 손대지 않았다(카드 끝은 여전히 `-signature`). 그래서 "525장이 같은 문자열로 끝난다"가 아니라 "525장 어디에도 `no text` 문장이 없고 모두 `no 3D look`을 갖는다"가 이번 통일의 정확한 기준이다.
+- **테스트**: `tests/studio.test.mjs`에 「성인 작품 카탈로그 525장은 no text 없이 no 3D look 꼬리로 통일됐다 (v79)」를 넣었다 — ①18작품·525장·ID 중복 0 ②전 카드 `no text` 0건 ③전 카드 `no 3D look.` 포함 ④`no 3D look.`로 끝나는 카드 502장 ⑤나머지 23장이 `K2-` 화풍 제외 태그 테일 ⑥`ADULT_PROMPT_CATALOG` 1,510장 `no text` 0건.
+- **검증**: `node scripts/invariants.mjs` 위반 0(일반 2,562 · 성인 2,514 · 업로드 193) · `npm test` **61개 전부 통과** · `npm run build` 성공.

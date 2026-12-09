@@ -4976,6 +4976,41 @@ test('v77 목선 가드를 전 카탈로그에서 폐지하고 세라 모발을 
   }
 });
 
+// 2026-12-09 Min 님 비서 세린 님 확정: 성인 작품 카탈로그(ADULT_WORK_CATALOG) 꼬리에 남아 있던
+// `no text`(§7-11·§18에서 폐지한 글자 가드의 잔재)를 지워 `no 3D look.` 하나로 통일했다(§23).
+test('성인 작품 카탈로그 525장은 no text 없이 no 3D look 꼬리로 통일됐다 (v79)', async () => {
+  const files = await readdir(dist);
+  const name = files.find(file => file.startsWith('prompts-adult.') && file.endsWith('.js'));
+  assert.ok(name, 'prompts-adult. 번들이 있어야 한다');
+  const source = await readFile(new URL(name, dist), 'utf8');
+  const { ADULT_WORK_CATALOG, ADULT_PROMPT_CATALOG } = new Function(source + '; return { ADULT_WORK_CATALOG, ADULT_PROMPT_CATALOG };')();
+
+  const cards = ADULT_WORK_CATALOG.flatMap(work => work.anime);
+  assert.equal(ADULT_WORK_CATALOG.length, 18, '성인 작품 18개');
+  assert.equal(cards.length, 525, '성인 작품 카탈로그 525장');
+  assert.equal(new Set(cards.map(card => card.id)).size, 525, '카드 ID 525개 중복 없음');
+
+  for (const card of cards) {
+    assert.doesNotMatch(card.body, /no text/i, `${card.id} no text 0건`);
+    assert.match(card.body, /no 3D look\./, `${card.id} no 3D look 테일 유지`);
+  }
+
+  // 꼬리는 `no 3D look.` 하나다. 카라2-애니메(K2-) 카드만 화풍 문법인 `-text` 제외 태그가 뒤에 붙는다(§7-11).
+  const plain = cards.filter(card => /no 3D look\.\s*$/.test(card.body.trim()));
+  const tagged = cards.filter(card => !/no 3D look\.\s*$/.test(card.body.trim()));
+  assert.equal(plain.length, 502, 'no 3D look. 로 끝나는 카드 502장');
+  assert.equal(tagged.length, 23, '카라2-애니메 제외 태그 카드 23장');
+  for (const card of tagged) {
+    assert.ok(card.id.startsWith('K2-'), `${card.id} K2 카드`);
+    assert.match(card.body, /no 3D look\. -3d, -photorealistic, -extra fingers, -bad hands, -watermark, -text, -signature(, -blindfold, -visor)?\s*$/, `${card.id} 화풍 제외 태그 테일`);
+  }
+
+  // 세린 카탈로그(ADULT_PROMPT_CATALOG)도 글자 가드 잔재 0건이다.
+  const serin = Object.values(ADULT_PROMPT_CATALOG).flatMap(group => Object.values(group).flatMap(list => (Array.isArray(list) ? list : Object.values(list).flat())));
+  assert.equal(serin.length, 1510, '성인 프롬프트 카탈로그 1,510장');
+  for (const card of serin) assert.doesNotMatch(card.body, /no text/i, `${card.id} no text 0건`);
+});
+
 // 2026-12-09 성민 님 지시: 성민 님 전용 '프롬프트 제작실'. 브라우저 localStorage 하나에만 저장하고
 // 카탈로그·업로드 데이터와 섞지 않는다. 비서·AI는 저장 내용을 열람하지 않는다(§20).
 test('성민 님 전용 프롬프트 제작실 — 로컬 저장으로 작성·수정·복사·검색·삭제·JSON 내보내기·불러오기를 처리한다', async t => {
