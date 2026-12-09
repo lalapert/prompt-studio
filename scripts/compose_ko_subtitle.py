@@ -9,7 +9,9 @@
   - 영어 원문은 훼손하지 않는다.
   - 번역문은 말풍선 안쪽, 영어 글자 바로 아래 흰 여백의 가로 정중앙.
   - 폰트: Noto Sans CJK KR Regular(시스템 한글 고딕), 짙은 회색(#686868).
-  - 크기: 영어 글자 높이의 약 0.78배(샘플 3360×5024에서 글자 70px → 번역문 55px).
+  - 크기: 영어 글자 높이의 약 1.14배(샘플 3360×5024에서 글자 70px → 번역문 80px).
+    말풍선 흰 여백이 좁으면 폭·높이·아래 여백에 맞춰 자동으로 줄이고,
+    아무리 넓어도 영어 글자 높이의 1.45배를 넘지 않는다.
 
 필요한 패키지: opencv-python(cv2) · numpy · Pillow.
 
@@ -55,10 +57,14 @@ FONT_CANDIDATES = [
 DEFAULT_COLOR = (104, 104, 104)   # #686868 — 샘플 번역문 회색
 INK_DARK = 95                     # 영어 글자(검정) 판정 임계값 — 회색 번역문(104)과 구분
 WHITE_LEVEL = 225                 # 말풍선 흰색 판정
-SIZE_RATIO = 0.78                 # 번역문 크기 / 영어 글자 높이 중앙값 (샘플: 글자 70 → 55px)
+SIZE_RATIO = 1.14                 # 번역문 크기 / 영어 글자 높이 중앙값 (샘플: 글자 70 → 80px)
+MAX_SIZE_RATIO = 1.45             # 여백이 넓어도 영어 글자 높이의 이 배수를 넘지 않는다(상한)
 MAX_WIDTH_RATIO = 0.90            # 말풍선 흰 여백 대비 번역문 최대 폭
 MAX_GAP_RATIO = 0.80              # 영어 아래 흰 여백 대비 번역문 최대 높이
 INK_GAP_RATIO = 0.42              # 영어 글자 아래 → 번역문 잉크 위 여백 (폰트 크기 대비)
+BOTTOM_MARGIN_RATIO = 0.10        # 번역문 아래 ~ 말풍선 안쪽 아래 최소 여백 (폰트 크기 대비)
+MIN_BOTTOM_MARGIN = 4             # 아래 안전 여백의 하한(px)
+TEXT_HEIGHT_RATIO = 1.04          # 한글 줄의 잉크 높이 / 폰트 크기 (Noto Sans CJK 실측)
 MIN_FONT = 10
 
 
@@ -350,14 +356,38 @@ def measure_space(gray: np.ndarray, bubble: dict, tb: Bubble) -> Bubble:
 
 
 # ── 합성 ─────────────────────────────────────────────────────────────────
-def fit_font(font_path: str, text: str, base: float, max_w: int, max_h: int) -> tuple[ImageFont.FreeTypeFont, int, int]:
-    """폭·높이에 맞는 폰트 크기를 고른다(기준 크기에서 줄여 내려간다)."""
+def bottom_margin(size: int) -> int:
+    """번역문 아래에 남길 안전 여백(px)."""
+    return max(MIN_BOTTOM_MARGIN, int(round(size * BOTTOM_MARGIN_RATIO)))
+
+
+def gap_capacity(bubble: Bubble) -> float:
+    """영어 글자 아래 흰 여백이 허용하는 번역문 폰트 크기(px) 상한.
+
+    잉크 위 여백(INK_GAP_RATIO) + 한글 잉크 높이(TEXT_HEIGHT_RATIO) +
+    아래 안전 여백(BOTTOM_MARGIN_RATIO)을 합친 만큼을 여백 높이로 나눈다.
+    """
+    if not bubble.text_bbox:
+        return float(MIN_FONT)
+    bottom = bubble.bbox[1] + bubble.bbox[3]
+    room = bottom - bubble.text_bbox[3] - MIN_BOTTOM_MARGIN
+    if room <= 0:
+        return float(MIN_FONT)
+    return room / (INK_GAP_RATIO + TEXT_HEIGHT_RATIO + BOTTOM_MARGIN_RATIO)
+
+
+def fit_font(font_path: str, text: str, base: float, max_w: int, max_h: int,
+             top_y: int | None = None, bottom_y: int | None = None) -> tuple[ImageFont.FreeTypeFont, int, int]:
+    """폭·높이·아래 여백에 맞는 폰트 크기를 고른다(기준 크기에서 줄여 내려간다)."""
     size = max(MIN_FONT, int(round(base)))
     while size > MIN_FONT:
         font = ImageFont.truetype(font_path, size)
         box = font.getbbox(text)
         tw, th = box[2] - box[0], box[3] - box[1]
-        if tw <= max_w and th <= max_h:
+        fits_bottom = (top_y is None or bottom_y is None
+                       or top_y + max(2, int(round(size * INK_GAP_RATIO))) + th
+                       <= bottom_y - bottom_margin(size))
+        if tw <= max_w and th <= max_h and fits_bottom:
             return font, tw, th
         size -= 1
     font = ImageFont.truetype(font_path, MIN_FONT)
@@ -367,7 +397,8 @@ def fit_font(font_path: str, text: str, base: float, max_w: int, max_h: int) -> 
 
 def compose(input_path: str, output_path: str, subtitles: list[str],
             font_path: str | None = None, color: tuple[int, int, int] = DEFAULT_COLOR,
-            size_ratio: float = SIZE_RATIO, report_path: str | None = None,
+            size_ratio: float = SIZE_RATIO, max_size_ratio: float = MAX_SIZE_RATIO,
+            report_path: str | None = None,
             debug_path: str | None = None) -> list[Bubble]:
     img = load_image(input_path)
     gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
@@ -407,15 +438,19 @@ def compose(input_path: str, output_path: str, subtitles: list[str],
         x0, y0, x1, y1 = bubble.text_bbox
         max_w = int((bubble.span_right - bubble.span_left) * MAX_WIDTH_RATIO)
         max_h = int(bubble.gap_height * MAX_GAP_RATIO) if bubble.gap_height else int(bubble.line_advance * 0.9)
-        font, tw, th = fit_font(font_path, text, base_size, max_w, max_h)
+        # 목표 크기: 페이지 기준 크기에서 ① 영어 글자 높이 상한 ② 말풍선 여백이
+        # 허용하는 크기 ③ 가로 여백을 넘지 않는 크기( fit_font가 줄여 내려감) 중 가장 작은 값.
+        target = base_size
+        if bubble.letter_height > 0:
+            target = min(target, bubble.letter_height * max_size_ratio)
+        target = min(target, gap_capacity(bubble))
+        bubble_bottom = bubble.bbox[1] + bubble.bbox[3]
+        font, tw, th = fit_font(font_path, text, target, max_w, max_h,
+                                top_y=y1, bottom_y=bubble_bottom)
         box = font.getbbox(text)
         ink_gap = max(2, int(round(font.size * INK_GAP_RATIO)))
         draw_x = bubble.center_x - tw / 2.0 - box[0]
         ink_top = y1 + ink_gap
-        # 말풍선 아래로 넘치지 않게 마지막으로 한 번 더 조인다.
-        bubble_bottom = bubble.bbox[1] + bubble.bbox[3]
-        if ink_top + th > bubble_bottom - 4:
-            ink_top = max(y1 + 2, bubble_bottom - 4 - th)
         draw_y = ink_top - box[1]
         draw.text((draw_x, draw_y), text, font=font, fill=color)
 
@@ -445,6 +480,8 @@ def compose(input_path: str, output_path: str, subtitles: list[str],
             "output": output_path,
             "image_size": [int(gray.shape[1]), int(gray.shape[0])],
             "font": font_path,
+            "size_ratio": size_ratio,
+            "max_size_ratio": max_size_ratio,
             "page_base_size": round(base_size, 2),
             "color": list(color),
             "bubbles": [asdict(b) for b in bubbles],
@@ -466,6 +503,8 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
     p.add_argument("--color", default="#686868", help="번역문 색 (기본 #686868)")
     p.add_argument("--size-ratio", type=float, default=SIZE_RATIO,
                    help=f"번역문 크기 / 영어 글자 높이 (기본 {SIZE_RATIO})")
+    p.add_argument("--max-size-ratio", type=float, default=MAX_SIZE_RATIO,
+                   help=f"여백이 넓어도 넘지 않는 상한 / 영어 글자 높이 (기본 {MAX_SIZE_RATIO})")
     p.add_argument("--no-parens", action="store_true",
                    help="자막을 괄호로 감싸지 않는다(기본은 `(번역문)` 형태로 감싼다)")
     p.add_argument("--report", help="검출·배치 결과 JSON 경로")
@@ -496,6 +535,7 @@ def main(argv: list[str]) -> int:
 
     bubbles = compose(args.input, output, subtitles, font_path=args.font,
                       color=color, size_ratio=args.size_ratio,
+                      max_size_ratio=args.max_size_ratio,
                       report_path=args.report, debug_path=args.debug)
     placed = [b for b in bubbles if b.placed]
     print(f"말풍선 {len(bubbles)}개 검출 · 자막 {len(placed)}개 합성 → {output}")

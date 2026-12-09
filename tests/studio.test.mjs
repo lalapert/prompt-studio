@@ -5663,6 +5663,30 @@ test('만화 연재 — 굽는 글자는 전부 영문이고 한글 번역은 �
   assert.ok(COMIC_LIMITS.dialogueEn < 40, '영문 대사는 말풍선 두 줄 안에 들어가는 길이');
 });
 
+// ── 「만화 자막」 크기 상향 (v87, 2026-12-10 화수 님 요청) ──────────────────────────
+test('만화 연재 자막 — 한글 자막 기본 크기를 영어 글자 높이의 1.14배(샘플 70→80px)로 키우고 여백·아래 마진 가드를 유지한다 (v87)', async () => {
+  const source = await readFile(new URL('../scripts/compose_ko_subtitle.py', import.meta.url), 'utf8');
+  const number = pattern => Number(pattern.exec(source)?.[1]);
+  // ① 기본 크기 — 영어 글자 70px 기준 77~91px(작아서 안 보이던 55px에서 올렸다)
+  const ratio = number(/^SIZE_RATIO = ([0-9.]+)/m);
+  assert.ok(ratio >= 1.1 && ratio <= 1.3, `기본 크기 비율 ${ratio} — 영어 글자 높이의 1.1~1.3배`);
+  // ② 상한 — 기본 비율보다 크고 1.5배를 넘지 않는다
+  const cap = number(/^MAX_SIZE_RATIO = ([0-9.]+)/m);
+  assert.ok(cap >= ratio && cap <= 1.5, `상한 ${cap} — 기본 비율 ${ratio} 이상 1.5 이하`);
+  // ③ 여백 가드가 남아 있다: 여백 용량 계산 · 아래 안전 여백 · fit_font에 아래 경계 전달 · CLI 옵션
+  assert.match(source, /def gap_capacity\(/, '여백이 허용하는 크기 계산');
+  assert.match(source, /^BOTTOM_MARGIN_RATIO = 0\.10/m, '번역문 아래 안전 여백 10%');
+  assert.match(source, /^MIN_BOTTOM_MARGIN = 4/m, '아래 여백 하한 4px');
+  assert.match(source, /bottom_y=bubble_bottom/, 'fit_font가 말풍선 아래 경계까지 본다');
+  assert.match(source, /--max-size-ratio/, '상한 조절 옵션');
+  // ④ 넘칠 때 위로 밀어 영어 대사를 침범하던 예전 보정이 남아 있지 않다
+  assert.doesNotMatch(source, /ink_top = max\(y1 \+ 2, bubble_bottom - 4 - th\)/, '위로 밀어 올리는 보정 없음');
+  // ⑤ 문서(규칙 §27-5)와 기준 수치가 스크립트와 같다
+  const rules = await readFile(new URL('../PROMPT_WRITING_RULES.md', import.meta.url), 'utf8');
+  assert.match(rules, /영어 글자 높이 × 1\.14/, '규칙 문서의 기본 배율');
+  assert.match(rules, /번역문 80px/, '규칙 문서의 기준 픽셀');
+});
+
 test('만화 연재 화면 — 배경화면 화보 옆 메뉴에서 시리즈·회차·페이지 카드를 열고 1클릭 복사한다', async t => {
   const files = await readdir(dist);
   const name = files.find(file => file.startsWith('prompts-comic.') && file.endsWith('.js'));
