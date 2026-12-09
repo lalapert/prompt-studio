@@ -304,6 +304,38 @@
           <h3 id="workspace-form-title" class="text-sm font-bold text-white">새 프롬프트 작성</h3>
           <span class="text-[10px] text-slate-500">이 브라우저에만 저장됩니다</span>
         </div>
+        <!-- 빠른 레퍼런스: 작성 폼 안에서 화풍·캐릭터를 검색·선택해 바로 넣는다 (2026-12-09 성민 님 지시) —
+             아래쪽 전체 레퍼런스까지 스크롤하지 않아도 되게 폼 맨 위에 둔다. -->
+        <div id="workspace-quick-ref" class="rounded-2xl border border-white/10 bg-surface-950/70 p-3">
+          <div class="flex flex-wrap items-center justify-between gap-x-2 gap-y-1">
+            <h4 class="text-xs font-bold text-white">⚡ 빠른 레퍼런스</h4>
+            <span class="text-[10px] leading-relaxed text-slate-500">화풍 · 캐릭터를 검색해 본문에 바로 넣습니다</span>
+          </div>
+          <div class="mt-2 grid grid-cols-1 gap-3 lg:grid-cols-2">
+            <section class="min-w-0 rounded-xl border border-indigo-400/25 bg-surface-900/70 p-2.5">
+              <div class="flex items-center justify-between gap-1.5">
+                <h5 class="text-[11px] font-bold text-indigo-200">🎨 화풍</h5>
+                <span id="ws-style-quick-count" class="text-[10px] text-slate-500"></span>
+              </div>
+              <input id="ws-style-quick-search" type="search" autocomplete="off" aria-label="화풍 검색"
+                oninput="handleQuickStyleSearch(this.value)" placeholder="화풍 이름 검색 (예: 카라, 세나)"
+                class="mt-1.5 w-full rounded-lg border border-white/10 bg-surface-950 px-2.5 py-1.5 text-xs text-white placeholder-slate-500 focus:border-indigo-500 focus:outline-none" />
+              <div id="ws-style-quick-list" class="mt-1.5 flex max-h-24 flex-wrap content-start gap-1 overflow-y-auto"></div>
+              <div id="ws-style-quick-detail" class="mt-2"></div>
+            </section>
+            <section class="min-w-0 rounded-xl border border-emerald-400/25 bg-surface-900/70 p-2.5">
+              <div class="flex items-center justify-between gap-1.5">
+                <h5 class="text-[11px] font-bold text-emerald-200">🧬 캐릭터</h5>
+                <span id="ws-char-quick-count" class="text-[10px] text-slate-500"></span>
+              </div>
+              <input id="ws-char-quick-search" type="search" autocomplete="off" aria-label="캐릭터 검색"
+                oninput="handleQuickCharSearch(this.value)" placeholder="캐릭터 · 작품 검색 (예: 마키마, 원신)"
+                class="mt-1.5 w-full rounded-lg border border-white/10 bg-surface-950 px-2.5 py-1.5 text-xs text-white placeholder-slate-500 focus:border-emerald-500 focus:outline-none" />
+              <div id="ws-char-quick-list" class="mt-1.5 max-h-24 space-y-1 overflow-y-auto"></div>
+              <div id="ws-char-quick-detail" class="mt-2"></div>
+            </section>
+          </div>
+        </div>
         <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
           <div>
             <label for="ws-title" class="mb-1 block text-xs font-semibold text-slate-300">제목</label>

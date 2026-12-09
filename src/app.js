@@ -386,7 +386,8 @@ const state = {
   // 성민 님 전용 제작실의 화면 상태(검색·필터·수정 중인 카드). 내용은 localStorage에서 읽는다.
   workspace: { items: [], filter: "all", search: "", editingId: null },
   // 제작실 레퍼런스(화풍 접두·접미 · 애니메 캐릭터 묘사)의 화면 상태
-  workspaceRef: { styleFilter: "all", charWork: "all", charSearch: "" }
+  // quickStyle·quickChar는 작성 폼 안 「빠른 레퍼런스」에서 고른 화풍·캐릭터다(2026-12-09).
+  workspaceRef: { styleFilter: "all", charWork: "all", charSearch: "", quickStyle: "", quickStyleSearch: "", quickChar: "", quickCharSearch: "" }
 };
 
 function isWallpaperPage() {
@@ -2089,6 +2090,7 @@ function characterAsset(key) {
 function renderWorkspaceReference() {
   renderStyleAssets();
   renderCharacterAssets();
+  renderQuickReference();
 }
 
 function renderStyleAssets() {
@@ -2205,6 +2207,169 @@ function handleCharacterSearch(value) {
 function setCharacterWork(value) {
   state.workspaceRef.charWork = value;
   renderCharacterAssets();
+}
+
+// ── 빠른 레퍼런스: 작성 폼 안 검색·선택 (2026-12-09 성민 님 지시) ────────────
+// 성민 님 원문: "새 프롬포트 작성에서 화풍과 캐릭터를 고를려면 너무 아래로 내려가야 하는데
+// 화풍 검색 및 선택 가능하게 해주고 캐릭터도 검색 및 선택 가능하게 해."
+// 폼 맨 위에서 화풍·캐릭터를 검색해 고르면 접두·접미·LoRA와 정본 묘사를 바로 확인하고
+// 넣거나 복사한다. 아래쪽 전체 레퍼런스 목록은 그대로 둔다.
+const QUICK_CHAR_LIMIT = 30;
+
+function renderQuickReference() {
+  renderQuickStyle();
+  renderQuickChar();
+}
+
+function renderQuickStyle() {
+  if (typeof STUDIO_STYLE_ASSETS === "undefined") return;
+  const all = STUDIO_STYLE_ASSETS;
+  const term = state.workspaceRef.quickStyleSearch.trim().toLowerCase();
+  const visible = all.filter(asset => !term
+    || `${asset.style} ${asset.id} ${asset.model} ${asset.lora}`.toLowerCase().includes(term));
+  const count = document.getElementById("ws-style-quick-count");
+  if (count) count.textContent = term ? `${visible.length} / ${all.length}개` : `전체 ${all.length}개`;
+  const list = document.getElementById("ws-style-quick-list");
+  if (list) {
+    list.innerHTML = visible.length ? visible.map(asset => {
+      const selected = state.workspaceRef.quickStyle === asset.id;
+      return `
+        <button type="button" data-quick-style="${escapeHtml(asset.id)}" onclick="selectQuickStyle('${escapeHtml(asset.id)}')" aria-pressed="${selected}"
+          class="max-w-full truncate rounded-lg border px-2 py-1 text-[10.5px] font-semibold transition ${selected ? 'border-indigo-500 bg-indigo-600/30 text-white' : 'border-white/10 bg-surface-950 text-slate-300 hover:bg-surface-800 hover:text-white'}">
+          ${escapeHtml(asset.style)}
+        </button>`;
+    }).join("") : `<span class="text-[10.5px] text-slate-500">일치하는 화풍이 없습니다.</span>`;
+  }
+  renderQuickStyleDetail();
+}
+
+function renderQuickStyleDetail() {
+  const box = document.getElementById("ws-style-quick-detail");
+  if (!box) return;
+  const asset = styleAsset(state.workspaceRef.quickStyle);
+  if (!asset) {
+    box.innerHTML = `<p class="text-[10.5px] leading-relaxed text-slate-500">화풍을 고르면 접두 · 접미 · LoRA가 여기 나옵니다.</p>`;
+    return;
+  }
+  const id = escapeHtml(asset.id);
+  const part = (part, label) => `
+    <div class="mt-1.5">
+      <div class="flex items-center justify-between gap-1.5">
+        <span class="text-[10px] font-bold text-indigo-200">${label}</span>
+        <span class="flex shrink-0 items-center gap-1">
+          <button type="button" onclick="insertStyleAsset('${id}', '${part}')" class="rounded-md bg-white/5 px-1.5 py-0.5 text-[10px] font-semibold text-slate-300 transition hover:bg-surface-800 hover:text-white">${part === 'prefix' ? '접두' : '접미'} 넣기</button>
+          <button type="button" onclick="copyStyleAsset('${id}', '${part}')" class="rounded-md bg-white/10 px-1.5 py-0.5 text-[10px] font-semibold text-white transition hover:bg-indigo-600">복사</button>
+        </span>
+      </div>
+      <p data-part="${part}" class="mt-1 max-h-16 select-all overflow-y-auto whitespace-pre-wrap break-words font-mono text-[10.5px] leading-relaxed text-slate-200">${escapeHtml(asset[part])}</p>
+    </div>`;
+  box.innerHTML = `
+    <div class="rounded-lg border border-indigo-500/25 bg-indigo-950/20 p-2">
+      <p class="break-words text-[11px] font-bold text-white">${escapeHtml(asset.style)}</p>
+      <p class="mt-0.5 break-words text-[10px] leading-relaxed text-slate-400">${escapeHtml(asset.model)}</p>
+      ${part('prefix', '접두 · 맨 앞')}
+      ${part('suffix', '접미 · 장면 뒤')}
+      <button type="button" onclick="insertStyleAssetBoth('${id}')"
+        class="mt-2 w-full rounded-lg bg-indigo-600 px-2 py-1.5 text-[10.5px] font-bold text-white transition hover:bg-indigo-500">접두+접미 한 번에 넣기</button>
+      <p class="mt-1.5 break-words text-[10px] leading-relaxed text-slate-500"><b class="text-slate-300">LoRA</b> · ${escapeHtml(asset.lora)}</p>
+    </div>`;
+}
+
+function renderQuickChar() {
+  if (typeof STUDIO_CHARACTER_DNA === "undefined") return;
+  const all = STUDIO_CHARACTER_DNA;
+  const term = state.workspaceRef.quickCharSearch.trim().toLowerCase();
+  const matched = all
+    .filter(entry => !term || `${entry.name} ${entry.key} ${entry.work} ${entry.kind} ${entry.dna}`.toLowerCase().includes(term))
+    .sort((a, b) => a.name.localeCompare(b.name, "ko"));
+  const visible = matched.slice(0, QUICK_CHAR_LIMIT);
+  const count = document.getElementById("ws-char-quick-count");
+  if (count) count.textContent = `${matched.length} / ${all.length}명`;
+  const list = document.getElementById("ws-char-quick-list");
+  if (list) {
+    const rows = visible.map(entry => {
+      const selected = state.workspaceRef.quickChar === entry.key;
+      return `
+        <button type="button" data-quick-char="${escapeHtml(entry.key)}" onclick="selectQuickChar('${escapeHtml(entry.key)}')" aria-pressed="${selected}"
+          class="flex w-full items-center justify-between gap-2 rounded-lg border px-2 py-1 text-left transition ${selected ? 'border-emerald-500 bg-emerald-600/20' : 'border-white/10 bg-surface-950 hover:bg-surface-800'}">
+          <span class="truncate text-[11px] font-semibold text-white">${escapeHtml(entry.name)}</span>
+          <span class="shrink-0 text-[10px] text-slate-400">${escapeHtml(entry.work)}</span>
+        </button>`;
+    }).join("");
+    const more = matched.length > visible.length
+      ? `<p class="px-1 text-[10px] leading-relaxed text-slate-500">…외 ${matched.length - visible.length}명 — 검색어로 좁혀 주세요.</p>`
+      : "";
+    list.innerHTML = visible.length ? rows + more
+      : `<span class="text-[10.5px] text-slate-500">일치하는 캐릭터가 없습니다.</span>`;
+  }
+  renderQuickCharDetail();
+}
+
+function renderQuickCharDetail() {
+  const box = document.getElementById("ws-char-quick-detail");
+  if (!box) return;
+  const entry = characterAsset(state.workspaceRef.quickChar);
+  if (!entry) {
+    box.innerHTML = `<p class="text-[10.5px] leading-relaxed text-slate-500">캐릭터를 고르면 정본 묘사가 여기 나옵니다.</p>`;
+    return;
+  }
+  const key = escapeHtml(entry.key);
+  box.innerHTML = `
+    <div class="rounded-lg border border-emerald-500/25 bg-emerald-950/20 p-2">
+      <div class="flex flex-wrap items-start justify-between gap-1.5">
+        <div class="min-w-0">
+          <p class="break-words text-[11px] font-bold text-white">${escapeHtml(entry.name)}</p>
+          <p class="mt-0.5 text-[10px] leading-relaxed text-slate-400">${escapeHtml(entry.work)} · ${escapeHtml(entry.kind)} · ${entry.cards}컷</p>
+        </div>
+        <span class="flex shrink-0 items-center gap-1">
+          <button type="button" onclick="insertCharacterDna('${key}')" class="rounded-md bg-emerald-600 px-1.5 py-0.5 text-[10px] font-bold text-white transition hover:bg-emerald-500">묘사 넣기</button>
+          <button type="button" onclick="copyCharacterDna('${key}')" class="rounded-md bg-white/10 px-1.5 py-0.5 text-[10px] font-semibold text-white transition hover:bg-emerald-600">복사</button>
+        </span>
+      </div>
+      <p data-part="dna" class="mt-1 max-h-20 select-all overflow-y-auto whitespace-pre-wrap break-words font-mono text-[10.5px] leading-relaxed text-slate-200">${escapeHtml(entry.dna)}</p>
+    </div>`;
+}
+
+function handleQuickStyleSearch(value) {
+  state.workspaceRef.quickStyleSearch = value;
+  renderQuickStyle();
+}
+
+function selectQuickStyle(id) {
+  state.workspaceRef.quickStyle = id;
+  renderQuickStyle();
+}
+
+function handleQuickCharSearch(value) {
+  state.workspaceRef.quickCharSearch = value;
+  renderQuickChar();
+}
+
+function selectQuickChar(key) {
+  state.workspaceRef.quickChar = key;
+  renderQuickChar();
+}
+
+// 접두를 맨 앞, 접미를 장면 뒤에 한 번에 넣는다. 같은 문장은 두 번 붙이지 않는다.
+function insertStyleAssetBoth(id) {
+  const asset = styleAsset(id);
+  if (!asset) return;
+  const field = workspaceBodyField();
+  if (!field) return;
+  const prefix = asset.prefix;
+  const suffix = asset.suffix;
+  let value = field.value.trim();
+  if (!value) value = `${prefix}${suffix}`;
+  else {
+    if (!value.startsWith(prefix.trim())) value = `${prefix}${value}`;
+    const tail = value.trimEnd();
+    if (!tail.endsWith(suffix.trim())) value = `${tail} ${suffix}`;
+  }
+  field.value = value;
+  field.scrollIntoView({ block: "center" });
+  field.focus();
+  field.selectionStart = field.selectionEnd = value.length;
+  showToast(`[${asset.style}] 접두 · 접미를 넣었습니다.`);
 }
 
 function copyStyleAsset(id, part) {
@@ -2360,6 +2525,8 @@ function openWorkspaceForm(id = null) {
   document.getElementById("ws-memo").value = item?.memo ?? "";
   document.getElementById("ws-body").value = item?.body ?? "";
   form.hidden = false;
+  // 폼을 열면 빠른 레퍼런스 검색·선택 목록을 최신 상태로 그린다.
+  renderQuickReference();
   form.scrollIntoView({ block: "nearest" });
   document.getElementById("ws-title").focus();
 }
