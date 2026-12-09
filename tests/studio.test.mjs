@@ -4810,6 +4810,85 @@ test('화풍 경계 — 카라선화에 키라 0건, 다른 화풍에 애니·�
   }
 });
 
+test('카라 애니메 675장은 8블록 개별 장면·카메라 3층·shot 정합성·장면 중복 0이다 (v78)', async () => {
+  const files = await readdir(dist);
+  const name = files.find(file => file.startsWith('prompts-anime-v73.') && file.endsWith('.js'));
+  assert.ok(name, 'v73 번들이 있어야 한다');
+  const source = await readFile(new URL(name, dist), 'utf8');
+  const { ANIME_V73_WORKS, ANIME_V73_ADULT_WORKS } = new Function(source + '; return { ANIME_V73_WORKS, ANIME_V73_ADULT_WORKS };')();
+  const all = ANIME_V73_WORKS.flatMap(work => work.anime).filter(card => /^KA-/.test(card.id));
+  assert.equal(all.length, 675, 'v78 재집필 675장');
+  assert.equal(ANIME_V73_WORKS.flatMap(work => work.anime).length + ANIME_V73_ADULT_WORKS.flatMap(work => work.anime).length, 958, 'v73 총 958장 유지');
+
+  const spec = 'top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.';
+  const tail = 'Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look.';
+  const lock = 'tasteful non-explicit framing, every garment stays fully in place and opaque.';
+  const lensList = [24, 28, 35, 50, 85];
+  const angles = ['at eye level', 'from chest height, held level', 'from knee height, angled up', 'from hip height, looking up',
+    'from the floor, tilted upward', 'from just above her brow, tilted down', 'from a step above her, angled down',
+    'from shoulder height, tipped downward', 'at chin height, squarely on', 'level with her collarbone'];
+  const settings = new Set();
+  const runs = new Map();
+  const wordRuns = text => {
+    const words = text.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(Boolean);
+    const set = new Set();
+    for (let i = 0; i + 8 <= words.length; i += 1) set.add(words.slice(i, i + 8).join(' '));
+    return set;
+  };
+
+  for (const card of all) {
+    const blocks = card.body.split('\n\n');
+    assert.equal(blocks.length, 8, `${card.id} 8블록`);
+    assert.ok(blocks[0].startsWith('masterpiece, best quality, very aesthetic, 1girl, solo, '), `${card.id} 헤더`);
+    assert.ok(blocks[0].endsWith(spec), `${card.id} 화풍 규격`);
+    assert.ok(card.body.endsWith(tail), `${card.id} 테일`);
+    assert.equal(card.body.split(lock).length - 1, 1, `${card.id} 잠금 문구 1회`);
+    assert.doesNotMatch(card.body, /modest neckline/i, `${card.id} 폐지된 목선 가드 없음`);
+    assert.ok(card.body.includes('An anime illustration of '), `${card.id} DNA 블록`);
+    assert.match(card.title, /LoRA 0\.5/, `${card.id} 제목 LoRA 0.5`);
+
+    // ② 카메라 3층 + ① shot ↔ 크롭 끝점
+    const camera = blocks[1];
+    const lower = camera.toLowerCase();
+    assert.ok(lensList.some(lens => camera.includes(`${lens}mm`)), `${card.id} 렌즈`);
+    assert.ok(angles.some(angle => camera.includes(angle)), `${card.id} 앵글`);
+    assert.ok(/^(?:Two|Three|Four|Five|Six|Half|An arm|A short|A few|Just|From|A pace|A step)/.test(camera), `${card.id} 거리`);
+    assert.ok(/(top of her hair|crown of her head)/.test(lower), `${card.id} 크롭 위 끝점`);
+    assert.ok(/(carrying the lens height|giving the lens its height|fixes the camera height)/.test(camera), `${card.id} 시점 근거`);
+    if (card.shot === 'full') {
+      assert.ok(/both (shoes|boots)/.test(lower), `${card.id} 전신 아래 끝점`);
+      assert.doesNotMatch(lower, /above the knee|mid-thigh|throat/, `${card.id} 전신에 상반신 크롭 없음`);
+    } else {
+      assert.ok(/(knee|thigh)/.test(lower), `${card.id} 상반신 아래 끝점`);
+      assert.doesNotMatch(lower, /both (shoes|boots)/, `${card.id} 상반신에 전신 크롭 없음`);
+    }
+
+    settings.add(blocks[5]);
+    const scene = [blocks[3], blocks[4], blocks[5], blocks[6]].join(' ').split(lock).join(' ');
+    runs.set(card.id, { category: card.category, setting: blocks[5], set: wordRuns(scene) });
+  }
+  assert.equal(settings.size, 675, '배경 문장 675개 전부 다름');
+
+  const pairs = new Map();
+  for (const [id, entry] of runs) {
+    for (const key of [`c:${entry.category}`, `s:${entry.setting}`]) {
+      const list = pairs.get(key) ?? [];
+      list.push(id);
+      pairs.set(key, list);
+    }
+  }
+  for (const [key, list] of pairs) {
+    for (let a = 0; a < list.length; a += 1) {
+      for (let b = a + 1; b < list.length; b += 1) {
+        let shared = 0;
+        const first = runs.get(list[a]).set;
+        for (const run of runs.get(list[b]).set) if (first.has(run)) shared += 1;
+        assert.equal(shared, 0, `${list[a]} · ${list[b]} ${key} 8단어 겹침 ${shared}`);
+      }
+    }
+  }
+});
+
 test('카라 애니메 화면 — 명칭·LoRA 0.5 배지·캐릭터별 20컷·성인 컷이 함께 보인다', async t => {
   const context = await openContext(t);
   const page = await context.newPage();
