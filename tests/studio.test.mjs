@@ -3972,7 +3972,7 @@ test('크랙은 108컷 그대로, X 업로드는 화풍·캐릭터별 신작 60�
     ['반실사', '카라선화', '예쁜선화', '카라 애니메', '색연필선화', '로판웹툰체', '실사'],
     'X 1단은 화풍 7종'
   );
-  assert.equal(await page.locator('#prompt-grid article').count(), 738, '반실사 전체 캐릭터 738컷');
+  assert.equal(await page.locator('#prompt-grid article').count(), 866, '반실사 전체 캐릭터 866컷(일반 371 + 17+ 2 + 성인 493)');
   assert.deepEqual(errors, []);
 });
 
@@ -4119,7 +4119,7 @@ test('상단 5대 메뉴가 데스크톱·모바일에서 겹침·잘림·두 �
   await page.locator('[data-main-menu="x"]').click();
   assert.match(await page.locator('#active-section-title').innerText(), /^X 업로드/);
   assert.equal(await page.locator('#style-picker-label').innerText(), '화풍', 'X는 화풍·캐릭터 2단으로 연다');
-  assert.equal(await page.locator('#prompt-grid article').count(), 738, '반실사 전체 738컷');
+  assert.equal(await page.locator('#prompt-grid article').count(), 866, '반실사 전체 866컷');
   assert.ok(await page.locator('[data-rate-badge="성인"]').count() > 0, 'X 성인 카드가 처음부터 함께 보인다');
 
   await page.locator('[data-main-menu="adult"]').click();
@@ -4321,19 +4321,19 @@ test('크랙은 작품별, X는 캐릭터별로 묶여 알약·섹션 헤더·�
 
   // X — 캐릭터 헤더·배지 (화풍 1단 · 캐릭터 2단)
   await page.locator('[data-main-menu="x"]').click();
-  assert.equal(await page.locator('#prompt-grid article').count(), 738, '반실사 738컷');
+  assert.equal(await page.locator('#prompt-grid article').count(), 866, '반실사 866컷');
   assert.deepEqual(await page.locator('[data-group-header] [data-group-title]').allInnerTexts(), [
     '세라', '린', '세나', '기타 모델', '카프카', '라이덴 쇼군', '마키마', '요르 포저', '아를레키노'
   ], '전체 보기에 캐릭터 헤더 9개');
-  assert.match(await page.locator('[data-group-header="sera"]').innerText(), /· 302컷/);
-  assert.equal(await page.locator('[data-group-badge="sera"]').count(), 302, '세라 카드 배지');
+  assert.match(await page.locator('[data-group-header="sera"]').innerText(), /· 354컷/);
+  assert.equal(await page.locator('[data-group-badge="sera"]').count(), 354, '세라 카드 배지');
   assert.deepEqual(
     (await page.locator('#actor-picker button').allInnerTexts()).slice(0, 5),
-    ['전체 캐릭터 (738)', '세라 (302)', '린 (175)', '세나 (168)', '기타 모델 (88)'],
+    ['전체 캐릭터 (866)', '세라 (354)', '린 (201)', '세나 (193)', '기타 모델 (113)'],
     '캐릭터 알약'
   );
-  await page.locator('#actor-picker').getByRole('button', { name: '세라 (302)' }).click();
-  assert.equal(await page.locator('#prompt-grid article').count(), 302);
+  await page.locator('#actor-picker').getByRole('button', { name: '세라 (354)' }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 354);
   assert.equal(await page.locator('[data-group-header]').count(), 0, '캐릭터를 고르면 헤더 없음');
 
   // 검색도 캐릭터 이름으로 걸린다
@@ -4341,7 +4341,7 @@ test('크랙은 작품별, X는 캐릭터별로 묶여 알약·섹션 헤더·�
   await page.locator('#search-input').fill('카프카');
   assert.equal(await page.locator('#prompt-grid article').count(), 1, '반실사 안 카프카 1컷');
   await page.locator('#clear-search-btn').click();
-  assert.equal(await page.locator('#prompt-grid article').count(), 738);
+  assert.equal(await page.locator('#prompt-grid article').count(), 866);
   assert.deepEqual(errors, []);
 });
 
