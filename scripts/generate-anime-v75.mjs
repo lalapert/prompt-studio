@@ -1,5 +1,7 @@
 // 카라 애니메(v75) 성인 컷 생성기 — 원작 성인 캐릭터 9명 × 12컷 = 108장.
 //
+// 2026-12-10(세린 부장 전달): 8블록(화풍·카메라·DNA·배경·행동·프레이밍·표정·조명)을
+// `\n\n` 문단으로 분리한다 — v73 규격과 동일.
 // 하리 님 지시(2026-12-09, 세린 부장 전달): 성인 카탈로그 전수 점검 + 원작 성인 캐릭터
 // 성인 컷 대량 추가. 대상은 마키마·호시미 미야비·제인 도·카프카·아케론·라이덴 쇼군·
 // 카츠라기 미사토·요르 포저·2B — 원작에서 성인인 캐릭터만이고, 오리지널 캐릭터(OC)와
@@ -957,7 +959,16 @@ for (const character of CHARACTERS) {
     const [titleTail, shot, level, cam, scene, action, frame, light] = card;
     const id = `KA-V75-${character.prefix}${String(index + 1).padStart(2, '0')}`;
     const title = `${character.name} 성인 ${String(21 + index)} · ${titleTail} · LoRA 0.5`;
-    const body = vary([HEAD(character.tag, character.work), cam, character.dna.charAt(0).toUpperCase() + character.dna.slice(1) + '.', scene, action, frame, light, TAIL].join(' '));
+    const body = vary([
+      HEAD(character.tag, character.work),
+      cam,
+      character.dna.charAt(0).toUpperCase() + character.dna.slice(1) + '.',
+      scene,
+      action,
+      ...frame.split(/(?<=\.)\s+/).filter(Boolean),
+      light,
+      TAIL
+    ].join('\n\n'));
     const tags = [level, character.name, '카라 애니메', '유혹구도'];
     if (level === 'L6') tags.push('뒷모습');
     list.push({ id, title, category: '유혹·그라비아', shot, ratio: '2:3 (832×1248)', lora: 'LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)', tags, body });

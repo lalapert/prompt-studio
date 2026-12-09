@@ -18,17 +18,21 @@ const OC_COLOR_TAIL = ", loose colored pencil contour lines with visible paper g
 const OC_ROFAN_HEAD = "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, ";
 const OC_ROFAN_TAIL = ", soft rofan manhwa rendering with warm gradient tones, clean expressive linework";
 
-const ocSemi = (dna, scene) => `${OC_SEMI_HEAD}${dna}, ${scene}${OC_SEMI_TAIL}`;
+// 문단 분리(2026-12-10, 세린 부장 전달 — v73의 8블록 `\n\n` 규격): 화풍 헤더 · 캐릭터 DNA · 장면 ·
+// 포인트 색 · 마무리를 문단으로 나눈다. 단어·문장은 그대로 두고 조각 사이만 `\n\n`으로 바꾼다.
+const ocSentences = text => text.split(/(?<=\.)\s+/).filter(Boolean).join('\n\n');
+
+const ocSemi = (dna, scene) => `${OC_SEMI_HEAD}${dna},\n\n${ocSentences(scene)}${OC_SEMI_TAIL}`;
 const ocLine = (dna, scene, accent, light) =>
-  `${OC_LINE_HEAD}${dna}, ${scene}, limited pop-art palette with explosive ${accent} accents and ${light}${OC_LINE_TAIL}`;
+  `${OC_LINE_HEAD}${dna},\n\n${ocSentences(scene)},\n\nlimited pop-art palette with explosive ${accent} accents and ${light}${OC_LINE_TAIL}`;
 const ocPretty = (accent, dna, scene) =>
-  `${OC_PRETTY_HEAD}${accent}, ${dna}, ${scene}, clean ink contours with ${accent} accent shadows, limited monochrome and ${accent} color palette`;
+  `${OC_PRETTY_HEAD}${accent},\n\n${dna},\n\n${ocSentences(scene)},\n\nclean ink contours with ${accent} accent shadows, limited monochrome and ${accent} color palette`;
 // v76 문장 연결 수정(2026-12-09, 세린 부장 요청): 장면(scene)과 색 포인트(point) 사이에
 // 마침표가 없어 `...over the change machine Warm amber picks out...`처럼 두 문장이 붙어 있던 것을
 // `. `로 끊는다. 장면이 이미 마침표로 끝나는 경우에는 겹치지 않게 끝 마침표를 하나만 남긴다.
 const ocColor = (camera, dna, scene, point) =>
-  `${OC_COLOR_HEAD}${camera}${dna}, ${scene.replace(/\.\s*$/, '')}. ${point}${OC_COLOR_TAIL}`;
-const ocRofan = (dna, camera, scene) => `${OC_ROFAN_HEAD}${dna}, ${camera} ${scene}${OC_ROFAN_TAIL}`;
+  `${OC_COLOR_HEAD.trimEnd()}\n\n${camera.replace(/\s+$/, '').replace(/,$/, '')},\n\n${dna},\n\n${ocSentences(scene.replace(/\.\s*$/, ''))}. ${point}${OC_COLOR_TAIL}`;
+const ocRofan = (dna, camera, scene) => `${OC_ROFAN_HEAD}${dna},\n\n${ocSentences(`${camera} ${scene}`)}${OC_ROFAN_TAIL}`;
 
 const OC_V76_DNA = {
   gaon: "an original character, a 27-year-old calm, quietly confident woman with long dark-chestnut waves tucked behind one ear, deep hazel-green eyes, a thin gold bar earring in her right ear, clear warm ivory skin, an athletic hourglass figure with a full bust and a defined waist",
