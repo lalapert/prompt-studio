@@ -203,7 +203,7 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
   assert.equal(await page.locator('#prompt-grid article').count(), 82);
   for (const [id, framing] of [
     ['N01', /on a raised step, above her eye line and tilted gently down.*level band behind her shoulders.*below both heels/],
-    ['C14', /looks gently up from one side.*underside of the nearest concrete beam.*beneath both boots/],
+    ['C14', /above her eye line and tilted gently down from one side.*painted concrete spreading out in front of her boots.*painted concrete beneath both boots/],
     ['N17', /above her seated eye line and tilts gently down.*bench's front edge and the floor beneath both heels/]
   ]) {
     assert.match(await card(page, id).locator('.prompt-box').innerText(), framing);
@@ -772,10 +772,11 @@ test('세나의 다크니스 카드 30컷을 같은 반실사 메뉴에서 찾�
   assert.match(await page.locator('#recipe-title').innerText(), /Krea 2 다크니스/);
   assert.equal(await page.locator('#recipe-enhance-badge').isVisible(), false);
   const bodies = await cards.locator('.prompt-box p').allTextContents();
-  for (const body of bodies.filter(text => !text.startsWith('NijiSIS'))) {
-    assert.match(body, /^masterpiece, very aesthetic, semi-realistic anime fashion illustration\. Sena is a 24-year-old.*gold sunburst hair clip/);
+  // v75: 세나 섹션은 앱이 자동 접두를 붙이지 않으므로 65장 본문이 모두 `NijiSIS,`로 시작한다.
+  for (const body of bodies) {
+    assert.match(body, /^NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration(?:\. Sena is a 24-year-old| of Sena, a).*gold sunburst hair clip/);
   }
-  assert.equal(bodies.filter(text => text.startsWith('NijiSIS')).length, 10);
+  assert.equal(bodies.filter(text => text.startsWith('NijiSIS')).length, 65);
   const first = card(page, 'SENA01');
   const positive = await first.locator('.prompt-box').innerText();
   assert.match(positive, /turquoise lemon-soda can.*matching coaster/);
@@ -2727,7 +2728,7 @@ test('한국인 실사(인스타) 화풍은 일반 모드에서 일상 40장을 
   assert.equal(new Set(ids).size, 40);
   const bodies = await page.locator('#prompt-grid article .prompt-box').allInnerTexts();
   for (const body of bodies) {
-    assert.match(body, neckTail(/^Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with .+[,.] tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch\.$/));
+    assert.match(body, neckTail(/^Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with .+[,.] tasteful non-explicit framing, every garment stays fully in place and opaque, shot hand-held on a phone camera at natural depth of field with honest grain, real skin texture and the light that is already there\.$/));
     assert.doesNotMatch(body, /\b(?:nude|naked|lingerie|topless|braless|nipples?|bikini|swimsuit)\b/i);
   }
   const recipe = await page.locator('#recipe-grid').innerText();
@@ -2755,7 +2756,7 @@ test('한국인 실사(인스타) 협업 TASK-02 일상 10장이 INSTA30 뒤에 
   page.on('pageerror', error => errors.push(error.message));
   await page.goto(url);
 
-  const header = neckTail(/^Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with .+[,.] tasteful non-explicit framing, every garment stays fully in place and opaque, shot on a phone camera at natural depth of field with honest grain and real skin texture, no studio lighting, no fake bokeh, no beauty retouch\.$/);
+  const header = neckTail(/^Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with .+[,.] tasteful non-explicit framing, every garment stays fully in place and opaque, shot hand-held on a phone camera at natural depth of field with honest grain, real skin texture and the light that is already there\.$/);
   const batch = [
     ['INSTA31', '코인세탁방', 'full', /coin laundry/],
     ['INSTA32', '경복궁', 'full', /hanbok/],
