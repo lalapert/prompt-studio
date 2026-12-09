@@ -155,7 +155,7 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
     nodes => nodes.map(node => node.getAttribute('src') ?? node.getAttribute('href'))
   );
   assert.deepEqual(assets.map(name => name.replace(/\.[a-f0-9]{12}(?=\.)/, '.hash')), [
-    './styles.hash.css', './prompts.hash.js', './prompts-adult.hash.js', './prompts-wallpaper.hash.js', './prompts-upload.hash.js', './prompts-anime-v73.hash.js', './prompts-anime-v75.hash.js', './prompts-oc-v76.hash.js', './studio-reference.hash.js', './app.hash.js'
+    './styles.hash.css', './prompts.hash.js', './prompts-adult.hash.js', './prompts-wallpaper.hash.js', './prompts-upload.hash.js', './prompts-anime-v73.hash.js', './prompts-anime-v75.hash.js', './prompts-oc-v76.hash.js', './prompts-comic.hash.js', './studio-reference.hash.js', './app.hash.js'
   ]);
   assert.equal(await page.locator('#prompt-grid').evaluate(el => getComputedStyle(el).display), 'grid');
   assert.equal(await page.locator('#add-prompt-modal').isVisible(), false);
@@ -4327,7 +4327,7 @@ test('전체 프롬프트 카탈로그는 v3 최종 재점검에서 위반 0건�
   assert.deepEqual(findDuplicates(adultCards), [], '성인 ID·본문·제목 중복');
 });
 
-test('상단 5대 메뉴가 데스크톱·모바일에서 겹침·잘림·두 줄 없이 한 줄로 서고 각 화면을 바로 연다', async t => {
+test('상단 6대 메뉴가 데스크톱·모바일에서 겹침·잘림·두 줄 없이 한 줄로 서고 각 화면을 바로 연다', async t => {
   const context = await openContext(t);
   const page = await context.newPage();
   const errors = [];
@@ -4337,8 +4337,8 @@ test('상단 5대 메뉴가 데스크톱·모바일에서 겹침·잘림·두 �
   const menu = page.locator('#main-menu [data-main-menu]');
   assert.deepEqual(
     await menu.evaluateAll(nodes => nodes.map(node => node.dataset.mainMenu)),
-    ['wallpaper', 'crack', 'postype', 'x', 'adult'],
-    '배경화면 화보용 · 크랙 · 포스타입 · X 업로드 · 성인 순서'
+    ['wallpaper', 'comic', 'crack', 'postype', 'x', 'adult'],
+    '배경화면 화보용 · 만화 연재 · 크랙 · 포스타입 · X 업로드 · 성인 순서'
   );
 
   for (const viewport of [{ width: 1440, height: 900 }, { width: 390, height: 844 }, { width: 430, height: 764 }]) {
@@ -4357,7 +4357,7 @@ test('상단 5대 메뉴가 데스크톱·모바일에서 겹침·잘림·두 �
         label: node.innerText.replace(/\s+/g, ' ').trim()
       };
     }));
-    assert.equal(boxes.length, 5);
+    assert.equal(boxes.length, 6);
     for (const box of boxes) {
       assert.ok(box.left >= 0 && box.right <= viewport.width + 0.5, `${viewport.width}px ${box.id} 화면 밖으로 나가지 않는다`);
       assert.ok(box.width >= 44 && box.height >= 28, `${viewport.width}px ${box.id} 누를 수 있는 크기`);
@@ -4367,7 +4367,7 @@ test('상단 5대 메뉴가 데스크톱·모바일에서 겹침·잘림·두 �
     }
     for (let index = 1; index < boxes.length; index += 1) {
       assert.ok(boxes[index].left >= boxes[index - 1].right - 0.5, `${viewport.width}px ${boxes[index - 1].id}·${boxes[index].id} 겹침 없음`);
-      assert.ok(Math.abs(boxes[index].top - boxes[index - 1].top) <= 1, `${viewport.width}px 5개 메뉴가 한 줄`);
+      assert.ok(Math.abs(boxes[index].top - boxes[index - 1].top) <= 1, `${viewport.width}px 6개 메뉴가 한 줄`);
     }
     // 상단 메뉴는 첫 화면 안(스크롤 없이)에서 보인다.
     const header = await page.locator('header').boundingBox();
@@ -5021,10 +5021,10 @@ test('성민 님 전용 프롬프트 제작실 — 로컬 저장으로 작성·�
   page.on('pageerror', error => errors.push(error.message));
   await page.goto(url);
 
-  // 상단 우측 전용 버튼(5대 메뉴 밖)으로 열린다.
+  // 상단 우측 전용 버튼(상단 메뉴 밖)으로 열린다.
   const entry = page.locator('#workspace-link');
   assert.equal((await entry.innerText()).trim(), '🛠️ 제작실');
-  assert.equal(await page.locator('#main-menu [data-main-menu]').count(), 5, '5대 메뉴 구조는 그대로');
+  assert.equal(await page.locator('#main-menu [data-main-menu]').count(), 6, '상단 메뉴 구조는 그대로, 제작실은 그 밖');
   assert.equal(await page.locator('#workspace-page').isVisible(), false);
   await entry.click();
   assert.equal(await page.locator('#workspace-page').isVisible(), true);
@@ -5134,7 +5134,7 @@ test('성민 님 전용 프롬프트 제작실 — 로컬 저장으로 작성·�
   await page.reload();
   assert.equal(await page.locator('#workspace-grid article').count(), 2, '삭제도 저장된다');
 
-  // 카탈로그와 데이터가 섞이지 않는다 — 5대 메뉴로 나가면 카탈로그는 그대로다.
+  // 카탈로그와 데이터가 섞이지 않는다 — 상단 메뉴로 나가면 카탈로그는 그대로다.
   await page.locator('[data-main-menu="crack"]').click();
   assert.equal(await page.locator('#workspace-page').isVisible(), false);
   assert.equal(await page.locator('#catalog-page').isVisible(), true);
@@ -5429,4 +5429,201 @@ test('제작실 작성 폼 — 화풍·캐릭터를 폼 안에서 검색·선택
   }
   assert.deepEqual(errors, []);
   assert.deepEqual(mobileErrors, []);
+});
+
+// ── 「만화 연재」 (v80, 2026-12-09 하리 님 지시 · 세린 부장 전달 성민 님 확정) ──────────
+// 가변 하이브리드: 표지 1칸 → 전개 2·3·4칸 자유 배분 → 클라이맥스 1칸 풀블리드.
+// 대사는 이미지 직접 렌더(lettering: "baked"), 컷당 대사 1개 · 20자 이내.
+test('만화 연재 — 시리즈 3종이 가변 하이브리드 규격(표지 1칸·전개 2·3·4칸·클라이맥스 풀블리드)을 지킨다', async () => {
+  const files = await readdir(dist);
+  const name = files.find(file => file.startsWith('prompts-comic.') && file.endsWith('.js'));
+  assert.ok(name, 'dist에 prompts-comic 번들이 있어야 한다');
+  const source = await readFile(new URL(name, dist), 'utf8');
+  const {
+    COMIC_SERIES, COMIC_EPISODES, COMIC_PRESETS, COMIC_TEMPLATES, COMIC_LIMITS, COMIC_FORBIDDEN,
+    buildComicPrompt, comicTextBlock, comicCardStats
+  } = new Function(source + '; return { COMIC_SERIES, COMIC_EPISODES, COMIC_PRESETS, COMIC_TEMPLATES, COMIC_LIMITS, COMIC_FORBIDDEN, buildComicPrompt, comicTextBlock, comicCardStats };')();
+
+  const chars = value => [...value].length;
+  const storyIds = ['wizotaku', 'simdate', 'villainess'];
+  assert.deepEqual(COMIC_SERIES.filter(series => !series.templateSet).map(series => series.id), storyIds,
+    '1·2·3번 시리즈가 데이터에 있다(4번은 비워 둔다)');
+  assert.ok(COMIC_SERIES.some(series => series.id === 'templates' && series.templateSet), '템플릿 빈틀 묶음이 있다');
+  assert.equal(COMIC_EPISODES.length, 21, '시리즈 3종 × 1화 7페이지 = 21장');
+  assert.equal(COMIC_PRESETS.length, 4, '템플릿 기본 프리셋 P1~P4 4장');
+
+  for (const seriesId of storyIds) {
+    const series = COMIC_SERIES.find(item => item.id === seriesId);
+    const cards = COMIC_EPISODES.filter(card => card.series === seriesId);
+    assert.ok(cards.length >= 7, `${seriesId}: 표지 + 본편 6~7비트`);
+
+    // ① 표지 1칸은 회차마다 정확히 1장
+    const covers = cards.filter(card => card.pageRole === 'cover');
+    assert.equal(covers.length, 1, `${seriesId}: 표지 카드 1장`);
+    assert.equal(covers[0].page, 0, `${seriesId}: 표지는 첫 장`);
+    assert.equal(covers[0].panels.length, 1, `${seriesId}: 표지는 1칸`);
+    assert.equal(covers[0].template, 'P1', `${seriesId}: 표지 템플릿 P1`);
+    const coverCaption = covers[0].panels.flatMap(panel => panel.caption?.lines ?? []);
+    assert.equal(coverCaption.length, 2, `${seriesId}: 표지 제목 2행`);
+
+    // ② 클라이맥스는 1칸 풀블리드 고정
+    const climaxes = cards.filter(card => card.pageRole === 'climax');
+    assert.ok(climaxes.length >= 1, `${seriesId}: 클라이맥스 최소 1장`);
+    for (const card of climaxes) {
+      assert.equal(card.fullBleed, true, `${card.id}: 풀블리드`);
+      assert.equal(card.panels.length, 1, `${card.id}: 1칸`);
+      assert.match(card.body, /one single full-bleed vertical panel/, card.id);
+    }
+
+    // ③ 나머지 구간은 2·3·4칸이 섞인다
+    const middle = cards.filter(card => card.pageRole !== 'cover' && card.pageRole !== 'climax');
+    const counts = new Set(middle.map(card => card.panels.length));
+    for (const n of [2, 3, 4]) assert.ok(counts.has(n), `${seriesId}: 전개에 ${n}칸 페이지가 있다`);
+    assert.ok(cards.some(card => card.pageRole === 'punchline'), `${seriesId}: 펀치라인 카드`);
+
+    // ④ 카드마다 규격·글자수·조립 일치
+    for (const card of cards) {
+      const template = COMIC_TEMPLATES[card.template];
+      const [min, max] = template.panelBounds;
+      assert.ok(card.panels.length >= min && card.panels.length <= max, `${card.id}: ${card.template} 컷 수`);
+      const lines = comicTextBlock(card);
+      const stats = comicCardStats(card);
+      assert.ok(lines.length <= template.maxLines, `${card.id}: Text ${lines.length}줄 <= ${template.maxLines}`);
+      assert.equal(stats.maxLine, lines.reduce((top, line) => Math.max(top, chars(line)), 0), card.id);
+      for (const panel of card.panels) {
+        if (panel.text) assert.ok(chars(panel.text) <= COMIC_LIMITS.dialogue, `${card.id} p${panel.no} 대사 ${chars(panel.text)}자`);
+        if (panel.sfx) assert.ok(chars(panel.sfx.text) <= COMIC_LIMITS.sfx, `${card.id} p${panel.no} 효과음`);
+        if (panel.ui) {
+          assert.equal(panel.ui.position, 'upper left', `${card.id} p${panel.no}: UI는 좌상단 고정`);
+          assert.equal(panel.ui.lines.length, 2, `${card.id} p${panel.no}: UI 2행 고정`);
+          assert.equal(panel.bubble, undefined, `${card.id} p${panel.no}: 한 컷에 말풍선과 UI 동시 금지`);
+          for (const line of panel.ui.lines) assert.ok(chars(line) <= COMIC_LIMITS.ui, `${card.id} UI 글자수`);
+        }
+        if (panel.text) assert.equal(panel.bubble !== undefined, true, `${card.id} p${panel.no}: 대사에는 말풍선 위치`);
+        if (panel.caption) {
+          assert.equal(card.page, 0, `${card.id}: 캡션 박스는 첫 등장 카드에만`);
+          for (const line of panel.caption.lines) assert.ok(chars(line) <= COMIC_LIMITS.caption, card.id);
+        }
+      }
+      assert.equal(new Set(lines).size, lines.length, `${card.id}: 같은 Text 2회 없음`);
+      assert.equal(card.lettering, 'baked', `${card.id}: 대사 직접 렌더`);
+      assert.equal(card.body, buildComicPrompt(card), `${card.id}: body는 조립 함수 결과`);
+      assert.equal((card.body.match(/the tail points toward the speaker's mouth/g) ?? []).length,
+        card.panels.filter(panel => panel.bubble).length, `${card.id}: 말풍선 꼬리 가드`);
+      assert.match(card.body, /Korean lettering is rendered inside the speech bubbles/, card.id);
+      assert.match(card.body, /no English text, no watermark, no signature/, card.id);
+      assert.match(card.body, /^[1-4]people, comic page, /, card.id);
+      for (const member of series.cast) {
+        if (card.cast && !card.cast.includes(member.id)) continue;
+        assert.ok(card.body.includes(member.dna), `${card.id}: ${member.id} DNA 1회`);
+      }
+      assert.equal(new Set(card.panels.map(panel => panel.no)).size, card.panels.length, `${card.id}: Panel 번호 중복 없음`);
+    }
+
+    // ⑤ 소품 앵커 3종이 DNA에 남아 있다
+    for (const anchor of series.anchors) {
+      const hit = card => card.body.includes(anchor);
+      assert.ok(cards.every(hit), `${seriesId}: 앵커 "${anchor}"`);
+    }
+  }
+
+  // ⑥ 연애 시뮬레이션 — 마지막 컷 수치 반전
+  const simdate = COMIC_EPISODES.filter(card => card.series === 'simdate');
+  const last = simdate[simdate.length - 1];
+  const lastUi = last.panels.flatMap(panel => panel.ui?.lines ?? []);
+  assert.ok(lastUi.some(line => /-\d/.test(line)), `${last.id}: 마지막 컷에 마이너스 수치`);
+
+  // ⑦ 템플릿 프리셋 P1~P4
+  assert.deepEqual(COMIC_PRESETS.map(card => card.template).sort(), ['P1', 'P2', 'P3', 'P4']);
+  assert.equal(COMIC_PRESETS[0].fullBleed, true, 'P1 프리셋은 1칸 풀블리드 예시');
+  for (const card of COMIC_PRESETS) {
+    const [min, max] = COMIC_TEMPLATES[card.template].panelBounds;
+    assert.ok(card.panels.length >= min && card.panels.length <= max, `${card.id}: 템플릿 컷 수`);
+    assert.ok(comicTextBlock(card).length <= COMIC_TEMPLATES[card.template].maxLines, `${card.id}: 템플릿 Text 줄 수`);
+    assert.equal(card.body, buildComicPrompt(card), card.id);
+  }
+
+  // ⑧ 고유명사 0건 (상표 리스크)
+  const dump = JSON.stringify({ COMIC_SERIES, COMIC_EPISODES, COMIC_PRESETS }).toLowerCase();
+  for (const word of COMIC_FORBIDDEN) {
+    assert.ok(!dump.includes(word.toLowerCase()), `금지어 "${word}" 0건`);
+  }
+  // ⑨ 카드 ID·본문 중복 0
+  const all = [...COMIC_EPISODES, ...COMIC_PRESETS];
+  assert.equal(new Set(all.map(card => card.id)).size, all.length, '카드 ID 중복 0');
+  assert.equal(new Set(all.map(card => card.body)).size, all.length, '카드 본문 중복 0');
+});
+
+test('만화 연재 화면 — 배경화면 화보 옆 메뉴에서 시리즈·회차·페이지 카드를 열고 1클릭 복사한다', async t => {
+  const files = await readdir(dist);
+  const name = files.find(file => file.startsWith('prompts-comic.') && file.endsWith('.js'));
+  const source = await readFile(new URL(name, dist), 'utf8');
+  const { COMIC_EPISODES } = new Function(source + '; return { COMIC_EPISODES };')();
+  const byId = id => COMIC_EPISODES.find(card => card.id === id);
+
+  const context = await openContext(t);
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+
+  const menus = await page.locator('[data-main-menu]').evaluateAll(nodes => nodes.map(node => node.dataset.mainMenu));
+  assert.deepEqual(menus, ['wallpaper', 'comic', 'crack', 'postype', 'x', 'adult'], '만화 연재는 배경화면 화보 바로 옆');
+  assert.match(await page.locator('[data-main-menu="comic"]').innerText(), /만화 연재/);
+
+  await page.locator('[data-main-menu="comic"]').click();
+  assert.equal(await page.locator('#comic-page').isVisible(), true);
+  assert.equal(await page.locator('#catalog-page').isHidden(), true);
+  assert.equal(await page.locator('#sidebar').isHidden(), true, '만화 연재는 카탈로그 사이드바를 감춘다');
+  assert.equal(await page.locator('[data-main-menu="comic"]').getAttribute('aria-pressed'), 'true');
+  assert.equal(await page.locator('#comic-series-pills button').count(), 4, '시리즈 3 + 템플릿');
+  assert.equal(await page.locator('#comic-board [data-comic-card]').count(), 7, '1화 7페이지');
+
+  const cover = page.locator('[data-comic-card="CM-WZ-01-00"]');
+  const coverText = await cover.innerText();
+  assert.match(coverText, /P1 · 1~2컷 강조형/);
+  assert.match(coverText, /1칸/);
+  assert.match(coverText, /표지/);
+  assert.match(coverText, /대사 직접 렌더/);
+  const climax = page.locator('[data-comic-card="CM-WZ-01-05"]');
+  assert.match(await climax.innerText(), /풀블리드 1칸/, '클라이맥스 배지');
+  assert.match(await page.locator('[data-comic-card="CM-WZ-01-03"]').innerText(), /4칸/, '4칸 페이지');
+  assert.match(await page.locator('[data-comic-card="CM-WZ-01-02"]').innerText(), /3칸/, '3칸 페이지');
+
+  await cover.getByRole('button', { name: '프롬프트 복사' }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, byId('CM-WZ-01-00').body);
+  await climax.getByRole('button', { name: 'Text만 복사' }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, '…또 맞혔네.\n두근');
+
+  await page.locator('[data-comic-series="simdate"]').click();
+  assert.equal(await page.locator('#comic-board [data-comic-card]').count(), 7);
+  assert.match(await page.locator('[data-comic-card="CM-SM-01-01"]').innerText(), /UI 6자/, 'UI 줄 표시');
+  assert.match(await page.locator('[data-comic-card="CM-SM-01-06"]').innerText(), /호감도 -1/, '마지막 컷 수치 반전');
+
+  await page.locator('[data-comic-series="villainess"]').click();
+  assert.equal(await page.locator('#comic-board [data-comic-card]').count(), 7);
+  assert.match(await page.locator('[data-comic-card="CM-VL-01-05"]').innerText(), /풀블리드 1칸/);
+
+  await page.locator('[data-comic-series="templates"]').click();
+  assert.equal(await page.locator('#comic-board [data-comic-card]').count(), 4, '템플릿 P1~P4');
+
+  // 390px 모바일 — 가로 스크롤 없이 카드가 한 줄로 선다.
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.locator('[data-comic-series="wizotaku"]').click();
+  const widths = await page.evaluate(() => ({
+    scroll: document.documentElement.scrollWidth,
+    client: document.documentElement.clientWidth
+  }));
+  assert.ok(widths.scroll <= widths.client + 1, `만화 연재 가로 스크롤 없음 (${widths.scroll}/${widths.client})`);
+  const cardBox = await page.locator('[data-comic-card="CM-WZ-01-03"]').boundingBox();
+  assert.ok(cardBox && cardBox.x >= 0 && cardBox.x + cardBox.width <= 390.5, '390px 카드 폭');
+
+  await page.locator('[data-main-menu="postype"]').click();
+  assert.equal(await page.locator('#comic-page').isHidden(), true, '다른 메뉴를 누르면 카탈로그로 돌아간다');
+  assert.equal(await page.locator('#prompt-grid').isVisible(), true);
+
+  await page.goto(url);
+  assert.equal(await page.locator('#comic-page').isHidden(), true, '새로고침하면 카탈로그부터');
+  assert.deepEqual(errors, []);
 });

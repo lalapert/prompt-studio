@@ -1,0 +1,1247 @@
+// 「만화 연재」 카탈로그 (v80, 2026-12-09).
+//
+// 하리 님 지시: 최상단 `배경화면 화보` 옆에 「만화 연재(만화 제작실)」 메뉴를 신설한다.
+// 세린 부장(@karina) 전달로 성민 님 확정 기준을 반영했다.
+//  - 가변 하이브리드 포맷: 표지 1칸 → 전개는 2·3·4칸 자유 배분 → 클라이맥스는 1장 1칸 풀블리드.
+//  - 대사는 이미지에 직접 렌더(lettering: "baked"), 컷당 대사 1개 · 20자 이내.
+//  - 말풍선 꼬리 가드(`the tail points toward the speaker's mouth`)를 카드 기본값으로 넣는다.
+//  - 고유명사(작품·학교·인물·주문 이름)는 어느 카드에도 넣지 않는다. 테스트가 금지어 목록으로 검사한다.
+//
+// 카드의 `body`는 손으로 쓰지 않는다. `panels`·`caption`·`ui`·`sfx`에서 `buildComicPrompt()`가 파생한다.
+// 그래야 카드마다 문장이 흩어지지 않고, 검수(글자수·말풍선·무대사 비율)가 한 곳에서 돈다.
+//
+// 성민 님 전용 프롬프트 제작실(PROMPT_WRITING_RULES.md §21)과는 완전히 별개다. 이 파일은 카탈로그
+// 데이터만 담고, 제작실의 localStorage(`sera_studio_workspace_v1`)를 읽거나 쓰지 않는다.
+
+// 한 페이지의 컷 배치 문구. 컷 수 = panels.length.
+const COMIC_LAYOUTS = {
+  1: "2::one single full-bleed vertical panel, no panel borders, the illustration fills the whole canvas::",
+  2: "2::one comic page split into two horizontal panels, stacked top to bottom::",
+  3: "2::vertical three-panel comic page, three panels stacked vertically, read from top to bottom::",
+  4: "2::vertical comic page in four horizontal panels, stacked top to bottom::",
+  5: "1.8::one comic page divided into five panels, three stacked at the top and two wide panels at the bottom::",
+  6: "1.8::one comic page divided into six panels, three rows of two panels each::"
+};
+
+// 템플릿 4종 — 컷 수 상한과 `Text:` 총 줄 수 상한(인스타 4곳 분석 §4-5 표).
+const COMIC_TEMPLATES = {
+  P1: {
+    id: "P1",
+    name: "1~2컷 강조형",
+    summary: "표지 · 티저 · 감정 한 방. 클로즈업 1칸이나 같은 프레임 2칸.",
+    panelBounds: [1, 2],
+    maxLines: 2
+  },
+  P2: {
+    id: "P2",
+    name: "3컷 기승전",
+    summary: "일상 개그 · 짧은 반응. 상황 → 행동 1개 → 반전.",
+    panelBounds: [3, 3],
+    maxLines: 4
+  },
+  P3: {
+    id: "P3",
+    name: "4컷 기승전결",
+    summary: "설명이 필요한 개그·판타지. 마지막 칸에서 외침 또는 펀치라인.",
+    panelBounds: [4, 4],
+    maxLines: 5
+  },
+  P4: {
+    id: "P4",
+    name: "다컷 페이지",
+    summary: "연재 회차의 다컷 페이지. 3~6칸으로 템포를 몰아친다.",
+    panelBounds: [3, 6],
+    maxLines: 6
+  }
+};
+
+// 대사·효과음 상한. 2026-12-09 세린 부장 전달(성민 님 확정)로 컷당 대사 20자 이내.
+const COMIC_LIMITS = {
+  dialogue: 20,
+  caption: 20,
+  ui: 20,
+  sfx: 4,
+  bubblesPerPanel: 1
+};
+
+// 고유명사 금지어 — 상표 리스크를 피하고 더 많은 독자에게 열린 이야기로 쓴다.
+const COMIC_FORBIDDEN = [
+  "해리포터", "호그와트", "퀴디치", "그리핀도르", "슬리데린", "래번클로", "후플푸프",
+  "볼드모트", "덤블도어", "헤르미온느", "론 위즐리", "다이애건", "마법사의 돌",
+  "harry", "hogwarts", "quidditch", "gryffindor", "slytherin", "ravenclaw",
+  "hufflepuff", "voldemort", "dumbledore", "hermione", "weasley", "potter"
+];
+
+const COMIC_SERIES = [
+  {
+    id: "wizotaku",
+    title: "마법학교에 떨어진 덕후",
+    short: "마법학교 덕후",
+    logline: "예측은 다 맞는데, 왜 다들 나를 피하지?",
+    genre: "판타지 개그 순애",
+    tone: "과잉 설명 덕후 × 무표정 선배",
+    palette: "muted grey-green school stone, one warm amber accent, low saturation",
+    style: "1.6::clean anime cel shading, bold outlines, slightly desaturated school colours::",
+    place: "an old stone magic school with moving staircases and floating candles",
+    bubbleRule: "white oval speech bubbles for spoken lines only, no black thought bubbles, no jagged bubbles",
+    bubbleConvention: "white",
+    lettering: "baked",
+    defaultTemplate: "P3",
+    cast: [
+      {
+        id: "otaku",
+        role: "덕후",
+        dna: "a scrawny teenage boy in a worn oversized school robe over a grey hoodie, cracked round glasses, a wand-shaped keyring clipped to his belt, permanently mussed hair, eyes that light up too much"
+      },
+      {
+        id: "senior",
+        role: "무표정 선배",
+        dna: "a teenage girl with straight dark hair to the jaw, grey eyes, a thick book held against her chest, no expression at all"
+      }
+    ],
+    anchors: ["cracked round glasses", "wand-shaped keyring", "worn oversized school robe"],
+    note: "설정을 줄줄 설명하는 덕후와 표정이 없는 선배의 낙차. 대사 컷과 침묵 컷을 반반으로 나눈다."
+  },
+  {
+    id: "simdate",
+    title: "연애 시뮬레이션 창이 뜨는 학교 연애",
+    short: "연애 시뮬레이션",
+    logline: "고백하면 뜨는 창 — 문제는 그 창이 상대에게도 보인다는 것",
+    genre: "학원 개그 순애",
+    tone: "당황하는 주인공 × 창에 전혀 놀라지 않는 상대",
+    palette: "muted cream, dusty mint interface, soft navy blazer",
+    style: "1.6::clean modern webtoon lineart, soft cel shading, gentle pastel tones::",
+    place: "a sunlit high school classroom with a wide window and rows of desks",
+    bubbleRule: "white oval speech bubbles for spoken lines only, no jagged bubbles, the interface window is the only inner voice",
+    bubbleConvention: "white",
+    lettering: "baked",
+    defaultTemplate: "P2",
+    cast: [
+      {
+        id: "girl",
+        role: "주인공",
+        dna: "a high school girl with a low ponytail and a ribbon tie, navy blazer, skirt, always holding her phone like a shield, eyes darting to empty air"
+      },
+      {
+        id: "boy",
+        role: "상대",
+        dna: "a tall classmate with messy hair and rolled-up sleeves, calm, one eyebrow raised, never startled"
+      }
+    ],
+    anchors: ["low ponytail and a ribbon tie", "phone like a shield", "rolled-up sleeves"],
+    uiRule: "the interface window always sits at the upper left, a white rectangle with a thin black border, exactly two lines of text inside",
+    note: "UI 창이 속마음 역할을 한다. 한 컷에 말풍선과 UI를 같이 두지 않고, 숫자·게이지는 마지막 컷에만."
+  },
+  {
+    id: "villainess",
+    title: "악녀 빙의했는데 악역 연기를 못함",
+    short: "악녀 빙의",
+    logline: "악녀답게 살겠다고 다짐했는데, 빵 하나 때문에 성인(聖人)으로 추앙받는다",
+    genre: "중세 로판 개그",
+    tone: "악역 연기 실패 × 주변의 성인(聖人) 추앙",
+    palette: "deep wine red and black, cold marble grey, one candle-gold accent",
+    style: "1.6::delicate rofan manhwa rendering, soft gradient cel shading, luminous eyes, thin elegant lineart::",
+    place: "a marble ballroom and a narrow market alley in a medieval fantasy capital",
+    bubbleRule: "white oval speech bubbles for spoken lines only, no black thought bubbles, no jagged bubbles",
+    bubbleConvention: "white",
+    lettering: "baked",
+    defaultTemplate: "P3",
+    cast: [
+      {
+        id: "heroine",
+        role: "빙의한 악녀",
+        dna: "a young noblewoman with silver-blonde ringlets, pale skin, a black high-collared dress with long sleeves, a folded fan in her hand, soft eyes that ruin every cruel expression"
+      },
+      {
+        id: "duke",
+        role: "남주",
+        dna: "a dark-haired young duke in a black coat with silver buttons, white gloves, a sword at his hip, cold unreadable face"
+      },
+      {
+        id: "orphan",
+        role: "빵 훔친 아이",
+        dna: "a small orphan boy in a patched brown tunic, bare feet, soot on one cheek, clutching a loaf of bread"
+      }
+    ],
+    anchors: ["silver-blonde ringlets", "black high-collared dress", "folded fan"],
+    note: "무표정 기준선에서 악역 연기를 하려다 한 컷만 미안한 얼굴로 무너지는 표정 낙차가 이 작품의 그림 장치다."
+  },
+  {
+    id: "templates",
+    title: "템플릿 4종",
+    short: "템플릿 P1~P4",
+    logline: "내 스토리를 끼워 넣는 P1~P4 빈틀",
+    genre: "범용 기본틀",
+    tone: "설명·행동·반전·펀치라인 자리만 잡아 둔 빈틀",
+    palette: "neutral warm grey, one accent colour of your choice",
+    style: "1.6::clean anime cel shading, bold outlines, readable shapes::",
+    place: "replace this with your own location",
+    bubbleRule: "white oval speech bubbles for spoken lines only, no black thought bubbles, no jagged bubbles",
+    bubbleConvention: "white",
+    lettering: "baked",
+    templateSet: true,
+    defaultTemplate: "P3",
+    cast: [
+      { id: "lead", role: "주인공", dna: "the protagonist, replace this with your own character description: hair, eyes, outfit, one signature item" },
+      { id: "partner", role: "상대", dna: "the partner, replace this with your own character description: hair, eyes, outfit, one signature item" }
+    ],
+    anchors: ["one signature item per character"],
+    note: "빈틀은 장소와 인물 묘사만 바꿔 쓰고, 컷 수와 Text 줄 수는 그대로 두는 것이 안전하다."
+  }
+];
+
+// 카드 공통 필드
+//  pageRole: cover | intro | develop | twist | climax | punchline
+//  template: P1~P4 (컷 수와 맞아야 한다)
+//  fullBleed: 1칸 풀블리드인가 (클라이맥스는 반드시 true)
+//  panels[]: { no, shot, angle, action, expression, bubble, sfx:{position,text}, text, ui:{position,lines}, caption:{position,lines} }
+const COMIC_EPISODES = [
+  // ── 시리즈 1 · 마법학교에 떨어진 덕후 ─────────────────────────────
+  {
+    id: "CM-WZ-01-00",
+    series: "wizotaku",
+    ep: 1,
+    page: 0,
+    title: "표지 — 그리고 계단",
+    pageRole: "cover",
+    template: "P1",
+    fullBleed: false,
+    lettering: "baked",
+    ratio: "4:5 (1080×1350)",
+    scene: "the bottom of a wide stone staircase inside an old magic school at dusk",
+    panels: [
+      {
+        no: 1,
+        shot: "full shot",
+        angle: "low angle",
+        action: "the boy stands small at the bottom of the staircase, robe too big, one hand on his keyring",
+        expression: "chin lifted, eyes shining, mouth slightly open",
+        caption: { position: "upper left", lines: ["마법학교에 떨어진", "설정 덕후"] }
+      }
+    ],
+    description: "표지. 1칸. 제목 2행 + 계단 아래 뒷모습. 대사 0 — 표지는 얼굴보다 장소와 제목이 먼저다.",
+    review: "표지 1칸 고정 · 제목 2행 · 대사 0"
+  },
+  {
+    id: "CM-WZ-01-01",
+    series: "wizotaku",
+    ep: 1,
+    page: 1,
+    title: "01화 · p1 도입",
+    pageRole: "intro",
+    template: "P1",
+    fullBleed: false,
+    lettering: "baked",
+    ratio: "4:5 (1080×1350)",
+    scene: "a vast stone hall where candles float in mid air and a staircase slides sideways",
+    panels: [
+      {
+        no: 1,
+        shot: "wide shot",
+        angle: "eye level",
+        action: "the boy steps into the hall, head turning to follow the floating candles",
+        expression: "mouth open, eyes wide"
+      },
+      {
+        no: 2,
+        shot: "close-up",
+        angle: "eye level",
+        action: "he grips his wand-shaped keyring with both hands",
+        expression: "grinning, one tear at the corner of his eye",
+        bubble: "upper right",
+        text: "여기… 진짜 있네."
+      }
+    ],
+    description: "상황 제시. 와이드로 장소를 보여 주고 클로즈업 1칸에서 첫 대사. 2칸 중 1칸은 침묵.",
+    review: "와이드 → 클로즈업 · 대사 1줄"
+  },
+  {
+    id: "CM-WZ-01-02",
+    series: "wizotaku",
+    ep: 1,
+    page: 2,
+    title: "01화 · p2 전개",
+    pageRole: "develop",
+    template: "P2",
+    fullBleed: false,
+    lettering: "baked",
+    ratio: "4:5 (1080×1350)",
+    scene: "the same stone hall, the floating staircase drifting behind them",
+    panels: [
+      {
+        no: 1,
+        shot: "medium shot",
+        angle: "eye level",
+        action: "the boy draws a diagram in the air with one finger, talking fast",
+        expression: "eyes bright",
+        bubble: "upper right",
+        text: "설정상 이 계단은 3층에서만"
+      },
+      {
+        no: 2,
+        shot: "medium shot",
+        angle: "eye level",
+        action: "the senior stands beside him, book closed against her chest",
+        expression: "no expression at all, eyes half-lidded"
+      },
+      {
+        no: 3,
+        shot: "close-up",
+        angle: "eye level",
+        action: "she closes the thick book over his mouth without looking at him",
+        expression: "flat, unimpressed",
+        sfx: { position: "lower left", text: "툭" }
+      }
+    ],
+    description: "기승전 3칸. 덕후의 과잉 설명을 선배가 책으로 막는다. 마지막 칸은 대사 대신 효과음.",
+    review: "3칸 · 대사 1 + 효과음 1"
+  },
+  {
+    id: "CM-WZ-01-03",
+    series: "wizotaku",
+    ep: 1,
+    page: 3,
+    title: "01화 · p3 전개",
+    pageRole: "develop",
+    template: "P3",
+    fullBleed: false,
+    lettering: "baked",
+    ratio: "4:5 (1080×1350)",
+    scene: "a long school corridor with tall windows, students in identical robes",
+    panels: [
+      {
+        no: 1,
+        shot: "wide shot",
+        angle: "eye level",
+        action: "every student steps aside to let them pass, books pulled to their chests",
+        expression: "students glancing back over their shoulders"
+      },
+      {
+        no: 2,
+        shot: "medium shot",
+        angle: "eye level",
+        action: "the boy looks around, hands spread",
+        expression: "brows knitted",
+        bubble: "upper left",
+        text: "왜 다들 피하는 거야?"
+      },
+      {
+        no: 3,
+        shot: "medium shot",
+        angle: "eye level",
+        action: "the senior walks ahead without slowing down",
+        expression: "eyes forward, calm"
+      },
+      {
+        no: 4,
+        shot: "full shot",
+        angle: "eye level",
+        action: "the boy runs after her with both arms wide",
+        expression: "shouting, mouth wide open",
+        bubble: "lower right",
+        text: "잠깐만요, 선배!"
+      }
+    ],
+    description: "4칸으로 템포를 올린다. 복도 와이드 → 의문 → 침묵 → 외침. 마지막 칸만 큰 말풍선.",
+    review: "4칸 · 대사 2 · 무대사 2칸"
+  },
+  {
+    id: "CM-WZ-01-04",
+    series: "wizotaku",
+    ep: 1,
+    page: 4,
+    title: "01화 · p4 반전",
+    pageRole: "twist",
+    template: "P1",
+    fullBleed: false,
+    lettering: "baked",
+    ratio: "4:5 (1080×1350)",
+    scene: "the same corridor, the staircase groaning as it slides past a window",
+    panels: [
+      {
+        no: 1,
+        shot: "medium shot",
+        angle: "low angle",
+        action: "the boy points up at the staircase as it moves",
+        expression: "confident, chin up",
+        bubble: "upper right",
+        text: "3층에서 움직인다니까요."
+      },
+      {
+        no: 2,
+        shot: "close-up",
+        angle: "eye level",
+        action: "the senior looks up, then down at him",
+        expression: "eyes slightly wider, lips parted"
+      }
+    ],
+    description: "반전은 정보 1개. 예측이 맞았다는 것을 계단이 움직이는 그림으로 증명하고, 선배의 무표정이 처음 흔들린다.",
+    review: "2칸 · 대사 1 · 클로즈업 1"
+  },
+  {
+    id: "CM-WZ-01-05",
+    series: "wizotaku",
+    ep: 1,
+    page: 5,
+    title: "01화 · 클라이맥스",
+    pageRole: "climax",
+    template: "P1",
+    fullBleed: true,
+    lettering: "baked",
+    ratio: "4:5 (1080×1350)",
+    scene: "the stone corridor, background blurred away",
+    panels: [
+      {
+        no: 1,
+        shot: "extreme close-up",
+        angle: "eye level",
+        action: "the senior lowers the book below her chin, the corner of her mouth twitching upward",
+        expression: "a faint smile she is trying to hide, faint blush on both cheeks, eyes half-lidded",
+        bubble: "lower left",
+        text: "…또 맞혔네.",
+        sfx: { position: "lower right", text: "두근" }
+      }
+    ],
+    description: "클라이맥스 1칸 풀블리드. 여기서만 얼굴을 100%로 잡는다. 표정 3종(미소·볼터짐·반눈)과 한 줄.",
+    review: "1칸 풀블리드 · 클로즈업 · 대사 1 + 효과음 1"
+  },
+  {
+    id: "CM-WZ-01-06",
+    series: "wizotaku",
+    ep: 1,
+    page: 6,
+    title: "01화 · 펀치라인",
+    pageRole: "punchline",
+    template: "P1",
+    fullBleed: false,
+    lettering: "baked",
+    ratio: "4:5 (1080×1350)",
+    scene: "the corridor outside the classroom, afternoon light",
+    panels: [
+      {
+        no: 1,
+        shot: "wide shot",
+        angle: "eye level",
+        action: "students crowd the boy with notebooks raised, all talking at once",
+        expression: "the boy overwhelmed, hands up",
+        bubble: "upper right",
+        text: "다음 예측은 뭐야?"
+      },
+      {
+        no: 2,
+        shot: "medium shot",
+        angle: "eye level",
+        action: "the senior takes his hood and pulls him out of the crowd",
+        expression: "no expression at all, ears red",
+        bubble: "lower left",
+        text: "그 예측은 내가 먼저 듣는다."
+      }
+    ],
+    description: "펀치라인 1줄. 소문이 퍼진 뒤 선배가 먼저 독점한다는 낙차. 다음 화 훅은 '예측 대상이 선배로 바뀐다'.",
+    review: "2칸 · 대사 2 · 마지막 줄 1줄"
+  },
+
+  // ── 시리즈 2 · 연애 시뮬레이션 창이 뜨는 학교 연애 ────────────────
+  {
+    id: "CM-SM-01-00",
+    series: "simdate",
+    ep: 1,
+    page: 0,
+    title: "표지 — 호감도 +3",
+    pageRole: "cover",
+    template: "P1",
+    fullBleed: false,
+    lettering: "baked",
+    ratio: "4:5 (1080×1350)",
+    scene: "an empty classroom in late afternoon, desks glowing in low sun",
+    panels: [
+      {
+        no: 1,
+        shot: "full shot",
+        angle: "eye level",
+        action: "the girl stands alone between the desks, looking up at something above her head",
+        expression: "eyes round, lips pressed together",
+        caption: { position: "upper left", lines: ["연애 시뮬레이션 창이", "뜨는 학교"] }
+      }
+    ],
+    description: "표지. 1칸. 제목 2행 + 빈 허공을 보는 시선. 이 시선이 이 작품의 시그니처다.",
+    review: "표지 1칸 · 제목 2행 · 대사 0"
+  },
+  {
+    id: "CM-SM-01-01",
+    series: "simdate",
+    ep: 1,
+    page: 1,
+    title: "01화 · p1 도입",
+    pageRole: "intro",
+    template: "P1",
+    fullBleed: false,
+    lettering: "baked",
+    ratio: "4:5 (1080×1350)",
+    scene: "the same classroom, the boy sitting at a desk by the window",
+    panels: [
+      {
+        no: 1,
+        shot: "wide shot",
+        angle: "eye level",
+        action: "she stands beside his desk, holding a notebook like a shield",
+        expression: "eyes flicking up to something above his head",
+        ui: { position: "upper left", lines: ["호감도 +3", "선택지: 말을 건다"] }
+      },
+      {
+        no: 2,
+        shot: "close-up",
+        angle: "eye level",
+        action: "her hand tightens on the notebook edge",
+        expression: "cheeks pink, mouth pressed shut"
+      }
+    ],
+    description: "UI 첫 등장. 이 칸은 말풍선 없이 UI만 — UI가 속마음 역할을 한다.",
+    review: "2칸 · UI 2행 · 대사 0"
+  },
+  {
+    id: "CM-SM-01-02",
+    series: "simdate",
+    ep: 1,
+    page: 2,
+    title: "01화 · p2 전개",
+    pageRole: "develop",
+    template: "P2",
+    fullBleed: false,
+    lettering: "baked",
+    ratio: "4:5 (1080×1350)",
+    scene: "the same classroom, the same window behind him",
+    panels: [
+      {
+        no: 1,
+        shot: "medium shot",
+        angle: "eye level",
+        action: "she opens her mouth, then closes it",
+        expression: "eyes darting sideways",
+        bubble: "upper left",
+        text: "저, 저기…"
+      },
+      {
+        no: 2,
+        shot: "medium shot",
+        angle: "eye level",
+        action: "he leans back in his chair and waits",
+        expression: "one eyebrow raised, calm",
+        bubble: "upper right",
+        text: "듣고 있어."
+      },
+      {
+        no: 3,
+        shot: "close-up",
+        angle: "eye level",
+        action: "her fingers dig into the notebook cover",
+        expression: "lips trembling, eyes shut",
+        sfx: { position: "lower left", text: "철컥" }
+      }
+    ],
+    description: "3칸 대화 교환. 질문과 대답을 한 컷씩 나누고, 마지막은 침묵 + 효과음.",
+    review: "3칸 · 대사 2 + 효과음 1"
+  },
+  {
+    id: "CM-SM-01-03",
+    series: "simdate",
+    ep: 1,
+    page: 3,
+    title: "01화 · p3 전개",
+    pageRole: "develop",
+    template: "P3",
+    fullBleed: false,
+    lettering: "baked",
+    ratio: "4:5 (1080×1350)",
+    scene: "the classroom, classmates at the back desks pretending to study",
+    panels: [
+      {
+        no: 1,
+        shot: "medium shot",
+        angle: "eye level",
+        action: "she thrusts the notebook against his chest",
+        expression: "eyes shut tight, ears red",
+        bubble: "upper right",
+        text: "이거, 봐 줄래."
+      },
+      {
+        no: 2,
+        shot: "close-up",
+        angle: "high angle",
+        action: "he reads the first page, one finger under the line",
+        expression: "eyes narrowing slightly"
+      },
+      {
+        no: 3,
+        shot: "medium shot",
+        angle: "eye level",
+        action: "two classmates whisper behind a desk",
+        expression: "curious, leaning together",
+        bubble: "lower left",
+        text: "뭐야, 고백인가?"
+      },
+      {
+        no: 4,
+        shot: "wide shot",
+        angle: "eye level",
+        action: "she covers her face with both hands",
+        expression: "shoulders up to her ears",
+        sfx: { position: "lower right", text: "소곤" }
+      }
+    ],
+    description: "4칸. 주고받기 → 읽기 → 소문 → 붕괴. 3·4칸은 무대사로 두어 대사 밀도를 낮춘다.",
+    review: "4칸 · 대사 2 + 효과음 1 · 무대사 2칸"
+  },
+  {
+    id: "CM-SM-01-04",
+    series: "simdate",
+    ep: 1,
+    page: 4,
+    title: "01화 · p4 반전",
+    pageRole: "twist",
+    template: "P2",
+    fullBleed: false,
+    lettering: "baked",
+    ratio: "4:5 (1080×1350)",
+    scene: "the same classroom, the light turning orange",
+    panels: [
+      {
+        no: 1,
+        shot: "close-up",
+        angle: "eye level",
+        action: "his eyes slide to the empty air above her head",
+        expression: "calm, curious",
+        bubble: "upper left",
+        text: "거기, 뭐가 보여?"
+      },
+      {
+        no: 2,
+        shot: "medium shot",
+        angle: "eye level",
+        action: "her whole body freezes mid step",
+        expression: "face going white",
+        sfx: { position: "lower left", text: "움찔" }
+      },
+      {
+        no: 3,
+        shot: "close-up",
+        angle: "eye level",
+        action: "her interface window flickers at the upper left, the letters scrambling",
+        expression: "her eyes hollow",
+        ui: { position: "upper left", lines: ["동기화 오류", "세이브 불가"] }
+      }
+    ],
+    description: "반전. 상대가 창을 본다는 사실을 대사 1줄로 열고, 마지막 칸은 깨진 UI만 남긴다.",
+    review: "3칸 · 대사 1 + UI 2행 + 효과음 1"
+  },
+  {
+    id: "CM-SM-01-05",
+    series: "simdate",
+    ep: 1,
+    page: 5,
+    title: "01화 · 클라이맥스",
+    pageRole: "climax",
+    template: "P1",
+    fullBleed: true,
+    lettering: "baked",
+    ratio: "4:5 (1080×1350)",
+    scene: "the classroom, background blurred to soft cream",
+    panels: [
+      {
+        no: 1,
+        shot: "close-up",
+        angle: "eye level",
+        action: "he points one finger at the air above his own head, looking straight at her",
+        expression: "the smallest smile, one eyebrow raised; her face flushed, mouth pressed shut",
+        bubble: "lower left",
+        text: "그거, 나한테도 보여."
+      }
+    ],
+    description: "클라이맥스 1칸 풀블리드. 두 얼굴을 한 프레임에 넣고 대사 1줄만. 여기서 UI를 쓰지 않는다.",
+    review: "1칸 풀블리드 · 대사 1 · UI 0"
+  },
+  {
+    id: "CM-SM-01-06",
+    series: "simdate",
+    ep: 1,
+    page: 6,
+    title: "01화 · 펀치라인",
+    pageRole: "punchline",
+    template: "P2",
+    fullBleed: false,
+    lettering: "baked",
+    ratio: "4:5 (1080×1350)",
+    scene: "the classroom door, the corridor beyond",
+    panels: [
+      {
+        no: 1,
+        shot: "close-up",
+        angle: "eye level",
+        action: "her interface window lights up at the upper left, the number turned negative",
+        expression: "her eyes wide with despair",
+        ui: { position: "upper left", lines: ["호감도 -1", "저장 실패"] }
+      },
+      {
+        no: 2,
+        shot: "medium shot",
+        angle: "eye level",
+        action: "she grabs his sleeve with both hands",
+        expression: "desperate, brows knit"
+      },
+      {
+        no: 3,
+        shot: "medium shot",
+        angle: "eye level",
+        action: "he looks down at his sleeve, then at her",
+        expression: "amused, lips pressed thin",
+        bubble: "upper right",
+        text: "마이너스는 안 돼…!"
+      }
+    ],
+    description: "펀치라인은 수치 반전. 마지막 컷에 숫자를 몰고, 대사는 1줄만 남긴다.",
+    review: "3칸 · UI 2행 + 대사 1 · 마지막 수치 반전"
+  },
+
+  // ── 시리즈 3 · 악녀 빙의했는데 악역 연기를 못함 ────────────────────
+  {
+    id: "CM-VL-01-00",
+    series: "villainess",
+    ep: 1,
+    page: 0,
+    title: "표지 — 이번 생엔 악녀",
+    pageRole: "cover",
+    template: "P1",
+    fullBleed: false,
+    lettering: "baked",
+    ratio: "4:5 (1080×1350)",
+    scene: "the top of a marble staircase in a candlelit ballroom",
+    panels: [
+      {
+        no: 1,
+        shot: "full shot",
+        angle: "low angle",
+        action: "she stands at the top of the staircase, fan open, chin lifted",
+        expression: "cool and distant, eyes half-lidded",
+        caption: { position: "upper left", lines: ["악녀 빙의했는데", "악역 연기를 못함"] }
+      }
+    ],
+    description: "표지. 1칸. 계단 위 전신 + 제목 2행. 악녀처럼 보이지만 눈은 이미 착하다.",
+    review: "표지 1칸 · 제목 2행 · 대사 0"
+  },
+  {
+    id: "CM-VL-01-01",
+    series: "villainess",
+    ep: 1,
+    page: 1,
+    title: "01화 · p1 도입",
+    pageRole: "intro",
+    template: "P1",
+    fullBleed: false,
+    lettering: "baked",
+    ratio: "4:5 (1080×1350)",
+    scene: "a tall gilt mirror in a dark dressing room",
+    panels: [
+      {
+        no: 1,
+        shot: "close-up",
+        angle: "eye level",
+        action: "she faces the mirror with one hand pressed to her chest",
+        expression: "determined, eyes burning",
+        bubble: "lower right",
+        text: "이번 생엔 악녀답게 산다."
+      },
+      {
+        no: 2,
+        shot: "full shot",
+        angle: "eye level",
+        action: "she sweeps down the staircase, the dress trailing behind her",
+        expression: "chin up, a small forced smirk",
+        sfx: { position: "lower left", text: "사락" }
+      }
+    ],
+    description: "첫 컷 훅. 선언은 1줄, 다음 컷은 계단을 내려가는 전신으로 받는다. 악역 연기 시작.",
+    review: "2칸 · 대사 1 + 효과음 1"
+  },
+  {
+    id: "CM-VL-01-02",
+    series: "villainess",
+    ep: 1,
+    page: 2,
+    title: "01화 · p2 전개 — 빵",
+    pageRole: "develop",
+    template: "P2",
+    fullBleed: false,
+    lettering: "baked",
+    ratio: "4:5 (1080×1350)",
+    scene: "a narrow market alley with wooden stalls and hanging cloth",
+    panels: [
+      {
+        no: 1,
+        shot: "wide shot",
+        angle: "eye level",
+        action: "a small orphan boy bolts down the alley with a stolen loaf under one arm",
+        expression: "panicked, looking back"
+      },
+      {
+        no: 2,
+        shot: "medium shot",
+        angle: "eye level",
+        action: "she catches his wrist and bends down to his eye level, trying to look cruel",
+        expression: "eyebrows forced into a villain arch, lips twitching",
+        bubble: "upper right",
+        text: "네가 훔친 거지?"
+      },
+      {
+        no: 3,
+        shot: "close-up",
+        angle: "eye level",
+        action: "she presses the bread back into his hands and bows her head",
+        expression: "eyes soft, genuinely apologetic",
+        bubble: "lower left",
+        text: "미안해, 이거 가져."
+      }
+    ],
+    description: "핵심 낙차. 악역 대사를 하려다 3컷에서 바로 사과로 무너진다. 3컷이 이 작품의 표정 기준선.",
+    review: "3칸 · 대사 2 · 악역→사과 낙차"
+  },
+  {
+    id: "CM-VL-01-03",
+    series: "villainess",
+    ep: 1,
+    page: 3,
+    title: "01화 · p3 전개 — 소문",
+    pageRole: "develop",
+    template: "P3",
+    fullBleed: false,
+    lettering: "baked",
+    ratio: "4:5 (1080×1350)",
+    scene: "the market alley, people gathering around the stalls",
+    panels: [
+      {
+        no: 1,
+        shot: "wide shot",
+        angle: "eye level",
+        action: "market people stop and stare with their hands over their mouths",
+        expression: "awe, some blinking back tears",
+        bubble: "upper right",
+        text: "영애님이 빵을…"
+      },
+      {
+        no: 2,
+        shot: "medium shot",
+        angle: "eye level",
+        action: "the bread seller bows deeply, apron in both hands",
+        expression: "teary, deeply moved",
+        bubble: "upper left",
+        text: "성인(聖人)이시군요."
+      },
+      {
+        no: 3,
+        shot: "close-up",
+        angle: "eye level",
+        action: "the orphan clutches the loaf and looks up at her",
+        expression: "wet eyes, mouth open"
+      },
+      {
+        no: 4,
+        shot: "medium shot",
+        angle: "eye level",
+        action: "she backs away, fan raised to hide her face",
+        expression: "bewildered, eyebrows high",
+        bubble: "lower right",
+        text: "…왜 다들 우는데."
+      }
+    ],
+    description: "원작 이벤트가 어긋나는 지점. 주변 반응 3칸 뒤에 주인공의 당황 1칸. 4칸 리듬.",
+    review: "4칸 · 대사 3 · 무대사 1칸"
+  },
+  {
+    id: "CM-VL-01-04",
+    series: "villainess",
+    ep: 1,
+    page: 4,
+    title: "01화 · p4 반전 — 목격자",
+    pageRole: "twist",
+    template: "P1",
+    fullBleed: false,
+    lettering: "baked",
+    ratio: "4:5 (1080×1350)",
+    scene: "the edge of the market, a black carriage stopped under a stone arch",
+    panels: [
+      {
+        no: 1,
+        shot: "medium shot",
+        angle: "eye level",
+        action: "the young duke watches from the carriage window, one glove on the frame",
+        expression: "cold, unreadable",
+        bubble: "upper right",
+        text: "…성인(聖人)이라."
+      },
+      {
+        no: 2,
+        shot: "close-up",
+        angle: "eye level",
+        action: "she notices him and snaps her fan open in front of her mouth",
+        expression: "forced villain glare, eyes wavering",
+        bubble: "lower left",
+        text: "흥, 나는 악녀다."
+      }
+    ],
+    description: "남주 목격. 그가 성인(聖人)이라는 단어를 처음 입에 올리고, 그녀는 그 앞에서만 악녀 연기를 한다.",
+    review: "2칸 · 대사 2 · 남주 첫 등장"
+  },
+  {
+    id: "CM-VL-01-05",
+    series: "villainess",
+    ep: 1,
+    page: 5,
+    title: "01화 · 클라이맥스",
+    pageRole: "climax",
+    template: "P1",
+    fullBleed: true,
+    lettering: "baked",
+    ratio: "4:5 (1080×1350)",
+    scene: "the market alley, background blurred into warm brown",
+    panels: [
+      {
+        no: 1,
+        shot: "extreme close-up",
+        angle: "eye level",
+        action: "her villain smirk collapses into a soft guilty smile, the fan trembling at her chin",
+        expression: "eyebrows knit upward, eyes glossy, faint blush across both cheeks",
+        bubble: "lower left",
+        text: "…죄송합니다."
+      }
+    ],
+    description: "클라이맥스 1칸 풀블리드. 악역 연기가 완전히 무너지는 얼굴 하나. 이 컷이 시리즈의 대표 이미지.",
+    review: "1칸 풀블리드 · 표정 낙차 · 대사 1"
+  },
+  {
+    id: "CM-VL-01-06",
+    series: "villainess",
+    ep: 1,
+    page: 6,
+    title: "01화 · 펀치라인",
+    pageRole: "punchline",
+    template: "P1",
+    fullBleed: false,
+    lettering: "baked",
+    ratio: "4:5 (1080×1350)",
+    scene: "the market alley, the carriage door open behind them",
+    panels: [
+      {
+        no: 1,
+        shot: "medium shot",
+        angle: "low angle",
+        action: "the orphan hugs her leg while the duke steps down from the carriage",
+        expression: "she freezes with both hands in the air",
+        bubble: "lower right",
+        text: "천사님이야!"
+      },
+      {
+        no: 2,
+        shot: "wide shot",
+        angle: "eye level",
+        action: "the crowd kneels and the duke offers his gloved hand",
+        expression: "she stares at the hand, horrified",
+        bubble: "upper left",
+        text: "악녀는… 못 되겠다."
+      }
+    ],
+    description: "펀치라인 1줄. 손을 내미는 남주와 무릎 꿇은 군중 사이에서 악녀 포기를 선언한다.",
+    review: "2칸 · 대사 2 · 마지막 줄 1줄"
+  }
+];
+
+// 템플릿 기본 프리셋 — 사용자가 자기 스토리를 끼워 넣는 빈틀. P1~P4 각 1장.
+const COMIC_PRESETS = [
+  {
+    id: "CM-TP-01",
+    series: "templates",
+    ep: 1,
+    page: 0,
+    title: "템플릿 P1 · 1컷 풀블리드",
+    pageRole: "page",
+    template: "P1",
+    fullBleed: true,
+    lettering: "baked",
+    ratio: "4:5 (1080×1350)",
+    scene: "replace this with your location, one clear place, no other props",
+    panels: [
+      {
+        no: 1,
+        shot: "close-up",
+        angle: "eye level",
+        action: "replace this with one action that fills the frame",
+        expression: "replace this with three expression cues: eyes, cheeks, mouth",
+        bubble: "lower left",
+        text: "한 줄만 남겨요."
+      }
+    ],
+    description: "1칸 강조형 기본틀. 표지·티저·감정 정점에 쓴다. 대사는 1줄, 효과음은 넣지 않는다.",
+    review: "1칸 풀블리드 · 대사 1"
+  },
+  {
+    id: "CM-TP-02",
+    series: "templates",
+    ep: 1,
+    page: 1,
+    title: "템플릿 P2 · 3컷 기승전",
+    pageRole: "page",
+    template: "P2",
+    fullBleed: false,
+    lettering: "baked",
+    ratio: "4:5 (1080×1350)",
+    scene: "replace this with one location that stays the same in all three panels",
+    panels: [
+      {
+        no: 1,
+        shot: "wide shot",
+        angle: "eye level",
+        action: "show who is where before anything happens",
+        expression: "neutral, readable",
+        bubble: "upper right",
+        text: "상황을 먼저 보여줘요."
+      },
+      {
+        no: 2,
+        shot: "medium shot",
+        angle: "eye level",
+        action: "add exactly one new action, keep the camera the same",
+        expression: "one clear reaction",
+        bubble: "upper left",
+        text: "행동을 하나 더해요."
+      },
+      {
+        no: 3,
+        shot: "close-up",
+        angle: "eye level",
+        action: "the turn: the smallest thing that changes the meaning",
+        expression: "the face the reader came for",
+        sfx: { position: "lower right", text: "툭" }
+      }
+    ],
+    description: "3칸 기본틀. 1·2칸은 같은 카메라, 3칸만 가까이. 마지막 칸은 대사 없이 효과음도 좋다.",
+    review: "3칸 · 대사 2 + 효과음 1"
+  },
+  {
+    id: "CM-TP-03",
+    series: "templates",
+    ep: 1,
+    page: 2,
+    title: "템플릿 P3 · 4컷 기승전결",
+    pageRole: "page",
+    template: "P3",
+    fullBleed: false,
+    lettering: "baked",
+    ratio: "4:5 (1080×1350)",
+    scene: "replace this with one location, four panels in the same light",
+    panels: [
+      {
+        no: 1,
+        shot: "wide shot",
+        angle: "eye level",
+        action: "the ordinary situation, one sentence of context",
+        expression: "calm",
+        bubble: "upper right",
+        text: "첫 칸은 설명이에요."
+      },
+      {
+        no: 2,
+        shot: "medium shot",
+        angle: "eye level",
+        action: "the character tries something",
+        expression: "focused",
+        bubble: "upper left",
+        text: "두 칸은 시도."
+      },
+      {
+        no: 3,
+        shot: "close-up",
+        angle: "eye level",
+        action: "it goes wrong, show the wrongness in one detail",
+        expression: "eyes wide, mouth open",
+        sfx: { position: "lower left", text: "화악" }
+      },
+      {
+        no: 4,
+        shot: "full shot",
+        angle: "eye level",
+        action: "the punchline action, everything in the frame reacts",
+        expression: "shouting",
+        bubble: "lower right",
+        text: "네 칸은 외침!"
+      }
+    ],
+    description: "4칸 기본틀. 설명 → 시도 → 실패 → 외침. 마지막 칸만 큰 글씨.",
+    review: "4칸 · 대사 3 + 효과음 1"
+  },
+  {
+    id: "CM-TP-04",
+    series: "templates",
+    ep: 1,
+    page: 3,
+    title: "템플릿 P4 · 다컷 페이지",
+    pageRole: "page",
+    template: "P4",
+    fullBleed: false,
+    lettering: "baked",
+    ratio: "4:5 (1080×1350)",
+    scene: "replace this with one location, five panels, the same room and seat",
+    panels: [
+      {
+        no: 1,
+        shot: "wide shot",
+        angle: "eye level",
+        action: "establish the room in one panel",
+        expression: "neutral"
+      },
+      {
+        no: 2,
+        shot: "medium shot",
+        angle: "eye level",
+        action: "first small action",
+        expression: "mild surprise",
+        bubble: "upper right",
+        text: "다섯 칸이면 빨라져요."
+      },
+      {
+        no: 3,
+        shot: "close-up",
+        angle: "high angle",
+        action: "a detail the reader needs",
+        expression: "eyes narrowing"
+      },
+      {
+        no: 4,
+        shot: "medium shot",
+        angle: "eye level",
+        action: "the reaction, body turned",
+        expression: "flustered",
+        bubble: "lower left",
+        text: "템포가 올라가죠."
+      },
+      {
+        no: 5,
+        shot: "close-up",
+        angle: "eye level",
+        action: "the beat that closes the page",
+        expression: "the face that answers the page",
+        sfx: { position: "lower right", text: "두근" }
+      }
+    ],
+    description: "다컷 기본틀. 5칸으로 템포를 몰아치고, 대사는 2줄만. 무대사 칸이 3칸이다.",
+    review: "5칸 · 대사 2 + 효과음 1 · 무대사 3칸"
+  }
+];
+
+function comicSeriesById(id) {
+  return COMIC_SERIES.find(series => series.id === id) ?? null;
+}
+
+function comicCardById(id) {
+  return [...COMIC_EPISODES, ...COMIC_PRESETS].find(card => card.id === id) ?? null;
+}
+
+function comicSeriesCards(seriesId) {
+  if (seriesId === "templates") return COMIC_PRESETS;
+  return COMIC_EPISODES.filter(card => card.series === seriesId);
+}
+
+// 카드에 실제로 등장하는 인물 DNA. `cast`가 없으면 시리즈 전원.
+function comicCast(card) {
+  const series = comicSeriesById(card.series);
+  if (!series) return [];
+  if (card.series === "templates") return series?.cast ?? [];
+  return card.cast ? series.cast.filter(member => card.cast.includes(member.id)) : series.cast;
+}
+
+// 인원 수 — 풀블리드 1칸 다인 컷도 정확히 센다.
+function comicPeople(card) {
+  const count = card.people ?? comicCast(card).length;
+  return Math.max(1, Math.min(4, count));
+}
+
+function comicPanelPrompt(panel) {
+  const head = [`Panel ${panel.no}: ${[panel.shot, panel.angle].filter(Boolean).join(", ")}`, panel.action];
+  if (panel.expression) head.push(`1.6::${panel.expression}::`);
+  if (panel.caption) {
+    head.push(`1.5::a white rectangular caption box at the ${panel.caption.position} with ${panel.caption.lines.length} lines of bold Korean text::`);
+  }
+  if (panel.ui) {
+    head.push(`1.7::a small square white interface window with a thin black border at the ${panel.ui.position}, exactly ${panel.ui.lines.length} lines of text inside::`);
+  }
+  if (panel.bubble) {
+    head.push(`1.5::one small white oval speech bubble at the ${panel.bubble}, the tail points toward the speaker's mouth::`);
+  } else {
+    head.push("no speech bubble in this panel");
+  }
+  if (panel.sfx) {
+    head.push(`1.4::one small handwritten Korean sound effect at the ${panel.sfx.position}, away from every face::`);
+  }
+  return `${head.join(", ")},`;
+}
+
+// 카드의 `Text:` 목록. 순서는 대사 → UI·캡션 → 효과음(연구 §4-5 규칙 11).
+function comicTextBlock(card) {
+  const dialogue = card.panels.filter(panel => panel.text).map(panel => panel.text);
+  const interfaceLines = card.panels.flatMap(panel => panel.ui?.lines ?? []);
+  const captionLines = card.panels.flatMap(panel => panel.caption?.lines ?? []);
+  const sounds = card.panels.filter(panel => panel.sfx).map(panel => panel.sfx.text);
+  return [...dialogue, ...interfaceLines, ...captionLines, ...sounds];
+}
+
+// 조립 함수 — 공통 → DNA → 말풍선 관습 → 패널 → Text. 카드의 `body`는 이 결과만 쓴다.
+function buildComicPrompt(card) {
+  const series = comicSeriesById(card.series);
+  const panels = card.panels;
+  const layout = COMIC_LAYOUTS[panels.length];
+  if (!series || !layout) return "";
+
+  const lines = [];
+  lines.push(`${comicPeople(card)}people, comic page, ${layout},`);
+  if (panels.length > 1) {
+    lines.push("1.5::thin black panel borders, narrow white gutters between panels, equal panel spacing::,");
+  }
+  lines.push(`${series.style},`);
+  lines.push(`palette: ${series.palette},`);
+  lines.push(`setting: ${card.scene},`);
+  for (const member of comicCast(card)) {
+    lines.push(`1.8::${member.dna}::,`);
+  }
+  lines.push("1.9::every character keeps exactly the same face shape, hair and outfit in every panel, both eyes clearly visible, normal human ears::,");
+  lines.push(`1.7::${series.bubbleRule}::,`);
+  if (panels.length > 1) {
+    lines.push("1.7::the same camera height and distance across all panels, only the bodies, hands and props move::,");
+  }
+  for (const panel of panels) lines.push(comicPanelPrompt(panel));
+  lines.push(card.lettering === "post"
+    ? "1.6::no text anywhere in the illustration, speech bubbles left completely empty, no watermark, no signature::,"
+    : "1.6::Korean lettering is rendered inside the speech bubbles and interface windows only, no English text, no watermark, no signature::,");
+  lines.push(`Text: ${comicTextBlock(card).join("\n")}`);
+  return lines.join("\n");
+}
+
+// 검수용 집계 — 화면 배지와 테스트가 같은 값을 본다.
+function comicCardStats(card) {
+  const lines = comicTextBlock(card);
+  const dialogue = card.panels.filter(panel => panel.text).map(panel => panel.text);
+  const bubbles = card.panels.filter(panel => panel.bubble).length;
+  const silent = card.panels.filter(panel => !panel.text && !panel.ui && !panel.caption).length;
+  const template = COMIC_TEMPLATES[card.template];
+  return {
+    panels: card.panels.length,
+    lines: lines.length,
+    maxLine: lines.reduce((max, line) => Math.max(max, [...line].length), 0),
+    maxDialogue: dialogue.reduce((max, line) => Math.max(max, [...line].length), 0),
+    bubbles,
+    silent,
+    maxLines: template?.maxLines ?? 0
+  };
+}
+
+// 카드의 `body`는 언제나 조립 함수의 결과다(손편집 감지). 화면·테스트가 같은 값을 본다.
+for (const card of [...COMIC_EPISODES, ...COMIC_PRESETS]) {
+  card.body = buildComicPrompt(card);
+  card.stats = comicCardStats(card);
+}

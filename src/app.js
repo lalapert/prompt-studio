@@ -387,7 +387,9 @@ const state = {
   workspace: { items: [], filter: "all", search: "", editingId: null },
   // 제작실 레퍼런스(화풍 접두·접미 · 애니메 캐릭터 묘사)의 화면 상태
   // quickStyle·quickChar는 작성 폼 안 「빠른 레퍼런스」에서 고른 화풍·캐릭터다(2026-12-09).
-  workspaceRef: { styleFilter: "all", charWork: "all", charSearch: "", quickStyle: "", quickStyleSearch: "", quickChar: "", quickCharSearch: "" }
+  workspaceRef: { styleFilter: "all", charWork: "all", charSearch: "", quickStyle: "", quickStyleSearch: "", quickChar: "", quickCharSearch: "" },
+  // 「만화 연재」 화면 상태 — 고른 시리즈와 접어 둔 회차. 카탈로그·제작실과 분리된 네 번째 화면이다.
+  comic: { series: "wizotaku", closedEps: [] }
 };
 
 function isWallpaperPage() {
@@ -397,6 +399,11 @@ function isWallpaperPage() {
 // 성민 님 전용 프롬프트 제작실 화면인가. 카탈로그·화보와 별개의 세 번째 화면이다.
 function isWorkspacePage() {
   return state.page === "workspace";
+}
+
+// 「만화 연재(만화 제작실)」 화면인가. 2026-12-09 하리 님 지시로 상단 메뉴에 신설했다.
+function isComicPage() {
+  return state.page === "comic";
 }
 
 // 화보·배경화면 페이지는 전연령 40장과 성인 세트 12장을 처음부터 함께 보여 준다.
@@ -899,9 +906,10 @@ function setPage(page) {
 
 // 상단 5대 메뉴 (2026-12-08 성민 님 지시): 배경화면 화보용 · 크랙 · 포스타입 · X 업로드 · 성인.
 // 일반 화풍별 카탈로그는 그 아래 작은 '일반 화풍 카탈로그' 버튼과 화풍 피커로 들어간다.
-const MAIN_MENU_IDS = ["wallpaper", "crack", "postype", "x", "adult"];
+const MAIN_MENU_IDS = ["wallpaper", "comic", "crack", "postype", "x", "adult"];
 const MAIN_MENU_LABELS = {
   wallpaper: "배경화면 화보용",
+  comic: "만화 연재",
   crack: "크랙",
   postype: "포스타입",
   x: "X 업로드",
@@ -912,6 +920,7 @@ const MAIN_MENU_LABELS = {
 
 function currentMainMenu() {
   if (isWorkspacePage()) return "workspace";
+  if (isComicPage()) return "comic";
   if (isWallpaperPage()) return "wallpaper";
   if (state.style === "upload") return UPLOAD_PROMPT_CATALOG[state.section] ? state.section : "";
   if (state.adult) return "adult";
@@ -934,6 +943,12 @@ function renderMainMenu() {
 function openMainMenu(id) {
   // 제작실에서 5대 메뉴를 누르면 카탈로그로 돌아간 뒤 그 화면을 연다.
   if (isWorkspacePage()) leaveWorkspace();
+  // 「만화 연재」는 카탈로그·화보와 나란한 독립 화면이다.
+  if (id === "comic") {
+    openComicPage();
+    return;
+  }
+  if (isComicPage()) leaveComic();
   if (id === "wallpaper") {
     // 5대 메뉴의 화보 버튼은 전연령 40장 + 성인 세트 12장을 함께 연다(성인 포함 기본 ON).
     if (!isWallpaperPage()) setPage("wallpaper");
@@ -2016,18 +2031,23 @@ function formatWorkspaceTime(value) {
   return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())} ${pad(date.getHours())}:${pad(date.getMinutes())}`;
 }
 
-// 카탈로그 DOM과 제작실 DOM을 화면 상태에 맞춰 가른다. 제작실에서는 카탈로그용 사이드바를 감춘다.
+// 카탈로그 DOM·제작실 DOM·만화 연재 DOM을 화면 상태에 맞춰 가른다.
+// 제작실·만화 연재에서는 카탈로그용 사이드바를 감춘다.
 function renderPageVisibility() {
   const workspace = isWorkspacePage();
+  const comic = isComicPage();
   const catalog = document.getElementById("catalog-page");
-  if (catalog) catalog.hidden = workspace;
+  if (catalog) catalog.hidden = workspace || comic;
   const page = document.getElementById("workspace-page");
   if (page) page.hidden = !workspace;
+  const comicPage = document.getElementById("comic-page");
+  if (comicPage) comicPage.hidden = !comic;
   const sidebar = document.getElementById("sidebar");
-  if (sidebar) sidebar.classList.toggle("hidden", workspace);
+  if (sidebar) sidebar.classList.toggle("hidden", workspace || comic);
   const backdrop = document.getElementById("sidebar-backdrop");
   if (backdrop) backdrop.classList.add("hidden");
   document.body.classList.toggle("page-workspace", workspace);
+  document.body.classList.toggle("page-comic", comic);
 }
 
 function openWorkspace() {
@@ -2074,6 +2094,210 @@ function renderWorkspacePage() {
   if (mobileLabel) mobileLabel.textContent = "성민 님 제작실 · 개인 저장 전용";
   renderWorkspace();
   renderWorkspaceReference();
+}
+
+// ── 만화 연재(만화 제작실) — 2026-12-09 신설 ──────────────────────────────
+// 데이터는 `src/prompts-comic.js`(COMIC_SERIES · COMIC_EPISODES · COMIC_PRESETS).
+// 화면 구조: 시리즈 알약 → 회차 → 페이지 카드 1장 = 프롬프트 1개.
+const COMIC_ROLE_LABELS = {
+  cover: "표지",
+  intro: "도입",
+  develop: "전개",
+  twist: "반전",
+  climax: "클라이맥스",
+  punchline: "펀치라인",
+  page: "본편"
+};
+
+function openComicPage(seriesId) {
+  const known = COMIC_SERIES.some(series => series.id === seriesId);
+  if (isWorkspacePage()) leaveWorkspace();
+  if (!isComicPage()) {
+    // 돌아올 자리를 남긴다(카탈로그·화보 어느 쪽에서 왔든 그대로 돌아간다).
+    state.catalogReturn = { page: isWallpaperPage() ? "wallpaper" : "catalog", style: state.style, section: state.section };
+    writeStored(STORAGE_KEYS.catalogReturn, state.catalogReturn);
+  }
+  state.page = "comic";
+  if (known) state.comic.series = seriesId;
+  renderAll();
+  window.scrollTo({ top: 0 });
+}
+
+function leaveComic() {
+  if (!isComicPage()) return;
+  const back = readStored(STORAGE_KEYS.catalogReturn);
+  state.page = back?.page === "wallpaper" ? "wallpaper" : "catalog";
+  if (back && Object.hasOwn(STYLE_RECIPES, back.style)) {
+    state.style = back.style;
+    state.section = back.section;
+  }
+  state.filter = "all";
+  showToast("카탈로그로 돌아왔습니다.");
+}
+
+function setComicSeries(seriesId) {
+  if (!COMIC_SERIES.some(series => series.id === seriesId)) return;
+  state.comic.series = seriesId;
+  renderComicPage();
+  window.scrollTo({ top: 0 });
+}
+
+function toggleComicEpisode(key) {
+  const closed = new Set(state.comic.closedEps ?? []);
+  if (closed.has(key)) closed.delete(key);
+  else closed.add(key);
+  state.comic.closedEps = [...closed];
+  renderComicBoard();
+}
+
+function renderComicPage() {
+  renderPageVisibility();
+  renderMainMenu();
+  const mobileLabel = document.getElementById("mobile-active-label");
+  if (mobileLabel) mobileLabel.textContent = "만화 연재 · 만화 제작실";
+  renderComicSeriesPills();
+  renderComicBoard();
+}
+
+function renderComicSeriesPills() {
+  const pills = document.getElementById("comic-series-pills");
+  if (!pills) return;
+  const seriesCount = COMIC_EPISODES.length;
+  const storySeries = COMIC_SERIES.filter(series => !series.templateSet).length;
+  const stats = document.getElementById("comic-stat-series");
+  if (stats) stats.textContent = `시리즈 ${storySeries} · 페이지 카드 ${seriesCount} + 템플릿 ${COMIC_PRESETS.length}`;
+  pills.innerHTML = COMIC_SERIES.map(series => {
+    const active = state.comic.series === series.id;
+    const count = comicSeriesCards(series.id).length;
+    return `
+      <button type="button" data-comic-series="${escapeHtml(series.id)}" aria-pressed="${active}" onclick="setComicSeries('${escapeHtml(series.id)}')"
+        class="rounded-xl border px-2.5 py-1.5 text-[11px] font-semibold transition ${active ? "border-sky-400/70 bg-sky-500/25 text-white" : "border-white/10 bg-surface-900 text-slate-300 hover:bg-surface-800 hover:text-white"}">
+        ${escapeHtml(series.short)}<span class="ml-1 font-normal text-slate-400">${count}</span>
+      </button>`;
+  }).join("");
+}
+
+function renderComicBoard() {
+  const board = document.getElementById("comic-board");
+  if (!board) return;
+  const series = COMIC_SERIES.find(item => item.id === state.comic.series) ?? COMIC_SERIES[0];
+  const cards = comicSeriesCards(series.id);
+  const eps = [...new Set(cards.map(card => card.ep))];
+  const castHtml = series.cast.map(member => `<span class="rounded-lg border border-white/10 bg-surface-950/60 px-1.5 py-0.5 text-[10px] text-slate-300"><b class="text-slate-200">${escapeHtml(member.role)}</b> · ${escapeHtml(member.id)}</span>`).join("");
+  const anchorHtml = (series.anchors ?? []).map(anchor => `<span class="rounded-lg border border-amber-400/25 bg-amber-500/10 px-1.5 py-0.5 text-[10px] text-amber-200">${escapeHtml(anchor)}</span>`).join("");
+  const info = `
+    <div class="rounded-2xl border border-white/10 bg-surface-900/60 p-3.5">
+      <h3 class="text-sm font-bold text-white">${escapeHtml(series.title)}</h3>
+      <p class="mt-1 text-[11.5px] leading-relaxed text-slate-300">${escapeHtml(series.logline)}</p>
+      <div class="mt-2 flex flex-wrap items-center gap-1.5">
+        <span class="rounded-lg border border-sky-400/25 bg-sky-500/10 px-1.5 py-0.5 text-[10px] font-semibold text-sky-200">${escapeHtml(series.genre)}</span>
+        <span class="rounded-lg border border-white/10 bg-surface-950/60 px-1.5 py-0.5 text-[10px] text-slate-300">${escapeHtml(series.tone)}</span>
+        <span class="rounded-lg border border-emerald-400/25 bg-emerald-500/10 px-1.5 py-0.5 text-[10px] text-emerald-200">대사 직접 렌더 · 컷당 1개 · 20자 이내</span>
+      </div>
+      <div class="mt-2 flex flex-wrap gap-1.5">${castHtml}</div>
+      <div class="mt-1.5 flex flex-wrap gap-1.5">${anchorHtml}</div>
+      <p class="mt-2 text-[11px] leading-relaxed text-slate-400">${escapeHtml(series.note ?? "")}</p>
+      ${series.uiRule ? `<p class="mt-1 rounded-lg border border-emerald-400/20 bg-emerald-500/5 px-2 py-1 text-[10.5px] leading-relaxed text-emerald-200">UI 규칙 · ${escapeHtml(series.uiRule)}</p>` : ""}
+    </div>`;
+
+  const episodeHtml = eps.map(ep => {
+    const epCards = cards.filter(card => card.ep === ep);
+    const key = `${series.id}-${ep}`;
+    const closed = (state.comic.closedEps ?? []).includes(key);
+    const cover = epCards.find(card => card.pageRole === "cover");
+    const epTitle = cover?.title.split("—").pop().trim() ?? `${ep}화`;
+    const climax = epCards.filter(card => card.pageRole === "climax").length;
+    const lineCount = epCards.reduce((sum, card) => sum + card.stats.lines, 0);
+    const panelCount = epCards.reduce((sum, card) => sum + card.stats.panels, 0);
+    return `
+      <section data-comic-episode="${escapeHtml(key)}" class="space-y-3 rounded-2xl border border-white/10 bg-surface-950/40 p-3.5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="min-w-0">
+            <h3 class="text-sm font-bold text-white">${ep}화 · ${escapeHtml(epTitle)}</h3>
+            <p class="mt-0.5 text-[11px] text-slate-400">${epCards.length}페이지 · ${panelCount}칸 · 대사·UI·효과음 ${lineCount}줄 · 클라이맥스 풀블리드 ${climax}장</p>
+          </div>
+          <button type="button" onclick="toggleComicEpisode('${escapeHtml(key)}')"
+            class="rounded-xl border border-white/10 bg-surface-900 px-2.5 py-1 text-[11px] font-semibold text-slate-300 transition hover:bg-surface-800 hover:text-white">${closed ? "펼치기" : "접기"}</button>
+        </div>
+        ${closed ? "" : `<div class="grid grid-cols-1 gap-3 xl:grid-cols-2">${epCards.map(renderComicCard).join("")}</div>`}
+      </section>`;
+  }).join("");
+
+  board.innerHTML = info + episodeHtml;
+}
+
+function comicPanelPreview(card) {
+  const panels = card.panels;
+  const blocks = panels.map(panel => `
+    <div class="flex flex-1 items-center justify-center border border-dashed border-slate-500/40 bg-slate-500/10 text-[10px] font-bold text-slate-400" style="min-height:${Math.max(14, Math.round(64 / panels.length))}px">${panel.no}${panel.text ? " ·대사" : panel.ui ? " ·UI" : ""}</div>`).join("");
+  return `<div class="flex w-[76px] shrink-0 flex-col gap-1 rounded-lg border border-white/10 bg-surface-950/70 p-1" aria-hidden="true">${blocks}</div>`;
+}
+
+function renderComicCard(card) {
+  const template = COMIC_TEMPLATES[card.template];
+  const stats = card.stats ?? comicCardStats(card);
+  const role = COMIC_ROLE_LABELS[card.pageRole] ?? card.pageRole;
+  const lines = comicTextBlock(card);
+  const lineHtml = lines.map(line => {
+    const length = [...line].length;
+    const kind = card.panels.some(panel => panel.text === line) ? "대사"
+      : card.panels.some(panel => panel.ui?.lines.includes(line)) ? "UI"
+      : card.panels.some(panel => panel.caption?.lines.includes(line)) ? "캡션" : "효과음";
+    return `<li class="flex items-start justify-between gap-2 border-b border-white/5 py-1 last:border-0"><span class="min-w-0 break-words text-slate-200">${escapeHtml(line)}</span><span class="shrink-0 text-[10px] ${length > COMIC_LIMITS.dialogue ? "text-rose-300" : "text-slate-500"}">${kind} ${length}자</span></li>`;
+  }).join("");
+  return `
+    <article data-comic-card="${escapeHtml(card.id)}" class="flex flex-col gap-2.5 rounded-2xl border border-white/10 bg-surface-900/70 p-3.5">
+      <div class="flex items-start justify-between gap-2">
+        <div class="min-w-0">
+          <div class="flex flex-wrap items-center gap-1">
+            <span class="rounded-md border border-sky-400/40 bg-sky-500/15 px-1.5 py-0.5 text-[10px] font-bold text-sky-200">${escapeHtml(card.template)} · ${escapeHtml(template?.name ?? "")}</span>
+            <span class="rounded-md border border-white/10 bg-surface-950/70 px-1.5 py-0.5 text-[10px] font-semibold text-slate-300">${stats.panels}칸</span>
+            <span class="rounded-md border border-indigo-400/30 bg-indigo-500/10 px-1.5 py-0.5 text-[10px] font-semibold text-indigo-200">${escapeHtml(role)}</span>
+            ${card.fullBleed ? `<span class="rounded-md border border-rose-400/40 bg-rose-500/15 px-1.5 py-0.5 text-[10px] font-bold text-rose-200">풀블리드 1칸</span>` : ""}
+            <span class="rounded-md border border-emerald-400/30 bg-emerald-500/10 px-1.5 py-0.5 text-[10px] font-semibold text-emerald-200">대사 직접 렌더</span>
+          </div>
+          <h4 class="mt-1.5 text-[13px] font-bold leading-snug text-white">${escapeHtml(card.title)}</h4>
+          <p class="mt-0.5 text-[10.5px] text-slate-500">${escapeHtml(card.id)} · ${escapeHtml(card.ratio)}</p>
+        </div>
+        ${comicPanelPreview(card)}
+      </div>
+      <p class="text-[11px] leading-relaxed text-slate-300">${escapeHtml(card.description)}</p>
+      <ul class="rounded-xl border border-white/10 bg-surface-950/60 px-2.5 py-1 text-[11px]">${lineHtml}</ul>
+      <div class="flex flex-wrap items-center gap-1.5">
+        <button type="button" onclick="copyComicPrompt('${escapeHtml(card.id)}')" class="rounded-xl bg-gradient-to-r from-sky-600 to-indigo-600 px-2.5 py-1.5 text-[11px] font-bold text-white transition hover:opacity-95">프롬프트 복사</button>
+        <button type="button" onclick="copyComicText('${escapeHtml(card.id)}')" class="rounded-xl border border-white/10 bg-surface-900 px-2.5 py-1.5 text-[11px] font-semibold text-slate-300 transition hover:bg-surface-800 hover:text-white">Text만 복사</button>
+        <button type="button" onclick="copyComicConti('${escapeHtml(card.id)}')" class="rounded-xl border border-white/10 bg-surface-900 px-2.5 py-1.5 text-[11px] font-semibold text-slate-300 transition hover:bg-surface-800 hover:text-white">콘티 복사</button>
+        <span class="ml-auto text-[10px] text-slate-500">${stats.lines}/${stats.maxLines}줄 · 말풍선 ${stats.bubbles} · 무대사 ${stats.silent}칸</span>
+      </div>
+      <p class="rounded-lg border border-white/5 bg-surface-950/40 px-2 py-1 text-[10px] leading-relaxed text-slate-400">검수 · ${escapeHtml(card.review ?? "")}</p>
+    </article>`;
+}
+
+function copyComicPrompt(cardId) {
+  const card = comicCardById(cardId);
+  if (!card) return;
+  copyText(card.body, `[${card.id}] 만화 프롬프트를 복사했습니다.`);
+}
+
+function copyComicText(cardId) {
+  const card = comicCardById(cardId);
+  if (!card) return;
+  copyText(comicTextBlock(card).join("\n"), `[${card.id}] Text 줄만 복사했습니다.`);
+}
+
+function copyComicConti(cardId) {
+  const card = comicCardById(cardId);
+  if (!card) return;
+  const head = `${card.id} · ${card.title} · ${card.template} ${card.panels.length}칸 · ${COMIC_ROLE_LABELS[card.pageRole] ?? card.pageRole}`;
+  const panels = card.panels.map(panel => {
+    const bits = [`${panel.no}. ${panel.shot}/${panel.angle}`, panel.action, panel.expression];
+    if (panel.bubble) bits.push(`말풍선 ${panel.bubble}${panel.text ? ` · "${panel.text}"` : ""}`);
+    if (panel.ui) bits.push(`UI ${panel.ui.position} · ${panel.ui.lines.join(" / ")}`);
+    if (panel.caption) bits.push(`캡션 ${panel.caption.position} · ${panel.caption.lines.join(" / ")}`);
+    if (panel.sfx) bits.push(`효과음 ${panel.sfx.position} · ${panel.sfx.text}`);
+    return bits.filter(Boolean).join(" | ");
+  }).join("\n");
+  copyText(`${head}\n${card.description}\n${panels}\n\n${card.body}`, `[${card.id}] 콘티와 프롬프트를 복사했습니다.`);
 }
 
 // ── 레퍼런스: 화풍별 접두·접미 / 애니메 캐릭터 정본 묘사 ──────────────────
@@ -2682,6 +2906,10 @@ async function importWorkspaceFile(input) {
 function renderAll() {
   if (isWorkspacePage()) {
     renderWorkspacePage();
+    return;
+  }
+  if (isComicPage()) {
+    renderComicPage();
     return;
   }
   renderPageVisibility();
