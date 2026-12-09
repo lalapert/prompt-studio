@@ -3780,7 +3780,7 @@ test('크랙은 108컷 그대로, X 업로드는 화풍·캐릭터별 신작 60�
   const source = await readFile(new URL(name, dist), 'utf8');
   const names = ['UPLOAD_PROMPT_CATALOG', 'UPLOAD_LORA_STRENGTH', 'UPLOAD_GROUPS', 'X_CHARACTER_GROUPS',
     'SEMI_HEAD', 'SEMI_TAIL', 'ROFAN_HEAD', 'ROFAN_TAIL', 'LINE_HEAD', 'PRETTY_HEAD', 'PRETTY_TAIL', 'COLOR_HEAD', 'COLOR_TAIL',
-    'X_PHOTO_HEAD', 'X_ANIME_HEAD', 'X_ANIME_TAIL', 'X_LOCK', 'X_NECK', 'X_NOTEXT', 'X_PROP',
+    'X_PHOTO_HEAD', 'X_ANIME_HEAD', 'X_ANIME_TAIL', 'X_LOCK', 'X_PROP',
     'X_SERA_DNA', 'X_RIN_DNA', 'X_SENA_DNA', 'X_AO_DNA', 'X_SION_DNA', 'X_MINTY_DNA', 'X_KIRA_DNA', 'X_NOA_DNA',
     'X_EVE_DNA', 'X_NOEL_DNA', 'X_HAYUN_DNA', 'X_DAIN_DNA', 'X_INSTA_A_DNA', 'X_INSTA_B_DNA', 'X_INSTA_C_DNA',
     'X_KAFKA_TAG', 'X_RAIDEN_TAG', 'X_MAKIMA_TAG', 'X_YOR_TAG', 'X_ARLE_TAG', 'X_JANE_TAG', 'X_FRIEREN_TAG',
@@ -3907,7 +3907,7 @@ test('크랙은 108컷 그대로, X 업로드는 화풍·캐릭터별 신작 60�
     '색연필선화': [bundle.COLOR_HEAD, bundle.COLOR_TAIL],
     '로판웹툰체': [bundle.ROFAN_HEAD, bundle.ROFAN_TAIL],
     '카라 애니메': [bundle.X_ANIME_HEAD, bundle.X_ANIME_TAIL],
-    '실사': [bundle.X_PHOTO_HEAD, 'No lettering appears anywhere in the frame.']
+    '실사': [bundle.X_PHOTO_HEAD, bundle.X_LOCK]
   };
   for (const card of x) {
     const [head, tail] = headers[card.category];
@@ -3917,7 +3917,7 @@ test('크랙은 108컷 그대로, X 업로드는 화풍·캐릭터별 신작 60�
       assert.match(card.body, /7\.5 heads tall/, `${card.id} 7.5등신 비율 가드`);
       assert.match(card.body, /natural head size/, `${card.id} 머리 확대 방지`);
     }
-    assert.match(card.body, /no text|-text|No lettering appears anywhere in the frame\./, `${card.id} 글자 배제`);
+    // v75: 목선·글자 가드 문구는 카드에서 삭제했다(검사하지 않는다).
     assert.match(card.body, /camera|the lens|frame/i, `${card.id} 카메라 문장`);
   }
   assert.deepEqual(
@@ -3927,7 +3927,7 @@ test('크랙은 108컷 그대로, X 업로드는 화풍·캐릭터별 신작 60�
   );
 
   // 6) 장면 중복 — DNA·헤더·테일·가드·카메라 템플릿을 걷어 낸 뒤 8단어 겹침과 90자 공통 구절을 본다.
-  const FIXED = names.filter(key => /^X_.*(?:DNA|TAG|NL)$/.test(key) || ['SEMI_HEAD','SEMI_TAIL','ROFAN_HEAD','ROFAN_TAIL','LINE_HEAD','PRETTY_HEAD','PRETTY_TAIL','COLOR_HEAD','COLOR_TAIL','X_PHOTO_HEAD','X_ANIME_HEAD','X_ANIME_TAIL','X_LOCK','X_NECK','X_NOTEXT','X_PROP'].includes(key)).map(key => bundle[key]);
+  const FIXED = names.filter(key => /^X_.*(?:DNA|TAG|NL)$/.test(key) || ['SEMI_HEAD','SEMI_TAIL','ROFAN_HEAD','ROFAN_TAIL','LINE_HEAD','PRETTY_HEAD','PRETTY_TAIL','COLOR_HEAD','COLOR_TAIL','X_PHOTO_HEAD','X_ANIME_HEAD','X_ANIME_TAIL','X_LOCK','X_PROP'].includes(key)).map(key => bundle[key]);
   const strip = card => {
     let text = card.body;
     for (const fixed of FIXED) text = text.split(fixed).join(' ');
@@ -4003,7 +4003,6 @@ test('크랙 엔딩 12컷은 1,005×1,490 크롭 금지 규격과 엔딩 구도 
     assert.match(card.description, /1,005×1,490/, `${card.id} 설명에 규격`);
     assert.match(card.description, /크롭 금지/, `${card.id} 설명에 크롭 금지`);
     assert.ok(card.tags.includes('엔딩') && card.tags.includes('업로드'), `${card.id} 엔딩·업로드용 태그`);
-    assert.match(card.body, /No lettering appears anywhere in the frame\./, `${card.id} 글자 배제`);
     assert.match(card.body, /Tasteful non-explicit framing, every garment stays fully in place and opaque\./, `${card.id} 잠금 문구`);
     assert.match(card.body, /upright|portrait|vertical/, `${card.id} 세로 구도 문장`);
     assert.doesNotMatch(card.body, /candlelight|window light|moonlight|moonlit/, `${card.id} v3 함정 어휘`);
