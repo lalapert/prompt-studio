@@ -211,7 +211,10 @@ const STORAGE_KEYS = {
   prompts: "sera_studio_custom_prompts_v3",
   checked: "sera_studio_checked_v2",
   adult: "sera_studio_adult_v1",
-  adultMix: "sera_studio_adult_mix_v1"
+  adultMix: "sera_studio_adult_mix_v1",
+  // 성민 님 전용 프롬프트 제작실(2026-12-09). 이 키 하나에만 저장하고 서버로 보내지 않는다.
+  // 카탈로그 직접 추가(`sera_studio_custom_prompts_v3`)와도 섞지 않는다.
+  workspace: "sera_studio_workspace_v1"
 };
 
 const WALLPAPER_PURPOSE_FILTERS = [
@@ -379,11 +382,20 @@ const state = {
   lastRandomPromptId: null,
   customModels: [],
   customPrompts: [],
-  checked: {}
+  checked: {},
+  // 성민 님 전용 제작실의 화면 상태(검색·필터·수정 중인 카드). 내용은 localStorage에서 읽는다.
+  workspace: { items: [], filter: "all", search: "", editingId: null },
+  // 제작실 레퍼런스(화풍 접두·접미 · 애니메 캐릭터 묘사)의 화면 상태
+  workspaceRef: { styleFilter: "all", charWork: "all", charSearch: "" }
 };
 
 function isWallpaperPage() {
   return state.page === "wallpaper";
+}
+
+// 성민 님 전용 프롬프트 제작실 화면인가. 카탈로그·화보와 별개의 세 번째 화면이다.
+function isWorkspacePage() {
+  return state.page === "workspace";
 }
 
 // 화보·배경화면 페이지는 전연령 40장과 성인 세트 12장을 처음부터 함께 보여 준다.
@@ -834,7 +846,9 @@ function loadState() {
   // 저장된 값이 없으면 기본 ON — 업로드·화보를 열면 성인 카드가 처음부터 함께 보인다.
   state.adultMix = readStored(STORAGE_KEYS.adultMix) !== false;
 
-  state.page = readStored(STORAGE_KEYS.page) === "wallpaper" ? "wallpaper" : "catalog";
+  const savedPage = readStored(STORAGE_KEYS.page);
+  state.page = savedPage === "wallpaper" || savedPage === "workspace" ? savedPage : "catalog";
+  state.workspace.items = readWorkspaceItems();
   const saved = readStored(isWallpaperPage() ? STORAGE_KEYS.wallpaperNavigation : STORAGE_KEYS.navigation);
   if (!saved || !Object.hasOwn(STYLE_RECIPES, saved.style)) return;
   state.style = saved.style;
@@ -890,10 +904,13 @@ const MAIN_MENU_LABELS = {
   crack: "크랙",
   postype: "포스타입",
   x: "X 업로드",
-  adult: "성인 카탈로그"
+  adult: "성인 카탈로그",
+  // 5대 메뉴 밖의 개인 화면이라 버튼에는 넣지 않고 라벨로만 쓴다.
+  workspace: "성민 님 제작실"
 };
 
 function currentMainMenu() {
+  if (isWorkspacePage()) return "workspace";
   if (isWallpaperPage()) return "wallpaper";
   if (state.style === "upload") return UPLOAD_PROMPT_CATALOG[state.section] ? state.section : "";
   if (state.adult) return "adult";
@@ -907,11 +924,15 @@ function renderMainMenu() {
   }
   const catalogLink = document.getElementById("catalog-link");
   if (catalogLink) catalogLink.setAttribute("aria-pressed", String(!active));
+  const workspaceLink = document.getElementById("workspace-link");
+  if (workspaceLink) workspaceLink.setAttribute("aria-pressed", String(active === "workspace"));
   const activeLabel = document.getElementById("main-menu-active-label");
   if (activeLabel) activeLabel.textContent = MAIN_MENU_LABELS[active] ?? "일반 화풍 카탈로그";
 }
 
 function openMainMenu(id) {
+  // 제작실에서 5대 메뉴를 누르면 카탈로그로 돌아간 뒤 그 화면을 연다.
+  if (isWorkspacePage()) leaveWorkspace();
   if (id === "wallpaper") {
     // 5대 메뉴의 화보 버튼은 전연령 40장 + 성인 세트 12장을 함께 연다(성인 포함 기본 ON).
     if (!isWallpaperPage()) setPage("wallpaper");
@@ -1934,7 +1955,569 @@ function escapeHtml(str) {
   return String(str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 }
 
+// ── 성민 님 전용 프롬프트 제작실 (2026-12-09) ──────────────────────────────────
+// 성민 님 지시: "사이트에 내 전용 프롬포트 제작실 만들라고 지시해. 내가 만드는거야.
+// 그거는 자료가 있으면, 니들이 절대 손대지말고, 보지도 마라고 전달해."
+// - 저장은 이 브라우저의 localStorage(`sera_studio_workspace_v1`) 하나뿐이다(서버 전송 0).
+// - 카탈로그 데이터(`src/prompts*.js`)·카탈로그 직접 추가와도 완전히 분리한다.
+// - 비서·AI 전원은 이 화면의 저장 내용을 열람·수정·참고하지 않는다(PROMPT_WRITING_RULES.md §20).
+//   코드는 스키마와 화면만 다룬다.
+
+function readWorkspaceItems() {
+  const stored = readStored(STORAGE_KEYS.workspace);
+  const list = Array.isArray(stored) ? stored : Array.isArray(stored?.items) ? stored.items : [];
+  return list
+    .filter(item => item && typeof item === "object" && typeof item.body === "string")
+    .map(normalizeWorkspaceItem);
+}
+
+function newWorkspaceId() {
+  return "WS-" + crypto.randomUUID();
+}
+
+// 불러오기·저장 어느 쪽으로 들어와도 같은 모양으로 맞춘다. id는 화면 속성에 들어가므로
+// 안전한 문자만 남기고, 값이 비었거나 겹치면 새로 만든다.
+function normalizeWorkspaceItem(item) {
+  const now = new Date().toISOString();
+  const id = typeof item.id === "string" && /^[A-Za-z0-9_-]{1,64}$/.test(item.id) ? item.id : newWorkspaceId();
+  return {
+    id,
+    title: String(item.title ?? "").slice(0, 120),
+    category: String(item.category ?? "").slice(0, 60),
+    tags: Array.isArray(item.tags) ? item.tags.map(tag => String(tag)).slice(0, 20) : [],
+    memo: String(item.memo ?? ""),
+    body: String(item.body ?? ""),
+    createdAt: typeof item.createdAt === "string" ? item.createdAt : now,
+    updatedAt: typeof item.updatedAt === "string" ? item.updatedAt : now
+  };
+}
+
+function writeWorkspaceItems(items) {
+  if (!writeStored(STORAGE_KEYS.workspace, {
+    app: "prompt-studio-workspace",
+    owner: "성민 님 전용",
+    version: 1,
+    updatedAt: new Date().toISOString(),
+    items
+  })) return false;
+  state.workspace.items = items;
+  return true;
+}
+
+function workspaceItem(id) {
+  return state.workspace.items.find(item => item.id === id);
+}
+
+function formatWorkspaceTime(value) {
+  const date = new Date(value);
+  if (Number.isNaN(date.getTime())) return "";
+  const pad = number => String(number).padStart(2, "0");
+  return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())} ${pad(date.getHours())}:${pad(date.getMinutes())}`;
+}
+
+// 카탈로그 DOM과 제작실 DOM을 화면 상태에 맞춰 가른다. 제작실에서는 카탈로그용 사이드바를 감춘다.
+function renderPageVisibility() {
+  const workspace = isWorkspacePage();
+  const catalog = document.getElementById("catalog-page");
+  if (catalog) catalog.hidden = workspace;
+  const page = document.getElementById("workspace-page");
+  if (page) page.hidden = !workspace;
+  const sidebar = document.getElementById("sidebar");
+  if (sidebar) sidebar.classList.toggle("hidden", workspace);
+  const backdrop = document.getElementById("sidebar-backdrop");
+  if (backdrop) backdrop.classList.add("hidden");
+  document.body.classList.toggle("page-workspace", workspace);
+}
+
+function openWorkspace() {
+  if (isWorkspacePage()) return;
+  // 돌아올 자리를 남긴다(카탈로그·화보 어느 쪽에서 왔든 그대로 돌아간다).
+  state.catalogReturn = { page: isWallpaperPage() ? "wallpaper" : "catalog", style: state.style, section: state.section };
+  writeStored(STORAGE_KEYS.catalogReturn, state.catalogReturn);
+  state.page = "workspace";
+  writeStored(STORAGE_KEYS.page, "workspace");
+  state.workspace.filter = "all";
+  state.workspace.search = "";
+  state.workspace.editingId = null;
+  renderAll();
+  window.scrollTo({ top: 0 });
+}
+
+function leaveWorkspace() {
+  if (!isWorkspacePage()) return;
+  const back = readStored(STORAGE_KEYS.catalogReturn);
+  const saved = back && Object.hasOwn(STYLE_RECIPES, back.style) ? back : null;
+  state.page = saved?.page === "wallpaper" ? "wallpaper" : "catalog";
+  writeStored(STORAGE_KEYS.page, state.page);
+  if (saved) {
+    state.style = saved.style;
+    state.section = saved.section;
+  }
+  state.filter = "all";
+  state.workspace.editingId = null;
+  const form = document.getElementById("workspace-form");
+  if (form) form.hidden = true;
+}
+
+function toggleWorkspace() {
+  if (isWorkspacePage()) leaveWorkspace();
+  else openWorkspace();
+  renderAll();
+  window.scrollTo({ top: 0 });
+}
+
+function renderWorkspacePage() {
+  renderPageVisibility();
+  renderMainMenu();
+  const mobileLabel = document.getElementById("mobile-active-label");
+  if (mobileLabel) mobileLabel.textContent = "성민 님 제작실 · 개인 저장 전용";
+  renderWorkspace();
+  renderWorkspaceReference();
+}
+
+// ── 레퍼런스: 화풍별 접두·접미 / 애니메 캐릭터 정본 묘사 ──────────────────
+// 데이터는 `src/studio-reference.js`(생성기 `scripts/generate-studio-reference.mjs`)이다.
+// 모든 문장은 카탈로그 카드 본문에서 그대로 뽑은 것이라, 여기서 새로 쓰지 않는다.
+function styleAsset(id) {
+  return (typeof STUDIO_STYLE_ASSETS === "undefined" ? [] : STUDIO_STYLE_ASSETS).find(asset => asset.id === id);
+}
+
+function characterAsset(key) {
+  return (typeof STUDIO_CHARACTER_DNA === "undefined" ? [] : STUDIO_CHARACTER_DNA).find(entry => entry.key === key);
+}
+
+function renderWorkspaceReference() {
+  renderStyleAssets();
+  renderCharacterAssets();
+}
+
+function renderStyleAssets() {
+  if (typeof STUDIO_STYLE_ASSETS === "undefined") return;
+  const assets = STUDIO_STYLE_ASSETS;
+  const filter = state.workspaceRef.styleFilter;
+  const visible = filter === "all" ? assets : assets.filter(asset => asset.id === filter);
+  const count = document.getElementById("workspace-style-count");
+  if (count) count.textContent = `${visible.length}개 화풍 · ${assets.reduce((sum, asset) => sum + asset.cards, 0).toLocaleString()}컷 기준`;
+
+  const pills = document.getElementById("workspace-style-pills");
+  if (pills) {
+    const items = [{ id: "all", label: `전체 (${assets.length})` },
+      ...assets.map(asset => ({ id: asset.id, label: asset.style }))];
+    pills.innerHTML = items.map(item => `
+      <button type="button" onclick="setStyleAssetFilter('${escapeHtml(item.id)}')"
+        class="rounded-xl border px-2.5 py-1 text-[11px] font-semibold transition ${filter === item.id ? 'border-indigo-500 bg-indigo-600/30 text-white' : 'border-white/10 bg-surface-900 text-slate-300 hover:bg-surface-800 hover:text-white'}">
+        ${escapeHtml(item.label)}
+      </button>
+    `).join("");
+  }
+
+  const grid = document.getElementById("workspace-style-cards");
+  if (!grid) return;
+  grid.innerHTML = visible.map(asset => `
+    <article data-style-asset="${escapeHtml(asset.id)}" class="flex flex-col gap-2 rounded-2xl border border-indigo-500/20 bg-surface-950/60 p-3.5">
+      <div class="flex items-start justify-between gap-2">
+        <div class="min-w-0">
+          <h4 class="text-sm font-bold leading-snug text-white">${escapeHtml(asset.style)}</h4>
+          <p class="mt-0.5 text-[11px] leading-relaxed text-slate-400">${escapeHtml(asset.model)}</p>
+        </div>
+        <span class="shrink-0 rounded-md border border-indigo-400/30 bg-indigo-500/10 px-1.5 py-0.5 text-[10px] font-bold text-indigo-200">적용 ${Math.round(asset.coverage * 100)}%</span>
+      </div>
+      <div class="rounded-xl border border-indigo-500/25 bg-indigo-950/20 p-2.5">
+        <div class="flex items-center justify-between gap-2">
+          <span class="text-[11px] font-bold text-indigo-200">접두 · 맨 앞</span>
+          <div class="flex shrink-0 items-center gap-1.5">
+            <button type="button" onclick="copyStyleAsset('${escapeHtml(asset.id)}', 'prefix')" class="rounded-lg bg-white/10 px-2 py-1 text-[10px] font-semibold text-white transition hover:bg-indigo-600">접두 복사</button>
+            <button type="button" onclick="insertStyleAsset('${escapeHtml(asset.id)}', 'prefix')" class="rounded-lg bg-white/5 px-2 py-1 text-[10px] font-semibold text-slate-300 transition hover:bg-surface-800 hover:text-white">입력창에 넣기</button>
+          </div>
+        </div>
+        <p class="mt-1 select-all whitespace-pre-wrap break-words font-mono text-[11px] leading-relaxed text-slate-200">${escapeHtml(asset.prefix)}</p>
+      </div>
+      <div class="rounded-xl border border-indigo-500/25 bg-indigo-950/20 p-2.5">
+        <div class="flex items-center justify-between gap-2">
+          <span class="text-[11px] font-bold text-indigo-200">접미 · 장면 뒤</span>
+          <div class="flex shrink-0 items-center gap-1.5">
+            <button type="button" onclick="copyStyleAsset('${escapeHtml(asset.id)}', 'suffix')" class="rounded-lg bg-white/10 px-2 py-1 text-[10px] font-semibold text-white transition hover:bg-indigo-600">접미 복사</button>
+            <button type="button" onclick="insertStyleAsset('${escapeHtml(asset.id)}', 'suffix')" class="rounded-lg bg-white/5 px-2 py-1 text-[10px] font-semibold text-slate-300 transition hover:bg-surface-800 hover:text-white">입력창에 넣기</button>
+          </div>
+        </div>
+        <p class="mt-1 select-all whitespace-pre-wrap break-words font-mono text-[11px] leading-relaxed text-slate-200">${escapeHtml(asset.suffix)}</p>
+      </div>
+      <p class="text-[11px] leading-relaxed text-slate-400"><b class="text-slate-200">LoRA</b> · ${escapeHtml(asset.lora)}</p>
+      <p class="text-[11px] leading-relaxed text-slate-400"><b class="text-slate-200">비율</b> · ${escapeHtml(asset.ratio)}</p>
+      <p class="text-[10.5px] leading-relaxed text-slate-500">${escapeHtml(asset.note)}</p>
+    </article>
+  `).join("");
+}
+
+function renderCharacterAssets() {
+  if (typeof STUDIO_CHARACTER_DNA === "undefined") return;
+  const all = STUDIO_CHARACTER_DNA;
+  const works = [...new Set(all.map(entry => entry.work))].sort((a, b) => a.localeCompare(b, "ko"));
+  const select = document.getElementById("workspace-char-work");
+  if (select) {
+    const value = state.workspaceRef.charWork;
+    select.innerHTML = [`<option value="all">전체 작품 (${all.length})</option>`,
+      ...works.map(work => `<option value="${escapeHtml(work)}">${escapeHtml(work)} (${all.filter(entry => entry.work === work).length})</option>`)].join("");
+    select.value = works.includes(value) ? value : "all";
+    if (select.value !== value) state.workspaceRef.charWork = "all";
+  }
+  const term = state.workspaceRef.charSearch.trim().toLowerCase();
+  const visible = all.filter(entry => {
+    if (state.workspaceRef.charWork !== "all" && entry.work !== state.workspaceRef.charWork) return false;
+    if (!term) return true;
+    return `${entry.name} ${entry.key} ${entry.work} ${entry.dna}`.toLowerCase().includes(term);
+  });
+  const count = document.getElementById("workspace-char-count");
+  if (count) count.textContent = `${visible.length} / ${all.length}명`;
+  const grid = document.getElementById("workspace-char-cards");
+  if (!grid) return;
+  if (!visible.length) {
+    grid.innerHTML = `<div class="xl:col-span-2 rounded-2xl border border-white/10 bg-surface-900 p-8 text-center text-sm text-slate-400">조건에 맞는 캐릭터가 없습니다.</div>`;
+    return;
+  }
+  grid.innerHTML = visible.map(entry => `
+    <article data-character-key="${escapeHtml(entry.key)}" class="flex flex-col gap-2 rounded-2xl border border-emerald-500/20 bg-surface-950/60 p-3.5">
+      <div class="flex items-start justify-between gap-2">
+        <div class="min-w-0">
+          <h4 class="text-sm font-bold text-white">${escapeHtml(entry.name)}</h4>
+          <p class="mt-0.5 text-[11px] text-slate-400">${escapeHtml(entry.work)} · ${escapeHtml(entry.kind)} · ${entry.cards}컷</p>
+        </div>
+        <div class="flex shrink-0 items-center gap-1.5">
+          <button type="button" onclick="copyCharacterDna('${escapeHtml(entry.key)}')" class="rounded-lg bg-white/10 px-2.5 py-1 text-[10px] font-semibold text-white transition hover:bg-emerald-600">복사</button>
+          <button type="button" onclick="insertCharacterDna('${escapeHtml(entry.key)}')" class="rounded-lg bg-white/5 px-2 py-1 text-[10px] font-semibold text-slate-300 transition hover:bg-surface-800 hover:text-white">입력창에 넣기</button>
+        </div>
+      </div>
+      <p class="select-all whitespace-pre-wrap break-words font-mono text-[11px] leading-relaxed text-slate-200">${escapeHtml(entry.dna)}</p>
+    </article>
+  `).join("");
+}
+
+function setStyleAssetFilter(id) {
+  state.workspaceRef.styleFilter = id;
+  renderStyleAssets();
+}
+
+function handleCharacterSearch(value) {
+  state.workspaceRef.charSearch = value;
+  renderCharacterAssets();
+}
+
+function setCharacterWork(value) {
+  state.workspaceRef.charWork = value;
+  renderCharacterAssets();
+}
+
+function copyStyleAsset(id, part) {
+  const asset = styleAsset(id);
+  const text = asset?.[part];
+  if (!text) return;
+  copyText(text, `[${asset.style}] ${part === "prefix" ? "접두" : "접미"}가 복사되었습니다!`);
+}
+
+function copyCharacterDna(key) {
+  const entry = characterAsset(key);
+  if (!entry) return;
+  copyText(entry.dna, `[${entry.name}] 정본 묘사가 복사되었습니다!`);
+}
+
+// 작성 폼이 닫혀 있으면 열고, 본문 입력창을 돌려준다.
+function workspaceBodyField() {
+  const form = document.getElementById("workspace-form");
+  if (form && form.hidden) openWorkspaceForm();
+  return document.getElementById("ws-body");
+}
+
+function insertIntoWorkspaceBody(text, position = "end") {
+  const field = workspaceBodyField();
+  if (!field || !text) return;
+  const current = field.value.trim();
+  let value;
+  if (position === "start") {
+    value = current.startsWith(text.trim()) ? current : `${text}${current}`;
+  } else {
+    value = !current ? text : current.endsWith(text.trim()) ? current : `${current} ${text}`;
+  }
+  field.value = value;
+  field.scrollIntoView({ block: "center" });
+  field.focus();
+  field.selectionStart = field.selectionEnd = value.length;
+  showToast("작성 입력창에 넣었습니다.");
+}
+
+function insertStyleAsset(id, part) {
+  const asset = styleAsset(id);
+  if (!asset) return;
+  insertIntoWorkspaceBody(asset[part], part === "prefix" ? "start" : "end");
+}
+
+function insertCharacterDna(key) {
+  const entry = characterAsset(key);
+  if (!entry) return;
+  insertIntoWorkspaceBody(entry.dna, "end");
+}
+
+function renderWorkspace() {
+  const items = state.workspace.items;
+  const term = state.workspace.search.trim().toLowerCase();
+  const categories = [...new Set(items.map(item => item.category.trim()).filter(Boolean))];
+  if (state.workspace.filter.startsWith("cat:") && !categories.includes(state.workspace.filter.slice(4))) {
+    state.workspace.filter = "all";
+  }
+  const visible = items
+    .filter(item => {
+      if (state.workspace.filter.startsWith("cat:") && item.category.trim() !== state.workspace.filter.slice(4)) return false;
+      if (!term) return true;
+      const hay = `${item.title} ${item.category} ${item.tags.join(" ")} ${item.memo} ${item.body}`.toLowerCase();
+      return hay.includes(term);
+    })
+    .sort((a, b) => String(b.updatedAt).localeCompare(String(a.updatedAt)));
+
+  const count = document.getElementById("workspace-count");
+  if (count) count.textContent = items.length === visible.length ? `${visible.length}개` : `${visible.length}개 / 전체 ${items.length}개`;
+
+  const pills = [
+    { id: "all", label: `전체 (${items.length})` },
+    ...categories.map(category => ({
+      id: "cat:" + category,
+      label: `${category} (${items.filter(item => item.category.trim() === category).length})`
+    }))
+  ];
+  const pillsBox = document.getElementById("workspace-filter-pills");
+  if (pillsBox) {
+    pillsBox.innerHTML = pills.length > 1 ? pills.map(pill => `
+      <button type="button" onclick="setWorkspaceFilter('${escapeHtml(pill.id)}')"
+        class="rounded-xl border px-3 py-1.5 text-xs font-semibold transition ${state.workspace.filter === pill.id ? 'border-fuchsia-500 bg-fuchsia-600/30 text-white' : 'border-white/10 bg-surface-900 text-slate-300 hover:bg-surface-800 hover:text-white'}">
+        ${escapeHtml(pill.label)}
+      </button>
+    `).join("") : "";
+  }
+
+  const search = document.getElementById("workspace-search");
+  if (search && search.value !== state.workspace.search) search.value = state.workspace.search;
+  const clearSearch = document.getElementById("workspace-clear-search");
+  if (clearSearch) clearSearch.classList.toggle("hidden", !state.workspace.search.trim());
+
+  const grid = document.getElementById("workspace-grid");
+  if (!grid) return;
+  if (!items.length) {
+    grid.innerHTML = `<div class="xl:col-span-2 rounded-2xl border border-white/10 bg-surface-900 p-10 text-center text-sm text-slate-400">
+      아직 저장한 프롬프트가 없습니다. <button type="button" onclick="openWorkspaceForm()" class="rounded-lg bg-fuchsia-600 px-2.5 py-1 text-xs font-semibold text-white transition hover:bg-fuchsia-500">+ 새 프롬프트</button>로 첫 프롬프트를 만드세요.
+    </div>`;
+    return;
+  }
+  if (!visible.length) {
+    grid.innerHTML = `<div class="xl:col-span-2 rounded-2xl border border-white/10 bg-surface-900 p-10 text-center text-sm text-slate-400">검색 조건에 맞는 프롬프트가 없습니다.</div>`;
+    return;
+  }
+  grid.innerHTML = visible.map(renderWorkspaceCard).join("");
+}
+
+function renderWorkspaceCard(item) {
+  const tags = item.tags ?? [];
+  return `
+    <article data-workspace-id="${escapeHtml(item.id)}" class="flex flex-col justify-between rounded-2xl border border-fuchsia-500/20 bg-surface-900/90 p-4 transition-all hover:border-fuchsia-400/40">
+      <div>
+        <div class="mb-2.5 flex items-start justify-between gap-2">
+          <div class="min-w-0">
+            <div class="mb-1 flex flex-wrap items-center gap-1.5">
+              ${item.category ? `<span class="rounded-md border border-fuchsia-400/30 bg-fuchsia-500/15 px-1.5 py-0.5 text-[10px] font-bold text-fuchsia-200">${escapeHtml(item.category)}</span>` : ""}
+              <span class="rounded-md bg-surface-800 px-1.5 py-0.5 text-[10px] text-slate-400">내 제작</span>
+            </div>
+            <h4 class="text-sm font-bold leading-snug text-white">${escapeHtml(item.title || "(제목 없음)")}</h4>
+          </div>
+          <div class="flex shrink-0 items-center gap-1.5">
+            <button type="button" onclick="copyWorkspacePrompt('${escapeHtml(item.id)}')"
+              class="rounded-xl bg-white/10 px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-fuchsia-600">복사</button>
+            <button type="button" onclick="openWorkspaceForm('${escapeHtml(item.id)}')"
+              class="rounded-xl bg-white/5 px-2.5 py-1.5 text-xs font-semibold text-slate-300 transition hover:bg-surface-800 hover:text-white">수정</button>
+            <button type="button" onclick="deleteWorkspacePrompt('${escapeHtml(item.id)}')"
+              class="rounded-xl bg-white/5 px-2.5 py-1.5 text-xs text-slate-400 transition hover:bg-red-600/80 hover:text-white">삭제</button>
+          </div>
+        </div>
+        ${item.memo ? `<p class="mb-2 whitespace-pre-wrap text-xs leading-relaxed text-slate-400">${escapeHtml(item.memo)}</p>` : ""}
+        <div class="prompt-box max-h-40 overflow-y-auto rounded-xl border border-white/5 bg-surface-950 p-3">
+          <p class="select-all whitespace-pre-wrap font-mono text-[11px] leading-relaxed text-slate-300">${escapeHtml(item.body)}</p>
+        </div>
+      </div>
+      <div class="mt-2.5 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-400">
+        <div class="flex flex-wrap gap-1">${tags.map(tag => `<span class="rounded bg-surface-850 px-1.5 py-0.5 text-[10px]">#${escapeHtml(tag)}</span>`).join("")}</div>
+        <span class="text-[10px] text-slate-500">수정 ${escapeHtml(formatWorkspaceTime(item.updatedAt))}</span>
+      </div>
+    </article>
+  `;
+}
+
+function openWorkspaceForm(id = null) {
+  const item = id ? workspaceItem(id) : null;
+  state.workspace.editingId = item ? item.id : null;
+  const form = document.getElementById("workspace-form");
+  if (!form) return;
+  document.getElementById("workspace-form-title").textContent = item ? "프롬프트 수정" : "새 프롬프트 작성";
+  document.getElementById("workspace-save-btn").textContent = item ? "수정 저장" : "저장";
+  document.getElementById("ws-title").value = item?.title ?? "";
+  document.getElementById("ws-category").value = item?.category ?? "";
+  document.getElementById("ws-tags").value = (item?.tags ?? []).join(", ");
+  document.getElementById("ws-memo").value = item?.memo ?? "";
+  document.getElementById("ws-body").value = item?.body ?? "";
+  form.hidden = false;
+  form.scrollIntoView({ block: "nearest" });
+  document.getElementById("ws-title").focus();
+}
+
+function closeWorkspaceForm() {
+  state.workspace.editingId = null;
+  const form = document.getElementById("workspace-form");
+  if (!form) return;
+  form.hidden = true;
+  form.reset();
+}
+
+function saveWorkspacePrompt(event) {
+  event.preventDefault();
+  const title = document.getElementById("ws-title").value.trim();
+  const body = document.getElementById("ws-body").value.trim();
+  if (!title || !body) {
+    showToast("제목과 프롬프트 본문을 입력해 주세요.");
+    return;
+  }
+  const category = document.getElementById("ws-category").value.trim();
+  const tags = document.getElementById("ws-tags").value.split(",").map(tag => tag.trim()).filter(Boolean);
+  const memo = document.getElementById("ws-memo").value.trim();
+  const now = new Date().toISOString();
+  const editing = workspaceItem(state.workspace.editingId);
+  const items = editing
+    ? state.workspace.items.map(item => item.id === editing.id
+      ? { ...item, title, category, tags, memo, body, updatedAt: now }
+      : item)
+    : [{ id: newWorkspaceId(), title, category, tags, memo, body, createdAt: now, updatedAt: now }, ...state.workspace.items];
+  if (!writeWorkspaceItems(items)) return;
+  closeWorkspaceForm();
+  state.workspace.filter = "all";
+  state.workspace.search = "";
+  renderWorkspace();
+  showToast(editing ? "프롬프트를 수정했습니다." : "내 제작실에 저장했습니다.");
+}
+
+function copyWorkspacePrompt(id) {
+  const item = workspaceItem(id);
+  if (!item) return;
+  copyText(item.body, `[${item.title || "내 프롬프트"}] 복사되었습니다!`);
+}
+
+function deleteWorkspacePrompt(id) {
+  const item = workspaceItem(id);
+  if (!item) return;
+  if (!window.confirm(`'${item.title || "(제목 없음)"}' 프롬프트를 삭제할까요? 삭제한 프롬프트는 되돌릴 수 없습니다.`)) return;
+  const items = state.workspace.items.filter(entry => entry.id !== id);
+  if (!writeWorkspaceItems(items)) return;
+  if (state.workspace.editingId === id) closeWorkspaceForm();
+  renderWorkspace();
+  showToast("프롬프트를 삭제했습니다.");
+}
+
+function handleWorkspaceSearch(value) {
+  state.workspace.search = value;
+  renderWorkspace();
+}
+
+function clearWorkspaceSearch() {
+  state.workspace.search = "";
+  renderWorkspace();
+  document.getElementById("workspace-search").focus();
+}
+
+function setWorkspaceFilter(id) {
+  state.workspace.filter = id;
+  renderWorkspace();
+}
+
+function exportWorkspace() {
+  const items = state.workspace.items;
+  if (!items.length) {
+    showToast("내보낼 프롬프트가 없습니다.");
+    return;
+  }
+  const payload = {
+    app: "prompt-studio-workspace",
+    owner: "성민 님 전용",
+    version: 1,
+    exportedAt: new Date().toISOString(),
+    items
+  };
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json;charset=utf-8" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = `seongmin_prompt_workshop_${new Date().toISOString().slice(0, 10)}.json`;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+  showToast(`${items.length}개 프롬프트를 JSON으로 저장했습니다.`);
+}
+
+function pickWorkspaceFile() {
+  document.getElementById("workspace-import-file").click();
+}
+
+async function importWorkspaceFile(input) {
+  const file = input?.files?.[0];
+  if (!file) return;
+  let parsed;
+  try {
+    parsed = JSON.parse(await file.text());
+  } catch {
+    input.value = "";
+    showToast("JSON 파일을 읽지 못했습니다.");
+    return;
+  }
+  const list = Array.isArray(parsed) ? parsed : Array.isArray(parsed?.items) ? parsed.items : null;
+  if (!list) {
+    input.value = "";
+    showToast("이 파일에는 제작실 프롬프트가 없습니다.");
+    return;
+  }
+  const seen = new Set(state.workspace.items.map(item => `${item.title.trim()}\n${item.body.trim()}`));
+  const ids = new Set(state.workspace.items.map(item => item.id));
+  const added = [];
+  let duplicate = 0;
+  let invalid = 0;
+  for (const raw of list) {
+    if (!raw || typeof raw !== "object" || typeof raw.body !== "string" || !raw.body.trim()) {
+      invalid += 1;
+      continue;
+    }
+    const title = String(raw.title ?? "").trim();
+    const key = `${title}\n${raw.body.trim()}`;
+    if (seen.has(key)) {
+      duplicate += 1;
+      continue;
+    }
+    const item = normalizeWorkspaceItem({ ...raw, title: title || "(제목 없음)" });
+    if (ids.has(item.id)) item.id = newWorkspaceId();
+    seen.add(key);
+    ids.add(item.id);
+    added.push(item);
+  }
+  input.value = "";
+  if (!added.length) {
+    showToast(duplicate ? `이미 있는 프롬프트 ${duplicate}개라 새로 넣을 것이 없습니다.` : "불러올 프롬프트가 없습니다.");
+    return;
+  }
+  if (!writeWorkspaceItems([...added, ...state.workspace.items])) return;
+  state.workspace.filter = "all";
+  state.workspace.search = "";
+  renderWorkspace();
+  const skipped = [duplicate ? `이미 있어 건너뜀 ${duplicate}개` : "", invalid ? `형식이 맞지 않아 건너뜀 ${invalid}개` : ""].filter(Boolean).join(" · ");
+  showToast(`${added.length}개를 불러왔습니다.${skipped ? ` (${skipped})` : ""}`);
+}
+
 function renderAll() {
+  if (isWorkspacePage()) {
+    renderWorkspacePage();
+    return;
+  }
+  renderPageVisibility();
   const visibleStyles = getVisibleStyles();
   const navMap = isWallpaperPage() ? state.lastWallpaperSections : state.lastSections;
   if (!visibleStyles.includes(state.style) && !isUploadMenu()) {
@@ -1979,5 +2562,9 @@ window.addEventListener("storage", event => {
     state.customPrompts = readPrompts();
     state.customModels = readModels();
     renderAll();
+  } else if (event.key === STORAGE_KEYS.workspace) {
+    // 다른 탭에서 제작실을 고쳤을 때만 다시 그린다(화면 내용은 읽지 않고 항목만 맞춘다).
+    state.workspace.items = readWorkspaceItems();
+    if (isWorkspacePage()) renderWorkspace();
   }
 });
