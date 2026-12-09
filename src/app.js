@@ -45,13 +45,14 @@ const SECTIONS = {
         tip: "SENA01은 참고 컷의 레몬 소다와 코스터 장면입니다. 카드 본문 전체를 다크니스 워크플로의 Positive에 붙이세요."
       }
     },
+    gaon: { title: "가온 (GAON)", summary: "다크 체스넛 웨이브 · 헤이즐 그린 · 차분한 타입" },
     others: { title: "Others (반실사)", summary: "다른 인물 · SERA LoRA OFF" }
-  },
-  korean: {
+  },  korean: {
     others: { title: "Others", summary: "한국인 모델 · 35mm 직광 플래시 & 서울 스트릿 에디토리얼" }
   },
   lineart: {
     ...LINEART_ACTORS,
+    noeul: { title: "노을 (NOEUL)", summary: "코퍼 오렌지 울프컷 · 앰버 · 버닝오렌지 포인트 스트릿 댄서" },
     others: { title: "Others (선화)", summary: "원색 팝아트 포인트 · 다른 인물" }
   },
   prettyline: {
@@ -66,6 +67,7 @@ const SECTIONS = {
       tip: "베라 전용 화이트 3색 선화 프롬프트입니다. 마스터피스 0.9 / 멜랑콜리 0.8 / 모치즈키 0.7 · 2:3 (1.0 MP) 세팅에 맞춰져 있습니다."
     },
     kira: { title: "키라 (KIRA)", summary: "흑발 롱보브와 실버 이너컬러 · 크림슨 포인트" },
+    sein: { title: "세인 (SEIN)", summary: "흑발 롱스트레이트 · 실버 그레이 · 프러시안 블루 포인트" },
     random: { title: "랜덤 캐릭터", summary: "화이트 배경 3색 선화 · 다양한 헤어/포인트 컬러 조합" }
   },
   cinematic: {
@@ -77,6 +79,8 @@ const SECTIONS = {
   colorline: {
     dain: { title: "다인 (DAIN)", summary: "색연필선화 · 도예 공방 · 일상 화보" },
     hayun: { title: "하윤 (HAYUN)", summary: "색연필선화 · 연한 밀색 롱헤어 · 코랄 포인트 일상 화보" },
+    yuha: { title: "유하 (YUHA)", summary: "색연필선화 · 애쉬브라운 포니테일 · 앰버 포인트" },
+    mireu: { title: "미르 (MIREU)", summary: "색연필선화 · 블랙 허쉬컷 · 딥틸 포인트" },
     makima: {
       title: "마키마 (MAKIMA)",
       summary: "붉은 브레이드 · 고리 눈 · 일상 5컷",
@@ -99,12 +103,22 @@ const SECTIONS = {
       title: "노엘 (NOEL)",
       summary: "플래티넘 실버 컬 · 회록 눈 · 로판웹툰체 일상 8컷",
       tip: "협업 TASK-04 일반 로판 일상 2컷과 TASK-10 6컷, 합계 8컷입니다. `@irt_5433` 헤더·테일과 잠금 문구를 그대로 쓰고, 성인 카드는 성인 모드에서 봅니다."
-    }
+    },
+    risa: { title: "리사 (RISA)", summary: "애쉬블론드 크라운 브레이드 · 페일 그린 · 과부 후작부인" },
+    arin: { title: "아린 (ARIN)", summary: "오번 사이드 브레이드 · 그레이 · 기사 가문의 딸" }
   },
 };
 
 const WORK_STYLES = ["cinematic", "anime"];
-const NEW_WORK_TARGET = "new-work";
+
+// 성인 카탈로그에만 있는 OC(v76). 일반 모드에서는 카드가 없으므로 메뉴에서 숨긴다.
+const ADULT_ONLY_SECTIONS = {
+  semireal: ["gaon"],
+  lineart: ["noeul"],
+  prettyline: ["sein"],
+  colorline: ["yuha", "mireu"],
+  rofan: ["risa", "arin"]
+};const NEW_WORK_TARGET = "new-work";
 
 // ── 카라 애니메(v73) 확장 카드 병합 ─────────────────────────────────────────────
 // 하리 님 지시(2026-12-09): 카라 애니메 캐릭터 전원 20컷 이상 + 성인(19+) 10컷 이상 + 인물 추가.
@@ -127,6 +141,21 @@ mergeAnimeWorks(ADULT_WORK_CATALOG, ANIME_V73_ADULT_WORKS);
 // 생성기를 다시 돌려도 이 배치가 지워지지 않는다.
 mergeAnimeWorks(WORK_CATALOG, ANIME_V75_WORKS);
 mergeAnimeWorks(ADULT_WORK_CATALOG, ANIME_V75_ADULT_WORKS);
+
+// ── 성인 OC(v76) 확장 카드 병합 ─────────────────────────────────────────────
+// 하리 님 지시(2026-12-09): 성인 OC 컷 대량 추가. 루나(@kimhwasu7)가 맡는 12명(세라·린·세나·아오·시온·
+// 민티·베라·노아·이브·노엘·다인·하윤)과 겹치지 않도록 `src/prompts-oc-v76.js`에 신규 OC 7명 + 키라 12컷을
+// 따로 두고, 화풍별 캐릭터 배열 끝에 합친다. 카드 ID는 `V76-<캐릭터><번호>`이다.
+function mergeOcAdult(target, extra) {
+  for (const [style, group] of Object.entries(extra)) {
+    target[style] ??= {};
+    for (const [character, cards] of Object.entries(group)) {
+      target[style][character] ??= [];
+      target[style][character].push(...cards);
+    }
+  }
+}
+mergeOcAdult(ADULT_PROMPT_CATALOG, OC_V76_ADULT);
 
 const WORKS_BY_ID = Object.fromEntries(WORK_CATALOG.map(work => [workId(work.title), work]));
 const ADULT_WORKS_BY_ID = Object.fromEntries(ADULT_WORK_CATALOG.map(work => [workId(work.title), work]));
@@ -407,6 +436,7 @@ const X_STYLE_IDS = X_STYLES.map(([id]) => id);
 // 카드 DNA의 캐릭터 태그를 그대로 슬러그로 쓴다(이름을 지어내지 않는다).
 const X_CHAR_KOREAN = {
   sera: "세라", rin: "린", sena: "세나", ao: "아오", sion: "시온", minty: "민티", kira: "키라",
+  gaon: "가온", noeul: "노을", sein: "세인", yuha: "유하", mireu: "미르", risa: "리사", arin: "아린",
   noa: "노아", vera: "베라", hayun: "하윤", dain: "다인", eve: "이브", noel: "노엘",
   insta: "인스타 실사",
   others: "기타 모델", random: "랜덤 캐릭터", daily: "한국인 실사 일상",
@@ -732,7 +762,9 @@ function getSections(style, includeOtherStyles = false) {
   const base = adultOnly
     ? Object.fromEntries(Object.entries(SECTIONS[style] ?? {}).filter(([id]) =>
       ADULT_PROMPT_CATALOG[style]?.[id]?.length || hasCustomPrompts(style, id)))
-    : SECTIONS[style] ?? {};
+    // v76 신규 성인 전용 OC는 일반 모드 메뉴에 빈 탭으로 서지 않는다.
+    : Object.fromEntries(Object.entries(SECTIONS[style] ?? {}).filter(([id]) =>
+      !ADULT_ONLY_SECTIONS[style]?.includes(id) || PROMPT_CATALOG[style]?.[id]?.length || hasCustomPrompts(style, id)));
   if (!WORK_STYLES.includes(style)) return base;
 
   const sections = { ...base };

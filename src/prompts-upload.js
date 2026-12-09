@@ -1182,7 +1182,7 @@ const UPLOAD_X_CARDS = [
     "ratio": "2:3 (1024×1536)",
     "tags": ["업로드", "X", "실사", "인스타", "성인", "유혹구도", "L5", "호텔", "시트"],
     "adult": true,
-    "body": `${X_PHOTO_HEAD} ${X_INSTA_A_DNA}, standing at a tall hotel window with her back three-quarters to the lens and one hand drawing the curtain aside. A white hotel sheet is wound from beneath her arms down to her ankles covering her chest, held closed by her forearm pressed across the front at her collarbone, her shoulders bare above the fabric. Sunlight throws the window mullions across the wall behind her. The camera is four paces off at hip height, holding her from the crown to the carpet under her heels. A suitcase lies open on the rack and heels sit kicked off by the bed. ${X_PROP} ${X_LOCK}`,
+    "body": `${X_PHOTO_HEAD} ${X_INSTA_A_DNA}, standing at a tall hotel window with her back three-quarters to the lens and one hand drawing the curtain aside. A white hotel sheet is wound from beneath her arms down to her ankles covering her chest, held closed by her forearm pressed across the front at her collarbone, her shoulders bare above the fabric. Sunlight throws the window mullions across the wall behind her. The camera is four paces off at hip height, holding her from the crown to the carpet under her heels. A suitcase lies open on the rack and heels sit kicked off by the bed. ${X_PROP}`,
     "description": "인스타 계열 한국인 실사의 성인 컷(L5)입니다. 시트가 겨드랑이 아래에서 발목까지 감기고 앞에서 팔로 여며진다고 적어 가림을 유지했습니다. 창틀 그림자를 벽에 크게 떨어뜨려 인물과 배경을 분리합니다."
   },
   {
@@ -1202,7 +1202,7 @@ const UPLOAD_X_CARDS = [
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
     "tags": ["업로드", "X", "실사", "인스타", "17+", "유혹구도", "L4", "헬스장", "스포츠"],
-    "body": `${X_PHOTO_HEAD} ${X_INSTA_C_DNA}, standing in front of the mirror wall of an empty gym with a towel over one shoulder and a water bottle in her left hand. She wears a black sports bra covering her chest completely and grey high-waisted leggings under an unzipped cropped hoodie that hangs on both shoulders. Her weight is on her right leg and her free hand pushes her hair back from her temple. The camera is behind her shoulder so only her face and the line of her back show in the glass, with her head and hip at the two edges. Cool ceiling strip light, a warm exit sign at the far end. ${X_PROP} ${X_LOCK}`,
+    "body": `${X_PHOTO_HEAD} ${X_INSTA_C_DNA}, standing in front of the mirror wall of an empty gym with a towel over one shoulder and a water bottle in her left hand. She wears a black sports bra covering her chest completely and grey high-waisted leggings under an unzipped cropped hoodie that hangs on both shoulders. Her weight is on her right leg and her free hand pushes her hair back from her temple. The camera is behind her shoulder so only her face and the line of her back show in the glass, with her head and hip at the two edges. Cool ceiling strip light, a warm exit sign at the far end. ${X_PROP}`,
     "description": "인스타 계열 한국인 실사의 17+ 컷(L4)입니다. 스포츠 브라가 가슴을 완전히 덮는다고 적었고, 거울에는 얼굴과 등선만 비치게 해 앞모습이 겹쳐 그려지지 않게 했습니다."
   },
   {
@@ -1243,7 +1243,7 @@ const UPLOAD_X_CARDS = [
     "ratio": "2:3 (1024×1536)",
     "tags": ["업로드", "X", "실사", "인스타", "성인", "유혹구도", "L4", "발코니", "밤"],
     "adult": true,
-    "body": `${X_PHOTO_HEAD} ${X_INSTA_B_DNA}, standing on a small hotel balcony at night with both forearms on the iron rail and her head turned back over her shoulder toward the lens. A deep red silk robe hangs open on both shoulders over a black lace chemise covering her chest, its hem at mid-thigh, and she holds the robe closed at the waist with one hand. City light rises softly behind her and a lit window across the street breaks into bokeh. The camera is inside the room two paces from the open door, holding her from the crown to the knee. Warm room light behind the lens, cool street light on her face. ${X_PROP} ${X_LOCK}`,
+    "body": `${X_PHOTO_HEAD} ${X_INSTA_B_DNA}, standing on a small hotel balcony at night with both forearms on the iron rail and her head turned back over her shoulder toward the lens. A deep red silk robe hangs open on both shoulders over a black lace chemise covering her chest, its hem at mid-thigh, and she holds the robe closed at the waist with one hand. City light rises softly behind her and a lit window across the street breaks into bokeh. The camera is inside the room two paces from the open door, holding her from the crown to the knee. Warm room light behind the lens, cool street light on her face. ${X_PROP}`,
     "description": "인스타 계열 한국인 실사의 성인 컷(L4)입니다. 로브가 열려도 안쪽 레이스 슈미즈가 가슴을 덮는다고 적어 가림을 유지했고, 도어 안쪽에서 밖을 잡아 배경 도시를 보케로 날렸습니다."
   }
 ];
@@ -1338,7 +1338,7 @@ const UPLOAD_X_CARDS_2 = [
     "shot": "upper",
     "ratio": "2:3 (1024×1536)",
     "tags": ["업로드", "X", "카라선화", "민티", "17+", "유혹구도", "L4", "주차장", "가죽"],
-    "body": `${LINE_HEAD}, ${X_MINTY_DNA}, crouched on the hood of a parked car in an underground garage with one knee up. She wears a black cropped leather jacket over a black bandeau top covering her chest and high-waisted black trousers, fingerless gloves on both hands. Her chin tips toward a sound and her eyes cut sideways to the lens. The camera is at the front bumper, low and tilted up, keeping her head and knee in frame with concrete pillars and a red exit sign behind her. Sodium lamplight from above, a cold fluorescent tube at the ramp. ${X_LOCK} no text, limited pop-art palette with explosive mint-green accents.`,
+    "body": `${LINE_HEAD}, ${X_MINTY_DNA}, crouched on the hood of a parked car in an underground garage with one knee up. She wears a black cropped leather jacket over a black bandeau top covering her chest and high-waisted black trousers, fingerless gloves on both hands. Her chin tips toward a sound and her eyes cut sideways to the lens. The camera is at the front bumper, low and tilted up, keeping her head and knee in frame with concrete pillars and a red exit sign behind her. Sodium lamplight from above, a cold fluorescent tube at the ramp. no text, limited pop-art palette with explosive mint-green accents.`,
     "description": "민티의 17+ 컷(L4)입니다. 크롭 재킷 아래 밴도 톱이 가슴을 덮는다고 적었고, 차 보닛 위에 쪼그려 앉힌 자세로 다리와 실루엣을 살렸습니다."
   },
   // ── 예쁜선화 (8) ─────────────────────────────────────────────────────────
@@ -1420,7 +1420,7 @@ const UPLOAD_X_CARDS_2 = [
     "ratio": "2:3 (1024×1536)",
     "tags": ["업로드", "X", "예쁜선화", "키라", "성인", "유혹구도", "L4", "계단", "란제리"],
     "adult": true,
-    "body": `${PRETTY_HEAD}, blood-red, ${X_KIRA_DNA}, seated halfway up a bare staircase with her back to the wall and one knee raised. Her white dress shirt hangs open over a black lace bra covering her chest, the tie loose at her collar. One hand rests on the step behind her and the other lies along her raised knee. The camera is below her on the flight, tilted up, holding her from the crown to the thigh with only the stair edge drawn behind her. The only colour on the page is a blood-red wash across the tie and one stair riser. Her proportions are 7.5 heads tall with a natural head size. ${X_LOCK} ${PRETTY_TAIL}`,
+    "body": `${PRETTY_HEAD}, blood-red, ${X_KIRA_DNA}, seated halfway up a bare staircase with her back to the wall and one knee raised. Her white dress shirt hangs open over a black lace bra covering her chest, the tie loose at her collar. One hand rests on the step behind her and the other lies along her raised knee. The camera is below her on the flight, tilted up, holding her from the crown to the thigh with only the stair edge drawn behind her. The only colour on the page is a blood-red wash across the tie and one stair riser. Her proportions are 7.5 heads tall with a natural head size. ${PRETTY_TAIL}`,
     "description": "키라의 성인 컷(L4)입니다. 셔츠가 열려 있어도 검은 레이스 브라가 가슴을 덮는 가장 바깥 옷이라고 적었습니다. 계단 아래에서 올려다보는 각도로 다리와 디딤판의 원근을 만듭니다."
   }
 ];
@@ -1578,7 +1578,7 @@ const UPLOAD_X_CARDS_3 = [
     "ratio": "2:3 (1024×1536)",
     "tags": ["업로드", "X", "로판웹툰체", "이브", "성인", "유혹구도", "L4", "침실", "란제리"],
     "adult": true,
-    "body": `${ROFAN_HEAD}${X_EVE_DNA}. sitting on the floor with her back against the foot of a low bed and one knee drawn up, a small glass resting on the carpet beside her hip. A black lace bra covering her chest and matching lace briefs are the only garments, with a thin black choker at her throat and a robe pooled off her shoulders behind her. Her head tips back toward the mattress and her eyes come down to the lens. The camera is across the room at her seated eye height, with her crown and knee at the two edges, with the rumpled bedding behind her. A single warm lamp on the nightstand, cool blue light from the window off frame. Her proportions are 7.5 heads tall with a natural head size. ${X_LOCK} ${ROFAN_TAIL}`,
+    "body": `${ROFAN_HEAD}${X_EVE_DNA}. sitting on the floor with her back against the foot of a low bed and one knee drawn up, a small glass resting on the carpet beside her hip. A black lace bra covering her chest and matching lace briefs are the only garments, with a thin black choker at her throat and a robe pooled off her shoulders behind her. Her head tips back toward the mattress and her eyes come down to the lens. The camera is across the room at her seated eye height, with her crown and knee at the two edges, with the rumpled bedding behind her. A single warm lamp on the nightstand, cool blue light from the window off frame. Her proportions are 7.5 heads tall with a natural head size. ${ROFAN_TAIL}`,
     "description": "이브의 성인 컷(L4)입니다. 검은 레이스 세트가 가슴을 덮는 가장 바깥 옷이라고 적고, 로브는 어깨 뒤로 흘려 놓았습니다. 침대에 기대 앉은 자세로 늦은 밤의 무드를 만듭니다."
   }
 ];

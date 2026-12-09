@@ -203,7 +203,7 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
 - **화풍 규격**: `rofan`은 `@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, `로 시작해 `, soft rofan manhwa rendering with warm gradient tones, clean expressive linework`로 끝난다. `lineart`는 일반 모드 일상 카드와 `ADULT_PROMPT_CATALOG.lineart` 성인 카드에서 기존 굵은 검은 선·셀 명암·캐릭터 시그니처 컬러를, `prettyline`은 순백 배경·순백 종이 피부(`pure paper-white unshaded skin`)·굵기 다른 단색 잉크 선·단일 포인트 컬러를, `anime`은 `1girl, solo` 태그 블록과 `mature female, adult woman` 표기, `top-tier 2D anime illustration` 문장, `Dazzling rim lighting ... no 3D look.` 테일을 그대로 쓴다. 화풍 헤더·테일은 새로 만들지 않는다.
 - **신규 화풍 규격 (v34 · v37)**: `colorline`은 `Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background.`로 시작하고 카메라 → DNA → 장면 → 포인트 컬러 → `loose colored pencil contour lines with visible paper grain and soft graphite shading.`로 끝난다. `rofan`은 `@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, `로 시작해 DNA → 카메라 → 장면 → `, soft rofan manhwa rendering with warm gradient tones, clean expressive linework`로 끝난다. 두 화풍 모두 네거티브를 쓰지 않는다. LoRA 수치는 [체크포인트 매칭 표](CHECKPOINT_LORA_MATCHING.md) 3장.
 - **중복 금지**: 853장 전부 장면·구도·배경·소품을 새로 쓴다. 같은 소재를 다시 쓸 때는 카메라 높이·방향, 소품, 배경, 포즈 중 최소 두 가지를 바꾸고 제목 꼬리도 겹치지 않게 쓴다. 검수는 화풍 헤더·캐릭터 DNA·화풍 테일을 뺀 본문의 8단어 묶음 겹침(2개 이상 금지)과 90자 이상 최장 공통 구절로 한다(현재 0건).
-- **화면 (v68)**: 화면 맨 위 5대 메뉴(**배경화면 화보용 · 크랙 업로드용 · 포스타입 · X 업로드 · 성인**)의 `성인`을 누르면 성인 카탈로그가 열리고, 일반 화풍별 카탈로그는 그 아래 작은 `일반 화풍 카탈로그` 버튼으로 들어간다. 성인 모드는 **2,310장**(프롬프트 1,402 + 작품 525 + v73 카라 애니메 263 + v75 카라 애니메 108 + 배경화면 성인 세트 12)이다(v75, 2026-12-09 갱신. v68 표기 1,939장은 v73·v75 확장 전 수치). 화풍 메뉴는 반실사·카라선화·예쁜선화·카라 애니메·색연필선화·로판웹툰체다. 색연필선화(다인 73·하윤 77)와 로판웹툰체(이브 31·노엘 32)는 성인 전용 화풍이다. 검색·구도·태그 필터·체크·복사·TXT 저장은 같은 방식으로 동작한다.
+- **화면 (v68)**: 화면 맨 위 5대 메뉴(**배경화면 화보용 · 크랙 업로드용 · 포스타입 · X 업로드 · 성인**)의 `성인`을 누르면 성인 카탈로그가 열리고, 일반 화풍별 카탈로그는 그 아래 작은 `일반 화풍 카탈로그` 버튼으로 들어간다. 성인 모드는 **2,514장**(프롬프트 1,510 + 작품 525 + v73 카라 애니메 263 + v75 카라 애니메 108 + v76 성인 OC 96 + 배경화면 성인 세트 12)이다(v76, 2026-12-09 갱신. v68 표기 1,939장은 v73·v75 확장 전 수치). 화풍 메뉴는 반실사·카라선화·예쁜선화·카라 애니메·색연필선화·로판웹툰체다. 색연필선화(다인 73·하윤 77)와 로판웹툰체(이브 31·노엘 32)는 성인 전용 화풍이다. 검색·구도·태그 필터·체크·복사·TXT 저장은 같은 방식으로 동작한다.
 - **테스트**: `tests/studio.test.mjs`가 성인 카탈로그에서 `SR-` 카드 853장을 다시 모아 전수 규격·중복 ID·금지어·DNA 유지와 성인 모드 통합(세라 181장, 색연필선화·로판 메뉴, 애니메 작품 병합, 복사, TXT 내보내기, 새로고침 유지), 그리고 `serin` 표식·`세린` 태그가 남아 있지 않은지를 검사한다.
 
 ### 7-3. 성인 카드 품질 규칙 (v34, 드라이브 `성인 그림` 28장 생성 결과 분석)
@@ -611,6 +611,7 @@ X 업로드용 · 크랙 업로드용 · 포스타입 업로드용 카드를 한
 - **반실사 X 신작 원작 캐릭터 5장**: §14-3이 "애니·게임 캐릭터는 반실사와 카라 애니메 두 화풍에만" 두므로 반실사 X 신작의 카프카·라이덴 쇼군·마키마·요르 포저·아를레키노는 **규칙 위반이 아니라 허용 범위**다(같은 캐릭터가 카라 애니메에도 있는 것은 화풍별 비교용). 카드를 옮기지 않고 이 절에 근거를 남긴다.
 - **검증**: `npm run build` 성공 · `node scripts/invariants.mjs` 위반 0(일반 2,562 · 성인 **2,310** · 업로드 193) · `npm test` 52개(브라우저 테스트는 CI에서 실행).
 
+
 ## 18. 성인 OC 12명 성인 컷 108장 (v76, 2026-12-09)
 
 Min(@karina) 비서 세린 님 전달로 성민 님이 성인 오리지널 캐릭터(OC)의 성인 컷을 대량으로 더하라고 지시했다. 화풍·LoRA·DNA·가드 규칙은 하나도 새로 만들지 않았고, 기존 규격 안에서 문장만 새로 썼다.
@@ -625,6 +626,7 @@ Min(@karina) 비서 세린 님 전달로 성민 님이 성인 오리지널 캐�
 - **중복 검사**: 같은 화풍 안에서 신규 카드끼리, 그리고 기존 `SR-` 카드와 8단어 묶음 2개 이상 겹치는 쌍이 0이다(테스트가 전수 확인). 90자 공통 구절도 0건이다.
 - **검증**: `node scripts/invariants.mjs` 위반 0(일반 2,562 · 성인 **2,418** · 업로드 193) · `npm test` 54개 전부 통과. 성인 프롬프트 카탈로그는 1,402 → **1,510장**이 됐다.
 
+
 ## 19. v77 — 목선 가드 전량 폐지 · 세라 모발 정본 통일 (2026-12-09)
 
 2026-12-09 Min(@karina) 님 비서 세린 님 전달로 성민 님이 **"다 빼. 일반 성인"**과 **"쓸데없는 금지 다 빼 규칙에서"**를 확정했다. 화풍·카드 문법·장면은 새로 쓰지 않았고, 폐지한 가드 문장만 지우고 세라 DNA 한 곳을 맞췄다.
@@ -637,3 +639,13 @@ Min(@karina) 비서 세린 님 전달로 성민 님이 성인 오리지널 캐�
 - **CI**: `package.json`에 `pretest`(`node scripts/invariants.mjs`)를 넣어 `npm test`가 테스트 전에 불변식 결과를 먼저 한 덩어리로 찍게 했다(위반이 있으면 그 단계에서 바로 실패). `.github/workflows/pages.yml`에 단독 `step`을 따로 넣는 안은 이 저장소에 연결된 GitHub App에 `workflows` 권한이 없어 파일을 올릴 수 없으므로(푸시 거부·API 403) 보류했고, 권한이 열리면 `npm run build` 뒤에 `- run: node scripts/invariants.mjs` 한 줄을 추가하면 된다.
 - **문서 정정**: 이 문서 §18(v75)의 원작 성인 108컷 구도 표기를 실제 실측값 `상반신 67 · 클로즈업 32 · 전신 9`로 바로잡았다.
 - **검증**: `node scripts/invariants.mjs` 위반 0(일반 2,562 · 성인 2,418 · 업로드 193) · `npm test` 55개 전부 통과 · `npm run build` 성공.
+
+## 20. 성인 OC 96컷 · 성인 카탈로그 가림 잔재 정리 (v76, 2026-12-09)
+
+루나 측 `PR #48`(성인 OC 12명 108컷)이 먼저 `main`에 들어간 상태에서, 같은 12명과 캐릭터·파일·ID가 겹치지 않는 **신규 성인 OC 7명(가온·유하·미르·리사·아린·세인·노을) + 키라 보강 12컷 = 96컷**을 `src/prompts-oc-v76.js`에 넣었다. 카드 ID는 `V76-<캐릭터><번호>`이고 화풍 구성은 반실사 12 · 카라선화 12 · 예쁜선화 24 · 색연필선화 24 · 로판웹툰체 24, 레벨은 L4 40 · L5 32 · L6 24다.
+
+- **앱 통합**: `src/app.js`의 `mergeOcAdult`가 `ADULT_PROMPT_CATALOG`의 화풍별 캐릭터 배열 끝에 합친다. 신규 OC는 성인 전용이라 일반 모드 메뉴에 빈 탭으로 서지 않게 `ADULT_ONLY_SECTIONS`로 숨긴다. X 업로드 캐릭터 이름표(`X_CHAR_KOREAN`)에도 7명을 넣었다.
+- **규격**: 화풍 헤더·DNA·테일은 기존 성인 카드 규격 그대로이고, 기존 성인 카드 2,418장과의 대조에서 8단어 묶음 겹침 2개 이상 0쌍 · 90자 공통 구절 0건이다. L5는 손·팔·천·문·소품으로 가슴을 실제로 가리고, L6은 앞이 보이지 않는 뒷모습에 다리를 닫았다. 유두·성기 어휘는 0건이다.
+- **성인 카탈로그에 남은 가림 잔재 정리 (20장)**: v61 목선 가드(`Modest neckline…`)는 성인 카탈로그에 0건임을 재확인했고(포스타입·일반은 v77 §19에서 폐지), 문장형 가드의 변형으로 남아 있던 잔재를 지웠다 — `with opaque cups` 계열 11장(`MN-X01~06`·`MN-X08~X12`), `still covering her chest/bust`·`her chest stays covered` 8장(`SR-SN30`·`SR-PN10`·`SR-PN17`·`SR-PN53`·`SR-PK05`·`SR-PK14`·`SR-CL173`·`SR-CL193`). 앞모습 누드에서 그 문장이 유일한 물리 가림 근거인 6장(`SR-SE14`·`SR-SE17`·`SR-SE31`·`SR-SR01`·`SR-CL154`·`SR-CL190`), 시스루 레이스 브라의 `covering her chest`(§7-1), L5·L6의 팔·시트·수건·문·앞치마 가림 묘사는 유지한다.
+- **X 업로드 성인 카드의 전연령 잠금문 (6장)**: `UP-X-INSTA03`·`INSTA04`·`INSTA08`·`MINTY03`·`KIRA03`·`EVE04`에 성인인데도 붙어 있던 `Tasteful non-explicit framing, every garment stays fully in place and opaque.`를 지웠다. 테스트의 X '실사' 공식 테일은 `X_LOCK`에서 `X_PROP`으로 바꿔, 잠금문을 전연령 카드에서만 검사한다.
+- **검증**: `npm run build` 성공 · `node scripts/invariants.mjs` 위반 0(일반 2,562 · 성인 **2,514** · 업로드 193) · `npm test` **56개 통과**(v76 96컷 규격·DNA 1회·레벨·가림·중복 검사 1개 추가).

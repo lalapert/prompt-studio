@@ -154,7 +154,7 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
     nodes => nodes.map(node => node.getAttribute('src') ?? node.getAttribute('href'))
   );
   assert.deepEqual(assets.map(name => name.replace(/\.[a-f0-9]{12}(?=\.)/, '.hash')), [
-    './styles.hash.css', './prompts.hash.js', './prompts-adult.hash.js', './prompts-wallpaper.hash.js', './prompts-upload.hash.js', './prompts-anime-v73.hash.js', './prompts-anime-v75.hash.js', './app.hash.js'
+    './styles.hash.css', './prompts.hash.js', './prompts-adult.hash.js', './prompts-wallpaper.hash.js', './prompts-upload.hash.js', './prompts-anime-v73.hash.js', './prompts-anime-v75.hash.js', './prompts-oc-v76.hash.js', './app.hash.js'
   ]);
   assert.equal(await page.locator('#prompt-grid').evaluate(el => getComputedStyle(el).display), 'grid');
   assert.equal(await page.locator('#add-prompt-modal').isVisible(), false);
@@ -1064,7 +1064,7 @@ test('세린 ON/OFF 필터 없이 성인 모드에 세린 카드가 통합되어
   );
   assert.deepEqual(
     await page.locator('#actor-picker button').allInnerTexts(),
-    ['SERA (반실사 MAIN OC)', 'RIN (린)', 'SENA (세나)', 'Others (반실사)']
+    ['SERA (반실사 MAIN OC)', 'RIN (린)', 'SENA (세나)', '가온 (GAON)', 'Others (반실사)']
   );
 
   for (const [name, count] of [[/SERA/, 190], [/린/, 141], [/세나/, 136]]) {
@@ -1085,7 +1085,7 @@ test('세린 ON/OFF 필터 없이 성인 모드에 세린 카드가 통합되어
 
   // 색연필선화·로판웹툰체 성인 카드
   await page.locator('#style-picker button[value="colorline"]').click();
-  assert.deepEqual(await page.locator('#actor-picker button').allInnerTexts(), ['다인 (DAIN)', '하윤 (HAYUN)']);
+  assert.deepEqual(await page.locator('#actor-picker button').allInnerTexts(), ['다인 (DAIN)', '하윤 (HAYUN)', '유하 (YUHA)', '미르 (MIREU)']);
   await page.locator('#actor-picker').getByRole('button', { name: /다인/ }).click();
   assert.equal(await page.locator('#prompt-grid article').count(), 82);
   await page.locator('#actor-picker').getByRole('button', { name: /하윤/ }).click();
@@ -3905,7 +3905,8 @@ test('크랙은 108컷 그대로, X 업로드는 화풍·캐릭터별 신작 60�
     '색연필선화': [bundle.COLOR_HEAD, bundle.COLOR_TAIL],
     '로판웹툰체': [bundle.ROFAN_HEAD, bundle.ROFAN_TAIL],
     '카라 애니메': [bundle.X_ANIME_HEAD, bundle.X_ANIME_TAIL],
-    '실사': [bundle.X_PHOTO_HEAD, bundle.X_LOCK]
+    // 실사 테일은 등신 가드다. 잠금 문구(X_LOCK)는 전연령 카드에만 붙고(위 4번 검사), 성인 카드에는 붙이지 않는다(v76).
+    '실사': [bundle.X_PHOTO_HEAD, bundle.X_PROP]
   };
   for (const card of x) {
     const [head, tail] = headers[card.category];
@@ -3973,7 +3974,7 @@ test('크랙은 108컷 그대로, X 업로드는 화풍·캐릭터별 신작 60�
     ['반실사', '카라선화', '예쁜선화', '카라 애니메', '색연필선화', '로판웹툰체', '실사'],
     'X 1단은 화풍 7종'
   );
-  assert.equal(await page.locator('#prompt-grid article').count(), 893, '반실사 전체 캐릭터 893컷(일반 371 + 17+ 2 + 성인 520)');
+  assert.equal(await page.locator('#prompt-grid article').count(), 905, '반실사 전체 캐릭터 905컷(일반 371 + 17+ 2 + 성인 532, v76 가온 12 포함)');
   assert.deepEqual(errors, []);
 });
 
@@ -4013,6 +4014,7 @@ test('크랙 엔딩 12컷은 1,005×1,490 크롭 금지 규격과 엔딩 구도 
   assert.equal(workC.filter(card => card.body.includes(C_ISABEL)).length, 1, '이자벨 DNA 1컷(속국)');
   assert.ok(workC.every(card => !/\bjeans|sneakers|zipper|wristwatch|hoodie\b/.test(card.body)), 'C안 엔딩은 중세 복식');
 });
+
 
 test('v76 성인 OC 108컷은 8블록·DNA·레벨·시그니처를 지키고 12명 × 9컷으로 배열 끝에 붙는다', async () => {
   const files = await readdir(dist);
@@ -4173,6 +4175,115 @@ test('성인 모드 세라·아오·하윤·이브 섹션에서 v76 성인 OC �
   }
 });
 
+test('성인 OC v76 — 신규 7명 + 키라 보강 96컷이 규격·DNA·태그·가림·중복 규칙을 지킨다', async t => {
+  const files = await readdir(dist);
+  const loadBundle = async (prefix, names) => {
+    const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
+    assert.ok(name, `${prefix} 번들이 있어야 한다`);
+    const source = await readFile(new URL(name, dist), 'utf8');
+    return new Function(source + `; return { ${names.join(', ')} };`)();
+  };
+  const oc = await loadBundle('prompts-oc-v76.', ['OC_V76_ADULT', 'OC_V76_DNA', 'OC_SEMI_HEAD', 'OC_SEMI_TAIL', 'OC_LINE_HEAD', 'OC_LINE_TAIL', 'OC_PRETTY_HEAD', 'OC_COLOR_HEAD', 'OC_COLOR_TAIL', 'OC_ROFAN_HEAD', 'OC_ROFAN_TAIL']);
+  const adult = await loadBundle('prompts-adult.', ['ADULT_PROMPT_CATALOG', 'ADULT_WORK_CATALOG']);
+  const animeV73 = await loadBundle('prompts-anime-v73.', ['ANIME_V73_ADULT_WORKS']);
+  const animeV75 = await loadBundle('prompts-anime-v75.', ['ANIME_V75_ADULT_WORKS']);
+
+  const fresh = Object.entries(oc.OC_V76_ADULT).flatMap(([style, group]) =>
+    Object.entries(group).flatMap(([character, list]) => list.map(cardItem => ({ style, character, card: cardItem }))));
+  assert.equal(fresh.length, 96, 'v76 신규 성인 OC 96컷');
+  for (const [style, group] of Object.entries(oc.OC_V76_ADULT)) {
+    for (const [character, list] of Object.entries(group)) {
+      assert.equal(list.length, 12, `${style}/${character} 12컷`);
+    }
+  }
+  const headers = {
+    semireal: [/^NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of /, /\. Her proportions are 7\.5 heads tall with a natural head size\.$/],
+    lineart: [/^masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, /, /\. Her proportions are 7\.5 heads tall with a natural head size\.$/],
+    prettyline: [/^masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, /, /, clean ink contours with [a-z-]+ accent shadows, limited monochrome and [a-z-]+ color palette$/],
+    colorline: [/^Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background\. /, /, loose colored pencil contour lines with visible paper grain and soft graphite shading\.$/],
+    rofan: [/^@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, /, /, soft rofan manhwa rendering with warm gradient tones, clean expressive linework$/]
+  };
+  const styleTags = { semireal: '반실사', lineart: '카라선화', prettyline: '예쁜선화', colorline: '색연필선화', rofan: '로판웹툰체' };
+  const behaviors = ['문안암시', '오랄암시', '관계암시', '유사성행위'];
+  const levels = { L4: 0, L5: 0, L6: 0 };
+  for (const { style, character, card: item } of fresh) {
+    const [head, tail] = headers[style];
+    assert.match(item.body, head, `${item.id} 화풍 헤더`);
+    assert.match(item.body, tail, `${item.id} 화풍 테일`);
+    assert.ok(item.body.includes(oc.OC_V76_DNA[character]), `${item.id} 캐릭터 DNA`);
+    const dnaHits = item.body.split(oc.OC_V76_DNA[character]).length - 1;
+    assert.equal(dnaHits, 1, `${item.id} DNA 1회`);
+    assert.equal(item.ratio, '2:3 (832×1248)', `${item.id} 2:3`);
+    assert.ok(['closeup', 'upper', 'full', 'wide'].includes(item.shot), `${item.id} shot`);
+    assert.equal(item.category, '유혹·그라비아', `${item.id} 카테고리`);
+    assert.ok(item.tags.includes(styleTags[style]), `${item.id} 화풍 태그`);
+    assert.ok(item.tags.includes('유혹구도'), `${item.id} 유혹구도 태그`);
+    assert.equal(Object.hasOwn(item, 'serin'), false, `${item.id} 세린 표식 없음`);
+    const levelTags = item.tags.filter(tag => /^L[4-6]$/.test(tag));
+    assert.equal(levelTags.length, 1, `${item.id} 레벨 태그 1개`);
+    levels[levelTags[0]]++;
+    const behaviorTags = item.tags.filter(tag => behaviors.includes(tag));
+    assert.equal(behaviorTags.length, item.tags.includes('행위묘사') ? 1 : 0, `${item.id} 행위 분류 태그`);
+    assert.doesNotMatch(item.body, /\b(?:nipples?|areolas?|pussy|genitals?|genitalia|vulva|crotch|groin|pubic)\b/i, `${item.id} 성기·유륜 어휘 0건`);
+    assert.doesNotMatch(item.body, /Modest neckline|no visible cleavage|chest fully covered/i, `${item.id} 목선·가슴 가림 가드 없음`);
+    assert.doesNotMatch(item.body, /No lettering appears|no signage lettering/i, `${item.id} 글자 가드 없음`);
+  }
+  assert.deepEqual(levels, { L4: 40, L5: 32, L6: 24 }, '레벨 분포 L4 40 · L5 32 · L6 24');
+
+  // 기존 성인 카드와 장면 중복 — 화풍 헤더·DNA·테일을 걷어 낸 8단어 묶음 2개 이상 겹침 금지, 90자 공통 구절 금지.
+  const FIXED = [...Object.values(oc.OC_V76_DNA), oc.OC_SEMI_HEAD, oc.OC_SEMI_TAIL, oc.OC_LINE_HEAD, oc.OC_LINE_TAIL,
+    oc.OC_PRETTY_HEAD, oc.OC_COLOR_HEAD, oc.OC_COLOR_TAIL, oc.OC_ROFAN_HEAD, oc.OC_ROFAN_TAIL];
+  const strip = text => {
+    let out = text;
+    for (const fixed of FIXED) out = out.split(fixed).join(' ');
+    return out.replace(/, clean ink contours with [a-z-]+ accent shadows, limited monochrome and [a-z-]+ color palette/g, ' ')
+      .replace(/, limited pop-art palette with explosive [a-z-]+ accents and [^.]*/g, ' ');
+  };
+  const shingles = text => {
+    const words = strip(text).toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(Boolean);
+    const set = new Set();
+    for (let i = 0; i + 8 <= words.length; i++) set.add(words.slice(i, i + 8).join(' '));
+    return set;
+  };
+  const existing = [
+    ...Object.values(adult.ADULT_PROMPT_CATALOG).flatMap(group => Object.values(group).flat()),
+    ...adult.ADULT_WORK_CATALOG.flatMap(work => work.anime ?? []),
+    ...animeV73.ANIME_V73_ADULT_WORKS.flatMap(work => work.anime),
+    ...animeV75.ANIME_V75_ADULT_WORKS.flatMap(work => work.anime)
+  ];
+  const existingSets = existing.map(item => ({ id: item.id, set: shingles(item.body), body: item.body }));
+  for (const [index, item] of fresh.entries()) {
+    const mine = shingles(item.card.body);
+    for (const other of existingSets) {
+      let shared = 0;
+      for (const run of mine) if (other.set.has(run)) shared++;
+      assert.ok(shared < 2, `${item.card.id} vs ${other.id} 8단어 겹침 ${shared}`);
+      const clean = strip(item.card.body).replace(/\s+/g, ' ');
+      for (let s = 0; s + 90 <= clean.length; s += 10) {
+        assert.equal(strip(other.body).replace(/\s+/g, ' ').includes(clean.slice(s, s + 90)), false, `${item.card.id} 90자 공통 구절`);
+      }
+    }
+    for (const earlier of fresh.slice(0, index)) {
+      let shared = 0;
+      const theirs = shingles(earlier.card.body);
+      for (const run of mine) if (theirs.has(run)) shared++;
+      assert.ok(shared < 2, `${item.card.id} vs ${earlier.card.id} 8단어 겹침 ${shared}`);
+    }
+  }
+
+  // 화면: 성인 모드에서 신규 OC 탭이 서고 카드가 그대로 보인다.
+  const context = await openContext(t);
+  const page = await context.newPage();
+  await page.goto(url);
+  await page.locator('#adult-toggle').click();
+  await page.locator('#style-picker button[value="colorline"]').click();
+  await page.locator('#actor-picker').getByRole('button', { name: /유하/ }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 12, '유하 성인 12컷');
+  await page.locator('#search-input').fill('V76-YUHA01');
+  assert.equal(await page.locator('#prompt-grid article').count(), 1);
+  assert.match(await page.locator('#prompt-grid article .prompt-box').innerText(), /^Colorful Line Art, masterpiece, very aesthetic/);
+});
+
 test('전체 프롬프트 카탈로그는 v3 최종 재점검에서 위반 0건이다', async () => {
   const files = await readdir(dist);
   const loadBundle = async (prefix, names) => {
@@ -4194,15 +4305,17 @@ test('전체 프롬프트 카탈로그는 v3 최종 재점검에서 위반 0건�
   const upload = await loadBundle('prompts-upload.', ['UPLOAD_PROMPT_CATALOG']);
   const animeExtra = await loadBundle('prompts-anime-v73.', ['ANIME_V73_WORKS', 'ANIME_V73_ADULT_WORKS']);
   const animeV75 = await loadBundle('prompts-anime-v75.', ['ANIME_V75_WORKS', 'ANIME_V75_ADULT_WORKS']);
+  const ocV76 = await loadBundle('prompts-oc-v76.', ['OC_V76_ADULT']);
 
   const general = [...groups(prompts.PROMPT_CATALOG), ...works(prompts.WORK_CATALOG), ...groups(wallpaper.WALLPAPER_CATALOG),
     ...animeExtra.ANIME_V73_WORKS.flatMap(work => work.anime), ...animeV75.ANIME_V75_WORKS.flatMap(work => work.anime)];
   const adultCards = [...groups(adult.ADULT_PROMPT_CATALOG), ...works(adult.ADULT_WORK_CATALOG), ...groups(wallpaper.WALLPAPER_ADULT_CATALOG),
-    ...animeExtra.ANIME_V73_ADULT_WORKS.flatMap(work => work.anime), ...animeV75.ANIME_V75_ADULT_WORKS.flatMap(work => work.anime)];
+    ...animeExtra.ANIME_V73_ADULT_WORKS.flatMap(work => work.anime), ...animeV75.ANIME_V75_ADULT_WORKS.flatMap(work => work.anime),
+    ...groups(ocV76.OC_V76_ADULT)];
   const uploadCards = Object.values(upload.UPLOAD_PROMPT_CATALOG).flat();
 
   assert.equal(general.length, 2562, '일반 2,562장');
-  assert.equal(adultCards.length, 2418, '성인 2,418장(v75 원작 성인 108장 + v76 성인 OC 108장 포함)');
+  assert.equal(adultCards.length, 2514, '성인 2,514장(v75 원작 성인 108장 + v76 성인 OC 108장 + v76 신규 OC 96장 포함)');
   assert.equal(uploadCards.length, 193, '업로드 카드 193장(포스타입 25 + 크랙 108 + X 60)');
 
   assert.deepEqual(auditGeneralCards(general), [], '일반 카드 v3 위반');
@@ -4279,7 +4392,7 @@ test('상단 5대 메뉴가 데스크톱·모바일에서 겹침·잘림·두 �
   await page.locator('[data-main-menu="x"]').click();
   assert.match(await page.locator('#active-section-title').innerText(), /^X 업로드/);
   assert.equal(await page.locator('#style-picker-label').innerText(), '화풍', 'X는 화풍·캐릭터 2단으로 연다');
-  assert.equal(await page.locator('#prompt-grid article').count(), 893, '반실사 전체 893컷');
+  assert.equal(await page.locator('#prompt-grid article').count(), 905, '반실사 전체 905컷(v76 가온 12 포함)');
   assert.ok(await page.locator('[data-rate-badge="성인"]').count() > 0, 'X 성인 카드가 처음부터 함께 보인다');
 
   await page.locator('[data-main-menu="adult"]').click();
@@ -4481,15 +4594,15 @@ test('크랙은 작품별, X는 캐릭터별로 묶여 알약·섹션 헤더·�
 
   // X — 캐릭터 헤더·배지 (화풍 1단 · 캐릭터 2단)
   await page.locator('[data-main-menu="x"]').click();
-  assert.equal(await page.locator('#prompt-grid article').count(), 893, '반실사 893컷');
+  assert.equal(await page.locator('#prompt-grid article').count(), 905, '반실사 905컷(v76 가온 12 포함)');
   assert.deepEqual(await page.locator('[data-group-header] [data-group-title]').allInnerTexts(), [
-    '세라', '린', '세나', '기타 모델', '카프카', '라이덴 쇼군', '마키마', '요르 포저', '아를레키노'
-  ], '전체 보기에 캐릭터 헤더 9개');
+    '세라', '린', '세나', '기타 모델', '가온', '카프카', '라이덴 쇼군', '마키마', '요르 포저', '아를레키노'
+  ], '전체 보기에 캐릭터 헤더 10개(v76 가온 포함)');
   assert.match(await page.locator('[data-group-header="sera"]').innerText(), /· 363컷/);
   assert.equal(await page.locator('[data-group-badge="sera"]').count(), 363, '세라 카드 배지');
   assert.deepEqual(
     (await page.locator('#actor-picker button').allInnerTexts()).slice(0, 5),
-    ['전체 캐릭터 (893)', '세라 (363)', '린 (210)', '세나 (202)', '기타 모델 (113)'],
+    ['전체 캐릭터 (905)', '세라 (363)', '린 (210)', '세나 (202)', '기타 모델 (113)'],
     '캐릭터 알약'
   );
   await page.locator('#actor-picker').getByRole('button', { name: '세라 (363)' }).click();
@@ -4501,7 +4614,7 @@ test('크랙은 작품별, X는 캐릭터별로 묶여 알약·섹션 헤더·�
   await page.locator('#search-input').fill('카프카');
   assert.equal(await page.locator('#prompt-grid article').count(), 1, '반실사 안 카프카 1컷');
   await page.locator('#clear-search-btn').click();
-  assert.equal(await page.locator('#prompt-grid article').count(), 893);
+  assert.equal(await page.locator('#prompt-grid article').count(), 905);
   assert.deepEqual(errors, []);
 });
 
