@@ -743,6 +743,8 @@ Min(@karina) 님 비서 세린 님 확정 기준으로, `src/prompts-adult.js`�
 
 ### 23-2. 대사 — 이미지 직접 렌더(`lettering: "baked"`)
 
+> **v83에서 대체됨** — 이미지에 굽는 글자는 **영어**이고, 한글은 말풍선 안 자막으로 합성한다(§27). 이 절의 한글 `baked`·20자 기준은 v80~v82 기록이다.
+
 - 사용자가 `카라2애니메_00083/00084`를 **Krea 2 애니메로 직접 뽑은 것**(합성 아님)으로 확인했으므로 카드 기본값은 `baked`다. `Text:` 블록의 줄이 그대로 말풍선 안에 렌더된다.
 - **컷당 대사 1개 · 20자 이내**(성민 님 확정). 말풍선은 컷당 1개, UI 창도 컷당 1개이며 한 컷에 말풍선과 UI를 같이 두지 않는다.
 - 말풍선 꼬리 가드는 카드 기본값이다: `the tail points toward the speaker's mouth`.
@@ -809,3 +811,49 @@ Min(@karina) 님 비서 세린 님 확정 기준으로, `src/prompts-adult.js`�
 
 - 테스트 2개 추가 — 「만화 연재 — 테스트 화풍 10종이 태그 원문 그대로이고 가변 하이브리드 필드(panelCount·isClimax·isKeyBeat)가 규격을 지킨다」가 ① 화풍 10종 이름·태그 원문·ID ② `panelCount` 1~4·파생 일치 ③ `isKeyBeat` 1칸·풀블리드 ④ 회차별 1칸·클라이맥스·6~9장 ⑤ 화풍 치환 시 화풍 줄만 바뀌고 `Text:`·줄 수 유지 ⑥ 10종 본문 10개 모두 다름을, 「만화 연재 화면 — 테스트 화풍 10종을 골라 복사 프롬프트에 적용하고 기본 화풍으로 되돌린다」가 ① 알약 11개(기본+10종) ② 선택·배지·태그 미리보기 ③ 복사 클립보드 일치 ④ 콘티 복사 적용 ⑤ 화풍 태그만 복사 ⑥ 시리즈 전환 시 선택 유지 ⑦ 기본 화풍 복귀 시 원문 복원 ⑧ 390px 가로 스크롤 0을 확인한다(전체 66개 테스트).
 - `node scripts/invariants.mjs` 위반 0 · `npm test` 66개 전부 통과 · `npm run build` 성공 · 라이브 `https://lalapert.github.io/prompt-studio/` HTTP 200·390px 확인.
+
+## 27. v83 — 만화 연재 영문 레터링 + 한글 하단 자막 구조 (2026-12-10)
+
+성민 님이 2026-12-09 확정하고 세린 부장(@karina)이 12-09 23:49·12-10 00:37에 전달한 기준을 반영했다. **한글을 이미지에 직접 굽던 v80~v82 구조를 폐기**하고, 말풍선에는 **영어 대사**만 굽고 **한글 번역은 생성된 이미지의 말풍선 안 여백에 자막으로 합성**한다. §21 성민 님 전용 제작실 코드·자료는 이번 작업에서 열거나 고치지 않았다.
+
+### 27-1. 왜 바꿨나
+
+- 한글 `baked` 구조는 Krea 2에서 **글자가 깨지는 것**이 확인됐다(성민 님 확인). 성민 님이 가장 잘 나온다고 확정한 샘플은 영어 원문 + 그 아래 괄호 한글 자막 구조다(`0-comic_00108_en_ko.jpg`).
+- 기준 샘플: 은은한 짙은 회색 고딕체(#686868), 영어 원문 훼손 없이 말풍선 안쪽, 영어 글자 바로 아래 흰 여백의 가로 정중앙에 `(번역문)`.
+
+### 27-2. 프롬프트 구조(`src/prompts-comic.js`)
+
+- **말풍선**: `large roomy white oval speech bubbles with wide white padding`(`COMIC_BUBBLE_PAD`) + `each bubble kept big enough for two short English lines and one blank subtitle line under them`(`COMIC_BUBBLE_ROOM`). 시리즈 `bubbleRule`은 이 두 문구를 앞에 두고 시리즈별 금지(생각 풍선·찢긴 풍선·UI 창 등)를 뒤에 붙인다.
+- **레터링**: `crisp bold black comic sans-serif English lettering inside the speech bubbles and interface windows only, the English line sits in the upper half of its bubble with a blank white gap under it, no Korean characters, no watermark, no signature`(`COMIC_LETTERING_EN`). 본문에 `Korean lettering is rendered …` 문구는 더 이상 쓰지 않는다.
+- **패널별 말풍선 문장**도 `one large roomy white oval speech bubble at the {위치}, wide white padding inside, the tail points toward the speaker's mouth`로 바꿨다(꼬리 가드는 유지).
+- **캡션·효과음**도 `bold English text` · `handwritten English sound effect`로 바꿔 이미지에 굽는 글자를 전부 영어로 통일했다.
+- **`Text:` 블록에는 영어만** 들어간다. 테스트가 본문에 한글 음절(`[\uAC00-\uD7AF]`) 0자를 전 카드에서 확인한다.
+- 길이 상한(`COMIC_LIMITS`): 영문 대사 **34자**, UI **24자**, 캡션 **24자**, 효과음 **12자**. 한글 번역(`ko`)은 종전과 같이 대사 20자·UI 20자·캡션 20자·효과음 4자.
+
+### 27-3. 데이터 — 영어 원문 + 한글 번역 쌍
+
+- 카드의 굽는 글자는 영어가 원문(`text` · `ui.lines` · `caption.lines` · `sfx.text`)이고, 한글 번역은 같은 자리에 `ko`로 붙인다: `panel.ko` · `panel.ui.ko[]` · `panel.caption.ko[]` · `panel.sfx.ko`.
+- `comicDialoguePairs(card)`가 패널 순서대로 `{ panel, kind, en, ko }` 목록을 만든다. 화면의 대사 목록과 `대사 쌍 복사`가 이 목록을 쓰고, `콘티 복사`에는 `[영어 / 한글]` 블록으로 들어간다.
+- `comicSubtitlePairs(card)`는 말풍선 대사만 `{ panel, en, ko }`로 뽑는다. 자막 합성 스크립트의 `--pairs` 입력 형식과 같다.
+- `프롬프트 복사`·`Text만 복사`는 **영어만** 내보낸다(그대로 Krea 2에 넣는 값이기 때문). `card.stats`에 `pairs`(쌍 개수)·`koMissing`(번역 누락)을 더했다.
+- 시리즈 1·2·3 21장과 템플릿 4장의 대사·UI·캡션·효과음을 전부 영어 원문 + 한글 번역으로 다시 썼다(한글 음절이 본문에 남은 카드 0장).
+
+### 27-4. 악녀 빙의 §7 확정 4건 (세린 부장 12-10 00:37 전달 · 권고안 승인)
+
+1. **앵커 A안** — `black lace fan` · `black lace gloves` · `small silver locket` 3종으로 교체하고 `villainess` 7장을 재조립했다. 여주 DNA에 세 소품을 모두 넣어 어떤 카드에서도 앵커가 빠지지 않는다(테스트 전수 확인).
+2. **악역 파티 2체** — `ringleader`(악역 파티 리더: 크림슨 드레스·검은 깃털 머리장식·보석 지팡이·은색 가면)와 `enforcer`(악역 파티 집행자: 흑철 판금·크림슨 사시·투구)를 `cast`에 넣었다. 1화 표지 배경에 두 체를 세워 죽은 데이터가 되지 않게 했고, 2화 파티에서 본격 등장한다. 카드마다 `cast`를 명시해 표지에 파티 2체, 01-02·01-03에 아이, 01-04·01-06에 남주만 DNA가 들어간다.
+3. **표정 붕괴 횟수** — 1화 2회(`expressionBreak: true` = `CM-VL-01-02`·`CM-VL-01-05`), 2화부터 회차당 1회. 시리즈에 `expressionRule`을 남기고 테스트가 회차별 횟수를 확인한다.
+4. **반영 범위** — 01-02(빵)·01-05(클라이맥스)를 영문 대사 + 한글 번역 쌍과 큰 말풍선 여백 기준의 예시로 확정하고, 나머지 5장도 같은 규격으로 함께 정리했다(후속 PR 없이 7장 전량 완료).
+
+### 27-5. 자막 합성 파이프라인
+
+- `work/comic-subtitle/compose_ko_subtitle.py` — 생성 이미지 1장을 입력으로 받아 ① 검은 테두리로 닫힌 흰 말풍선(타원) 검출 ② 말풍선 안 검정 영어 글자만 골라 bbox·줄 수·줄 간격 산출(주변 흰 비율 필터로 꼬리·배경 그림 배제) ③ 영어 아래 남은 흰 여백 높이와 그 행의 흰 폭을 재서 ④ 가로 정중앙에 `(번역문)`을 합성한다.
+- 폰트 Noto Sans CJK KR Regular, 색 `#686868`, 크기 = 영어 줄 간격 × 0.42(성민 님 샘플 3360×5024에서 55px). 말풍선 흰 폭 90%·여백 높이 80%를 넘으면 자동 축소한다.
+- `--subtitle`(여러 번) · `--pairs pairs.json` · `--report`(검출·배치 JSON) · `--debug`(검출 박스) 옵션. 영어 대사가 없는(무대사) 말풍선은 건너뛴다.
+- 실물 검증: `카라2애니메_00108_.png`에 `(저 함정은 3시에 작동해.)` / `(기다려 줘.)`를 합성해 성민 님 샘플과 실측 대조했다(번역문 잉크 y614~670 vs 샘플 615~676, 폭 567 vs 595, 중심 x803 vs 759 — 샘플이 타원 중심에서 40px 왼쪽).
+
+### 27-6. 검증
+
+- `node scripts/invariants.mjs` 위반 0 · `npm test` **67개 전부 통과** · `npm run build` 성공.
+- 기존 「만화 연재 — 시리즈 3종이 가변 하이브리드 규격 …」에 ① 영문 길이 상한 ② 한글 쌍 존재 ③ 본문 한글 0자 ④ 영문 레터링·큰 말풍선 문구 ⑤ 악녀 §7 4건을 더했고, 새 테스트 「만화 연재 — 굽는 글자는 전부 영문이고 한글 번역은 대사 쌍으로만 남는다 (v83)」가 25장 전수로 ① `Text:` 블록 = 영문만 ② 굽는 글자 수 = 쌍 수 ③ 쌍의 영문 = `Text` ④ 번역 누락 0 ⑤ 자막 쌍 패널 순서 ⑥ 01-02·01-05 예시 문장을 확인한다.
+- 화면 테스트는 `영문 레터링 + 한글 자막` 배지·`대사 쌍 복사`·영문 `Text만 복사`·악역 파티 cast 표시·복사 본문 한글 0자를 확인하도록 갱신했다.
