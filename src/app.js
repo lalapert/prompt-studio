@@ -123,6 +123,10 @@ function mergeAnimeWorks(target, extraWorks, style = "anime") {
 }
 mergeAnimeWorks(WORK_CATALOG, ANIME_V73_WORKS);
 mergeAnimeWorks(ADULT_WORK_CATALOG, ANIME_V73_ADULT_WORKS);
+// v75(2026-12-09): 원작 성인 캐릭터 9명 성인 컷 108장. v73 생성기와 별도 파일로 두어
+// 생성기를 다시 돌려도 이 배치가 지워지지 않는다.
+mergeAnimeWorks(WORK_CATALOG, ANIME_V75_WORKS);
+mergeAnimeWorks(ADULT_WORK_CATALOG, ANIME_V75_ADULT_WORKS);
 
 const WORKS_BY_ID = Object.fromEntries(WORK_CATALOG.map(work => [workId(work.title), work]));
 const ADULT_WORKS_BY_ID = Object.fromEntries(ADULT_WORK_CATALOG.map(work => [workId(work.title), work]));
@@ -134,6 +138,40 @@ const SHOT_LABELS = {
   wide: "와이드",
   mobile: "모바일 배경화면"
 };
+
+// 카드 category에는 장면 분류와 제작 배치 이름이 섞여 있다. 배치 이름(`정상앵글 추가 (30)`,
+// `확장 패션·일상 (15)`, `LoRA 필수 앵커` 등)은 작업용 메모라 화면에서는 장면 분류로 보여 준다.
+// 데이터(prompts*.js)는 그대로 두고 표기만 바꿔, 필터 알약과 카드 배지가 같은 이름을 쓴다.
+const BATCH_CATEGORY_LABELS = new Map([
+  ["정상앵글 추가 (30)", "정상앵글"],
+  ["확장 패션·일상 (15)", "패션·일상"],
+  ["확장 야경·시네마틱 (15)", "야경·시네마틱"],
+  ["성숙·글래머 확장 (30)", "성숙·글래머"],
+  ["성숙·글래머 (4)", "성숙·글래머"],
+  ["성숙 스트릿·화보 (20)", "성숙 스트릿·화보"],
+  ["글래머·드레스/스트릿 (15)", "글래머·드레스"],
+  ["글래머·오피스/화보 (15)", "글래머·오피스"],
+  ["글래머·성숙 (8)", "글래머·성숙"],
+  ["AO 확장 (30)", "AO"],
+  ["SION 확장 (30)", "SION"],
+  ["MINTY 확장 (30)", "MINTY"],
+  ["MINTY 혀 장난 (20)", "MINTY"],
+  ["신규 50", "신규"],
+  ["새 포즈 10", "새 포즈"],
+  ["일상 추가 10", "일상"],
+  ["LoRA 필수 앵커", "필수 앵커"],
+  ["볼륨·밝기 개선 (3)", "화보"],
+  ["배너·바탕화면 (비학습용)", "배너·바탕화면"],
+  ["KIRA 선화 (12)", "KIRA 선화"]
+]);
+
+function categoryLabel(category) {
+  if (!category) return "";
+  const mapped = BATCH_CATEGORY_LABELS.get(category);
+  if (mapped) return mapped;
+  // 남은 수량 괄호(`SION (12)` 등)는 표기에서만 지운다.
+  return category.replace(/\s*\(\d+\)$/, "");
+}
 
 const STORAGE_KEYS = {
   navigation: "sera_studio_nav_v3",
@@ -289,7 +327,7 @@ const STYLE_RECIPES = {
       { k: "실사 카드", v: "RawGirl [Krea2] v3.0 0.70 + Real Skin 0.50~0.70" },
       { k: "네거티브", v: "비워 둠 (CFG 1.0에서는 사실상 무효)" }
     ],
-    tip: "제목의 LoRA 숫자는 CHECKPOINT_LORA_MATCHING.md §1의 화풍별 첫 LoRA 기본값입니다(반실사 1.3 · 실사 0.7 · 카라선화 1.5 · 예쁜선화 0.9 · 색연필선화 1.0 · 로판웹툰체 0.9 · 카라 애니메 0.5). 카라 애니메는 마스터피스 0.5 + 멜랑콜리 0.3이 기본이고, 선명한 캐릭터 컷은 마스터피스 0.5 단독입니다(1.3/1.0은 반실사 전용). 카드 화풍에 맞춰 전체 LoRA 체인을 이 레시피에서 확인하세요. 포스타입은 25컷 전량 세나(SENA) 고정(유료 12 + 맛보기 1 + 17+ 4 + 성인 8)이고 카드마다 `복사 (세나 생성용)`과 `판매용 복사 (인물 제외)` 두 벌입니다, 크랙은 B안 36 + C안 42(`{{img::}}` 슬롯 전량) + 엔딩 12컷(1,005×1,490 세로 · 크롭 금지) + 17+ 6컷 · 성인 12컷입니다. X 업로드는 일반·성인 카탈로그 전체를 화풍 → 모델·캐릭터별로 모아 보고, 그 위에 X 전용 신작 60컷(전연령 38 · 17+ 12 · 성인 10)을 같은 화풍·캐릭터 밑에 더합니다. 17+·성인 카드는 열자마자 함께 보이고, 상단 성인 포함 스위치로 19+ 카드를 숨길 수 있습니다."
+    tip: "제목의 LoRA 숫자는 CHECKPOINT_LORA_MATCHING.md §1의 화풍별 첫 LoRA 기본값입니다(반실사 1.3 · 실사 0.7 · 카라선화 1.5 · 예쁜선화 0.9 · 색연필선화 1.0 · 로판웹툰체 0.9 · 카라 애니메 0.5). 카라 애니메는 마스터피스 0.5 + 멜랑콜리 0.3이 기본이고, 선명한 캐릭터 컷은 마스터피스 0.5 단독입니다(1.3/1.0은 반실사 전용). 카드 화풍에 맞춰 전체 LoRA 체인을 이 레시피에서 확인하세요. 포스타입은 25컷 전량 세나(SENA) 고정(유료 12 + 맛보기 1 + 17+ 4 + 성인 8)이고 카드마다 `복사 (세나 생성용)`과 `판매용 복사 (인물 제외)` 두 벌입니다, 크랙은 B안 51컷(1:1 슬롯 36 + 엔딩 6 + 17+ 3 + 성인 6) + C안 57컷(1:1 슬롯 42 + 엔딩 6 + 17+ 3 + 성인 6) = 108컷입니다(엔딩은 1,005×1,490 세로 · 크롭 금지). X 업로드는 일반·성인 카탈로그 전체를 화풍 → 모델·캐릭터별로 모아 보고, 그 위에 X 전용 신작 60컷(전연령 38 · 17+ 12 · 성인 10)을 같은 화풍·캐릭터 밑에 더합니다. 17+·성인 카드는 열자마자 함께 보이고, 상단 성인 포함 스위치로 19+ 카드를 숨길 수 있습니다."
   }
 };
 
@@ -435,11 +473,20 @@ function getXRows(style = state.xStyle) {
   // 중복 판정은 (출처, ID)로 한다. 성인 카탈로그가 일반 카탈로그와 같은 카드 ID를
   // 쓰기 때문에(예: 일반 SA06 · 성인 SA06) ID만으로 거르면 성인 카드가 조용히 사라진다.
   const seen = new Set();
+  // 체크·복사는 카드 하나를 가리키는 토큰으로 한다. 같은 ID를 쓰는 일반·성인 카드가
+  // 체크 상태와 복사 대상을 공유하지 않도록, 두 번째부터는 `출처:ID`를 토큰으로 쓴다.
+  // (첫 카드는 기존 저장 키를 그대로 유지해 이미 체크해 둔 상태가 살아 있다.)
+  const tokens = new Set();
   const push = (card, key, source = "") => {
     if (!card?.body || !card.id) return;
     const dedupeKey = `${source}:${card.id}`;
     if (seen.has(dedupeKey)) return;
     seen.add(dedupeKey);
+    let token = card.id;
+    if (tokens.has(token)) token = `${source}:${card.id}`;
+    tokens.add(token);
+    card.xKey = token;
+    card.xStyle = style;
     card.group = `xch:${key}`;
     card.character = xCharacterLabel(key);
     rows.push({ card, key });
@@ -927,6 +974,16 @@ function getActiveRecipe() {
   return SECTIONS[state.style]?.[state.section]?.recipe ?? STYLE_RECIPES[state.style];
 }
 
+// 화면의 카드 하나를 가리키는 토큰. X 업로드에서만 같은 ID의 일반·성인 카드를 가른다.
+function promptToken(item) {
+  return isXMenu() && item?.xKey ? item.xKey : item?.id;
+}
+
+function findPromptByToken(token) {
+  const list = getCurrentPrompts();
+  return list.find(item => promptToken(item) === token) ?? list.find(item => item.id === token);
+}
+
 function checkKey(promptId) {
   // 한 카드의 체크는 보기 방식(성인 포함·성인 카탈로그)과 무관하게 같은 키를 쓴다.
   if (isWallpaperPage()) return `wp_${state.style}_${state.section}_${promptId}`;
@@ -976,6 +1033,13 @@ function getVisibleStyles() {
     .filter(style => Object.keys(getSections(style)).length > 0);
 }
 
+// 화면에 그리는 카드의 화풍. X 업로드 화면은 state.style이 `upload`라서
+// 카드가 들어온 화풍(item.xStyle)을 따로 본다.
+function promptStyleOf(item) {
+  if (isXMenu() && item?.xStyle) return item.xStyle;
+  return state.style;
+}
+
 function buildFullPrompt(item) {
   if (isWallpaperPage()) return item.body;
   let body = item.body;
@@ -987,7 +1051,11 @@ function buildFullPrompt(item) {
         : `${cm.dna}, ` + body;
     }
   }
-  if (state.style === "semireal" && state.section !== "sena" && !body.startsWith("NijiSIS")) {
+  // 반실사 LoRA 트리거는 복사 경로와 무관하게 항상 붙인다. 카드 본문에 `NijiSIS`가 있으면
+  // 그대로 두고, 없으면 앞에 붙인다(세나 섹션 예외를 두지 않는다 — v75).
+  // 본문이 이미 `masterpiece, very aesthetic, `로 시작하면(세나) 그 부분을 두 번 쓰지 않는다.
+  if (promptStyleOf(item) === "semireal" && !body.startsWith("NijiSIS")) {
+    if (/^masterpiece, very aesthetic, /i.test(body)) return `NijiSIS, ${body}`;
     return `NijiSIS, masterpiece, very aesthetic, ${body}`;
   }
   return body;
@@ -1253,7 +1321,7 @@ function renderWallpaperFilters() {
 function renderFilters() {
   if (isWallpaperPage()) return renderWallpaperFilters();
   const list = getCurrentPrompts();
-  const cats = [...new Set(list.map(i => i.category))];
+  const cats = [...new Set(list.map(i => categoryLabel(i.category)))].filter(Boolean);
   const shots = new Set(list.map(item => item.shot));
   const tagPills = ["유혹구도", "행위묘사"].map(tag => {
     const count = list.filter(item => (item.tags || []).includes(tag)).length;
@@ -1309,15 +1377,15 @@ function getFilteredPrompts() {
       if (state.filter === "rate:전연령" && (isAdultRated(item) || isSeventeenRated(item))) return false;
       if (state.filter.startsWith("group:") && item.group !== state.filter.slice(6)) return false;
       if (Object.hasOwn(SHOT_LABELS, state.filter) && item.shot !== state.filter) return false;
-      if (state.filter.startsWith("cat:") && item.category !== state.filter.slice(4)) return false;
+      if (state.filter.startsWith("cat:") && categoryLabel(item.category) !== state.filter.slice(4)) return false;
       if (state.filter.startsWith("tag:") && !(item.tags || []).includes(state.filter.slice(4))) return false;
     } else {
       if (Object.hasOwn(SHOT_LABELS, state.filter) && item.shot !== state.filter) return false;
-      if (state.filter.startsWith("cat:") && item.category !== state.filter.slice(4)) return false;
+      if (state.filter.startsWith("cat:") && categoryLabel(item.category) !== state.filter.slice(4)) return false;
       if (state.filter.startsWith("tag:") && !(item.tags || []).includes(state.filter.slice(4))) return false;
     }
 
-    const key = checkKey(item.id);
+    const key = checkKey(promptToken(item));
     if (onlyUnchecked && state.checked[key]) return false;
 
     if (state.search) {
@@ -1335,7 +1403,7 @@ function updateWallpaperProgress() {
   let checked = 0;
   list.forEach(item => {
     counts[item.purpose] = (counts[item.purpose] ?? 0) + 1;
-    if (state.checked[checkKey(item.id)]) checked++;
+    if (state.checked[checkKey(promptToken(item))]) checked++;
   });
   const pct = list.length ? Math.min(100, Math.round((checked / list.length) * 100)) : 0;
   document.getElementById("collected-count").textContent = checked;
@@ -1353,7 +1421,7 @@ function updateProgress() {
   let total = 0, closeup = 0, upper = 0, full = 0;
   const goal = list.length || 1;
   list.forEach(item => {
-    const key = checkKey(item.id);
+    const key = checkKey(promptToken(item));
     if (state.checked[key]) {
       total++;
       if (item.shot === "closeup") closeup++;
@@ -1373,7 +1441,8 @@ function updateProgress() {
 
 function toggleCheck(promptId) {
   const checked = readChecks();
-  const key = checkKey(promptId);
+  const token = promptId;
+  const key = checkKey(token);
   if (checked[key]) delete checked[key];
   else checked[key] = true;
   if (writeStored(STORAGE_KEYS.checked, checked)) state.checked = checked;
@@ -1521,17 +1590,18 @@ function renderPrompts() {
 }
 
 function renderPromptCard(item) {
-  const key = checkKey(item.id);
+  const key = checkKey(promptToken(item));
   const isChecked = !!state.checked[key];
   const fullPrompt = buildFullPrompt(item);
   const shotLabel = SHOT_LABELS[item.shot];
+  const token = promptToken(item);
 
   return `
     <article class="rounded-2xl border transition-all flex flex-col justify-between p-4 ${isChecked ? 'border-emerald-500/40 bg-emerald-950/15' : 'border-white/10 bg-surface-900/90 hover:border-white/20'}">
       <div>
         <div class="flex items-start justify-between gap-2 mb-2.5">
           <label class="flex items-start gap-2.5 cursor-pointer select-none flex-1">
-            <input type="checkbox" ${isChecked ? "checked" : ""} onchange="toggleCheck('${item.id}')"
+            <input type="checkbox" ${isChecked ? "checked" : ""} onchange="toggleCheck('${token}')"
               class="mt-0.5 h-4 w-4 rounded border-white/20 bg-surface-800 text-emerald-500 cursor-pointer" />
             <div>
               <div class="flex flex-wrap items-center gap-1.5 mb-1">
@@ -1552,9 +1622,9 @@ function renderPromptCard(item) {
           <div class="flex items-center gap-1.5 shrink-0">
             ${item.isCustom ? `<button onclick="deleteCustomPrompt('${item.id}')" class="rounded-xl bg-white/5 hover:bg-red-600/80 text-slate-400 hover:text-white px-2.5 py-1.5 text-xs">삭제</button>` : ""}
             ${item.publicBody
-              ? `<button onclick="copyPrompt('${item.id}')" class="rounded-xl bg-white/10 hover:bg-rose-600 text-white px-3 py-1.5 text-xs font-semibold transition">복사 (세나 생성용)</button>
-                 <button onclick="copyPublicPrompt('${item.id}')" class="rounded-xl bg-emerald-500/15 hover:bg-emerald-600 text-emerald-100 px-3 py-1.5 text-xs font-semibold transition">판매용 복사 (인물 제외)</button>`
-              : `<button onclick="copyPrompt('${item.id}')" class="rounded-xl bg-white/10 hover:bg-rose-600 text-white px-3 py-1.5 text-xs font-semibold transition">${item.caption ? "프롬프트 복사" : "복사"}</button>`}
+              ? `<button onclick="copyPrompt('${token}')" class="rounded-xl bg-white/10 hover:bg-rose-600 text-white px-3 py-1.5 text-xs font-semibold transition">복사 (세나 생성용)</button>
+                 <button onclick="copyPublicPrompt('${token}')" class="rounded-xl bg-emerald-500/15 hover:bg-emerald-600 text-emerald-100 px-3 py-1.5 text-xs font-semibold transition">판매용 복사 (인물 제외)</button>`
+              : `<button onclick="copyPrompt('${token}')" class="rounded-xl bg-white/10 hover:bg-rose-600 text-white px-3 py-1.5 text-xs font-semibold transition">${item.caption ? "프롬프트 복사" : "복사"}</button>`}
           </div>
         </div>
         ${item.description ? `<p class="mb-2 text-xs leading-relaxed text-slate-400">${escapeHtml(plainNote(item.description))}</p>` : ""}
@@ -1600,7 +1670,7 @@ function renderPromptCard(item) {
           <div class="mt-2 rounded-xl border border-white/5 bg-surface-950 p-3">
             <div class="mb-1 flex items-center justify-between gap-2">
               <span class="text-xs font-semibold text-slate-300">학습 캡션 초안</span>
-              <button onclick="copyPrompt('${item.id}', true)" class="rounded-xl bg-white/10 px-2.5 py-1.5 text-xs font-semibold text-white hover:bg-rose-600">캡션 복사</button>
+              <button onclick="copyPrompt('${token}', true)" class="rounded-xl bg-white/10 px-2.5 py-1.5 text-xs font-semibold text-white hover:bg-rose-600">캡션 복사</button>
             </div>
             <p class="font-mono text-[11px] leading-relaxed text-slate-300 select-all">${escapeHtml(item.caption)}</p>
           </div>
@@ -1608,21 +1678,21 @@ function renderPromptCard(item) {
       </div>
       <div class="mt-2.5 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-400">
         <div class="flex flex-wrap gap-1">${(item.tags||[]).map(t => `<span class="rounded bg-surface-850 px-1.5 py-0.5 text-[10px]">#${escapeHtml(t)}</span>`).join("")}</div>
-        <span class="text-[10px] text-slate-500">${escapeHtml(item.category)}</span>
+        <span class="text-[10px] text-slate-500">${escapeHtml(categoryLabel(item.category))}</span>
       </div>
     </article>
   `;
 }
 
 function copyPrompt(promptId, caption = false) {
-  const item = getCurrentPrompts().find(p => p.id === promptId);
+  const item = findPromptByToken(promptId);
   if (!item) return;
   const text = caption ? item.caption : buildFullPrompt(item);
   copyText(text, `[${item.id}] 복사되었습니다!`);
 }
 
 function copyPublicPrompt(promptId) {
-  const item = getCurrentPrompts().find(p => p.id === promptId);
+  const item = findPromptByToken(promptId);
   if (!item?.publicBody) return;
   copyText(item.publicBody, `[${item.id}] 판매용 프롬프트(세나 인물 DNA 제외)가 복사되었습니다!`);
 }
