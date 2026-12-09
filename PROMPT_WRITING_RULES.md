@@ -857,3 +857,36 @@ Min(@karina) 님 비서 세린 님 확정 기준으로, `src/prompts-adult.js`�
 - `node scripts/invariants.mjs` 위반 0 · `npm test` **67개 전부 통과** · `npm run build` 성공.
 - 기존 「만화 연재 — 시리즈 3종이 가변 하이브리드 규격 …」에 ① 영문 길이 상한 ② 한글 쌍 존재 ③ 본문 한글 0자 ④ 영문 레터링·큰 말풍선 문구 ⑤ 악녀 §7 4건을 더했고, 새 테스트 「만화 연재 — 굽는 글자는 전부 영문이고 한글 번역은 대사 쌍으로만 남는다 (v83)」가 25장 전수로 ① `Text:` 블록 = 영문만 ② 굽는 글자 수 = 쌍 수 ③ 쌍의 영문 = `Text` ④ 번역 누락 0 ⑤ 자막 쌍 패널 순서 ⑥ 01-02·01-05 예시 문장을 확인한다.
 - 화면 테스트는 `영문 레터링 + 한글 자막` 배지·`대사 쌍 복사`·영문 `Text만 복사`·악역 파티 cast 표시·복사 본문 한글 0자를 확인하도록 갱신했다.
+
+## 28. v84 — 전 카탈로그 문단 줄바꿈(`\n\n`) 통일 (2026-12-10)
+
+세린 부장(@karina) 전달로 성민 님 지시(2026-12-09 23:53, 2026-12-10 00:37 재촉)를 받아, 한 줄 통짜로 남아 있던 프롬프트 본문을 v73 규격의 문단 줄바꿈(`\n\n`)으로 전 카탈로그에 맞췄다. **단어·태그·문장·쉼표는 한 글자도 바꾸지 않았고, 공백만 다르다**(검사: 모든 본문에서 `본문.split('\n\n').join(' ')`이 원문과 같음).
+
+### 28-1. 문단 단위 — v73 8블록 해부
+
+`src/prompts-anime-v73.js`의 8블록을 기준으로 삼았다: ① 화풍·품질 태그(헤더) ② 카메라(거리·높이·크롭) ③ 캐릭터 DNA ④ 의상·디테일 ⑤ 포즈·표정 ⑥ 배경·소품 ⑦ 조명·색감 ⑧ 마무리·가드(`tasteful non-explicit …`, `Dazzling rim lighting …`, `Her proportions are 7.5 heads tall …`, `no 3D look.`). 본문에 이 역할이 드러나 있으면 그 자리에서 문단을 끊고, 같은 역할이 이어지면 한 문단으로 묶는다.
+
+### 28-2. 적용 범위 (본문 4,340건)
+
+| 파일 | 카드 | 문단이 생긴 본문 | 평균 문단 |
+|---|---|---|---|
+| `src/prompts.js` | 1,827 | 1,827 | 5.6 |
+| `src/prompts-adult.js` | 2,035 | 1,927 (108장은 v76에서 이미 8블록) | 6.3 |
+| `src/prompts-wallpaper.js` | 52 | 52 | 7.8 |
+| `src/prompts-upload.js` | 197 (+`publicBody` 25) | 222 | 7.0 |
+| `src/prompts-anime-v75.js` | 108 | 108 (생성기에서 8블록) | 8.9 |
+| `src/prompts-oc-v76.js` | 96 | 96 (조립 함수에서 문단 결합) | 3.5 |
+
+### 28-3. 만든 방식
+
+- **`src/prompts.js` · `prompts-adult.js` · `prompts-wallpaper.js` · `prompts-upload.js`**: `scripts/lib/paragraphs.mjs`의 `paragraphize()`로 문자열 리터럴을 다시 썼다(템플릿 리터럴 `${...}`은 조각별로 처리). `scripts/apply-paragraphs.mjs`가 대상이고, `--check`로 문단이 없는 본문을 잡는다.
+- **`src/prompts-anime-v75.js`**: 생성기 `scripts/generate-anime-v75.mjs`가 8블록을 `.join('\n\n')`으로 잇도록 고쳤다(직접 고치지 않고 재생성).
+- **`src/prompts-oc-v76.js`**: 조립 함수(`ocSemi`·`ocLine`·`ocPretty`·`ocColor`·`ocRofan`)가 헤더·DNA·장면·포인트 색·마무리 사이를 `\n\n`으로 잇고, 장면은 문장 경계에서 한 번 더 끊는다.
+- **`src/app.js`**: X 업로드의 캐릭터 묶음이 본문 앞머리에서 캐릭터를 읽으므로(`xAnimeCharacterKey`), 줄바꿈을 공백으로 편 뒤 읽도록 고쳤다. 이걸 고치지 않으면 X 화면의 캐릭터별 컷 수가 줄어든다.
+- **`tests/studio.test.mjs`**: 글자 내용을 보는 검사는 줄바꿈을 공백으로 눌러서 보고(`flat()`·`evalModule(source)`), 블록 구조를 보는 검사만 `evalModule(source, true)`로 원문을 읽는다. v84 검사 1개(전 카탈로그 문단 유무·경계 공백·복사본 반영)를 더했다.
+
+### 28-4. 주의
+
+- 문단 경계의 쉼표는 **그대로 둔다**(줄바꿈만 넣는다). `tasteful non-explicit framing, …` 처럼 쉼표로 이어지는 꼬리·가드 문장이 한 문단 안에서 끊기지 않는다.
+- 화면의 프롬프트 박스는 `white-space`가 기본값이라 **줄바꿈이 접혀 보인다**. 문단은 복사·TXT 내보내기·제작실(입력창)에서 그대로 살아 있고, 화면에서도 문단으로 보이게 하려면 프롬프트 박스에 `whitespace-pre-wrap`을 붙이는 별도 작업이 필요하다(기존 검사 22곳이 `.*` 정규식이라 함께 손봐야 한다).
+

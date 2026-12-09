@@ -503,8 +503,10 @@ function xSlug(text) {
 }
 
 function xAnimeCharacterKey(card) {
-  const nl = card.body.match(/^anime illustration of ([^,]+?)(?: from [^,]+)?, /);
-  const tag = card.body.match(/1girl, solo, ([^,]+)/);
+  // v83(2026-12-10): 본문이 문단(`\n\n`)으로 나뉘어 있어도 캐릭터를 읽도록 줄바꿈을 공백으로 편다.
+  const body = card.body.replace(/\s*\n+\s*/g, " ");
+  const nl = body.match(/^anime illustration of ([^,]+?)(?: from [^,]+)?, /);
+  const tag = body.match(/1girl, solo, ([^,]+)/);
   const raw = (nl ? nl[1] : tag ? tag[1] : "").split(" from ")[0];
   const key = xSlug(raw);
   return X_CHAR_ALIASES[key] ?? (key || "others");
