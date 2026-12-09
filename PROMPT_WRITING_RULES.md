@@ -736,7 +736,8 @@ Min(@karina) 님 비서 세린 님 확정 기준으로, `src/prompts-adult.js`�
 | 클라이맥스·감정 펀치라인 | **1칸 풀블리드 고정** | 회차마다 최소 1장. 얼굴 100% + 표정 3종(눈·볼·입) + 한 줄 |
 | 펀치라인 | 1~2칸 | 마지막 줄 1줄. 해석·감탄이 남는 문장 |
 
-- 템플릿 4종은 컷 수의 이름이다: `P1`(1~2칸 강조) · `P2`(3칸 기승전) · `P3`(4칸 기승전결) · `P4`(3~6칸 다컷). 한 회차 안에서 섞어 쓰는 것이 기본값이다.
+- 템플릿 4종은 컷 수의 이름이다: `P1`(1~2칸 강조) · `P2`(3칸 기승전) · `P3`(4칸 기승전결) · `P4`(3~4칸 다컷). 한 회차 안에서 섞어 쓰는 것이 기본값이다.
+- 카드의 컷 수는 `panelCount`(1~4) 필드로 고정한다. `panels.length`에서 파생하며 5칸 이상은 쓰지 않는다. 중요 비트는 `isKeyBeat`(표지·클라이맥스), 클라이맥스는 `isClimax`로 표시하고 두 필드는 `pageRole`에서 파생한다. `isKeyBeat` 카드는 `panelCount: 1` · `fullBleed: true` 고정이다.
 - 표지·클라이맥스 카드는 `fullBleed: true`이고 `COMIC_LAYOUTS[1]`의 `one single full-bleed vertical panel` 문구를 쓴다.
 - 다컷 페이지도 같은 장소·같은 카메라를 유지하고 손·시선·소품만 바꾼다(`the same camera height and distance across all panels`).
 
@@ -776,3 +777,35 @@ Min(@karina) 님 비서 세린 님 확정 기준으로, `src/prompts-adult.js`�
 - **8블록 적용**: 네 장 모두 ① 화풍 헤더 ② 카메라 3층 한 문장 ③ DNA ④ 의상·손(손마다 할 일 하나) ⑤ 표정(입·시선·고개만, 눈 표정 형용사 없음) ⑥ 배경·여백 ⑦ 빛 1 + 반사면 1 ⑧ 화풍 마감 순서로 썼다. 카메라 3층은 거리·앵글·렌즈감·크롭 위/아래 끝점·시점 근거 면을 한 문장에 담았다(예: `an arm's length … 50mm feel … just above her knitted beanie and just below the knot of the scarf … snow-capped kerb stones`).
 - **규격 준수**: 반실사는 전신을 쓰지 않아 하이앵글 강제 대상이 아니고(정면 상반신·클로즈업), 실사 전신은 아이레벨 5걸음에 `7.5 heads tall`·`natural head size`(X_PROP)를 붙였다. 전연령 카드 4장 모두 X_LOCK, 글자 가드·목선 가드는 넣지 않았다(v75·v77). `no text` 없음, 카라 애니메는 `no 3D look.` 테일 유지.
 - **검증**: `node scripts/invariants.mjs` 위반 0(일반 2,562 · 성인 2,514 · 업로드 **197**) · `npm test` **64개 전부 통과** · `npm run build` 성공.
+
+## 26. v82 — 만화 연재 테스트 화풍 10종 · 가변 하이브리드 필드 정합 (2026-12-09)
+
+세린 부장(@karina) 전달로 성민 님이 확정한 만화 연재 포맷(슬라이드 1장 1~4칸, 표지·중요·클라이맥스 비트 1칸 고정, 회차마다 1칸 최소 1장)을 코드·화면·CI에 맞추고, 같은 콘티를 10가지 화풍으로 시험하는 프리셋을 「만화 연재」 메뉴에 넣었다. §21 성민 님 전용 제작실과는 데이터·저장소·화면이 완전히 분리되어 있고, 이번 작업에서 제작실 코드·자료를 열거나 고치지 않았다.
+
+### 26-1. 테스트 화풍 10종
+
+- **데이터**: `src/prompts-comic.js`의 `COMIC_STYLE_PRESETS` 10종. 이름과 태그는 세린 님이 전달한 원문 그대로이며 토씨 하나 바꾸지 않는다(테스트가 10쌍을 전수 대조한다).
+  1. 인스타툰 깔끔 흑백+원포인트 — `1.6::clean black ink lineart, minimalist instatoon style, crisp white background, flat monochrome with single blush accent::`
+  2. 몽글몽글 손그림 연필/파스텔 — `1.6::soft hand-drawn pencil lineart, warm paper texture, gentle pastel crayon colouring, cozy instatoon style::`
+  3. 투명 수채화 펜선 로맨스 — `1.6::delicate brown ink lineart, translucent watercolour wash, soft bleeding edges, airy Korean webtoon romance style::`
+  4. 명랑 개그 굵은 브러시 펜 — `1.6::bold expressive brush ink outlines, flat comic colouring, minimal shading, punchy gag webtoon style::`
+  5. 90년대 레트로 셀 애니 — `1.6::1990s retro cel anime style, soft film grain, muted vintage palette, classic hand-painted cel shading::`
+  6. 한국 정통 로맨스 웹툰 — `1.6::polished Korean romance webtoon style, crisp digital lineart, luminous skin shading, soft rim lighting::`
+  7. 미니멀 4컷 에세이툰 — `1.6::simple rounded lineart, flat pastel fills, clean uncluttered composition, modern 4-koma essay comic style::`
+  8. 고대비 모노톤+눈동자 강조 — `1.6::high-contrast monochrome manga ink, halftone screentone shadows, sharp linework, single vivid eye colour accent::`
+  9. 구아슈 회화풍 애니 — `1.6::hand-painted gouache background texture, clean expressive anime character lineart, warm sunlit nostalgic palette::`
+  10. 00083·84 순정 정본 직계 — `1.6::crisp thin anime lineart, clean soft cel shading, subtle cheek highlight, slightly desaturated everyday background::`
+- **적용 방식**: 화면은 시리즈 알약 아래 `🎨 테스트 화풍 10종` 패널이다. `시리즈 기본 화풍` + 10종 알약 중 하나를 고르면, `프롬프트 복사`·`콘티 복사`가 카드 본문에서 **시리즈 화풍 문장 한 줄만** 고른 태그로 바꿔 내보낸다(`buildComicPrompt(card, { style })` · `comicPromptWithStyle()`). 카드 구성·컷 수·DNA·대사·`Text:` 블록은 그대로이고, 카드에는 `🎨 <화풍 이름>` 배지가 붙는다. `화풍 태그만 복사`로 태그 한 줄만 따로 쓸 수 있다.
+- **보존**: 화풍을 고르지 않았을 때 복사되는 본문은 v80·v81의 `card.body`와 완전히 같다. 10종은 어느 카드에도 저장되지 않고 선택 상태(`state.comic.style`)로만 존재한다.
+
+### 26-2. 가변 하이브리드 필드
+
+- **`panelCount`(1~4)**: 카드의 `panels.length`에서 파생한다. 5·6칸 레이아웃은 폐기했고 `COMIC_LAYOUTS`는 1~4칸만 둔다. `P4` 템플릿은 `panelBounds: [3, 4]` · `maxLines: 5`로 맞추고, 5칸이던 템플릿 예시 `CM-TP-04`는 4칸(대사 2 + 효과음 1, 무대사 2칸)으로 다시 조립했다.
+- **`isClimax` / `isKeyBeat`**: `pageRole`에서 파생한다. `isKeyBeat`는 표지(`cover`)·클라이맥스(`climax`)이고, 이 카드는 `panelCount: 1` · `fullBleed: true` 고정이다. 표지 3장의 `fullBleed`도 `true`로 맞춰 배지·검사가 같은 값을 본다.
+- **회차 검사**: 시리즈 3종의 각 회차에서 ① 1칸 카드 최소 1장 ② 클라이맥스 카드 최소 1장·전부 1칸 ③ 표지 1칸 정확히 1장 ④ 회차 6~9장을 CI가 확인한다.
+- **화면**: 회차 머리에 `1칸 N장`을 함께 표시하고, 중요 비트 카드에는 `중요 비트 · 1칸 고정` 배지를 붙인다.
+
+### 26-3. 검증
+
+- 테스트 2개 추가 — 「만화 연재 — 테스트 화풍 10종이 태그 원문 그대로이고 가변 하이브리드 필드(panelCount·isClimax·isKeyBeat)가 규격을 지킨다」가 ① 화풍 10종 이름·태그 원문·ID ② `panelCount` 1~4·파생 일치 ③ `isKeyBeat` 1칸·풀블리드 ④ 회차별 1칸·클라이맥스·6~9장 ⑤ 화풍 치환 시 화풍 줄만 바뀌고 `Text:`·줄 수 유지 ⑥ 10종 본문 10개 모두 다름을, 「만화 연재 화면 — 테스트 화풍 10종을 골라 복사 프롬프트에 적용하고 기본 화풍으로 되돌린다」가 ① 알약 11개(기본+10종) ② 선택·배지·태그 미리보기 ③ 복사 클립보드 일치 ④ 콘티 복사 적용 ⑤ 화풍 태그만 복사 ⑥ 시리즈 전환 시 선택 유지 ⑦ 기본 화풍 복귀 시 원문 복원 ⑧ 390px 가로 스크롤 0을 확인한다(전체 66개 테스트).
+- `node scripts/invariants.mjs` 위반 0 · `npm test` 66개 전부 통과 · `npm run build` 성공 · 라이브 `https://lalapert.github.io/prompt-studio/` HTTP 200·390px 확인.
