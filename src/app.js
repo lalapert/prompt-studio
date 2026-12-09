@@ -384,7 +384,9 @@ const state = {
   customPrompts: [],
   checked: {},
   // 성민 님 전용 제작실의 화면 상태(검색·필터·수정 중인 카드). 내용은 localStorage에서 읽는다.
-  workspace: { items: [], filter: "all", search: "", editingId: null }
+  workspace: { items: [], filter: "all", search: "", editingId: null },
+  // 제작실 레퍼런스(화풍 접두·접미 · 애니메 캐릭터 묘사)의 화면 상태
+  workspaceRef: { styleFilter: "all", charWork: "all", charSearch: "" }
 };
 
 function isWallpaperPage() {
@@ -2070,6 +2072,188 @@ function renderWorkspacePage() {
   const mobileLabel = document.getElementById("mobile-active-label");
   if (mobileLabel) mobileLabel.textContent = "성민 님 제작실 · 개인 저장 전용";
   renderWorkspace();
+  renderWorkspaceReference();
+}
+
+// ── 레퍼런스: 화풍별 접두·접미 / 애니메 캐릭터 정본 묘사 ──────────────────
+// 데이터는 `src/studio-reference.js`(생성기 `scripts/generate-studio-reference.mjs`)이다.
+// 모든 문장은 카탈로그 카드 본문에서 그대로 뽑은 것이라, 여기서 새로 쓰지 않는다.
+function styleAsset(id) {
+  return (typeof STUDIO_STYLE_ASSETS === "undefined" ? [] : STUDIO_STYLE_ASSETS).find(asset => asset.id === id);
+}
+
+function characterAsset(key) {
+  return (typeof STUDIO_CHARACTER_DNA === "undefined" ? [] : STUDIO_CHARACTER_DNA).find(entry => entry.key === key);
+}
+
+function renderWorkspaceReference() {
+  renderStyleAssets();
+  renderCharacterAssets();
+}
+
+function renderStyleAssets() {
+  if (typeof STUDIO_STYLE_ASSETS === "undefined") return;
+  const assets = STUDIO_STYLE_ASSETS;
+  const filter = state.workspaceRef.styleFilter;
+  const visible = filter === "all" ? assets : assets.filter(asset => asset.id === filter);
+  const count = document.getElementById("workspace-style-count");
+  if (count) count.textContent = `${visible.length}개 화풍 · ${assets.reduce((sum, asset) => sum + asset.cards, 0).toLocaleString()}컷 기준`;
+
+  const pills = document.getElementById("workspace-style-pills");
+  if (pills) {
+    const items = [{ id: "all", label: `전체 (${assets.length})` },
+      ...assets.map(asset => ({ id: asset.id, label: asset.style }))];
+    pills.innerHTML = items.map(item => `
+      <button type="button" onclick="setStyleAssetFilter('${escapeHtml(item.id)}')"
+        class="rounded-xl border px-2.5 py-1 text-[11px] font-semibold transition ${filter === item.id ? 'border-indigo-500 bg-indigo-600/30 text-white' : 'border-white/10 bg-surface-900 text-slate-300 hover:bg-surface-800 hover:text-white'}">
+        ${escapeHtml(item.label)}
+      </button>
+    `).join("");
+  }
+
+  const grid = document.getElementById("workspace-style-cards");
+  if (!grid) return;
+  grid.innerHTML = visible.map(asset => `
+    <article data-style-asset="${escapeHtml(asset.id)}" class="flex flex-col gap-2 rounded-2xl border border-indigo-500/20 bg-surface-950/60 p-3.5">
+      <div class="flex items-start justify-between gap-2">
+        <div class="min-w-0">
+          <h4 class="text-sm font-bold leading-snug text-white">${escapeHtml(asset.style)}</h4>
+          <p class="mt-0.5 text-[11px] leading-relaxed text-slate-400">${escapeHtml(asset.model)}</p>
+        </div>
+        <span class="shrink-0 rounded-md border border-indigo-400/30 bg-indigo-500/10 px-1.5 py-0.5 text-[10px] font-bold text-indigo-200">적용 ${Math.round(asset.coverage * 100)}%</span>
+      </div>
+      <div class="rounded-xl border border-indigo-500/25 bg-indigo-950/20 p-2.5">
+        <div class="flex items-center justify-between gap-2">
+          <span class="text-[11px] font-bold text-indigo-200">접두 · 맨 앞</span>
+          <div class="flex shrink-0 items-center gap-1.5">
+            <button type="button" onclick="copyStyleAsset('${escapeHtml(asset.id)}', 'prefix')" class="rounded-lg bg-white/10 px-2 py-1 text-[10px] font-semibold text-white transition hover:bg-indigo-600">접두 복사</button>
+            <button type="button" onclick="insertStyleAsset('${escapeHtml(asset.id)}', 'prefix')" class="rounded-lg bg-white/5 px-2 py-1 text-[10px] font-semibold text-slate-300 transition hover:bg-surface-800 hover:text-white">입력창에 넣기</button>
+          </div>
+        </div>
+        <p class="mt-1 select-all whitespace-pre-wrap break-words font-mono text-[11px] leading-relaxed text-slate-200">${escapeHtml(asset.prefix)}</p>
+      </div>
+      <div class="rounded-xl border border-indigo-500/25 bg-indigo-950/20 p-2.5">
+        <div class="flex items-center justify-between gap-2">
+          <span class="text-[11px] font-bold text-indigo-200">접미 · 장면 뒤</span>
+          <div class="flex shrink-0 items-center gap-1.5">
+            <button type="button" onclick="copyStyleAsset('${escapeHtml(asset.id)}', 'suffix')" class="rounded-lg bg-white/10 px-2 py-1 text-[10px] font-semibold text-white transition hover:bg-indigo-600">접미 복사</button>
+            <button type="button" onclick="insertStyleAsset('${escapeHtml(asset.id)}', 'suffix')" class="rounded-lg bg-white/5 px-2 py-1 text-[10px] font-semibold text-slate-300 transition hover:bg-surface-800 hover:text-white">입력창에 넣기</button>
+          </div>
+        </div>
+        <p class="mt-1 select-all whitespace-pre-wrap break-words font-mono text-[11px] leading-relaxed text-slate-200">${escapeHtml(asset.suffix)}</p>
+      </div>
+      <p class="text-[11px] leading-relaxed text-slate-400"><b class="text-slate-200">LoRA</b> · ${escapeHtml(asset.lora)}</p>
+      <p class="text-[11px] leading-relaxed text-slate-400"><b class="text-slate-200">비율</b> · ${escapeHtml(asset.ratio)}</p>
+      <p class="text-[10.5px] leading-relaxed text-slate-500">${escapeHtml(asset.note)}</p>
+    </article>
+  `).join("");
+}
+
+function renderCharacterAssets() {
+  if (typeof STUDIO_CHARACTER_DNA === "undefined") return;
+  const all = STUDIO_CHARACTER_DNA;
+  const works = [...new Set(all.map(entry => entry.work))].sort((a, b) => a.localeCompare(b, "ko"));
+  const select = document.getElementById("workspace-char-work");
+  if (select) {
+    const value = state.workspaceRef.charWork;
+    select.innerHTML = [`<option value="all">전체 작품 (${all.length})</option>`,
+      ...works.map(work => `<option value="${escapeHtml(work)}">${escapeHtml(work)} (${all.filter(entry => entry.work === work).length})</option>`)].join("");
+    select.value = works.includes(value) ? value : "all";
+    if (select.value !== value) state.workspaceRef.charWork = "all";
+  }
+  const term = state.workspaceRef.charSearch.trim().toLowerCase();
+  const visible = all.filter(entry => {
+    if (state.workspaceRef.charWork !== "all" && entry.work !== state.workspaceRef.charWork) return false;
+    if (!term) return true;
+    return `${entry.name} ${entry.key} ${entry.work} ${entry.dna}`.toLowerCase().includes(term);
+  });
+  const count = document.getElementById("workspace-char-count");
+  if (count) count.textContent = `${visible.length} / ${all.length}명`;
+  const grid = document.getElementById("workspace-char-cards");
+  if (!grid) return;
+  if (!visible.length) {
+    grid.innerHTML = `<div class="xl:col-span-2 rounded-2xl border border-white/10 bg-surface-900 p-8 text-center text-sm text-slate-400">조건에 맞는 캐릭터가 없습니다.</div>`;
+    return;
+  }
+  grid.innerHTML = visible.map(entry => `
+    <article data-character-key="${escapeHtml(entry.key)}" class="flex flex-col gap-2 rounded-2xl border border-emerald-500/20 bg-surface-950/60 p-3.5">
+      <div class="flex items-start justify-between gap-2">
+        <div class="min-w-0">
+          <h4 class="text-sm font-bold text-white">${escapeHtml(entry.name)}</h4>
+          <p class="mt-0.5 text-[11px] text-slate-400">${escapeHtml(entry.work)} · ${escapeHtml(entry.kind)} · ${entry.cards}컷</p>
+        </div>
+        <div class="flex shrink-0 items-center gap-1.5">
+          <button type="button" onclick="copyCharacterDna('${escapeHtml(entry.key)}')" class="rounded-lg bg-white/10 px-2.5 py-1 text-[10px] font-semibold text-white transition hover:bg-emerald-600">복사</button>
+          <button type="button" onclick="insertCharacterDna('${escapeHtml(entry.key)}')" class="rounded-lg bg-white/5 px-2 py-1 text-[10px] font-semibold text-slate-300 transition hover:bg-surface-800 hover:text-white">입력창에 넣기</button>
+        </div>
+      </div>
+      <p class="select-all whitespace-pre-wrap break-words font-mono text-[11px] leading-relaxed text-slate-200">${escapeHtml(entry.dna)}</p>
+    </article>
+  `).join("");
+}
+
+function setStyleAssetFilter(id) {
+  state.workspaceRef.styleFilter = id;
+  renderStyleAssets();
+}
+
+function handleCharacterSearch(value) {
+  state.workspaceRef.charSearch = value;
+  renderCharacterAssets();
+}
+
+function setCharacterWork(value) {
+  state.workspaceRef.charWork = value;
+  renderCharacterAssets();
+}
+
+function copyStyleAsset(id, part) {
+  const asset = styleAsset(id);
+  const text = asset?.[part];
+  if (!text) return;
+  copyText(text, `[${asset.style}] ${part === "prefix" ? "접두" : "접미"}가 복사되었습니다!`);
+}
+
+function copyCharacterDna(key) {
+  const entry = characterAsset(key);
+  if (!entry) return;
+  copyText(entry.dna, `[${entry.name}] 정본 묘사가 복사되었습니다!`);
+}
+
+// 작성 폼이 닫혀 있으면 열고, 본문 입력창을 돌려준다.
+function workspaceBodyField() {
+  const form = document.getElementById("workspace-form");
+  if (form && form.hidden) openWorkspaceForm();
+  return document.getElementById("ws-body");
+}
+
+function insertIntoWorkspaceBody(text, position = "end") {
+  const field = workspaceBodyField();
+  if (!field || !text) return;
+  const current = field.value.trim();
+  let value;
+  if (position === "start") {
+    value = current.startsWith(text.trim()) ? current : `${text}${current}`;
+  } else {
+    value = !current ? text : current.endsWith(text.trim()) ? current : `${current} ${text}`;
+  }
+  field.value = value;
+  field.scrollIntoView({ block: "center" });
+  field.focus();
+  field.selectionStart = field.selectionEnd = value.length;
+  showToast("작성 입력창에 넣었습니다.");
+}
+
+function insertStyleAsset(id, part) {
+  const asset = styleAsset(id);
+  if (!asset) return;
+  insertIntoWorkspaceBody(asset[part], part === "prefix" ? "start" : "end");
+}
+
+function insertCharacterDna(key) {
+  const entry = characterAsset(key);
+  if (!entry) return;
+  insertIntoWorkspaceBody(entry.dna, "end");
 }
 
 function renderWorkspace() {

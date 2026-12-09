@@ -155,7 +155,7 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
     nodes => nodes.map(node => node.getAttribute('src') ?? node.getAttribute('href'))
   );
   assert.deepEqual(assets.map(name => name.replace(/\.[a-f0-9]{12}(?=\.)/, '.hash')), [
-    './styles.hash.css', './prompts.hash.js', './prompts-adult.hash.js', './prompts-wallpaper.hash.js', './prompts-upload.hash.js', './prompts-anime-v73.hash.js', './prompts-anime-v75.hash.js', './prompts-oc-v76.hash.js', './app.hash.js'
+    './styles.hash.css', './prompts.hash.js', './prompts-adult.hash.js', './prompts-wallpaper.hash.js', './prompts-upload.hash.js', './prompts-anime-v73.hash.js', './prompts-anime-v75.hash.js', './prompts-oc-v76.hash.js', './studio-reference.hash.js', './app.hash.js'
   ]);
   assert.equal(await page.locator('#prompt-grid').evaluate(el => getComputedStyle(el).display), 'grid');
   assert.equal(await page.locator('#add-prompt-modal').isVisible(), false);
@@ -5042,6 +5042,171 @@ test('성민 님 전용 프롬프트 제작실 — 로컬 저장으로 작성·�
   assert.ok(linkBox && linkBox.x >= 0 && linkBox.x + linkBox.width <= 390, '제작실 버튼이 화면 안');
   for (const box of [await page.locator('#workspace-page').boundingBox(), await page.locator('#workspace-grid article').first().boundingBox()]) {
     assert.ok(box && box.x >= 0 && box.x + box.width <= 390.5, `모바일 화면 폭 안 (${box?.width})`);
+  }
+  assert.deepEqual(errors, []);
+});
+
+// 성민 님 추가 지시(2026-12-09): 제작실에서 화풍별 접두·접미와 애니메 캐릭터 정본 묘사를 바로 복붙.
+// 레퍼런스 문장이 카탈로그에 실제로 쓰인 문장인지, 화면에서 복사·입력창 삽입이 되는지 검사한다.
+test('제작실 레퍼런스 데이터는 카탈로그 문장에서 뽑았고 화풍 적용률 50% 이상이다', async () => {
+  const files = await readdir(dist);
+  const loadBundle = async (prefix, names) => {
+    const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
+    assert.ok(name, `${prefix} 번들이 있어야 한다`);
+    const source = await readFile(new URL(name, dist), 'utf8');
+    return new Function(source + `; return { ${names.join(', ')} };`)();
+  };
+  const reference = await loadBundle('studio-reference.', ['STUDIO_STYLE_ASSETS', 'STUDIO_CHARACTER_DNA']);
+  const prompts = await loadBundle('prompts.', ['PROMPT_CATALOG', 'WORK_CATALOG']);
+  const adult = await loadBundle('prompts-adult.', ['ADULT_PROMPT_CATALOG', 'ADULT_WORK_CATALOG']);
+  const anime73 = await loadBundle('prompts-anime-v73.', ['ANIME_V73_WORKS', 'ANIME_V73_ADULT_WORKS']);
+  const anime75 = await loadBundle('prompts-anime-v75.', ['ANIME_V75_WORKS', 'ANIME_V75_ADULT_WORKS']);
+
+  const styles = reference.STUDIO_STYLE_ASSETS;
+  assert.ok(styles.length >= 9, `화풍 레퍼런스 ${styles.length}개`);
+  const ids = styles.map(asset => asset.id);
+  for (const required of ['semireal', 'lineart', 'prettyline', 'rofan', 'colorline', 'anime', 'anime-anima', 'insta']) {
+    assert.ok(ids.includes(required), `${required} 화풍 레퍼런스가 있어야 한다`);
+  }
+  const normalize = text => text.replace(/\s+/g, ' ').trim();
+  const copyForm = (body, prefix) => {
+    if (!prefix.startsWith('NijiSIS')) return normalize(body);
+    const text = normalize(body);
+    if (text.startsWith('NijiSIS')) return text;
+    if (/^masterpiece, very aesthetic, /i.test(text)) return `NijiSIS, ${text}`;
+    return `NijiSIS, masterpiece, very aesthetic, ${text}`;
+  };
+  const catalogBodies = [
+    ...Object.values(prompts.PROMPT_CATALOG).flatMap(groups => Object.values(groups).flat().map(card => card.body)),
+    ...prompts.WORK_CATALOG.flatMap(work => Object.values(work).filter(Array.isArray).flat().map(card => card.body)),
+    ...[...anime73.ANIME_V73_WORKS, ...anime73.ANIME_V73_ADULT_WORKS, ...anime75.ANIME_V75_WORKS, ...anime75.ANIME_V75_ADULT_WORKS]
+      .flatMap(work => work.anime ?? []).map(card => card.body)
+  ];
+  for (const asset of styles) {
+    assert.ok(asset.prefix.length >= 12 && asset.suffix.length >= 20, `${asset.id} 접두·접미 길이`);
+    assert.ok(asset.coverage >= 0.5, `${asset.id} 적용률 ${asset.coverage}`);
+    assert.ok(asset.model && asset.lora && asset.ratio, `${asset.id} 모델·LoRA·비율`);
+    const head = normalize(asset.prefix).slice(0, 44);
+    const bodies = catalogBodies.map(body => copyForm(body, asset.prefix));
+    const hits = bodies.filter(text => text.startsWith(head)).length;
+    assert.ok(hits >= 10, `${asset.id} 접두가 카탈로그 ${hits}컷에서 실제로 쓰인다`);
+  }
+
+  const characters = reference.STUDIO_CHARACTER_DNA;
+  assert.ok(characters.length >= 70, `애니메 캐릭터 ${characters.length}명`);
+  assert.equal(new Set(characters.map(entry => entry.key)).size, characters.length, '캐릭터 키 중복 없음');
+  const works = [...anime73.ANIME_V73_WORKS, ...anime73.ANIME_V73_ADULT_WORKS, ...anime75.ANIME_V75_WORKS, ...anime75.ANIME_V75_ADULT_WORKS];
+  const animeBodies = [
+    ...works.flatMap(work => work.anime ?? []).map(card => card.body),
+    ...prompts.WORK_CATALOG.flatMap(work => work.anime ?? []).map(card => card.body),
+    ...adult.ADULT_WORK_CATALOG.flatMap(work => work.anime ?? []).map(card => card.body)
+  ].map(normalize);
+  for (const entry of characters) {
+    assert.ok(entry.dna.length >= 20, `${entry.key} 묘사 길이`);
+    assert.ok(entry.name && entry.work, `${entry.key} 이름·작품`);
+    assert.ok(['자연어 묘사', '태그 묘사'].includes(entry.kind), `${entry.key} 묘사 종류`);
+    const dna = normalize(entry.dna);
+    assert.ok(animeBodies.some(body => body.includes(dna)), `${entry.key} 묘사가 카탈로그 본문에 있다`);
+  }
+  // 카탈로그의 주요 애니메 캐릭터가 빠지지 않았는지(작품별 최소 인원).
+  for (const [work, minimum] of [['원신', 9], ['체인소 맨', 4], ['장송의 프리렌', 3], ['귀멸의 칼날', 2]]) {
+    const count = characters.filter(entry => entry.work === work).length;
+    assert.ok(count >= minimum, `${work} ${count}명`);
+  }
+});
+
+test('제작실 레퍼런스 — 화풍별 접두·접미와 애니메 캐릭터 묘사를 복사하고 작성 입력창에 넣는다', async t => {
+  const context = await openContext(t);
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+  await page.locator('#workspace-link').click();
+
+  // 화풍별 접두·접미 카드
+  const styleCards = page.locator('#workspace-style-cards article');
+  assert.equal(await styleCards.count(), 10, '화풍 레퍼런스 10개');
+  assert.match(await page.locator('#workspace-style-count').innerText(), /10개 화풍 · [\d,]+컷 기준/);
+  for (const asset of ['semireal', 'lineart', 'prettyline', 'rofan', 'colorline', 'anime', 'anime-anima', 'insta', 'korean', 'semireal-sena']) {
+    const card = page.locator(`#workspace-style-cards article[data-style-asset="${asset}"]`);
+    assert.equal(await card.count(), 1, `${asset} 카드`);
+    const texts = await card.locator('p.font-mono').allInnerTexts();
+    assert.equal(texts.length, 2, `${asset} 접두·접미 두 칸`);
+    assert.ok(texts.every(text => text.trim().length > 10), `${asset} 접두·접미 내용`);
+    assert.match(await card.innerText(), /LoRA/, `${asset} LoRA 표기`);
+  }
+  // 화풍 필터
+  await page.locator('#workspace-style-pills').getByRole('button', { name: /^카라 애니메/ }).click();
+  assert.equal(await styleCards.count(), 1);
+  assert.equal(await page.locator('#workspace-style-cards article[data-style-asset="anime"]').count(), 1);
+  await page.locator('#workspace-style-pills').getByRole('button', { name: /^전체/ }).click();
+  assert.equal(await styleCards.count(), 10);
+
+  // 접두·접미 복사
+  const semireal = page.locator('#workspace-style-cards article[data-style-asset="semireal"]');
+  const semirealPrefix = (await semireal.locator('p.font-mono').first().innerText()).trim();
+  await semireal.getByRole('button', { name: '접두 복사' }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()).trim() === expected.trim(), semirealPrefix);
+  assert.match(semirealPrefix, /^NijiSIS, masterpiece, very aesthetic,/);
+  const animeCard = page.locator('#workspace-style-cards article[data-style-asset="anime"]');
+  const animeSuffix = (await animeCard.locator('p.font-mono').nth(1).innerText()).trim();
+  await animeCard.getByRole('button', { name: '접미 복사' }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()).trim() === expected.trim(), animeSuffix);
+  assert.match(animeSuffix, /top-tier 2D anime illustration/);
+  assert.match(animeSuffix, /no 3D look\.$/);
+
+  // 입력창 삽입 — 폼이 닫혀 있으면 열리고, 접두는 앞·접미는 뒤에 붙는다.
+  assert.equal(await page.locator('#workspace-form').isVisible(), false);
+  await animeCard.getByRole('button', { name: '입력창에 넣기' }).first().click();
+  assert.equal(await page.locator('#workspace-form').isVisible(), true);
+  const animePrefix = (await animeCard.locator('p.font-mono').first().innerText()).trim();
+  assert.equal((await page.locator('#ws-body').inputValue()).trim(), animePrefix.trim(), '접두 삽입');
+  await page.locator('#ws-title').fill('레퍼런스 테스트');
+  await animeCard.getByRole('button', { name: '입력창에 넣기' }).first().click();
+  assert.equal((await page.locator('#ws-body').inputValue()).trim(), animePrefix.trim(), '같은 접두는 두 번 붙지 않는다');
+  await animeCard.getByRole('button', { name: '입력창에 넣기' }).nth(1).click();
+  const withSuffix = await page.locator('#ws-body').inputValue();
+  assert.ok(withSuffix.startsWith(animePrefix) && withSuffix.trimEnd().endsWith(animeSuffix), '접미는 뒤에 붙는다');
+
+  // 애니메 캐릭터 정본 묘사
+  const charCards = page.locator('#workspace-char-cards article');
+  assert.equal(await charCards.count(), 80, '애니메 캐릭터 80명');
+  assert.equal(await page.locator('#workspace-char-count').innerText(), '80 / 80명');
+  const styleSelectOptions = await page.locator('#workspace-char-work option').allTextContents();
+  assert.ok(styleSelectOptions.some(text => text.startsWith('전체 작품 (80)')), '작품 선택: 전체');
+  await page.locator('#workspace-char-search').fill('마키마');
+  assert.equal(await charCards.count(), 1);
+  const makima = charCards.first();
+  const makimaDna = (await makima.locator('p.font-mono').innerText()).trim();
+  assert.match(makimaDna, /strawberry-red hair/);
+  await makima.getByRole('button', { name: '복사' }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()).trim() === expected.trim(), makimaDna);
+  await makima.getByRole('button', { name: '입력창에 넣기' }).click();
+  const withDna = await page.locator('#ws-body').inputValue();
+  assert.ok(withDna.includes(makimaDna), '캐릭터 묘사가 입력창에 들어간다');
+  assert.ok(withDna.startsWith(animePrefix), '기존 본문은 그대로 둔다');
+  // 작품 필터
+  await page.locator('#workspace-char-search').fill('');
+  const genshinOption = (await page.locator('#workspace-char-work option').allTextContents()).find(text => text.startsWith('원신'));
+  await page.locator('#workspace-char-work').selectOption({ label: genshinOption });
+  assert.equal(await charCards.count(), 10, '원신 10명');
+  await page.locator('#workspace-char-work').selectOption({ label: styleSelectOptions[0] });
+  assert.equal(await charCards.count(), 80);
+
+  // 저장하면 만든 프롬프트에 레퍼런스가 그대로 남는다.
+  await page.locator('#workspace-save-btn').click();
+  assert.equal(await page.locator('#workspace-grid article').count(), 1);
+  const savedBody = await page.locator('#workspace-grid article .prompt-box').innerText();
+  assert.ok(savedBody.startsWith(animePrefix) && savedBody.includes(makimaDna), '저장 본문에 접두·캐릭터 묘사');
+
+  // 모바일에서도 레퍼런스 카드가 화면 폭을 넘지 않는다.
+  await page.setViewportSize({ width: 390, height: 844 });
+  for (const box of [
+    await page.locator('#workspace-style-cards article').first().boundingBox(),
+    await page.locator('#workspace-char-cards article').first().boundingBox()
+  ]) {
+    assert.ok(box && box.x >= 0 && box.x + box.width <= 390.5, `모바일 레퍼런스 카드 폭 (${box?.width})`);
   }
   assert.deepEqual(errors, []);
 });
