@@ -23,7 +23,11 @@ const ocLine = (dna, scene, accent, light) =>
   `${OC_LINE_HEAD}${dna}, ${scene}, limited pop-art palette with explosive ${accent} accents and ${light}${OC_LINE_TAIL}`;
 const ocPretty = (accent, dna, scene) =>
   `${OC_PRETTY_HEAD}${accent}, ${dna}, ${scene}, clean ink contours with ${accent} accent shadows, limited monochrome and ${accent} color palette`;
-const ocColor = (camera, dna, scene, point) => `${OC_COLOR_HEAD}${camera}${dna}, ${scene} ${point}${OC_COLOR_TAIL}`;
+// v76 문장 연결 수정(2026-12-09, 세린 부장 요청): 장면(scene)과 색 포인트(point) 사이에
+// 마침표가 없어 `...over the change machine Warm amber picks out...`처럼 두 문장이 붙어 있던 것을
+// `. `로 끊는다. 장면이 이미 마침표로 끝나는 경우에는 겹치지 않게 끝 마침표를 하나만 남긴다.
+const ocColor = (camera, dna, scene, point) =>
+  `${OC_COLOR_HEAD}${camera}${dna}, ${scene.replace(/\.\s*$/, '')}. ${point}${OC_COLOR_TAIL}`;
 const ocRofan = (dna, camera, scene) => `${OC_ROFAN_HEAD}${dna}, ${camera} ${scene}${OC_ROFAN_TAIL}`;
 
 const OC_V76_DNA = {
