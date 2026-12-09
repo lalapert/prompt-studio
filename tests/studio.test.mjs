@@ -5627,3 +5627,192 @@ test('만화 연재 화면 — 배경화면 화보 옆 메뉴에서 시리즈·�
   assert.equal(await page.locator('#comic-page').isHidden(), true, '새로고침하면 카탈로그부터');
   assert.deepEqual(errors, []);
 });
+
+// ── 「만화 연재」 테스트 화풍 10종 · 가변 하이브리드 필드 (v82, 2026-12-09 세린 부장 전달 성민 님 확정) ──
+// 컷 수는 1~4칸(`panelCount`), 표지·중요·클라이맥스 비트는 1칸 고정(`isKeyBeat`·`isClimax`).
+// 화풍 10종은 태그 원문을 한 글자도 바꾸지 않고 카드의 시리즈 화풍 한 줄만 치환한다.
+const COMIC_STYLE_EXPECTED = [
+  ['인스타툰 깔끔 흑백+원포인트', '1.6::clean black ink lineart, minimalist instatoon style, crisp white background, flat monochrome with single blush accent::'],
+  ['몽글몽글 손그림 연필/파스텔', '1.6::soft hand-drawn pencil lineart, warm paper texture, gentle pastel crayon colouring, cozy instatoon style::'],
+  ['투명 수채화 펜선 로맨스', '1.6::delicate brown ink lineart, translucent watercolour wash, soft bleeding edges, airy Korean webtoon romance style::'],
+  ['명랑 개그 굵은 브러시 펜', '1.6::bold expressive brush ink outlines, flat comic colouring, minimal shading, punchy gag webtoon style::'],
+  ['90년대 레트로 셀 애니', '1.6::1990s retro cel anime style, soft film grain, muted vintage palette, classic hand-painted cel shading::'],
+  ['한국 정통 로맨스 웹툰', '1.6::polished Korean romance webtoon style, crisp digital lineart, luminous skin shading, soft rim lighting::'],
+  ['미니멀 4컷 에세이툰', '1.6::simple rounded lineart, flat pastel fills, clean uncluttered composition, modern 4-koma essay comic style::'],
+  ['고대비 모노톤+눈동자 강조', '1.6::high-contrast monochrome manga ink, halftone screentone shadows, sharp linework, single vivid eye colour accent::'],
+  ['구아슈 회화풍 애니', '1.6::hand-painted gouache background texture, clean expressive anime character lineart, warm sunlit nostalgic palette::'],
+  ['00083·84 순정 정본 직계', '1.6::crisp thin anime lineart, clean soft cel shading, subtle cheek highlight, slightly desaturated everyday background::']
+];
+
+test('만화 연재 — 테스트 화풍 10종이 태그 원문 그대로이고 가변 하이브리드 필드(panelCount·isClimax·isKeyBeat)가 규격을 지킨다', async () => {
+  const files = await readdir(dist);
+  const name = files.find(file => file.startsWith('prompts-comic.') && file.endsWith('.js'));
+  assert.ok(name, 'dist에 prompts-comic 번들이 있어야 한다');
+  const source = await readFile(new URL(name, dist), 'utf8');
+  const {
+    COMIC_SERIES, COMIC_EPISODES, COMIC_PRESETS, COMIC_STYLE_PRESETS,
+    buildComicPrompt, comicPromptWithStyle, comicStyleById, COMIC_TEMPLATES
+  } = new Function(source + `; return { COMIC_SERIES, COMIC_EPISODES, COMIC_PRESETS, COMIC_STYLE_PRESETS, buildComicPrompt, comicPromptWithStyle, comicStyleById, COMIC_TEMPLATES };`)();
+
+  // ① 화풍 10종 — 이름·태그 원문 일치, ID 중복 0
+  assert.equal(COMIC_STYLE_PRESETS.length, 10, '테스트 화풍 10종');
+  assert.deepEqual(COMIC_STYLE_PRESETS.map(preset => preset.name), COMIC_STYLE_EXPECTED.map(([label]) => label), '이름 10종 순서·원문');
+  assert.deepEqual(COMIC_STYLE_PRESETS.map(preset => preset.tag), COMIC_STYLE_EXPECTED.map(([, tag]) => tag), '태그 10종 원문');
+  assert.equal(new Set(COMIC_STYLE_PRESETS.map(preset => preset.id)).size, 10, '화풍 ID 중복 0');
+  for (const preset of COMIC_STYLE_PRESETS) {
+    assert.match(preset.tag, /^1\.6::.+::$/, `${preset.id}: 1.6 가중치 태그`);
+    assert.equal(preset.tag, preset.tag.trim(), `${preset.id}: 앞뒤 공백 없음`);
+    assert.equal(preset.name, preset.name.trim(), `${preset.id}: 이름 앞뒤 공백 없음`);
+    assert.equal(comicStyleById(preset.id).tag, preset.tag);
+  }
+  assert.equal(comicStyleById(''), null, '빈 값은 시리즈 기본 화풍');
+  assert.equal(comicStyleById('no-such-style'), null, '모르는 화풍은 무시');
+
+  // ② 가변 하이브리드 필드 — panelCount 1~4, isClimax·isKeyBeat 파생
+  const all = [...COMIC_EPISODES, ...COMIC_PRESETS];
+  for (const card of all) {
+    assert.equal(card.panelCount, card.panels.length, `${card.id}: panelCount = 컷 수`);
+    assert.ok(card.panelCount >= 1 && card.panelCount <= 4, `${card.id}: panelCount 1~4 (${card.panelCount})`);
+    assert.equal(card.isClimax, card.pageRole === 'climax', `${card.id}: isClimax`);
+    assert.equal(card.isKeyBeat, card.pageRole === 'cover' || card.pageRole === 'climax', `${card.id}: isKeyBeat`);
+    if (card.isClimax) assert.equal(card.isKeyBeat, true, `${card.id}: 클라이맥스는 중요 비트`);
+    if (card.isKeyBeat) {
+      assert.equal(card.panelCount, 1, `${card.id}: 중요 비트는 1칸 고정`);
+      assert.equal(card.fullBleed, true, `${card.id}: 중요 비트는 풀블리드`);
+      assert.match(card.body, /one single full-bleed vertical panel/, `${card.id}: 풀블리드 레이아웃 문구`);
+    }
+    const [min, max] = COMIC_TEMPLATES[card.template].panelBounds;
+    assert.ok(card.panelCount >= min && card.panelCount <= max, `${card.id}: ${card.template} 컷 수 범위`);
+  }
+  assert.ok(Math.max(...all.map(card => card.panelCount)) <= 4, '5칸 이상 카드 0장');
+  for (const panels of [1, 2, 3, 4]) {
+    assert.ok(all.some(card => card.panelCount === panels), `${panels}칸 카드가 있다`);
+  }
+
+  // ③ 회차 단위 — 1칸 1장 이상, 클라이맥스 1칸 고정, 1화 6~9장
+  for (const series of COMIC_SERIES.filter(item => !item.templateSet)) {
+    const episodes = [...new Set(COMIC_EPISODES.filter(card => card.series === series.id).map(card => card.ep))];
+    assert.ok(episodes.length >= 1, `${series.id}: 회차`);
+    for (const ep of episodes) {
+      const cards = COMIC_EPISODES.filter(card => card.series === series.id && card.ep === ep);
+      assert.ok(cards.length >= 6 && cards.length <= 9, `${series.id} ${ep}화: ${cards.length}장 (6~9장)`);
+      assert.ok(cards.filter(card => card.panelCount === 1).length >= 1, `${series.id} ${ep}화: 1칸 최소 1장`);
+      const climaxes = cards.filter(card => card.isClimax);
+      assert.ok(climaxes.length >= 1, `${series.id} ${ep}화: 클라이맥스 최소 1장`);
+      for (const card of climaxes) assert.equal(card.panelCount, 1, `${card.id}: 클라이맥스 1칸`);
+      assert.equal(cards.filter(card => card.pageRole === 'cover' && card.panelCount === 1).length, 1, `${series.id} ${ep}화: 표지 1칸 1장`);
+    }
+  }
+
+  // ④ 화풍 치환 — 시리즈 화풍 한 줄만 바뀌고 나머지 문장·Text는 그대로
+  const sample = COMIC_EPISODES.find(card => card.id === 'CM-WZ-01-03');
+  const series = COMIC_SERIES.find(item => item.id === sample.series);
+  const tagCount = (body, tag) => body.split(tag).length - 1;
+  assert.equal(sample.body, buildComicPrompt(sample), '기본 본문은 그대로');
+  const styled = COMIC_STYLE_PRESETS.map(preset => comicPromptWithStyle(sample, preset.id));
+  assert.equal(new Set(styled).size, 10, '화풍 10종 본문 10개 모두 다르다');
+  for (const [index, preset] of COMIC_STYLE_PRESETS.entries()) {
+    const body = styled[index];
+    assert.equal(tagCount(body, preset.tag), 1, `${preset.id}: 태그 1회`);
+    assert.equal(body.includes(series.style), false, `${preset.id}: 시리즈 화풍 문장 0회`);
+    for (const other of COMIC_STYLE_PRESETS.filter(item => item.id !== preset.id)) {
+      assert.equal(body.includes(other.tag), false, `${preset.id}: 다른 화풍 태그 0회`);
+    }
+    const expected = buildComicPrompt(sample, { style: preset.tag });
+    assert.equal(body, expected, `${preset.id}: 조립 함수 결과`);
+    assert.equal(body.split('\n').length, sample.body.split('\n').length, `${preset.id}: 줄 수 유지`);
+    assert.equal(body.slice(body.indexOf('Text: ')), sample.body.slice(sample.body.indexOf('Text: ')), `${preset.id}: Text 블록 유지`);
+    assert.equal([...body].length - [...sample.body].length, [...preset.tag].length - [...series.style].length, `${preset.id}: 화풍 줄만 길이 차`);
+  }
+  assert.equal(comicPromptWithStyle(sample, ''), sample.body, '빈 화풍은 기본 본문');
+  // 표지·클라이맥스에도 같은 치환이 걸린다
+  for (const id of ['CM-WZ-01-00', 'CM-WZ-01-05', 'CM-TP-01']) {
+    const card = all.find(item => item.id === id);
+    const body = comicPromptWithStyle(card, 'canon-00083-84');
+    assert.match(body, /1\.6::crisp thin anime lineart, clean soft cel shading, subtle cheek highlight, slightly desaturated everyday background::/, id);
+    assert.match(body, /one single full-bleed vertical panel/, id);
+  }
+});
+
+test('만화 연재 화면 — 테스트 화풍 10종을 골라 복사 프롬프트에 적용하고 기본 화풍으로 되돌린다', async t => {
+  const files = await readdir(dist);
+  const name = files.find(file => file.startsWith('prompts-comic.') && file.endsWith('.js'));
+  const source = await readFile(new URL(name, dist), 'utf8');
+  const { COMIC_EPISODES, COMIC_STYLE_PRESETS, comicPromptWithStyle } = new Function(source + `; return { COMIC_EPISODES, COMIC_STYLE_PRESETS, comicPromptWithStyle };`)();
+  const byId = id => COMIC_EPISODES.find(card => card.id === id);
+  const cover = byId('CM-WZ-01-00');
+
+  const context = await openContext(t);
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+  await page.locator('[data-main-menu="comic"]').click();
+  assert.equal(await page.locator('#comic-style-panel').isVisible(), true, '테스트 화풍 패널');
+
+  // ① 알약 11개 = 시리즈 기본 + 10종, 이름 원문
+  const pills = page.locator('#comic-style-pills [data-comic-style]');
+  assert.equal(await pills.count(), 11, '기본 + 화풍 10종');
+  const labels = await pills.allInnerTexts();
+  assert.deepEqual(labels.map(text => text.trim()), ['시리즈 기본 화풍', ...COMIC_STYLE_PRESETS.map(preset => preset.name)]);
+  assert.equal(await page.locator('[data-comic-style=""]').getAttribute('aria-pressed'), 'true', '처음엔 기본 화풍');
+  assert.match(await page.locator('#comic-style-stat').innerText(), /시리즈 기본 화풍/);
+
+  // ② 1번 인스타툰 선택 — 배지·태그 미리보기·복사 프롬프트
+  await page.locator('[data-comic-style="instatoon-mono"]').click();
+  assert.equal(await page.locator('[data-comic-style="instatoon-mono"]').getAttribute('aria-pressed'), 'true');
+  assert.match(await page.locator('#comic-style-stat').innerText(), /화풍 적용 · 인스타툰 깔끔 흑백\+원포인트/);
+  assert.match(await page.locator('#comic-style-detail').innerText(), /clean black ink lineart, minimalist instatoon style/);
+  assert.equal(await page.locator('#comic-board [data-comic-style-badge]').count(), 7, '카드마다 적용 화풍 배지');
+  assert.match(await page.locator('[data-comic-card="CM-WZ-01-00"]').innerText(), /🎨 인스타툰 깔끔 흑백\+원포인트/);
+
+  await page.locator('[data-comic-card="CM-WZ-01-00"]').getByRole('button', { name: '프롬프트 복사' }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, comicPromptWithStyle(cover, 'instatoon-mono'));
+  const copied = await page.evaluate(() => navigator.clipboard.readText());
+  assert.match(copied, /1\.6::clean black ink lineart, minimalist instatoon style, crisp white background, flat monochrome with single blush accent::/);
+  assert.equal(copied.includes('1.6::clean anime cel shading, bold outlines, slightly desaturated school colours::'), false, '시리즈 화풍 문장 0회');
+
+  // ③ 콘티 복사에도 같은 화풍이 들어간다
+  await page.locator('[data-comic-card="CM-WZ-01-00"]').getByRole('button', { name: '콘티 복사' }).click();
+  const conti = await page.evaluate(() => navigator.clipboard.readText());
+  assert.match(conti, /^CM-WZ-01-00 · 표지 — 그리고 계단 · P1 1칸 · 표지\n/);
+  assert.match(conti, /flat monochrome with single blush accent/);
+
+  // ④ 화풍 태그만 복사
+  await page.getByRole('button', { name: '화풍 태그만 복사' }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, COMIC_STYLE_PRESETS[0].tag);
+
+  // ⑤ 다른 시리즈·다른 화풍도 같은 규칙
+  await page.locator('[data-comic-series="villainess"]').click();
+  assert.equal(await page.locator('#comic-board [data-comic-style-badge]').count(), 7, '시리즈를 바꿔도 화풍 선택 유지');
+  await page.locator('[data-comic-style="gouache-anime"]').click();
+  const climax = byId('CM-VL-01-05');
+  await page.locator('[data-comic-card="CM-VL-01-05"]').getByRole('button', { name: '프롬프트 복사' }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, comicPromptWithStyle(climax, 'gouache-anime'));
+  const climaxCopy = await page.evaluate(() => navigator.clipboard.readText());
+  assert.match(climaxCopy, /hand-painted gouache background texture/);
+  assert.match(climaxCopy, /one single full-bleed vertical panel/);
+  assert.match(climaxCopy, /Text: …죄송합니다\./);
+
+  // ⑥ 기본 화풍으로 되돌리기 — 배지 0, 복사 본문 원복
+  await page.locator('[data-comic-style=""]').click();
+  assert.equal(await page.locator('#comic-board [data-comic-style-badge]').count(), 0, '기본 화풍엔 배지 없음');
+  assert.match(await page.locator('#comic-style-stat').innerText(), /시리즈 기본 화풍/);
+  await page.locator('[data-comic-card="CM-VL-01-05"]').getByRole('button', { name: '프롬프트 복사' }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, climax.body);
+
+  // ⑦ 390px 모바일 — 화풍 알약이 줄바꿈되고 가로 스크롤이 없다
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.locator('[data-comic-style="pencil-pastel"]').click();
+  const widths = await page.evaluate(() => ({
+    scroll: document.documentElement.scrollWidth,
+    client: document.documentElement.clientWidth
+  }));
+  assert.ok(widths.scroll <= widths.client + 1, `화풍 패널 가로 스크롤 없음 (${widths.scroll}/${widths.client})`);
+  const panelBox = await page.locator('#comic-style-panel').boundingBox();
+  assert.ok(panelBox && panelBox.x >= 0 && panelBox.x + panelBox.width <= 390.5, '390px 화풍 패널 폭');
+  assert.match(await page.locator('[data-comic-card="CM-VL-01-00"]').innerText(), /🎨 몽글몽글 손그림 연필\/파스텔/);
+
+  assert.deepEqual(errors, []);
+});

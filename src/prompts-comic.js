@@ -1,4 +1,4 @@
-// 「만화 연재」 카탈로그 (v80, 2026-12-09).
+// 「만화 연재」 카탈로그 (v80, 2026-12-09 · v82 테스트 화풍 10종·가변 하이브리드 필드 추가).
 //
 // 하리 님 지시: 최상단 `배경화면 화보` 옆에 「만화 연재(만화 제작실)」 메뉴를 신설한다.
 // 세린 부장(@karina) 전달로 성민 님 확정 기준을 반영했다.
@@ -12,16 +12,19 @@
 //
 // 성민 님 전용 프롬프트 제작실(PROMPT_WRITING_RULES.md §21)과는 완전히 별개다. 이 파일은 카탈로그
 // 데이터만 담고, 제작실의 localStorage(`sera_studio_workspace_v1`)를 읽거나 쓰지 않는다.
+//
+// v82: 한 슬라이드는 1~4칸(`panelCount`)이고 표지·중요·클라이맥스 비트는 1칸(풀블리드) 고정이다.
+// 테스트 화풍 10종(`COMIC_STYLE_PRESETS`)은 카드의 시리즈 화풍 한 줄만 바꿔 같은 콘티를 시험한다.
 
 // 한 페이지의 컷 배치 문구. 컷 수 = panels.length.
 const COMIC_LAYOUTS = {
   1: "2::one single full-bleed vertical panel, no panel borders, the illustration fills the whole canvas::",
   2: "2::one comic page split into two horizontal panels, stacked top to bottom::",
   3: "2::vertical three-panel comic page, three panels stacked vertically, read from top to bottom::",
-  4: "2::vertical comic page in four horizontal panels, stacked top to bottom::",
-  5: "1.8::one comic page divided into five panels, three stacked at the top and two wide panels at the bottom::",
-  6: "1.8::one comic page divided into six panels, three rows of two panels each::"
+  4: "2::vertical comic page in four horizontal panels, stacked top to bottom::"
 };
+// 한 슬라이드의 컷 수는 1~4칸이다(2026-12-09 성민 님 확정 · 세린 부장 전달).
+// 표지·중요·클라이맥스 비트는 1칸(풀블리드) 고정이므로 5·6칸 레이아웃은 두지 않는다.
 
 // 템플릿 4종 — 컷 수 상한과 `Text:` 총 줄 수 상한(인스타 4곳 분석 §4-5 표).
 const COMIC_TEMPLATES = {
@@ -49,11 +52,70 @@ const COMIC_TEMPLATES = {
   P4: {
     id: "P4",
     name: "다컷 페이지",
-    summary: "연재 회차의 다컷 페이지. 3~6칸으로 템포를 몰아친다.",
-    panelBounds: [3, 6],
-    maxLines: 6
+    summary: "연재 회차의 다컷 페이지. 3~4칸으로 템포를 몰아친다.",
+    panelBounds: [3, 4],
+    maxLines: 5
   }
 };
+
+// 테스트 화풍 프리셋 10종 — 2026-12-09 세린 부장 전달(성민 님 확정) 태그 원문 그대로.
+// `tag`는 한 글자도 고치지 않는다. 카드의 시리즈 화풍(`series.style`) 한 줄을 이 태그로 바꿔
+// 같은 콘티를 10가지 화풍으로 시험한다(`buildComicPrompt(card, { style })`).
+const COMIC_STYLE_PRESETS = [
+  {
+    id: "instatoon-mono",
+    name: "인스타툰 깔끔 흑백+원포인트",
+    tag: "1.6::clean black ink lineart, minimalist instatoon style, crisp white background, flat monochrome with single blush accent::"
+  },
+  {
+    id: "pencil-pastel",
+    name: "몽글몽글 손그림 연필/파스텔",
+    tag: "1.6::soft hand-drawn pencil lineart, warm paper texture, gentle pastel crayon colouring, cozy instatoon style::"
+  },
+  {
+    id: "watercolor-romance",
+    name: "투명 수채화 펜선 로맨스",
+    tag: "1.6::delicate brown ink lineart, translucent watercolour wash, soft bleeding edges, airy Korean webtoon romance style::"
+  },
+  {
+    id: "gag-brush",
+    name: "명랑 개그 굵은 브러시 펜",
+    tag: "1.6::bold expressive brush ink outlines, flat comic colouring, minimal shading, punchy gag webtoon style::"
+  },
+  {
+    id: "retro-cel-90s",
+    name: "90년대 레트로 셀 애니",
+    tag: "1.6::1990s retro cel anime style, soft film grain, muted vintage palette, classic hand-painted cel shading::"
+  },
+  {
+    id: "korean-romance-webtoon",
+    name: "한국 정통 로맨스 웹툰",
+    tag: "1.6::polished Korean romance webtoon style, crisp digital lineart, luminous skin shading, soft rim lighting::"
+  },
+  {
+    id: "minimal-4koma",
+    name: "미니멀 4컷 에세이툰",
+    tag: "1.6::simple rounded lineart, flat pastel fills, clean uncluttered composition, modern 4-koma essay comic style::"
+  },
+  {
+    id: "mono-eye-accent",
+    name: "고대비 모노톤+눈동자 강조",
+    tag: "1.6::high-contrast monochrome manga ink, halftone screentone shadows, sharp linework, single vivid eye colour accent::"
+  },
+  {
+    id: "gouache-anime",
+    name: "구아슈 회화풍 애니",
+    tag: "1.6::hand-painted gouache background texture, clean expressive anime character lineart, warm sunlit nostalgic palette::"
+  },
+  {
+    id: "canon-00083-84",
+    name: "00083·84 순정 정본 직계",
+    tag: "1.6::crisp thin anime lineart, clean soft cel shading, subtle cheek highlight, slightly desaturated everyday background::"
+  }
+];
+
+// 중요 비트 — 1칸(풀블리드) 고정. 표지와 클라이맥스가 여기에 든다(성민 님 확정).
+const COMIC_KEY_BEATS = new Set(["cover", "climax"]);
 
 // 대사·효과음 상한. 2026-12-09 세린 부장 전달(성민 님 확정)로 컷당 대사 20자 이내.
 const COMIC_LIMITS = {
@@ -205,7 +267,7 @@ const COMIC_EPISODES = [
     title: "표지 — 그리고 계단",
     pageRole: "cover",
     template: "P1",
-    fullBleed: false,
+    fullBleed: true,
     lettering: "baked",
     ratio: "4:5 (1080×1350)",
     scene: "the bottom of a wide stone staircase inside an old magic school at dusk",
@@ -450,7 +512,7 @@ const COMIC_EPISODES = [
     title: "표지 — 호감도 +3",
     pageRole: "cover",
     template: "P1",
-    fullBleed: false,
+    fullBleed: true,
     lettering: "baked",
     ratio: "4:5 (1080×1350)",
     scene: "an empty classroom in late afternoon, desks glowing in low sun",
@@ -711,7 +773,7 @@ const COMIC_EPISODES = [
     title: "표지 — 이번 생엔 악녀",
     pageRole: "cover",
     template: "P1",
-    fullBleed: false,
+    fullBleed: true,
     lettering: "baked",
     ratio: "4:5 (1080×1350)",
     scene: "the top of a marble staircase in a candlelit ballroom",
@@ -1081,13 +1143,13 @@ const COMIC_PRESETS = [
     series: "templates",
     ep: 1,
     page: 3,
-    title: "템플릿 P4 · 다컷 페이지",
+    title: "템플릿 P4 · 4칸 다컷 페이지",
     pageRole: "page",
     template: "P4",
     fullBleed: false,
     lettering: "baked",
     ratio: "4:5 (1080×1350)",
-    scene: "replace this with one location, five panels, the same room and seat",
+    scene: "replace this with one location, four panels, the same room and seat",
     panels: [
       {
         no: 1,
@@ -1103,7 +1165,7 @@ const COMIC_PRESETS = [
         action: "first small action",
         expression: "mild surprise",
         bubble: "upper right",
-        text: "다섯 칸이면 빨라져요."
+        text: "네 칸이면 빨라져요."
       },
       {
         no: 3,
@@ -1117,26 +1179,24 @@ const COMIC_PRESETS = [
         shot: "medium shot",
         angle: "eye level",
         action: "the reaction, body turned",
-        expression: "flustered",
+        expression: "flustered, lips parted",
         bubble: "lower left",
-        text: "템포가 올라가죠."
-      },
-      {
-        no: 5,
-        shot: "close-up",
-        angle: "eye level",
-        action: "the beat that closes the page",
-        expression: "the face that answers the page",
+        text: "템포가 올라가죠.",
         sfx: { position: "lower right", text: "두근" }
       }
     ],
-    description: "다컷 기본틀. 5칸으로 템포를 몰아치고, 대사는 2줄만. 무대사 칸이 3칸이다.",
-    review: "5칸 · 대사 2 + 효과음 1 · 무대사 3칸"
+    description: "다컷 기본틀. 4칸으로 템포를 몰아치고, 대사는 2줄만. 무대사 칸이 2칸이다.",
+    review: "4칸 · 대사 2 + 효과음 1 · 무대사 2칸"
   }
 ];
 
 function comicSeriesById(id) {
   return COMIC_SERIES.find(series => series.id === id) ?? null;
+}
+
+function comicStyleById(id) {
+  if (!id) return null;
+  return COMIC_STYLE_PRESETS.find(preset => preset.id === id) ?? null;
 }
 
 function comicCardById(id) {
@@ -1192,7 +1252,8 @@ function comicTextBlock(card) {
 }
 
 // 조립 함수 — 공통 → DNA → 말풍선 관습 → 패널 → Text. 카드의 `body`는 이 결과만 쓴다.
-function buildComicPrompt(card) {
+// `options.style`을 주면 시리즈 화풍 한 줄만 그 태그로 바꾼다(테스트 화풍 10종).
+function buildComicPrompt(card, options = {}) {
   const series = comicSeriesById(card.series);
   const panels = card.panels;
   const layout = COMIC_LAYOUTS[panels.length];
@@ -1203,7 +1264,7 @@ function buildComicPrompt(card) {
   if (panels.length > 1) {
     lines.push("1.5::thin black panel borders, narrow white gutters between panels, equal panel spacing::,");
   }
-  lines.push(`${series.style},`);
+  lines.push(`${options.style ?? series.style},`);
   lines.push(`palette: ${series.palette},`);
   lines.push(`setting: ${card.scene},`);
   for (const member of comicCast(card)) {
@@ -1220,6 +1281,19 @@ function buildComicPrompt(card) {
     : "1.6::Korean lettering is rendered inside the speech bubbles and interface windows only, no English text, no watermark, no signature::,");
   lines.push(`Text: ${comicTextBlock(card).join("\n")}`);
   return lines.join("\n");
+}
+
+// 테스트 화풍 적용 본문 — 카드 본문에서 시리즈 화풍 한 줄만 프리셋 태그로 바꾼 결과.
+// 같은 카드·같은 화풍은 한 번만 조립한다(카드 29장 × 화풍 10종).
+const COMIC_STYLE_BODIES = new Map();
+function comicPromptWithStyle(card, styleId) {
+  const preset = comicStyleById(styleId);
+  if (!card || !preset) return card?.body ?? "";
+  const key = `${card.id}::${preset.id}`;
+  if (!COMIC_STYLE_BODIES.has(key)) {
+    COMIC_STYLE_BODIES.set(key, buildComicPrompt(card, { style: preset.tag }));
+  }
+  return COMIC_STYLE_BODIES.get(key);
 }
 
 // 검수용 집계 — 화면 배지와 테스트가 같은 값을 본다.
@@ -1241,7 +1315,11 @@ function comicCardStats(card) {
 }
 
 // 카드의 `body`는 언제나 조립 함수의 결과다(손편집 감지). 화면·테스트가 같은 값을 본다.
+// `panelCount`(1~4) · `isClimax` · `isKeyBeat`는 카드 필드에서 파생해 두 곳이 어긋나지 않게 한다.
 for (const card of [...COMIC_EPISODES, ...COMIC_PRESETS]) {
+  card.panelCount = card.panels.length;
+  card.isClimax = card.pageRole === "climax";
+  card.isKeyBeat = COMIC_KEY_BEATS.has(card.pageRole);
   card.body = buildComicPrompt(card);
   card.stats = comicCardStats(card);
 }
