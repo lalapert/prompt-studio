@@ -1107,7 +1107,7 @@ test('세린 ON/OFF 필터 없이 성인 모드에 세린 카드가 통합되어
   assert.equal(works.length, 20, '기존 17작품 + 원펀맨 + v73 신작 2작품');
   assert.ok(works.includes('원펀맨'));
   await page.locator('#actor-picker').getByRole('button', { name: '체인소 맨' }).click();
-  assert.equal(await page.locator('#prompt-grid article').count(), 73, '기존 27 + 세린 마키마·레제 26 + v73 히메노·마키마 20');
+  assert.equal(await page.locator('#prompt-grid article').count(), 85, '기존 27 + 세린 마키마·레제 26 + v73 히메노·마키마 20 + v75 마키마 12');
   assert.match(await page.locator('#prompt-grid').innerText(), /SR-MAKIMA01/);
 
   // 새로고침해도 성인 모드가 유지되고 세린 필터 키는 생기지 않는다.
