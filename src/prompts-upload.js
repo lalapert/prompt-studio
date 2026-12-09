@@ -17,6 +17,9 @@
 // 인물 프롬프트를 전부 걷어내고, **우리 화풍 모델·오리지널 캐릭터 + 애니·게임 캐릭터**만
 // 캐릭터별로 다시 썼다. 60컷, 화풍별 반실사 11 · 실사 8 · 로판웹툰체 8 · 카라선화 9 · 예쁜선화 8 ·
 // 색연필선화 7 · 카라 애니메 9, 등급별 전연령 38 · 17+ 12 · 성인 10.
+// 2026-12-09 20시 트렌드 리서치분 4종(UP-X-SERA04·SENA02·INSTA09·AO04)을 더해 64컷,
+// 화풍별 반실사 13 · 실사 9 · 로판웹툰체 8 · 카라선화 9 · 예쁜선화 8 · 색연필선화 7 · 카라 애니메 10,
+// 등급은 전연령 42 · 17+ 12 · 성인 10 그대로다.
 //
 // X 60장을 v72(2026-12-08 23:52 하리 님 긴급 지시)에서 화풍별 모델 경계로 다시 정리했다 — 모델만 바꾸고
 // 컷 수·화풍 구성·등급 구성은 그대로다. 카라선화·예쁜선화·색연필선화·로판웹툰체에는 우리 화풍 모델만
@@ -1163,7 +1166,27 @@ const UPLOAD_X_CARDS = [
     "body": `${SEMI_HEAD}${X_ARLE_TAG}, standing at the foot of a marble staircase in a shuttered townhouse with one gloved hand on the newel post. She wears a white and black tailored coat buttoned to the throat over a high-collared black shirt, straight black trousers and heeled boots. Her weight rests on her back foot and her chin is level with the lens. The camera is on the landing three steps up, a head above her, angling down, with the polished stair treads and the chequered marble under both heels carrying the angle. Thin grey light from the tall shuttered glass, a chandelier unlit above her. ${X_PROP} ${X_LOCK} ${SEMI_TAIL}`,
     "description": "아를레키노를 반실사로 옮긴 전신입니다. 계단참 위에서 내려다보는 하이앵글로, 대리석 계단 디딤판과 바닥이 각도를 받칩니다. 코트를 목까지 채워 수위를 낮추고 실루엣으로만 압박감을 냅니다."
   },
-  // ── 실사 (8) ────────────────────────────────────────────────────────────
+  {
+    "id": "UP-X-SERA04",
+    "title": "[X · 반실사 · LoRA 1.3] 세라 04 · 눈 내리는 골목 입구, 코발트 머플러",
+    "category": "반실사",
+    "shot": "closeup",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드", "X", "반실사", "세라", "전연령", "겨울", "눈", "야간", "클로즈업"],
+    "body": `${SEMI_HEAD}${X_SERA_DNA}, pausing at the mouth of a narrow side lane in heavy evening snowfall with a thick cobalt scarf wound up under her chin. Wet flakes settle on the shoulders of her charcoal wool coat and catch in her fringe, one gloved hand holds the scarf shut and the other hangs loose at her hip. The camera is an arm's length away at her eye height with the lens held flat and square to her, a 50mm feel, cropping just above her knitted beanie and just below the knot of the scarf at her collarbone, with the snow-capped kerb stones beside her marking the standing spot. One direct flash from the lens face sets the light, and the wet asphalt behind her shoulder returns a single cold smear of a shop lamp. Her mouth stays closed with one corner raised, her eyes rest on the lens, and her head tips a few degrees toward her far shoulder. ${X_LOCK} ${SEMI_TAIL}`,
+    "description": "12-09 리서치 반영 컷(인스타 #ai모델 눈 내리는 밤 클로즈업 + X 프롬프트 실측의 '정면 직광 플래시 + 어두운 배경'). 8블록은 헤더 → 카메라 3층(한 팔 거리·아이레벨·50mm·털모자 위/머플러 매듭 아래·눈 쌓인 연석) → DNA → 의상·손 → 표정(입·시선·고개만) → 배경 → 광원 1(렌즈 정면 플래시)+반사 1(젖은 아스팔트 간판등) → 마감 순서입니다. 태그 추천: 반실사, AI일러스트, 겨울화보."
+  },
+  {
+    "id": "UP-X-SENA02",
+    "title": "[X · 반실사 · LoRA 1.3] 세나 02 · 딥그린 커튼 앞의 건배",
+    "category": "반실사",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드", "X", "반실사", "세나", "전연령", "크리스마스", "실내", "건배"],
+    "body": `${SEMI_HEAD}${X_SENA_DNA}, lifting a coupe of champagne toward the lens at a small Christmas gathering, her shoulders half turned to the side while her chin stays square to the camera. She wears a black velvet bias-cut dress with thin straps and a narrow gold bracelet, and a second coupe waits on the marble side table beside a short stack of wrapped boxes. A deep-green velvet curtain fills the wall behind her, gathered at one side with a wide gold ribbon. The camera is one pace back at her collarbone height, a 50mm feel, cropping at the top of her hair and at the rim of the coupe she holds, with the table edge and the ribbon knot setting the depth behind her. One warm bulb in a brass sconce high on her left carries the light, and the gold ribbon and the glass return a single thin streak along her arm. Her lips part on a small breath, her gaze stays on the lens, and her head tips back a few degrees. ${X_LOCK} ${SEMI_TAIL}`,
+    "description": "12-09 리서치 반영 컷(포스타입 Xiruan 「12월의 크리스마스 컨셉 프롬프트」의 5장면 중 '샴페인 건배' + 배경색 딥그린). 8블록 순서: 헤더 → 카메라 3층(한 걸음·쇄골 높이·50mm·정수리 위/잔 테두리 아래·테이블 모서리) → DNA → 의상·소품 → 표정 → 딥그린 커튼 배경 → 광원 1(왼쪽 높은 전구)+반사 1(금 리본과 유리) → 마감. 태그 추천: 반실사, 크리스마스화보, AI일러스트."
+  },
+  // ── 실사 (9) ────────────────────────────────────────────────────────────
   {
     "id": "UP-X-INSTA01",
     "title": "[X · 실사 · LoRA 0.7] 인스타 01 · 비 젖은 골목의 검은 트렌치",
@@ -1245,6 +1268,16 @@ const UPLOAD_X_CARDS = [
     "adult": true,
     "body": `${X_PHOTO_HEAD} ${X_INSTA_B_DNA}, standing on a small hotel balcony at night with both forearms on the iron rail and her head turned back over her shoulder toward the lens. A deep red silk robe hangs open on both shoulders over a black lace chemise covering her chest, its hem at mid-thigh, and she holds the robe closed at the waist with one hand. City light rises softly behind her and a lit window across the street breaks into bokeh. The camera is inside the room two paces from the open door, holding her from the crown to the knee. Warm room light behind the lens, cool street light on her face. ${X_PROP}`,
     "description": "인스타 계열 한국인 실사의 성인 컷(L4)입니다. 로브가 열려도 안쪽 레이스 슈미즈가 가슴을 덮는다고 적어 가림을 유지했고, 도어 안쪽에서 밖을 잡아 배경 도시를 보케로 날렸습니다."
+  },
+  {
+    "id": "UP-X-INSTA09",
+    "title": "[X · 실사 · LoRA 0.7] 인스타 09 · 눈 덮인 구시가지, 카멜 롱코트",
+    "category": "실사",
+    "shot": "full",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드", "X", "실사", "인스타", "전연령", "겨울", "눈", "거리", "전신"],
+    "body": `${X_PHOTO_HEAD} ${X_INSTA_C_DNA}, walking through a snow-dusted old-town street in the late afternoon with both hands pushed into the pockets of a long camel wool coat. A cream ribbed scarf is wound twice around her neck, a black felt beret sits low on her hair, and her boots break the thin snow with each step. Drawn awnings and narrow shopfronts line both sides and a string of unlit bulbs crosses the street overhead. The camera waits five paces ahead at chest height with the lens level and a 35mm feel, holding her whole figure with open air above the beret and the trodden snow under both boots. The low winter sun comes straight down the street from behind the camera, and a shop pane behind her shoulder throws a pale reflection across the slush. ${X_PROP} ${X_LOCK}`,
+    "description": "12-09 리서치 반영 컷(핀터레스트 롱울코트+크림 머플러 눈거리 + 인스타 #데일리룩의 겨울 아우터 전신). 8블록 순서: 헤더 → 카메라 3층(다섯 걸음·가슴 높이 아이레벨·35mm·베레 위 여백/부츠 아래 다진 눈) → DNA → 의상·보폭 → 배경 → 광원 1(골목 끝 낮은 겨울 해)+반사 1(상점 유리) → 7.5등신 가드와 잠금 문구. 태그 추천: 실사, 겨울코디, 데일리룩."
   }
 ];
 
@@ -2353,6 +2386,16 @@ const UPLOAD_X_CARDS_4 = [
     "tags": ["업로드", "X", "카라 애니메", "2B", "전연령", "폐허", "계단", "전신"],
     "body": `${X_ANIME_HEAD}${X_N2B_NL}, standing on a broken concrete stair in a collapsed building with her sword resting point-down on the step beside her. The black combat bodysuit is zipped to the throat and the white gloves sit at her wrists, her blindfold tied as always. Rubble spills down the flight and pale dawn comes through the shattered wall behind her. The camera is on the landing above, above her eye line and tilted down, with the stair treads and the rubble under both boots carrying the angle. ${X_PROP} Pale morning light from the torn wall, cold shadow on the steps. ${X_LOCK} ${X_ANIME_TAIL}`,
     "description": "2B의 카라 애니메 전신입니다. 검을 디딤판에 세워 손을 자연스럽게 내리고, 무너진 벽으로 들어오는 새벽 빛을 유일한 광원으로 두었습니다."
+  },
+  {
+    "id": "UP-X-AO04",
+    "title": "[X · 카라 애니메 · LoRA 0.5] 아오 04 · 크림 라떼와 단색 배경",
+    "category": "카라 애니메",
+    "shot": "upper",
+    "ratio": "2:3 (1024×1536)",
+    "tags": ["업로드", "X", "카라 애니메", "아오", "전연령", "스튜디오", "미니멀"],
+    "body": `${X_ANIME_HEAD}${X_AO_DNA}, holding a tall cream latte beside her cheek inside a seamless warm-white studio. The cup is plain and unbranded with its foam level with her chin, and her free hand rests flat against the side of her thigh. The camera stands straight in front of her at eye height an arm and a half away, a 50mm feel, cropping at the crown of her head and at the lower edge of the cup, with the soft shadow she throws on the paper backdrop marking the floor line. One large softbox hangs high on her left, and a white bounce card at her right returns a second, weaker highlight up her jaw. Her lips stay pressed together and lift at one side, her eyes look into the lens, and her chin drops a little. ${X_LOCK} ${X_ANIME_TAIL}`,
+    "description": "12-09 리서치 반영 컷(픽시브 일일 4위 「クリームラテ」의 저밀도 미니멀 + 9위 메이크업 컷의 '제품을 얼굴 옆에 세우기' 결합). 8블록: 헤더 → 카메라 3층(한 팔 반·정면 아이레벨·50mm·정수리 위/컵 아래·배경 그림자의 바닥선) → DNA → 소품·손 → 표정 → 단색 배경 → 광원 1(좌측 소프트박스)+반사 1(우측 흰 반사판) → 화풍 마감. 태그 추천: 카라애니메, AI일러스트, 미니멀화보."
   }
 ];
 
@@ -2413,7 +2456,7 @@ const UPLOAD_CHARACTERS = {
   },
   x: {
     title: "X 업로드",
-    summary: "화풍 → 모델·캐릭터별 — 우리 화풍 모델과 애니·게임 캐릭터 신작 60컷(전연령 38 · 17+ 12 · 성인 10) · 2:3 세로 1024×1536"
+    summary: "화풍 → 모델·캐릭터별 — 우리 화풍 모델과 애니·게임 캐릭터 신작 64컷(전연령 42 · 17+ 12 · 성인 10) · 2:3 세로 1024×1536"
   }
 };
 
