@@ -16,6 +16,12 @@
 //    `scripts/invariants.mjs`의 가림 규칙(성기·유륜 어휘 0, 앞모습 누드 가림)을 통과시킨다.
 //  - 캐릭터마다 카라 애니메 합계 20컷 이상, 그중 성인(19+) 10컷 이상이 되도록 부족분만 만든다.
 import { readFileSync, writeFileSync } from 'node:fs';
+import {
+  WORK_VIBES, PLACES, PLACEMENTS, SPACES, DETAILS, LIGHTS, REFLECTS,
+  TOPS, BOTTOMS, SHOES, EXTRAS, STANCES, PROP_ACTIONS, FREE_ACTIONS,
+  MOUTHS, CHINS, GAZES, DISTANCES, ANGLES, LENSES, CROP_TOP, CROP_UPPER, CROP_FULL,
+  COLORS, ACCENT_POINTS
+} from './data/anime-v73-scenes.mjs';
 
 const root = new URL('../', import.meta.url);
 const generalSource = readFileSync(new URL('src/prompts.js', root), 'utf8');
@@ -280,76 +286,233 @@ const MINOR_CHARACTERS = [
 const SPEC = 'top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.';
 const TAIL = 'Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look.';
 const LOCK = 'tasteful non-explicit framing, every garment stays fully in place and opaque.';
-const NECK = 'Modest neckline with the chest fully covered, no visible cleavage.';
 
-const CAMERAS = [
-  'Eye-level full-body shot from a few steps back',
-  'Waist-up three-quarter view at eye level',
-  'Slightly high angle from a step above her',
-  'Low-angle full-body shot from knee height',
-  'Close portrait framed at eye level',
-  'Wide shot from across the room',
-  'Three-quarter view from just behind her shoulder',
-  'Tight half-body shot from the side',
-  'Full-body shot from a low three-quarter angle',
-  'Straight-on portrait from chest height',
-];
+// ── 8블록 장면 조합기 (v78, 2026-12-09) ──────────────────────────────────────
+// 675장을 16개 배경 문장의 조합이 아니라 카드마다 다른 장면으로 다시 쓴다.
+//  ① 화풍 헤더 ② 카메라 3층 한 문장(거리·앵글·렌즈·크롭 위/아래·시점 근거)
+//  ③ DNA ④ 의상·포즈(손마다 할 일 하나) ⑤ 표정(입·턱·시선) ⑥ 배경·여백
+//  ⑦ 빛 1+반사면 1, 기본색 2+악센트 1 ⑧ 화풍 마감
+// 같은 캐릭터 안, 같은 배경 안에서는 8단어 이상 같은 문장 토막이 나오지 않게 조합한다.
+// 조각은 모두 7단어 이하이며, 결과는 scripts/verify-anime-v73.mjs 가 다시 전수 검사한다.
+const hueOf = dna => {
+  const words = ['violet', 'purple', 'amethyst', 'lavender', 'magenta', 'pink', 'crimson', 'scarlet', 'burgundy', 'ruby', 'red',
+    'orange', 'amber', 'golden', 'gold', 'yellow', 'green', 'emerald', 'jade', 'teal', 'aquamarine', 'cyan', 'blue', 'navy',
+    'indigo', 'silver', 'platinum', 'white', 'ash', 'black', 'brown', 'chestnut', 'strawberry', 'ivory'];
+  const low = dna.toLowerCase();
+  let best = 'grey';
+  let at = Infinity;
+  for (const word of words) {
+    const index = low.indexOf(word);
+    if (index >= 0 && index < at) { at = index; best = word; }
+  }
+  return best === 'ash' ? 'grey' : best;
+};
 
-const GEN_LOCATIONS = [
-  ['a sunlit stone street in a quiet old town, half-open shutters behind her', 'old street', '옛 거리'],
-  ['a bright corner cafe, a half-finished iced latte on the table beside her', 'cafe', '카페'],
-  ['a rooftop terrace above the city in late afternoon', 'rooftop', '루프탑'],
-  ['a museum corridor between tall white columns', 'museum', '미술관'],
-  ['a night market lane strung with glowing paper lanterns', 'night market', '야시장'],
-  ['a rainy station platform under a clear umbrella', 'station', '역 승강장'],
-  ['a glass greenhouse dense with ferns and pale flowers', 'greenhouse', '온실'],
-  ['a riverside path beside a low stone railing', 'riverside', '강변 산책로'],
-  ['a bookshop aisle between tall wooden shelves', 'bookshop', '서점'],
-  ['a seaside boardwalk with the tide pulled far out', 'boardwalk', '해변 보드워크'],
-  ['a quiet hotel lobby with a marble floor and low sofas', 'hotel lobby', '호텔 로비'],
-  ['a university courtyard under bare winter trees', 'courtyard', '캠퍼스 안뜰'],
-  ['a record shop counter lined with sleeves and posters', 'record shop', '레코드숍'],
-  ['a rooftop laundry line with the city soft behind her', 'laundry roof', '옥상 빨랫줄'],
-  ['a shrine path under red torii gates', 'shrine path', '신사 참배길'],
-  ['a car parked at a lookout over the bay', 'lookout', '바다 전망'],
-];
+const wordRuns = text => {
+  const words = text.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(Boolean);
+  const set = new Set();
+  for (let i = 0; i + 8 <= words.length; i += 1) set.add(words.slice(i, i + 8).join(' '));
+  return set;
+};
 
-const GEN_OUTFITS = [
-  'a fitted cream knit sweater with a high neckline and wide-leg trousers',
-  'a tailored navy blazer over a white silk blouse and a pleated midi skirt',
-  'a soft oversized cardigan over a plain white tee and straight jeans',
-  'a crisp white shirt buttoned to the collar with a dark ribbon tie and a long skirt',
-  'a simple black dress with long sleeves and low heels',
-  'a light trench coat over a striped top and tapered trousers',
-  'a sleeveless turtleneck with a high-waisted A-line skirt',
-  'a hooded zip jacket over a plain top and cargo pants',
-  'a light wool coat with a scarf and ankle boots',
-  'a pale linen shirt tucked into wide trousers with a thin belt',
-];
+const hashOf = value => {
+  let h = 2166136261;
+  for (const char of value) h = Math.imul(h ^ char.charCodeAt(0), 16777619);
+  h ^= h >>> 15; h = Math.imul(h, 2246822507);
+  h ^= h >>> 13; h = Math.imul(h, 3266489909);
+  h ^= h >>> 16;
+  return h >>> 0;
+};
 
-const GEN_POSES = [
-  'walking toward the camera with one hand in her pocket',
-  'leaning on the railing with both elbows',
-  'sitting on a low step with her ankles crossed',
-  'standing with her weight on one hip and a tote bag on her shoulder',
-  'turning to look back mid-step',
-  'holding a paper cup with both hands',
-  'adjusting the cuff of her sleeve',
-  'looking up from a book',
-  'standing with her hands loosely clasped in front of her',
-  'standing still with her chin lifted slightly',
-];
+const capFirst = text => text.charAt(0).toUpperCase() + text.slice(1);
 
-const GEN_EXPRESSIONS = [
-  'a calm composed gaze', 'a small polite smile', 'a quiet thoughtful look',
-  'a bright open smile', 'a faint amused smile', 'a steady level gaze',
-  'a soft distracted look', 'an easy confident smile',
-];
+const sceneState = {
+  byChar: new Map(),
+  byPlace: new Map(),
+  placeCount: new Map(),
+  usage: new Map(),
+  runs: new Map(),
+  cardNo: 0
+};
 
-const GEN_LIGHTS = [
-  'soft overcast daylight', 'warm late-afternoon sun', 'cool morning light',
-  'clean bright daylight with soft shadows', 'muted dusk light', 'gentle diffused light',
-];
+const sceneGroup = (map, key) => {
+  if (!map.has(key)) map.set(key, { atoms: new Set(), runs: [] });
+  return map.get(key);
+};
+
+const pickUnused = (pool, groups, offset, tag, pending, composite = '') => {
+  let best = null;
+  for (let step = 0; step < pool.length; step += 1) {
+    const item = pool[(offset + step) % pool.length];
+    const key = `${tag}|${item}${composite ? `|${composite}` : ''}`;
+    if (groups.some(group => group.atoms.has(key))) continue;
+    if (pending.some(entry => entry.key === key)) continue;
+    best = { item, key };
+    break;
+  }
+  if (!best) return pool[offset % pool.length];
+  pending.push(best);
+  return best.item;
+};
+
+const maxSharedRun = set => {
+  const counts = new Map();
+  for (const run of set) {
+    const holders = sceneState.runs.get(run);
+    if (!holders) continue;
+    for (const cardNo of holders) counts.set(cardNo, (counts.get(cardNo) ?? 0) + 1);
+  }
+  let max = 0;
+  for (const value of counts.values()) if (value > max) max = value;
+  return max;
+};
+
+const registerRuns = set => {
+  const cardNo = sceneState.cardNo;
+  sceneState.cardNo += 1;
+  for (const run of set) {
+    if (!sceneState.runs.has(run)) sceneState.runs.set(run, []);
+    sceneState.runs.get(run).push(cardNo);
+  }
+};
+
+function composeGeneral(character, index, number, attempt) {
+  const shot = index % 3 === 0 ? 'full' : 'upper';
+  const vibes = WORK_VIBES[character.work] ?? ['urban'];
+  const minor = character.kind === 'general';
+  const pool = PLACES.filter(place => place.vibes.some(vibe => vibes.includes(vibe)) && (!minor || !place.vibes.includes('night')));
+  if (!pool.length) return null;
+
+  const charGroup = sceneGroup(sceneState.byChar, character.prefix);
+  const load = pool.map(place => sceneState.placeCount.get(place.id) ?? 0);
+  const least = Math.min(...load);
+  const balanced = pool.filter((place, i) => load[i] <= least + 1);
+  const salt = key => hashOf(`${character.prefix}|${number}|${attempt}|${key}`);
+  const place = balanced[salt('place') % balanced.length];
+  const placeGroup = sceneGroup(sceneState.byPlace, place.id);
+  const family = place.vibes.find(vibe => DETAILS[vibe]) ?? 'urban';
+  const pending = [];
+  const groups = [charGroup, placeGroup];
+  const cPick = (items, tag, key, composite) => pickUnused(items, groups, salt(key) % items.length, tag, pending, composite);
+  const pPick = (items, tag, key, composite) => pickUnused(items, groups, salt(key) % items.length, tag, pending, composite);
+
+  const detail = pPick(DETAILS[family], 'detail', 'detail');
+  const placement = pPick(PLACEMENTS, 'placement', 'placement');
+  const light = pPick(LIGHTS[family], 'light', 'light');
+  const reflect = pPick(REFLECTS[family], 'reflect', 'reflect');
+  const prop = pPick(place.props, 'prop', 'prop');
+  const top = cPick(TOPS, 'top', 'top');
+  const bottom = cPick(BOTTOMS, 'bottom', 'bottom');
+  const shoes = cPick(SHOES, 'shoes', 'shoes');
+  const extra = cPick(EXTRAS, 'extra', 'extra');
+  const stance = cPick(STANCES, 'stance', 'stance');
+  const action = cPick(PROP_ACTIONS, 'act', 'act', prop);
+  const free = cPick(FREE_ACTIONS, 'free', 'free');
+  const mouth = cPick(MOUTHS, 'mouth', 'mouth');
+  const chin = cPick(CHINS, 'chin', 'chin');
+  const gaze = cPick(GAZES, 'gaze', 'gaze');
+  const space = cPick(SPACES, 'space', 'space');
+  const pairText = cPick(COLORS.map(pair => pair.join(' / ')), 'color', 'color');
+  const accent = cPick(ACCENT_POINTS, 'accent', 'accent');
+  if ([detail, placement, light, reflect, prop, top, bottom, shoes, extra, stance, action, free,
+    mouth, chin, gaze, space, pairText, accent].some(value => !value)) return null;
+
+  const [colorA, colorB] = pairText.split(' / ');
+  const hue = hueOf(character.dna);
+  const propAction = action.replace('{prop}', prop);
+  const distance = DISTANCES[salt('distance') % DISTANCES.length];
+  const angle = ANGLES[salt('angle') % ANGLES.length];
+  const lens = LENSES[salt('lens') % LENSES.length];
+  const plane = angle.dir === 'low' ? place.planes[0] : angle.dir === 'high' ? place.planes[2] : place.planes[1];
+  const topCrop = CROP_TOP[salt('cropTop') % CROP_TOP.length];
+  const bottomCrop = shot === 'full'
+    ? CROP_FULL[salt('cropBottom') % CROP_FULL.length].replace('{ground}', place.ground)
+    : CROP_UPPER[salt('cropBottom') % CROP_UPPER.length];
+  const variant = salt('variant') % 5;
+
+  const lensText = `${lens === 85 ? 'an' : 'a'} ${lens}mm lens`;
+  const camera = [
+    `${distance} ${angle.phrase} on ${lensText}; the frame opens on ${topCrop} and closes at ${bottomCrop}, ${plane} carrying the lens height.`,
+    `${distance}, ${angle.phrase}, ${lensText}; ${topCrop} sits at the top of the frame and ${bottomCrop} at the bottom, with ${plane} giving the lens its height.`,
+    `${distance} ${angle.phrase} with ${lensText}, framing from ${topCrop} to ${bottomCrop}; ${plane} fixes the camera height.`
+  ][salt('camera') % 3];
+
+  const outfit = [
+    `She wears ${top}, ${bottom} and ${shoes}, with ${extra}. She ${stance}, her right hand ${propAction}, her left hand ${free}.`,
+    `Dressed in ${top} and ${bottom}, her feet in ${shoes}, with ${extra}, she ${stance}. Her right hand ${propAction}; her left ${free}.`,
+    `${capFirst(top)} over ${bottom}, ${shoes} below, with ${extra}. She ${stance}, one hand ${propAction}, the other ${free}.`,
+    `Her ${top} sits over ${bottom}, ${shoes} on her feet, and ${extra} completes it. She ${stance}, her right hand ${propAction} while her left ${free}.`,
+    `${capFirst(top)}, ${bottom}, ${shoes}, and ${extra} — that is what she wears. She ${stance}; her right hand ${propAction} and her left ${free}.`
+  ][variant];
+
+  const expression = [
+    `Her mouth ${mouth}, her chin ${chin}, and her eyes ${gaze}.`,
+    `Her mouth ${mouth}; her chin ${chin}; her eyes ${gaze}.`,
+    `Her mouth ${mouth} while her chin ${chin} and her eyes ${gaze}.`,
+    `Her mouth ${mouth}, chin ${chin}, eyes ${gaze}.`,
+    `Mouth ${mouth}, her chin ${chin}, and her eyes ${gaze}.`,
+    `Her mouth ${mouth} and her chin ${chin}; her eyes ${gaze}.`
+  ][variant % 6];
+
+  const setting = [
+    `${capFirst(place.base)}, ${detail} ${placement}. ${capFirst(space)}.`,
+    `${capFirst(place.base)}. ${capFirst(detail)} ${placement}. ${capFirst(space)}.`,
+    `${capFirst(detail)} ${placement}, ${place.base}. ${capFirst(space)}.`,
+    `${capFirst(place.base)} — ${detail} ${placement}. ${capFirst(space)}.`
+  ][variant % 4];
+
+  const lighting = [
+    `${capFirst(light)}, and ${reflect}. ${capFirst(colorA)} and ${colorB} carry the frame, with ${hue} once at ${accent}. ${LOCK}`,
+    `${capFirst(light)}. ${capFirst(reflect)}. The frame holds ${colorA} and ${colorB}; ${hue} appears only at ${accent}. ${LOCK}`,
+    `${capFirst(reflect)} in ${light}. ${capFirst(colorA)} and ${colorB} set the palette, ${hue} repeating at ${accent}. ${LOCK}`,
+    `${capFirst(light)}, while ${reflect}. ${capFirst(colorA)} and ${colorB} carry the frame, ${hue} once at ${accent}. ${LOCK}`
+  ][variant % 4];
+
+  const blocks = [
+    `masterpiece, best quality, very aesthetic, 1girl, solo, ${character.tag}, ${character.series}, ${SPEC}`,
+    camera,
+    `An anime illustration of ${character.en}, ${character.dna}.`,
+    outfit,
+    expression,
+    setting,
+    lighting,
+    TAIL
+  ];
+  const sceneText = [outfit, expression, setting, lighting].join(' ').split(LOCK).join(' ');
+  const runs = wordRuns(sceneText);
+
+  for (const group of [charGroup, placeGroup]) {
+    for (const other of group.runs) {
+      for (const run of runs) if (other.set.has(run)) {
+        if (process.env.V73_DEBUG === character.prefix) console.error('CLASH', number, attempt, 'run:', run);
+        return null;
+      }
+    }
+  }
+  if (maxSharedRun(runs) >= (Number(process.env.V73_MAXSH) || 3)) return null;
+
+  for (const entry of pending) {
+    charGroup.atoms.add(entry.key);
+    placeGroup.atoms.add(entry.key);
+    sceneState.usage.set(entry.key, (sceneState.usage.get(entry.key) ?? 0) + 1);
+  }
+  const record = { id: `KA-${character.prefix}G${String(number).padStart(2, '0')}`, set: runs };
+  charGroup.runs.push(record);
+  placeGroup.runs.push(record);
+  sceneState.placeCount.set(place.id, (sceneState.placeCount.get(place.id) ?? 0) + 1);
+  registerRuns(runs);
+
+  return {
+    id: `KA-${character.prefix}G${String(number).padStart(2, '0')}`,
+    title: `${character.ko} 카라 ${String(number).padStart(2, '0')} · ${place.ko} · LoRA 0.5`,
+    category: character.ko,
+    shot,
+    ratio: '2:3 (832×1248)',
+    lora: 'LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)',
+    tags: ['일반', '카라 애니메', character.ko, place.tag],
+    body: blocks.join('\n\n')
+  };
+}
 
 // 성인 컷 키트 — 이너웨어(브라·비키니·보디슈트 등)를 반드시 포함해 가림 규칙을 지킨다.
 const ADULT_KITS = [
@@ -368,7 +531,7 @@ const ADULT_KITS = [
     light: 'morning light striping the sheets', detail: 'her hair loose across one eye and the shirt hanging open at her waist' },
   { level: 'L4', tag: '유혹구도', title: '풀사이드의 물방울', outfit: 'a wet white one-piece swimsuit clinging to her waist and hips with the straps pulled low',
     pose: 'stepping out of a resort pool with one hand pushing her wet hair back', place: 'a resort pool deck with low sun glittering on the water',
-    light: 'low sun glittering on the water', detail: 'water running down her stomach and beading on her collarbone' },
+    light: 'warm late sun raking low across the deck', detail: 'water running down her stomach and beading on her collarbone' },
   { level: 'L5', tag: '행위묘사', title: '욕실의 스타킹', outfit: 'a black lace-trimmed camisole and high-cut briefs with one stocking half rolled up her thigh',
     pose: 'sitting on the edge of a marble vanity and smoothing the stocking over her knee', place: 'a steam-filled bathroom with a towel around her hair',
     light: 'steam-softened light with pale highlights', detail: 'droplets on the mirror and the lace edge pressing against her skin' },
@@ -454,37 +617,6 @@ const ADULT_AMBIENT = [
 const pick = (list, index) => list[index % list.length];
 const cap = text => text.charAt(0).toUpperCase() + text.slice(1);
 
-function generalCard(character, index, number) {
-  const [place, placeTag, placeKo] = pick(GEN_LOCATIONS, index + character.seed);
-  const outfit = pick(GEN_OUTFITS, index * 9 + character.seed);
-  const pose = pick(GEN_POSES, index * 3 + character.seed);
-  const expression = pick(GEN_EXPRESSIONS, index * 7 + character.seed);
-  const light = pick(GEN_LIGHTS, index * 2 + character.seed);
-  const camera = pick(CAMERAS, index + character.seed * 2);
-  const body = [
-    `masterpiece, best quality, very aesthetic, 1girl, solo, ${character.tag}, ${character.series},`,
-    SPEC,
-    `${camera}.`,
-    `An anime illustration of ${character.en}, ${character.dna}.`,
-    `The setting is ${place}.`,
-    `She is ${pose}, wearing ${outfit}.`,
-    `Her expression is ${expression}, and the light is ${light}.`,
-    LOCK,
-    TAIL,
-    NECK,
-  ].join(' ');
-  return {
-    id: `KA-${character.prefix}G${String(number).padStart(2, '0')}`,
-    title: `${character.ko} 카라 ${String(number).padStart(2, '0')} · ${placeKo} · LoRA 0.5`,
-    category: character.ko,
-    shot: index % 3 === 0 ? 'full' : 'upper',
-    ratio: '2:3 (832×1248)',
-    lora: 'LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)',
-    tags: ['일반', '카라 애니메', character.ko, placeTag],
-    body,
-  };
-}
-
 function adultCard(character, kit, index, number) {
   const camera = kit.rear ? 'Seen from behind at hip height' : pick(ADULT_CAMERAS, index + character.seed);
   const mood = pick(ADULT_MOODS, index * 5 + character.seed);
@@ -527,7 +659,12 @@ const report = [];
   const newGeneral = Math.max(forceGeneral, Math.max(0, TARGET_TOTAL - current.general - current.adult - newAdult));
 
   const general = [];
-  for (let i = 0; i < newGeneral; i += 1) general.push(generalCard(character, i, i + 1));
+  for (let i = 0; i < newGeneral; i += 1) {
+    let card = null;
+    for (let attempt = 0; attempt < 800 && !card; attempt += 1) card = composeGeneral(character, i, i + 1, attempt);
+    if (!card) throw new Error(`v73 장면 조합 실패: ${character.prefix} ${i + 1}`);
+    general.push(card);
+  }
   const adult = [];
   // 뒤태(L6) 두 장을 명단 중간에 배치해 화면에서 골고루 보이게 한다.
   const kits = [...ADULT_KITS];
