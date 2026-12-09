@@ -3771,7 +3771,7 @@ test('상단 메뉴의 포스타입·크랙은 화풍 목록과 분리되어 열
   assert.deepEqual(errors, []);
 });
 
-test('크랙은 108컷 그대로, X 업로드는 화풍·캐릭터별 신작 60컷을 공식 헤더·테일로 수록한다', async t => {
+test('크랙은 108컷 그대로, X 업로드는 화풍·캐릭터별 신작 64컷을 공식 헤더·테일로 수록한다', async t => {
   // 1) 데이터 검사 — dist 번들의 업로드용 카탈로그를 직접 읽는다.
   const files = await readdir(dist);
   const name = files.find(file => file.startsWith('prompts-upload.') && file.endsWith('.js'));
@@ -3792,12 +3792,12 @@ test('크랙은 108컷 그대로, X 업로드는 화풍·캐릭터별 신작 60�
   const crack = UPLOAD_PROMPT_CATALOG.crack;
   const x = UPLOAD_PROMPT_CATALOG.x;
   assert.equal(crack.length, 108, 'B안 36 + C안 42 + 엔딩 12 + 17+ 6 + 성인 12');
-  assert.equal(x.length, 60, 'X 신작 60컷(전연령 38 · 17+ 12 · 성인 10)');
+  assert.equal(x.length, 64, 'X 신작 64컷(전연령 42 · 17+ 12 · 성인 10)');
 
   // ID 규칙 — X는 캐릭터 접두 + 두 자리.
   assert.ok(crack.every(card => /^UP-CR-(?:[BC]\d{2}|[BC]E\d{2}|[TA]\d{2})$/.test(card.id)), '크랙 ID는 UP-CR-B##·C## (엔딩 BE##·CE##) 또는 17+ T##·성인 A##');
   assert.ok(x.every(card => /^UP-X-[A-Z0-9]+\d{2}$/.test(card.id)), 'X ID는 UP-X-캐릭터접두##');
-  assert.equal(new Set([...crack, ...x].map(card => card.id)).size, 168, '업로드용 카드 ID 중복 0');
+  assert.equal(new Set([...crack, ...x].map(card => card.id)).size, 172, '업로드용 카드 ID 중복 0');
 
   // 17+ · 성인(19+) 묶음 — 크랙은 그대로, X는 12 · 10.
   const crack17 = crack.filter(card => card.tags.includes('17+'));
@@ -3922,8 +3922,8 @@ test('크랙은 108컷 그대로, X 업로드는 화풍·캐릭터별 신작 60�
   }
   assert.deepEqual(
     ['반실사', '실사', '로판웹툰체', '카라선화', '예쁜선화', '색연필선화', '카라 애니메'].map(style => x.filter(card => card.category === style).length),
-    [11, 8, 8, 9, 8, 7, 9],
-    'X 화풍 구성 반실사 11 · 실사 8 · 로판 8 · 카라 9 · 예쁜 8 · 색연필 7 · 애니 9'
+    [13, 9, 8, 9, 8, 7, 10],
+    'X 화풍 구성 반실사 13 · 실사 9 · 로판 8 · 카라 9 · 예쁜 8 · 색연필 7 · 애니 10'
   );
 
   // 6) 장면 중복 — DNA·헤더·테일·가드·카메라 템플릿을 걷어 낸 뒤 8단어 겹침과 90자 공통 구절을 본다.
@@ -3975,7 +3975,7 @@ test('크랙은 108컷 그대로, X 업로드는 화풍·캐릭터별 신작 60�
     ['반실사', '카라선화', '예쁜선화', '카라 애니메', '색연필선화', '로판웹툰체', '실사'],
     'X 1단은 화풍 7종'
   );
-  assert.equal(await page.locator('#prompt-grid article').count(), 905, '반실사 전체 캐릭터 905컷(일반 371 + 17+ 2 + 성인 532, v76 가온 12 포함)');
+  assert.equal(await page.locator('#prompt-grid article').count(), 907, '반실사 전체 캐릭터 907컷(일반 371 + 17+ 2 + 성인 532 + X 신작 2, v76 가온 12 포함)');
   assert.deepEqual(errors, []);
 });
 
@@ -4317,7 +4317,7 @@ test('전체 프롬프트 카탈로그는 v3 최종 재점검에서 위반 0건�
 
   assert.equal(general.length, 2562, '일반 2,562장');
   assert.equal(adultCards.length, 2514, '성인 2,514장(v75 원작 성인 108장 + v76 성인 OC 108장 + v76 신규 OC 96장 포함)');
-  assert.equal(uploadCards.length, 193, '업로드 카드 193장(포스타입 25 + 크랙 108 + X 60)');
+  assert.equal(uploadCards.length, 197, '업로드 카드 197장(포스타입 25 + 크랙 108 + X 64)');
 
   assert.deepEqual(auditGeneralCards(general), [], '일반 카드 v3 위반');
   assert.deepEqual(auditAdultCards(adultCards), [], '성인 카드 v3 위반');
@@ -4393,7 +4393,7 @@ test('상단 6대 메뉴가 데스크톱·모바일에서 겹침·잘림·두 �
   await page.locator('[data-main-menu="x"]').click();
   assert.match(await page.locator('#active-section-title').innerText(), /^X 업로드/);
   assert.equal(await page.locator('#style-picker-label').innerText(), '화풍', 'X는 화풍·캐릭터 2단으로 연다');
-  assert.equal(await page.locator('#prompt-grid article').count(), 905, '반실사 전체 905컷(v76 가온 12 포함)');
+  assert.equal(await page.locator('#prompt-grid article').count(), 907, '반실사 전체 907컷(v76 가온 12 포함)');
   assert.ok(await page.locator('[data-rate-badge="성인"]').count() > 0, 'X 성인 카드가 처음부터 함께 보인다');
 
   await page.locator('[data-main-menu="adult"]').click();
@@ -4445,12 +4445,12 @@ test('X 업로드는 화풍 7종 × 모델·캐릭터로 열리고, 화풍과 �
 
   // 실사 × 인스타 실사 — X 신작 8컷이 실사 안에 들어 있고, 일러스트 모델(세라·린·요르)은 없다.
   await page.locator('#style-picker').getByRole('button', { name: /^실사/ }).click();
-  assert.equal(await page.locator('#prompt-grid article').count(), 48, '실사 48컷(인스타 일상 40 + X 신작 8)');
+  assert.equal(await page.locator('#prompt-grid article').count(), 49, '실사 49컷(인스타 일상 40 + X 신작 9)');
   assert.equal(await page.locator('#actor-picker').getByRole('button', { name: /^세라/ }).count(), 0, '실사에 세라 없음');
   assert.equal(await page.locator('#actor-picker').getByRole('button', { name: /^린/ }).count(), 0, '실사에 린 없음');
   assert.equal(await page.locator('#actor-picker').getByRole('button', { name: /^요르/ }).count(), 0, '실사에 요르 없음');
   await page.locator('#actor-picker').getByRole('button', { name: /^인스타 실사/ }).click();
-  assert.equal(await page.locator('#prompt-grid article').count(), 8, '실사 인스타 X 신작 8컷');
+  assert.equal(await page.locator('#prompt-grid article').count(), 9, '실사 인스타 X 신작 9컷');
   assert.equal(await page.locator('[data-rate-badge="성인"]').count(), 2, '인스타 성인 2컷');
   assert.equal(await page.locator('[data-rate-badge="17+"]').count(), 1, '인스타 17+ 1컷');
   assert.equal(await page.locator('[data-group-header]').count(), 0, '캐릭터를 고르면 섹션 헤더 없음');
@@ -4526,9 +4526,9 @@ test('크랙은 작품별, X는 캐릭터별로 묶여 알약·섹션 헤더·�
   assert.ok(UPLOAD_GROUPS.x.every(group => group.label !== '1인 캐릭터'), '1인 캐릭터 같은 임시 묶음 없음');
   assert.ok(['카프카 (KAFKA)', '마키마 (MAKIMA)', '2B', '인스타 실사 (INSTA)'].every(label =>
     UPLOAD_GROUPS.x.some(group => group.label === label)), '애니·게임 캐릭터와 인스타 실사가 실제 이름으로 묶인다');
-  assert.equal(idsOf(x, 'ch-sera').length, 3, '세라 3컷(반실사만)');
+  assert.equal(idsOf(x, 'ch-sera').length, 4, '세라 4컷(반실사만)');
   assert.equal(idsOf(x, 'ch-kafka').length, 2, '카프카 2컷(반실사·애니메)');
-  assert.equal(idsOf(x, 'ch-insta').length, 8, '인스타 실사 8컷');
+  assert.equal(idsOf(x, 'ch-insta').length, 9, '인스타 실사 9컷');
   assert.ok(x.every(card => card.character && card.character !== '1인 캐릭터'), '카드마다 실제 캐릭터 표기');
   // 캐릭터 카드는 그 캐릭터의 DNA를 실제로 쓴다(이름을 지어내지 않은 근거).
   assert.ok(x.filter(card => card.group === 'ch-sera').every(card => /pale platinum-blonde hair/.test(card.body)), '세라는 세라 DNA');
@@ -4595,19 +4595,19 @@ test('크랙은 작품별, X는 캐릭터별로 묶여 알약·섹션 헤더·�
 
   // X — 캐릭터 헤더·배지 (화풍 1단 · 캐릭터 2단)
   await page.locator('[data-main-menu="x"]').click();
-  assert.equal(await page.locator('#prompt-grid article').count(), 905, '반실사 905컷(v76 가온 12 포함)');
+  assert.equal(await page.locator('#prompt-grid article').count(), 907, '반실사 907컷(v76 가온 12 포함)');
   assert.deepEqual(await page.locator('[data-group-header] [data-group-title]').allInnerTexts(), [
     '세라', '린', '세나', '기타 모델', '가온', '카프카', '라이덴 쇼군', '마키마', '요르 포저', '아를레키노'
   ], '전체 보기에 캐릭터 헤더 10개(v76 가온 포함)');
-  assert.match(await page.locator('[data-group-header="sera"]').innerText(), /· 363컷/);
-  assert.equal(await page.locator('[data-group-badge="sera"]').count(), 363, '세라 카드 배지');
+  assert.match(await page.locator('[data-group-header="sera"]').innerText(), /· 364컷/);
+  assert.equal(await page.locator('[data-group-badge="sera"]').count(), 364, '세라 카드 배지');
   assert.deepEqual(
     (await page.locator('#actor-picker button').allInnerTexts()).slice(0, 5),
-    ['전체 캐릭터 (905)', '세라 (363)', '린 (210)', '세나 (202)', '기타 모델 (113)'],
+    ['전체 캐릭터 (907)', '세라 (364)', '린 (210)', '세나 (203)', '기타 모델 (113)'],
     '캐릭터 알약'
   );
-  await page.locator('#actor-picker').getByRole('button', { name: '세라 (363)' }).click();
-  assert.equal(await page.locator('#prompt-grid article').count(), 363);
+  await page.locator('#actor-picker').getByRole('button', { name: '세라 (364)' }).click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 364);
   assert.equal(await page.locator('[data-group-header]').count(), 0, '캐릭터를 고르면 헤더 없음');
 
   // 검색도 캐릭터 이름으로 걸린다
@@ -4615,7 +4615,7 @@ test('크랙은 작품별, X는 캐릭터별로 묶여 알약·섹션 헤더·�
   await page.locator('#search-input').fill('카프카');
   assert.equal(await page.locator('#prompt-grid article').count(), 1, '반실사 안 카프카 1컷');
   await page.locator('#clear-search-btn').click();
-  assert.equal(await page.locator('#prompt-grid article').count(), 905);
+  assert.equal(await page.locator('#prompt-grid article').count(), 907);
   assert.deepEqual(errors, []);
 });
 
