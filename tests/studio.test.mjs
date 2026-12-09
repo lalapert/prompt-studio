@@ -627,7 +627,7 @@ test('카라선화의 색과 체형, 새 포즈를 확인한다', async t => {
     }
   }
   await selectSection(page, 'lineart', /아오/);
-  await page.locator('#filter-pills').getByRole('button', { name: '일상 추가 10', exact: true }).click();
+  await page.locator('#filter-pills').getByRole('button', { name: '일상', exact: true }).click();
   assert.equal(await page.locator('#prompt-grid article').count(), 10);
   assert.match(await card(page, 'AO-NEW51').locator('.prompt-box').innerText(), /making room for a passenger/);
   assert.equal(await card(page, 'AO-NEW60').count(), 1);
@@ -2206,10 +2206,10 @@ test('협업 TASK-09 애니메 20장이 일반 462장·성인 343장으로 통�
   assert.equal(await page.locator('#prompt-grid article').count(), 52);
   assert.ok(hasSequence(await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts(), ['K2-MISATO02', 'K2-MISATO03', 'K2-MISATO04']), '에바 TASK-09 블록');
 
-  // 성인 모드: 체인소 맨 73 · 신세기 에반게리온 31 · 젠레스 존 제로 70, 카드에 캡션 블록과 복사 라벨
+  // 성인 모드: 체인소 맨 85(v75 마키마 12 포함) · 신세기 에반게리온 43(v75 미사토 12 포함) · 젠레스 존 제로 97(v75 미야비·제인 도 24 포함)
   await page.locator('#adult-toggle').click();
   await selectSection(page, 'anime', '체인소 맨');
-  assert.equal(await page.locator('#prompt-grid article').count(), 73);
+  assert.equal(await page.locator('#prompt-grid article').count(), 85);
   await page.locator('#search-input').fill('K2-MAKIMA-X04');
   assert.equal(await page.locator('#prompt-grid article').count(), 1);
   const adultCard = card(page, 'K2-REZE-X05');
@@ -2224,12 +2224,12 @@ test('협업 TASK-09 애니메 20장이 일반 462장·성인 343장으로 통�
   await adultCard.getByRole('button', { name: '캡션 복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, captions['K2-REZE-X05']);
   await selectSection(page, 'anime', '신세기 에반게리온');
-  assert.equal(await page.locator('#prompt-grid article').count(), 31);
+  assert.equal(await page.locator('#prompt-grid article').count(), 43);
   await page.locator('#search-input').fill('K2-MISATO-X10');
   assert.equal(await page.locator('#prompt-grid article').count(), 1);
   await page.locator('#clear-search-btn').click();
   await selectSection(page, 'anime', '젠레스 존 제로');
-  assert.equal(await page.locator('#prompt-grid article').count(), 73);
+  assert.equal(await page.locator('#prompt-grid article').count(), 97);
   assert.deepEqual(errors, []);
 });
 
