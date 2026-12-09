@@ -6,6 +6,10 @@
 //
 // 이 파일은 `tests/studio.test.mjs`와 사전 검수 스크립트가 같은 기준을 쓰도록
 // 정규식과 판정 함수를 한곳에 모은 것이다. 카드 본문 문구를 새로 쓸 때도 이 기준을 쓴다.
+//
+// 2026-12-09 v77(성민 님 지시): 목선/가슴 가림 가드(`Modest neckline with the chest fully
+// covered, no visible cleavage.`)는 전 카탈로그에서 폐지했다. 원작 미성년·학생 캐릭터의
+// 성적 연출 제한(`MINOR_CHARACTERS`, tests/studio.test.mjs)은 그대로 유지한다.
 
 /**
  * v3 최종 재점검 규칙 (2026-12-07, 세린 부장 지시).
@@ -28,14 +32,13 @@ export const V3_MISS = /\b(?:pavilion window|windowsill|cheerleader|half-closed 
 /** 프롬프트 본문에 남으면 안 되는 마크다운 기호. */
 export const V3_MARKDOWN = /\*\*|`|__/;
 
-/** 일반(전연령) 카탈로그가 공통으로 답니다. */
+/** 일반(전연령) 카탈로그가 공통으로 답니다. 목선 가드는 v77(2026-12-09)에 폐지했습니다. */
 export const GENERAL_LOCK = /tasteful non-explicit (?:fashion )?framing,[^.]{0,200}(?:in place and opaque|completely covered)/i;
-export const GENERAL_NECK = /modest neckline with the chest fully covered, no visible cleavage/i;
 
 /** 일반 카탈로그에서 쓰지 않는 성인 레벨 태그. 잠정 L4 5장은 세린 부장 확정으로 예외다. */
 export const PROVISIONAL_L4 = ['MN-A05', 'MN-A10', 'MN-A11', 'MN-A25', 'HUTAO03'];
 
-/** 일반 카드 전수 검사: 함정 어휘·성기 어휘·마크다운·잠금/목선 가드·레벨 태그. */
+/** 일반 카드 전수 검사: 함정 어휘·성기 어휘·마크다운·잠금 문구·레벨 태그. */
 export function auditGeneralCards(cards) {
   const violations = [];
   for (const card of cards) {
@@ -48,7 +51,6 @@ export function auditGeneralCards(cards) {
     if (V3_MISS.test(card.body)) violations.push({ id, reason: 'v3 미스 패턴' });
     if (V3_MARKDOWN.test(card.body) || V3_MARKDOWN.test(card.title ?? '')) violations.push({ id, reason: '마크다운 기호' });
     if (!GENERAL_LOCK.test(card.body)) violations.push({ id, reason: '일반 잠금 문구 누락' });
-    if (!GENERAL_NECK.test(card.body)) violations.push({ id, reason: '일반 목선 규칙 누락' });
     const levels = (card.tags ?? []).filter(tag => /^L[4-6]$/.test(tag));
     if (levels.length && !PROVISIONAL_L4.includes(id)) violations.push({ id, reason: '일반 카드 L4+ 태그' });
   }

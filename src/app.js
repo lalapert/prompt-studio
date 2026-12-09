@@ -1,5 +1,5 @@
 const PRECHECKED_IDS = ["L01", "L02", "L03", "L04", "L05", "L10", "L11", "L12", "M02", "M04", "M05", "M06", "C01", "C03", "C04", "C05", "C06", "C09", "C10", "C13", "C15", "C17", "C20", "C22", "C26", "C27", "C28", "C29", "C32", "C35", "C40", "C47"];
-const SERA_DNA_SHORT_REGEX = /an early 20s cool chic adult woman with (?:long straight pale platinum-blonde hair reaching mid-back|medium-long straight pale platinum-blonde hair reaching just below her chest to mid-back|shoulder-length to collarbone-length straight pale platinum-blonde hair)[^,]*,\s*airy(?: see-through)? bangs,\s*sharp(?: slender)? jawline,\s*(?:clear |glistening )?dewy(?: glossy| glowing| luminous| pale| sun-[^,]*)* ivory skin(?: with a soft matte finish)?,\s*(?:luminous |piercing )?ruby-red fox-like eyes/i;
+const SERA_DNA_SHORT_REGEX = /an early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair[^,]*,\s*airy(?: see-through)? bangs,\s*sharp(?: slender)? jawline,\s*(?:clear |glistening )?dewy(?: glossy| glowing| luminous| pale| sun-[^,]*)* ivory skin(?: with a soft matte finish)?,\s*(?:luminous |piercing )?ruby-red fox-like eyes/i;
 
 const LINEART_ACTORS = {
   ao: {

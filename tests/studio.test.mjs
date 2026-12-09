@@ -17,14 +17,10 @@ import {
 } from '../scripts/invariants.mjs';
 
 const dist = new URL('../dist/', import.meta.url);
-// 일반(전연령) 카드 꼬리에는 목선 가드가 붙는다(v3 최종 재점검). 꼬리 검사기는 이를 선택적으로 허용한다.
-const NECK = 'Modest neckline with the chest fully covered, no visible cleavage.';
-const escapeRe = text => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-const neckTail = re => {
-  const src = re.source.replace(/\$$/, '');
-  const suffix = /\\\.$/.test(src) ? `(?: ${escapeRe(NECK)})?$` : `(?:\\. ${escapeRe(NECK)})?$`;
-  return new RegExp(src + suffix, re.flags);
-};
+// v77(2026-12-09 성민 님 지시): 목선/가슴 가림 가드는 전 카탈로그에서 폐지했다(§19).
+// 아래 검사는 카드에 그 문장이 다시 들어오지 않는 것을 본다. 원작 미성년·학생 캐릭터의
+// 성적 연출 제한(`MINOR_CHARACTERS`)은 그대로 유지한다.
+const NECK_GUARD = /modest neckline with the chest fully covered, no visible cleavage/i;
 const types = new Map([
   ['.html', 'text/html; charset=utf-8'],
   ['.js', 'text/javascript; charset=utf-8'],
@@ -128,7 +124,7 @@ const loadSr = async load => {
 // SR 카드마다 그대로 들어 있어야 하는 캐릭터 고정 DNA.
 const SR_DNA = {
   semireal: {
-    sera: 'semi-realistic anime fashion editorial of an early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back, airy see-through bangs, sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist',
+    sera: 'semi-realistic anime fashion editorial of an early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair, airy see-through bangs, sharp slender jawline, clear dewy ivory skin with a soft matte finish, luminous ruby-red fox-like eyes, delicate silver cross pendant necklace and thin silver rings, balanced model proportions, voluptuous curvy S-line hourglass figure, large bust, slim narrow waist',
     rin: 'semi-realistic anime fashion editorial of a woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings, clear matte skin with no oily sheen, an athletic hourglass figure with a full bust and a defined waist',
     sena: 'semi-realistic anime fashion illustration of Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw, softly split bangs and curled ends, turquoise almond eyes, warm peach blush and a small gold sunburst hair clip at her left temple, a full bust, narrow waist, glossy pastel lemon-yellow manicured nails and clear matte skin with no plastic gloss, no long ponytail, no trailing hair ribbons',
   },
@@ -1229,7 +1225,7 @@ test('협업 TASK-04 로판웹툰체 10장이 일반 5장·세린 55장으로 �
   const { SR_PROMPT_CATALOG } = await loadSr(loadBundle);
 
   const header = /^@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, /;
-  const tail = /, soft rofan manhwa rendering with warm gradient tones, clean expressive linework(?:\. Modest neckline with the chest fully covered, no visible cleavage\.)?$/;
+  const tail = /, soft rofan manhwa rendering with warm gradient tones, clean expressive linework\.?$/;
 
   // 일반 17장: PROMPT_CATALOG.rofan — 이브 51·53·55 + TASK-10 61·63·65·67·69·71 / 노엘 52·54 + 62·64·66·68·70·72 순서
   assert.deepEqual(Object.keys(PROMPT_CATALOG.rofan), ['eve', 'noel']);
@@ -2437,7 +2433,7 @@ test('협업 TASK-10 로판웹툰체 20장이 일반 17장·세린 63장으로 �
 
   const head = '@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, ';
   const tail = ', soft rofan manhwa rendering with warm gradient tones, clean expressive linework';
-  const tailWithNeck = `${tail}. ${NECK}`;
+  const tailWithStop = `${tail}.`;
   const lock = 'tasteful non-explicit framing, every garment stays fully in place and opaque';
   // 입력 JSON(memory/clones/0ad55763-kimhwasu7/pickle/2026-12-05-2221/received/1-task10-rofan-batch2.json)의 태그·캡션 원문
   const generalRows = [
@@ -2532,7 +2528,8 @@ test('협업 TASK-10 로판웹툰체 20장이 일반 17장·세린 63장으로 �
     assert.equal(item.tags.filter(tag => ['EVE', 'NOEL'].includes(tag)).length, 1, `${id} 캐릭터 태그 1개`);
     assert.equal(item.tags.filter(tag => /^L[456]$/.test(tag)).length, 0, `${id} 일반 카드 레벨 태그 없음`);
     assert.ok(item.body.startsWith(head), `${id} 화풍 머리말`);
-    assert.ok(item.body.endsWith(tail) || item.body.endsWith(tailWithNeck), `${id} 화풍 테일`);
+    assert.ok(item.body.endsWith(tail) || item.body.endsWith(tailWithStop), `${id} 화풍 테일`);
+    assert.doesNotMatch(item.body, NECK_GUARD, `${id} 폐지된 목선 가드 없음`);
     assert.equal(item.body.split(SR_DNA.rofan[who.toLowerCase()]).length - 1, 1, `${id} DNA 1회`);
     assert.equal(item.body.split(lock).length - 1, 1, `${id} 잠금 문구 1회`);
     assert.equal(item.caption, captions[id], `${id} caption 원문`);
@@ -2730,7 +2727,8 @@ test('한국인 실사(인스타) 화풍은 일반 모드에서 일상 40장을 
   assert.equal(new Set(ids).size, 40);
   const bodies = await page.locator('#prompt-grid article .prompt-box').allInnerTexts();
   for (const body of bodies) {
-    assert.match(body, neckTail(/^Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with .+[,.] tasteful non-explicit framing, every garment stays fully in place and opaque, shot hand-held on a phone camera at natural depth of field with honest grain, real skin texture and the light that is already there\.$/));
+    assert.match(body, /^Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with .+[,.] tasteful non-explicit framing, every garment stays fully in place and opaque, shot hand-held on a phone camera at natural depth of field with honest grain, real skin texture and the light that is already there\.$/);
+    assert.doesNotMatch(body, NECK_GUARD);
     assert.doesNotMatch(body, /\b(?:nude|naked|lingerie|topless|braless|nipples?|bikini|swimsuit)\b/i);
   }
   const recipe = await page.locator('#recipe-grid').innerText();
@@ -2758,7 +2756,7 @@ test('한국인 실사(인스타) 협업 TASK-02 일상 10장이 INSTA30 뒤에 
   page.on('pageerror', error => errors.push(error.message));
   await page.goto(url);
 
-  const header = neckTail(/^Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with .+[,.] tasteful non-explicit framing, every garment stays fully in place and opaque, shot hand-held on a phone camera at natural depth of field with honest grain, real skin texture and the light that is already there\.$/);
+  const header = /^Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with .+[,.] tasteful non-explicit framing, every garment stays fully in place and opaque, shot hand-held on a phone camera at natural depth of field with honest grain, real skin texture and the light that is already there\.$/;
   const batch = [
     ['INSTA31', '코인세탁방', 'full', /coin laundry/],
     ['INSTA32', '경복궁', 'full', /hanbok/],
@@ -2868,7 +2866,7 @@ test('색연필선화에 있던 애니·게임 캐릭터 4명 20장은 카라 �
     assert.match(card.body, /^masterpiece, best quality, very aesthetic, (?:1girl, solo, [^,]+, [^,]+, )?anime illustration of /, card.id);
     assert.match(card.body, /top-tier 2D anime illustration/, card.id);
     assert.match(card.body, /tasteful non-explicit framing, every garment stays fully in place and opaque\./, card.id);
-    assert.match(card.body, /Modest neckline with the chest fully covered, no visible cleavage\./, card.id);
+    assert.doesNotMatch(card.body, NECK_GUARD, `${card.id} 폐지된 목선 가드 없음`);
     assert.ok(card.tags.includes('카라 애니메'), card.id);
     assert.match(card.title, /LoRA 0\.5/, card.id);
     assert.doesNotMatch(card.body, /Colorful Line Art|colored pencil|pencil strokes/i, card.id);
@@ -2893,7 +2891,6 @@ test('색연필선화 애니 캐릭터 4명 일상 20장이 규격·DNA·태그�
   const head = 'Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background. ';
   const tail = 'loose colored pencil contour lines with visible paper grain and soft graphite shading. ';
   const lock = 'tasteful non-explicit framing, every garment stays fully in place and opaque';
-  const neck = 'Modest neckline with the chest fully covered, no visible cleavage.';
   const groups = {
     makima: {
       tag: 'MAKIMA',
@@ -2927,7 +2924,8 @@ test('색연필선화 애니 캐릭터 4명 일상 20장이 규격·DNA·태그�
     assert.deepEqual(cards.map(card => card.id), spec.ids, `${group} 카드 순서`);
     for (const card of cards) {
       assert.ok(card.body.startsWith(head), `${card.id} 헤더`);
-      assert.ok(card.body.endsWith(`${tail}${neck}`), `${card.id} 테일·목선 가드`);
+      assert.ok(card.body.endsWith(tail.trim()), `${card.id} 테일`);
+      assert.doesNotMatch(card.body, NECK_GUARD, `${card.id} 폐지된 목선 가드 없음`);
       assert.equal(card.body.split(lock).length - 1, 1, `${card.id} 잠금 문구 1회`);
       assert.equal(card.body.split('loose colored pencil contour lines').length - 1, 1, `${card.id} 테일 1회`);
       assert.ok(card.body.includes(spec.dna), `${card.id} DNA`);
@@ -3391,7 +3389,7 @@ test('화보·배경화면 성인 세트는 L4~L6 12장 · 3규격 · 가림 장
     if (card.style === 'prettyline') assert.match(card.body, /^masterpiece, very aesthetic, clean Japanese anime ink lineart illustration/, `${card.id} 예쁜선화 헤더`);
     if (card.style === 'rofan') {
       assert.match(card.body, /^@irt_5433, irt_5433 style, soft rofan manhwa illustration/, `${card.id} 로판 헤더`);
-      assert.match(card.body, /soft rofan manhwa rendering with warm gradient tones, clean expressive linework\.(?: Modest neckline with the chest fully covered, no visible cleavage\.)?$/, `${card.id} 로판 테일`);
+      assert.match(card.body, /soft rofan manhwa rendering with warm gradient tones, clean expressive linework\.$/, `${card.id} 로판 테일`);
     }
     const dna = WALLPAPER_CHARACTERS[card.style][card.character].dna;
     assert.ok(
@@ -4025,7 +4023,7 @@ test('v76 성인 OC 108컷은 8블록·DNA·레벨·시그니처를 지키고 12
 
   const OCS = {
     sera: { style: 'semireal', tag: 'SERA', label: '반실사', prefix: 'SERA-X', from: 53, head: 'NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial, vertical ', tail: 'Her proportions are 7.5 heads tall with a natural head size.',
-      dna: 'An early 20s cool chic adult woman with long straight pale platinum-blonde hair reaching mid-back' },
+      dna: 'An early 20s cool chic adult woman with shoulder-length to collarbone-length straight pale platinum-blonde hair' },
     rin: { style: 'semireal', tag: 'RIN', label: '반실사', prefix: 'RIN-X', from: 27,
       dna: 'A woman in her mid-20s with layered deep-crimson hair, choppy bangs, sharp golden eyes, silver ear piercings' },
     sena: { style: 'semireal', tag: 'SENA', label: '반실사', prefix: 'SENA-X', from: 26,
@@ -4725,4 +4723,62 @@ test('카라 애니메 화면 — 명칭·LoRA 0.5 배지·캐릭터별 20컷·�
   await page.locator('#actor-picker').getByRole('button', { name: /^아를레키노/ }).click();
   assert.ok(await page.locator('#prompt-grid article [data-rate-badge="성인"]').count() >= 10, '아를레키노 성인 10컷 이상');
 
+});
+
+test('v77 목선 가드를 전 카탈로그에서 폐지하고 세라 모발을 정본 길이로 통일했다', async () => {
+  const files = await readdir(dist);
+  const loadBundle = async (prefix, names) => {
+    const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
+    assert.ok(name, `${prefix} 번들이 있어야 한다`);
+    const source = await readFile(new URL(name, dist), 'utf8');
+    return new Function(source + `; return { ${names.join(', ')} };`)();
+  };
+  const prompts = await loadBundle('prompts.', ['PROMPT_CATALOG', 'WORK_CATALOG']);
+  const adult = await loadBundle('prompts-adult.', ['ADULT_PROMPT_CATALOG', 'ADULT_WORK_CATALOG']);
+  const wallpaper = await loadBundle('prompts-wallpaper.', ['WALLPAPER_CATALOG', 'WALLPAPER_ADULT_CATALOG']);
+  const upload = await loadBundle('prompts-upload.', ['UPLOAD_PROMPT_CATALOG']);
+  const v73 = await loadBundle('prompts-anime-v73.', ['ANIME_V73_WORKS', 'ANIME_V73_ADULT_WORKS']);
+  const v75 = await loadBundle('prompts-anime-v75.', ['ANIME_V75_WORKS', 'ANIME_V75_ADULT_WORKS']);
+
+  const groups = catalog => Object.values(catalog).flatMap(group => Object.values(group).flatMap(list => (Array.isArray(list) ? list : Object.values(list).flat())));
+  const works = list => list.flatMap(work => Object.values(work).filter(Array.isArray).flat());
+  const general = [...groups(prompts.PROMPT_CATALOG), ...works(prompts.WORK_CATALOG), ...groups(wallpaper.WALLPAPER_CATALOG),
+    ...v73.ANIME_V73_WORKS.flatMap(work => work.anime), ...v75.ANIME_V75_WORKS.flatMap(work => work.anime)];
+  const adultCards = [...groups(adult.ADULT_PROMPT_CATALOG), ...works(adult.ADULT_WORK_CATALOG), ...groups(wallpaper.WALLPAPER_ADULT_CATALOG),
+    ...v73.ANIME_V73_ADULT_WORKS.flatMap(work => work.anime), ...v75.ANIME_V75_ADULT_WORKS.flatMap(work => work.anime)];
+  const uploadCards = Object.values(upload.UPLOAD_PROMPT_CATALOG).flat();
+
+  // 1) 목선 가드는 일반·성인·업로드(body·publicBody)·배경화면 어디에도 남아 있지 않다.
+  for (const card of [...general, ...adultCards]) assert.doesNotMatch(card.body, NECK_GUARD, `${card.id} 목선 가드 없음`);
+  for (const card of uploadCards) {
+    assert.doesNotMatch(card.body, NECK_GUARD, `${card.id} 목선 가드 없음`);
+    if (card.publicBody) assert.doesNotMatch(card.publicBody, NECK_GUARD, `${card.id} publicBody 목선 가드 없음`);
+  }
+
+  // 2) 포스타입: 전연령 13장은 잠금 문구를 그대로 두고, 17+ 4장은 전연령 잠금 문구까지 뺐다.
+  const lock = /tasteful non-explicit framing/i;
+  const postype = upload.UPLOAD_PROMPT_CATALOG.postype;
+  assert.equal(postype.length, 25, '포스타입 25장');
+  const teen = postype.filter(card => card.tags.includes('17+'));
+  assert.deepEqual(teen.map(card => card.id), ['UP-PS-T01', 'UP-PS-T02', 'UP-PS-T03', 'UP-PS-T04'], '포스타입 17+ 4장');
+  for (const card of postype) {
+    if (card.tags.includes('전연령')) {
+      assert.match(card.body, lock, `${card.id} 전연령 잠금 문구 유지`);
+    } else {
+      assert.doesNotMatch(card.body, lock, `${card.id} 17+·성인 전연령 잠금문 없음`);
+      if (card.publicBody) assert.doesNotMatch(card.publicBody, lock, `${card.id} publicBody 잠금문 없음`);
+    }
+  }
+
+  // 3) 세라 모발은 화보용 장발 변주 없이 정본(어깨~목선) 길이로 통일한다.
+  const canon = /shoulder-length to collarbone-length straight pale platinum-blonde hair|straight platinum-blonde hair reaching the collarbone/;
+  const seraCards = [...general, ...adultCards, ...uploadCards].filter(card => /ruby-red fox-like eyes/.test(card.body));
+  assert.ok(seraCards.length >= 300, `세라 카드 ${seraCards.length}장`);
+  for (const card of seraCards) {
+    assert.doesNotMatch(card.body, /hair reaching mid-back|medium-long straight pale|cut cleanly at mid-back/i, `${card.id} 세라 장발 드리프트 없음`);
+    assert.match(card.body, canon, `${card.id} 세라 정본 모발 길이`);
+  }
+  for (const card of [...general, ...adultCards, ...uploadCards]) {
+    assert.doesNotMatch(card.body, /hair reaching mid-back|medium-long straight pale|cut cleanly at mid-back/i, `${card.id} 장발 드리프트 없음`);
+  }
 });
