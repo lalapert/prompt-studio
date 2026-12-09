@@ -1641,7 +1641,7 @@ function renderWallpaperPrompts() {
             <span class="text-[10px] text-slate-500">${escapeHtml(purpose.note)}</span>
           </div>
           <div class="prompt-box rounded-xl border border-white/5 bg-surface-950 p-3 max-h-36 overflow-y-auto">
-            <p class="font-mono text-[11px] leading-relaxed text-slate-300 select-all">${escapeHtml(item.body)}</p>
+            <p class="font-mono text-[11px] leading-relaxed text-slate-300 select-all whitespace-pre-wrap break-words">${escapeHtml(item.body)}</p>
           </div>
         </div>
         <div class="mt-2.5 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-400">
@@ -1715,7 +1715,7 @@ function renderPromptCard(item) {
         ${item.description ? `<p class="mb-2 text-xs leading-relaxed text-slate-400">${escapeHtml(plainNote(item.description))}</p>` : ""}
         ${item.publicBody ? `<div class="mb-1 flex items-center gap-1.5 text-[10.5px] font-semibold text-rose-300"><span>생성용 · 세나(SENA) 고정</span><span class="font-normal text-slate-500">Krea 2에서 뽑을 때 쓰는 프롬프트</span></div>` : ""}
         <div class="prompt-box rounded-xl border border-white/5 bg-surface-950 p-3 max-h-36 overflow-y-auto">
-          <p class="font-mono text-[11px] leading-relaxed text-slate-300 select-all">${escapeHtml(fullPrompt)}</p>
+          <p class="font-mono text-[11px] leading-relaxed text-slate-300 select-all whitespace-pre-wrap break-words">${escapeHtml(fullPrompt)}</p>
         </div>
         ${item.publicBody ? `
           <div class="mt-2 rounded-xl border border-emerald-500/25 bg-emerald-950/15 p-3">
@@ -1723,7 +1723,7 @@ function renderPromptCard(item) {
               <span class="text-[11px] font-semibold text-emerald-300">판매용 · 세나 인물 DNA 제외</span>
               <span class="text-[10px] text-slate-500">위 <b class="text-emerald-200">판매용 복사 (인물 제외)</b> 버튼으로 복사</span>
             </div>
-            <p data-public-prompt="${item.id}" class="font-mono text-[11px] leading-relaxed text-slate-300 max-h-28 overflow-y-auto select-all">${escapeHtml(item.publicBody)}</p>
+            <p data-public-prompt="${item.id}" class="font-mono text-[11px] leading-relaxed text-slate-300 max-h-28 overflow-y-auto select-all whitespace-pre-wrap break-words">${escapeHtml(item.publicBody)}</p>
             <p class="mt-1 text-[10.5px] leading-relaxed text-slate-500">포스타입 구매자에게 알려줄 벌입니다. 인물 설명 없이 화풍·구도·의상·배경만 있으니, 맨 앞 a woman 자리에 구매자 캐릭터 설명을 붙여 넣으면 됩니다.</p>
           </div>
         ` : ""}

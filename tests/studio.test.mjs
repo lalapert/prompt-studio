@@ -176,7 +176,7 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
   assert.equal(await page.locator('#add-prompt-modal').isVisible(), false);
   assert.equal(await page.locator('#prompt-grid article').count(), 170);
   assert.equal(await page.locator('[data-convert-toggle]').count(), 0);
-  assert.match(await card(page, 'N01').locator('.prompt-box').innerText(), /^NijiSIS, masterpiece, very aesthetic, .*shoulder-length to collarbone-length/);
+  assert.match(await card(page, 'N01').locator('.prompt-box').innerText().then(flat), /^NijiSIS, masterpiece, very aesthetic, .*shoulder-length to collarbone-length/);
 
   for (const [style, title, count] of [
     ['semireal', /RIN/, 67], ['semireal', /Others/, 63], ['korean', /^Others$/, 20], ['lineart', /아오/, 189], ['lineart', /시온/, 178],
@@ -200,15 +200,15 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
     await page.locator('#filter-pills').getByRole('button', { name: category, exact: true }).click();
     const prompts = page.locator('#prompt-grid article .prompt-box');
     assert.equal(await prompts.count(), count);
-    const prompt = await card(page, id).locator('.prompt-box').innerText();
+    const prompt = await card(page, id).locator('.prompt-box').innerText().then(flat);
     assert.match(prompt, /^NijiSIS,/);
     assert.match(prompt, camera);
   }
   await page.locator('#filter-pills').getByRole('button', { name: '하이앵글', exact: true }).click();
-  assert.match(await card(page, 'RIN33').locator('.prompt-box').innerText(), /wall-mounted rack of wrenches.*above her eye line and tilted gently down.*below both black lace-up boots/);
-  assert.match(await card(page, 'RIN31').locator('.prompt-box').innerText(), /above her eye line and tilted gently down.*open top of the workbench.*both black lace-up boots planted on the floor/);
+  assert.match(await card(page, 'RIN33').locator('.prompt-box').innerText().then(flat), /wall-mounted rack of wrenches.*above her eye line and tilted gently down.*below both black lace-up boots/);
+  assert.match(await card(page, 'RIN31').locator('.prompt-box').innerText().then(flat), /above her eye line and tilted gently down.*open top of the workbench.*both black lace-up boots planted on the floor/);
   await page.locator('#filter-pills').getByRole('button', { name: '로우앵글', exact: true }).click();
-  assert.match(await card(page, 'RIN32').locator('.prompt-box').innerText(), /underside of a steel beam/);
+  assert.match(await card(page, 'RIN32').locator('.prompt-box').innerText().then(flat), /underside of a steel beam/);
 
   await selectSection(page, 'semireal', /SERA \(반실사/);
   await page.locator('#filter-pills').getByRole('button', { name: '전신', exact: true }).click();
@@ -218,7 +218,7 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
     ['C14', /above her eye line and tilted gently down from one side.*painted concrete spreading out in front of her boots.*painted concrete beneath both boots/],
     ['N17', /above her seated eye line and tilts gently down.*bench's front edge and the floor beneath both heels/]
   ]) {
-    assert.match(await card(page, id).locator('.prompt-box').innerText(), framing);
+    assert.match(await card(page, id).locator('.prompt-box').innerText().then(flat), framing);
   }
   await page.locator('#filter-pills').getByRole('button', { name: '모바일 배경화면', exact: true }).click();
   assert.equal(await page.locator('#prompt-grid article').count(), 1);
@@ -267,7 +267,7 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
   const animeOtherIds = ['ANIME01', 'ANIME02', 'ANIME03', 'ANIME04', 'ANIME05', 'ANIME06', 'ANIME07', 'ANIME08', 'ANIME09', 'ANIME10', 'ANIME11', 'ANIME12', 'ANIME13'];
   assert.equal(await page.locator('#prompt-grid article').count(), animeOtherIds.length);
   for (const id of animeOtherIds) {
-    const prompt = await card(page, id).locator('.prompt-box').innerText();
+    const prompt = await card(page, id).locator('.prompt-box').innerText().then(flat);
     // ANIME01~03은 Anima 태그 문법, ANIME04~13은 v60.1에서 Krea2 자연어 문법으로 전환된다.
     // 전환 PR(#23)의 머지 순서와 무관하게 두 문법을 모두 받는다.
     assert.match(prompt, /^(?:masterpiece, |anime illustration of )/, id);
@@ -300,16 +300,16 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
     const [firstScene, lastScene] = animeScenes;
     for (const [number, scene] of [['01', firstScene], ['10', lastScene]]) {
       const id = `${character}${number}`;
-      assert.match(await card(page, id).locator('.prompt-box').innerText(), scene);
+      assert.match(await card(page, id).locator('.prompt-box').innerText().then(flat), scene);
     }
   }
 
   // FGO 재작업 15컷 및 제인 도 이식 검증
   await selectSection(page, 'anime', 'Fate/Grand Order');
   assert.equal(await page.locator('#prompt-grid article').count(), 50);
-  assert.match(await card(page, 'SABER01').locator('.prompt-box').innerText(), /artoria pendragon/);
-  assert.match(await card(page, 'JALTER01').locator('.prompt-box').innerText(), /jeanne d'arc/);
-  assert.match(await card(page, 'ISHTAR01').locator('.prompt-box').innerText(), /Maanna/);
+  assert.match(await card(page, 'SABER01').locator('.prompt-box').innerText().then(flat), /artoria pendragon/);
+  assert.match(await card(page, 'JALTER01').locator('.prompt-box').innerText().then(flat), /jeanne d'arc/);
+  assert.match(await card(page, 'ISHTAR01').locator('.prompt-box').innerText().then(flat), /Maanna/);
 
   // 애니 일러스트 전용 화풍 변환 (반실사 · 예쁜선화) 접이식 패널 검증
   const jalterCard = card(page, 'JALTER01');
@@ -331,7 +331,7 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
 
   await selectSection(page, 'anime', '붕괴: 스타레일');
   const firstCard = card(page, 'FIREFLY01');
-  const body = await firstCard.locator('.prompt-box').innerText();
+  const body = await firstCard.locator('.prompt-box').innerText().then(flat);
   await firstCard.getByRole('button', { name: '복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, body);
 
@@ -358,7 +358,7 @@ test('두 화풍에서 작품마다 열 컷을 열고 전체 프롬프트를 복
   assert.match(await page.locator('#anime-switch-banner').innerText(), /카라2-애니메\(Krea 2 Anime-tuned\) 확정 세팅/);
   assert.match(await page.locator('#anime-switch-banner').innerText(), /마스터피스 0\.5 \+ 멜랑콜리 0\.3/);
 
-  const positive = await firstCard.locator('.prompt-box').innerText();
+  const positive = await firstCard.locator('.prompt-box').innerText().then(flat);
   await firstCard.getByRole('button', { name: '복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, positive);
 
@@ -412,7 +412,7 @@ test('카라2-애니메 협업 TASK-01 자연어 10장이 작품·캐릭터에 �
       assert.equal(await pill.count(), 1, `${work} · ${category} 캐릭터 필터`);
       await pill.click();
       assert.equal(await card(page, id).count(), 1, id);
-      const body = await card(page, id).locator('.prompt-box').innerText();
+      const body = await card(page, id).locator('.prompt-box').innerText().then(flat);
       assert.match(body, k2Signature, id);
       assert.match(body, dna, id);
       assert.doesNotMatch(body, /^masterpiece|NijiSIS/, id);
@@ -498,7 +498,7 @@ test('카라2-애니메 협업 TASK-03 성인 10장이 X01 뒤에 붙고 태그�
     assert.deepEqual(ids.slice(at, at + 3), [`${prefix}01`, `${prefix}02`, `${prefix}03`], `${workTitle} 화면 순서`);
 
     for (const [id, kind] of [[`${prefix}02`, '유혹구도'], [`${prefix}03`, '행위묘사']]) {
-      const body = await card(page, id).locator('.prompt-box').innerText();
+      const body = await card(page, id).locator('.prompt-box').innerText().then(flat);
       assert.match(await card(page, id).innerText(), new RegExp(kind), `${id} 태그 표시`);
       assert.match(await card(page, id).innerText(), /애니메그림/, id);
       await card(page, id).getByRole('button', { name: '복사', exact: true }).click();
@@ -595,16 +595,16 @@ test('카라선화의 색과 체형, 새 포즈를 확인한다', async t => {
       assert(tongueCount >= 2);
       assert(tongueCount <= Math.ceil(expressions.length * 0.2));
       for (const number of [15, 39]) {
-        assert.match(await card(page, `MN-NEW${number}`).locator('.prompt-box').innerText(), /tip of her tongue/);
+        assert.match(await card(page, `MN-NEW${number}`).locator('.prompt-box').innerText().then(flat), /tip of her tongue/);
       }
     }
     if (id === 'SI') {
-      assert.match(await card(page, 'SI-V01').locator('.prompt-box').innerText(), /large heavy bust, narrow waist.*electric-cyan/);
-      assert.match(await card(page, 'SI-NEW01').locator('.prompt-box').innerText(), /Sion, a calm reserved early-20s woman, mature female, .*a large heavy bust, narrow waist, wide hips/);
-      assert.match(await card(page, 'SI01').locator('.prompt-box').innerText(), /a large heavy bust, narrow waist, wide hips.*cyan glass panes/);
-      assert.match(await card(page, 'SI-NEW07').locator('.prompt-box').innerText(), /beaker contains a measured layer of ice-cyan liquid/);
-      const vest = await card(page, 'SI-NEW51').locator('.prompt-box').innerText();
-      const knit = await card(page, 'SI-NEW61').locator('.prompt-box').innerText();
+      assert.match(await card(page, 'SI-V01').locator('.prompt-box').innerText().then(flat), /large heavy bust, narrow waist.*electric-cyan/);
+      assert.match(await card(page, 'SI-NEW01').locator('.prompt-box').innerText().then(flat), /Sion, a calm reserved early-20s woman, mature female, .*a large heavy bust, narrow waist, wide hips/);
+      assert.match(await card(page, 'SI01').locator('.prompt-box').innerText().then(flat), /a large heavy bust, narrow waist, wide hips.*cyan glass panes/);
+      assert.match(await card(page, 'SI-NEW07').locator('.prompt-box').innerText().then(flat), /beaker contains a measured layer of ice-cyan liquid/);
+      const vest = await card(page, 'SI-NEW51').locator('.prompt-box').innerText().then(flat);
+      const knit = await card(page, 'SI-NEW61').locator('.prompt-box').innerText().then(flat);
       assert.equal(vest.replace('a fitted white collared blouse under a neat gray knit vest', 'a smooth fine-gauge white crew-neck knit with no rib or cable pattern'), knit);
     }
     if (id === 'AO') {
@@ -613,8 +613,8 @@ test('카라선화의 색과 체형, 새 포즈를 확인한다', async t => {
         assert.equal(body.split('Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette').length, 2);
         assert.doesNotMatch(body, /\b(?:sprinter|athletic|track athlete|sports bra|running shorts|relay|stadium)\b/i);
       }
-      assert.match(await card(page, 'AO-NEW01').locator('.prompt-box').innerText(), /runway rehearsal/);
-      assert.match(await card(page, 'AO23').locator('.prompt-box').innerText(), /tailored accessories shoot/);
+      assert.match(await card(page, 'AO-NEW01').locator('.prompt-box').innerText().then(flat), /runway rehearsal/);
+      assert.match(await card(page, 'AO23').locator('.prompt-box').innerText().then(flat), /tailored accessories shoot/);
     }
     await page.locator('#filter-pills').getByRole('button', { name: '신규', exact: true }).click();
     assert.equal(await page.locator('#prompt-grid article').count(), 50);
@@ -629,19 +629,19 @@ test('카라선화의 색과 체형, 새 포즈를 확인한다', async t => {
     await page.locator('#filter-pills').getByRole('button', { name: '새 포즈', exact: true }).click();
     assert.equal(await cards.count(), 10);
     if (id === 'AO') {
-      const knit = await card(page, 'AO-NEW61').locator('.prompt-box').innerText();
-      const vest = await card(page, 'AO-NEW62').locator('.prompt-box').innerText();
+      const knit = await card(page, 'AO-NEW61').locator('.prompt-box').innerText().then(flat);
+      const vest = await card(page, 'AO-NEW62').locator('.prompt-box').innerText().then(flat);
       assert.equal(knit.replace('a smooth fine-gauge cobalt crew-neck knit with no rib or cable pattern', 'a structured cobalt tailored vest with a high neckline'), vest);
     } else if (id === 'SI') {
-      assert.match(await card(page, 'SI-NEW52').locator('.prompt-box').innerText(), /ice-cyan glass panel/);
+      assert.match(await card(page, 'SI-NEW52').locator('.prompt-box').innerText().then(flat), /ice-cyan glass panel/);
     } else {
-      assert.match(await card(page, 'MN-NEW51').locator('.prompt-box').innerText(), /seafoam-mint scooter/);
+      assert.match(await card(page, 'MN-NEW51').locator('.prompt-box').innerText().then(flat), /seafoam-mint scooter/);
     }
   }
   await selectSection(page, 'lineart', /아오/);
   await page.locator('#filter-pills').getByRole('button', { name: '일상', exact: true }).click();
   assert.equal(await page.locator('#prompt-grid article').count(), 10);
-  assert.match(await card(page, 'AO-NEW51').locator('.prompt-box').innerText(), /making room for a passenger/);
+  assert.match(await card(page, 'AO-NEW51').locator('.prompt-box').innerText().then(flat), /making room for a passenger/);
   assert.equal(await card(page, 'AO-NEW60').count(), 1);
 });
 
@@ -680,14 +680,14 @@ test('예쁜선화의 랜덤 캐릭터에서 현재 조건의 전체 프롬프�
   await page.locator('#filter-pills').getByRole('button', { name: '전신', exact: true }).click();
   assert.equal(await cards.count(), 13);
   for (const id of ['PRETTY03', 'PRETTY05']) {
-    const body = await card(page, id).locator('.prompt-box').innerText();
+    const body = await card(page, id).locator('.prompt-box').innerText().then(flat);
     await random.click();
     await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, body);
   }
   await card(page, 'PRETTY03').getByRole('checkbox').check();
   await page.locator('#only-unchecked').check();
   assert.equal(await cards.count(), 12);
-  const next = await card(page, 'PRETTY08').locator('.prompt-box').innerText();
+  const next = await card(page, 'PRETTY08').locator('.prompt-box').innerText().then(flat);
   await random.click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, next);
 
@@ -737,7 +737,7 @@ test('이전 저장 포맷의 프롬프트와 체크를 기존 탭에서 복구�
 
   await selectSection(page, 'semireal', /Saved model/);
   assert.equal(await card(page, 'MY02').count(), 1);
-  const customBody = await card(page, 'N01').locator('.prompt-box').innerText();
+  const customBody = await card(page, 'N01').locator('.prompt-box').innerText().then(flat);
   assert.match(customBody, /auburn hair/);
   assert.doesNotMatch(customBody, /platinum-blonde/);
 
@@ -792,19 +792,19 @@ test('세나의 다크니스 카드 30컷을 같은 반실사 메뉴에서 찾�
     assert.match(body, /^NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion illustration(?:\. Sena is a 24-year-old| of Sena, a).*gold sunburst hair clip/, '세나 반실사 헤더');
   }
   const first = card(page, 'SENA01');
-  const positive = await first.locator('.prompt-box').innerText();
+  const positive = await first.locator('.prompt-box').innerText().then(flat);
   assert.match(positive, /turquoise lemon-soda can.*matching coaster/);
   await first.getByRole('button', { name: '복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, positive);
   const last = card(page, 'SENA30');
-  assert.match(await last.locator('.prompt-box').innerText(), /white terrace/);
+  assert.match(await last.locator('.prompt-box').innerText().then(flat), /white terrace/);
   const [download] = await Promise.all([
     page.waitForEvent('download'),
     page.getByRole('button', { name: 'TXT 저장' }).click()
   ]);
   assert.match(await readFile(await download.path(), 'utf8'), /^# 반실사 \(다크니스\) - sena \(65개\)/);
   await selectSection(page, 'semireal', /RIN/);
-  assert.match(await card(page, 'RIN31').locator('.prompt-box').innerText(), /^NijiSIS,/);
+  assert.match(await card(page, 'RIN31').locator('.prompt-box').innerText().then(flat), /^NijiSIS,/);
 });
 
 test('두 탭에서 카드와 체크를 저장하고 새로고침해도 각 변경이 남는다', async t => {
@@ -856,7 +856,7 @@ test('성인 토글을 켜면 성인 카드만, 끄면 일반 카드만 보이�
     await page.locator('#style-picker button').evaluateAll(nodes => nodes.map(node => node.value)),
     ['semireal', 'lineart', 'prettyline', 'anime', 'colorline', 'rofan']
   );
-  const adultBody = await card(page, 'SA45').locator('.prompt-box').innerText();
+  const adultBody = await card(page, 'SA45').locator('.prompt-box').innerText().then(flat);
 
   await page.locator('#prompt-grid article').first().locator('input[type="checkbox"]').check();
   await page.locator('#style-picker button[value="anime"]').click();
@@ -875,7 +875,7 @@ test('성인 토글을 켜면 성인 카드만, 끄면 일반 카드만 보이�
   await selectSection(page, 'semireal', 'SERA (반실사 MAIN OC)');
   assert.equal(await page.locator('#prompt-grid article').count(), 170);
   assert.equal(await page.locator('#collected-count').innerText(), '32');
-  const generalBody = await card(page, 'SA45').locator('.prompt-box').innerText();
+  const generalBody = await card(page, 'SA45').locator('.prompt-box').innerText().then(flat);
   assert.notEqual(generalBody, adultBody);
   assert.match(generalBody, /tasteful non-explicit/);
   assert.doesNotMatch(generalBody, /\b(nude|naked|wearing nothing)\b/i);
@@ -1093,7 +1093,7 @@ test('세린 ON/OFF 필터 없이 성인 모드에 세린 카드가 통합되어
   await page.locator('#search-input').fill('SR-SE01');
   assert.equal(await page.locator('#prompt-grid article').count(), 1);
   const first = page.locator('#prompt-grid article').first();
-  const body = await first.locator('.prompt-box').innerText();
+  const body = await first.locator('.prompt-box').innerText().then(flat);
   assert.match(body, /^NijiSIS, masterpiece, very aesthetic, semi-realistic anime/);
   await first.getByRole('button', { name: '복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, body);
@@ -1170,7 +1170,7 @@ test('성인 모드에서 색연필선화 · 로판웹툰체를 선택 · 필터
   const colorIds = await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts();
   assert.equal(new Set(colorIds).size, 86);
   assert.ok(colorIds.every(id => /^(?:SR-CL|HAYUN-X)/.test(id)));
-  const colorBodies = await page.locator('#prompt-grid article .prompt-box').allInnerTexts();
+  const colorBodies = await page.locator('#prompt-grid article .prompt-box').allInnerTexts().then(texts => texts.map(flat));
   assert.ok(colorBodies.every(body => /^Colorful Line Art, /.test(body)));
   const colorRecipe = await page.locator('#recipe-grid').innerText();
   assert.ok(colorRecipe.includes('Colorful_Line_Art_Krea2'));
@@ -1179,7 +1179,7 @@ test('성인 모드에서 색연필선화 · 로판웹툰체를 선택 · 필터
   assert.match(colorRecipe, /Clip Skip 2/);
   assert.equal(await page.locator('#recipe-negative').isVisible(), false);
   const firstColor = page.locator('#prompt-grid article').first();
-  const firstColorBody = await firstColor.locator('.prompt-box').innerText();
+  const firstColorBody = await firstColor.locator('.prompt-box').innerText().then(flat);
   await firstColor.getByRole('button', { name: '복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, firstColorBody);
 
@@ -1191,7 +1191,7 @@ test('성인 모드에서 색연필선화 · 로판웹툰체를 선택 · 필터
   const rofanIds = await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts();
   assert.equal(new Set(rofanIds).size, 40);
   assert.ok(rofanIds.every(id => /^(?:SR-RF|EVE-X)/.test(id)));
-  const rofanBodies = await page.locator('#prompt-grid article .prompt-box').allInnerTexts();
+  const rofanBodies = await page.locator('#prompt-grid article .prompt-box').allInnerTexts().then(texts => texts.map(flat));
   assert.ok(rofanBodies.every(body => /^@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, /.test(body)));
   const rofanRecipe = await page.locator('#recipe-grid').innerText();
   assert.ok(rofanRecipe.includes('irt_5433 style Krea2 v1 EP8'));
@@ -1200,7 +1200,7 @@ test('성인 모드에서 색연필선화 · 로판웹툰체를 선택 · 필터
   assert.ok(rofanRecipe.includes('@irt_5433, irt_5433 style'));
   assert.equal(await page.locator('#recipe-negative').isVisible(), false);
   const firstRofan = page.locator('#prompt-grid article').first();
-  const firstRofanBody = await firstRofan.locator('.prompt-box').innerText();
+  const firstRofanBody = await firstRofan.locator('.prompt-box').innerText().then(flat);
   await firstRofan.getByRole('button', { name: '복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, firstRofanBody);
 
@@ -1325,7 +1325,7 @@ test('협업 TASK-04 로판웹툰체 10장이 일반 5장·세린 55장으로 �
   assert.ok(recipeText.includes('irt_5433 style Krea2 v1 EP8'));
   assert.ok(recipeText.includes('Shift 6.0'));
   const generalFirst = page.locator('#prompt-grid article').first();
-  const generalBody = await generalFirst.locator('.prompt-box').innerText();
+  const generalBody = await generalFirst.locator('.prompt-box').innerText().then(flat);
   await generalFirst.getByRole('button', { name: '복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, generalBody);
 
@@ -1338,7 +1338,7 @@ test('협업 TASK-04 로판웹툰체 10장이 일반 5장·세린 55장으로 �
   await page.locator('#search-input').fill('SR-RF60');
   assert.equal(await page.locator('#prompt-grid article').count(), 1);
   const adultLast = page.locator('#prompt-grid article').first();
-  const adultLastBody = await adultLast.locator('.prompt-box').innerText();
+  const adultLastBody = await adultLast.locator('.prompt-box').innerText().then(flat);
   await adultLast.getByRole('button', { name: '복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, adultLastBody);
   await page.locator('#clear-search-btn').click();
@@ -1440,7 +1440,7 @@ test('협업 TASK-05 예쁜선화 10장이 일반 5장·세린 224장으로 통�
   await page.locator('#search-input').fill('SR-PN87');
   assert.equal(await page.locator('#prompt-grid article').count(), 1);
   const generalCard = page.locator('#prompt-grid article').first();
-  const generalBody = await generalCard.locator('.prompt-box').innerText();
+  const generalBody = await generalCard.locator('.prompt-box').innerText().then(flat);
   assert.ok(generalBody.includes(
     'Framed from her waist up at a long indoor archery range'
   ));
@@ -1457,7 +1457,7 @@ test('협업 TASK-05 예쁜선화 10장이 일반 5장·세린 224장으로 통�
   await page.locator('#search-input').fill('SR-PV86');
   assert.equal(await page.locator('#prompt-grid article').count(), 1);
   const adultCard = page.locator('#prompt-grid article').first();
-  const adultBody = await adultCard.locator('.prompt-box').innerText();
+  const adultBody = await adultCard.locator('.prompt-box').innerText().then(flat);
   assert.ok(adultBody.includes('clinging across her chest'));
   assert.ok(!adultBody.includes('hangs from her hips'));
   await adultCard.getByRole('button', { name: '복사', exact: true }).click();
@@ -1591,7 +1591,7 @@ test('협업 TASK-06 색연필선화 20장이 일반 35장·세린 150장으로 
   assert.equal(await page.locator('#prompt-grid article').count(), 6);
   assert.deepEqual(await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts(), generalIds.slice(6));
   const generalCard = page.locator('#prompt-grid article').last();
-  const generalBody = await generalCard.locator('.prompt-box').innerText();
+  const generalBody = await generalCard.locator('.prompt-box').innerText().then(flat);
   assert.ok(generalBody.includes('A close view across an optician'));
   assert.ok(generalBody.includes(lock));
   await generalCard.getByRole('button', { name: '복사', exact: true }).click();
@@ -1608,7 +1608,7 @@ test('협업 TASK-06 색연필선화 20장이 일반 35장·세린 150장으로 
   await page.locator('#search-input').fill('SR-CL206');
   assert.equal(await page.locator('#prompt-grid article').count(), 1);
   const adultCard = page.locator('#prompt-grid article').first();
-  const adultBody = await adultCard.locator('.prompt-box').innerText();
+  const adultBody = await adultCard.locator('.prompt-box').innerText().then(flat);
   assert.ok(adultBody.includes('narrow white adhesive bandage strip set straight across her bust'));
   assert.ok(!adultBody.includes(lock));
   await adultCard.getByRole('button', { name: '복사', exact: true }).click();
@@ -1745,7 +1745,7 @@ test('협업 TASK-07 반실사 20장이 일반 412장·세린 234장으로 통�
   assert.equal(await page.locator('#prompt-grid article').count(), 65);
   assert.deepEqual((await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts()).slice(-7, -1), generalSena);
   const generalCard = page.locator('#prompt-grid article').last();
-  const generalBody = await generalCard.locator('.prompt-box').innerText();
+  const generalBody = await generalCard.locator('.prompt-box').innerText().then(flat);
   assert.ok(generalBody.includes(lock));
   await generalCard.getByRole('button', { name: '복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, generalBody);
@@ -1765,7 +1765,7 @@ test('협업 TASK-07 반실사 20장이 일반 412장·세린 234장으로 통�
   await page.locator('#search-input').fill('SR-SR78');
   assert.equal(await page.locator('#prompt-grid article').count(), 1);
   const adultCard = page.locator('#prompt-grid article').first();
-  const adultBody = await adultCard.locator('.prompt-box').innerText();
+  const adultBody = await adultCard.locator('.prompt-box').innerText().then(flat);
   assert.ok(adultBody.includes('satin bra covering her bust'));
   assert.ok(!adultBody.includes(lock));
   await adultCard.getByRole('button', { name: '복사', exact: true }).click();
@@ -1947,7 +1947,7 @@ test('협업 TASK-08 카라선화 20장이 일반 634장·성인 lineart 301장�
   assert.equal(await page.locator('#prompt-grid article').count(), 189);
   assert.deepEqual((await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts()).slice(-4), generalAo);
   const generalCard = page.locator('#prompt-grid article').last();
-  const generalBody = await generalCard.locator('.prompt-box').innerText();
+  const generalBody = await generalCard.locator('.prompt-box').innerText().then(flat);
   assert.ok(generalBody.includes(lock));
   assert.ok(generalBody.includes('spiral stairs inside a clock tower'));
   await generalCard.getByRole('button', { name: '복사', exact: true }).click();
@@ -1975,7 +1975,7 @@ test('협업 TASK-08 카라선화 20장이 일반 634장·성인 lineart 301장�
   await page.locator('#search-input').fill('AO-X46');
   assert.equal(await page.locator('#prompt-grid article').count(), 1);
   const adultCard = page.locator('#prompt-grid article').first();
-  const adultBody = await adultCard.locator('.prompt-box').innerText();
+  const adultBody = await adultCard.locator('.prompt-box').innerText().then(flat);
   assert.ok(adultBody.includes('lace bra covering her chest'));
   assert.ok(!adultBody.includes(lock));
   await adultCard.getByRole('button', { name: '복사', exact: true }).click();
@@ -2205,7 +2205,7 @@ test('협업 TASK-09 애니메 20장이 일반 462장·성인 343장으로 통�
   const generalCard = card(page, 'K2-MAKIMA04');
   assert.equal(await generalCard.getByText('학습 캡션 초안').count(), 1);
   assert.equal(await generalCard.getByRole('button', { name: '프롬프트 복사', exact: true }).count(), 1);
-  const generalBody = await generalCard.locator('.prompt-box').innerText();
+  const generalBody = await generalCard.locator('.prompt-box').innerText().then(flat);
   assert.ok(generalBody.includes(lock));
   await generalCard.getByRole('button', { name: '프롬프트 복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, generalBody);
@@ -2228,7 +2228,7 @@ test('협업 TASK-09 애니메 20장이 일반 462장·성인 343장으로 통�
   await page.locator('#clear-search-btn').click();
   assert.equal(await adultCard.getByText('학습 캡션 초안').count(), 1);
   assert.equal(await adultCard.getByRole('button', { name: '프롬프트 복사', exact: true }).count(), 1);
-  const adultBody = await adultCard.locator('.prompt-box').innerText();
+  const adultBody = await adultCard.locator('.prompt-box').innerText().then(flat);
   assert.ok(adultBody.includes('seen strictly from behind'));
   assert.ok(!adultBody.includes(lock));
   await adultCard.getByRole('button', { name: '프롬프트 복사', exact: true }).click();
@@ -2420,7 +2420,7 @@ test('협업 TASK-13·14 애니메 22장이 작품 배열 끝에 붙고 캡션·
   await selectSection(page, 'anime', '체인소 맨');
   const himenoCard = card(page, 'K2-HIMENO01');
   assert.equal(await himenoCard.getByText('학습 캡션 초안').count(), 1);
-  const himenoBody = await himenoCard.locator('.prompt-box').innerText();
+  const himenoBody = await himenoCard.locator('.prompt-box').innerText().then(flat);
   assert.ok(himenoBody.includes(lock));
   await himenoCard.getByRole('button', { name: '프롬프트 복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, himenoBody);
@@ -2428,7 +2428,7 @@ test('협업 TASK-13·14 애니메 22장이 작품 배열 끝에 붙고 캡션·
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, captions['K2-HIMENO01']);
   await selectSection(page, 'anime', '원펀맨');
   const fubukiCard = card(page, 'K2-FUBUKI05');
-  const fubukiBody = await fubukiCard.locator('.prompt-box').innerText();
+  const fubukiBody = await fubukiCard.locator('.prompt-box').innerText().then(flat);
   await fubukiCard.getByRole('button', { name: '프롬프트 복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, fubukiBody);
   await fubukiCard.getByRole('button', { name: '캡션 복사', exact: true }).click();
@@ -2625,7 +2625,7 @@ test('협업 TASK-10 로판웹툰체 20장이 일반 17장·세린 63장으로 �
   assert.equal(await generalCard.getByText('학습 캡션 초안').count(), 1);
   assert.equal(await generalCard.getByText(captions['SR-RF61']).count(), 1);
   assert.equal(await generalCard.getByRole('button', { name: '프롬프트 복사', exact: true }).count(), 1);
-  const generalBody = await generalCard.locator('.prompt-box').innerText();
+  const generalBody = await generalCard.locator('.prompt-box').innerText().then(flat);
   assert.ok(generalBody.includes(lock));
   await generalCard.getByRole('button', { name: '프롬프트 복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, generalBody);
@@ -2649,7 +2649,7 @@ test('협업 TASK-10 로판웹툰체 20장이 일반 17장·세린 63장으로 �
   const adultCard = card(page, 'SR-RF79');
   assert.equal(await adultCard.getByText('학습 캡션 초안').count(), 1);
   assert.ok((await adultCard.innerText()).includes(captions['SR-RF79']));
-  const adultBody = await adultCard.locator('.prompt-box').innerText();
+  const adultBody = await adultCard.locator('.prompt-box').innerText().then(flat);
   assert.ok(adultBody.includes('seen strictly from behind'));
   assert.ok(!adultBody.includes(lock));
   await adultCard.getByRole('button', { name: '프롬프트 복사', exact: true }).click();
@@ -2741,7 +2741,7 @@ test('한국인 실사(인스타) 화풍은 일반 모드에서 일상 40장을 
   assert.equal(await page.locator('#prompt-grid article').count(), 40);
   const ids = await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts();
   assert.equal(new Set(ids).size, 40);
-  const bodies = await page.locator('#prompt-grid article .prompt-box').allInnerTexts();
+  const bodies = await page.locator('#prompt-grid article .prompt-box').allInnerTexts().then(texts => texts.map(flat));
   for (const body of bodies) {
     assert.match(body, /^Realistic candid smartphone photograph, natural Instagram daily snapshot of a Korean woman in her early 20s with .+[,.] tasteful non-explicit framing, every garment stays fully in place and opaque, shot hand-held on a phone camera at natural depth of field with honest grain, real skin texture and the light that is already there\.$/);
     assert.doesNotMatch(body, NECK_GUARD);
@@ -2752,7 +2752,7 @@ test('한국인 실사(인스타) 화풍은 일반 모드에서 일상 40장을 
   assert.match(recipe, /RawGirl \[Krea2\] v3\.0/);
   assert.equal(await page.locator('#recipe-negative').isVisible(), false);
   const first = page.locator('#prompt-grid article').first();
-  const body = await first.locator('.prompt-box').innerText();
+  const body = await first.locator('.prompt-box').innerText().then(flat);
   await context.grantPermissions(['clipboard-read', 'clipboard-write']);
   await first.getByRole('button', { name: '복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, body);
@@ -2799,7 +2799,7 @@ test('한국인 실사(인스타) 협업 TASK-02 일상 10장이 INSTA30 뒤에 
     assert.match(label, new RegExp(`인스타 ${id.slice(5)} `), `${id} 제목 번호`);
     assert.match(label, /일상 화보/, id);
     assert.ok(label.includes(shotLabel[shot]), `${id} 구도 배지 ${shot}`);
-    const body = await target.locator('.prompt-box').innerText();
+    const body = await target.locator('.prompt-box').innerText().then(flat);
     assert.match(body, header, id);
     assert.match(body, scene, id);
     assert.doesNotMatch(body, /\b(?:nude|naked|lingerie|topless|braless|nipples?|bikini|swimsuit)\b/i, id);
@@ -2979,7 +2979,7 @@ test('색연필선화 애니 캐릭터 4명 일상 20장이 규격·DNA·태그�
     assert.deepEqual(await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts(), spec.ids);
   }
   const last = page.locator('#prompt-grid article').last();
-  const lastBody = await last.locator('.prompt-box').innerText();
+  const lastBody = await last.locator('.prompt-box').innerText().then(flat);
   assert.ok(lastBody.includes(lock) && lastBody.includes(head));
   await last.getByRole('button', { name: '복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, lastBody);
@@ -3243,7 +3243,7 @@ test('v57 데일리 트렌드 반실사 3장(세나 37·린 40·린 41)이 일�
   await selectSection(page, 'semireal', 'SENA (세나)');
   assert.equal(await page.locator('#prompt-grid article').count(), 65, '세나 65컷');
   const senaCard = card(page, 'SENA37');
-  const senaBody = await senaCard.locator('.prompt-box').innerText();
+  const senaBody = await senaCard.locator('.prompt-box').innerText().then(flat);
   assert.ok(senaBody.includes(lock));
   await senaCard.getByRole('button', { name: '복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, senaBody);
@@ -3252,7 +3252,7 @@ test('v57 데일리 트렌드 반실사 3장(세나 37·린 40·린 41)이 일�
   assert.equal(await page.locator('#prompt-grid article').count(), 67, '린 67컷');
   assert.deepEqual((await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts()).slice(-2), ['RIN40', 'RIN41'], '린 배열 끝 카드');
   const rinCard = card(page, 'RIN41');
-  const rinBody = await rinCard.locator('.prompt-box').innerText();
+  const rinBody = await rinCard.locator('.prompt-box').innerText().then(flat);
   await rinCard.getByRole('button', { name: '복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, rinBody);
   assert.deepEqual(errors, []);
@@ -3465,7 +3465,7 @@ test('화보·배경화면 탭에서 3규격 필터·세트·복사가 동작하
   assert.match(firstCardText, /세라 네온 나이트 팩/);
   assert.match(firstCardText, /1080×1920/);
   assert.match(firstCardText, /해상도 1080×1920/);
-  assert.equal(await page.locator('#prompt-grid article').first().locator('.prompt-box').innerText().then(text => text.startsWith('NijiSIS, masterpiece, very aesthetic,')), true);
+  assert.equal(await page.locator('#prompt-grid article').first().locator('.prompt-box').innerText().then(flat).then(text => text.startsWith('NijiSIS, masterpiece, very aesthetic,')), true);
   assert.deepEqual(await page.locator('#filter-pills button').allInnerTexts(), [
     '전체 (7)', '모바일 9:16 (3)', 'PC·태블릿 16:9 (2)', '화보집 2:3 (2)', '전연령만 (4)', '성인만 (3)'
   ]);
@@ -3733,7 +3733,7 @@ test('상단 메뉴의 포스타입·크랙은 화풍 목록과 분리되어 열
   assert.ok(note.length > 40, '카드 설명이 보인다');
   assert.doesNotMatch(note, /[`*]/, '설명에 마크다운 기호가 남지 않는다');
   assert.match(await first.locator('h4').innerText(), /^\[포스타입 · 반실사 · LoRA 1\.3\] 00 · 맛보기/);
-  const body = await first.locator('.prompt-box').innerText();
+  const body = await first.locator('.prompt-box').innerText().then(flat);
   assert.ok(body.startsWith('NijiSIS, semi-realistic anime fashion editorial of Sena'), '업로드 카드는 화풍 접두사를 덧붙이지 않고 세나 고정 본문을 그대로 보여 준다');
   await context.grantPermissions(['clipboard-read', 'clipboard-write']);
   await first.getByRole('button', { name: '복사 (세나 생성용)', exact: true }).click();
@@ -4173,7 +4173,7 @@ test('성인 모드 세라·아오·하윤·이브 섹션에서 v76 성인 OC �
   const seraIds = await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts();
   assert.deepEqual(seraIds.slice(-9), ['SERA-X53', 'SERA-X54', 'SERA-X55', 'SERA-X56', 'SERA-X57', 'SERA-X58', 'SERA-X59', 'SERA-X60', 'SERA-X61']);
   const seraCard = card(page, 'SERA-X60');
-  const seraShown = await seraCard.locator('.prompt-box').innerText();
+  const seraShown = await seraCard.locator('.prompt-box').innerText().then(flat);
   assert.ok(seraShown.includes('vertical 9:16 frame.'));
   await seraCard.getByRole('button', { name: '복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, bodyOf('SERA-X60'));
@@ -4301,7 +4301,7 @@ test('성인 OC v76 — 신규 7명 + 키라 보강 96컷이 규격·DNA·태그
   assert.equal(await page.locator('#prompt-grid article').count(), 12, '유하 성인 12컷');
   await page.locator('#search-input').fill('V76-YUHA01');
   assert.equal(await page.locator('#prompt-grid article').count(), 1);
-  assert.match(await page.locator('#prompt-grid article .prompt-box').innerText(), /^Colorful Line Art, masterpiece, very aesthetic/);
+  assert.match(await page.locator('#prompt-grid article .prompt-box').innerText().then(flat), /^Colorful Line Art, masterpiece, very aesthetic/);
 });
 
 test('전체 프롬프트 카탈로그는 v3 최종 재점검에서 위반 0건이다', async () => {
@@ -5069,7 +5069,7 @@ test('성민 님 전용 프롬프트 제작실 — 로컬 저장으로 작성·�
   assert.equal(await page.locator('#workspace-form').isVisible(), false);
   assert.equal(await page.locator('#workspace-grid article').count(), 1);
   const firstCard = page.locator('#workspace-grid article').filter({ hasText: '은발 글래머 바닷가 선셋' });
-  assert.equal(await firstCard.locator('.prompt-box').innerText(), firstBody);
+  assert.equal(await firstCard.locator('.prompt-box').innerText().then(flat), firstBody);
   assert.equal(await firstCard.getByText('노을 15시 역광 · 시드 1234').count(), 1);
   assert.equal(await page.locator('#workspace-count').innerText(), '1개');
 
@@ -6134,5 +6134,47 @@ test('v85 포맷 템플릿 화면 — 🧩 템플릿에서 그룹을 고르고 �
   assert.equal(await page.locator('#prompt-grid').isVisible(), true);
   await page.goto(url);
   assert.equal(await page.locator('#format-page').isHidden(), true);
+  assert.deepEqual(errors, []);
+});
+
+test('프롬프트 박스가 문단(\\n\\n) 줄바꿈을 화면에 그대로 나눠 보여준다', async t => {
+  // 세린 부장 확정(2026-12-10): v84에서 본문에 넣은 문단이 브라우저 기본 `white-space` 때문에
+  // 화면에서는 한 덩어리로 접혀 보였다. 프롬프트 박스에 `whitespace-pre-wrap`을 넣어
+  // ⑴ 화면 텍스트가 본문과 같은 수의 문단으로 나뉘고 ⑵ 글자는 한 자도 빠지지 않으며
+  // ⑶ 390px에서도 가로로 넘치지 않는지 본다.
+  const context = await openContext(t);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+  await selectSection(page, 'semireal', /SERA \(반실사/);
+  const box = card(page, 'N01').locator('.prompt-box');
+  const shown = await box.evaluate(el => {
+    const node = el.querySelector('p');
+    const style = getComputedStyle(node);
+    return {
+      whiteSpace: style.whiteSpace,
+      lineHeight: parseFloat(style.lineHeight),
+      height: node.getBoundingClientRect().height,
+      raw: node.textContent,
+      text: node.innerText
+    };
+  });
+  assert.equal(shown.whiteSpace, 'pre-wrap', '프롬프트 박스가 줄바꿈을 보존한다');
+  const paragraphs = shown.raw.split('\n\n').length;
+  assert.ok(paragraphs >= 5, `문단 ${paragraphs}개`);
+  assert.equal(shown.text.split('\n\n').length, paragraphs, '화면 텍스트도 같은 수의 문단으로 나뉜다');
+  assert.equal(flat(shown.text), flat(shown.raw), '줄바꿈 말고 글자는 그대로');
+  // 문단이 접히지 않았다면 그려진 높이가 문단 수만큼의 줄 높이를 넘는다.
+  assert.ok(shown.height / shown.lineHeight >= paragraphs, `높이 ${shown.height}px · 줄 ${shown.lineHeight}px · 문단 ${paragraphs}개`);
+
+  await page.setViewportSize({ width: 390, height: 844 });
+  const mobile = await box.evaluate(el => ({
+    scrollWidth: el.scrollWidth,
+    clientWidth: el.clientWidth,
+    text: el.innerText
+  }));
+  assert.ok(mobile.text.includes('\n\n'), '390px에서도 문단이 나뉘어 보인다');
+  assert.ok(mobile.scrollWidth <= mobile.clientWidth + 1, `390px 가로 넘침 ${mobile.scrollWidth}/${mobile.clientWidth}`);
   assert.deepEqual(errors, []);
 });
