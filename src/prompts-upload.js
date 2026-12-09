@@ -111,7 +111,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "closeup",
       "ratio": "1:1 (1024×1024)",
       "tags": ["서아린만화_펜", "업로드", "크랙", "반실사", "여사친", "프롤로그", "펜", "손"],
-      "body": `${SEMI_HEAD}an extreme close view of two hands meeting over a folded A4 page on a convenience-store counter at night, the lens level with the paper. From the right of the frame a man's hand holds out an open black ballpoint pen, and from the left a woman's hand reaches for it with the fingertips red from cold and a fresh ink stain on the ring finger. Her cuff is grey hoodie cotton and his is a dark jacket sleeve. The fluorescent tube above throws a hard white highlight along the pen barrel and a short shadow of both hands across the page, the rest of the counter falling into cool shadow. Both hands and the pen sit in the centre of the square, blurred store shelves above and the counter edge below. No faces are in frame. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${SEMI_TAIL}`,
+      "body": `${SEMI_HEAD}an extreme close view of two hands meeting over a folded A4 page on a convenience-store counter at night, the lens level with the paper. From the right of the frame a man's hand holds out an open black ballpoint pen, and from the left a woman's hand reaches for it with the fingertips red from cold and a fresh ink stain on the ring finger. Her cuff is grey hoodie cotton and his is a dark jacket sleeve. The fluorescent tube above throws a hard white highlight along the pen barrel and a short shadow of both hands across the page, the rest of the counter falling into cool shadow. Both hands and the pen sit in the centre of the square, blurred store shelves above and the counter edge below. The crop holds only the two hands, the pen and the folded page. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${SEMI_TAIL}`,
       "description": "프롤로그 3컷. 얼굴 없이 손만으로 서명 직전의 긴장을 만드는 컷입니다. 손가락이 붙는 사고를 줄이려면 펜을 쥔 손의 관절 위치를 문장에서 하나씩 지정하세요."
     },
     {
@@ -121,7 +121,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "full",
       "ratio": "1:1 (1024×1024)",
       "tags": ["서아린만화_반지하", "업로드", "크랙", "반실사", "여사친", "프롤로그", "반지하", "문"],
-      "body": `${SEMI_HEAD}a night view of a basement flat entrance at the foot of a wet concrete stair, the lens at chest height on the landing. A pale yellow door stands ajar with a wedge of warm light falling across the wet step, and a folded black umbrella leans against the door frame with its tip in a puddle. Rain runs down the stairwell wall, a single bulb burns above the door, and a rubber mat lies crooked at the threshold. The square crop centres the door gap and the umbrella, leaving wet steps below and the stair's underside above. Warm tungsten light from inside meets the cold blue of the street behind the camera. No people in frame. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${SEMI_TAIL}`,
+      "body": `${SEMI_HEAD}a night view of a basement flat entrance at the foot of a wet concrete stair, the lens at chest height on the landing. A pale yellow door stands ajar with a wedge of warm light falling across the wet step, and a folded black umbrella leans against the door frame with its tip in a puddle. Rain runs down the stairwell wall, a single bulb burns above the door, and a rubber mat lies crooked at the threshold. The square crop centres the door gap and the umbrella, leaving wet steps below and the stair's underside above. Warm tungsten light from inside meets the cold blue of the street behind the camera. The frame holds only the ajar door, the umbrella and the wet step. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${SEMI_TAIL}`,
       "description": "프롤로그 2-2컷. 불이 켜진 문틈과 접힌 우산만으로 기다리는 사람을 암시합니다. 문 안쪽을 더 밝게 하려면 warm tungsten을 warm desk lamp로 바꿔 보세요."
     },
     {
@@ -131,7 +131,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "closeup",
       "ratio": "1:1 (1024×1024)",
       "tags": ["서아린만화_열쇠", "업로드", "크랙", "반실사", "여사친", "프롤로그", "열쇠", "손"],
-      "body": `${SEMI_HEAD}a close overhead view of an open palm at a basement doorway, the lens directly above the hand. A small brass key with a worn bow lies across the palm, its teeth catching a thin line of yellow light, and the pale fingers are loosely curled beneath it. Behind the hand the vinyl floor shows a long dry outline where a wet umbrella has stood, and the edge of a grey hoodie sleeve enters at the top of the frame. Warm light from the doorway falls across the palm, cool light from the stair behind. The square frame holds the key and the dry outline in the centre. No face is in frame. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${SEMI_TAIL}`,
+      "body": `${SEMI_HEAD}a close overhead view of an open palm at a basement doorway, the lens directly above the hand. A small brass key with a worn bow lies across the palm, its teeth catching a thin line of yellow light, and the pale fingers are loosely curled beneath it. Behind the hand the vinyl floor shows a long dry outline where a wet umbrella has stood, and the edge of a grey hoodie sleeve enters at the top of the frame. Warm light from the doorway falls across the palm, cool light from the stair behind. The square frame holds the key and the dry outline in the centre. The crop holds only the palm, the brass key and the dry outline. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${SEMI_TAIL}`,
       "description": "프롤로그 2-2컷. 마른 우산 자국을 배경에 남겨 방금 들어온 사람을 보여 줍니다. 열쇠 크기를 키우려면 directly above를 a hand's width above로 바꾸면 됩니다."
     },
     {
@@ -141,7 +141,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "full",
       "ratio": "1:1 (1024×1024)",
       "tags": ["서아린만화_빈방", "업로드", "크랙", "반실사", "여사친", "프롤로그", "빈방", "배경"],
-      "body": `${SEMI_HEAD}an empty basement room seen from the doorway at standing height, the lens level. A pale rectangle marks the wall where a framed picture has been taken down, dust drifting in the air, a half-height window at the back with its curtain pulled aside and grey daylight coming through. One bare bulb hangs unlit from the low ceiling, the vinyl floor is scuffed where furniture stood, and a folded cardboard box sits by the wall. The square crop holds the frame mark and the window in the centre, with ceiling above and floor below. Flat overcast light through the window, one weak warm reflection on the bulb. No people in frame. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${SEMI_TAIL}`,
+      "body": `${SEMI_HEAD}an empty basement room seen from the doorway at standing height, the lens level. A pale rectangle marks the wall where a framed picture has been taken down, dust drifting in the air, a half-height window at the back with its curtain pulled aside and grey daylight coming through. One bare bulb hangs unlit from the low ceiling, the vinyl floor is scuffed where furniture stood, and a folded cardboard box sits by the wall. The square crop holds the frame mark and the window in the centre, with ceiling above and floor below. Flat overcast light through the window, one weak warm reflection on the bulb. The frame holds only the bare wall, the window and the folded box. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${SEMI_TAIL}`,
       "description": "프롤로그 3-1컷. 이사 나간 방의 빈 느낌은 액자 자국과 먼지로 만듭니다. 방을 원룸으로 바꿔도 같은 문장 구조가 그대로 통합니다."
     },
     {
@@ -151,7 +151,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "closeup",
       "ratio": "1:1 (1024×1024)",
       "tags": ["서아린만화_계약서가방", "업로드", "크랙", "반실사", "여사친", "프롤로그", "가방", "손"],
-      "body": `${SEMI_HEAD}a close view of two hands gripping a canvas bag strap at waist height, the lens slightly below the hands. Both hands are clenched around the strap with the knuckles pale and the tendons standing, the left wrist showing an old repaired leather bracelet, and a corner of white A4 paper with a printed line showing inside the open bag. A grey hoodie sleeve and the black edge of a trench coat frame the hands. The scene sits in a dim stairwell with a single warm bulb above and cool shadow behind. The square crop centres the hands and the paper corner, with the bag's dark interior below. No face is in frame. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${SEMI_TAIL}`,
+      "body": `${SEMI_HEAD}a close view of two hands gripping a canvas bag strap at waist height, the lens slightly below the hands. Both hands are clenched around the strap with the knuckles pale and the tendons standing, the left wrist showing an old repaired leather bracelet, and a corner of white A4 paper with a printed line showing inside the open bag. A grey hoodie sleeve and the black edge of a trench coat frame the hands. The scene sits in a dim stairwell with a single warm bulb above and cool shadow behind. The square crop centres the hands and the paper corner, with the bag's dark interior below. The crop holds only the hands, the strap and the corner of paper. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${SEMI_TAIL}`,
       "description": "프롤로그 3-2컷. 하얗게 힘준 손등과 가방 안 계약서 모서리로 결심을 보여 줍니다. 팔찌는 왼손목에 두어야 DNA가 유지됩니다."
     },
     {
@@ -161,7 +161,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "upper",
       "ratio": "1:1 (1024×1024)",
       "tags": ["서아린_무표정", "업로드", "크랙", "반실사", "여사친", "서아린", "무표정", "감정"],
-      "body": `${SEMI_HEAD}${B_DNA}. She wears ${B_HOODIE}. She stands facing the lens with her arms folded tight across her chest, her weight on one hip and her mouth closed in a flat line, and her eyes hold the camera without moving. The frame is a waist-up square taken from a step back at her own height, her folded arms and still face sitting in the middle with empty rain-blurred street above and below. Behind her the alley wall is dark brick with a shuttered shop and a strip of wet pavement. Flat grey daylight, no catchlight drama, a faint shadow under her jaw. ${C_LOCK} ${SEMI_TAIL}`,
+      "body": `${SEMI_HEAD}${B_DNA}. She wears ${B_HOODIE}. She stands facing the lens with her arms folded tight across her chest, her weight on one hip and her mouth closed in a flat line, and her eyes hold the camera without moving. The frame is a waist-up square taken from a step back at her own height, her folded arms and still face sitting in the middle with empty rain-blurred street above and below. Behind her the alley wall is dark brick with a shuttered shop and a strip of wet pavement. Flat grey daylight with a faint flat catchlight in her eyes, a faint shadow under her jaw. ${C_LOCK} ${SEMI_TAIL}`,
       "description": "기본 표정 카드. 감정을 지우고 눈꼬리만 남기는 것이 이 캐릭터의 기본값입니다. 팔짱은 손을 숨기므로 손가락 사고도 함께 줄어듭니다."
     },
     {
@@ -381,7 +381,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "full",
       "ratio": "1:1 (1024×1024)",
       "tags": ["골목_밤", "업로드", "크랙", "반실사", "여사친", "배경", "골목", "비"],
-      "body": `${SEMI_HEAD}a narrow Seoul back alley at night in heavy rain, seen from a standing eye-height position at one end, the lens level and still. The convenience-store front on the left throws a wide pane of white light across the wet asphalt, its sign blurred by the downpour, and a shallow puddle in the foreground holds a second copy of that glow. Air-conditioner units, a stack of crates and a sagging awning line the walls. The square crop keeps the storefront and the puddle in the middle, with dark sky above and pavement below. Cold white store light against the blue of the night, one warm bulb deeper in the alley. No people in frame. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${SEMI_TAIL}`,
+      "body": `${SEMI_HEAD}a narrow Seoul back alley at night in heavy rain, seen from a standing eye-height position at one end, the lens level and still. The convenience-store front on the left throws a wide pane of white light across the wet asphalt, its sign blurred by the downpour, and a shallow puddle in the foreground holds a second copy of that glow. Air-conditioner units, a stack of crates and a sagging awning line the walls. The square crop keeps the storefront and the puddle in the middle, with dark sky above and pavement below. Cold white store light against the blue of the night, one warm bulb deeper in the alley. The frame holds only the storefront, the puddle and the wet asphalt. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${SEMI_TAIL}`,
       "description": "인물 없이 골목만 있는 배경 컷입니다. 젖은 아스팔트의 반사를 한 문장으로 따로 적으면 밤 거리의 깊이가 생깁니다. 화면 비율만 16:9로 바꿔도 그대로 쓸 수 있습니다."
     },
     {
@@ -391,7 +391,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "full",
       "ratio": "1:1 (1024×1024)",
       "tags": ["방_반지하", "업로드", "크랙", "반실사", "여사친", "배경", "반지하", "방"],
-      "body": `${SEMI_HEAD}the inside of a basement studio flat seen from the kitchen end, the lens at standing height and the room small enough to hold in one square frame. A half-height window at the back lets in grey street light over the top of a low shelf, the ceiling sits close above, and the vinyl floor carries the worn path between the mattress and the sink. A folded blanket, a small desk with a lamp and a wall clock fill the rest. A square crop centres the window and the desk. Weak daylight from the window, one warm lamp on the desk, most of the room in soft shadow. No people in frame. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${SEMI_TAIL}`,
+      "body": `${SEMI_HEAD}the inside of a basement studio flat seen from the kitchen end, the lens at standing height and the room small enough to hold in one square frame. A half-height window at the back lets in grey street light over the top of a low shelf, the ceiling sits close above, and the vinyl floor carries the worn path between the mattress and the sink. A folded blanket, a small desk with a lamp and a wall clock fill the rest. A square crop centres the window and the desk. Weak daylight from the window, one warm lamp on the desk, most of the room in soft shadow. The rest of the frame is the bare room: the mattress, the sink and the ceiling close above. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${SEMI_TAIL}`,
       "description": "반지하의 답답함은 천장 높이와 반높이 창으로 만듭니다. 낮은 천장과 창틀을 한 프레임에 넣어야 공간이 읽힙니다."
     },
     {
@@ -401,7 +401,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "full",
       "ratio": "1:1 (1024×1024)",
       "tags": ["사무실_편집부", "업로드", "크랙", "반실사", "여사친", "배경", "사무실", "야간"],
-      "body": `${SEMI_HEAD}a webtoon editorial office at night, seen from the doorway down the length of the room, the lens level with the monitors. Every desk is lit by its own screen, cups and page proofs crowd the surfaces, one desk lamp burns at the far end and the ceiling strip is switched off. Chairs are pushed back at odd angles, a whiteboard of deadlines hangs on the wall and a printer blinks green in the corner. The square frame keeps the brightest monitor and the aisle in the centre. Cold blue screen light against one warm desk lamp, deep shadow between the desks. No people in frame. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${SEMI_TAIL}`,
+      "body": `${SEMI_HEAD}a webtoon editorial office at night, seen from the doorway down the length of the room, the lens level with the monitors. Every desk is lit by its own screen, cups and page proofs crowd the surfaces, one desk lamp burns at the far end and the ceiling strip is switched off. Chairs are pushed back at odd angles, a whiteboard of deadlines hangs on the wall and a printer blinks green in the corner. The square frame keeps the brightest monitor and the aisle in the centre. Cold blue screen light against one warm desk lamp, deep shadow between the desks. The aisle between the desks stays clear from the doorway to the far lamp. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${SEMI_TAIL}`,
       "description": "야간 편집부는 모니터 빛만으로 그립니다. 천장등을 끄고 화면 빛과 한 개의 스탠드만 남기면 마감 직전의 피로가 그대로 전달됩니다."
     },
     {
@@ -411,7 +411,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "full",
       "ratio": "1:1 (1024×1024)",
       "tags": ["예식장_홀", "업로드", "크랙", "반실사", "여사친", "배경", "예식장", "홀"],
-      "body": `${SEMI_HEAD}an empty wedding hall seen from the back of the aisle, the lens at standing height in the centre. Two long rows of dressed chairs lead toward an arch of white roses and eucalyptus, a red carpet runs between them and tall windows on the right hold the afternoon. Chandeliers hang low and warm, and the far doors stand open onto a lit lobby. The square crop keeps the arch and the carpet in the middle, with the ceiling above and the aisle below. Warm chandelier light over the seats, cooler daylight from the windows on one side. No people in frame. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${SEMI_TAIL}`,
+      "body": `${SEMI_HEAD}an empty wedding hall seen from the back of the aisle, the lens at standing height in the centre. Two long rows of dressed chairs lead toward an arch of white roses and eucalyptus, a red carpet runs between them and tall windows on the right hold the afternoon. Chandeliers hang low and warm, and the far doors stand open onto a lit lobby. The square crop keeps the arch and the carpet in the middle, with the ceiling above and the aisle below. Warm chandelier light over the seats, cooler daylight from the windows on one side. The rows of chairs, the red carpet and the rose arch fill the frame. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${SEMI_TAIL}`,
       "description": "빈 예식장은 의식 전의 고요를 만듭니다. 흰 꽃과 따뜻한 샹들리에만 남기고 하객을 넣지 않으면 곧 열릴 사건이 더 크게 느져집니다."
     },
     {
@@ -421,7 +421,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "full",
       "ratio": "1:1 (1024×1024)",
       "tags": ["방_원룸", "업로드", "크랙", "반실사", "여사친", "배경", "원룸", "빈방"],
-      "body": `${SEMI_HEAD}a one-room flat seen from just inside the front door, the lens at chest height and tilted slightly down. Two pairs of shoes sit side by side on the entrance mat, one a woman's sneakers and one a man's, and beyond them the room is tidy and empty of people with a made bed, a low table and a lamp switched on. A jacket hangs over the back of a chair and a phone charger trails across the floor. The square frame holds the shoes and the open room in the centre. Warm lamp light from the far corner, cool light from the hallway behind the camera. No people in frame. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${SEMI_TAIL}`,
+      "body": `${SEMI_HEAD}a one-room flat seen from just inside the front door, the lens at chest height and tilted slightly down. Two pairs of shoes sit side by side on the entrance mat, one a woman's sneakers and one a man's, and beyond them the room is tidy and empty of people with a made bed, a low table and a lamp switched on. A jacket hangs over the back of a chair and a phone charger trails across the floor. The square frame holds the shoes and the open room in the centre. Warm lamp light from the far corner, cool light from the hallway behind the camera. The entrance mat, the two pairs of shoes and the tidy room fill the frame. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${SEMI_TAIL}`,
       "description": "현관 신발 두 벌만으로 관계를 말하는 컷입니다. 방 안을 비우고 신발을 중앙에 두면 누가 있는지가 아니라 누가 있었는지가 보입니다."
     },
     {
@@ -451,7 +451,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "closeup",
       "ratio": "1:1 (1024×1024)",
       "tags": ["영지만화_장부", "업로드", "크랙", "로판웹툰체", "몰락영지", "프롤로그", "장부", "회계실"],
-      "body": `${ROFAN_HEAD}a close view down onto a steward's desk in a cold stone room, the lens just above the table edge. An open leather ledger lies flat with columns of figures in brown ink and one line at the bottom still blank, hardened candle wax has pooled along the spine, and a quill rests across an ink bottle with its nib dark. A small window at the top of the frame is frosted with ice on the inside, daylight coming through it thin and pale. The square crop holds the blank line and the ink bottle in the centre. Grey morning light from the window, one candle stub still warm on the left. No people in frame. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
+      "body": `${ROFAN_HEAD}a close view down onto a steward's desk in a cold stone room, the lens just above the table edge. An open leather ledger lies flat with columns of figures in brown ink and one line at the bottom still blank, hardened candle wax has pooled along the spine, and a quill rests across an ink bottle with its nib dark. A small window at the top of the frame is frosted with ice on the inside, daylight coming through it thin and pale. The square crop holds the blank line and the ink bottle in the centre. Grey morning light from the window, one candle stub still warm on the left. The frame holds only the ledger, the ink bottle and the frosted window. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
       "description": "프롤로그 1컷. 마지막 줄이 비어 있는 장부가 이 작품의 반복 장치입니다. 촛농이 굳은 자국과 서리 낀 창을 함께 두면 추운 회계실이 한 번에 전달됩니다."
     },
     {
@@ -511,7 +511,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "full",
       "ratio": "1:1 (1024×1024)",
       "tags": ["영지만화_응접실", "업로드", "크랙", "로판웹툰체", "몰락영지", "프롤로그", "응접실"],
-      "body": `${ROFAN_HEAD}an empty reception room in a border castle, seen from the doorway at standing height. A tall window at the back shows the north wall half rebuilt beyond it, new timber bracing pale against old stone. A cold cup of tea sits on a low table beside a folded map, and a dark green riding cloak is thrown over the back of a chair as if someone has just left. Dust hangs in the afternoon light. The square crop keeps the window and the chair in the centre. Low warm afternoon sun through the window, long shadows across the stone floor. No people in frame. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
+      "body": `${ROFAN_HEAD}an empty reception room in a border castle, seen from the doorway at standing height. A tall window at the back shows the north wall half rebuilt beyond it, new timber bracing pale against old stone. A cold cup of tea sits on a low table beside a folded map, and a dark green riding cloak is thrown over the back of a chair as if someone has just left. Dust hangs in the afternoon light. The square crop keeps the window and the chair in the centre. Low warm afternoon sun through the window, long shadows across the stone floor. The frame holds only the window, the cold cup and the empty chair. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
       "description": "프롤로그 3-1컷. 성벽이 반쯤 서 있는 모습을 창으로 보여 주면 방 안의 식은 차와 대비됩니다. 걸친 망토 하나로 방금 전의 사람을 암시합니다."
     },
     {
@@ -641,7 +641,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "upper",
       "ratio": "1:1 (1024×1024)",
       "tags": ["소피아_무표정", "업로드", "크랙", "로판웹툰체", "몰락영지", "소피아", "무표정"],
-      "body": `${ROFAN_HEAD}${C_SOFIA}. She stands in the middle of a bare courtyard with her hands loose at her sides and her chin up, her violet eyes fixed on the viewer with no expression at all. The square frame is a knee-up view from a few steps away at her height, her small figure in the centre and the castle gate rising behind her. A travelling satchel sits at her feet and the silver part in her bob catches the light. Flat grey daylight, cold and even, with one faint blue shimmer at her fingertips. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
+      "body": `${ROFAN_HEAD}${C_SOFIA}. She stands in the middle of a bare courtyard with her hands loose at her sides and her chin up, her violet eyes fixed on the viewer, her face held perfectly still. The square frame is a knee-up view from a few steps away at her height, her small figure in the centre and the castle gate rising behind her. A travelling satchel sits at her feet and the silver part in her bob catches the light. Flat grey daylight, cold and even, with one faint blue shimmer at her fingertips. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
       "description": "파견 첫날은 감정을 지운 얼굴로 시작합니다. 오른쪽 가르마와 왼쪽 귀의 별 귀걸이를 반드시 프레임 안에 두어야 다른 마법사와 구분됩니다."
     },
     {
@@ -761,7 +761,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "full",
       "ratio": "1:1 (1024×1024)",
       "tags": ["영지_성벽", "업로드", "크랙", "로판웹툰체", "몰락영지", "배경", "성벽"],
-      "body": `${ROFAN_HEAD}the north wall of a border castle seen from the courtyard, the lens at standing height and slightly below the wall's top. A thirty-pace stretch has collapsed into a low tumble of stone, new timber props lean against the standing sections and rope lashings cross the gap, the broken merlons casting short shadows on the walkway. A wooden bucket and a mason's mallet sit at the foot of the wall. The square crop holds the breach and the timber in the centre, empty sky above and the courtyard ground below. Cold morning light from the right, grey stone with one pale gold highlight along the top edge. No people in frame. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
+      "body": `${ROFAN_HEAD}the north wall of a border castle seen from the courtyard, the lens at standing height and slightly below the wall's top. A thirty-pace stretch has collapsed into a low tumble of stone, new timber props lean against the standing sections and rope lashings cross the gap, the broken merlons casting short shadows on the walkway. A wooden bucket and a mason's mallet sit at the foot of the wall. The square crop holds the breach and the timber in the centre, empty sky above and the courtyard ground below. Cold morning light from the right, grey stone with one pale gold highlight along the top edge. The frame holds only the breach, the timber props and the courtyard stone. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
       "description": "성벽 배경은 임시 목재와 밧줄로 보수 중임을 보여 줍니다. 무너진 부분을 정면에 두고 하늘을 비워 두면 1:1 크롭에서도 형태가 유지됩니다."
     },
     {
@@ -771,7 +771,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "full",
       "ratio": "1:1 (1024×1024)",
       "tags": ["영지_회계실", "업로드", "크랙", "로판웹툰체", "몰락영지", "배경", "회계실"],
-      "body": `${ROFAN_HEAD}the inside of a castle account room, seen from beside the door at standing height. A long oak table holds open ledgers, a chipped ink pot, three candles with wax frozen down their sides and a wooden counting board, while one chair lies tipped on its side and another is pushed back. Shelves of bound accounts line the walls and a narrow window lets in grey light. The square crop keeps the table's centre and the tipped chair in the frame. Cold daylight from the window, warm low light on the paper, dust drifting between them. No people in frame. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
+      "body": `${ROFAN_HEAD}the inside of a castle account room, seen from beside the door at standing height. A long oak table holds open ledgers, a chipped ink pot, three candles with wax frozen down their sides and a wooden counting board, while one chair lies tipped on its side and another is pushed back. Shelves of bound accounts line the walls and a narrow window lets in grey light. The square crop keeps the table's centre and the tipped chair in the frame. Cold daylight from the window, warm low light on the paper, dust drifting between them. The frame holds only the table, the tipped chair and the shelved accounts. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
       "description": "회계실은 촛농과 넘어진 의자로 오래된 피로를 보여 줍니다. 장부·촛대·의자 세 가지를 한 프레임에 두었습니다."
     },
     {
@@ -791,7 +791,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "full",
       "ratio": "1:1 (1024×1024)",
       "tags": ["영지_들판", "업로드", "크랙", "로판웹툰체", "몰락영지", "배경", "들판"],
-      "body": `${ROFAN_HEAD}an empty field outside a border town, seen from its edge at standing height. Fresh furrows run in long dark lines toward a low horizon, clods of black earth turned up along them, and a wooden plough rests at the end of the row with its handles down. A stone boundary wall and a bare tree mark the far edge, the sky wide and low above. The square crop holds three furrows and the plough in the middle, with sky above and turned soil below. Grey overcast light with a thin break of pale sun on the far field. No people in frame. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
+      "body": `${ROFAN_HEAD}an empty field outside a border town, seen from its edge at standing height. Fresh furrows run in long dark lines toward a low horizon, clods of black earth turned up along them, and a wooden plough rests at the end of the row with its handles down. A stone boundary wall and a bare tree mark the far edge, the sky wide and low above. The square crop holds three furrows and the plough in the middle, with sky above and turned soil below. Grey overcast light with a thin break of pale sun on the far field. The frame holds only the furrows, the plough and the wide pale sky. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
       "description": "파종 전 들판은 이랑의 원근으로 깊이를 만듭니다. 쟁기와 돌담을 끝에 두면 척박한 땅의 규모가 한 컷에 담깁니다."
     },
     {
@@ -801,7 +801,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "full",
       "ratio": "1:1 (1024×1024)",
       "tags": ["영지_곡창", "업로드", "크랙", "로판웹툰체", "몰락영지", "배경", "곡창"],
-      "body": `${ROFAN_HEAD}the inside of a granary at night, seen from the open door at standing height. The double doors stand wide with a lantern hung on one hinge, throwing a moving circle of light across the plank floor, and empty sacks lie flattened in a row along the wall where grain should be stacked. A few spilled kernels catch the light near the threshold and the loft ladder rises into darkness. The square crop keeps the open door and the empty sacks in the centre. Warm lantern light close to the camera, cold blue night beyond the door. No people in frame. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
+      "body": `${ROFAN_HEAD}the inside of a granary at night, seen from the open door at standing height. The double doors stand wide with a lantern hung on one hinge, throwing a moving circle of light across the plank floor, and empty sacks lie flattened in a row along the wall where grain should be stacked. A few spilled kernels catch the light near the threshold and the loft ladder rises into darkness. The square crop keeps the open door and the empty sacks in the centre. Warm lantern light close to the camera, cold blue night beyond the door. The frame holds only the open door, the lantern and the flattened sacks. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
       "description": "빈 곡창은 바닥에 눕힌 자루로 보여 줍니다. 등불을 문 경첩에 걸어 빛의 방향을 만들면 어둠 속에서도 공간이 읽힙니다."
     },
     {
@@ -811,7 +811,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "full",
       "ratio": "1:1 (1024×1024)",
       "tags": ["영지_창고", "업로드", "크랙", "로판웹툰체", "몰락영지", "배경", "창고"],
-      "body": `${ROFAN_HEAD}a stone cellar under a castle, seen from the bottom of the stairs at standing height. A heavy iron-bound chest sits against the far wall with its lid closed and a small brass lock hanging open, dust thick on its top, while broken barrels and a coil of rope fill the corners. Cobwebs cross the low vault and a single candle in a holder stands on the floor beside the chest. The square crop holds the chest and the candle in the middle, arch stones above and flagstones below. Warm low light close to the floor, cold damp shadow beyond it. No people in frame. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
+      "body": `${ROFAN_HEAD}a stone cellar under a castle, seen from the bottom of the stairs at standing height. A heavy iron-bound chest sits against the far wall with its lid closed and a small brass lock hanging open, dust thick on its top, while broken barrels and a coil of rope fill the corners. Cobwebs cross the low vault and a single candle in a holder stands on the floor beside the chest. The square crop holds the chest and the candle in the middle, arch stones above and flagstones below. Warm low light close to the floor, cold damp shadow beyond it. The frame holds only the chest, the candle and the broken barrels. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
       "description": "지하 창고는 궤짝의 자물쇠와 먼지로 봉인된 과거를 보여 줍니다. 촛불을 바닥에 두어 천장의 낮은 아치가 드러나게 했습니다."
     },
     {
@@ -831,7 +831,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "full",
       "ratio": "1:1 (1024×1024)",
       "tags": ["영지_영주관", "업로드", "크랙", "로판웹툰체", "몰락영지", "배경", "영주관"],
-      "body": `${ROFAN_HEAD}the seat of a border lordship on a low hill, seen from the road below at standing height. The old keep stands in grey stone with one repaired corner, its banners faded, and the account room's window glows faintly on the second floor while the rest of the building stays dark. A switchback path climbs between bare trees and a low wall runs along the hill's shoulder. The square crop holds the keep and the lit window in the centre, sky above and the road below. Cold dusk blue with one warm window glimmer and a thin band of dying gold on the horizon. No people in frame. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
+      "body": `${ROFAN_HEAD}the seat of a border lordship on a low hill, seen from the road below at standing height. The old keep stands in grey stone with one repaired corner, its banners faded, and the account room's window glows faintly on the second floor while the rest of the building stays dark. A switchback path climbs between bare trees and a low wall runs along the hill's shoulder. The square crop holds the keep and the lit window in the centre, sky above and the road below. Cold dusk blue with one warm window glimmer and a thin band of dying gold on the horizon. The frame holds only the keep, the lit window and the bare trees. Tasteful non-explicit framing, every garment stays fully in place and opaque. ${ROFAN_TAIL}`,
       "description": "영주관 소개 컷입니다. 불이 켜진 회계실 창을 유일한 따뜻한 점으로 두면 이 영지에서 무슨 일이 벌어지는지가 암시됩니다."
     },
     {
@@ -884,7 +884,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "full",
       "ratio": "2:3 (1,005×1,490)",
       "tags": ["서아린엔딩_다시골목", "업로드", "크랙", "반실사", "여사친", "엔딩", "SR", "골목", "비", "우산"],
-      "body": `${SEMI_HEAD}${B_DNA}. She wears ${B_HOODIE}. She stands in a narrow Seoul alley at night with a black umbrella held open in her right hand, the canopy tipped toward the near side of the frame so her left shoulder stays dry and rain runs off the far rim. The camera is set at chest height across the lane, and the vertical crop runs from her hair down to her wet boots, with dark sky above and clear pavement below. The shoulder of a second person in a dark coat enters at the lower left as a soft out-of-focus shape, no face and no hands. A convenience-store front throws a wide white rectangle over the asphalt, its sign blurred by the downpour, and a puddle takes a second copy of that glow. Cold white store light against the blue night. ${C_LOCK} No lettering appears anywhere in the frame. ${SEMI_TAIL}`,
+      "body": `${SEMI_HEAD}${B_DNA}. She wears ${B_HOODIE}. She stands in a narrow Seoul alley at night with a black umbrella held open in her right hand, the canopy tipped toward the near side of the frame so her left shoulder stays dry and rain runs off the far rim. The camera is set at chest height across the lane, and the vertical crop runs from her hair down to her wet boots, with dark sky above and clear pavement below. The shoulder of a second person in a dark coat enters at the lower left as a soft out-of-focus shape with only the coat shoulder visible. A convenience-store front throws a wide white rectangle over the asphalt, its sign blurred by the downpour, and a puddle takes a second copy of that glow. Cold white store light against the blue night. ${C_LOCK} No lettering appears anywhere in the frame. ${SEMI_TAIL}`,
       "description": "엔딩 화면 전용 1,005×1,490 세로 컷이며 상하좌우 크롭 금지 규격입니다. 우산살과 신발이 위아래 여백 안에 들어오도록 전신을 조금 줄여 잡는 편이 안전합니다. 화면 아래 왼쪽 어깨는 흐린 실루엣으로만 두어 두 사람 구도가 인물 오류로 번지지 않게 했습니다."
     },
     {
@@ -984,7 +984,7 @@ const UPLOAD_CRACK_CARDS = [
       "shot": "wide",
       "ratio": "2:3 (1,005×1,490)",
       "tags": ["영지엔딩_멸망", "업로드", "크랙", "로판웹툰체", "몰락영지", "엔딩", "N", "회계실", "재"],
-      "body": `${ROFAN_HEAD}a burnt accounting room with no one in it. A desk has collapsed at one end, one ledger lies open across the floor with its last line empty, a candle stub has burnt down into a hardened pool, and a chair lies on its side. Ash drifts in the cold air and settles on the pages, and a broken shutter hangs from one hinge. The lens is placed high in a corner and tilted down, and the upright framing keeps the ledger and the fallen chair in the middle, with charred beams above and rubble below. Thin grey light from the broken shutter, everything else in cold shadow. ${C_LOCK} No lettering appears anywhere in the frame. ${ROFAN_TAIL}`,
+      "body": `${ROFAN_HEAD}a burnt and abandoned accounting room. A desk has collapsed at one end, one ledger lies open across the floor with its last line empty, a candle stub has burnt down into a hardened pool, and a chair lies on its side. Ash drifts in the cold air and settles on the pages, and a broken shutter hangs from one hinge. The lens is placed high in a corner and tilted down, and the upright framing keeps the ledger and the fallen chair in the middle, with charred beams above and rubble below. Thin grey light from the broken shutter, everything else in cold shadow. ${C_LOCK} No lettering appears anywhere in the frame. ${ROFAN_TAIL}`,
       "description": "엔딩 화면 전용 1,005×1,490 세로 컷이며 상하좌우 크롭 금지 규격입니다. 사람이 없는 컷이라 장부의 빈 마지막 줄이 화면 중앙에서 가장 밝게 읽혀야 합니다. 굳은 촛농과 넘어진 의자, 떠다니는 재가 서로 뭉개지지 않게 생성 뒤 확대해 확인하세요."
     },
     // CRACK_CARDS_END
