@@ -2233,7 +2233,7 @@ function renderComicBoard() {
       <div class="mt-2 flex flex-wrap items-center gap-1.5">
         <span class="rounded-lg border border-sky-400/25 bg-sky-500/10 px-1.5 py-0.5 text-[10px] font-semibold text-sky-200">${escapeHtml(series.genre)}</span>
         <span class="rounded-lg border border-white/10 bg-surface-950/60 px-1.5 py-0.5 text-[10px] text-slate-300">${escapeHtml(series.tone)}</span>
-        <span class="rounded-lg border border-emerald-400/25 bg-emerald-500/10 px-1.5 py-0.5 text-[10px] text-emerald-200">대사 직접 렌더 · 컷당 1개 · 20자 이내</span>
+        <span class="rounded-lg border border-emerald-400/25 bg-emerald-500/10 px-1.5 py-0.5 text-[10px] text-emerald-200">영문 레터링 + 한글 자막 · 컷당 1개</span>
       </div>
       <div class="mt-2 flex flex-wrap gap-1.5">${castHtml}</div>
       <div class="mt-1.5 flex flex-wrap gap-1.5">${anchorHtml}</div>
@@ -2280,13 +2280,13 @@ function renderComicCard(card) {
   const stats = card.stats ?? comicCardStats(card);
   const role = COMIC_ROLE_LABELS[card.pageRole] ?? card.pageRole;
   const style = comicStyleById(state.comic.style);
-  const lines = comicTextBlock(card);
-  const lineHtml = lines.map(line => {
-    const length = [...line].length;
-    const kind = card.panels.some(panel => panel.text === line) ? "대사"
-      : card.panels.some(panel => panel.ui?.lines.includes(line)) ? "UI"
-      : card.panels.some(panel => panel.caption?.lines.includes(line)) ? "캡션" : "효과음";
-    return `<li class="flex items-start justify-between gap-2 border-b border-white/5 py-1 last:border-0"><span class="min-w-0 break-words text-slate-200">${escapeHtml(line)}</span><span class="shrink-0 text-[10px] ${length > COMIC_LIMITS.dialogue ? "text-rose-300" : "text-slate-500"}">${kind} ${length}자</span></li>`;
+  const pairs = comicDialoguePairs(card);
+  const lineHtml = pairs.map(pair => {
+    const length = [...pair.en].length;
+    const over = pair.kind === "대사" ? length > COMIC_LIMITS.dialogueEn
+      : pair.kind === "UI" ? length > COMIC_LIMITS.uiEn
+      : pair.kind === "캡션" ? length > COMIC_LIMITS.captionEn : length > COMIC_LIMITS.sfxEn;
+    return `<li class="flex items-start justify-between gap-2 border-b border-white/5 py-1 last:border-0"><span class="min-w-0 break-words text-slate-200">${escapeHtml(pair.en)}<span class="mt-0.5 block text-[10.5px] leading-snug text-slate-400">${escapeHtml(pair.ko)}</span></span><span class="shrink-0 text-[10px] ${over ? "text-rose-300" : "text-slate-500"}">${pair.kind} ${length}자</span></li>`;
   }).join("");
   return `
     <article data-comic-card="${escapeHtml(card.id)}" class="flex flex-col gap-2.5 rounded-2xl border border-white/10 bg-surface-900/70 p-3.5">
@@ -2298,7 +2298,7 @@ function renderComicCard(card) {
             <span class="rounded-md border border-indigo-400/30 bg-indigo-500/10 px-1.5 py-0.5 text-[10px] font-semibold text-indigo-200">${escapeHtml(role)}</span>
             ${card.fullBleed ? `<span class="rounded-md border border-rose-400/40 bg-rose-500/15 px-1.5 py-0.5 text-[10px] font-bold text-rose-200">풀블리드 1칸</span>` : ""}
             ${card.isKeyBeat ? `<span class="rounded-md border border-rose-400/25 bg-rose-500/10 px-1.5 py-0.5 text-[10px] font-semibold text-rose-200">중요 비트 · 1칸 고정</span>` : ""}
-            <span class="rounded-md border border-emerald-400/30 bg-emerald-500/10 px-1.5 py-0.5 text-[10px] font-semibold text-emerald-200">대사 직접 렌더</span>
+            <span class="rounded-md border border-emerald-400/30 bg-emerald-500/10 px-1.5 py-0.5 text-[10px] font-semibold text-emerald-200">영문 레터링 + 한글 자막</span>
             ${style ? `<span data-comic-style-badge class="rounded-md border border-amber-400/40 bg-amber-500/15 px-1.5 py-0.5 text-[10px] font-bold text-amber-100">🎨 ${escapeHtml(style.name)}</span>` : ""}
           </div>
           <h4 class="mt-1.5 text-[13px] font-bold leading-snug text-white">${escapeHtml(card.title)}</h4>
@@ -2311,6 +2311,7 @@ function renderComicCard(card) {
       <div class="flex flex-wrap items-center gap-1.5">
         <button type="button" onclick="copyComicPrompt('${escapeHtml(card.id)}')" class="rounded-xl bg-gradient-to-r from-sky-600 to-indigo-600 px-2.5 py-1.5 text-[11px] font-bold text-white transition hover:opacity-95">프롬프트 복사</button>
         <button type="button" onclick="copyComicText('${escapeHtml(card.id)}')" class="rounded-xl border border-white/10 bg-surface-900 px-2.5 py-1.5 text-[11px] font-semibold text-slate-300 transition hover:bg-surface-800 hover:text-white">Text만 복사</button>
+        <button type="button" onclick="copyComicPairs('${escapeHtml(card.id)}')" class="rounded-xl border border-emerald-400/25 bg-emerald-500/10 px-2.5 py-1.5 text-[11px] font-semibold text-emerald-100 transition hover:bg-emerald-500/20">대사 쌍 복사</button>
         <button type="button" onclick="copyComicConti('${escapeHtml(card.id)}')" class="rounded-xl border border-white/10 bg-surface-900 px-2.5 py-1.5 text-[11px] font-semibold text-slate-300 transition hover:bg-surface-800 hover:text-white">콘티 복사</button>
         <span class="ml-auto text-[10px] text-slate-500">${stats.lines}/${stats.maxLines}줄 · 말풍선 ${stats.bubbles} · 무대사 ${stats.silent}칸</span>
       </div>
@@ -2328,22 +2329,31 @@ function copyComicPrompt(cardId) {
 function copyComicText(cardId) {
   const card = comicCardById(cardId);
   if (!card) return;
-  copyText(comicTextBlock(card).join("\n"), `[${card.id}] Text 줄만 복사했습니다.`);
+  copyText(comicTextBlock(card).join("\n"), `[${card.id}] Text 줄만 복사했습니다(영어).`);
+}
+
+// 영어 원문 + 한글 번역 쌍. `Text:` 블록은 영어만이라, 번역은 여기서만 본다.
+function copyComicPairs(cardId) {
+  const card = comicCardById(cardId);
+  if (!card) return;
+  const text = comicDialoguePairs(card).map(pair => `${pair.en}\n${pair.ko}`).join("\n\n");
+  copyText(text, `[${card.id}] 영어/한글 대사 쌍을 복사했습니다.`);
 }
 
 function copyComicConti(cardId) {
   const card = comicCardById(cardId);
   if (!card) return;
   const head = `${card.id} · ${card.title} · ${card.template} ${card.panels.length}칸 · ${COMIC_ROLE_LABELS[card.pageRole] ?? card.pageRole}`;
+  const pairs = comicDialoguePairs(card).map(pair => `${pair.en} / ${pair.ko}`).join("\n");
   const panels = card.panels.map(panel => {
     const bits = [`${panel.no}. ${panel.shot}/${panel.angle}`, panel.action, panel.expression];
-    if (panel.bubble) bits.push(`말풍선 ${panel.bubble}${panel.text ? ` · "${panel.text}"` : ""}`);
-    if (panel.ui) bits.push(`UI ${panel.ui.position} · ${panel.ui.lines.join(" / ")}`);
-    if (panel.caption) bits.push(`캡션 ${panel.caption.position} · ${panel.caption.lines.join(" / ")}`);
-    if (panel.sfx) bits.push(`효과음 ${panel.sfx.position} · ${panel.sfx.text}`);
+    if (panel.bubble) bits.push(`말풍선 ${panel.bubble}${panel.text ? ` · "${panel.text}" (${panel.ko ?? ""})` : ""}`);
+    if (panel.ui) bits.push(`UI ${panel.ui.position} · ${panel.ui.lines.join(" / ")} (${(panel.ui.ko ?? []).join(" / ")})`);
+    if (panel.caption) bits.push(`캡션 ${panel.caption.position} · ${panel.caption.lines.join(" / ")} (${(panel.caption.ko ?? []).join(" / ")})`);
+    if (panel.sfx) bits.push(`효과음 ${panel.sfx.position} · ${panel.sfx.text} (${panel.sfx.ko ?? ""})`);
     return bits.filter(Boolean).join(" | ");
   }).join("\n");
-  copyText(`${head}\n${card.description}\n${panels}\n\n${comicPromptWithStyle(card, state.comic.style)}`, `[${card.id}] 콘티와 프롬프트를 복사했습니다.`);
+  copyText(`${head}\n${card.description}\n${panels}\n\n[영어 / 한글]\n${pairs}\n\n${comicPromptWithStyle(card, state.comic.style)}`, `[${card.id}] 콘티와 프롬프트를 복사했습니다.`);
 }
 
 // ── 레퍼런스: 화풍별 접두·접미 / 애니메 캐릭터 정본 묘사 ──────────────────

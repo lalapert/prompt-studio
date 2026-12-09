@@ -5433,7 +5433,8 @@ test('제작실 작성 폼 — 화풍·캐릭터를 폼 안에서 검색·선택
 
 // ── 「만화 연재」 (v80, 2026-12-09 하리 님 지시 · 세린 부장 전달 성민 님 확정) ──────────
 // 가변 하이브리드: 표지 1칸 → 전개 2·3·4칸 자유 배분 → 클라이맥스 1칸 풀블리드.
-// 대사는 이미지 직접 렌더(lettering: "baked"), 컷당 대사 1개 · 20자 이내.
+// v83: 이미지에 굽는 글자는 영어(lettering: "baked"), 한글 번역은 `ko` 쌍으로만 남긴다.
+//       영문 대사는 말풍선 두 줄을 넘지 않게 34자 이내. 컷당 대사 1개 유지.
 test('만화 연재 — 시리즈 3종이 가변 하이브리드 규격(표지 1칸·전개 2·3·4칸·클라이맥스 풀블리드)을 지킨다', async () => {
   const files = await readdir(dist);
   const name = files.find(file => file.startsWith('prompts-comic.') && file.endsWith('.js'));
@@ -5441,8 +5442,8 @@ test('만화 연재 — 시리즈 3종이 가변 하이브리드 규격(표지 1
   const source = await readFile(new URL(name, dist), 'utf8');
   const {
     COMIC_SERIES, COMIC_EPISODES, COMIC_PRESETS, COMIC_TEMPLATES, COMIC_LIMITS, COMIC_FORBIDDEN,
-    buildComicPrompt, comicTextBlock, comicCardStats
-  } = new Function(source + '; return { COMIC_SERIES, COMIC_EPISODES, COMIC_PRESETS, COMIC_TEMPLATES, COMIC_LIMITS, COMIC_FORBIDDEN, buildComicPrompt, comicTextBlock, comicCardStats };')();
+    buildComicPrompt, comicTextBlock, comicCardStats, comicDialoguePairs, comicSubtitlePairs
+  } = new Function(source + '; return { COMIC_SERIES, COMIC_EPISODES, COMIC_PRESETS, COMIC_TEMPLATES, COMIC_LIMITS, COMIC_FORBIDDEN, buildComicPrompt, comicTextBlock, comicCardStats, comicDialoguePairs, comicSubtitlePairs };')();
 
   const chars = value => [...value].length;
   const storyIds = ['wizotaku', 'simdate', 'villainess'];
@@ -5491,18 +5492,27 @@ test('만화 연재 — 시리즈 3종이 가변 하이브리드 규격(표지 1
       assert.ok(lines.length <= template.maxLines, `${card.id}: Text ${lines.length}줄 <= ${template.maxLines}`);
       assert.equal(stats.maxLine, lines.reduce((top, line) => Math.max(top, chars(line)), 0), card.id);
       for (const panel of card.panels) {
-        if (panel.text) assert.ok(chars(panel.text) <= COMIC_LIMITS.dialogue, `${card.id} p${panel.no} 대사 ${chars(panel.text)}자`);
-        if (panel.sfx) assert.ok(chars(panel.sfx.text) <= COMIC_LIMITS.sfx, `${card.id} p${panel.no} 효과음`);
+        if (panel.text) {
+          assert.ok(chars(panel.text) <= COMIC_LIMITS.dialogueEn, `${card.id} p${panel.no} 영문 대사 ${chars(panel.text)}자`);
+          assert.ok(panel.ko && panel.ko.length > 0, `${card.id} p${panel.no}: 한글 번역 쌍`);
+          assert.ok(chars(panel.ko) <= COMIC_LIMITS.dialogue, `${card.id} p${panel.no} 한글 번역 ${chars(panel.ko)}자`);
+        }
+        if (panel.sfx) {
+          assert.ok(chars(panel.sfx.text) <= COMIC_LIMITS.sfxEn, `${card.id} p${panel.no} 효과음`);
+          assert.ok(panel.sfx.ko && panel.sfx.ko.length > 0, `${card.id} p${panel.no}: 효과음 한글 쌍`);
+        }
         if (panel.ui) {
           assert.equal(panel.ui.position, 'upper left', `${card.id} p${panel.no}: UI는 좌상단 고정`);
           assert.equal(panel.ui.lines.length, 2, `${card.id} p${panel.no}: UI 2행 고정`);
+          assert.equal(panel.ui.ko?.length, 2, `${card.id} p${panel.no}: UI 한글 2행 쌍`);
           assert.equal(panel.bubble, undefined, `${card.id} p${panel.no}: 한 컷에 말풍선과 UI 동시 금지`);
-          for (const line of panel.ui.lines) assert.ok(chars(line) <= COMIC_LIMITS.ui, `${card.id} UI 글자수`);
+          for (const line of panel.ui.lines) assert.ok(chars(line) <= COMIC_LIMITS.uiEn, `${card.id} UI 글자수`);
         }
         if (panel.text) assert.equal(panel.bubble !== undefined, true, `${card.id} p${panel.no}: 대사에는 말풍선 위치`);
         if (panel.caption) {
           assert.equal(card.page, 0, `${card.id}: 캡션 박스는 첫 등장 카드에만`);
-          for (const line of panel.caption.lines) assert.ok(chars(line) <= COMIC_LIMITS.caption, card.id);
+          assert.equal(panel.caption.ko?.length, panel.caption.lines.length, `${card.id}: 캡션 한글 쌍`);
+          for (const line of panel.caption.lines) assert.ok(chars(line) <= COMIC_LIMITS.captionEn, card.id);
         }
       }
       assert.equal(new Set(lines).size, lines.length, `${card.id}: 같은 Text 2회 없음`);
@@ -5510,9 +5520,13 @@ test('만화 연재 — 시리즈 3종이 가변 하이브리드 규격(표지 1
       assert.equal(card.body, buildComicPrompt(card), `${card.id}: body는 조립 함수 결과`);
       assert.equal((card.body.match(/the tail points toward the speaker's mouth/g) ?? []).length,
         card.panels.filter(panel => panel.bubble).length, `${card.id}: 말풍선 꼬리 가드`);
-      assert.match(card.body, /Korean lettering is rendered inside the speech bubbles/, card.id);
-      assert.match(card.body, /no English text, no watermark, no signature/, card.id);
-      assert.match(card.body, /^[1-4]people, comic page, /, card.id);
+      // v83: 이미지에 굽는 글자는 영어다 — 본문에 한글이 한 자도 남으면 글자가 깨진다.
+      assert.doesNotMatch(card.body, /[\uAC00-\uD7AF]/, `${card.id}: 본문에 한글 0자`);
+      assert.match(card.body, /crisp bold black comic sans-serif English lettering/, card.id);
+      assert.match(card.body, /large roomy white oval speech bubbles with wide white padding/, card.id);
+      assert.match(card.body, /no Korean characters, no watermark, no signature/, card.id);
+      assert.doesNotMatch(card.body, /Korean lettering is rendered/, `${card.id}: 옛 한글 레터링 문구 없음`);
+      assert.match(card.body, /^[1-4]pe(?:rson|ople), comic page, /, card.id);
       for (const member of series.cast) {
         if (card.cast && !card.cast.includes(member.id)) continue;
         assert.ok(card.body.includes(member.dna), `${card.id}: ${member.id} DNA 1회`);
@@ -5525,6 +5539,38 @@ test('만화 연재 — 시리즈 3종이 가변 하이브리드 규격(표지 1
       const hit = card => card.body.includes(anchor);
       assert.ok(cards.every(hit), `${seriesId}: 앵커 "${anchor}"`);
     }
+  }
+
+  // ⑤-2 악녀 빙의 §7 확정 4건 (2026-12-09 성민 님 확정 · 세린 부장 12-10 00:37 전달)
+  const villainess = COMIC_SERIES.find(series => series.id === 'villainess');
+  assert.deepEqual(villainess.anchors, ['black lace fan', 'black lace gloves', 'small silver locket'],
+    '악녀 앵커 A안 3종');
+  for (const memberId of ['ringleader', 'enforcer']) {
+    assert.ok(villainess.cast.some(member => member.id === memberId), `악역 파티 ${memberId} cast 등록`);
+  }
+  const villainCards = COMIC_EPISODES.filter(card => card.series === 'villainess');
+  assert.equal(villainCards.length, 7, '악녀 빙의 7장 전량');
+  // cast에 등록한 인물은 최소 한 장에는 실제로 등장해야 한다(죽은 데이터 금지).
+  for (const member of villainess.cast) {
+    assert.ok(villainCards.some(card => (card.cast ?? []).includes(member.id)),
+      `${member.id}: 1화 카드 최소 1장에 등장`);
+  }
+  // 01-02·01-05는 영문 대사 + 한글 번역 쌍과 큰 말풍선 여백 기준의 예시 카드다.
+  for (const id of ['CM-VL-01-02', 'CM-VL-01-05']) {
+    const card = villainCards.find(item => item.id === id);
+    const pairs = comicSubtitlePairs(card);
+    assert.ok(pairs.length >= 1, `${id}: 자막용 대사 쌍`);
+    assert.ok(pairs.every(pair => pair.ko.length > 0), `${id}: 모든 대사에 한글 번역`);
+    assert.match(card.body, /large roomy white oval speech bubbles with wide white padding/, id);
+  }
+  // 표정 붕괴 횟수 — 1화 2회, 2화부터 회차당 1회.
+  const breaksByEp = new Map();
+  for (const card of villainCards) {
+    if (card.expressionBreak) breaksByEp.set(card.ep, (breaksByEp.get(card.ep) ?? 0) + 1);
+  }
+  assert.equal(breaksByEp.get(1), 2, '1화 표정 붕괴 2회');
+  for (const [ep, count] of breaksByEp) {
+    assert.ok(ep === 1 ? count <= 2 : count <= 1, `${ep}화 표정 붕괴 ${count}회`);
   }
 
   // ⑥ 연애 시뮬레이션 — 마지막 컷 수치 반전
@@ -5552,6 +5598,50 @@ test('만화 연재 — 시리즈 3종이 가변 하이브리드 규격(표지 1
   const all = [...COMIC_EPISODES, ...COMIC_PRESETS];
   assert.equal(new Set(all.map(card => card.id)).size, all.length, '카드 ID 중복 0');
   assert.equal(new Set(all.map(card => card.body)).size, all.length, '카드 본문 중복 0');
+});
+
+test('만화 연재 — 굽는 글자는 전부 영문이고 한글 번역은 대사 쌍으로만 남는다 (v83)', async () => {
+  const files = await readdir(dist);
+  const name = files.find(file => file.startsWith('prompts-comic.') && file.endsWith('.js'));
+  const source = await readFile(new URL(name, dist), 'utf8');
+  const { COMIC_EPISODES, COMIC_PRESETS, COMIC_LIMITS, comicTextBlock, comicDialoguePairs, comicSubtitlePairs } =
+    new Function(source + '; return { COMIC_EPISODES, COMIC_PRESETS, COMIC_LIMITS, comicTextBlock, comicDialoguePairs, comicSubtitlePairs };')();
+
+  const all = [...COMIC_EPISODES, ...COMIC_PRESETS];
+  for (const card of all) {
+    const text = comicTextBlock(card);
+    assert.ok(text.length > 0, `${card.id}: Text 블록`);
+    for (const line of text) {
+      assert.doesNotMatch(line, /[\uAC00-\uD7AF]/, `${card.id}: Text 블록은 영문만`);
+    }
+    // 굽는 글자마다 한글 번역 쌍이 정확히 하나씩 붙는다(순서는 달라도 개수·내용은 같다).
+    const pairs = comicDialoguePairs(card);
+    assert.equal(pairs.length, text.length, `${card.id}: 굽는 글자 ${text.length} = 대사 쌍 ${pairs.length}`);
+    assert.deepEqual(pairs.map(pair => pair.en).sort(), [...text].sort(), `${card.id}: 쌍의 영문 = Text 블록`);
+    for (const pair of pairs) {
+      assert.ok(pair.ko.length > 0, `${card.id}: ${pair.kind} "${pair.en}" 한글 번역`);
+      assert.doesNotMatch(pair.ko, /[A-Za-z]{4,}/, `${card.id}: 한글 번역에 영문 문장 없음`);
+    }
+    // 6·7절 — 자막용 쌍은 말풍선 대사만, 패널 번호 오름차순
+    const subs = comicSubtitlePairs(card);
+    assert.deepEqual(subs.map(item => item.panel), card.panels.filter(panel => panel.text).map(panel => panel.no),
+      `${card.id}: 자막 패널 순서`);
+    for (const item of subs) assert.equal(item.ko.length > 0, true, `${card.id}: 자막 번역`);
+  }
+
+  // 대표 예시 2장 — 01-02(빵) · 01-05(클라이맥스)
+  const bread = all.find(card => card.id === 'CM-VL-01-02');
+  assert.match(bread.body, /Text: You stole that, right\?\nSorry\. Take it, please\.$/);
+  assert.deepEqual(comicSubtitlePairs(bread).map(item => item.ko), ['네가 훔친 거지?', '미안해, 이거 가져.']);
+  const climax = all.find(card => card.id === 'CM-VL-01-05');
+  assert.match(climax.body, /Text: \.\.\.I'm so sorry\.$/);
+  assert.deepEqual(comicSubtitlePairs(climax), [{ panel: 1, en: "...I'm so sorry.", ko: '…죄송합니다.' }]);
+
+  // 영문 상한이 데이터에 실제로 지켜진다 — 가장 긴 대사·UI·캡션
+  const longest = (values) => values.reduce((top, value) => Math.max(top, [...value].length), 0);
+  const maxEn = longest(all.flatMap(card => card.panels.filter(panel => panel.text).map(panel => panel.text)));
+  assert.ok(maxEn <= COMIC_LIMITS.dialogueEn, `영문 대사 최대 ${maxEn}자 <= ${COMIC_LIMITS.dialogueEn}`);
+  assert.ok(COMIC_LIMITS.dialogueEn < 40, '영문 대사는 말풍선 두 줄 안에 들어가는 길이');
 });
 
 test('만화 연재 화면 — 배경화면 화보 옆 메뉴에서 시리즈·회차·페이지 카드를 열고 1클릭 복사한다', async t => {
@@ -5585,7 +5675,8 @@ test('만화 연재 화면 — 배경화면 화보 옆 메뉴에서 시리즈·�
   assert.match(coverText, /P1 · 1~2컷 강조형/);
   assert.match(coverText, /1칸/);
   assert.match(coverText, /표지/);
-  assert.match(coverText, /대사 직접 렌더/);
+  assert.match(coverText, /영문 레터링 \+ 한글 자막/);
+  assert.match(coverText, /마법학교에 떨어진/, '한글 번역 쌍이 화면에 보인다');
   const climax = page.locator('[data-comic-card="CM-WZ-01-05"]');
   assert.match(await climax.innerText(), /풀블리드 1칸/, '클라이맥스 배지');
   assert.match(await page.locator('[data-comic-card="CM-WZ-01-03"]').innerText(), /4칸/, '4칸 페이지');
@@ -5594,16 +5685,23 @@ test('만화 연재 화면 — 배경화면 화보 옆 메뉴에서 시리즈·�
   await cover.getByRole('button', { name: '프롬프트 복사' }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, byId('CM-WZ-01-00').body);
   await climax.getByRole('button', { name: 'Text만 복사' }).click();
-  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, '…또 맞혔네.\n두근');
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, "...You got it right again.\nthump");
+  await climax.getByRole('button', { name: '대사 쌍 복사' }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, "...You got it right again.\n…또 맞혔네.\n\nthump\n두근");
 
   await page.locator('[data-comic-series="simdate"]').click();
   assert.equal(await page.locator('#comic-board [data-comic-card]').count(), 7);
-  assert.match(await page.locator('[data-comic-card="CM-SM-01-01"]').innerText(), /UI 6자/, 'UI 줄 표시');
-  assert.match(await page.locator('[data-comic-card="CM-SM-01-06"]').innerText(), /호감도 -1/, '마지막 컷 수치 반전');
+  assert.match(await page.locator('[data-comic-card="CM-SM-01-01"]').innerText(), /UI 12자/, 'UI 영문 줄 표시');
+  assert.match(await page.locator('[data-comic-card="CM-SM-01-01"]').innerText(), /호감도 \+3/, 'UI 한글 쌍');
+  assert.match(await page.locator('[data-comic-card="CM-SM-01-06"]').innerText(), /Affection -1/, '마지막 컷 수치 반전');
+  assert.match(await page.locator('[data-comic-card="CM-SM-01-06"]').innerText(), /호감도 -1/, '수치 한글 쌍');
 
   await page.locator('[data-comic-series="villainess"]').click();
   assert.equal(await page.locator('#comic-board [data-comic-card]').count(), 7);
   assert.match(await page.locator('[data-comic-card="CM-VL-01-05"]').innerText(), /풀블리드 1칸/);
+  assert.match(await page.locator('#comic-board').innerText(), /악역 파티 리더/, '악역 파티 2체 cast 표시');
+  assert.match(await page.locator('#comic-board').innerText(), /악역 파티 집행자/, '악역 파티 2체 cast 표시');
+  assert.match(await page.locator('#comic-board').innerText(), /black lace fan/, '악녀 앵커 A안 표시');
 
   await page.locator('[data-comic-series="templates"]').click();
   assert.equal(await page.locator('#comic-board [data-comic-card]').count(), 4, '템플릿 P1~P4');
@@ -5790,10 +5888,12 @@ test('만화 연재 화면 — 테스트 화풍 10종을 골라 복사 프롬프
   const climax = byId('CM-VL-01-05');
   await page.locator('[data-comic-card="CM-VL-01-05"]').getByRole('button', { name: '프롬프트 복사' }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()) === expected, comicPromptWithStyle(climax, 'gouache-anime'));
+  assert.match(await page.locator('[data-comic-card="CM-VL-01-05"]').innerText(), /\.\.\.I'm so sorry\./, '영문 대사');
   const climaxCopy = await page.evaluate(() => navigator.clipboard.readText());
   assert.match(climaxCopy, /hand-painted gouache background texture/);
   assert.match(climaxCopy, /one single full-bleed vertical panel/);
-  assert.match(climaxCopy, /Text: …죄송합니다\./);
+  assert.match(climaxCopy, /Text: \.\.\.I'm so sorry\.$/);
+  assert.doesNotMatch(climaxCopy, /[\uAC00-\uD7AF]/, '복사 프롬프트에 한글 0자');
 
   // ⑥ 기본 화풍으로 되돌리기 — 배지 0, 복사 본문 원복
   await page.locator('[data-comic-style=""]').click();
