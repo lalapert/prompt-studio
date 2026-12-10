@@ -256,7 +256,7 @@ const MINOR_CHARACTERS = [
     dna: 'a quiet girl with long silver-white hair, soft wolf-ear tufts, bright blue eyes, and a pale blue halo' },
   { key: 'tsukatsuki-rio', prefix: 'RIO', name: '리오', en: 'Tsukatsuki Rio', tag: 'tsukatsuki rio', series: 'blue archive', work: '블루 아카이브', ko: '리오', kind: 'general',
     dna: 'a calm girl with long straight black hair, red eyes, and a red geometric halo' },
-  { key: 'asuna', prefix: 'ASUNA', name: '아스나', en: 'Asuna', tag: 'asuna', series: 'blue archive', work: '블루 아카이브', ko: '아스나', kind: 'general',
+  { key: 'asuna', prefix: 'ASUNA', name: '아스나', en: 'Asuna', tag: 'asuna', series: 'blue archive', work: '블루 아카이브', ko: '아스나 (블루 아카이브)', kind: 'general',
     dna: 'a cheerful young woman with long sandy blonde hair and bright blue eyes' },
   { key: 'gotoh-hitori', prefix: 'HITORI', name: '고토 히토리', en: 'Gotoh Hitori', tag: 'gotoh hitori', series: 'bocchi the rock!', work: '봇치 더 록!', ko: '고토 히토리', kind: 'general',
     dna: 'a shy girl with long pastel pink hair, a blue and yellow cube hair ornament, and aqua eyes' },

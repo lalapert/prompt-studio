@@ -1561,7 +1561,7 @@ const ANIME_V73_WORKS = [
       "이블린",
       "jazz bar"
     ],
-    body: "masterpiece, best quality, very aesthetic, 1girl, solo, evelyn chevalier, zenless zone zero, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom the other end from knee height, angled up on an 85mm lens; the frame opens on the top of her hair and closes at both boots with the dark carpet beneath them, the carpet at her heels carrying the lens height.\n\nAn anime illustration of Evelyn Chevalier, a lethal woman with a narrow face, short silver hair cut close at the jaw, red eyes with level lids, and a red ribbon tied at her throat. A lean tall frame with square shoulders. The red ribbon at her throat is her own signature piece on every card. Her palette stays silver, black and crimson. 1.2::a narrow face, red eyes and a short silver cut stay exactly the same::\n\nA long-sleeved turtleneck in black wool, high-waisted shorts in black, combat boots in silver and a thin crimson cord at her wrist. She steps down onto the lower level, a hand steadies a folded flyer, her other hand hangs close to her thigh.\n\nHer mouth stays shut with one corner tucked; her chin tucks toward her collar; her eyes slide toward the light.\n\nA jazz bar with low stage. A pack of cards left out out past her shoulder. Empty distance sits behind her undisturbed.\n\nLight thrown up from the street. The bar shelf doubles the lamps. The frame holds silver and crimson; her shoe strap picks up the brightest edge. tasteful non-explicit framing, every garment stays fully in place and opaque.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+    body: "masterpiece, best quality, very aesthetic, 1girl, solo, evelyn chevalier, zenless zone zero, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom the other end from knee height, angled up on an 85mm lens; the frame opens on the top of her hair and closes at both boots with the dark carpet beneath them, the carpet at her heels carrying the lens height.\n\nAn anime illustration of Evelyn Chevalier, a lethal woman with a narrow face, short silver hair cut close at the jaw, red eyes with level lids, and a red ribbon tied at her throat. A lean tall frame with square shoulders. The red ribbon at her throat is her own signature piece on every card. Her palette stays silver, black and crimson. 1.2::a narrow face, red eyes and a short silver cut stay exactly the same::\n\nA long-sleeved turtleneck in black wool, high-waisted shorts in black, combat boots in silver and a thin crimson cord at her wrist. She steps down onto the lower level, a hand steadies a folded flyer, her other hand hangs close to her thigh.\n\nHer mouth stays shut with one corner tucked; her chin tucks toward her collar; her eyes slide toward the light.\n\nA jazz bar with low stage. A pack of cards left out past her shoulder. Empty distance sits behind her undisturbed.\n\nLight thrown up from the street. The bar shelf doubles the lamps. The frame holds silver and crimson; her shoe strap picks up the brightest edge. tasteful non-explicit framing, every garment stays fully in place and opaque.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
   },
   {
     id: "KA-EVELYNG02",
@@ -7156,14 +7156,14 @@ const ANIME_V73_WORKS = [
   {
     id: "KA-ASUNAG01",
     title: "아스나 카라 01 · 버스 정류장 · LoRA 0.5",
-    category: "아스나",
+    category: "아스나 (블루 아카이브)",
     shot: "full",
     ratio: "2:3 (832×1248)",
     lora: "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
     tags: [
       "일반",
       "카라 애니메",
-      "아스나",
+      "아스나 (블루 아카이브)",
       "bus stop"
     ],
     body: "masterpiece, best quality, very aesthetic, 1girl, solo, asuna, blue archive, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nJust beyond arm reach, from chest height, held level, a 50mm lens; the top of her hair sits at the top of the frame and both boots with the pavement beneath them at the bottom, with the timetable panel at her shoulder giving the lens its height.\n\nAn anime illustration of Asuna, a cheerful young woman with a round face, long sandy blonde hair with a soft fringe, bright blue eyes with an open curve, and a short summer scarf looped at her neck. A light slim frame with narrow shoulders. The short summer scarf looped at her neck is her own signature piece on every card. Her palette stays sandy blonde, white and sky blue. 1.2::a round face, bright blue eyes and long sandy blonde hair stay exactly the same::\n\nA long-sleeved sweater in white linen, high-waisted shorts in sky blue, mary janes in white and a white pendant on a short cord. She waits with her shoulders down, her right hand keeps a folded umbrella at her side, the second hand hangs from one finger.\n\nHer mouth stays shut with one corner tucked while her chin juts a little forward and her eyes cut sideways to the door.\n\nA loose railing missing a bolt out past her shoulder, a glass shelter by the road. Clear space above her hair stays unbroken.\n\nA shop pane throws a pale square in warm light climbing the brick. Sandy blonde and white set the palette, and her shoulder seam holds the one note. tasteful non-explicit framing, every garment stays fully in place and opaque.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
@@ -7171,14 +7171,14 @@ const ANIME_V73_WORKS = [
   {
     id: "KA-ASUNAG02",
     title: "아스나 카라 02 · 거실 · LoRA 0.5",
-    category: "아스나",
+    category: "아스나 (블루 아카이브)",
     shot: "upper",
     ratio: "2:3 (832×1248)",
     lora: "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
     tags: [
       "일반",
       "카라 애니메",
-      "아스나",
+      "아스나 (블루 아카이브)",
       "living room"
     ],
     body: "masterpiece, best quality, very aesthetic, 1girl, solo, asuna, blue archive, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nThree steps back, at chin height, squarely on, a 28mm lens; the top of her hair sits at the top of the frame and the middle of her thigh at the bottom, with the sofa back at her waist giving the lens its height.\n\nAn anime illustration of Asuna, a cheerful young woman with a round face, long sandy blonde hair with a soft fringe, bright blue eyes with an open curve, and a short summer scarf looped at her neck. A light slim frame with narrow shoulders. The short summer scarf looped at her neck is her own signature piece on every card. Her palette stays sandy blonde, white and sky blue. 1.2::a round face, bright blue eyes and long sandy blonde hair stay exactly the same::\n\nA wide-strapped tank top in sky blue linen, high-waisted shorts in sandy blonde, canvas shoes in white and a sandy blonde scrunchie around her wrist. She rests her back against the wall, one hand steadies a remote control, the second hand brushes dust from her knee.\n\nHer mouth softens at the corners; her chin swings away from the light; her eyes move across the floor.\n\nA living room with low sofa. A chair pulled out of line close to her hip. Bare wall keeps the top quiet.\n\nSoft daylight through the wide glass, and the spoon flashes on the saucer. Sky blue and sandy blonde carry the frame, and her wrist catches the light. tasteful non-explicit framing, every garment stays fully in place and opaque.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
@@ -7186,14 +7186,14 @@ const ANIME_V73_WORKS = [
   {
     id: "KA-ASUNAG03",
     title: "아스나 카라 03 · 들길 · LoRA 0.5",
-    category: "아스나",
+    category: "아스나 (블루 아카이브)",
     shot: "upper",
     ratio: "2:3 (832×1248)",
     lora: "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
     tags: [
       "일반",
       "카라 애니메",
-      "아스나",
+      "아스나 (블루 아카이브)",
       "meadow path"
     ],
     body: "masterpiece, best quality, very aesthetic, 1girl, solo, asuna, blue archive, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nJust beyond arm reach from knee height, angled up on a 35mm lens; the frame opens on the crown of her head and closes at the middle of her thigh, the trodden path at her feet carrying the lens height.\n\nAn anime illustration of Asuna, a cheerful young woman with a round face, long sandy blonde hair with a soft fringe, bright blue eyes with an open curve, and a short summer scarf looped at her neck. A light slim frame with narrow shoulders. The short summer scarf looped at her neck is her own signature piece on every card. Her palette stays sandy blonde, white and sky blue. 1.2::a round face, bright blue eyes and long sandy blonde hair stay exactly the same::\n\nAn open cardigan in sandy blonde linen, a tennis skirt in sky blue, ankle boots in sky blue and a sky blue ribbon in her hair. She steps down onto the lower level, her right hand lifts a bundle of cut stems into the light, her other hand hangs at her fingertips.\n\nHer mouth rests slightly open, chin lifts past the frame line, eyes hold the lens without flinching.\n\nA meadow path through tall grass — a fallen apple split open a few steps away. Nothing crowds the space above her.\n\nA stone goes slick with water in thin morning light and long shadows. Sky blue and sandy blonde set the palette, and her hair ribbon holds the one note. tasteful non-explicit framing, every garment stays fully in place and opaque.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
@@ -7201,14 +7201,14 @@ const ANIME_V73_WORKS = [
   {
     id: "KA-ASUNAG04",
     title: "아스나 카라 04 · 온실 · LoRA 0.5",
-    category: "아스나",
+    category: "아스나 (블루 아카이브)",
     shot: "full",
     ratio: "2:3 (832×1248)",
     lora: "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
     tags: [
       "일반",
       "카라 애니메",
-      "아스나",
+      "아스나 (블루 아카이브)",
       "greenhouse"
     ],
     body: "masterpiece, best quality, very aesthetic, 1girl, solo, asuna, blue archive, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nA step to her right level with her collarbone with a 24mm lens, framing from the top of her hair to both shoes and a strip of the wet gravel; the bench edge at her waist fixes the camera height.\n\nAn anime illustration of Asuna, a cheerful young woman with a round face, long sandy blonde hair with a soft fringe, bright blue eyes with an open curve, and a short summer scarf looped at her neck. A light slim frame with narrow shoulders. The short summer scarf looped at her neck is her own signature piece on every card. Her palette stays sandy blonde, white and sky blue. 1.2::a round face, bright blue eyes and long sandy blonde hair stay exactly the same::\n\nA relaxed tee in sky blue linen, cuffed jeans in sky blue, running shoes in white and a white scrunchie around her wrist. She crouches low on her heels, her right hand sets a clay pot down, the second hand stays tucked in her pocket.\n\nMouth lifts in a half smile, her chin settles low, and her eyes narrow against the light.\n\nA glass greenhouse dense with ferns, a scatter of pine cones at the frame edge. The upper frame is left to silence.\n\nSoft light and a cool wind edge. Light lands on a single blade. The frame holds white and sky blue; her belt picks up the brightest edge. tasteful non-explicit framing, every garment stays fully in place and opaque.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
@@ -7216,14 +7216,14 @@ const ANIME_V73_WORKS = [
   {
     id: "KA-ASUNAG05",
     title: "아스나 카라 05 · 절벽길 · LoRA 0.5",
-    category: "아스나",
+    category: "아스나 (블루 아카이브)",
     shot: "upper",
     ratio: "2:3 (832×1248)",
     lora: "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
     tags: [
       "일반",
       "카라 애니메",
-      "아스나",
+      "아스나 (블루 아카이브)",
       "cliff path"
     ],
     body: "masterpiece, best quality, very aesthetic, 1girl, solo, asuna, blue archive, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nAn arm length out from just above her brow, tilted down with a 50mm lens, framing from the crown of her head to the middle of her thigh; the open sky above fixes the camera height.\n\nAn anime illustration of Asuna, a cheerful young woman with a round face, long sandy blonde hair with a soft fringe, bright blue eyes with an open curve, and a short summer scarf looped at her neck. A light slim frame with narrow shoulders. The short summer scarf looped at her neck is her own signature piece on every card. Her palette stays sandy blonde, white and sky blue. 1.2::a round face, bright blue eyes and long sandy blonde hair stay exactly the same::\n\nA wide-strapped tank top in white linen, straight jeans in white, mary janes in sky blue and a sandy blonde wristband on one arm. She turns her shoulders away from the lens, her right hand carries a windbreaker tied at her waist against her hip, her left hand rests against the frame.\n\nHer mouth tenses once then eases while her chin is held high and her eyes fix on something small.\n\nA cairn of flat stones just past her shoulder, a cliff path above the sea. The wall runs plain to edge.\n\nSoft light and a cool wind edge. Wet leaves carry small highlights. The frame holds white and sandy blonde; her collar picks up the brightest edge. tasteful non-explicit framing, every garment stays fully in place and opaque.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
@@ -7231,14 +7231,14 @@ const ANIME_V73_WORKS = [
   {
     id: "KA-ASUNAG06",
     title: "아스나 카라 06 · 철교 인도 · LoRA 0.5",
-    category: "아스나",
+    category: "아스나 (블루 아카이브)",
     shot: "upper",
     ratio: "2:3 (832×1248)",
     lora: "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
     tags: [
       "일반",
       "카라 애니메",
-      "아스나",
+      "아스나 (블루 아카이브)",
       "footbridge"
     ],
     body: "masterpiece, best quality, very aesthetic, 1girl, solo, asuna, blue archive, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nTwo steps to her left, at eye level, an 85mm lens; the crown of her head sits at the top of the frame and the middle of her thigh at the bottom, with the mesh fence crossing at her shoulder giving the lens its height.\n\nAn anime illustration of Asuna, a cheerful young woman with a round face, long sandy blonde hair with a soft fringe, bright blue eyes with an open curve, and a short summer scarf looped at her neck. A light slim frame with narrow shoulders. The short summer scarf looped at her neck is her own signature piece on every card. Her palette stays sandy blonde, white and sky blue. 1.2::a round face, bright blue eyes and long sandy blonde hair stay exactly the same::\n\nA long-sleeved tee in sandy blonde linen, straight jeans in sky blue, sneakers in white and a white ribbon in her hair. She sits with her knees drawn in, one hand keeps a camera on a strap at her side, the second hand holds just below her collar.\n\nMouth relaxes into an easy line, her chin stays tucked down, and her eyes rest under lowered lashes.\n\nA steel footbridge over the tracks, a bicycle pump on the ground behind her heel. The ceiling runs out clean.\n\nLow gold across the stone, and the glass door doubles the street. Sky blue and white carry the frame, and her sleeve edge catches the light. tasteful non-explicit framing, every garment stays fully in place and opaque.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
@@ -7246,14 +7246,14 @@ const ANIME_V73_WORKS = [
   {
     id: "KA-ASUNAG07",
     title: "아스나 카라 07 · 호숫가 부두 · LoRA 0.5",
-    category: "아스나",
+    category: "아스나 (블루 아카이브)",
     shot: "full",
     ratio: "2:3 (832×1248)",
     lora: "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
     tags: [
       "일반",
       "카라 애니메",
-      "아스나",
+      "아스나 (블루 아카이브)",
       "lakeside dock"
     ],
     body: "masterpiece, best quality, very aesthetic, 1girl, solo, asuna, blue archive, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nA few paces away at eye level with a 28mm lens, framing from the top of her hair to both shoes and a strip of the dock planks; the mooring post at her hip fixes the camera height.\n\nAn anime illustration of Asuna, a cheerful young woman with a round face, long sandy blonde hair with a soft fringe, bright blue eyes with an open curve, and a short summer scarf looped at her neck. A light slim frame with narrow shoulders. The short summer scarf looped at her neck is her own signature piece on every card. Her palette stays sandy blonde, white and sky blue. 1.2::a round face, bright blue eyes and long sandy blonde hair stay exactly the same::\n\nA cropped tee in white linen, straight jeans in sandy blonde, running shoes in sandy blonde and a thin sandy blonde choker at her throat. She settles low on the edge, a hand carries a wool scarf against her hip, the second hand hangs loose at her side.\n\nHer mouth curves without showing teeth, chin eases back a touch, eyes rest on the middle distance.\n\nA lakeside dock of old planks — a fallen log with pale rings off to one side. The ceiling drops away out of sight.\n\nSoft light scattered by leaves, and wet leaves carry small highlights. White and sky blue carry the frame, and her shoe strap catches the light. tasteful non-explicit framing, every garment stays fully in place and opaque.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
@@ -7261,14 +7261,14 @@ const ANIME_V73_WORKS = [
   {
     id: "KA-ASUNAG08",
     title: "아스나 카라 08 · 빵집 · LoRA 0.5",
-    category: "아스나",
+    category: "아스나 (블루 아카이브)",
     shot: "upper",
     ratio: "2:3 (832×1248)",
     lora: "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
     tags: [
       "일반",
       "카라 애니메",
-      "아스나",
+      "아스나 (블루 아카이브)",
       "bakery"
     ],
     body: "masterpiece, best quality, very aesthetic, 1girl, solo, asuna, blue archive, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFive paces back, from knee height, angled up, a 50mm lens; the crown of her head sits at the top of the frame and a point just above her knees at the bottom, with the tiled step at her feet giving the lens its height.\n\nAn anime illustration of Asuna, a cheerful young woman with a round face, long sandy blonde hair with a soft fringe, bright blue eyes with an open curve, and a short summer scarf looped at her neck. A light slim frame with narrow shoulders. The short summer scarf looped at her neck is her own signature piece on every card. Her palette stays sandy blonde, white and sky blue. 1.2::a round face, bright blue eyes and long sandy blonde hair stay exactly the same::\n\nA cropped sweater in sandy blonde linen, loose shorts in white, canvas shoes in sky blue and a sandy blonde cap on her head. She sits sideways, knees together, her right hand sets a paper bag of rolls down, her other hand adjusts the cuff of her sleeve.\n\nHer mouth keeps a still level line while her chin drops toward her shoulder and her eyes hold steady and unreadable.\n\nA paper bag of pastries in the far corner, a bakery counter of bread trays. The upper quarter is left bare.\n\nThin daylight from a high pane. The sill paints a bright line. The frame holds sky blue and sandy blonde; the tie at her waist picks up the brightest edge. tasteful non-explicit framing, every garment stays fully in place and opaque.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
@@ -7276,14 +7276,14 @@ const ANIME_V73_WORKS = [
   {
     id: "KA-ASUNAG09",
     title: "아스나 카라 09 · 도서관 · LoRA 0.5",
-    category: "아스나",
+    category: "아스나 (블루 아카이브)",
     shot: "upper",
     ratio: "2:3 (832×1248)",
     lora: "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
     tags: [
       "일반",
       "카라 애니메",
-      "아스나",
+      "아스나 (블루 아카이브)",
       "library"
     ],
     body: "masterpiece, best quality, very aesthetic, 1girl, solo, asuna, blue archive, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nAn arm length out from just above her brow, tilted down on a 50mm lens; the frame opens on the crown of her head and closes at the middle of her thigh, the green lamps above the aisle carrying the lens height.\n\nAn anime illustration of Asuna, a cheerful young woman with a round face, long sandy blonde hair with a soft fringe, bright blue eyes with an open curve, and a short summer scarf looped at her neck. A light slim frame with narrow shoulders. The short summer scarf looped at her neck is her own signature piece on every card. Her palette stays sandy blonde, white and sky blue. 1.2::a round face, bright blue eyes and long sandy blonde hair stay exactly the same::\n\nA scoop-necked tank top in sandy blonde linen, cuffed shorts in white, flat boots in sandy blonde and a sandy blonde tote bag on one shoulder. She sits with her back to the wall, one hand lifts a hardback held open into the light, her other hand curls around the strap of her bag.\n\nHer mouth keeps a small frown; her chin points at the far door; her eyes drift toward the window bay.\n\nA reading room of oak tables. A chipped enamel jug near the far edge. The back plane stays flat and calm.\n\nSoft light from the open door, and the dark tea mirrors the room. Sandy blonde and white carry the frame, and her lapel catches the light. tasteful non-explicit framing, every garment stays fully in place and opaque.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."

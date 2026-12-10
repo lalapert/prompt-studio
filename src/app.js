@@ -111,6 +111,34 @@ const SECTIONS = {
 
 const WORK_STYLES = ["cinematic", "anime"];
 
+// ── 작품 도감(v93, 2026-12-10) ───────────────────────────────────────────────
+// 세린 부장 지시: 「80명+ 캐릭터가 평면으로 나열돼 찾기 어렵다. 작품별로 묶고, 작품 안에서
+// 캐릭터·상황/원작/전투/성인 태그로 바로 걸러라.」 그래서 카라 애니메 화면 위에 작품 → 캐릭터 →
+// 장면 태그 3단 탐색을 둔다. 색인은 `src/work-index.js`가 들고, 여기서는 그리기만 한다.
+// 「전체 작품」 보기는 state.section에 이 값을 넣어 쓴다(작품 목록 피커에는 넣지 않는다).
+const ALL_WORKS_SECTION = "work:__all__";
+
+function isWorkGallerySection(section = state.section) {
+  return section === ALL_WORKS_SECTION;
+}
+
+// 작품 도감을 쓰는 화면인가 — 카라 애니메(일반·성인)만. 업로드 3용도·화보·제작실은 제외.
+function showsWorkBrowser() {
+  return !isWallpaperPage() && !isUploadMenu() && WORK_STYLES.includes(state.style);
+}
+
+// 지금 화면에서 보이는 작품(카드가 한 장이라도 있는 작품).
+function getVisibleWorks(style = state.style, adult = state.adult) {
+  const works = adult ? ADULT_WORK_CATALOG : WORK_CATALOG;
+  return works.filter(work => (work[style] ?? []).length > 0);
+}
+
+function workTitleOfCard(item) {
+  if (isWorkGallerySection()) return item.workTitle ?? "";
+  const work = WORKS_BY_ID[state.section] ?? ADULT_WORKS_BY_ID[state.section];
+  return work?.title ?? "";
+}
+
 // 성인 카탈로그에만 있는 OC(v76). 일반 모드에서는 카드가 없으므로 메뉴에서 숨긴다.
 const ADULT_ONLY_SECTIONS = {
   semireal: ["gaon"],
@@ -145,6 +173,9 @@ mergeAnimeWorks(ADULT_WORK_CATALOG, ANIME_V75_ADULT_WORKS);
 // v73·v75와 같은 작품·캐릭터 밑에 이어 붙고, 생성기(v92)를 다시 돌려도 기존 배치는 지워지지 않는다.
 mergeAnimeWorks(WORK_CATALOG, ANIME_V92_WORKS);
 mergeAnimeWorks(ADULT_WORK_CATALOG, ANIME_V92_ADULT_WORKS);
+// v93(2026-12-10 세린 부장 지시): 원작 의상·배경·전투·애니 상황 확장 카드. v73·v75·v92와 같은 방식으로
+// 작품·캐릭터 밑에 이어 붙이고, 생성기를 다시 돌려도 기존 배치는 지워지지 않는다. 성인 카드는 없다.
+mergeAnimeWorks(WORK_CATALOG, ANIME_V93_WORKS);
 
 // ── 성인 OC(v76) 확장 카드 병합 ─────────────────────────────────────────────
 // 하리 님 지시(2026-12-09): 성인 OC 컷 대량 추가. 루나(@kimhwasu7)가 맡는 12명(세라·린·세나·아오·시온·
@@ -383,6 +414,13 @@ const state = {
   // X 업로드 화면의 두 축 — 화풍(1단)과 모델·캐릭터(2단). 화면을 열 때마다 초기화한다.
   xStyle: "semireal",
   xChar: "all",
+  // 작품 도감(v93) — 카라 애니메에서 고른 캐릭터·장면 태그, 작품 갤러리 접기 여부.
+  // 작품(state.section)을 바꾸면 캐릭터·태그를 초기화한다. X 업로드의 작품 묶음 필터는 xWork.
+  workChar: "all",
+  workKind: "all",
+  workGalleryOpen: true,
+  lastWorkSection: null,
+  xWork: "all",
   search: "",
   lastRandomPromptId: null,
   customModels: [],
@@ -490,7 +528,7 @@ const X_CHAR_KOREAN = {
   surtr: "수르트", texas: "텍사스", aqua: "아쿠아", darkness: "다크니스", wiz: "위즈", yunyun: "융융",
   "violet-evergarden": "바이올렛", "gotoh-hitori": "고토 히토리", "nishikigi-chisato": "니시키기 치사토",
   maomao: "마오마오", "kugisaki-nobara": "쿠기사키 노바라", "zen-in-maki": "젠인 마키",
-  "niijima-makoto": "니지마 마코토", "asuna-sao": "아스나 (SAO)", "asuna-blue-archive": "아스나 (블루 아카이브)", asuna: "아스나",
+  "niijima-makoto": "니지마 마코토", "asuna-sao": "아스나 (SAO)", "asuna-blue-archive": "아스나 (블루 아카이브)", asuna: "아스나 (블루 아카이브)",
   "zero-two": "제로투", "jeanne-d-arc-alter": "잔느 얼터", "katsuragi-misato": "미사토",
   shiroko: "시로코", "hoshino-blue-archive": "호시노 (블루 아카이브)", "misono-mika": "미카", aris: "아리스",
   "asuma-toki": "토키", "hayase-yuuka": "유우카", "tsukatsuki-rio": "리오",
@@ -507,7 +545,9 @@ const X_CHAR_ALIASES = {
   yor: "yor-forger", jane: "jane-doe", n2b: "2b", ai: "hoshino-ai", hoshino: "hoshino-blue-archive",
   "aerith-gainsborough": "aerith", "jeanne-d-arc": "jeanne-d-arc-alter",
   raiden: "raiden-shogun", arle: "arlecchino", misato: "katsuragi-misato", tifa: "tifa-lockhart",
-  fubuki: "fubuki-one-punch-man", "shinobu-kocho": "kochou-shinobu", jeanne: "jeanne-d-arc-alter"
+  fubuki: "fubuki-one-punch-man", "shinobu-kocho": "kochou-shinobu", jeanne: "jeanne-d-arc-alter",
+  // 아스나는 작품이 다르다 — 블루 아카이브와 SAO를 한 키로 묶지 않는다(v93).
+  asuna: "asuna-blue-archive"
 };
 
 function xSlug(text) {
@@ -522,7 +562,67 @@ function xAnimeCharacterKey(card) {
   const tag = body.match(/1girl, solo, ([^,]+)/);
   const raw = (nl ? nl[1] : tag ? tag[1] : "").split(" from ")[0];
   const key = xSlug(raw);
+  // 아스나는 블루 아카이브와 SAO 두 사람이다. 카드 본문의 작품 표기(`asuna \\(sao\\)`,
+  // `asuna, blue archive`)로 갈라서, X 화면에서도 한 이름으로 섞이지 않게 한다(v93).
+  if (key === "asuna" || key === "asuna-blue-archive" || key === "asuna-sao") {
+    if (/\bsao\b|sword art online/i.test(body)) return "asuna-sao";
+    return "asuna-blue-archive";
+  }
   return X_CHAR_ALIASES[key] ?? (key || "others");
+}
+
+// X 화면의 캐릭터 → 작품. 80명+ 캐릭터를 작품 묶음으로 먼저 좁히는 데 쓴다(v93).
+// 작품 색인(WORK_INDEX)의 캐릭터 태그를 X 키 규칙(xSlug + 별칭)으로 옮겨 만든다.
+let xCharWorkIndex = null;
+function getXCharWorkIndex() {
+  if (xCharWorkIndex) return xCharWorkIndex;
+  const map = new Map();
+  for (const work of WORK_INDEX) {
+    for (const character of work.characters) {
+      if (character.key === "others") continue;
+      const slug = xSlug(character.key);
+      const key = slug === "asuna" ? "asuna-blue-archive" : (X_CHAR_ALIASES[slug] ?? slug);
+      map.set(key, { work: work.title, type: work.type });
+    }
+  }
+  xCharWorkIndex = map;
+  return map;
+}
+
+function xWorkOfCharacter(key) {
+  return getXCharWorkIndex().get(key)?.work ?? "자체 OC·기타";
+}
+
+function selectXWork(work) {
+  state.xWork = state.xWork === work ? "all" : work;
+  if (state.xChar !== "all" && state.xWork !== "all" && xWorkOfCharacter(state.xChar) !== state.xWork) {
+    state.xChar = "all";
+  }
+  renderAll();
+}
+
+function renderXWorkRow() {
+  const row = document.getElementById("nav-x-work-row");
+  const picker = document.getElementById("x-work-picker");
+  if (!row || !picker) return;
+  const show = isXMenu() && state.xStyle === "anime";
+  row.hidden = !show;
+  if (!show) {
+    picker.innerHTML = "";
+    return;
+  }
+  const counts = new Map();
+  for (const character of getXCharacterList({ ignoreWork: true })) {
+    const work = xWorkOfCharacter(character.id);
+    counts.set(work, (counts.get(work) ?? 0) + character.count);
+  }
+  const works = [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "ko"));
+  const total = [...counts.values()].reduce((sum, count) => sum + count, 0);
+  const chips = [
+    `<button type="button" data-x-work="all" aria-pressed="${state.xWork === 'all'}" onclick="selectXWork('all')" class="min-h-9 rounded-xl border px-3 py-1.5 text-left text-xs font-semibold transition ${state.xWork === 'all' ? 'border-rose-500/70 bg-rose-600/30 text-white' : 'border-white/10 bg-surface-950 text-slate-300 hover:bg-surface-800 hover:text-white'}">전체 작품 (${total})</button>`,
+    ...works.map(([work, count]) => `<button type="button" data-x-work="${escapeHtml(work)}" aria-pressed="${state.xWork === work}" onclick="selectXWork('${escapeHtml(work)}')" class="min-h-9 rounded-xl border px-3 py-1.5 text-left text-xs font-semibold transition ${state.xWork === work ? 'border-rose-500/70 bg-rose-600/30 text-white' : 'border-white/10 bg-surface-950 text-slate-300 hover:bg-surface-800 hover:text-white'}">${escapeHtml(work)} (${count})</button>`)
+  ];
+  picker.innerHTML = chips.join("");
 }
 
 function xCharacterLabel(key) {
@@ -587,15 +687,21 @@ function getXStyleCounts() {
 }
 
 // 지금 화풍에서 고를 수 있는 모델·캐릭터 — 처음 나온 순서를 그대로 쓴다.
-function getXCharacterList() {
+function getXCharacterList(options = {}) {
   const counts = new Map();
   for (const { key } of getXRows()) counts.set(key, (counts.get(key) ?? 0) + 1);
-  return [...counts.entries()].map(([id, count]) => ({ id, label: xCharacterLabel(id), count }));
+  const list = [...counts.entries()].map(([id, count]) => ({ id, label: xCharacterLabel(id), count }));
+  // 작품 묶음을 고르면 그 작품 캐릭터만 남긴다(v93). 전체 집계(counts)는 그대로 쓴다.
+  if (!options.ignoreWork && state.xStyle === "anime" && state.xWork !== "all") {
+    return list.filter(character => xWorkOfCharacter(character.id) === state.xWork);
+  }
+  return list;
 }
 
 function selectXStyle(id) {
   state.xStyle = id;
   state.xChar = "all";
+  state.xWork = "all";
   state.filter = "all";
   // 화풍을 바꾸면 상단 배지·설명·컷 수도 함께 갱신한다.
   renderAll();
@@ -777,6 +883,235 @@ function renderXGroupHeader(group) {
   `;
 }
 
+// ── 작품 도감 그리기 (v93) ────────────────────────────────────────────────────
+let workBrowserCache = { key: "", rows: [] };
+
+function getWorkBrowserRows() {
+  const cacheKey = `${state.style}|${state.adult}`;
+  if (workBrowserCache.key === cacheKey) return workBrowserCache.rows;
+  const rows = getVisibleWorks().map(work => {
+    const cards = work[state.style] ?? [];
+    const counts = workCharacterCounts(work.title, cards);
+    const kinds = { original: 0, battle: 0, story: 0, daily: 0 };
+    for (const card of cards) for (const kind of sceneKindsOfCard(card)) kinds[kind] = (kinds[kind] ?? 0) + 1;
+    const characters = [...counts.entries()]
+      .map(([key, count]) => ({ key, count, label: characterLabelOf(work.title, key) }))
+      .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label, "ko"));
+    return {
+      title: work.title,
+      entry: workIndexEntry(work.title),
+      total: cards.length,
+      characters,
+      characterCount: characters.filter(character => character.key !== "others").length,
+      kinds,
+      adult: cards.filter(isAdultRated).length
+    };
+  });
+  workBrowserCache = { key: cacheKey, rows };
+  return rows;
+}
+
+function selectWorkChar(key) {
+  state.workChar = state.workChar === key ? "all" : key;
+  renderWorkBrowser();
+  renderPrompts();
+  renderFilters();
+}
+
+function selectWorkKind(kind) {
+  state.workKind = state.workKind === kind ? "all" : kind;
+  renderWorkBrowser();
+  renderPrompts();
+  renderFilters();
+}
+
+function toggleWorkGallery() {
+  state.workGalleryOpen = !state.workGalleryOpen;
+  renderWorkBrowser();
+}
+
+function selectAllWorks() {
+  if (isWorkGallerySection()) {
+    // 돌아갈 작품: 이전에 보던 작품이 있으면 그 작품, 없으면 첫 작품.
+    const fallback = state.lastWorkSection && getVisibleWorks().some(work => workId(work.title) === state.lastWorkSection)
+      ? state.lastWorkSection
+      : workId(getVisibleWorks()[0]?.title ?? "");
+    state.section = fallback;
+  } else {
+    state.lastWorkSection = state.section;
+    state.section = ALL_WORKS_SECTION;
+  }
+  state.workChar = "all";
+  state.workKind = "all";
+  state.filter = "all";
+  renderAll();
+  window.scrollTo({ top: 0 });
+}
+
+function renderWorkBrowser() {
+  const panel = document.getElementById("work-browser");
+  if (!panel) return;
+  if (!showsWorkBrowser()) {
+    panel.hidden = true;
+    return;
+  }
+  panel.hidden = false;
+  const rows = getWorkBrowserRows();
+  const allView = isWorkGallerySection();
+  const stat = document.getElementById("work-browser-stat");
+  const totalCards = rows.reduce((sum, row) => sum + row.total, 0);
+  const characterTotal = rows.reduce((sum, row) => sum + row.characterCount, 0);
+  if (stat) stat.textContent = `${rows.length}작품 · ${characterTotal}캐릭터 · ${totalCards}컷`;
+  const desc = document.getElementById("work-browser-desc");
+  if (desc) {
+    desc.textContent = allView
+      ? "모든 작품을 한 번에 작품별로 펼칩니다. 작품 카드를 누르면 그 작품만 봅니다."
+      : "작품 카드를 누르면 그 작품만 보고, 아래 캐릭터·장면 태그로 바로 좁혀집니다.";
+  }
+  const toggle = document.getElementById("work-browser-toggle");
+  if (toggle) {
+    toggle.setAttribute("aria-pressed", String(state.workGalleryOpen));
+    toggle.textContent = state.workGalleryOpen ? "작품 도감 접기" : "작품 도감 펼치기";
+  }
+  const allButton = document.getElementById("work-all-btn");
+  if (allButton) {
+    allButton.setAttribute("aria-pressed", String(allView));
+    allButton.textContent = allView ? "작품 하나로 돌아가기" : "전체 작품 모아 보기";
+  }
+
+  const grid = document.getElementById("work-browser-grid");
+  if (grid) {
+    grid.hidden = !state.workGalleryOpen;
+    grid.innerHTML = rows.map(row => {
+      const active = !allView && state.section === workId(row.title);
+      const chips = row.characters.filter(character => character.key !== "others").slice(0, 4)
+        .map(character => `<span class="rounded bg-surface-950/80 px-1 py-0.5 text-[9.5px] text-slate-400">${escapeHtml(character.label)}</span>`)
+        .join("");
+      const more = row.characterCount > 4
+        ? `<span class="rounded bg-surface-950/80 px-1 py-0.5 text-[9.5px] text-slate-500">+${row.characterCount - 4}</span>`
+        : "";
+      return `
+        <button type="button" data-work-card="${escapeHtml(workId(row.title))}" aria-pressed="${active}" onclick="selectSection('${state.style}', '${escapeHtml(workId(row.title))}')"
+          class="min-w-0 rounded-xl border px-2.5 py-2 text-left transition ${active ? 'border-indigo-400/70 bg-indigo-600/20' : 'border-white/10 bg-surface-950 hover:border-white/25 hover:bg-surface-850'}">
+          <div class="flex items-center justify-between gap-1">
+            <span class="rounded bg-surface-900 px-1 py-0.5 text-[9.5px] font-bold ${row.entry?.type === '게임' ? 'text-sky-300' : 'text-fuchsia-300'}">${escapeHtml(row.entry?.type ?? '작품')}</span>
+            <span class="shrink-0 text-[9.5px] text-slate-500">${row.total}컷</span>
+          </div>
+          <div class="mt-1 truncate text-[12px] font-bold ${active ? 'text-white' : 'text-slate-200'}">${escapeHtml(row.title)}</div>
+          <div class="mt-0.5 text-[9.5px] leading-relaxed text-slate-500">캐릭터 ${row.characterCount} · 원작 ${row.kinds.original} · 전투 ${row.kinds.battle} · 성인 ${row.adult}</div>
+          <div class="mt-1 flex flex-wrap gap-1">${chips}${more}</div>
+        </button>`;
+    }).join("");
+  }
+
+  // 캐릭터 줄 — 작품 하나를 골랐을 때만. 「전체 작품」에서는 작품 카드가 그 역할을 한다.
+  const charRow = document.getElementById("work-character-row");
+  const kindRow = document.getElementById("work-kind-row");
+  const list = allView ? [] : getCurrentPrompts();
+  const charCounts = new Map();
+  for (const item of list) {
+    const key = characterKeyOfCard(workTitleOfCard(item), item);
+    charCounts.set(key, (charCounts.get(key) ?? 0) + 1);
+  }
+  if (charRow) {
+    const characters = [...charCounts.entries()]
+      .map(([key, count]) => ({ key, count, label: characterLabelOf(workTitleOfCard(list[0] ?? {}), key) }))
+      .filter(character => character.count > 0)
+      .sort((a, b) => (a.key === "others") - (b.key === "others") || b.count - a.count);
+    charRow.hidden = allView || characters.length === 0;
+    charRow.classList.toggle("hidden", charRow.hidden);
+    charRow.classList.toggle("flex", !charRow.hidden);
+    charRow.innerHTML = charRow.hidden ? "" : [
+      `<span class="shrink-0 text-[10.5px] font-semibold text-slate-500">캐릭터</span>`,
+      `<button type="button" data-char-chip="all" aria-pressed="${state.workChar === 'all'}" onclick="selectWorkChar('all')"
+        class="rounded-lg border px-2 py-0.5 text-[11px] font-semibold transition ${state.workChar === 'all' ? 'border-indigo-400/70 bg-indigo-600/30 text-white' : 'border-white/10 bg-surface-950 text-slate-300 hover:bg-surface-800 hover:text-white'}">전체 캐릭터 (${list.length})</button>`,
+      ...characters.map(character => `<button type="button" data-char-chip="${escapeHtml(character.key)}" aria-pressed="${state.workChar === character.key}" onclick="selectWorkChar('${escapeHtml(character.key)}')"
+        class="rounded-lg border px-2 py-0.5 text-[11px] font-semibold transition ${state.workChar === character.key ? 'border-indigo-400/70 bg-indigo-600/30 text-white' : 'border-white/10 bg-surface-950 text-slate-300 hover:bg-surface-800 hover:text-white'}">${escapeHtml(character.label)} (${character.count})</button>`)
+    ].join("");
+  }
+  if (kindRow) {
+    // 장면 태그는 캐릭터 좁힘과 별개로 센다 — 성인은 연령 표식이라 따로 둔다.
+    const basis = list.length ? list.filter(item => state.workChar === "all" || characterKeyOfCard(workTitleOfCard(item), item) === state.workChar) : [];
+    const kindCounts = new Map(WORK_SCENE_KINDS.map(kind => [kind.id, 0]));
+    for (const item of basis) for (const kind of sceneKindsOfCard(item)) kindCounts.set(kind, (kindCounts.get(kind) ?? 0) + 1);
+    const adultCount = basis.filter(isAdultRated).length;
+    const chips = WORK_SCENE_KINDS.filter(kind => kind.id === "all" || kindCounts.get(kind.id) > 0)
+      .map(kind => {
+        const active = state.workKind === kind.id;
+        const count = kind.id === "all" ? basis.length : kindCounts.get(kind.id);
+        return `<button type="button" data-kind-chip="${kind.id}" aria-pressed="${active}" onclick="selectWorkKind('${kind.id}')"
+          class="rounded-lg border px-2 py-0.5 text-[11px] font-semibold transition ${active ? 'border-amber-400/70 bg-amber-500/25 text-white' : 'border-white/10 bg-surface-950 text-slate-300 hover:bg-surface-800 hover:text-white'}">${escapeHtml(kind.label)} (${count})</button>`;
+      });
+    if (adultCount) {
+      chips.push(`<button type="button" data-kind-chip="adult" aria-pressed="${state.workKind === 'adult'}" onclick="selectWorkKind('adult')"
+        class="rounded-lg border px-2 py-0.5 text-[11px] font-semibold transition ${state.workKind === 'adult' ? 'border-rose-400/70 bg-rose-600/30 text-white' : 'border-white/10 bg-surface-950 text-slate-300 hover:bg-surface-800 hover:text-white'}">🔞 성인 (${adultCount})</button>`);
+    }
+    kindRow.hidden = basis.length === 0;
+    kindRow.classList.toggle("hidden", kindRow.hidden);
+    kindRow.classList.toggle("flex", !kindRow.hidden);
+    kindRow.innerHTML = kindRow.hidden ? "" : [
+      `<span class="shrink-0 text-[10.5px] font-semibold text-slate-500">장면</span>`,
+      ...chips
+    ].join("");
+  }
+}
+
+// 「전체 작품 모아 보기」 — 카드 목록을 작품별로 나눈 블록.
+function groupWorkPrompts(list) {
+  if (!isWorkGallerySection()) return null;
+  const order = [];
+  const map = new Map();
+  for (const item of list) {
+    const title = item.workTitle ?? "";
+    if (!map.has(title)) {
+      map.set(title, []);
+      order.push(title);
+    }
+    map.get(title).push(item);
+  }
+  if (order.length <= 1) return null;
+  return order.map(title => ({
+    id: workId(title),
+    label: title,
+    count: map.get(title).length,
+    note: `${map.get(title).filter(isAdultRated).length}성인 · ${map.get(title).filter(item => sceneKindsOfCard(item).includes('original')).length}원작 · ${map.get(title).filter(item => sceneKindsOfCard(item).includes('battle')).length}전투`,
+    items: map.get(title)
+  }));
+}
+
+function renderWorkGroupHeader(group) {
+  return `
+    <div data-work-header="${escapeHtml(group.id)}" class="col-span-full mt-2 flex flex-wrap items-end justify-between gap-2 border-b border-indigo-400/20 pb-2">
+      <h3 class="flex flex-wrap items-center gap-2 text-sm font-bold text-white">
+        <span class="rounded-md border border-indigo-500/30 bg-indigo-500/15 px-1.5 py-0.5 text-[10px] font-bold text-indigo-300">작품</span>
+        <span data-work-title>${escapeHtml(group.label)}</span>
+        <span class="font-semibold text-slate-400">· ${group.count}컷</span>
+        <span class="text-[10px] font-normal text-slate-500">${escapeHtml(group.note)}</span>
+      </h3>
+      <button type="button" onclick="selectSection('${state.style}', '${escapeHtml(group.id)}')" class="rounded-xl border border-white/10 bg-surface-900 px-2.5 py-1 text-[11px] font-semibold text-slate-300 transition hover:bg-surface-800 hover:text-white">작품만 보기</button>
+    </div>`;
+}
+
+// 카라 애니메 LoRA 배지 — 카드 메타(`lora` 또는 제목)의 LoRA 강도를 그대로 읽는다(v93).
+// v92 성인 카드 12장은 마스터피스 1.0 + 멜랑콜리 0.5 조합이라 `LoRA 1.0`으로 표시된다.
+function animeLoraBadge(item) {
+  const text = `${item?.lora ?? " "} ${item?.title ?? " "}`;
+  const match = text.match(/LoRA\s*(\d+\.\d+)/i);
+  return match ? `LoRA ${match[1]}` : "LoRA 0.5";
+}
+
+// 카드에 붙는 캐릭터 배지 — 작품 안에서 누구 컷인지 바로 보이게.
+function workCharacterBadge(item) {
+  const title = workTitleOfCard(item);
+  if (!title) return "";
+  const key = characterKeyOfCard(title, item);
+  const label = characterLabelOf(title, key);
+  const tone = key === "others"
+    ? "border-white/10 bg-surface-800 text-slate-400"
+    : "border-indigo-500/30 bg-indigo-500/15 text-indigo-200";
+  return `<span data-character-badge="${escapeHtml(key)}" class="rounded-md border ${tone} px-1.5 py-0.5 text-[10px] font-bold">${escapeHtml(label)}</span>`;
+}
+
 function getUploadSections() {
   const sections = {};
   for (const id of Object.keys(UPLOAD_PROMPT_CATALOG)) {
@@ -886,6 +1221,11 @@ function selectStyle(style) {
 }
 
 function selectSection(style, section) {
+  if (style !== state.style || section !== state.section) {
+    state.workChar = "all";
+    state.workKind = "all";
+  }
+  if (section !== ALL_WORKS_SECTION) state.lastWorkSection = section;
   state.style = style;
   state.section = section;
   state.filter = "all";
@@ -1046,6 +1386,14 @@ function toggleMobileSidebar(force) {
 function getPrompts(style, section) {
   if (isWallpaperPage()) return getWallpaperPrompts(style, section);
   if (style === "upload") return getUploadPrompts(section);
+  // 작품 도감 「전체 작품 모아 보기」 — 모든 작품 카드를 작품 이름표와 함께 한 줄로 폅니다.
+  if (section === ALL_WORKS_SECTION) {
+    const works = state.adult ? ADULT_WORK_CATALOG : WORK_CATALOG;
+    return works.flatMap(work => (work[style] ?? []).map(card => {
+      card.workTitle = work.title;
+      return card;
+    }));
+  }
   const target = style === "semireal" && !Object.hasOwn(SECTIONS[style], section) ? "sera" : section;
   const userAdded = state.customPrompts.filter(prompt =>
     prompt.style === style && prompt.target === target && !!prompt.adult === state.adult);
@@ -1265,8 +1613,11 @@ function renderNavigation(sections) {
     const targets = [["all", `전체 캐릭터 (${chars.reduce((sum, char) => sum + char.count, 0)})`],
       ...chars.map(char => [char.id, `${char.label} (${char.count})`])];
     renderPicker("actor-picker", targets, state.xChar, selectXCharacter, true);
+    renderXWorkRow();
     return;
   }
+  const xWorkRow = document.getElementById("nav-x-work-row");
+  if (xWorkRow) xWorkRow.hidden = true;
   const styles = getVisibleStyles().map(id => [id, STYLE_RECIPES[id].label]);
   const targets = Object.entries(sections).map(([id, target]) => [id, target.title]);
   if (style === "semireal") {
@@ -1346,6 +1697,33 @@ function renderWallpaperHeader(section) {
 function renderHeaderAndRecipe(section) {
   if (isWallpaperPage()) return renderWallpaperHeader(section);
   if (isXMenu()) return renderXHeader(section);
+  if (isWorkGallerySection() && showsWorkBrowser()) {
+    const recipe = getActiveRecipe();
+    const badge = document.getElementById("active-style-badge");
+    badge.textContent = `${recipe.label} · 전체 작품`;
+    badge.className = "rounded-md bg-indigo-500/15 border border-indigo-500/30 px-2 py-0.5 text-[11px] font-bold text-indigo-300";
+    const cards = getCurrentPrompts();
+    document.getElementById("active-section-title").textContent = "전체 작품 모아 보기";
+    const description = document.getElementById("active-section-desc");
+    const adult = cards.filter(isAdultRated).length;
+    description.textContent = `${getVisibleWorks().length}작품 ${cards.length}컷 (성인 ${adult}) · 작품별로 묶어서 보여 줍니다. 카드를 누르기 전에 작품·캐릭터·장면 태그로 좁혀 보세요.`;
+    description.hidden = false;
+    document.getElementById("mobile-active-label").textContent = `${recipe.label} · 전체 작품`;
+    document.getElementById("recipe-enhance-badge").hidden = true;
+    const switchBanner = document.getElementById("anime-switch-banner");
+    if (switchBanner) switchBanner.hidden = state.style !== "anime";
+    document.getElementById("recipe-title").innerHTML = `<span class="h-2 w-2 rounded-full bg-indigo-500"></span> ${recipe.title}`;
+    document.getElementById("recipe-grid").innerHTML = recipe.items.map(it => `
+      <div class="rounded-xl bg-surface-850 border border-white/5 px-3 py-2">
+        <div class="text-[10px] text-slate-400">${it.k}</div>
+        <div class="text-xs font-medium text-slate-100 mt-0.5 break-all">${it.v}</div>
+      </div>
+    `).join("");
+    document.getElementById("recipe-tip").textContent = recipe.tip;
+    document.getElementById("recipe-negative").hidden = !recipe.negative;
+    document.getElementById("recipe-negative-text").textContent = recipe.negative ?? "";
+    return;
+  }
   const isSemi = state.style === "semireal" || state.style === "korean" || state.style === "insta";
   const recipe = getActiveRecipe();
   const badge = document.getElementById("active-style-badge");
@@ -1411,7 +1789,10 @@ function renderWallpaperFilters() {
 function renderFilters() {
   if (isWallpaperPage()) return renderWallpaperFilters();
   const list = getCurrentPrompts();
-  const cats = [...new Set(list.map(i => categoryLabel(i.category)))].filter(Boolean);
+  // 「전체 작품」에서는 작품 수만큼 카테고리가 쏟아지므로, 장면 알약은 작품 도감의 장면 줄에 맡긴다.
+  const cats = isWorkGallerySection()
+    ? []
+    : [...new Set(list.map(i => categoryLabel(i.category)))].filter(Boolean);
   const shots = new Set(list.map(item => item.shot));
   // v92: 원작 재현(원작 의상·배경·전투) 카드를 한 번에 골라 보는 알약을 더한다.
   const tagPills = ["유혹구도", "행위묘사", "원작 재현"].map(tag => {
@@ -1457,7 +1838,18 @@ function clearSearch() { document.getElementById("search-input").value = ""; han
 function getFilteredPrompts() {
   const list = getCurrentPrompts();
   const onlyUnchecked = document.getElementById("only-unchecked").checked;
+  const workFilterOn = showsWorkBrowser() && (state.workChar !== "all" || state.workKind !== "all");
   return list.filter(item => {
+    // 작품 도감(v93) — 고른 캐릭터·장면 태그로 좁힌다.
+    if (workFilterOn) {
+      const title = workTitleOfCard(item);
+      if (state.workChar !== "all" && characterKeyOfCard(title, item) !== state.workChar) return false;
+      if (state.workKind === "adult") {
+        if (!isAdultRated(item)) return false;
+      } else if (state.workKind !== "all" && !sceneKindsOfCard(item).includes(state.workKind)) {
+        return false;
+      }
+    }
     if (isWallpaperPage()) {
       if (state.filter.startsWith("purpose:") && state.filter !== "purpose:all" && item.purpose !== state.filter.slice(8)) return false;
       if (state.filter === "rate:adult" && !isAdultRated(item)) return false;
@@ -1673,10 +2065,13 @@ function renderPrompts() {
     return;
   }
 
-  const blocks = groupUploadPrompts(list);
+  const uploadBlocks = groupUploadPrompts(list);
   const header = isXMenu() ? renderXGroupHeader : renderUploadGroupHeader;
+  const workBlocks = uploadBlocks ? null : groupWorkPrompts(list);
+  const blocks = uploadBlocks ?? workBlocks;
+  const blockHeader = uploadBlocks ? header : renderWorkGroupHeader;
   grid.innerHTML = blocks
-    ? blocks.map(block => `${header(block)}${block.items.map(renderPromptCard).join("")}`).join("")
+    ? blocks.map(block => `${blockHeader(block)}${block.items.map(renderPromptCard).join("")}`).join("")
     : list.map(renderPromptCard).join("");
 }
 
@@ -1698,7 +2093,8 @@ function renderPromptCard(item) {
               <div class="flex flex-wrap items-center gap-1.5 mb-1">
                 <span class="font-mono text-[11px] font-bold text-slate-400">${escapeHtml(item.id)}</span>
                 ${uploadGroupBadge(item)}
-                ${state.style === "anime" || (isXMenu() && state.xStyle === "anime") ? `<span class="rounded-md border border-indigo-500/30 bg-indigo-500/15 px-1.5 py-0.5 text-[10px] font-bold text-indigo-200">카라 애니메 · LoRA 0.5</span>` : ""}
+                ${showsWorkBrowser() ? workCharacterBadge(item) : ""}
+                ${state.style === "anime" || (isXMenu() && state.xStyle === "anime") ? `<span data-lora-badge="${escapeHtml(animeLoraBadge(item))}" class="rounded-md border border-indigo-500/30 bg-indigo-500/15 px-1.5 py-0.5 text-[10px] font-bold text-indigo-200">카라 애니메 · ${escapeHtml(animeLoraBadge(item))}</span>` : ""}
                 ${item.isCustom ? `<span class="rounded bg-fuchsia-500/20 px-1.5 py-0.5 text-[10px] font-bold text-fuchsia-300">직접 추가</span>` : ""}
                 ${isAdultRated(item) ? `<span data-rate-badge="성인" class="rounded-md bg-rose-500/20 border border-rose-500/40 px-1.5 py-0.5 text-[10px] font-bold text-rose-200">🔞 성인</span>` : ""}
                 ${!isAdultRated(item) && isSeventeenRated(item) ? `<span data-rate-badge="17+" class="rounded-md bg-orange-500/20 border border-orange-500/40 px-1.5 py-0.5 text-[10px] font-bold text-orange-200">17+</span>` : ""}
@@ -3162,7 +3558,8 @@ function renderAll() {
   const { style } = state;
   const sections = getSections(style);
   const isCustomModel = !isWallpaperPage() && style === "semireal" && state.customModels.some(model => model.id === state.section);
-  if (!Object.hasOwn(sections, state.section) && !isCustomModel) {
+  const isAllWorks = showsWorkBrowser() && isWorkGallerySection();
+  if (!Object.hasOwn(sections, state.section) && !isCustomModel && !isAllWorks) {
     state.section = Object.keys(sections)[0];
     state.filter = "all";
   }
@@ -3171,6 +3568,7 @@ function renderAll() {
   renderAdultToggle();
   renderNavigation(sections);
   renderHeaderAndRecipe(sections[state.section]);
+  renderWorkBrowser();
   renderFilters();
   updateProgress();
   renderPrompts();
