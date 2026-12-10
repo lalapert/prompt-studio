@@ -55,7 +55,7 @@ const SEMI_HEAD = "NijiSIS, semi-realistic anime fashion editorial of ";
 const SEMI_TAIL = "masterpiece, very aesthetic, zidiusArt.";
 const ROFAN_HEAD = "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, ";
 const ROFAN_TAIL = "soft rofan manhwa rendering with warm gradient tones, clean expressive linework";
-const LINE_HEAD = "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights";
+const LINE_HEAD = "masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, crisp clean black ink lineart with sharp delicate contours and detailed eyelashes, clean flat cel shading with crisp sunlit diagonal shadows and subtle hair tone gradations";
 const PRETTY_HEAD = "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color";
 const COLOR_HEAD = "Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background.";
 const COLOR_TAIL = "loose colored pencil contour lines with visible paper grain and soft graphite shading.";
@@ -2366,7 +2366,7 @@ holding her full figure with the hoop and the chain fence above her head and bot
 
 Cold floodlight from the pole, magenta city glow beyond the fence. ${X_LOCK} no text,
 
-limited pop-art palette with explosive cobalt-blue accents. ${X_PROP}`,
+quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear cobalt-blue accent on eyes, nails, and focal props, clean sunlit atmosphere. ${X_PROP}`,
     "description": "아오의 카라선화 전신입니다. 굵은 검은 선과 흰 하이라이트가 이 화풍의 핵심이라, 코발트 한 색만 남기고 나머지는 무채색으로 적었습니다. 골대와 철망이 위쪽 여백을 채워 세로 화면이 빕니다."
   },
   {
@@ -2384,7 +2384,7 @@ The camera is below her on the next flight, tilted up, framing her head,
 
 shoulders and hip with the gallery's white wall and a hanging canvas behind.
 
-Cool skylight from the atrium, one cobalt wall panel. no text, limited pop-art palette with explosive cobalt-blue accents. ${X_PROP}`,
+Cool skylight from the atrium, one cobalt wall panel. no text, quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear cobalt-blue accent on eyes, nails, and focal props, clean sunlit atmosphere. ${X_PROP}`,
     "description": "아오의 17+ 컷(L4)입니다. 백리스 톱은 앞판이 가슴을 완전히 덮는다고 못 박고, 로우앵글로 계단과 다리의 원근을 살렸습니다. 흰 벽면이 굵은 선을 또렷하게 받쳐 줍니다."
   },
   {
@@ -2402,7 +2402,7 @@ Her shoulders are squared to the lens and her eyes stay level while rain streaks
 
 The camera is across the pavement at her eye height, framing her from the crown to the coat hem, with the shelter frame and a lit timetable behind her. Cold white shelter light from above, a warm passing van in the wet street. ${X_LOCK} no text,
 
-limited pop-art palette with explosive ice-blue accents.`,
+quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear ice-cyan accent on eyes, nails, and focal props, clean sunlit atmosphere.`,
     "description": "시온의 카라선화 상반신입니다. 접은 우산을 앞에 모아 쥐게 해 손이 단정하게 겹치고, 유리에 걸린 빗줄기가 배경의 글자를 지워 줍니다. 아이스 시안 한 색만 남깁니다."
   },
   {
@@ -2419,7 +2419,7 @@ The camera is at the far end of the tub at her eye height,
 
 with her crown and the waterline as the two edges and the brass tap and a folded robe behind her.
 
-Warm sconce light on the tiles, cool light from the frosted pane. no text, limited pop-art palette with explosive ice-blue accents.`,
+Warm sconce light on the tiles, cool light from the frosted pane. no text, quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear ice-cyan accent on eyes, nails, and focal props, clean sunlit atmosphere.`,
     "description": "시온의 성인 컷(L5)입니다. 수면이 쇄골까지 오고 거품이 가슴을 덮는다는 두 겹의 가림을 적었습니다. 김이 낀 타일과 촛불 하나로 욕실의 공기를 만들고, 툭 트인 어깨선만 남깁니다."
   },
   {
@@ -2439,7 +2439,7 @@ holding her full figure with the machine's lit top above her head and both shoes
 
 Mint neon from the machine, magenta from the racing cabinets. ${X_LOCK} no text,
 
-limited pop-art palette with explosive mint-green accents. ${X_PROP}`,
+quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear seafoam-mint accent on eyes, nails, and focal props, clean sunlit atmosphere. ${X_PROP}`,
     "description": "민티의 카라선화 전신입니다. 손이 조이스틱과 버튼에 나뉘어 있어 실루엣이 단순해지지 않고, 기계의 민트 네온이 얼굴 옆에색을 떨어뜨립니다. 발밑까지 담아 장소의 스케일을 살렸습니다."
   },
   {
@@ -2457,7 +2457,7 @@ The camera is at the waterline a step away, tilted slightly up,
 
 holding her from the crown to the knee with the city and a string of bulbs behind her.
 
-Cold pool light from below, warm bulb string above. no text, limited pop-art palette with explosive mint-green accents.`,
+Cold pool light from below, warm bulb string above. no text, quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear seafoam-mint accent on eyes, nails, and focal props, clean sunlit atmosphere.`,
     "description": "민티의 17+ 컷(L4)입니다. 비키니 위가 가슴을 완전히 덮고 셔츠는 어깨에 걸쳐 있다고 적어 열린 옷으로 오해되지 않게 했습니다. 물에서 올라온 다리와 수면의 각도를 로우앵글로 잡았습니다."
   },
   {
@@ -2479,7 +2479,7 @@ taking in her head and shoulders down to the belt,
 
 with the red-shaded table lamp and a blurred double bass behind her. Deep red lamp light on one cheek, cold blue spill from the stage. ${X_LOCK} no text,
 
-limited pop-art palette with explosive cobalt-blue accents.`,
+quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear cobalt-blue accent on eyes, nails, and focal props, clean sunlit atmosphere.`,
     "description": "아오의 카라선화 상반신입니다. 붉은 테이블 램프 한 등으로 얼굴 절반을 칠하고 무대의 차가운 빛을 반대쪽에 두어, 한 색 포인트 규칙 안에서 입체를 만듭니다."
   },
   {
@@ -2497,7 +2497,7 @@ The camera is a step to her side at shoulder height, taking her head and one hip
 
 with the window mullion and a mirrored shelf of bottles behind. Cold city light through the glass, warm amber bar lamps behind her. ${X_LOCK} no text,
 
-limited pop-art palette with explosive ice-cyan accents.`,
+quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear ice-cyan accent on eyes, nails, and focal props, clean sunlit atmosphere.`,
     "description": "시온의 카라선화 컷입니다. 창가에 어깨를 기대게 해 도시가 등 뒤로 흐르고, 검은 넥타이와 잔에만 아이스시안 한 점을 앉혔습니다."
   },
   {
@@ -2515,7 +2515,7 @@ The camera is at the front bumper, low and tilted up,
 
 keeping her head and knee in frame with concrete pillars and a red exit sign behind her.
 
-Sodium lamplight from above, a cold fluorescent tube at the ramp. no text, limited pop-art palette with explosive mint-green accents.`,
+Sodium lamplight from above, a cold fluorescent tube at the ramp. no text, quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear seafoam-mint accent on eyes, nails, and focal props, clean sunlit atmosphere.`,
     "description": "민티의 17+ 컷(L4)입니다. 크롭 재킷 아래 밴도 톱이 가슴을 덮는다고 적었고, 차 보닛 위에 쪼그려 앉힌 자세로 다리와 실루엣을 살렸습니다."
   },
   // ── 예쁜선화 (8) ─────────────────────────────────────────────────────────

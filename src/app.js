@@ -53,7 +53,7 @@ const SECTIONS = {
   lineart: {
     ...LINEART_ACTORS,
     noeul: { title: "노을 (NOEUL)", summary: "코퍼 오렌지 울프컷 · 앰버 · 버닝오렌지 포인트 스트릿 댄서" },
-    others: { title: "Others (선화)", summary: "원색 팝아트 포인트 · 다른 인물" }
+    others: { title: "Others (선화)", summary: "페일 쿨그레이·소프트 아이보리 바탕 + 시그니처 1색 · 다른 인물" }
   },
   prettyline: {
     noa: {
@@ -262,7 +262,7 @@ const STYLE_RECIPES = {
       { k: "샘플러 / 스텝", v: "Steps 8 · CFG 1.0 · euler / simple" },
       { k: "해상도 / 업스케일", v: "9:16 (1.0 MP) · 4배 애니샤프" }
     ],
-    tip: "아오는 코발트, 시온은 시안, 민티는 민트를 배경이나 주요 소품에 씁니다."
+    tip: "또렷한 검은 잉크 선화 + 저채도 페일 쿨그레이·소프트 아이보리 바탕 + 시그니처 1색 집중 톤 (2026-12-10 레퍼런스 대조 확정). 아오는 코발트블루, 시온은 아이스 시안, 민티는 민트(seafoam-mint)를 눈·손톱·주요 소품의 유일한 강조색으로 씁니다. LoRA는 화질미감강화_마스터피스 1.5 / 감성색감_멜랑콜리 1.0 / 날카로운원색_모치즈키화풍 1.0입니다."
   },
   prettyline: {
     label: "예쁜선화",

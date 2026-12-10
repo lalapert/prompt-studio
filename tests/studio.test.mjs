@@ -1786,7 +1786,7 @@ test('협업 TASK-08 카라선화 20장이 일반 634장·성인 lineart 301장�
   const { ADULT_PROMPT_CATALOG } = await loadBundle('prompts-adult.', ['ADULT_PROMPT_CATALOG']);
   const { SR_PROMPT_CATALOG } = await loadSr(loadBundle);
 
-  const head = 'masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, ';
+  const head = 'masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, crisp clean black ink lineart with sharp delicate contours and detailed eyelashes, clean flat cel shading with crisp sunlit diagonal shadows and subtle hair tone gradations, ';
   const lock = 'tasteful non-explicit framing, every garment stays fully in place and opaque';
   const dna = {
     AO: 'Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette',
@@ -1794,9 +1794,9 @@ test('협업 TASK-08 카라선화 20장이 일반 634장·성인 lineart 301장�
     MINTY: 'Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build'
   };
   const accents = {
-    AO: 'limited pop-art palette with explosive cobalt-blue accents',
-    SION: 'limited pop-art palette with explosive electric-cyan accents',
-    MINTY: 'limited pop-art palette with explosive seafoam-mint accents'
+    AO: 'quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear cobalt-blue accent',
+    SION: 'quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear ice-cyan accent',
+    MINTY: 'quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear seafoam-mint accent'
   };
   const generalTag = { AO: 'AO', SION: 'SION', MINTY: 'MINTY' };
   const adultTag = { AO: '아오', SION: '시온', MINTY: '민티' };
@@ -3916,7 +3916,7 @@ test('크랙은 108컷 그대로, X 업로드는 화풍·캐릭터별 신작 64�
   // 5) 화풍별 공식 헤더·테일이 카드 본문 안에 직접 들어 있다(업로드 카드는 접두사를 덧붙이지 않는다).
   const headers = {
     '반실사': [bundle.SEMI_HEAD, bundle.SEMI_TAIL],
-    '카라선화': [bundle.LINE_HEAD, 'pop-art palette'],
+    '카라선화': [bundle.LINE_HEAD, 'quiet low-saturation pale cool-grey and soft ivory palette'],
     '예쁜선화': [bundle.PRETTY_HEAD, bundle.PRETTY_TAIL],
     '색연필선화': [bundle.COLOR_HEAD, bundle.COLOR_TAIL],
     '로판웹툰체': [bundle.ROFAN_HEAD, bundle.ROFAN_TAIL],
@@ -3946,7 +3946,7 @@ test('크랙은 108컷 그대로, X 업로드는 화풍·캐릭터별 신작 64�
   const strip = card => {
     let text = card.body;
     for (const fixed of FIXED) text = text.split(fixed).join(' ');
-    text = text.replace(/limited pop-art palette with explosive [a-z-]+ accents\./gi, ' ');
+    text = text.replace(/quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear [a-z-]+ accent on eyes, nails, and focal props, clean sunlit atmosphere\.?/gi, ' ');
     text = text.replace(/masterpiece, very aesthetic, zidiusArt\.?/gi, ' ');
     return text.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(Boolean);
   };
@@ -4047,16 +4047,16 @@ test('v76 성인 OC 108컷은 8블록·DNA·레벨·시그니처를 지키고 12
     sena: { style: 'semireal', tag: 'SENA', label: '반실사', prefix: 'SENA-X', from: 26,
       dna: 'Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw' },
     ao: { style: 'lineart', tag: '아오', label: '카라선화', prefix: 'AO-X', from: 49,
-      head: 'masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart',
-      accent: 'limited pop-art palette with explosive cobalt-blue accents',
+      head: 'masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, crisp clean black ink lineart',
+      accent: 'quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear cobalt-blue accent',
       dna: 'Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs' },
     sion: { style: 'lineart', tag: '시온', label: '카라선화', prefix: 'SI-X', from: 47,
-      head: 'masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart',
-      accent: 'limited pop-art palette with explosive electric-cyan accents',
+      head: 'masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, crisp clean black ink lineart',
+      accent: 'quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear ice-cyan accent',
       dna: 'Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob' },
     minty: { style: 'lineart', tag: '민티', label: '카라선화', prefix: 'MN-X', from: 38,
-      head: 'masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart',
-      accent: 'limited pop-art palette with explosive mint-green accents',
+      head: 'masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, crisp clean black ink lineart',
+      accent: 'quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear seafoam-mint accent',
       dna: 'Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns' },
     noa: { style: 'prettyline', tag: 'NOA', label: '예쁜선화', prefix: 'NOA-X', from: 27,
       head: 'masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading',
@@ -4218,6 +4218,7 @@ test('성인 OC v76 — 신규 7명 + 키라 보강 96컷이 규격·DNA·태그
   }
   const headers = {
     semireal: [/^NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial of /, /\. Her proportions are 7\.5 heads tall with a natural head size\.$/],
+    // v89: `src/prompts-oc-v76.js` 카라 12장은 톤 정리 범위 밖(구 톤)이다(§33-3).
     lineart: [/^masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, /, /\. Her proportions are 7\.5 heads tall with a natural head size\.$/],
     prettyline: [/^masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color, /, /, clean ink contours with [a-z-]+ accent shadows, limited monochrome and [a-z-]+ color palette$/],
     colorline: [/^Colorful Line Art, masterpiece, very aesthetic, partially colored, color trace, clean white paper background\. /, /, loose colored pencil contour lines with visible paper grain and soft graphite shading\.$/],
@@ -4257,6 +4258,7 @@ test('성인 OC v76 — 신규 7명 + 키라 보강 96컷이 규격·DNA·태그
     let out = text;
     for (const fixed of FIXED) out = out.split(fixed).join(' ');
     return out.replace(/, clean ink contours with [a-z-]+ accent shadows, limited monochrome and [a-z-]+ color palette/g, ' ')
+      .replace(/[.,]?\s*[Qq]uiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear [a-z-]+ accent[^.]*/g, ' ')
       .replace(/, limited pop-art palette with explosive [a-z-]+ accents and [^.]*/g, ' ');
   };
   const shingles = text => {
@@ -6154,4 +6156,76 @@ test('프롬프트 박스가 문단(\\n\\n) 줄바꿈을 화면에 그대로 나
   assert.ok(mobile.text.includes('\n\n'), '390px에서도 문단이 나뉘어 보인다');
   assert.ok(mobile.scrollWidth <= mobile.clientWidth + 1, `390px 가로 넘침 ${mobile.scrollWidth}/${mobile.clientWidth}`);
   assert.deepEqual(errors, []);
+});
+
+// v89(2026-12-10 성민 님 지시 · 세린 부장 전달): 카라선화 확정 톤을 main(v88 `b6467e5`) 위로 리베이스했다.
+// 레퍼런스 `카라선화_00011`·`카라선화_00012` 대조로 바탕색을 민트그레이·아이보리로 정정했다(§32).
+const KARA_HEAD = 'crisp clean black ink lineart with sharp delicate contours and detailed eyelashes, clean flat cel shading with crisp sunlit diagonal shadows and subtle hair tone gradations';
+const KARA_PALETTE = /[Qq]uiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear ([a-z-]+) accent on eyes, nails, and focal props, clean sunlit atmosphere/;
+const KARA_SIG = { ao: 'cobalt-blue', sion: 'ice-cyan', minty: 'seafoam-mint' };
+const karaActor = (id, tags = []) => /^(SR-LA|AO|UP-X-AO)/.test(id) || tags.includes('아오') ? 'ao'
+  : /^(SR-LS|SI|UP-X-SION)/.test(id) || tags.includes('시온') ? 'sion'
+    : /^(SR-LM|MN|UP-X-MINTY)/.test(id) || tags.includes('민티') ? 'minty' : 'others';
+
+test('카라선화 v2 톤 — 971장이 확정 톤(또렷한 잉크 선화·페일 쿨그레이·소프트 아이보리·시그니처 1색)과 문단을 지킨다 (v89)', async () => {
+  const files = await readdir(dist);
+  const loadBundle = async (prefix, names) => {
+    const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
+    assert.ok(name, `${prefix} 번들이 있어야 한다`);
+    const source = await readFile(new URL(name, dist), 'utf8');
+    return new Function(source + `; return { ${names.join(', ')} };`)();
+  };
+  const { PROMPT_CATALOG } = await loadBundle('prompts.', ['PROMPT_CATALOG']);
+  const { ADULT_PROMPT_CATALOG } = await loadBundle('prompts-adult.', ['ADULT_PROMPT_CATALOG']);
+  const { UPLOAD_PROMPT_CATALOG } = await loadBundle('prompts-upload.', ['UPLOAD_PROMPT_CATALOG']);
+
+  const general = Object.values(PROMPT_CATALOG.lineart).flat();
+  const adult = Object.values(ADULT_PROMPT_CATALOG.lineart).flat();
+  const uploadAll = Object.values(UPLOAD_PROMPT_CATALOG).flatMap(group => (Array.isArray(group) ? group : Object.values(group).flat()));
+  const uploadKara = uploadAll.filter(card => (card.tags ?? []).includes('카라선화'));
+  assert.deepEqual([general.length, adult.length, uploadKara.length], [634, 328, 9], '카라선화 일반 634 · 성인 328 · X 9 = 971장');
+
+  for (const card of [...general, ...adult, ...uploadKara]) {
+    const actor = karaActor(card.id, card.tags ?? []);
+    assert.equal((card.body.match(new RegExp(KARA_HEAD, 'g')) ?? []).length, 1, `${card.id} 새 헤더 1회`);
+    const palette = card.body.match(KARA_PALETTE);
+    if (palette) assert.equal(palette[1], KARA_SIG[actor] ?? palette[1], `${card.id} 시그니처 색`);
+    else assert.match(card.body, /Use solid [a-z-]+ on /, `${card.id} 팔레트 절 또는 배경 1색 앵커`);
+    assert.doesNotMatch(card.body, /pop-art palette|bright clean flat graphic cel shading|Bold black ink linework|crisp bright sunlight|Clean off-white and light cool gray|thick confident strokes|hard black ink shadows/i, `${card.id} 구 톤 잔재 0건`);
+    assert.doesNotMatch(card.body, NECK_GUARD, `${card.id} 목선 가드 0건`);
+    assert.match(card.body, /\n\n/, `${card.id} 문단(\\n\\n)`);
+    assert.doesNotMatch(card.body, /\n\n |\s\n\n|\n{3,}/, `${card.id} 문단 경계 공백`);
+    assert.doesNotMatch(card.body, /atmosphere\.[,\s]*,/, `${card.id} 팔레트 절 연결 문장부호`);
+  }
+
+  // 김화수 님 피드백(2026-12-10, 루나 측 전달): 아오·시온은 체형 DNA와 핏감을 유지하고, 팔·소품으로 앞가슴을 가리지 않는다.
+  for (const card of [...general, ...adult].filter(item => /^(SR-LA|AO|SR-LS|SI)/.test(item.id))) {
+    assert.match(card.body, /large heavy bust/, `${card.id} 아오·시온 체형 DNA 유지`);
+  }
+  // 성인 L5는 §7-5에 따라 손·팔·천으로 실제로 가리는 것이 규칙이라, 앞가슴 비가림 검사는 일반 카드에만 건다.
+  for (const card of general.filter(item => /^(SR-LA|AO|SR-LS|SI)/.test(item.id))) {
+    assert.doesNotMatch(card.body, /(?:arms?|forearms?) (?:folded|crossed) (?:over|across) her chest/i, `${card.id} 팔로 앞가슴 가리지 않음`);
+  }
+  for (const id of ['SR-LA26', 'SR-LA27', 'SR-LS26', 'SR-LS27', 'SR-LS28', 'SR-LS29', 'SI-NEW59', 'SI25', 'AO-X49']) {
+    const card = [...general, ...adult].find(item => item.id === id);
+    assert.match(card.body, /(?:fitted|drawn snug|stretched) across her heavy bust/, `${id} 핏감 명시`);
+  }
+
+  // 글래머·성숙 10컷 — 8블록·카메라 3층·두 손·발(전신)/크롭 하단(상반신·클로즈업)
+  const rewrites = ['LO51', 'LO41', 'LO53', 'LO44', 'LO50', 'LO10', 'LO17', 'LO09', 'LO23', 'LO14'];
+  for (const id of rewrites) {
+    const card = general.find(item => item.id === id);
+    assert.ok(card, `${id} 카드`);
+    assert.equal(card.body.split('\n\n').length, 8, `${id} 8블록`);
+    assert.match(card.body, /\d+mm/, `${id} 렌즈(mm)`);
+    assert.match(card.body, /the lens (?:sits|waits|rests|is)/, `${id} 카메라 문장`);
+    assert.match(card.body, /(?:top|bottom) edge|frame (?:ends|closes)/, `${id} 크롭 상·하단`);
+    assert.match(card.body, /right (?:gloved )?hand|right palm/, `${id} 오른손`);
+    assert.match(card.body, /left (?:gloved )?hand|left palm/, `${id} 왼손`);
+    if (card.shot === 'full') {
+      assert.match(card.body, /both (?:boots|bare feet|boot heels)/, `${id} 전신 두 발`);
+      assert.match(card.body, /7\.5 heads tall/, `${id} 7.5등신`);
+    }
+    assert.match(card.body, /Tasteful non-explicit framing, every garment stays fully in place and opaque\./, `${id} 잠금 문구`);
+  }
 });

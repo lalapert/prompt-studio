@@ -107,7 +107,7 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
 | **애니메 (`anime`)** | `krea2_anime_tuned_turbo_fp8_scaled.safetensors` (단독 Turbo) · CLIP `qwen3vl_4b_fp8_scaled.safetensors` · VAE `qwen_image_vae.safetensors` · `ModelSamplingFlux` fixed shift `1.15` · 별도 화풍 LoRA 없음 | `anime illustration of ...` 자연어 문장 + `-tag` 제외 태그(capgen 포맷). 8 steps · CFG 1.0 · euler/simple, 네거티브 없음. 기존 카드 본문은 Anima 태그 문법이므로 새 문법으로 다시 쓴다 |
 | **반실사 (`semireal`)** | UNet `애니반실사(Krea2)_무검열터보_다시와.safetensors` + CLIP `qwen3vl_4b_fp8_scaled.safetensors` + VAE `애니(Anima)전용_색감보정VAE.safetensors` + LoRA 마스터피스 `1.30`, 멜랑콜리 `1.00`, 니지시스 `1.00` | `NijiSIS, ...` 접두어 및 캐릭터 고정 DNA 유지 |
 | **예쁜선화 (`prettyline`)** | 선화 계열 워크플로 | 가는 선·흰 배경·저채도 색면 공통 유지 |
-| **카라선화 (`lineart`)** | 선화 계열 워크플로 | 굵은 검은 선·셀 명암·캐릭터별 시그니처 컬러(아오 코발트블루, 시온 아이스 시안, 민티 민트) 유지 |
+| **카라선화 (`lineart`)** | 선화 계열 워크플로 | 굵은 검은 잉크 선화 + 저채도 민트그레이·아이보리 바탕 + 캐릭터별 시그니처 1색 집중(아오 코발트블루, 시온 아이스 시안, 민티 민트) **(v89 §33)** |
 | **한국인 실사(인스타) (`insta`)** | `krea2_turbo_1.0.safetensors` + RawGirl [Krea2] v3.0 (0.70) | `Realistic candid smartphone photograph, natural Instagram daily snapshot of ...` / 일반 모드 전용 일상 40장 |
 
 - **Anima 프롬프팅 구조**: 단부루 소문자 태그(밑줄 대신 공백)와 간결한 자연어 장면 묘사를 `[품질] [인원] [캐릭터/작품] [포즈·구도·의상·조명]` 순으로 배치한다. [Anima 프롬프팅 가이드](https://yodayo.com/posts/7bc3e4a3-a0ed-46ea-b157-060786f15146) · [Anima 자연어 서사 팁](https://note.com/stick_gen/n/n63b608b13a80?hl=en)
@@ -968,3 +968,48 @@ Min(@karina) 님 비서 세린 님 확정 기준으로, `src/prompts-adult.js`�
 ### 31-3. 검증
 
 - `npm test`의 「만화 연재 자막 — 한글 자막 기본 크기를 영어 글자 높이의 1.14배(샘플 70→80px)로 키우고 여백·아래 마진 가드를 유지한다 (v87)」가 ⑴ `SIZE_RATIO` 1.10~1.30 ⑵ `MAX_SIZE_RATIO` ≥ 기본 비율 · ≤ 1.5 ⑶ `gap_capacity()`·`BOTTOM_MARGIN_RATIO`·아래 여백을 넘기는 `fit_font` 호출·`--max-size-ratio` 옵션 존재 ⑷ 이 문서의 1.14 · 80px 기록을 확인한다(스크립트와 문서가 어긋나면 실패).
+
+## 33. v89 — 카라선화 확정 톤을 v88 위로 리베이스 · 레퍼런스 대조 (2026-12-10)
+
+세린 부장(@karina) 전달로 성민 님 지시를 받아, 2026-12-09의 카라선화 새 톤 브랜치(`feat/v74-kara-lineart-tone` `6e95959`)를 **현 라이브 `main`(v88 `b6467e5`) 위로 리베이스**하고, 성민 님이 준 레퍼런스 두 장과 **확정 톤 문구**에 맞춰 색감·선화 절을 다시 썼다. `main` 머지와 라이브 배포는 성민 님 샘플 확인 전까지 금지하며, 이번 작업은 **원격 브랜치 push + Draft PR**까지만 한다.
+
+### 32-1. 레퍼런스 (성민 님 제공)
+
+- `세린_루나_공용함/카라선화_00011_.png` (Drive `1vMesSMWOQgxZcL7ZtSfOttFGVmgQ-FGg`) · `카라선화_00012_.png` (`1mVJENIosZ9cFQo0LmpjJXCf-fRm35ARH`) — 같은 장면의 두 컷.
+- 눈으로 확인한 톤: **얇고 또렷한 검은 잉크 윤곽**(끝에서 살짝 흐르는 헤어라인, 속눈썹 한 올까지 그려진 눈) · **평평한 셀 채색 + 창문으로 든 사선 햇빛 그림자**(그라데이션 없이 면으로 끊김) · **머리카락 안쪽의 미세한 톤 단계** · **저채도 페일 쿨그레이·소프트 아이보리 바탕**(벽·창틀·부스는 세이지빛 도는 회색, 니트·테이블은 아이보리) · **시그니처 1색만 또렷하게**(머리·눈·손톱·음료의 크리스탈 같은 민트 틸. 00012의 라임 슬라이스는 소품 1점에 국한) · 흰 하이라이트는 얇은 면.
+- 반영: v74가 쓰던 무거운 `thick confident strokes` · `hard black ink shadows` · `charcoal` 중심 문구를 **성민 님 확정 문구**로 교체했다(§33-2). 레퍼런스에서 읽은 "얇고 또렷한 윤곽 + 사선 햇빛 + 머리 톤 단계"가 그대로 들어간다.
+
+### 32-2. 확정 톤 문구 (v2, 2026-12-10 성민 님 확정)
+
+- **화풍·선화 (헤더 뒤 절)**: `crisp clean black ink lineart with sharp delicate contours and detailed eyelashes, clean flat cel shading with crisp sunlit diagonal shadows and subtle hair tone gradations`
+- **팔레트 절**: `quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear <시그니처> accent on eyes, nails, and focal props, clean sunlit atmosphere`
+  - 잠금 문구 뒤에 오는 카드는 잠금 문구에 이어 붙이고, 헤더에 색이 붙어 있던 카드는 독립 문장(`Quiet low-saturation … atmosphere.`)으로 세운다.
+  - 시그니처는 아오 `cobalt-blue` · 시온 `ice-cyan` · 민티 `seafoam-mint`, `others`는 카드 DNA의 눈·포인트 색(예: `crimson-red` · `royal-violet` · `metallic-gold` · `neon-lime`).
+- **바탕 표면**: `with the other surfaces in pale cool-grey and soft ivory` · `Flat pale cool-grey and soft ivory.` · `bright pure white fashion studio backdrop` → `pale cool-grey fashion studio backdrop`
+- **금지**: `pop-art palette` · `explosive … accents` · `crisp bright sunlight` · `bright clean flat graphic cel shading` · `Bold black ink linework` · `Clean off-white and light cool gray` · `thick confident strokes` · `hard black ink shadows`
+- **LoRA 체인 (같은 톤의 근거)**: `화질미감강화_마스터피스 1.5 / 감성색감_멜랑콜리 1.0 / 날카로운원색_모치즈키화풍 1.0` · 베이스 `애니반실사(Krea2)_공식터보_NVFP4` · `steps 8 · CFG 1.0 · euler/simple` · `9:16 (1.0 MP)` · `prompt_enhance: false`
+
+### 32-3. 적용 범위 — 971장
+
+| 표면 | 파일 | 카드 | 카드 ID |
+|---|---:|---:|---|
+| 일반 | `src/prompts.js` | 634 | `SR-LA·SR-LS·SR-LM·AO·SI·MN·LO` |
+| 성인 | `src/prompts-adult.js` | 328 | 동일 접두(성인 신규 27장 `AO-X49~57`·`SI-X47~55`·`MN-X38~46` 포함) |
+| X 업로드 | `src/prompts-upload.js` | 9 | `UP-X-AO01~03`·`UP-X-SION01~03`·`UP-X-MINTY01~03` |
+
+- `v74` 브랜치는 944장(634+301+9)이었고, 그 뒤 성인 카라선화가 27장 늘어 **971장**이 됐다.
+- **v75 눈 문구 중복 제거 · v77 목선 가드 폐지 · v75 `No signage lettering…` 제거 · v84 문단(`\n\n`)** 를 다시 적용했다. 톤 문구 밖의 글자는 한 단어도 바뀌지 않았다(33-5).
+- **글래머·성숙 10컷 재집필**: `LO51 · LO41 · LO53 · LO44 · LO50`(글래머) · `LO10 · LO17 · LO09 · LO23 · LO14`(성숙)은 8블록 문단 + 카메라 3층(거리·높이/앵글·렌즈mm·크롭 상하단·시점 근거 면) + 두 손 지시 + 발(전신)/크롭 하단(상반신·클로즈업)으로 다시 썼다.
+- **범위 밖**: 배경화면 화보 `src/prompts-wallpaper.js` 선화 8장 · 성인 OC `src/prompts-oc-v76.js` 카라 12장은 구 톤 그대로다(다음 톤 정리 때 함께 맞춘다).
+
+### 32-4. 지시·경계
+
+- `npm test`의 「카라선화 v2 톤 — 971장이 확정 톤과 문단을 지킨다 (v89)」가 ① 새 헤더 1회 ② 팔레트 절·시그니처 정확 ③ 구 톤 잔재 0건 ④ 목선 가드 0건 ⑤ 모든 본문 `\n\n` 문단 ⑥ 10컷 8블록·카메라 3층·손·발/크롭 지시를 전수 검사한다.
+- `scripts/apply-kara-tone-v2.mjs`가 이 톤을 다시 적용·확인하는 도구다(`--check`는 구 톤 잔재만 보고).
+- 성민 님 전용 제작실(§21)은 이번 작업에서도 열지 않았다. 저장소의 카탈로그 3파일·문서·테스트만 다뤘다.
+
+### 32-5. 검증
+
+- **본문 내용 보존**: 변환 기준이 된 원문(v87)과 결과를 톤 문구·문단을 걷어 낸 **단어 단위로 비교해 962장(일반+성인) 전부 차이 0**이었다. DNA·의상·포즈·배경·카메라 문장은 손대지 않았다.
+- **톤 전수**: 971장에서 구 톤 잔재 0 · 새 헤더 1회 · 팔레트 절(또는 배경 1색 앵커) 존재 · 문단 `\n\n` 100%.
+- `node scripts/invariants.mjs` 위반 0(일반 2,562 · 성인 2,514 · 업로드 197) · `npm test` 전수 통과 · `npm run build` 성공.
