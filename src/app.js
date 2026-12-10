@@ -176,6 +176,9 @@ mergeAnimeWorks(ADULT_WORK_CATALOG, ANIME_V92_ADULT_WORKS);
 // v93(2026-12-10 세린 부장 지시): 원작 의상·배경·전투·애니 상황 확장 카드. v73·v75·v92와 같은 방식으로
 // 작품·캐릭터 밑에 이어 붙이고, 생성기를 다시 돌려도 기존 배치는 지워지지 않는다. 성인 카드는 없다.
 mergeAnimeWorks(WORK_CATALOG, ANIME_V93_WORKS);
+// v94(2026-12-10 성민 님 지시 #49930): 원작 성인 솔로 분위기 컷 18장 + 실제 2인(1boy, 1girl)
+// 성행위 묘사 컷 26장. 전부 성인 카드라 성인 작품 목록에만 붙인다(일반 화면은 그대로).
+mergeAnimeWorks(ADULT_WORK_CATALOG, ANIME_V94_ADULT_WORKS);
 
 // ── 성인 OC(v76) 확장 카드 병합 ─────────────────────────────────────────────
 // 하리 님 지시(2026-12-09): 성인 OC 컷 대량 추가. 루나(@kimhwasu7)가 맡는 12명(세라·린·세나·아오·시온·

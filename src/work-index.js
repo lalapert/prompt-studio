@@ -6,7 +6,8 @@
 //
 // 이 파일은 카드 본문을 담지 않는다. `src/prompts*.js`의 카드에서 캐릭터를 읽어 묶는 **색인**만 둔다.
 //  - 작품 31개 · 캐릭터 82명(2026-12-10 기준, v93 신작 포함 전 카탈로그)
-//  - `characterKeyOfCard`는 카드 본문의 `1girl, solo, <태그>,`와 카테고리·첫 태그로 캐릭터를 찾는다.
+//  - `characterKeyOfCard`는 카드 본문의 `1girl, solo, <태그>,`(v94부터 `1boy, 1girl, <태그>,`도)와
+//    카테고리·첫 태그로 캐릭터를 찾는다. 카드에 `characterKey`가 적혀 있으면 그것을 먼저 믿는다.
 //    같은 캐릭터가 배치마다 다른 카테고리(예: `아스마 토키`/`토키`)를 써도 한 사람으로 모은다.
 //  - 아스나는 작품이 다르므로 키도 다르다: 블루 아카이브 `asuna` · SAO `asuna-sao`.
 //  - 화면 상태(선택한 캐릭터·태그)는 app.js가 들고, 이 파일은 순수 함수만 둔다.
@@ -294,6 +295,8 @@ const WORK_SCENE_KINDS = [
   { id: 'daily', label: '일상', tags: ['일상', '일상 화보'] }
 ];
 
+// v94(2026-12-10): 실제 2인 카드(`1boy, 1girl, <태그>,`)도 같은 캐릭터로 센다. 솔로 카드만
+// 보던 예전 식은 2인 카드를 모두 `기타 컷`으로 밀어냈다.
 const WORK_INDEX_BY_TITLE = new Map(WORK_INDEX.map(work => [work.title, work]));
 const WORK_INDEX_TOTAL = WORK_INDEX.reduce((sum, work) => sum + work.characters.length, 0);
 
@@ -323,7 +326,7 @@ function characterKeyOfCard(workTitle, card) {
   if (!card) return 'others';
   const known = new Set(entry.characters.map(character => character.key));
   if (card.characterKey && (known.has(card.characterKey) || card.characterKey === 'others')) return card.characterKey;
-  const match = String(card.body ?? '').match(/1girl, solo, ([^,]+),/);
+  const match = String(card.body ?? '').match(/(?:1girl, solo|1boy, 1girl), ([^,]+),/);
   const tagKey = match ? workIndexTagKey(match[1]) : '';
   let found = tagKey && known.has(tagKey) ? tagKey : null;
   if (!found && card.category) {

@@ -170,7 +170,7 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
     nodes => nodes.map(node => node.getAttribute('src') ?? node.getAttribute('href'))
   );
   assert.deepEqual(assets.map(name => name.replace(/\.[a-f0-9]{12}(?=\.)/, '.hash')), [
-    './styles.hash.css', './prompts.hash.js', './prompts-adult.hash.js', './prompts-wallpaper.hash.js', './prompts-upload.hash.js', './prompts-anime-v73.hash.js', './prompts-anime-v75.hash.js', './prompts-anime-v92.hash.js', './prompts-anime-v93.hash.js', './prompts-oc-v76.hash.js', './prompts-comic.hash.js', './prompts-format.hash.js', './work-index.hash.js', './studio-reference.hash.js', './app.hash.js'
+    './styles.hash.css', './prompts.hash.js', './prompts-adult.hash.js', './prompts-wallpaper.hash.js', './prompts-upload.hash.js', './prompts-anime-v73.hash.js', './prompts-anime-v75.hash.js', './prompts-anime-v92.hash.js', './prompts-anime-v93.hash.js', './prompts-anime-v94.hash.js', './prompts-oc-v76.hash.js', './prompts-comic.hash.js', './prompts-format.hash.js', './work-index.hash.js', './studio-reference.hash.js', './app.hash.js'
   ]);
   assert.equal(await page.locator('#prompt-grid').evaluate(el => getComputedStyle(el).display), 'grid');
   assert.equal(await page.locator('#add-prompt-modal').isVisible(), false);
@@ -1136,7 +1136,7 @@ test('세린 ON/OFF 필터 없이 성인 모드에 세린 카드가 통합되어
   assert.equal(works.length, 20, '기존 17작품 + 원펀맨 + v73 신작 2작품');
   assert.ok(works.includes('원펀맨'));
   await page.locator('#actor-picker').getByRole('button', { name: '체인소 맨' }).click();
-  assert.equal(await page.locator('#prompt-grid article').count(), 90, '기존 27 + 세린 마키마·레제 26 + v73 히메노·마키마 20 + v75 마키마 12 + v92 원작 성인 마키마·히메노 5');
+  assert.equal(await page.locator('#prompt-grid article').count(), 100, '기존 27 + 세린 마키마·레제 26 + v73 히메노·마키마 20 + v75 마키마 12 + v92 원작 성인 마키마·히메노 5 + v94 솔로·2인 마키마·히메노 10');
   assert.match(await page.locator('#prompt-grid').innerText(), /SR-MAKIMA01/);
 
   // 새로고침해도 성인 모드가 유지되고 세린 필터 키는 생기지 않는다.
@@ -2236,10 +2236,10 @@ test('협업 TASK-09 애니메 20장이 일반 462장·성인 343장으로 통�
   assert.equal(await page.locator('#prompt-grid article').count(), 52);
   assert.ok(hasSequence(await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts(), ['K2-MISATO02', 'K2-MISATO03', 'K2-MISATO04']), '에바 TASK-09 블록');
 
-  // 성인 모드: 체인소 맨 90(v75 마키마 12 + v92 원작 성인 5 포함) · 신세기 에반게리온 43(v75 미사토 12 포함) · 젠레스 존 제로 97(v75 미야비·제인 도 24 포함)
+  // 성인 모드: 체인소 맨 100(v75 마키마 12 + v92 원작 성인 5 + v94 마키마·히메노 10) · 신세기 에반게리온 46(v75 미사토 12 + v94 3) · 젠레스 존 제로 100(v75 미야비·제인 도 24 + v94 제인 도 3)
   await page.locator('#adult-toggle').click();
   await selectSection(page, 'anime', '체인소 맨');
-  assert.equal(await page.locator('#prompt-grid article').count(), 90);
+  assert.equal(await page.locator('#prompt-grid article').count(), 100);
   await page.locator('#search-input').fill('K2-MAKIMA-X04');
   assert.equal(await page.locator('#prompt-grid article').count(), 1);
   const adultCard = card(page, 'K2-REZE-X05');
@@ -2254,12 +2254,12 @@ test('협업 TASK-09 애니메 20장이 일반 462장·성인 343장으로 통�
   await adultCard.getByRole('button', { name: '캡션 복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, captions['K2-REZE-X05']);
   await selectSection(page, 'anime', '신세기 에반게리온');
-  assert.equal(await page.locator('#prompt-grid article').count(), 43);
+  assert.equal(await page.locator('#prompt-grid article').count(), 46);
   await page.locator('#search-input').fill('K2-MISATO-X10');
   assert.equal(await page.locator('#prompt-grid article').count(), 1);
   await page.locator('#clear-search-btn').click();
   await selectSection(page, 'anime', '젠레스 존 제로');
-  assert.equal(await page.locator('#prompt-grid article').count(), 97);
+  assert.equal(await page.locator('#prompt-grid article').count(), 100);
   assert.deepEqual(errors, []);
 });
 
@@ -6931,5 +6931,167 @@ test('작품 도감 — 작품별 그룹·캐릭터/장면 필터·LoRA 배지�
   await selectSection(page, 'anime', '체인소 맨');
   const adultBadge = await card(page, 'KA-V92-MAKIMA-X01').locator('[data-lora-badge]').innerText();
   assert.equal(adultBadge, '카라 애니메 · LoRA 1.0', 'v92 성인 카드 LoRA 1.0');
+  assert.deepEqual(errors, []);
+});
+
+// ─────────────────────────────────────────────────────────────────────────────
+// v94 (2026-12-10 성민 님 지시 #49930 「그럼 니가 해봐」 → 세린 부장 전달)
+//   유형 A 원작 의상·원작 배경 성인 솔로 유혹·분위기 컷 + 유형 B 실제 2인(1boy, 1girl)
+//   성행위 직전·중·직후 묘사. v92처럼 태그만 `행위묘사` 달고 본문이 솔로인 카드는 금지.
+// ─────────────────────────────────────────────────────────────────────────────
+const loadV94 = async () => {
+  const files = await readdir(dist);
+  const name = files.find(file => file.startsWith('prompts-anime-v94.') && file.endsWith('.js'));
+  assert.ok(name, 'prompts-anime-v94 번들이 있어야 한다');
+  const source = await readFile(new URL(name, dist), 'utf8');
+  return evalModule(source + '; return { ANIME_V94_ADULT_WORKS };', true)();
+};
+
+test('v94 원작 성인 44장 — 솔로 18·2인 26, 본문에 실제 상대가 얽히고 8블록·정본 DNA·금지어 0', async () => {
+  const { ANIME_V94_ADULT_WORKS } = await loadV94();
+  const identity = await import('../scripts/data/anime-identity.mjs');
+  const cards = ANIME_V94_ADULT_WORKS.flatMap(work => work.anime);
+  const solo = cards.filter(card => card.id.includes('-S'));
+  const pair = cards.filter(card => card.id.includes('-P'));
+  assert.equal(cards.length, 44, 'v94 성인 44장');
+  assert.equal(solo.length, 18, '유형 A 솔로 18장');
+  assert.equal(pair.length, 26, '유형 B 2인 26장');
+  assert.deepEqual(ANIME_V94_ADULT_WORKS.map(work => work.title),
+    ['체인소 맨', '스파이 패밀리', '파이널 판타지 VII', '니어 오토마타', '원신', '붕괴: 스타레일',
+      '젠레스 존 제로', '아카메가 벌한다', '공각기동대', '카우보이 비밥', '신세기 에반게리온'], '작품 11개');
+  assert.equal(new Set(cards.map(card => card.id)).size, 44, 'ID 중복 없음');
+  assert.equal(new Set(cards.map(card => card.title)).size, 44, '제목 중복 없음');
+  assert.equal(new Set(cards.map(card => card.body)).size, 44, '본문 중복 없음');
+  assert.equal(new Set(cards.map(card => card.body.split('\n\n')[5])).size, 44, '배경 문장 44개 전부 다름');
+
+  const SPEC = /top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration\./;
+  const TAIL = /Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look\.$/;
+  const CONTACT = /\b(?:his (?:hand|hands|palm|thumb|mouth|knee|arm|forearm|chest|jaw|weight|hips|belt|waist|shoulders?|lap|neck|open collar)|at her waist|around her waist|over his hip|onto the (?:desk|bed|counter|crate|cot|floor|sofa|bench|mattress|sheets?)|on the desk|on the futon|in his lap|one knee|her knee|her thigh|her jaw|against the (?:wall|door|bricks|stone|tank|pillar|post|frame|plaster)|the (?:wall|door|bricks|stone|tank|pillar|post|plaster) behind)\b/;
+  const CONTACT_ALL = new RegExp(CONTACT.source, 'g');
+  const REAR = /\b(?:from behind|rear view|back to the camera|back to the lens|her back to|back turned|facing away|seen from the side|side view|profile view|on her stomach|bare back)\b/i;
+  const INNER = /\b(?:bra|camisole|bodysuit|tank top|sports bra|briefs|underwear|panties|bikini|swimsuit|one-piece|babydoll|chemise|tube top|teddy|crop top|garter|stockings?|thigh-highs?)\b/i;
+  const byChar = new Map();
+  for (const card of cards) {
+    const blocks = card.body.split('\n\n');
+    assert.equal(blocks.length, 8, `${card.id} 8블록`);
+    assert.match(blocks[0], SPEC, `${card.id} 화풍 규격`);
+    assert.match(card.body, TAIL, `${card.id} 테일`);
+    assert.match(card.title, /LoRA 1\.0$/, `${card.id} 제목 LoRA 1.0`);
+    assert.equal(card.lora, 'LoRA 1.0 (마스터피스 1.0 + 멜랑콜리 0.5)', `${card.id} LoRA 메타`);
+    assert.match(card.ratio, /^2:3/, `${card.id} 2:3`);
+    assert.ok(card.tags.includes('성인') && card.tags.includes('카라 애니메') && card.tags.includes('원작 재현'), `${card.id} 태그`);
+    assert.equal(card.tags.filter(tag => /^L[4-6]$/.test(tag)).length, 1, `${card.id} 레벨 태그 1개`);
+    assert.ok(['원작 의상', '원작 배경'].includes(card.tags[6]), `${card.id} 원작 묶음 태그`);
+    const key = Object.entries(identity.IDENTITY).find(([, item]) => blocks[2].includes(`An anime illustration of ${item.en}, `))?.[0];
+    assert.ok(key && !identity.MINOR_KEYS.has(key), `${card.id} 성인 캐릭터(${key})`);
+    assert.equal(blocks[2].split(identity.dnaSentence(identity.IDENTITY[key])).length - 1, 1, `${card.id} DNA 1회`);
+    assert.equal(blocks[2].split(identity.guardSentence(identity.IDENTITY[key])).length - 1, 1, `${card.id} 가드 1회`);
+    assert.equal((card.body.match(/1\.\d+::/g) ?? []).length, 1, `${card.id} 1.2:: 1회`);
+    assert.match(blocks[1], /\d+mm/, `${card.id} 렌즈`);
+    assert.match(blocks[1], /(top of her hair|crown of her head)/, `${card.id} 크롭 위 끝점`);
+    assert.match(blocks[1], /(carrying the lens height|fixes the camera height)/, `${card.id} 시점 근거`);
+    assert.doesNotMatch(card.body, ADULT_GENITAL_FORBIDDEN, `${card.id} 성기·유륜 어휘 0`);
+    assert.doesNotMatch(card.body, /\b(?:nude|naked|topless|bottomless|no bra|nipple patches?|lingerie|bralette|bustier|bandeau|harness)\b/i, `${card.id} 직접 노출 어휘 0`);
+    assert.doesNotMatch(card.body, /\bpetite\b|\bsmall girl\b|\bschoolgirl\b/i, `${card.id} petite·small girl 없음`);
+    assert.doesNotMatch(card.body, /\b(?:legs? (?:spread|apart|wide open)|thighs? (?:spread|parted|apart)|between her (?:spread )?legs)\b/i, `${card.id} 다리 벌림 없음`);
+    assert.ok(INNER.test(blocks[3]) || REAR.test(card.body), `${card.id} 앞가슴 가림`);
+    if (card.tags.includes('L6')) assert.match(card.body, REAR, `${card.id} L6 뒷모습`);
+    byChar.set(card.tags[2], (byChar.get(card.tags[2]) ?? 0) + 1);
+  }
+  assert.deepEqual(auditAdultNudity(cards), [], 'v94 성인 가림·누드 불변식');
+  assert.deepEqual(auditAdultCards(cards), [], 'v94 레벨 태그·금지어');
+  assert.deepEqual(findDuplicates(cards), [], 'v94 중복 없음');
+
+  // 유형 A — 솔로: `1girl, solo` · 1boy 0 · 유혹구도
+  for (const card of solo) {
+    assert.match(card.body.split('\n\n')[0], /1girl, solo, /, `${card.id} 솔로 표식`);
+    assert.doesNotMatch(card.body, /\b1boy\b/, `${card.id} 솔로인데 상대 표식`);
+    assert.ok(card.tags.includes('유혹구도'), `${card.id} 유혹구도 태그`);
+  }
+  // 유형 B — 2인: `1boy, 1girl` · 상대의 손·허리·벽·침대·책상이 실제로 닿는다 · 행위묘사
+  for (const card of pair) {
+    const head = card.body.split('\n\n')[0];
+    assert.match(head, /1boy, 1girl, /, `${card.id} 2인 표식`);
+    assert.doesNotMatch(head, /1girl, solo/, `${card.id} 2인인데 solo 표식`);
+    assert.ok(card.tags.includes('행위묘사'), `${card.id} 행위묘사 태그`);
+    const action = card.body.split('\n\n')[3];
+    assert.match(action, /\bHe \w/, `${card.id} 상대의 동작`);
+    assert.match(action, /\bShe \w/, `${card.id} 그녀의 자세`);
+    assert.match(action, CONTACT, `${card.id} 맞닿은 신체·벽·침대 묘사`);
+    assert.ok((card.body.match(CONTACT_ALL) ?? []).length >= 2, `${card.id} 접촉 묘사 2회 이상`);
+  }
+  // 캐릭터 분포 — 성인 확정 14명, 미성년 0
+  assert.deepEqual(Object.fromEntries([...byChar].sort()), {
+    '2B': 3, '미사토': 3, '마키마': 5, '블랙 스완': 3, '에스데스': 2, '요르': 5, '제인 도': 3,
+    '카프카': 3, '티파': 5, '페이': 1, '히메노': 5, '라이덴 쇼군': 3, '모토코': 1, '야에 미코': 2
+  }, '캐릭터 14명 분포');
+});
+
+test('v94 카드는 작품 도감·캐릭터 칩·장면 필터·행위묘사 알약·LoRA 배지에 잡힌다', async t => {
+  const { ANIME_V94_ADULT_WORKS } = await loadV94();
+  const { characterKeyOfCard } = evalModule(
+    await readFile(new URL((await readdir(dist)).find(file => file.startsWith('work-index.') && file.endsWith('.js')), dist), 'utf8')
+      + '; return { characterKeyOfCard };', true)();
+  const pairCard = ANIME_V94_ADULT_WORKS.flatMap(work => work.anime).find(card => card.id === 'KA-V94-MAKIMA-P02');
+  assert.equal(characterKeyOfCard('체인소 맨', pairCard), 'makima', '2인 카드도 마키마로 집계된다');
+  const soloCard = ANIME_V94_ADULT_WORKS.flatMap(work => work.anime).find(card => card.id === 'KA-V94-TIFA-S01');
+  assert.equal(characterKeyOfCard('파이널 판타지 VII', soloCard), 'tifa lockhart', '솔로 카드는 티파로 집계된다');
+
+  const context = await openContext(t);
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+
+  await page.locator('#adult-toggle').click();
+  await selectSection(page, 'anime', '체인소 맨');
+
+  // 캐릭터 칩 — 마키마·히메노가 v94 카드까지 세고, 칩을 누르면 v94 2인 카드가 보인다.
+  const chips = await page.locator('[data-char-chip]').allInnerTexts();
+  assert.ok(chips.some(text => /^마키마 \(/.test(text)), chips.join(' / '));
+  await page.locator('[data-char-chip="makima"]').click();
+  const makimaPair = card(page, 'KA-V94-MAKIMA-P02');
+  assert.equal(await makimaPair.count(), 1, '마키마 칩에 v94 2인 카드');
+  assert.equal(await makimaPair.locator('[data-character-badge]').innerText(), '마키마', '2인 카드 캐릭터 배지');
+  assert.equal(await makimaPair.locator('[data-lora-badge]').innerText(), '카라 애니메 · LoRA 1.0', '2인 카드 LoRA 배지');
+  const pairBody = await makimaPair.locator('.prompt-box').innerText().then(flat);
+  assert.match(pairBody, /1boy, 1girl, makima, chainsaw man/);
+  assert.match(pairBody, /He presses her back to the conference door/);
+  await makimaPair.getByRole('button', { name: '복사', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, pairBody);
+  await page.locator('[data-char-chip="makima"]').click();
+
+  // 행위묘사 알약 — v94 2인 카드 6장(마키마 3·히메노 3)이 전부 잡힌다.
+  const actPill = page.locator('#filter-pills').getByRole('button', { name: /^행위묘사/ });
+  assert.equal(await actPill.count(), 1, '행위묘사 알약');
+  assert.match(await actPill.innerText(), /\(29\)$/, '행위묘사 29컷(체인소 맨 성인 전수)');
+  await actPill.click();
+  const shown = await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts();
+  assert.deepEqual(shown.filter(id => id.startsWith('KA-V94-')).sort(),
+    ['KA-V94-HIMENO-P01', 'KA-V94-HIMENO-P02', 'KA-V94-HIMENO-P03', 'KA-V94-MAKIMA-P01', 'KA-V94-MAKIMA-P02', 'KA-V94-MAKIMA-P03'], 'v94 행위묘사 6컷');
+  await page.locator('#filter-pills').getByRole('button', { name: /^전체 \(/ }).click();
+
+  // 장면 필터 — v94 카드는 전부 `원작 재현`이라 그 알약과 작품 도감 장면 줄에 들어간다.
+  const kindChips = await page.locator('[data-kind-chip]').allInnerTexts();
+  const originalChip = kindChips.find(text => text.startsWith('원작 재현'));
+  assert.ok(originalChip, kindChips.join(' / '));
+  await page.locator('[data-kind-chip="original"]').click();
+  assert.ok(await card(page, 'KA-V94-HIMENO-S01').count() === 1, '원작 재현 장면에 v94 솔로 카드');
+  assert.equal(await card(page, 'KA-V94-HIMENO-P03').count(), 1, '원작 재현 장면에 v94 2인 카드');
+  await page.locator('[data-kind-chip="original"]').click();
+
+  // 작품 도감 성인 칩 — 체인소 맨 성인 100컷(마키마 12 + 히메노 3 … v94 10 포함).
+  const adultChip = page.locator('[data-kind-chip="adult"]');
+  assert.match(await adultChip.innerText(), /🔞 성인 \(100\)/, '작품 도감 성인 컷 집계');
+  await adultChip.click();
+  assert.equal(await page.locator('#prompt-grid article').count(), 100, '성인 칩 100컷');
+  await adultChip.click();
+
+  // 다른 작품도 같은 방식으로 붙는다 — 티파(파이널 판타지 VII) 2인 카드.
+  await selectSection(page, 'anime', '파이널 판타지 VII');
+  const tifaPair = card(page, 'KA-V94-TIFA-P03');
+  assert.equal(await tifaPair.count(), 1, '티파 2인 카드');
+  assert.equal(await tifaPair.locator('[data-character-badge]').innerText(), '티파');
   assert.deepEqual(errors, []);
 });

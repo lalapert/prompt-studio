@@ -226,6 +226,7 @@ if (process.argv[1] && import.meta.url === new URL(`file://${process.argv[1]}`).
   const animeExtra = await load('prompts-anime-v73.js', ['ANIME_V73_WORKS', 'ANIME_V73_ADULT_WORKS']);
   const animeV75 = await load('prompts-anime-v75.js', ['ANIME_V75_WORKS', 'ANIME_V75_ADULT_WORKS']);
   const animeV92 = await load('prompts-anime-v92.js', ['ANIME_V92_WORKS', 'ANIME_V92_ADULT_WORKS']);
+  const animeV94 = await load('prompts-anime-v94.js', ['ANIME_V94_ADULT_WORKS']);
   const ocV76 = await load('prompts-oc-v76.js', ['OC_V76_ADULT']);
 
   const general = [...groups(prompts.PROMPT_CATALOG), ...works(prompts.WORK_CATALOG), ...groups(wallpaper.WALLPAPER_CATALOG),
@@ -233,7 +234,8 @@ if (process.argv[1] && import.meta.url === new URL(`file://${process.argv[1]}`).
     ...animeV92.ANIME_V92_WORKS.flatMap(work => work.anime)];
   const adultCards = [...groups(adult.ADULT_PROMPT_CATALOG), ...works(adult.ADULT_WORK_CATALOG), ...groups(wallpaper.WALLPAPER_ADULT_CATALOG),
     ...animeExtra.ANIME_V73_ADULT_WORKS.flatMap(work => work.anime), ...animeV75.ANIME_V75_ADULT_WORKS.flatMap(work => work.anime),
-    ...animeV92.ANIME_V92_ADULT_WORKS.flatMap(work => work.anime), ...groups(ocV76.OC_V76_ADULT)];
+    ...animeV92.ANIME_V92_ADULT_WORKS.flatMap(work => work.anime), ...works(animeV94.ANIME_V94_ADULT_WORKS),
+    ...groups(ocV76.OC_V76_ADULT)];
   const uploadCards = Object.values(upload.UPLOAD_PROMPT_CATALOG).flat();
 
   const violations = [
