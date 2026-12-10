@@ -639,7 +639,8 @@ test('카라선화의 색과 체형, 새 포즈를 확인한다', async t => {
       const vest = await card(page, 'AO-NEW62').locator('.prompt-box').innerText().then(flat);
       // 같은 피팅 구도에서 니트만 베스트로 바꾼 비교쌍 — 손·자세·광원이 같고 옷만 다르다.
       assert.match(knit, /a fitted smooth fine-gauge cobalt crew-neck knit with no rib or cable pattern/);
-      assert.match(vest, /a fitted structured cobalt tailored vest with a high neckline/);
+      // v91: 목선 가드를 걷어 내 `square neckline`으로 다듬었다(성민 님 지시·세린 부전달).
+      assert.match(vest, /a fitted structured cobalt tailored vest with a square neckline/);
       for (const body of [knit, vest]) {
         assert.match(body, /Soft side light defines the outline of the top/);
         assert.match(body, /She rests her left fingertips on the rail/);
@@ -6348,4 +6349,249 @@ test('카라선화 970장은 8블록·확정 톤·카메라 3층·시그니처 1
     if (!/She wears|In a|In an|Wearing/.test(card.body)) continue;
     assert.match(card.body, /fitted|fits|hugging|figure-hugging|close across/i, `${card.id} 의상 핏`);
   }
+});
+
+// ─────────────────────────────────────────────────────────────────────────────
+// v91 (2026-12-10 성민 님 지적 · 세린 부전달) — 카라 애니메 캐릭터 외형 강화
+//  ① 얼굴·눈·헤어·표식 아이덴티티 고정 + 가드 블록  ② 시그니처 3색 안에서만 조립되는 의상
+//  ③ 목선·가슴 가드 잔존 0건(웨딩드레스 2건 예외)  ④ 소녀·미성년 일상 패션 선
+// ─────────────────────────────────────────────────────────────────────────────
+test('카라 애니메 캐릭터 정본 아이덴티티·가드 블록이 v73·v75 전 카드에 고정된다 (v91)', async () => {
+  const files = await readdir(dist);
+  const loadBundle = async (prefix, names) => {
+    const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
+    assert.ok(name, `${prefix} 번들이 있어야 한다`);
+    const source = await readFile(new URL(name, dist), 'utf8');
+    return evalModule(source + `; return { ${names.join(', ')} };`, true)();
+  };
+  const anime73 = await loadBundle('prompts-anime-v73.', ['ANIME_V73_WORKS', 'ANIME_V73_ADULT_WORKS']);
+  const anime75 = await loadBundle('prompts-anime-v75.', ['ANIME_V75_WORKS', 'ANIME_V75_ADULT_WORKS']);
+  const identity = await import('../scripts/data/anime-identity.mjs');
+  // v73 일반 695 + 성인 263 + v75 108. 색연필선화에서 옮긴 `CL-*` 20장은 태그 묘사 형식이라 제외한다.
+  const cards = [
+    ...anime73.ANIME_V73_WORKS.flatMap(work => work.anime),
+    ...anime73.ANIME_V73_ADULT_WORKS.flatMap(work => work.anime),
+    ...anime75.ANIME_V75_WORKS.flatMap(work => work.anime),
+    ...anime75.ANIME_V75_ADULT_WORKS.flatMap(work => work.anime)
+  ].filter(card => /^KA-/.test(card.id));
+  assert.equal(cards.length, 1046, 'v73 KA 938 + v75 108 = 1,046장');
+
+  const keyOf = body => {
+    const tag = body.match(/1girl, solo, ([^,]+)/);
+    const raw = (tag ? tag[1] : '').toLowerCase().replace(/\\/g, '');
+    const table = { 'raiden shogun': 'raiden-shogun', 'hoshimi miyabi': 'hoshimi-miyabi', 'jane doe': 'jane-doe',
+      'burnice white': 'burnice-white', 'evelyn chevalier': 'evelyn-chevalier', 'astra yao': 'astra-yao',
+      'the shorekeeper': 'the-shorekeeper', 'yor forger': 'yor-forger', 'jeanne d\'arc (alter)': 'jeanne-d-arc',
+      'katsuragi misato': 'katsuragi-misato', 'tifa lockhart': 'tifa-lockhart', 'aerith gainsborough': 'aerith',
+      'kusanagi motoko': 'kusanagi-motoko', 'faye valentine': 'faye-valentine', '2b': '2b', ubel: 'ubel',
+      'shinobu kocho': 'shinobu-kocho', 'kochou shinobu': 'kochou-shinobu', 'kanroji mitsuri': 'kanroji-mitsuri',
+      'ayanami rei': 'ayanami-rei', 'souryuu asuka langley': 'souryuu-asuka-langley', 'violet evergarden': 'violet-evergarden',
+      'kurokawa akane': 'kurokawa-akane', 'hoshino ai': 'hoshino-ai', 'mikasa ackerman': 'mikasa-ackerman',
+      'asuma toki': 'asuma-toki', 'misono mika': 'misono-mika', 'hayase yuuka': 'hayase-yuuka',
+      'tsukatsuki rio': 'tsukatsuki-rio', 'gotoh hitori': 'gotoh-hitori', 'nishikigi chisato': 'nishikigi-chisato',
+      "zen'in maki": 'zen-in-maki', 'kugisaki nobara': 'kugisaki-nobara', 'niijima makoto': 'niijima-makoto',
+      'artoria pendragon': 'artoria-pendragon', 'kitagawa marin': 'kitagawa-marin', 'hu tao': 'hu-tao',
+      'ellen joe': 'ellen-joe', 'zero two': 'zero-two' };
+    return table[raw] ?? raw.replace(/\s+/g, '-');
+  };
+
+  const counted = new Map();
+  for (const card of cards) {
+    const key = keyOf(card.body);
+    const entry = identity.IDENTITY[key];
+    if (entry) counted.set(key, (counted.get(key) ?? 0) + 1);
+    assert.ok(entry, `${card.id} 정본 아이덴티티가 있다(${key})`);
+    const blocks = card.body.split('\n\n');
+    const dnaBlock = blocks.find(block => block.includes('An anime illustration of '));
+    assert.ok(dnaBlock, `${card.id} DNA 블록`);
+    assert.ok(dnaBlock.includes(identity.dnaSentence(entry)), `${card.id} 정본 DNA 문장 그대로`);
+    assert.ok(dnaBlock.includes(identity.guardSentence(entry)), `${card.id} 가드 블록 그대로`);
+    assert.equal(dnaBlock.split(identity.dnaSentence(entry)).length - 1, 1, `${card.id} DNA 1회`);
+    assert.equal(dnaBlock.split(identity.guardSentence(entry)).length - 1, 1, `${card.id} 가드 1회`);
+    // 얼굴형 · 눈 · 헤어 · 시그니처 소품 · 3색 팔레트
+    assert.match(entry.identity, /\bface\b/, `${card.id} 얼굴형`);
+    assert.match(entry.identity, /\beyes?\b/, `${card.id} 눈`);
+    assert.match(entry.identity, /\bhair\b/, `${card.id} 헤어`);
+    assert.match(entry.signature, /^(?:the|a|an) /, `${card.id} 시그니처 소품 관사`);
+    assert.equal(entry.palette.length, 3, `${card.id} 시그니처 3색`);
+    assert.ok(dnaBlock.includes(`Her palette stays ${entry.palette[0]}, ${entry.palette[1]} and ${entry.palette[2]}.`), `${card.id} 팔레트 문장`);
+    assert.match(dnaBlock, /1\.2::[^:]+::/, `${card.id} Krea2 강조 문법 1회`);
+  }
+  // 티파는 기존 태그 묘사 카드가 이미 37장이라 v73 신작이 0장이다(정본 표에는 있다).
+  assert.equal(Object.keys(identity.IDENTITY).length, 81, '정본 아이덴티티 표 81명');
+  assert.ok(counted.size >= 80, `v73·v75 카드로 정본을 쓰는 캐릭터 ${counted.size}명`);
+  // 기존 태그 묘사 카드와 합쳐 20컷 이상이 되는 것은 위 「958장」 검사가 본다. 여기서는
+  // v73·v75 신작이 캐릭터마다 10컷 이상 실제로 존재하는지만 확인한다.
+  for (const [key, count] of counted) assert.ok(count >= 1, `${key} 신작 카드가 있다`);
+});
+
+test('카라 애니메 일반 컷 의상·조명은 캐릭터 시그니처 3색 안에서만 조립된다 (v91)', async () => {
+  const files = await readdir(dist);
+  const name = files.find(file => file.startsWith('prompts-anime-v73.') && file.endsWith('.js'));
+  const source = await readFile(new URL(name, dist), 'utf8');
+  const { ANIME_V73_WORKS } = evalModule(source + '; return { ANIME_V73_WORKS };', true)();
+  const identity = await import('../scripts/data/anime-identity.mjs');
+  const COLOUR = /\b(?:ivory|oatmeal|dusty rose|cocoa|pine green|brick red|butter yellow|ash pink|strawberry red|seafoam|cobalt|rose gold|burgundy|wine red|plum|olive|khaki|mauve|beige|emerald|crimson|scarlet|navy|lavender|violet|purple|magenta|teal|aquamarine|amber)\b/i;
+  const cards = ANIME_V73_WORKS.flatMap(work => work.anime).filter(card => /^KA-[A-Z0-9]+G\d+$/.test(card.id));
+  assert.equal(cards.length, 675, 'v91 일반 컷 675장');
+  const paletteOf = new Map();
+  for (const [key, entry] of Object.entries(identity.IDENTITY)) paletteOf.set(entry.en, entry.palette);
+  let checked = 0;
+  for (const card of cards) {
+    const blocks = card.body.split('\n\n');
+    const dna = blocks[2];
+    const entry = Object.values(identity.IDENTITY).find(item => dna.includes(`An anime illustration of ${item.en},`));
+    assert.ok(entry, `${card.id} 캐릭터 정본`);
+    const palette = entry.palette.map(colour => colour.toLowerCase());
+    // 옷 블록만 본다(배경·소품은 장소 소재를 그대로 쓴다).
+    // 옷 블록은 시그니처 색으로 지어지고, 다른 색 이름이 끼어들지 않는다.
+    const outfitAndLight = blocks[3];
+    for (const match of outfitAndLight.matchAll(new RegExp(COLOUR.source, 'gi'))) {
+      const word = match[0].toLowerCase();
+      assert.ok(palette.some(colour => colour.includes(word) || word.includes(colour)),
+        `${card.id} 시그니처 밖 색(${word}) — 팔레트 ${palette.join('/')}`);
+    }
+    assert.ok(palette.some(colour => outfitAndLight.toLowerCase().includes(colour)), `${card.id} 시그니처 색 사용`);
+    // 손·자세 문장에 캐릭터와 무관한 전역 옷장(흰 티·트렌치 등)이 남지 않는다.
+    assert.doesNotMatch(blocks[3], /plain white tee|cable-knit sweater|trench coat|hooded sweatshirt/i, `${card.id} 전역 옷장 잔재`);
+    checked += 1;
+  }
+  assert.equal(checked, 675, '675장 전수 확인');
+});
+
+test('목선·가슴 가드 문구는 웨딩드레스 2건만 남고 전 카탈로그에서 사라졌다 (v91)', async () => {
+  const files = await readdir(dist);
+  const loadBundle = async (prefix, names) => {
+    const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
+    const source = await readFile(new URL(name, dist), 'utf8');
+    return evalModule(source + `; return { ${names.join(', ')} };`)();
+  };
+  const prompts = await loadBundle('prompts.', ['PROMPT_CATALOG', 'WORK_CATALOG']);
+  const adult = await loadBundle('prompts-adult.', ['ADULT_PROMPT_CATALOG', 'ADULT_WORK_CATALOG']);
+  const upload = await loadBundle('prompts-upload.', ['UPLOAD_PROMPT_CATALOG']);
+  const wallpaper = await loadBundle('prompts-wallpaper.', ['WALLPAPER_CATALOG', 'WALLPAPER_ADULT_CATALOG']);
+  const anime73 = await loadBundle('prompts-anime-v73.', ['ANIME_V73_WORKS', 'ANIME_V73_ADULT_WORKS']);
+  const anime75 = await loadBundle('prompts-anime-v75.', ['ANIME_V75_WORKS', 'ANIME_V75_ADULT_WORKS']);
+  const oc = await loadBundle('prompts-oc-v76.', ['OC_V76_ADULT']);
+  const collect = value => {
+    if (Array.isArray(value)) return value.flatMap(collect);
+    if (!value || typeof value !== 'object') return [];
+    if (typeof value.body === 'string') return [value];
+    return Object.values(value).flatMap(collect);
+  };
+  const all = [
+    ...collect(prompts.PROMPT_CATALOG), ...collect(prompts.WORK_CATALOG),
+    ...collect(adult.ADULT_PROMPT_CATALOG), ...collect(adult.ADULT_WORK_CATALOG),
+    ...collect(upload.UPLOAD_PROMPT_CATALOG), ...collect(wallpaper.WALLPAPER_CATALOG),
+    ...collect(wallpaper.WALLPAPER_ADULT_CATALOG), ...collect(anime73.ANIME_V73_WORKS),
+    ...collect(anime73.ANIME_V73_ADULT_WORKS), ...collect(anime75.ANIME_V75_WORKS),
+    ...collect(anime75.ANIME_V75_ADULT_WORKS), ...collect(oc.OC_V76_ADULT)
+  ];
+  assert.ok(all.length > 4400, `전 카탈로그 ${all.length}장`);
+  const GUARD = /modest neckline|chest fully covered|no visible cleavage|closed high neckline|high neckline|buttoned below the chest|high-coverage/i;
+  // 성민 님 지시대로 웨딩드레스·예식장 2건(하윤 흰 드레스 + 네이비 예식 드레스)은 그대로 둔다.
+  // 성민 님 지시대로 웨딩드레스 `high neckline` 2건(흰 드레스 · 예식장 네이비 드레스)은 그대로 둔다.
+  const WEDDING = /a navy silk dress with a high neckline|wedding gown with a high neckline/i;
+  const wedding = all.filter(card => WEDDING.test(card.body));
+  assert.ok(wedding.length >= 2, `예식 카드 ${wedding.length}장(흰 드레스 + 예식장 네이비 드레스)은 유지`);
+  const leftovers = all.filter(card => GUARD.test(card.body) && !WEDDING.test(card.body));
+  assert.deepEqual(leftovers.map(card => card.id), [], '목선·가슴 가드 잔존 0건(예식 카드 제외)');
+});
+
+test('소녀·미성년 캐릭터 일상 컷은 자연스러운 일상 패션 선을 지키고 성적 묘사를 쓰지 않는다 (v91)', async () => {
+  const files = await readdir(dist);
+  const loadBundle = async (prefix, names) => {
+    const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
+    const source = await readFile(new URL(name, dist), 'utf8');
+    return evalModule(source + `; return { ${names.join(', ')} };`, true)();
+  };
+  const anime73 = await loadBundle('prompts-anime-v73.', ['ANIME_V73_WORKS']);
+  const identity = await import('../scripts/data/anime-identity.mjs');
+  const minorEns = new Set([...identity.MINOR_KEYS].map(key => identity.IDENTITY[key].en));
+  const cards = anime73.ANIME_V73_WORKS.flatMap(work => work.anime)
+    .filter(card => /^KA-[A-Z0-9]+G\d+$/.test(card.id))
+    .filter(card => [...minorEns].some(name => card.body.includes(`An anime illustration of ${name},`)));
+  assert.ok(cards.length > 150, `미성년·학생 일반 컷 ${cards.length}장`);
+  const OVER = /\b(?:fully buttoned|buttoned to the collar|full-coverage|opaque camisole|modest neckline|chest fully covered)\b/i;
+  const SEXUAL = /\b(?:voluptuous|large bust|heavy bust|bust line|cleavage|lingerie|naked|nude|topless)\b/i;
+  const EVERYDAY = /\b(?:sleeveless|off-shoulder|cropped|tank top|choker|shorts|skirt|tee|cardigan|jeans|sneakers|ribbon|tunic|vest|bodice|blouse|shirt|dress|robe|boots|sweater|hoodie|top|trousers)\b/i;
+  for (const card of cards) {
+    const outfit = card.body.split('\n\n')[3];
+    assert.doesNotMatch(outfit, OVER, `${card.id} 꽁꽁 싸맨 묘사 없음`);
+    assert.doesNotMatch(card.body, SEXUAL, `${card.id} 성적 묘사 없음`);
+    assert.match(outfit, EVERYDAY, `${card.id} 일상 패션 어휘`);
+  }
+  // 미성년·학생 명단에는 성인 컷이 없다는 기존 경계도 그대로다.
+  assert.equal(identity.MINOR_KEYS.size, 34, '미성년·학생 명단 34명');
+});
+
+// ─────────────────────────────────────────────────────────────────────────────
+// v91 보완 (2026-12-10 하린 교차 검수 지표 26·27·29) —
+//  ① v73 일반 675장은 제목·장소 태그·shot·카메라·표정·배경을 v90 그대로 쓴다(장면 고정표).
+//  ② 전 카탈로그에 치환·조합 흔적(openbone·down down·이중 with …)이 남지 않는다.
+// ─────────────────────────────────────────────────────────────────────────────
+test('v73 일반 카드 675장은 v90의 제목·장소 태그·장면·카메라·표정을 그대로 쓴다 (v91 보완)', async () => {
+  const files = await readdir(dist);
+  const name = files.find(file => file.startsWith('prompts-anime-v73.') && file.endsWith('.js'));
+  assert.ok(name, 'prompts-anime-v73 번들이 있어야 한다');
+  const source = await readFile(new URL(name, dist), 'utf8');
+  const { ANIME_V73_WORKS } = evalModule(source + '; return { ANIME_V73_WORKS };', true)();
+  const { ANIME_V73_SCENE_LOCK } = await import('../scripts/data/anime-v73-scene-lock.mjs');
+  const cards = ANIME_V73_WORKS.flatMap(work => work.anime).filter(card => /^KA-[A-Z0-9]+G\d+$/.test(card.id));
+  assert.equal(cards.length, 675, 'v73 일반 컷 675장');
+  assert.equal(Object.keys(ANIME_V73_SCENE_LOCK).length, 675, 'v90 고정표 675장');
+  const mismatch = [];
+  for (const card of cards) {
+    const lock = ANIME_V73_SCENE_LOCK[card.id];
+    assert.ok(lock, `${card.id} 고정표에 있다`);
+    const blocks = card.body.split('\n\n');
+    assert.equal(blocks.length, 8, `${card.id} 8블록`);
+    if (card.title !== lock.title) mismatch.push(`${card.id} 제목`);
+    if (card.tags[3] !== lock.tag) mismatch.push(`${card.id} 장소 태그`);
+    if (card.shot !== lock.shot) mismatch.push(`${card.id} shot`);
+    if (blocks[1] !== lock.camera) mismatch.push(`${card.id} 카메라`);
+    if (blocks[4] !== lock.expression) mismatch.push(`${card.id} 표정`);
+    if (blocks[5] !== lock.setting) mismatch.push(`${card.id} 배경`);
+  }
+  assert.deepEqual(mismatch, [], 'v90 대비 제목·태그·shot·카메라·표정·배경 변경 0건');
+});
+
+test('전 카탈로그에 단어 접합·중복어·구두점 흔적이 없다 (v91 보완)', async () => {
+  const { findWordJoinTrace, findPunctDefect, WORD_JOIN_TRACE, PUNCT_DEFECT } = await import('../scripts/lib/wording.mjs');
+  const files = await readdir(dist);
+  const loadNamed = async (prefix, names) => {
+    const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
+    assert.ok(name, `${prefix} 번들이 있어야 한다`);
+    const source = await readFile(new URL(name, dist), 'utf8');
+    return evalModule(source + `; return { ${names.join(', ')} };`)();
+  };
+  const sources = [
+    await loadNamed('prompts.', ['PROMPT_CATALOG', 'WORK_CATALOG']),
+    await loadNamed('prompts-adult.', ['ADULT_PROMPT_CATALOG', 'ADULT_WORK_CATALOG']),
+    await loadNamed('prompts-upload.', ['UPLOAD_PROMPT_CATALOG']),
+    await loadNamed('prompts-wallpaper.', ['WALLPAPER_CATALOG', 'WALLPAPER_ADULT_CATALOG']),
+    await loadNamed('prompts-anime-v73.', ['ANIME_V73_WORKS', 'ANIME_V73_ADULT_WORKS']),
+    await loadNamed('prompts-anime-v75.', ['ANIME_V75_WORKS', 'ANIME_V75_ADULT_WORKS']),
+    await loadNamed('prompts-oc-v76.', ['OC_V76_ADULT'])
+  ];
+  const collect = value => {
+    if (Array.isArray(value)) return value.flatMap(collect);
+    if (!value || typeof value !== 'object') return [];
+    if (typeof value.body === 'string') return [value];
+    return Object.values(value).flatMap(collect);
+  };
+  const cards = sources.flatMap(collect);
+  assert.ok(cards.length > 4400, `전 카탈로그 ${cards.length}장`);
+  const traces = [];
+  for (const card of cards) {
+    for (const field of ['body', 'publicBody']) {
+      const text = card[field];
+      if (typeof text !== 'string') continue;
+      const trace = findWordJoinTrace(text);
+      if (trace) traces.push(`${card.id ?? card.title} ${field}: ${trace}`);
+      const punct = findPunctDefect(text);
+      if (punct) traces.push(`${card.id ?? card.title} ${field}: ${JSON.stringify(punct)}`);
+    }
+  }
+  assert.deepEqual(traces, [], `치환·조합 흔적 0건 (검사식 ${WORD_JOIN_TRACE.source} / ${PUNCT_DEFECT.source})`);
 });

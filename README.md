@@ -23,6 +23,17 @@ npm run preview
 
 체크, 직접 추가한 카드, 커스텀 OC는 브라우저의 로컬 저장소에 있습니다. 기존 Pages 주소를 같은 브라우저 프로필에서 다시 열면 이전 데이터를 읽습니다. 내려받은 HTML, 다른 도메인, 다른 프로필은 각자의 저장 공간을 사용합니다.
 
+## 카라 애니메 캐릭터 외형 강화 (v91, 2026-12-10)
+
+성민 님 지적(「카라2 애니메 캐릭터 테스트 중 얼굴이나 의상·소품이 간혹 이상하게 나오는 현상」)과 세린 부전달 추가 지시를 한 번에 반영했습니다.
+
+- **정본 아이덴티티 표**: `scripts/data/anime-identity.mjs`에 캐릭터 **81명**(성인 47 · 미성년·학생 34)의 얼굴형·눈(색·모양)·헤어(길이·앞머리·묶음·장식)·표식·체형·시그니처 3색·대표 소품을 한 번만 적고, v73·v75 카드 **1,046장**이 그 문장을 그대로 씁니다. DNA 블록은 네 문장 — 정본 묘사 → 체형 → 시그니처 소품·3색 팔레트 → `1.2::핵심 식별 3요소::`(Krea 2 강조 문법, 카드당 1회).
+- **의상은 캐릭터 색 안에서만**: 일반 컷 675장은 세계관 의상 사전(`fantasy`·`tech`·`modern`·`casual`)의 **형태+컷+색+재질** 조각으로 조립합니다. 예전 전역 옷장(흰 티·트렌치·후드)은 카라 애니메 일반 컷에서 사라졌고, 장식 포인트도 화면에 실제로 있는 것만 부릅니다.
+- **목선·가슴 가드 11곳 제거**: v77에 폐지된 `Modest neckline`과 같은 뜻의 다른 표기(`high neckline`·`modest neckline`·`keeps her chest fully covered`)를 `prompts.js`·`prompts-upload.js`·`prompts-wallpaper.js`에서 걷어 냈습니다. 웨딩드레스 `high neckline` 2건은 지시대로 유지합니다. `buttoned below the chest`·`fully buttoned`·`buttoned to the collar`·`full-coverage` 같은 가드형 표기도 함께 다듬었습니다.
+- **소녀·미성년 일상 패션 선**: 미성년·학생 34명은 `casual` 의상 사전으로 민소매·오프숄더·크롭·탱크톱·초커 같은 일상 어휘를 쓰고, 체형은 성적 묘사 없이 작은 체구로만 적습니다(`voluptuous`·`large bust`·`lingerie` 0건, `MINOR_CHARACTERS` 성인 컷 0 유지).
+- **검증**: `node scripts/verify-kara-identity.mjs`가 1,046장 전수(정본 DNA·가드 1회 · 3색 문장 · `1.2::` 1회 · 8블록 · 목선 가드 0 · 미성년 과잉 가림 0 · 일상 어휘)를 확인합니다. `node scripts/invariants.mjs` 위반 0 · `node scripts/verify-anime-v73.mjs` 위반 0 · `npm run build` 성공 · `npm test` **80개** 통과(v91 신규 4개 + 보완 2개). 규칙은 [프롬프트 작성 규칙 §34](PROMPT_WRITING_RULES.md)입니다.
+- **v91 보완(2026-12-10)**: 하린 교차 검수(27/30 = 90.0)가 잡은 세 지표를 고쳤습니다. v73 일반 675장은 **v90 확정 장면 고정표**(`scripts/data/anime-v73-scene-lock.mjs`)에서 제목·장소 태그·`shot`·카메라·표정·배경을 그대로 쓰고 ③ DNA·④ 의상·⑦ 조명만 새로 씁니다(장소 태그·제목·장면 변경 0건). 일괄 치환으로 생긴 단어 접합 13건(`openbone`·`with the collar open with`·`face down down` 등)은 단어 경계 규칙(`scripts/lib/wording.mjs`)과 `scripts/fix-word-joins.mjs`로 복구했고, `tests/studio.test.mjs`가 전 카탈로그에서 다시 생기지 않는지 확인합니다. 자체 30지표(`scripts/audit-kara-v91.mjs`)는 교차 검수표와 같은 30개로 맞췄고 30/30입니다.
+
 ## 만화 연재 — 만화 제작실 (v80~v88, 2026-12-10)
 
 상단 메뉴 **📖 만화 연재**는 `배경화면 화보용` 바로 옆에 선 여섯 번째 메뉴이자, 카탈로그·화보·제작실과 별개의 화면입니다. 시리즈 알약 → 회차 → 페이지 카드 순서로 열리고, 카드 1장이 프롬프트 1개입니다.
