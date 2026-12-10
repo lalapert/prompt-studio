@@ -869,6 +869,8 @@ Min(@karina) 님 비서 세린 님 확정 기준으로, `src/prompts-adult.js`�
 | `src/prompts-anime-v75.js` | 108 | 108 (생성기에서 8블록) | 8.9 |
 | `src/prompts-oc-v76.js` | 96 | 96 (조립 함수에서 문단 결합) | 3.5 |
 
+> 이 표는 v84가 다룬 6개 파일만이다. **`src/prompts-anime-v73.js` · `src/prompts-comic.js` · `src/prompts-format.js`는 빠져 있었고**, 그중 v73의 283장이 한 줄 통짜로 남아 §32(v89)에서 마저 정리했다.
+
 ### 28-3. 만든 방식
 
 - **`src/prompts.js` · `prompts-adult.js` · `prompts-wallpaper.js` · `prompts-upload.js`**: `scripts/lib/paragraphs.mjs`의 `paragraphize()`로 문자열 리터럴을 다시 썼다(템플릿 리터럴 `${...}`은 조각별로 처리). `scripts/apply-paragraphs.mjs`가 대상이고, `--check`로 문단이 없는 본문을 잡는다.
@@ -968,3 +970,38 @@ Min(@karina) 님 비서 세린 님 확정 기준으로, `src/prompts-adult.js`�
 ### 31-3. 검증
 
 - `npm test`의 「만화 연재 자막 — 한글 자막 기본 크기를 영어 글자 높이의 1.14배(샘플 70→80px)로 키우고 여백·아래 마진 가드를 유지한다 (v87)」가 ⑴ `SIZE_RATIO` 1.10~1.30 ⑵ `MAX_SIZE_RATIO` ≥ 기본 비율 · ≤ 1.5 ⑶ `gap_capacity()`·`BOTTOM_MARGIN_RATIO`·아래 여백을 넘기는 `fit_font` 호출·`--max-size-ratio` 옵션 존재 ⑷ 이 문서의 1.14 · 80px 기록을 확인한다(스크립트와 문서가 어긋나면 실패).
+
+## 32. v89 — v73 잔여 283장 + 조립 함수 출력물 문단 누락 0건 (2026-12-10)
+
+성민 님이 라이브 화면을 보고 **"PR #60 이후에도 `src/prompts-anime-v73.js` 958개 카드 중 283개(`KA-RAPIX01`·`KA-RAPIX02`·`CL-MK01`~ 등)가 `\n\n` 문단 줄바꿈 없이 한 줄 통짜로 남아 있다"**고 긴급 최우선 시정을 지시했다. 세린 부장(@karina) 전달로 §21 제작실은 건드리지 않고 카탈로그만 손봤다.
+
+### 32-1. 원인
+
+- v84(§28)는 `prompts.js`·`prompts-adult.js`·`prompts-wallpaper.js`·`prompts-upload.js`·`prompts-anime-v75.js`·`prompts-oc-v76.js` 6개 파일만 대상으로 삼았다. 생성기 산출물인 `src/prompts-anime-v73.js`와 조립 함수가 본문을 만드는 `src/prompts-comic.js`·`src/prompts-format.js`는 그 목록에 없었다.
+- v73 생성기 `scripts/generate-anime-v73.mjs` 안에서 문단이 끊긴 두 자리:
+  - **성인 컷 `adultCard()`** — 9개 조각을 `.join(' ')`로 이어 263장(`KA-…X01`~)이 한 줄이 됐다(일반 컷 `composeGeneral()`은 `.join('\n\n')`으로 8블록이었다).
+  - **이관 카드 `migrated`** — `scripts/data/migrated-colorline-anime.json`의 한 줄 원문을 그대로 옮겨 20장(`CL-MK`·`CL-RZ`·`CL-JD`·`CL-SK`)이 한 줄이 됐다.
+- 만화 `buildComicPrompt()`는 줄을 `\n` 하나로만 이어, 카드 25장 어디에도 빈 줄 문단이 없었다.
+
+### 32-2. 적용 규칙 — `scripts/lib/paragraphs-v73.mjs`
+
+문장 구조(앵커)로 문단을 끊는다. **단어·태그·문장·쉼표는 그대로 두고 빈 줄만 넣으며**, 되돌리면 원문과 같아야 하고(`split('\n\n').join(' ')` 비교) 쉼표 수가 달라지면 예외를 던진다.
+
+| 카드 | 문단(8블록) |
+|---|---|
+| 성인 컷 `KA-…X` (263) | ① 화풍·품질 태그 ② 카메라 ③ 캐릭터 DNA ④ `The setting is …` ⑤ `She is …, wearing …` ⑥ `The frame catches …` ⑦ `Her expression is …, and the light is ….`+ambient ⑧ `Dazzling rim lighting … no 3D look.` |
+| 이관 카드 `CL-…` (20) | ① 태그 묶음 ② `anime illustration of …` DNA ③ `wearing …` ④ 카메라 한 절 ⑤ 동작·배경 ⑥ `tasteful non-explicit framing …` ⑦ `top-tier 2D anime illustration …` ⑧ `Dazzling rim lighting …` |
+| 만화 카드 (25) | ① 페이지·구도 헤더(사람 수·패널·화풍·팔레트·배경) ② 캐릭터 DNA·고정 가드 ③ 말풍선·카메라 규칙 ④ 패널별 지시 ⑤ 글자 가드 ⑥ `Text:` |
+
+### 32-3. 적용 경로
+
+- **`src/prompts-anime-v73.js`**: `scripts/apply-paragraphs-v73.mjs`가 `body:` 리터럴 중 문단이 없는 283건만 다시 썼다(`--check`로 누락 0건 확인). 생성기 파일이라 `scripts/generate-anime-v73.mjs`도 같이 고쳤다 — `adultCard()`가 `splitAdultCard()`로 8블록을 잇고, 이관 카드는 `splitMigratedCard()`를 거친다. 그래서 다시 생성해도 한 줄로 돌아가지 않는다.
+- **`src/prompts-comic.js`**: `buildComicPrompt()`가 6개 묶음을 `\n\n`으로 잇는다(묶음 안은 `\n`). 카드 `body`는 여전히 조립 함수 결과 그대로다(`card.body === buildComicPrompt(card)`).
+- **`src/prompts-format.js`**: 카드 본문은 이미 문단이 있었다. 슬롯 치환 `buildFormatPrompt()`가 문단을 유지하는지 검사에 넣었다.
+
+### 32-4. 검증
+
+- 전 카탈로그 스캔 **본문 5,334건 · 문단 없는 본문 0건 · 경계 공백 0건** (`prompts` 1,827 / `prompts-adult` 2,035 / `prompts-wallpaper` 52 / `prompts-upload` 222 / `prompts-anime-v73` 958 / `prompts-anime-v75` 108 / `prompts-oc-v76` 96 / `prompts-comic` 25 / `prompts-format` 11).
+- v73 958장은 공백만 빼고 **원문과 완전히 같다** — 카드 수·ID·제목·태그·`shot`·`ratio`·`lora`·본문 글자 전수 대조(차이 0). 283장 모두 8문단.
+- `scripts/invariants.mjs` 위반 0건(일반 2,562 · 성인 2,514 · 업로드 197).
+- 새 검사 「전 카탈로그(조립 함수 출력물 포함) 프롬프트 문단(`\n\n`) 누락 0건」이 ⑴ 9개 파일 전수 본문 문단 유무·경계 공백 ⑵ v73 958장·5문단 이상 ⑶ 만화 조립 결과 = `body`·첫 문단 헤더·마지막 문단 `Text:` ⑷ 포맷 슬롯 치환 뒤 문단 유지를 확인한다.
