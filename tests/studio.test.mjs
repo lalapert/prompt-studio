@@ -6524,3 +6524,74 @@ test('소녀·미성년 캐릭터 일상 컷은 자연스러운 일상 패션 �
   // 미성년·학생 명단에는 성인 컷이 없다는 기존 경계도 그대로다.
   assert.equal(identity.MINOR_KEYS.size, 34, '미성년·학생 명단 34명');
 });
+
+// ─────────────────────────────────────────────────────────────────────────────
+// v91 보완 (2026-12-10 하린 교차 검수 지표 26·27·29) —
+//  ① v73 일반 675장은 제목·장소 태그·shot·카메라·표정·배경을 v90 그대로 쓴다(장면 고정표).
+//  ② 전 카탈로그에 치환·조합 흔적(openbone·down down·이중 with …)이 남지 않는다.
+// ─────────────────────────────────────────────────────────────────────────────
+test('v73 일반 카드 675장은 v90의 제목·장소 태그·장면·카메라·표정을 그대로 쓴다 (v91 보완)', async () => {
+  const files = await readdir(dist);
+  const name = files.find(file => file.startsWith('prompts-anime-v73.') && file.endsWith('.js'));
+  assert.ok(name, 'prompts-anime-v73 번들이 있어야 한다');
+  const source = await readFile(new URL(name, dist), 'utf8');
+  const { ANIME_V73_WORKS } = evalModule(source + '; return { ANIME_V73_WORKS };', true)();
+  const { ANIME_V73_SCENE_LOCK } = await import('../scripts/data/anime-v73-scene-lock.mjs');
+  const cards = ANIME_V73_WORKS.flatMap(work => work.anime).filter(card => /^KA-[A-Z0-9]+G\d+$/.test(card.id));
+  assert.equal(cards.length, 675, 'v73 일반 컷 675장');
+  assert.equal(Object.keys(ANIME_V73_SCENE_LOCK).length, 675, 'v90 고정표 675장');
+  const mismatch = [];
+  for (const card of cards) {
+    const lock = ANIME_V73_SCENE_LOCK[card.id];
+    assert.ok(lock, `${card.id} 고정표에 있다`);
+    const blocks = card.body.split('\n\n');
+    assert.equal(blocks.length, 8, `${card.id} 8블록`);
+    if (card.title !== lock.title) mismatch.push(`${card.id} 제목`);
+    if (card.tags[3] !== lock.tag) mismatch.push(`${card.id} 장소 태그`);
+    if (card.shot !== lock.shot) mismatch.push(`${card.id} shot`);
+    if (blocks[1] !== lock.camera) mismatch.push(`${card.id} 카메라`);
+    if (blocks[4] !== lock.expression) mismatch.push(`${card.id} 표정`);
+    if (blocks[5] !== lock.setting) mismatch.push(`${card.id} 배경`);
+  }
+  assert.deepEqual(mismatch, [], 'v90 대비 제목·태그·shot·카메라·표정·배경 변경 0건');
+});
+
+test('전 카탈로그에 단어 접합·중복어·구두점 흔적이 없다 (v91 보완)', async () => {
+  const { findWordJoinTrace, findPunctDefect, WORD_JOIN_TRACE, PUNCT_DEFECT } = await import('../scripts/lib/wording.mjs');
+  const files = await readdir(dist);
+  const loadNamed = async (prefix, names) => {
+    const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
+    assert.ok(name, `${prefix} 번들이 있어야 한다`);
+    const source = await readFile(new URL(name, dist), 'utf8');
+    return evalModule(source + `; return { ${names.join(', ')} };`)();
+  };
+  const sources = [
+    await loadNamed('prompts.', ['PROMPT_CATALOG', 'WORK_CATALOG']),
+    await loadNamed('prompts-adult.', ['ADULT_PROMPT_CATALOG', 'ADULT_WORK_CATALOG']),
+    await loadNamed('prompts-upload.', ['UPLOAD_PROMPT_CATALOG']),
+    await loadNamed('prompts-wallpaper.', ['WALLPAPER_CATALOG', 'WALLPAPER_ADULT_CATALOG']),
+    await loadNamed('prompts-anime-v73.', ['ANIME_V73_WORKS', 'ANIME_V73_ADULT_WORKS']),
+    await loadNamed('prompts-anime-v75.', ['ANIME_V75_WORKS', 'ANIME_V75_ADULT_WORKS']),
+    await loadNamed('prompts-oc-v76.', ['OC_V76_ADULT'])
+  ];
+  const collect = value => {
+    if (Array.isArray(value)) return value.flatMap(collect);
+    if (!value || typeof value !== 'object') return [];
+    if (typeof value.body === 'string') return [value];
+    return Object.values(value).flatMap(collect);
+  };
+  const cards = sources.flatMap(collect);
+  assert.ok(cards.length > 4400, `전 카탈로그 ${cards.length}장`);
+  const traces = [];
+  for (const card of cards) {
+    for (const field of ['body', 'publicBody']) {
+      const text = card[field];
+      if (typeof text !== 'string') continue;
+      const trace = findWordJoinTrace(text);
+      if (trace) traces.push(`${card.id ?? card.title} ${field}: ${trace}`);
+      const punct = findPunctDefect(text);
+      if (punct) traces.push(`${card.id ?? card.title} ${field}: ${JSON.stringify(punct)}`);
+    }
+  }
+  assert.deepEqual(traces, [], `치환·조합 흔적 0건 (검사식 ${WORD_JOIN_TRACE.source} / ${PUNCT_DEFECT.source})`);
+});

@@ -1120,7 +1120,25 @@ Min(@karina) 님 비서 세린 님 확정 기준으로, `src/prompts-adult.js`�
 - `scripts/generate-anime-v73.mjs` · `scripts/generate-anime-v75.mjs` — 정본 표에서 DNA·가드를 가져오고, 일반 컷 의상을 조립한다. `keyOf`가 `,\n\n`(v84 문단) 뒤 이름을 못 읽어 부족분 계산이 틀리던 것도 함께 고쳤다(958장 수량 유지).
 - `scripts/generate-studio-reference.mjs` — 카라선화 접두를 v90 확정 톤으로 맞췄다(적용률 0 → 1).
 - `scripts/verify-kara-identity.mjs` — 1,046장 전수(정본 DNA·가드 1회 · 3색 문장 · `1.2::` 1회 · 8블록 · 목선 가드 0 · 미성년 과잉 가림 0 · 일상 어휘).
-- `tests/studio.test.mjs` — v91 검사 4개 추가(전체 78개).
+- `tests/studio.test.mjs` — v91 검사 4개 + 보완 검사 2개(전체 80개).
 - `node scripts/invariants.mjs` 위반 0(일반 2,562 · 성인 2,514 · 업로드 197) · `node scripts/verify-anime-v73.mjs` 위반 0 · `npm run build` 성공.
 - 수량·ID·태그·`shot`·장면·성인 키트는 바꾸지 않았다. 성인 카드 263+108장은 ③ DNA 블록만 바뀌었다(나머지 블록 동일).
 - 티파(`tifa-lockhart`)는 기존 태그 묘사 카드가 이미 37장이라 v73 신작이 0장이다. 정본 표에는 들어 있으니 다음 신작 배치에서 v73 카드로도 쓰인다.
+
+### 34-6. v91 보완 — v90 장면 고정표 · 단어 접합 수선 (2026-12-10, 하린 교차 검수 27/30 = 90.0점 이후)
+
+하린 교차 검수가 세 지표를 실패로 잡았다. 원인과 처방은 아래와 같다.
+
+| 실패 지표 | 교차 실측 | 원인 | 처방 |
+| --- | --- | --- | --- |
+| 26 태그 불변 | 644/675장 장소(4번째) 태그 변경 | 재생성기가 장소를 **장소 사용 균형 상태**로 고르는데, 옷·충돌 검사가 바뀌자 재시도 횟수가 달라져 같은 번호에 다른 장소가 배정됐다 | 장소·제목·장면·카메라·표정·`shot`을 **v90 고정표**에서 그대로 읽는다 |
+| 27 제목·장면 불변 | 제목 644 · 장면 662 · 카메라 656 · 표정 583 변경 | 같은 원인(재생성이 곧 재배정) | 같은 처방 — ③ DNA·④ 의상·⑦ 조명만 새로 쓰고 ②·⑤·⑥과 제목·태그·`shot`은 고정 |
+| 29 단어 접합·중복어 | 13건/11장(`openbone` 2 · `fully with the collar open` 1 · `with the collar open with …` 8/6장 · `face down down` 2) | 목선 가드 일괄 치환이 **단어 경계 없이** `buttoned to the collar`를 물어 `collarbone` 꼬리를 남겼고, `sets {prop} down`이 `a phone face down` 소품과 겹쳤다 | 수선 스크립트(단어 경계) + 소품이 `down`으로 끝나면 그 동작을 후보에서 제외 + 회귀 검사 |
+
+- **v90 장면 고정표** — `scripts/data/anime-v73-scene-lock.mjs`(675장). `scripts/lock-anime-v73-scenes.mjs`가 기준 커밋(`9af0c46`)의 `src/prompts-anime-v73.js`에서 제목·장소 태그·`shot`·카메라(②)·표정(⑤)·배경(⑥)·소품을 떠서 만든다. `--check`로 표가 기준 커밋과 같은지 언제든 대조한다.
+- **생성기** — `scripts/generate-anime-v73.mjs`의 `composeLocked()`가 고정표가 있는 카드는 그 여섯 값을 그대로 쓰고, ③ DNA(정본 표)·④ 의상(시그니처 3색 의상 사전)·⑦ 조명만 새로 쓴다. 조명은 고정표의 장소 태그로 원래 배경 계열을 찾아 같은 계열 안에서 고른다. 고정표에 없는 카드(앞으로 새로 추가될 캐릭터)만 예전 자유 조합 경로를 쓴다.
+- **단어 접합 수선** — `scripts/lib/wording.mjs`가 치환 규칙(모두 `\b` 단어 경계)과 금지 흔적(`openbone`·`fully with`·`down down`·`with the collar open with`·중복 기능어)을 한 곳에 정의하고, `scripts/fix-word-joins.mjs`가 카탈로그 7개 파일에 적용한다(`--check`는 수선 없이 남은 흔적만 센다). 13건 전부 0건이 됐고, `VERAA12`에 `fully buttoned`를 빼며 남은 `,.` 1건도 함께 고쳤다.
+- **회귀 검사** — `tests/studio.test.mjs`에 ⑴ v73 일반 675장이 v90 고정표와 1:1인지(제목·장소 태그·`shot`·카메라·표정·배경, 불일치 0) ⑵ 전 카탈로그 5,273장에 단어 접합·중복어·구두점 흔적이 0건인지 두 검사를 추가했다(전체 80개).
+- **자체 30지표 정합** — `scripts/audit-kara-v91.mjs`를 하린 교차 검수표와 같은 30개로 맞췄다. 이전 판은 24·28·29·30번이 `ok: true` 상수였고 보존 지표가 없었다. 이제 30개를 전부 이 파일에서 세고, 30번은 `verify-kara-identity`·`verify-anime-v73`·`verify-lineart-v89`·`invariants`·`npm run build`·`npm test`를 **실제로 실행한 결과**를 쓴다. 결과 30/30 = 100.
+- **성인 카탈로그 유지** — `MINOR_KEYS`는 v73 신작 기준이다. 기존 성인 카탈로그의 레제 성인 25장(`ADULT_WORK_CATALOG`·`ADULT_PROMPT_CATALOG`)과 스파클 성인 6장(`KA-SPARKLEX01`~`06`)은 이번 보완에서 삭제·이동·태그·수위 변경 0건으로 그대로 둔다(성인 371장의 ③ DNA만 교체한 것은 이 PR 설계 그대로).
+- **남긴 것** — `full-coverage`·`high-coverage`·`opaque camisole` 표기 6건은 v91 범위 밖 기존 카드(일반 카탈로그의 일상복 묘사)에 있고 v90에도 29건 있었다. 이번 보완은 그 카드들을 고치지 않는다(지표 18은 기준 대비 신규 0건으로 센다).

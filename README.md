@@ -31,7 +31,8 @@ npm run preview
 - **의상은 캐릭터 색 안에서만**: 일반 컷 675장은 세계관 의상 사전(`fantasy`·`tech`·`modern`·`casual`)의 **형태+컷+색+재질** 조각으로 조립합니다. 예전 전역 옷장(흰 티·트렌치·후드)은 카라 애니메 일반 컷에서 사라졌고, 장식 포인트도 화면에 실제로 있는 것만 부릅니다.
 - **목선·가슴 가드 11곳 제거**: v77에 폐지된 `Modest neckline`과 같은 뜻의 다른 표기(`high neckline`·`modest neckline`·`keeps her chest fully covered`)를 `prompts.js`·`prompts-upload.js`·`prompts-wallpaper.js`에서 걷어 냈습니다. 웨딩드레스 `high neckline` 2건은 지시대로 유지합니다. `buttoned below the chest`·`fully buttoned`·`buttoned to the collar`·`full-coverage` 같은 가드형 표기도 함께 다듬었습니다.
 - **소녀·미성년 일상 패션 선**: 미성년·학생 34명은 `casual` 의상 사전으로 민소매·오프숄더·크롭·탱크톱·초커 같은 일상 어휘를 쓰고, 체형은 성적 묘사 없이 작은 체구로만 적습니다(`voluptuous`·`large bust`·`lingerie` 0건, `MINOR_CHARACTERS` 성인 컷 0 유지).
-- **검증**: `node scripts/verify-kara-identity.mjs`가 1,046장 전수(정본 DNA·가드 1회 · 3색 문장 · `1.2::` 1회 · 8블록 · 목선 가드 0 · 미성년 과잉 가림 0 · 일상 어휘)를 확인합니다. `node scripts/invariants.mjs` 위반 0 · `node scripts/verify-anime-v73.mjs` 위반 0 · `npm run build` 성공 · `npm test` **78개** 통과(v91 신규 4개 — 정본 아이덴티티·가드 / 시그니처 3색 의상 / 목선 가드 0건 / 미성년 일상 패션). 규칙은 [프롬프트 작성 규칙 §34](PROMPT_WRITING_RULES.md)입니다.
+- **검증**: `node scripts/verify-kara-identity.mjs`가 1,046장 전수(정본 DNA·가드 1회 · 3색 문장 · `1.2::` 1회 · 8블록 · 목선 가드 0 · 미성년 과잉 가림 0 · 일상 어휘)를 확인합니다. `node scripts/invariants.mjs` 위반 0 · `node scripts/verify-anime-v73.mjs` 위반 0 · `npm run build` 성공 · `npm test` **80개** 통과(v91 신규 4개 + 보완 2개). 규칙은 [프롬프트 작성 규칙 §34](PROMPT_WRITING_RULES.md)입니다.
+- **v91 보완(2026-12-10)**: 하린 교차 검수(27/30 = 90.0)가 잡은 세 지표를 고쳤습니다. v73 일반 675장은 **v90 확정 장면 고정표**(`scripts/data/anime-v73-scene-lock.mjs`)에서 제목·장소 태그·`shot`·카메라·표정·배경을 그대로 쓰고 ③ DNA·④ 의상·⑦ 조명만 새로 씁니다(장소 태그·제목·장면 변경 0건). 일괄 치환으로 생긴 단어 접합 13건(`openbone`·`with the collar open with`·`face down down` 등)은 단어 경계 규칙(`scripts/lib/wording.mjs`)과 `scripts/fix-word-joins.mjs`로 복구했고, `tests/studio.test.mjs`가 전 카탈로그에서 다시 생기지 않는지 확인합니다. 자체 30지표(`scripts/audit-kara-v91.mjs`)는 교차 검수표와 같은 30개로 맞췄고 30/30입니다.
 
 ## 만화 연재 — 만화 제작실 (v80~v88, 2026-12-10)
 
