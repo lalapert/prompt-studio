@@ -5968,6 +5968,108 @@ test('v83 전 카탈로그 프롬프트가 문단(\\n\\n)으로 나뉘고 복사
   await page.waitForFunction(async () => (await navigator.clipboard.readText()).includes('\n\n'));
 });
 
+test('전 카탈로그(조립 함수 출력물 포함) 프롬프트 문단(\\n\\n) 누락 0건', async () => {
+  // 성민 님 최우선 시정(2026-12-10): PR #60(v84)이 v73·만화·포맷을 대상에서 빼고 돌아
+  // `src/prompts-anime-v73.js` 958장 중 283장(성인 263 `KA-…X` · 이관 20 `CL-…`)이 한 줄 통짜로 남았다.
+  // 이 검사는 카탈로그 9개 파일 전수 + 조립 함수 출력물(만화 `buildComicPrompt` · 포맷
+  // `buildFormatPrompt`)까지 훑어 문단(`\n\n`)이 없는 본문이 하나도 없음을 확인한다.
+  const files = await readdir(dist);
+  const load = async (prefix, names) => {
+    const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
+    assert.ok(name, `${prefix} 번들이 있어야 한다`);
+    const source = await readFile(new URL(name, dist), 'utf8');
+    return evalModule(source + `; return { ${names.join(', ')} };`, true)();
+  };
+  const groups = catalog => Object.values(catalog).flatMap(group => Object.values(group).flatMap(list => (Array.isArray(list) ? list : Object.values(list).flat())));
+  const works = list => list.flatMap(work => Object.values(work).filter(Array.isArray).flat());
+  const deep = value => {
+    const out = [];
+    const walk = item => {
+      if (Array.isArray(item)) item.forEach(walk);
+      else if (item && typeof item === 'object') {
+        if (typeof item.body === 'string' || typeof item.publicBody === 'string') out.push(item);
+        Object.values(item).forEach(walk);
+      }
+    };
+    walk(value);
+    return out;
+  };
+
+  const general = await load('prompts.', ['PROMPT_CATALOG', 'WORK_CATALOG']);
+  const adult = await load('prompts-adult.', ['ADULT_PROMPT_CATALOG', 'ADULT_WORK_CATALOG']);
+  const wallpaper = await load('prompts-wallpaper.', ['WALLPAPER_CATALOG', 'WALLPAPER_ADULT_CATALOG']);
+  const upload = await load('prompts-upload.', ['UPLOAD_PROMPT_CATALOG']);
+  const animeV73 = await load('prompts-anime-v73.', ['ANIME_V73_WORKS', 'ANIME_V73_ADULT_WORKS']);
+  const animeV75 = await load('prompts-anime-v75.', ['ANIME_V75_WORKS', 'ANIME_V75_ADULT_WORKS']);
+  const ocV76 = await load('prompts-oc-v76.', ['OC_V76_ADULT']);
+  const comic = await load('prompts-comic.', ['COMIC_EPISODES', 'COMIC_PRESETS', 'buildComicPrompt']);
+  const format = await load('prompts-format.', ['FORMAT_CARDS', 'FORMAT_SLOTS', 'buildFormatPrompt']);
+
+  const v73Cards = [
+    ...animeV73.ANIME_V73_WORKS.flatMap(work => work.anime ?? []),
+    ...animeV73.ANIME_V73_ADULT_WORKS.flatMap(work => work.anime ?? [])
+  ];
+  const comicCards = [...comic.COMIC_EPISODES, ...comic.COMIC_PRESETS]
+    .map(card => ({ ...card, body: comic.buildComicPrompt(card) }));
+
+  const catalogs = {
+    'prompts.js': [...groups(general.PROMPT_CATALOG), ...works(general.WORK_CATALOG)],
+    'prompts-adult.js': [...groups(adult.ADULT_PROMPT_CATALOG), ...works(adult.ADULT_WORK_CATALOG)],
+    'prompts-wallpaper.js': [...groups(wallpaper.WALLPAPER_CATALOG), ...groups(wallpaper.WALLPAPER_ADULT_CATALOG)],
+    'prompts-upload.js': deep(upload.UPLOAD_PROMPT_CATALOG),
+    'prompts-anime-v73.js': v73Cards,
+    'prompts-anime-v75.js': [
+      ...(animeV75.ANIME_V75_WORKS ?? []).flatMap(work => work.anime ?? []),
+      ...(animeV75.ANIME_V75_ADULT_WORKS ?? []).flatMap(work => work.anime ?? [])
+    ],
+    'prompts-oc-v76.js': deep(ocV76.OC_V76_ADULT),
+    'prompts-comic.js': comicCards,
+    'prompts-format.js': format.FORMAT_CARDS
+  };
+
+  const naked = [];
+  let checked = 0;
+  for (const [file, list] of Object.entries(catalogs)) {
+    for (const card of list) {
+      for (const key of ['body', 'publicBody']) {
+        const text = card[key];
+        if (typeof text !== 'string') continue;
+        checked += 1;
+        const label = `${file} ${card.id ?? card.title ?? ''} ${key}`;
+        if (!text.includes('\n\n')) naked.push(label);
+        assert.doesNotMatch(text, /\n\n\n|\s\n\n|\n\n\s|^\n|\n$/, `${label}: 문단 경계 공백`);
+      }
+    }
+  }
+  assert.deepEqual(naked.slice(0, 20), [], `문단 없는 본문 ${naked.length}건`);
+  assert.equal(naked.length, 0, `문단 없는 본문 ${naked.length}건`);
+  assert.ok(checked >= 5330, `검사한 본문 ${checked}건`);
+
+  // v73은 958장 전부 문단이 있고(성인 263 · 이관 20 포함), 한 카드가 최소 5문단이다.
+  assert.equal(v73Cards.length, 958, 'v73 958장');
+  for (const card of v73Cards) {
+    assert.ok(card.body.includes('\n\n'), `${card.id}: v73 문단`);
+    assert.ok(card.body.split('\n\n').length >= 5, `${card.id}: v73 5문단 이상`);
+  }
+
+  // ⑵ 조립 함수 출력물 — 만화는 `body`가 곧 조립 결과이고 6문단 규격(헤더·캐릭터·규칙·패널·글자·Text)이다.
+  for (const card of comicCards) {
+    const blocks = card.body.split('\n\n');
+    assert.equal(card.body, comic.buildComicPrompt(card), `${card.id}: body = 조립 결과`);
+    assert.ok(blocks.length >= 5, `${card.id}: 만화 ${blocks.length}문단`);
+    assert.match(blocks[0], /^[1-4]pe(?:rson|ople), comic page, /, `${card.id}: 첫 문단은 페이지 헤더`);
+    assert.match(card.body, /\n\nText: /, `${card.id}: 마지막 문단은 Text`);
+  }
+
+  // ⑶ 포맷 템플릿은 슬롯을 채운 결과에서도 문단이 유지된다.
+  const slotValues = Object.fromEntries(Object.keys(format.FORMAT_SLOTS).map(slot => [slot, 'Aria']));
+  for (const card of format.FORMAT_CARDS) {
+    const filled = format.buildFormatPrompt(card.body, slotValues);
+    assert.ok(filled.includes('\n\n'), `${card.id}: 포맷 슬롯 치환 뒤에도 문단`);
+    assert.ok(filled.split('\n\n').length >= 5, `${card.id}: 포맷 5문단 이상`);
+  }
+});
+
 // ── 「포맷 템플릿」 (v85, 2026-12-10) — X 레퍼런스 2곳 분석분 ──────────────────
 // ① @CrazystarXu 「캐릭터 의상 분해도」 7단계 ② @VoxcatAI 「화풍 공식(Style and tone)」
 // ③ @VoxcatAI 「은밀 관찰 앵글」. 본문은 원문 복제가 아니라 우리 기준 재작성이고,

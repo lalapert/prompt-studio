@@ -1308,35 +1308,41 @@ function comicSubtitlePairs(card) {
 
 // 조립 함수 — 공통 → DNA → 말풍선 관습 → 패널 → Text. 카드의 `body`는 이 결과만 쓴다.
 // 화풍 줄은 시리즈의 기본 화풍(`series.style`) 하나뿐이고, 카드별 치환은 없다(v88).
+// 본문은 빈 줄(`\n\n`)로 나눈 6문단이다(v84 문단 규격, 2026-12-10) — ① 페이지·구도 헤더
+// ② 캐릭터 DNA·고정 가드 ③ 말풍선·카메라 규칙 ④ 패널별 지시 ⑤ 글자 가드 ⑥ Text.
 function buildComicPrompt(card) {
   const series = comicSeriesById(card.series);
   const panels = card.panels;
   const layout = COMIC_LAYOUTS[panels.length];
   if (!series || !layout) return "";
 
-  const lines = [];
   const people = comicPeople(card);
-  lines.push(`${people === 1 ? "1person" : `${people}people`}, comic page, ${layout},`);
+  const head = [`${people === 1 ? "1person" : `${people}people`}, comic page, ${layout},`];
   if (panels.length > 1) {
-    lines.push("1.5::thin black panel borders, narrow white gutters between panels, equal panel spacing::,");
+    head.push("1.5::thin black panel borders, narrow white gutters between panels, equal panel spacing::,");
   }
-  lines.push(`${series.style},`);
-  lines.push(`palette: ${series.palette},`);
-  lines.push(`setting: ${card.scene},`);
-  for (const member of comicCast(card)) {
-    lines.push(`1.8::${member.dna}::,`);
-  }
-  lines.push("1.9::every character keeps exactly the same face shape, hair and outfit in every panel, both eyes clearly visible, normal human ears::,");
-  lines.push(`1.7::${series.bubbleRule}::,`);
+  head.push(`${series.style},`, `palette: ${series.palette},`, `setting: ${card.scene},`);
+
+  const cast = comicCast(card).map(member => `1.8::${member.dna}::,`);
+  cast.push("1.9::every character keeps exactly the same face shape, hair and outfit in every panel, both eyes clearly visible, normal human ears::,");
+
+  const rules = [`1.7::${series.bubbleRule}::,`];
   if (panels.length > 1) {
-    lines.push("1.7::the same camera height and distance across all panels, only the bodies, hands and props move::,");
+    rules.push("1.7::the same camera height and distance across all panels, only the bodies, hands and props move::,");
   }
-  for (const panel of panels) lines.push(comicPanelPrompt(panel));
-  lines.push(card.lettering === "post"
+
+  const lettering = card.lettering === "post"
     ? "1.6::no text anywhere in the illustration, speech bubbles left completely empty, no watermark, no signature::,"
-    : `1.6::${COMIC_LETTERING_EN}::,`);
-  lines.push(`Text: ${comicTextBlock(card).join("\n")}`);
-  return lines.join("\n");
+    : `1.6::${COMIC_LETTERING_EN}::,`;
+
+  return [
+    head,
+    cast,
+    rules,
+    panels.map(comicPanelPrompt),
+    [lettering],
+    [`Text: ${comicTextBlock(card).join("\n")}`]
+  ].filter(group => group.length).map(group => group.join("\n")).join("\n\n");
 }
 
 // 검수용 집계 — 화면 배지와 테스트가 같은 값을 본다.

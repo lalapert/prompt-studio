@@ -22,6 +22,7 @@ import {
   MOUTHS, CHINS, GAZES, DISTANCES, ANGLES, LENSES, CROP_TOP, CROP_UPPER, CROP_FULL,
   COLORS, ACCENT_POINTS
 } from './data/anime-v73-scenes.mjs';
+import { splitAdultCard, splitMigratedCard } from './lib/paragraphs-v73.mjs';
 
 const root = new URL('../', import.meta.url);
 const generalSource = readFileSync(new URL('src/prompts.js', root), 'utf8');
@@ -639,7 +640,8 @@ function adultCard(character, kit, index, number) {
     ratio: '2:3 (832×1248)',
     lora: 'LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)',
     tags: [kit.level, character.ko, '카라 애니메', kit.tag, ...(kit.rear ? ['뒷모습'] : [])],
-    body,
+    // v90: 조각을 공백으로 이으면 한 줄 통짜가 된다(v84 문단 통일에서 283장이 빠진 원인). 8블록으로 잇는다.
+    body: splitAdultCard(body),
   };
 }
 
@@ -709,7 +711,8 @@ for (const [work, cards] of migratedByWork) {
     }[card.id.slice(0, 5)] ?? '';
     return {
       ...card,
-      body: card.body.replace('very aesthetic, anime illustration of ', `very aesthetic, ${identity}anime illustration of `),
+      // v90: 이관 원문은 한 줄이다 — 화풍·DNA·의상·카메라·동작·가드·마감으로 끊는다.
+      body: splitMigratedCard(card.body.replace('very aesthetic, anime illustration of ', `very aesthetic, ${identity}anime illustration of `)),
       title: /LoRA 0\.5/.test(card.title) ? card.title : `${card.title} · LoRA 0.5`,
       lora: 'LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)'
     };
@@ -734,6 +737,7 @@ const file = `// 카라 애니메(v73) 확장 카탈로그 — scripts/generate-
 // 하리 님 지시(2026-12-09): 카라 애니메 캐릭터 전원 20컷 이상 · 성인(19+) 10컷 이상 · 인물 추가.
 // 카라 애니메 공식 규격(top-tier 2D anime illustration ... no 3D look)과 가림 규칙을 지킨다.
 // 미성년·학생 설정 캐릭터는 성인 컷을 만들지 않는다.
+// 본문은 빈 줄(\\n\\n) 8문단이다 — 생성기가 scripts/lib/paragraphs-v73.mjs 로 끊는다(v89).
 
 const ANIME_V73_WORKS = [
 ${generalBlocks}
