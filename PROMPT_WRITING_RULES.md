@@ -1198,3 +1198,53 @@ Min(@karina) 님 비서 세린 님 확정 기준으로, `src/prompts-adult.js`�
 - `node scripts/verify-v93-ui.mjs` — Chromium DOM 실측 24항목(작품 31·색인 82·캐릭터 알약·아스나 2종·장면 필터·전체 작품 1,251컷·LoRA 0.5/1.0·X 작품 33·X 아스나 2종·콘솔 0).
 - `node scripts/audit-kara-v93.mjs` — 자체 30지표. 30번은 `verify-kara-identity`·`verify-anime-v73`·`verify-lineart-v89`·`invariants`·생성기·UI·빌드·`npm test`를 실제 실행한 결과다.
 - `npm test` — 87개(v93 신규 3개 포함).
+
+## 36. v94 — 원작 성인 솔로 18장 + 실제 2인 성행위 묘사 26장 (2026-12-10)
+
+성민 님 직접 지시(`#49930` 「그럼 니가 해봐」)를 세린 부장이 전달한 배치다. v92의 성인 카드 12장이 **태그만 `행위묘사`이고 본문은 `1girl, solo`**였던 것을 그대로 두고, 성인 카드를 두 유형으로 나눠 **44장**을 더했다.
+
+### 36-1. 두 유형
+
+| 유형 | 정체 | 카드 수 | 헤더 | 태그 |
+| --- | --- | --- | --- | --- |
+| A | 원작 의상·원작 배경을 입은 성인 캐릭터의 솔로 유혹·분위기 컷 | 18 | `1girl, solo, <태그>, <시리즈>` | `성인` · `카라 애니메` · `<캐릭터>` · `L4/L5` · `유혹구도` · `원작 재현` · `원작 의상/원작 배경` |
+| B | 실제 2인(`1boy, 1girl`) 성행위 직전·중·직후 묘사 | 26 | `1boy, 1girl, <태그>, <시리즈>` | 위와 같되 `행위묘사` (L5 중심, 뒷모습 1장만 L6) |
+
+- ID는 `KA-V94-<캐릭터>-S01`(유형 A) · `KA-V94-<캐릭터>-P01`(유형 B). 제목은 `… 원작 성인 솔로 01 · <장면> · LoRA 1.0` / `… 원작 성인 2인 01 · …`.
+- 포맷은 v92 성인 카드와 같다 — `카라 애니메 (Krea 2 Anime-tuned)`, `LoRA 1.0 (마스터피스 1.0 + 멜랑콜리 0.5)`, `2:3 (832×1248)`, v73 8블록.
+- **대상은 성인 확정 캐릭터만.** `MINOR_KEYS`(미성년·학생 35명)는 한 장도 쓰지 않는다. 그래서 블루 아카이브의 리오·유우카처럼 학생인 캐릭터는 지시 예시에 있었어도 이 배치에서 뺐다.
+
+### 36-2. 유형 B 4블록 문법 — 상대가 실제로 얽히게
+
+4블록은 네 문장이다. `그녀의 옷차림(반쯤 벗겨진 상태); 상대 남자의 차림. He <그의 동작>. She <그녀의 자세>.`
+
+```
+Her cream shirt pushed off both shoulders and hanging open at her elbows over a black lace bra,
+her black skirt shoved up around her waist, one shoe gone; a broad-shouldered man in dark trousers
+and a white shirt with the collar torn open, his tie gone. He lifts her onto the desk edge and steps
+close with one hand braced on the files beside her. She leans back on both palms with her braid
+coming loose over one shoulder and her head tipped against the blind.
+```
+
+- 26장 전부 **손·허리·무릎·벽·책상·침대·옷 반쯤 벗김·맞닿은 몸**이 최소 두 번은 나온다(테스트가 `CONTACT` 사전으로 강제).
+- 5블록은 그녀의 표정·호흡(입이 열림·턱이 들림·숨이 빨라짐·눈이 렌즈를 잡음)이다. 솔로 카드로 도망가지 않는다.
+- 상대는 이름 없는 남자로 쓴다(`a man in …`). 원작 파트너가 미성년인 작품(체인소 맨 덴지 등)에 이름을 붙이지 않는다.
+
+### 36-3. 수위·가림 규칙 (불변)
+
+- 성기·유륜 어휘 0(`nipples`·`areola`·`pussy`·`genitals`·`crotch`·`penis`·`vagina`·`groin`·`pubic`).
+- `nude`·`naked`·`topless`·`lingerie`·`bralette`·`bustier`·`bandeau`·`harness` 0. 앞가슴은 **이너웨어**(브라·캐미솔·보디수트·스포츠 브라·스타킹)로 물리적으로 가린다.
+- `legs spread`·`thighs parted`·`between her legs` 0. 체위는 `her knee hooked over his hip`·`one leg bent around his`처럼 적는다.
+- `window light`·`candlelight`·`moonlight`·`qipao`·`cheongsam`·`slip`(의상)·`petite`·`small girl`·`schoolgirl` 0.
+
+### 36-4. 작품 도감 연결 — `src/work-index.js`
+
+- `characterKeyOfCard`의 본문 정규식을 `/(?:1girl, solo|1boy, 1girl), ([^,]+),/`로 넓혀 **2인 카드도 같은 캐릭터로 집계**한다. 카드에 `characterKey`가 있으면 그것을 먼저 믿는다(v94 카드는 전부 명시).
+- v94 카드는 전부 `원작 재현` 태그라 작품 도감의 `원작 재현` 장면 알약과 성인 칩에 함께 잡히고, `행위묘사` 알약으로 2인 컷만 골라 볼 수 있다.
+- 성인 작품 목록(`ADULT_WORK_CATALOG`)에만 병합한다. 일반(전연령) 화면의 컷 수는 변하지 않는다.
+
+### 36-5. 검수
+
+- `node scripts/generate-anime-v94.mjs` — 44장 생성 전 자체 검사(8블록·카메라 3층·DNA·가드·`1.2::` 1회·레벨 태그 1개·미성년 0·금지어 0·다리 벌림 0·솔로/2인 표식·`He`/`She` 동작·접촉 묘사·같은 캐릭터 8단어 겹침·배경 문장 중복).
+- `node scripts/invariants.mjs` — 성인 카탈로그 2,570장 전수(누드·가림·레벨 태그) 위반 0.
+- `npm test` — 89개(v94 신규 2개: 데이터 44장 검사 · 작품 도감·캐릭터 칩·장면 필터·`행위묘사` 알약·LoRA 배지 DOM 검사).
