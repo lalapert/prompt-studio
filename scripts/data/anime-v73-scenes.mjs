@@ -474,9 +474,8 @@ export const STANCES = [
 ];
 
 export const PROP_ACTIONS = [
-  'rests on {prop}', 'closes around {prop}', 'steadies {prop}', 'lifts {prop} into the light',
-  'turns {prop} once', 'sets {prop} down', 'carries {prop} against her hip', 'holds {prop} near her chin',
-  'traces the rim of {prop}', 'keeps {prop} at her side'
+  'rests on {prop}', 'steadies {prop}', 'lifts {prop} into the light', 'sets {prop} down',
+  'carries {prop} against her hip', 'keeps {prop} at her side'
 ];
 
 export const FREE_ACTIONS = [

@@ -58,9 +58,9 @@ const STYLE_ASSETS = [
     model: '공식터보_NVFP4.safetensors + 애니전용_색감보정VAE',
     lora: '화질미감강화_마스터피스 1.50 → 감성색감_멜랑콜리 1.00 → 날카로운원색_모치즈키화풍 1.00',
     ratio: '9:16 (1.0 MP) · 4배 애니샤프',
-    prefix: 'masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, ',
-    suffix: 'Tasteful non-explicit framing, every garment stays fully in place and opaque.',
-    note: '아오=코발트 · 시온=시안 · 민티=민트를 배경이나 소품에 씁니다(§7-6). 끝에 `Her proportions are 7.5 heads tall with a natural head size.`가 붙는 성인 카드도 있습니다.',
+    prefix: 'masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, crisp clean black ink lineart with sharp delicate contours and detailed eyelashes, clean flat cel shading with crisp sunlit diagonal shadows and subtle hair tone gradations, vertical 9:16 frame.',
+    suffix: 'Tasteful non-explicit framing, every garment stays fully in place and opaque. -text, -watermark',
+    note: '아오=코발트 · 시온=시안 · 민티=민트를 배경이나 소품에 씁니다(§7-6). 2026-12-10 v90에서 민티 00011·00012 확정 톤(`crisp clean black ink lineart … subtle hair tone gradations`)으로 통일했고, 카드 끝에 `-text, -watermark`가 붙습니다.',
     sample: group(PROMPT_CATALOG.lineart)
   },
   {

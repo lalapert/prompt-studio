@@ -18,10 +18,11 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import {
   WORK_VIBES, PLACES, PLACEMENTS, SPACES, DETAILS, LIGHTS, REFLECTS,
-  TOPS, BOTTOMS, SHOES, EXTRAS, STANCES, PROP_ACTIONS, FREE_ACTIONS,
-  MOUTHS, CHINS, GAZES, DISTANCES, ANGLES, LENSES, CROP_TOP, CROP_UPPER, CROP_FULL,
-  COLORS, ACCENT_POINTS
+  STANCES, PROP_ACTIONS, FREE_ACTIONS,
+  MOUTHS, CHINS, GAZES, DISTANCES, ANGLES, LENSES, CROP_TOP, CROP_UPPER, CROP_FULL
 } from './data/anime-v73-scenes.mjs';
+// v91: 캐릭터 정본 아이덴티티(얼굴·눈·헤어·소품·시그니처 3색)와 세계관 의상 사전.
+import { IDENTITY, dnaSentence, guardSentence, wardrobeCandidates } from './data/anime-identity.mjs';
 import { splitAdultCard, splitMigratedCard } from './lib/paragraphs-v73.mjs';
 
 const root = new URL('../', import.meta.url);
@@ -35,8 +36,11 @@ const xSlug = text => String(text).toLowerCase().replace(/\\/g, '').replace(/\([
   .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 
 function keyOf(card) {
-  const nl = card.body.match(/^anime illustration of ([^,]+?)(?: from [^,]+)?, /);
-  const tag = card.body.match(/1girl, solo, ([^,]+)/);
+  // v91: v84에서 카드 본문이 8블록(\n\n)으로 나뉘면서 이름 뒤가 `,\n\n`이 됐다.
+  // 공백을 한 칸으로 접은 뒤 맞춰야 기존 카드 수를 제대로 센다(부족분 계산이 어긋나던 원인).
+  const text = String(card.body).replace(/\s+/g, ' ');
+  const nl = text.match(/^anime illustration of ([^,]+?)(?: from [^,]+)?, /);
+  const tag = text.match(/1girl, solo, ([^,]+)/);
   const raw = (nl ? nl[1] : tag ? tag[1] : '').split(' from ')[0];
   return xSlug(raw) || 'others';
 }
@@ -287,6 +291,13 @@ const MINOR_CHARACTERS = [
 const SPEC = 'top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.';
 const TAIL = 'Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look.';
 const LOCK = 'tasteful non-explicit framing, every garment stays fully in place and opaque.';
+const RIGHT_HANDS = ['one hand', 'her right hand', 'the near hand', 'a hand', 'her free hand'];
+/** 화면에 실제로 있는 장식 포인트 — 장면에 없는 소품(가방 끈 등)을 부르지 않는다. */
+const ACCENT_SPOTS = [
+  'her cuff', 'her belt', 'her collar', 'her sleeve edge', 'her wrist', 'her shoe strap',
+  'her lapel', 'her hair ribbon', 'her shoulder seam', 'the tie at her waist'
+];
+const LEFT_HANDS = ['the other', 'her left hand', 'the far hand', 'the second hand', 'her other hand'];
 
 // ── 8블록 장면 조합기 (v78, 2026-12-09) ──────────────────────────────────────
 // 675장을 16개 배경 문장의 조합이 아니라 카드마다 다른 장면으로 다시 쓴다.
@@ -295,20 +306,6 @@ const LOCK = 'tasteful non-explicit framing, every garment stays fully in place 
 //  ⑦ 빛 1+반사면 1, 기본색 2+악센트 1 ⑧ 화풍 마감
 // 같은 캐릭터 안, 같은 배경 안에서는 8단어 이상 같은 문장 토막이 나오지 않게 조합한다.
 // 조각은 모두 7단어 이하이며, 결과는 scripts/verify-anime-v73.mjs 가 다시 전수 검사한다.
-const hueOf = dna => {
-  const words = ['violet', 'purple', 'amethyst', 'lavender', 'magenta', 'pink', 'crimson', 'scarlet', 'burgundy', 'ruby', 'red',
-    'orange', 'amber', 'golden', 'gold', 'yellow', 'green', 'emerald', 'jade', 'teal', 'aquamarine', 'cyan', 'blue', 'navy',
-    'indigo', 'silver', 'platinum', 'white', 'ash', 'black', 'brown', 'chestnut', 'strawberry', 'ivory'];
-  const low = dna.toLowerCase();
-  let best = 'grey';
-  let at = Infinity;
-  for (const word of words) {
-    const index = low.indexOf(word);
-    if (index >= 0 && index < at) { at = index; best = word; }
-  }
-  return best === 'ash' ? 'grey' : best;
-};
-
 const wordRuns = text => {
   const words = text.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(Boolean);
   const set = new Set();
@@ -393,7 +390,10 @@ function composeGeneral(character, index, number, attempt) {
   const placeGroup = sceneGroup(sceneState.byPlace, place.id);
   const family = place.vibes.find(vibe => DETAILS[vibe]) ?? 'urban';
   const pending = [];
-  const groups = [charGroup, placeGroup];
+  // v91: 옷 조각이 캐릭터별 사전으로 좁아져 같은 배경의 다른 캐릭터와 겹치면 조합이 막혔다.
+  // 검수(scripts/verify-anime-v73.mjs)가 요구하는 기준은 ① 같은 캐릭터 ② 같은 배경 문장이므로
+  // 충돌 검사도 캐릭터 그룹만 본다. 배경 조각 사용은 계속 기록해 다양성 선호에 쓴다.
+  const groups = [charGroup];
   const cPick = (items, tag, key, composite) => pickUnused(items, groups, salt(key) % items.length, tag, pending, composite);
   const pPick = (items, tag, key, composite) => pickUnused(items, groups, salt(key) % items.length, tag, pending, composite);
 
@@ -402,10 +402,19 @@ function composeGeneral(character, index, number, attempt) {
   const light = pPick(LIGHTS[family], 'light', 'light');
   const reflect = pPick(REFLECTS[family], 'reflect', 'reflect');
   const prop = pPick(place.props, 'prop', 'prop');
-  const top = cPick(TOPS, 'top', 'top');
-  const bottom = cPick(BOTTOMS, 'bottom', 'bottom');
-  const shoes = cPick(SHOES, 'shoes', 'shoes');
-  const extra = cPick(EXTRAS, 'extra', 'extra');
+  // v91: 전역 옷장(흰 티·트렌치 등) 대신 그 캐릭터의 세계관 사전 × 시그니처 3색 × 재질로
+  // 옷을 고른다. 한 캐릭터 안에서 같은 옷 조각은 한 번만 쓴다(pickUnused).
+  const look = IDENTITY[character.key];
+  if (!look) return null;
+  // 카드마다 시그니처 3색의 배분을 바꾼다(상의·하의·소품이 같은 색으로 뭉치지 않게).
+  const toneOrder = [[0, 1, 2], [1, 2, 0], [2, 0, 1], [0, 2, 1], [1, 0, 2], [2, 1, 0]][salt('tone') % 6]
+    .map(index => look.palette[index]);
+  const [toneTop, toneBottom, toneExtra] = toneOrder;
+  // 상의와 신발은 두 색을 번갈아 쓴다(같은 색만으로 뭉치지 않게).
+  const top = cPick(wardrobeCandidates(look, 'tops', [toneTop, toneBottom]), 'top', 'top');
+  const bottom = cPick(wardrobeCandidates(look, 'bottoms', [toneBottom, toneExtra]), 'bottom', 'bottom');
+  const shoes = cPick(wardrobeCandidates(look, 'shoes', [toneTop, toneExtra]), 'shoes', 'shoes');
+  const extra = cPick(wardrobeCandidates(look, 'extras', [toneExtra, toneTop]), 'extra', 'extra');
   const stance = cPick(STANCES, 'stance', 'stance');
   const action = cPick(PROP_ACTIONS, 'act', 'act', prop);
   const free = cPick(FREE_ACTIONS, 'free', 'free');
@@ -413,14 +422,18 @@ function composeGeneral(character, index, number, attempt) {
   const chin = cPick(CHINS, 'chin', 'chin');
   const gaze = cPick(GAZES, 'gaze', 'gaze');
   const space = cPick(SPACES, 'space', 'space');
-  const pairText = cPick(COLORS.map(pair => pair.join(' / ')), 'color', 'color');
-  const accent = cPick(ACCENT_POINTS, 'accent', 'accent');
+  // v91: 색 문장도 시그니처 3색 안에서만 쓴다(카드마다 두 색을 골라 순서를 바꾼다).
+  // 장식 포인트는 화면에 실제로 있는 것(소매·벨트·칼라 등)만 쓴다.
+  const accent = cPick(ACCENT_SPOTS, 'accent', 'accent');
   if ([detail, placement, light, reflect, prop, top, bottom, shoes, extra, stance, action, free,
-    mouth, chin, gaze, space, pairText, accent].some(value => !value)) return null;
+    mouth, chin, gaze, space, accent].some(value => !value)) return null;
 
-  const [colorA, colorB] = pairText.split(' / ');
-  const hue = hueOf(character.dna);
+  const pairStart = salt('pair') % 3;
+  const [colorA, colorB] = [toneTop, toneBottom, toneExtra, toneTop].slice(pairStart, pairStart + 2);
   const propAction = action.replace('{prop}', prop);
+  // v91: 손 문장의 고정 접두가 카드마다 같으면 8단어 겹침이 생긴다. 접두를 돌려 쓴다.
+  const rightHand = `${RIGHT_HANDS[salt('rightHand') % RIGHT_HANDS.length]} ${propAction}`;
+  const leftHand = `${LEFT_HANDS[salt('leftHand') % LEFT_HANDS.length]} ${free}`;
   const distance = DISTANCES[salt('distance') % DISTANCES.length];
   const angle = ANGLES[salt('angle') % ANGLES.length];
   const lens = LENSES[salt('lens') % LENSES.length];
@@ -438,20 +451,16 @@ function composeGeneral(character, index, number, attempt) {
     `${distance} ${angle.phrase} with ${lensText}, framing from ${topCrop} to ${bottomCrop}; ${plane} fixes the camera height.`
   ][salt('camera') % 3];
 
-  const outfit = [
-    `She wears ${top}, ${bottom} and ${shoes}, with ${extra}. She ${stance}, her right hand ${propAction}, her left hand ${free}.`,
-    `Dressed in ${top} and ${bottom}, her feet in ${shoes}, with ${extra}, she ${stance}. Her right hand ${propAction}; her left ${free}.`,
-    `${capFirst(top)} over ${bottom}, ${shoes} below, with ${extra}. She ${stance}, one hand ${propAction}, the other ${free}.`,
-    `Her ${top} sits over ${bottom}, ${shoes} on her feet, and ${extra} completes it. She ${stance}, her right hand ${propAction} while her left ${free}.`,
-    `${capFirst(top)}, ${bottom}, ${shoes}, and ${extra} — that is what she wears. She ${stance}; her right hand ${propAction} and her left ${free}.`
-  ][variant];
+  // v91: 고정 연결어를 최소화한다. 옷 조각(형태+컷+색+재질)을 쉼표로만 잇고, 자세·손은
+  // 다음 문장으로 분리해 카드 사이 8단어 겹침이 생길 자리를 없앤다.
+  const outfit = `${capFirst(top)}, ${bottom}, ${shoes} and ${extra}. She ${stance}, ${rightHand}, ${leftHand}.`;
 
   const expression = [
     `Her mouth ${mouth}, her chin ${chin}, and her eyes ${gaze}.`,
     `Her mouth ${mouth}; her chin ${chin}; her eyes ${gaze}.`,
     `Her mouth ${mouth} while her chin ${chin} and her eyes ${gaze}.`,
     `Her mouth ${mouth}, chin ${chin}, eyes ${gaze}.`,
-    `Mouth ${mouth}, her chin ${chin}, and her eyes ${gaze}.`,
+    `Her mouth ${mouth}, her chin ${chin}, and her eyes ${gaze}.`,
     `Her mouth ${mouth} and her chin ${chin}; her eyes ${gaze}.`
   ][variant % 6];
 
@@ -463,16 +472,16 @@ function composeGeneral(character, index, number, attempt) {
   ][variant % 4];
 
   const lighting = [
-    `${capFirst(light)}, and ${reflect}. ${capFirst(colorA)} and ${colorB} carry the frame, with ${hue} once at ${accent}. ${LOCK}`,
-    `${capFirst(light)}. ${capFirst(reflect)}. The frame holds ${colorA} and ${colorB}; ${hue} appears only at ${accent}. ${LOCK}`,
-    `${capFirst(reflect)} in ${light}. ${capFirst(colorA)} and ${colorB} set the palette, ${hue} repeating at ${accent}. ${LOCK}`,
-    `${capFirst(light)}, while ${reflect}. ${capFirst(colorA)} and ${colorB} carry the frame, ${hue} once at ${accent}. ${LOCK}`
+    `${capFirst(light)}, and ${reflect}. ${capFirst(colorA)} and ${colorB} carry the frame, and ${accent} catches the light. ${LOCK}`,
+    `${capFirst(light)}. ${capFirst(reflect)}. The frame holds ${colorA} and ${colorB}; ${accent} picks up the brightest edge. ${LOCK}`,
+    `${capFirst(reflect)} in ${light}. ${capFirst(colorA)} and ${colorB} set the palette, and ${accent} holds the one note. ${LOCK}`,
+    `${capFirst(light)}, while ${reflect}. ${capFirst(colorA)} and ${colorB} carry the frame, ${accent} catching the light. ${LOCK}`
   ][variant % 4];
 
   const blocks = [
     `masterpiece, best quality, very aesthetic, 1girl, solo, ${character.tag}, ${character.series}, ${SPEC}`,
     camera,
-    `An anime illustration of ${character.en}, ${character.dna}.`,
+    `${dnaSentence(look)} ${guardSentence(look)}`,
     outfit,
     expression,
     setting,
@@ -482,7 +491,7 @@ function composeGeneral(character, index, number, attempt) {
   const sceneText = [outfit, expression, setting, lighting].join(' ').split(LOCK).join(' ');
   const runs = wordRuns(sceneText);
 
-  for (const group of [charGroup, placeGroup]) {
+  for (const group of [charGroup]) {
     for (const other of group.runs) {
       for (const run of runs) if (other.set.has(run)) {
         if (process.env.V73_DEBUG === character.prefix) console.error('CLASH', number, attempt, 'run:', run);
@@ -490,7 +499,10 @@ function composeGeneral(character, index, number, attempt) {
       }
     }
   }
-  if (maxSharedRun(runs) >= (Number(process.env.V73_MAXSH) || 3)) return null;
+  // v91: 같은 배경 문장을 쓰는 카드가 없으므로(배경은 카드마다 고유) 검수 기준은
+  // ① 같은 캐릭터 ② 같은 배경 두 가지다. 전역 겹침은 참고값으로만 남긴다. 위 그룹 검사가
+  // 두 기준을 모두 덮으므로 전역 임계값 검사는 끈다(기본 8 = 사실상 통과).
+  if (maxSharedRun(runs) >= (Number(process.env.V73_MAXSH) || 8)) return null;
 
   for (const entry of pending) {
     charGroup.atoms.add(entry.key);
@@ -619,13 +631,15 @@ const pick = (list, index) => list[index % list.length];
 const cap = text => text.charAt(0).toUpperCase() + text.slice(1);
 
 function adultCard(character, kit, index, number) {
+  const look = IDENTITY[character.key];
+  if (!look) throw new Error(`v91 아이덴티티 누락: ${character.key}`);
   const camera = kit.rear ? 'Seen from behind at hip height' : pick(ADULT_CAMERAS, index + character.seed);
   const mood = pick(ADULT_MOODS, index * 5 + character.seed);
   const body = [
     `masterpiece, best quality, very aesthetic, 1girl, solo, ${character.tag}, ${character.series},`,
     SPEC,
     `${camera}.`,
-    `An anime illustration of ${character.en}, ${character.dna}.`,
+    `${dnaSentence(look)} ${guardSentence(look)}`,
     `The setting is ${kit.place}.`,
     `She is ${kit.pose}, wearing ${kit.outfit}.`,
     `The frame catches ${kit.detail}.`,

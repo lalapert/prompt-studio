@@ -20,6 +20,8 @@
 //    L6(뒷모습)은 `seen strictly from behind` + 다리 사이를 닫는다.
 //  - 카드 문장은 서로 겹치지 않게 새로 쓴다(8단어 묶음 겹침 2개 미만 · 90자 공통 구절 0건).
 import { writeFileSync } from 'node:fs';
+// v91: 캐릭터 정본 아이덴티티(얼굴·눈·헤어·소품·시그니처 3색)와 가드 블록을 v73과 같은 표에서 쓴다.
+import { IDENTITY, dnaSentence, guardSentence } from './data/anime-identity.mjs';
 
 const HEAD = (tag, work) =>
   `masterpiece, best quality, very aesthetic, 1girl, solo, ${tag}, ${work}, top-tier 2D anime illustration, ` +
@@ -33,6 +35,7 @@ const CHARACTERS = [
     work: 'chainsaw man',
     workTitle: '체인소 맨',
     prefix: 'MAKIMA',
+    key: 'makima',
     dna: 'an anime illustration of Makima, a composed woman with long strawberry-red hair in a low braid over one shoulder, pale gold ringed eyes, a thin black choker, and a slender hourglass figure with a full bust',
     cards: [
       ['호텔 스위트의 오픈 셔츠', 'upper', 'L4',
@@ -115,6 +118,7 @@ const CHARACTERS = [
     work: 'zenless zone zero',
     workTitle: '젠레스 존 제로',
     prefix: 'MIYABI',
+    key: 'hoshimi-miyabi',
     dna: 'an anime illustration of Hoshimi Miyabi, a composed woman with tall fox ears, long black hair, red eyes, a white fur collar, and a slim figure with a soft bust',
     cards: [
       ['다실의 김이 오른 찻잔', 'upper', 'L4',
@@ -197,6 +201,7 @@ const CHARACTERS = [
     work: 'zenless zone zero',
     workTitle: '젠레스 존 제로',
     prefix: 'JANE',
+    key: 'jane-doe',
     dna: 'an anime illustration of Jane Doe, a sly woman with ash-grey hair swept back, two dark rat ears, red eyes, and a lean curvy figure',
     cards: [
       ['모텔의 지퍼', 'upper', 'L4',
@@ -279,6 +284,7 @@ const CHARACTERS = [
     work: 'honkai: star rail',
     workTitle: '붕괴: 스타레일',
     prefix: 'KAFKA',
+    key: 'kafka',
     dna: 'an anime illustration of Kafka, a relaxed woman with wavy purple hair, magenta eyes, a loose black tie, and a tall hourglass figure',
     cards: [
       ['재즈 바의 부스', 'upper', 'L4',
@@ -361,6 +367,7 @@ const CHARACTERS = [
     work: 'honkai: star rail',
     workTitle: '붕괴: 스타레일',
     prefix: 'ACHERON',
+    key: 'acheron',
     dna: 'an anime illustration of Acheron, a quiet woman with long purple hair, pale violet eyes, a small silver hair ornament, and a tall poised figure',
     cards: [
       ['빈 신사의 침전', 'upper', 'L4',
@@ -443,6 +450,7 @@ const CHARACTERS = [
     work: 'genshin impact',
     workTitle: '원신',
     prefix: 'RAIDEN',
+    key: 'raiden-shogun',
     dna: 'an anime illustration of Raiden Shogun, a serene woman with long braided purple hair, purple eyes, a violet hairpin, and a graceful figure with a full bust',
     cards: [
       ['신사 마루의 기모노', 'upper', 'L4',
@@ -525,6 +533,7 @@ const CHARACTERS = [
     work: 'neon genesis evangelion',
     workTitle: '신세기 에반게리온',
     prefix: 'MISATO',
+    key: 'katsuragi-misato',
     dna: 'an anime illustration of Katsuragi Misato, a warm woman with shoulder-length purple hair, brown eyes, a small silver pendant, and a soft curvy figure',
     cards: [
       ['아파트 주방의 맥주캔', 'upper', 'L4',
@@ -607,6 +616,7 @@ const CHARACTERS = [
     work: 'spy x family',
     workTitle: '스파이 패밀리',
     prefix: 'YOR',
+    key: 'yor-forger',
     dna: 'an anime illustration of Yor Forger, an elegant woman with long black hair, red eyes, a black hairband, and a slim curvy figure',
     cards: [
       ['현관의 재킷', 'upper', 'L4',
@@ -689,6 +699,7 @@ const CHARACTERS = [
     work: 'nier:automata',
     workTitle: '니어 오토마타',
     prefix: '2B',
+    key: '2b',
     dna: 'an anime illustration of 2B, a quiet android woman with short silver-white hair, a black blindfold over her eyes, and a lithe figure',
     cards: [
       ['폐극장의 좌석', 'upper', 'L4',
@@ -962,7 +973,7 @@ for (const character of CHARACTERS) {
     const body = vary([
       HEAD(character.tag, character.work),
       cam,
-      character.dna.charAt(0).toUpperCase() + character.dna.slice(1) + '.',
+      `${dnaSentence(IDENTITY[character.key])} ${guardSentence(IDENTITY[character.key])}`,
       scene,
       action,
       ...frame.split(/(?<=\.)\s+/).filter(Boolean),

@@ -1056,3 +1056,71 @@ Min(@karina) 님 비서 세린 님 확정 기준으로, `src/prompts-adult.js`�
 - `scripts/verify-lineart-v89.mjs` — 970장 전수 검수기(8블록 · 확정 톤 헤더 · 프레임 문장 · 카메라 3층 · 잠금 문구 1회 · `-text, -watermark` · 옛 톤 0건 · DNA 1회 · 시그니처 팔레트 · 볼륨 DNA).
 - `node scripts/invariants.mjs` 위반 0 · `npm run build` 성공 · `npm test`에 「카라선화 970장은 8블록·확정 톤·카메라 3층·시그니처 1색으로 통일되고 옛 톤이 남지 않는다 (v89)」 검사를 추가했다.
 - 폐지 문구(`bold black ink` · `hard black ink shadows` · `desaturated greys` · `limited pop-art palette` · `Modest neckline` · `sharp white highlights`)는 970장에서 **0건**이다.
+
+## 34. v91 — 카라 애니메 캐릭터 외형 강화 (2026-12-10)
+
+성민 님 지적(세린 부전달): **「카라2 애니메 캐릭터 테스트 중 얼굴이나 의상·소품이 간혹 이상하게 나오는 현상」**. 원인을 세 가지로 나눠 고쳤다 — ⑴ 카드마다 같던 1문장 DNA에 **얼굴형·눈 모양·앞머리·표식**이 없어 모델이 매 컷 새로 상상했다 ⑵ 일반 컷 의상이 캐릭터와 무관한 전역 옷장(흰 티·트렌치·카디건)에서 무작위로 조합됐다 ⑶ DNA가 흔들리지 않게 잡아 주는 **가드 문장**이 없었다.
+
+### 34-1. 정본 아이덴티티 표 — `scripts/data/anime-identity.mjs`
+
+캐릭터 81명(성인 47 · 미성년·학생 34)을 한 표에 두고, 8블록의 ③ DNA 블록을 이 표에서만 가져온다.
+
+| 필드 | 내용 | 예 (위벨) |
+| --- | --- | --- |
+| `identity` | 얼굴형 · 눈(색·모양) · 헤어(길이·앞머리·묶음·장식) · 표식 — 카드마다 같은 문장 | `a confident woman with a soft oval face, dark green hair gathered into a low side ponytail over her left shoulder with long side-swept bangs, green eyes that sit half lidded, and a faint green shimmer along one hand` |
+| `figure` | 체형 한 문장(미성년은 성적 묘사 없이 작은 체구만) | `A slim frame with a soft waist` |
+| `palette` | 시그니처 3색 — 옷·조명·소품 색이 이 세 색을 벗어나지 않는다 | `deep green / bone white / charcoal` |
+| `signature` | 카드마다 함께 두는 대표 소품(색·형태·착용 위치) | `the green ribbon that ties her ponytail` |
+| `lock` | `1.2::` 가드에 들어가는 핵심 식별 3요소 | `a soft oval face, half-lidded green eyes and one low dark green side ponytail` |
+| `style` | 의상 사전 키(`fantasy`·`tech`·`modern`·`casual`) | `fantasy` |
+
+③ DNA 블록은 **네 문장**이다(전부 긍정 묘사, 부정어 0건 — Krea2는 네거티브를 그린다).
+
+1. `An anime illustration of <이름>, <identity>.`
+2. `<figure>.`
+3. `<signature> is her own signature piece on every card. Her palette stays <색1>, <색2> and <색3>.`
+4. `1.2::<lock> stay exactly the same::` — Krea 2 강조 문법. 카드당 정확히 1회.
+
+### 34-2. 의상은 시그니처 3색 안에서만 조립한다
+
+- 세계관 사전(`WARDROBE`)의 **형태 + 그 형태에 맞는 컷 + 색 + 재질** 조각을 조합한다(`a sleeveless blouse in deep green wool`). 예전 전역 옷장(흰 티·트렌치·후드)은 카라 애니메 일반 컷에서 쓰지 않는다.
+- 카드마다 3색의 배분(상의·하의·소품)을 6가지 순열로 돌려 한 색으로 뭉치지 않게 한다.
+- 조각 순서는 **컷 → 형태 → 색 → 재질**로 앞쪽에서 갈리게 만든다. 같은 캐릭터의 두 카드가 8단어 이상 겹치면 안 되기 때문이다(§22 v78 기준 유지).
+- 의상 문장의 고정 연결어는 쉼표뿐이고(`<상의>, <하의>, <신발> and <소품>. She <자세>, <오른손>, <왼손>.`), 자세·손은 별도 문장으로 뺐다. 손 접두(`one hand`·`her right hand`·`the near hand`…)를 카드마다 돌려 8단어 겹침을 없앴다.
+- 장식 포인트는 화면에 실제로 있는 것만 부른다(`her cuff`·`her belt`·`her collar`·`her sleeve edge`·`her shoe strap` 등). 장면에 없는 가방 끈·소품을 부르지 않는다.
+
+### 34-3. 목선·가슴 가드 잔존 11곳 제거 (세린 부전달 추가 지시)
+
+`Modest neckline` 계열은 v77에 폐지됐지만, 같은 뜻의 **다른 표기 11곳**이 남아 있었다. 전부 걷어 내고 자연스러운 목선으로 바꿨다.
+
+| 파일 | 카드 | 바꾼 내용 |
+| --- | --- | --- |
+| `src/prompts.js` | `SR-SENA` 계열(2) | `a modest neckline, zipped closed below the chest over a fitted opaque white lace-trim camisole` → `over a fitted white lace-trim camisole` |
+| `src/prompts.js` | 세라 바 스튜디오(1) | `backless black halter-neck satin top with a high neckline` → `backless black halter-neck satin top` |
+| `src/prompts.js` | 아오 베스트(1) | `a fitted structured cobalt tailored vest with a high neckline` → `…with a square neckline` |
+| `src/prompts.js` | 시온 칵테일(1) | `with a high neckline` → `with a soft cowl neckline` |
+| `src/prompts.js` | 키라 시스(1) | `with a high neckline` → `with a scooped neckline` |
+| `src/prompts.js` | 스파클 카바레(1) | `a closed high neckline, a closed back … over opaque black tights` → `a sweetheart neckline … over black tights` |
+| `src/prompts.js` | 아스나(1) | `over a black high-neck camisole that keeps her chest fully covered` → `over a fitted black camisole` |
+| `src/prompts-upload.js` | 세나 재즈(2, `body`·`publicBody`) | `with a high neckline` → `with a wrapped V neckline` |
+| `src/prompts-wallpaper.js` | 카라선화 무대(1) | `with a high neckline and long sleeves` → `with long sleeves` |
+
+같이 훑은 것 — `buttoned below the chest`(23) · `fully buttoned`(42) · `buttoned to the collar`(34) · `fully zipped`(4) · `full-coverage`(16) · `high-coverage`(2) · `opaque camisole`(가드형 표기)도 같은 기준으로 다듬었다. **웨딩드레스 `high neckline` 2건**(하윤 흰 드레스 `UP-CR-B25` · 예식장 네이비 드레스 `B_WEDDING` 4장)은 지시대로 그대로 둔다.
+
+### 34-4. 소녀·미성년 일상 패션 선
+
+- 미성년·학생 34명은 의상 사전 `casual`(또는 세계관 `fantasy`)만 쓰고, 조각에 **민소매·오프숄더·크롭·탱크톱·초커·반바지·스니커즈** 같은 일상 어휘가 들어간다.
+- 체형은 `a small light frame`·`a light slim frame with narrow shoulders`처럼 성적 묘사 없이 적는다. `voluptuous`·`large bust`·`cleavage`·`lingerie`는 미성년 카드에서 0건이다.
+- 레제·아스나·스파클의 기존 카드도 같은 기준으로 손봤다 — `buttoned to the collar` → `with the collar open`, `the top two buttons undone showing only her collarbone, buttoned below the chest over a fitted opaque camisole` → `the top two buttons open over a fitted camisole`.
+- `MINOR_CHARACTERS`(성인 컷 0) 경계는 그대로다.
+
+### 34-5. 도구와 검수
+
+- `scripts/data/anime-identity.mjs` — 정본 표(81명) · 의상 사전 4종 · `dnaSentence()` · `guardSentence()` · `wardrobeCandidates()`.
+- `scripts/generate-anime-v73.mjs` · `scripts/generate-anime-v75.mjs` — 정본 표에서 DNA·가드를 가져오고, 일반 컷 의상을 조립한다. `keyOf`가 `,\n\n`(v84 문단) 뒤 이름을 못 읽어 부족분 계산이 틀리던 것도 함께 고쳤다(958장 수량 유지).
+- `scripts/generate-studio-reference.mjs` — 카라선화 접두를 v90 확정 톤으로 맞췄다(적용률 0 → 1).
+- `scripts/verify-kara-identity.mjs` — 1,046장 전수(정본 DNA·가드 1회 · 3색 문장 · `1.2::` 1회 · 8블록 · 목선 가드 0 · 미성년 과잉 가림 0 · 일상 어휘).
+- `tests/studio.test.mjs` — v91 검사 4개 추가(전체 78개).
+- `node scripts/invariants.mjs` 위반 0(일반 2,562 · 성인 2,514 · 업로드 197) · `node scripts/verify-anime-v73.mjs` 위반 0 · `npm run build` 성공.
+- 수량·ID·태그·`shot`·장면·성인 키트는 바꾸지 않았다. 성인 카드 263+108장은 ③ DNA 블록만 바뀌었다(나머지 블록 동일).
+- 티파(`tifa-lockhart`)는 기존 태그 묘사 카드가 이미 37장이라 v73 신작이 0장이다. 정본 표에는 들어 있으니 다음 신작 배치에서 v73 카드로도 쓰인다.
