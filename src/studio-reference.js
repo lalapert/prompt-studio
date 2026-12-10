@@ -80,12 +80,12 @@ const STUDIO_STYLE_ASSETS = [
     "id": "anime",
     "style": "카라 애니메 (Krea 2 Anime-tuned = 카라2-애니메)",
     "model": "카라2-애니메.safetensors (krea2_anime_tuned_turbo_fp8_scaled) · qwen_image_vae",
-    "lora": "마스터피스 0.5 + 멜랑콜리 0.3 (선명한 캐릭터 컷은 마스터피스 0.5 단독) · 8 steps · CFG 1.0",
+    "lora": "기본 마스터피스 0.5 + 멜랑콜리 0.3 (선명한 캐릭터 컷은 마스터피스 0.5 단독) · 고대비·분위기 테스트 마스터피스 1.0 + 멜랑콜리 0.5 · 8 steps · CFG 1.0",
     "ratio": "2:3 (832×1248) · ModelSamplingFlux shift 1.15",
     "prefix": "masterpiece, best quality, very aesthetic, 1girl, solo, ",
     "suffix": "top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. … Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look.",
-    "note": "접두 뒤에 `<캐릭터 태그>, <작품 태그>,`를 붙이고, 그다음 규격 블록(접미 앞부분) → 장면 문장 → 테일 순서입니다. 카드 끝에는 `-tag` 제외 태그가 붙지 않습니다(자연어 문법).",
-    "cards": 695,
+    "note": "접두 뒤에 `<캐릭터 태그>, <작품 태그>,`를 붙이고, 그다음 규격 블록(접미 앞부분) → 장면 문장 → 테일 순서입니다. 카드 끝에는 `-tag` 제외 태그가 붙지 않습니다(자연어 문법). 제목의 `LoRA 1.0`은 신규 LoRA 조합(마스터피스 1.0 + 멜랑콜리 0.5) 고대비·분위기 테스트 카드이고, `LoRA 0.5`는 기본값(0.5+0.3) 카드입니다.",
+    "cards": 723,
     "coverage": 1
   },
   {
@@ -165,7 +165,7 @@ const STUDIO_CHARACTER_DNA = [
     "work": "니어 오토마타",
     "kind": "자연어 묘사",
     "dna": "a pale android woman with a smooth oval face, short silver hair cut at the jaw with a short fringe, a black blindfold covering her eyes, and white feather trim at her collar",
-    "cards": 16
+    "cards": 18
   },
   {
     "key": "rapi",
@@ -349,7 +349,7 @@ const STUDIO_CHARACTER_DNA = [
     "work": "블루 아카이브",
     "kind": "자연어 묘사",
     "dna": "a bright girl with a round face, long pastel pink hair in loose waves with a fringe, golden eyes with a wide open look, a pastel halo above her head, and small white wings at her back",
-    "cards": 15
+    "cards": 19
   },
   {
     "key": "shiroko",
@@ -357,7 +357,15 @@ const STUDIO_CHARACTER_DNA = [
     "work": "블루 아카이브",
     "kind": "자연어 묘사",
     "dna": "a quiet girl with a narrow oval face, long silver-white hair with soft wolf-ear tufts on top of her head, bright blue eyes with a level lid, and a pale blue halo above her head",
-    "cards": 14
+    "cards": 22
+  },
+  {
+    "key": "aris",
+    "name": "아리스",
+    "work": "블루 아카이브",
+    "kind": "자연어 묘사",
+    "dna": "a bright girl with a round face, long straight navy-blue hair with a blunt fringe, wide blue eyes with a curious shine, and a white headband over her crown",
+    "cards": 8
   },
   {
     "key": "asuna",
@@ -388,8 +396,8 @@ const STUDIO_CHARACTER_DNA = [
     "name": "호시노 (블루 아카이브)",
     "work": "블루 아카이브",
     "kind": "자연어 묘사",
-    "dna": "a small girl with a round face, long wavy pink hair with a straight fringe, one orange eye and one blue eye, and a pink halo floating above her head",
-    "cards": 15
+    "dna": "a petite teenage girl with balanced 6.5-head anime proportions and a round face, long wavy pink hair with a straight fringe, one orange eye and one blue eye, and a pink halo floating above her head",
+    "cards": 23
   },
   {
     "key": "yor-forger",
@@ -397,7 +405,7 @@ const STUDIO_CHARACTER_DNA = [
     "work": "스파이 패밀리",
     "kind": "자연어 묘사",
     "dna": "an elegant woman with a soft oval face, long straight black hair with a parted fringe, red eyes with gentle lids, and a gold hairband over her crown",
-    "cards": 12
+    "cards": 14
   },
   {
     "key": "ayanami-rei",
@@ -469,7 +477,7 @@ const STUDIO_CHARACTER_DNA = [
     "work": "원신",
     "kind": "자연어 묘사",
     "dna": "a tall composed woman with a narrow oval face, straight-cut bangs falling over her brow, amethyst eyes with crisp upper lids, long braided violet hair, and a small beauty mark under one eye",
-    "cards": 12
+    "cards": 13
   },
   {
     "key": "mualani",
@@ -669,7 +677,7 @@ const STUDIO_CHARACTER_DNA = [
     "work": "체인소 맨",
     "kind": "자연어 묘사",
     "dna": "a composed woman with a narrow oval face, long strawberry-red hair in a low braid over one shoulder, pale gold ringed eyes with a level lid, and a thin black choker at her throat",
-    "cards": 32
+    "cards": 35
   },
   {
     "key": "power",
@@ -685,7 +693,7 @@ const STUDIO_CHARACTER_DNA = [
     "work": "체인소 맨",
     "kind": "자연어 묘사",
     "dna": "an adult woman with a long tired face, short messy black hair cut at her neck, one eye behind a black eyepatch, a faint scar beneath it, and a cigarette between two fingers",
-    "cards": 13
+    "cards": 15
   },
   {
     "key": "kurokawa-akane",
@@ -725,7 +733,7 @@ const STUDIO_CHARACTER_DNA = [
     "work": "파이널 판타지 VII",
     "kind": "태그 묘사",
     "dna": "tifa lockhart, final fantasy vii, long straight black hair, crimson eyes",
-    "cards": 4
+    "cards": 6
   },
   {
     "key": "niijima-makoto",

@@ -245,7 +245,7 @@ const MINOR_CHARACTERS = [
   { key: 'mikasa-ackerman', prefix: 'MIKASA', name: '미카사', en: 'Mikasa Ackerman', tag: 'mikasa ackerman', series: 'shingeki no kyojin', work: '진격의 거인', ko: '미카사 아커만', kind: 'general',
     dna: 'a composed young woman with short black hair, dark grey eyes, and a red scarf at her neck' },
   { key: 'hoshino', prefix: 'HOSHINO', name: '호시노', en: 'Hoshino', tag: 'hoshino', series: 'blue archive', work: '블루 아카이브', ko: '호시노', kind: 'general',
-    dna: 'a small girl with long wavy pink hair, one orange eye and one blue eye, and a pink halo' },
+    dna: 'a petite teenage girl with balanced 6.5-head anime proportions, long wavy pink hair, one orange eye and one blue eye, and a pink halo' },
   { key: 'asuma-toki', prefix: 'TOKI', name: '토키', en: 'Asuma Toki', tag: 'asuma toki', series: 'blue archive', work: '블루 아카이브', ko: '토키', kind: 'general',
     dna: 'a quiet girl with pale ash-blonde hair, icy blue eyes, and a cyan geometric halo' },
   { key: 'misono-mika', prefix: 'MIKA', name: '미카', en: 'Misono Mika', tag: 'misono mika', series: 'blue archive', work: '블루 아카이브', ko: '미카', kind: 'general',

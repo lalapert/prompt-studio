@@ -141,6 +141,10 @@ mergeAnimeWorks(ADULT_WORK_CATALOG, ANIME_V73_ADULT_WORKS);
 // 생성기를 다시 돌려도 이 배치가 지워지지 않는다.
 mergeAnimeWorks(WORK_CATALOG, ANIME_V75_WORKS);
 mergeAnimeWorks(ADULT_WORK_CATALOG, ANIME_V75_ADULT_WORKS);
+// v92(2026-12-10 성민 님 지시): 원작 의상·배경·전투 재현 카드 + 원작 성인 카드를 별도 파일로 둔다.
+// v73·v75와 같은 작품·캐릭터 밑에 이어 붙고, 생성기(v92)를 다시 돌려도 기존 배치는 지워지지 않는다.
+mergeAnimeWorks(WORK_CATALOG, ANIME_V92_WORKS);
+mergeAnimeWorks(ADULT_WORK_CATALOG, ANIME_V92_ADULT_WORKS);
 
 // ── 성인 OC(v76) 확장 카드 병합 ─────────────────────────────────────────────
 // 하리 님 지시(2026-12-09): 성인 OC 컷 대량 추가. 루나(@kimhwasu7)가 맡는 12명(세라·린·세나·아오·시온·
@@ -297,6 +301,7 @@ const STYLE_RECIPES = {
       { k: "확산 모델 · 단독 Turbo", v: "카라2-애니메.safetensors (= krea2_anime_tuned_turbo_fp8_scaled.safetensors) · 8 steps 권장" },
       { k: "LoRA 1 · 기본", v: "실사(Krea2)전용_화질미감강화_마스터피스 (0.5)" },
       { k: "LoRA 2 · 기본", v: "실사(Krea2)전용_감성색감_멜랑콜리 (0.3)" },
+      { k: "대안 · 고대비·분위기 테스트", v: "화질미감강화_마스터피스 (1.0) + 감성색감_멜랑콜리 (0.5)" },
       { k: "대안 · 선명한 컷", v: "마스터피스 0.5 단독 (멜랑콜리 OFF · 캐릭터 중심)" },
       { k: "하이브리드 (선택)", v: "raw 0→2 steps · CFG 2.5 → turbo 2→8 steps · CFG 1.0" },
       { k: "CLIP / VAE", v: "qwen3vl_4b_fp8_scaled.safetensors · qwen_image_vae.safetensors" },
@@ -305,7 +310,7 @@ const STYLE_RECIPES = {
       { k: "Anima (가끔)", v: "기존 Anima(호세키) 카드·세팅은 보조 옵션으로 유지" },
       { k: "프롬프트 문법", v: "anime illustration of ... 자연어 문장 + -tag 제외 태그 (capgen 포맷)" }
     ],
-    tip: "2026-12-05 9장 테스트로 마스터피스 0.5 + 멜랑콜리 0.3을 기본으로 확정했습니다. 차분한 색·깨끗한 선이 좋고, 더 선명한 캐릭터 컷은 마스터피스 0.5 단독으로 뽑으세요. 기존 Anima(호세키) 카드는 가끔 쓰는 보조 옵션으로 그대로 남아 있고, 단부루 태그 문법이라 이 모델에서는 색이 뭉칠 수 있습니다. 네거티브는 쓰지 않고 -tag 제외 태그로 뺍니다."
+    tip: "2026-12-05 9장 테스트로 마스터피스 0.5 + 멜랑콜리 0.3을 기본으로 확정했습니다. 차분한 색·깨끗한 선이 좋고, 더 선명한 캐릭터 컷은 마스터피스 0.5 단독으로 뽑으세요. 2026-12-10에는 신규 LoRA 조합 테스트 옵션으로 마스터피스 1.0 + 멜랑콜리 0.5(합산 1.5)를 추가했습니다 — 대비와 색온도가 강해지고 배경 여백이 무거워지므로 인물 중심 고대비·분위기 컷에만 쓰고, 기본값 0.5+0.3은 그대로 둡니다. 기존 Anima(호세키) 카드는 가끔 쓰는 보조 옵션으로 그대로 남아 있고, 단부루 태그 문법이라 이 모델에서는 색이 뭉칠 수 있습니다. 네거티브는 쓰지 않고 -tag 제외 태그로 뺍니다."
   },
   colorline: {
     label: "색연필선화",
@@ -487,7 +492,7 @@ const X_CHAR_KOREAN = {
   maomao: "마오마오", "kugisaki-nobara": "쿠기사키 노바라", "zen-in-maki": "젠인 마키",
   "niijima-makoto": "니지마 마코토", "asuna-sao": "아스나 (SAO)", "asuna-blue-archive": "아스나 (블루 아카이브)", asuna: "아스나",
   "zero-two": "제로투", "jeanne-d-arc-alter": "잔느 얼터", "katsuragi-misato": "미사토",
-  shiroko: "시로코", "hoshino-blue-archive": "호시노 (블루 아카이브)", "misono-mika": "미카",
+  shiroko: "시로코", "hoshino-blue-archive": "호시노 (블루 아카이브)", "misono-mika": "미카", aris: "아리스",
   "asuma-toki": "토키", "hayase-yuuka": "유우카", "tsukatsuki-rio": "리오",
   "souryuu-asuka-langley": "아스카", "ayanami-rei": "레이 아야나미", "katsuragi-misato": "미사토",
   "fubuki-one-punch-man": "후부키", himeno: "히메노",
@@ -1408,7 +1413,8 @@ function renderFilters() {
   const list = getCurrentPrompts();
   const cats = [...new Set(list.map(i => categoryLabel(i.category)))].filter(Boolean);
   const shots = new Set(list.map(item => item.shot));
-  const tagPills = ["유혹구도", "행위묘사"].map(tag => {
+  // v92: 원작 재현(원작 의상·배경·전투) 카드를 한 번에 골라 보는 알약을 더한다.
+  const tagPills = ["유혹구도", "행위묘사", "원작 재현"].map(tag => {
     const count = list.filter(item => (item.tags || []).includes(tag)).length;
     return count ? { id: "tag:" + tag, label: `${tag} (${count})` } : null;
   }).filter(Boolean);
