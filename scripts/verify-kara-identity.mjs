@@ -17,13 +17,16 @@ const load = (file, names) => new Function(`${read(file)}; return { ${names.join
 const { ANIME_V73_WORKS, ANIME_V73_ADULT_WORKS } = load('src/prompts-anime-v73.js', ['ANIME_V73_WORKS', 'ANIME_V73_ADULT_WORKS']);
 const { ANIME_V75_WORKS, ANIME_V75_ADULT_WORKS } = load('src/prompts-anime-v75.js', ['ANIME_V75_WORKS', 'ANIME_V75_ADULT_WORKS']);
 const { ANIME_V92_WORKS, ANIME_V92_ADULT_WORKS } = load('src/prompts-anime-v92.js', ['ANIME_V92_WORKS', 'ANIME_V92_ADULT_WORKS']);
+const { ANIME_V95_ADULT_WORKS, ANIME_V95_ROMANCE_WORKS } = load('src/prompts-anime-v95.js', ['ANIME_V95_ADULT_WORKS', 'ANIME_V95_ROMANCE_WORKS']);
 
 const cards = [
   ...ANIME_V73_WORKS.flatMap(work => work.anime),
   ...ANIME_V73_ADULT_WORKS.flatMap(work => work.anime),
   ...ANIME_V75_ADULT_WORKS.flatMap(work => work.anime),
   ...ANIME_V92_WORKS.flatMap(work => work.anime),
-  ...ANIME_V92_ADULT_WORKS.flatMap(work => work.anime)
+  ...ANIME_V92_ADULT_WORKS.flatMap(work => work.anime),
+  ...ANIME_V95_ADULT_WORKS.flatMap(work => work.anime),
+  ...ANIME_V95_ROMANCE_WORKS.flatMap(work => work.anime)
 ].filter(card => /^KA-/.test(card.id));
 
 const violations = [];
@@ -46,7 +49,8 @@ const TAG_KEYS = {
   'ellen joe': 'ellen-joe', 'zero two': 'zero-two'
 };
 const keyOf = body => {
-  const tag = body.match(/1girl, solo, ([^,]+)/);
+  // v95: 2인 로맨스 컷은 `1boy, 1girl, hetero, <태그>,` 헤더를 쓴다.
+  const tag = body.match(/1girl, solo, ([^,]+)/) ?? body.match(/1boy, 1girl, hetero, ([^,]+)/);
   const raw = (tag ? tag[1] : '').toLowerCase().replace(/\\/g, '');
   return TAG_KEYS[raw] ?? raw.replace(/\s+/g, '-');
 };
