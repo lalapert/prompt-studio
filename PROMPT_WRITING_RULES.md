@@ -780,25 +780,17 @@ Min(@karina) 님 비서 세린 님 확정 기준으로, `src/prompts-adult.js`�
 - **규격 준수**: 반실사는 전신을 쓰지 않아 하이앵글 강제 대상이 아니고(정면 상반신·클로즈업), 실사 전신은 아이레벨 5걸음에 `7.5 heads tall`·`natural head size`(X_PROP)를 붙였다. 전연령 카드 4장 모두 X_LOCK, 글자 가드·목선 가드는 넣지 않았다(v75·v77). `no text` 없음, 카라 애니메는 `no 3D look.` 테일 유지.
 - **검증**: `node scripts/invariants.mjs` 위반 0(일반 2,562 · 성인 2,514 · 업로드 **197**) · `npm test` **64개 전부 통과** · `npm run build` 성공.
 
-## 26. v82 — 만화 연재 테스트 화풍 10종 · 가변 하이브리드 필드 정합 (2026-12-09)
+## 26. v82 — 만화 연재 가변 하이브리드 필드 정합 · v88 화풍 정리 (2026-12-09 / 2026-12-10)
 
-세린 부장(@karina) 전달로 성민 님이 확정한 만화 연재 포맷(슬라이드 1장 1~4칸, 표지·중요·클라이맥스 비트 1칸 고정, 회차마다 1칸 최소 1장)을 코드·화면·CI에 맞추고, 같은 콘티를 10가지 화풍으로 시험하는 프리셋을 「만화 연재」 메뉴에 넣었다. §21 성민 님 전용 제작실과는 데이터·저장소·화면이 완전히 분리되어 있고, 이번 작업에서 제작실 코드·자료를 열거나 고치지 않았다.
+세린 부장(@karina) 전달로 성민 님이 확정한 만화 연재 포맷(슬라이드 1장 1~4칸, 표지·중요·클라이맥스 비트 1칸 고정, 회차마다 1칸 최소 1장)을 코드·화면·CI에 맞췄다. v82에서 같은 콘티를 10가지 화풍으로 시험하는 프리셋을 넣었으나, **v88에서 폐지**하고 시리즈 기본 화풍만 남겼다(§26-1). §21 성민 님 전용 제작실과는 데이터·저장소·화면이 완전히 분리되어 있고, 이 작업에서도 제작실 코드·자료를 열거나 고치지 않았다.
 
-### 26-1. 테스트 화풍 10종
+### 26-1. 화풍 — 시리즈 기본 화풍만 (v88, 2026-12-10)
 
-- **데이터**: `src/prompts-comic.js`의 `COMIC_STYLE_PRESETS` 10종. 이름과 태그는 세린 님이 전달한 원문 그대로이며 토씨 하나 바꾸지 않는다(테스트가 10쌍을 전수 대조한다).
-  1. 인스타툰 깔끔 흑백+원포인트 — `1.6::clean black ink lineart, minimalist instatoon style, crisp white background, flat monochrome with single blush accent::`
-  2. 몽글몽글 손그림 연필/파스텔 — `1.6::soft hand-drawn pencil lineart, warm paper texture, gentle pastel crayon colouring, cozy instatoon style::`
-  3. 투명 수채화 펜선 로맨스 — `1.6::delicate brown ink lineart, translucent watercolour wash, soft bleeding edges, airy Korean webtoon romance style::`
-  4. 명랑 개그 굵은 브러시 펜 — `1.6::bold expressive brush ink outlines, flat comic colouring, minimal shading, punchy gag webtoon style::`
-  5. 90년대 레트로 셀 애니 — `1.6::1990s retro cel anime style, soft film grain, muted vintage palette, classic hand-painted cel shading::`
-  6. 한국 정통 로맨스 웹툰 — `1.6::polished Korean romance webtoon style, crisp digital lineart, luminous skin shading, soft rim lighting::`
-  7. 미니멀 4컷 에세이툰 — `1.6::simple rounded lineart, flat pastel fills, clean uncluttered composition, modern 4-koma essay comic style::`
-  8. 고대비 모노톤+눈동자 강조 — `1.6::high-contrast monochrome manga ink, halftone screentone shadows, sharp linework, single vivid eye colour accent::`
-  9. 구아슈 회화풍 애니 — `1.6::hand-painted gouache background texture, clean expressive anime character lineart, warm sunlit nostalgic palette::`
-  10. 00083·84 순정 정본 직계 — `1.6::crisp thin anime lineart, clean soft cel shading, subtle cheek highlight, slightly desaturated everyday background::`
-- **적용 방식**: 화면은 시리즈 알약 아래 `🎨 테스트 화풍 10종` 패널이다. `시리즈 기본 화풍` + 10종 알약 중 하나를 고르면, `프롬프트 복사`·`콘티 복사`가 카드 본문에서 **시리즈 화풍 문장 한 줄만** 고른 태그로 바꿔 내보낸다(`buildComicPrompt(card, { style })` · `comicPromptWithStyle()`). 카드 구성·컷 수·DNA·대사·`Text:` 블록은 그대로이고, 카드에는 `🎨 <화풍 이름>` 배지가 붙는다. `화풍 태그만 복사`로 태그 한 줄만 따로 쓸 수 있다.
-- **보존**: 화풍을 고르지 않았을 때 복사되는 본문은 v80·v81의 `card.body`와 완전히 같다. 10종은 어느 카드에도 저장되지 않고 선택 상태(`state.comic.style`)로만 존재한다.
+- **결정**: 성민 님이 2026-12-09 마법학교 기본 화풍을 확정했다(세린 부장 12-10 09:28 전달). 그래서 v82의 **테스트 화풍 프리셋 10종을 전부 폐지**하고, 화풍은 시리즈마다 확정된 기본 화풍 한 줄(`COMIC_SERIES[].style`)만 쓴다.
+- **걷어낸 것**: `COMIC_STYLE_PRESETS` 10종(이름·태그) · `comicStyleById()` · `comicPromptWithStyle()` · `COMIC_STYLE_BODIES` 캐시 · `buildComicPrompt(card, { style })`의 화풍 치환 인자 · 화면의 `🎨 테스트 화풍 10종` 패널(`#comic-style-panel`)과 알약·`화풍 태그만 복사`·카드의 `🎨` 배지 · 화면 상태 `state.comic.style`. 데이터·함수·태그가 저장소에 남아 있지 않은 것을 테스트가 확인한다.
+- **남은 화풍(시리즈 확정본)**: 마법학교 `1.6::clean anime cel shading, bold outlines, slightly desaturated school colours::` · 연애 시뮬레이션 `1.6::clean modern webtoon lineart, soft cel shading, gentle pastel tones::` · 악녀 빙의 `1.6::delicate rofan manhwa rendering, soft gradient cel shading, luminous eyes, thin elegant lineart::` · 템플릿 `1.6::clean anime cel shading, bold outlines, readable shapes::`. 화풍을 바꾸려면 그 시리즈의 `style` 한 줄을 고치며, 카드마다 다른 화풍을 섞지 않는다.
+- **복사**: `프롬프트 복사`·`콘티 복사`는 카드 본문(`card.body`)을 그대로 내보낸다. 카드 본문·컷 수·대사·`Text:` 블록은 v82~v87과 한 글자도 다르지 않다(카드 25장 본문 불변).
+- **보존**: PR #59(영문 레터링 + 한글 번역 쌍 · 악녀 빙의 §7 4건) · PR #62/#63(`scripts/compose_ko_subtitle.py` 80px) · v84 문단 규격 · §21 제작실은 그대로다.
 
 ### 26-2. 가변 하이브리드 필드
 
@@ -807,10 +799,10 @@ Min(@karina) 님 비서 세린 님 확정 기준으로, `src/prompts-adult.js`�
 - **회차 검사**: 시리즈 3종의 각 회차에서 ① 1칸 카드 최소 1장 ② 클라이맥스 카드 최소 1장·전부 1칸 ③ 표지 1칸 정확히 1장 ④ 회차 6~9장을 CI가 확인한다.
 - **화면**: 회차 머리에 `1칸 N장`을 함께 표시하고, 중요 비트 카드에는 `중요 비트 · 1칸 고정` 배지를 붙인다.
 
-### 26-3. 검증
+### 26-3. 검증 (v88 기준)
 
-- 테스트 2개 추가 — 「만화 연재 — 테스트 화풍 10종이 태그 원문 그대로이고 가변 하이브리드 필드(panelCount·isClimax·isKeyBeat)가 규격을 지킨다」가 ① 화풍 10종 이름·태그 원문·ID ② `panelCount` 1~4·파생 일치 ③ `isKeyBeat` 1칸·풀블리드 ④ 회차별 1칸·클라이맥스·6~9장 ⑤ 화풍 치환 시 화풍 줄만 바뀌고 `Text:`·줄 수 유지 ⑥ 10종 본문 10개 모두 다름을, 「만화 연재 화면 — 테스트 화풍 10종을 골라 복사 프롬프트에 적용하고 기본 화풍으로 되돌린다」가 ① 알약 11개(기본+10종) ② 선택·배지·태그 미리보기 ③ 복사 클립보드 일치 ④ 콘티 복사 적용 ⑤ 화풍 태그만 복사 ⑥ 시리즈 전환 시 선택 유지 ⑦ 기본 화풍 복귀 시 원문 복원 ⑧ 390px 가로 스크롤 0을 확인한다(전체 66개 테스트).
-- `node scripts/invariants.mjs` 위반 0 · `npm test` 66개 전부 통과 · `npm run build` 성공 · 라이브 `https://lalapert.github.io/prompt-studio/` HTTP 200·390px 확인.
+- 테스트 2개 — 「만화 연재 — 화풍 선택기 없이 시리즈 기본 화풍만 쓰고 가변 하이브리드 필드(panelCount·isClimax·isKeyBeat)가 규격을 지킨다」가 ① 화풍 프리셋·치환 함수·태그 0개 ② 시리즈 기본 화풍 1.6 태그·시리즈별 상이·카드 본문에 1회·다른 시리즈 화풍 0회 ③ `panelCount` 1~4·파생 일치 ④ `isKeyBeat` 1칸·풀블리드 ⑤ 회차별 1칸·클라이맥스·6~9장을, 「만화 연재 화면 — 화풍 선택기 없이 시리즈 기본 화풍으로 복사하고 시리즈를 바꾼다」가 ① 화풍 패널·알약·배지 0개 ② `프롬프트 복사` 클립보드 = `card.body` ③ 콘티 복사 적용 ④ 시리즈 전환 시 그 시리즈 기본 화풍(다른 화풍 0회) ⑤ 영문만 복사 ⑥ 1366px·390px 가로 스크롤 0을 확인한다(전체 72개 테스트).
+- `node scripts/invariants.mjs` 위반 0 · `npm test` 72개 전부 통과 · `npm run build` 성공 · 라이브 `https://lalapert.github.io/prompt-studio/` HTTP 200·390px/1366px 확인.
 
 ## 27. v83 — 만화 연재 영문 레터링 + 한글 하단 자막 구조 (2026-12-10)
 

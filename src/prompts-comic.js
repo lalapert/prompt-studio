@@ -1,5 +1,5 @@
-// 「만화 연재」 카탈로그 (v80, 2026-12-09 · v82 테스트 화풍 10종·가변 하이브리드 필드 추가 ·
-// v83 영문 레터링 + 한글 자막 여백 구조).
+// 「만화 연재」 카탈로그 (v80, 2026-12-09 · v82 가변 하이브리드 필드 ·
+// v83 영문 레터링 + 한글 자막 여백 구조 · v88 시리즈 기본 화풍만).
 //
 // 하리 님 지시: 최상단 `배경화면 화보` 옆에 「만화 연재(만화 제작실)」 메뉴를 신설한다.
 // 세린 부장(@karina) 전달로 성민 님 확정 기준을 반영했다.
@@ -19,7 +19,8 @@
 // 데이터만 담고, 제작실의 localStorage(`sera_studio_workspace_v1`)를 읽거나 쓰지 않는다.
 //
 // v82: 한 슬라이드는 1~4칸(`panelCount`)이고 표지·중요·클라이맥스 비트는 1칸(풀블리드) 고정이다.
-// 테스트 화풍 10종(`COMIC_STYLE_PRESETS`)은 카드의 시리즈 화풍 한 줄만 바꿔 같은 콘티를 시험한다.
+// v88: 화풍은 시리즈마다 확정된 기본 화풍(`series.style`) 하나만 쓴다. v82의 테스트 화풍 10종은
+// 성민 님이 마법학교 기본 화풍을 확정하면서 폐지했다(카탈로그에 화풍 선택기·치환 없음).
 // v83: 말풍선은 `large roomy white oval speech bubbles with wide white padding` + `crisp bold black
 // comic sans-serif English lettering`. 영어 대사 아래 자막 한 줄이 들어갈 흰 여백을 비워 둔다.
 // 대사·UI·캡션·효과음 모두 영어로 굽고 한글 번역을 `ko`로 붙인다(`comicDialoguePairs`).
@@ -66,61 +67,8 @@ const COMIC_TEMPLATES = {
   }
 };
 
-// 테스트 화풍 프리셋 10종 — 2026-12-09 세린 부장 전달(성민 님 확정) 태그 원문 그대로.
-// `tag`는 한 글자도 고치지 않는다. 카드의 시리즈 화풍(`series.style`) 한 줄을 이 태그로 바꿔
-// 같은 콘티를 10가지 화풍으로 시험한다(`buildComicPrompt(card, { style })`).
-const COMIC_STYLE_PRESETS = [
-  {
-    id: "instatoon-mono",
-    name: "인스타툰 깔끔 흑백+원포인트",
-    tag: "1.6::clean black ink lineart, minimalist instatoon style, crisp white background, flat monochrome with single blush accent::"
-  },
-  {
-    id: "pencil-pastel",
-    name: "몽글몽글 손그림 연필/파스텔",
-    tag: "1.6::soft hand-drawn pencil lineart, warm paper texture, gentle pastel crayon colouring, cozy instatoon style::"
-  },
-  {
-    id: "watercolor-romance",
-    name: "투명 수채화 펜선 로맨스",
-    tag: "1.6::delicate brown ink lineart, translucent watercolour wash, soft bleeding edges, airy Korean webtoon romance style::"
-  },
-  {
-    id: "gag-brush",
-    name: "명랑 개그 굵은 브러시 펜",
-    tag: "1.6::bold expressive brush ink outlines, flat comic colouring, minimal shading, punchy gag webtoon style::"
-  },
-  {
-    id: "retro-cel-90s",
-    name: "90년대 레트로 셀 애니",
-    tag: "1.6::1990s retro cel anime style, soft film grain, muted vintage palette, classic hand-painted cel shading::"
-  },
-  {
-    id: "korean-romance-webtoon",
-    name: "한국 정통 로맨스 웹툰",
-    tag: "1.6::polished Korean romance webtoon style, crisp digital lineart, luminous skin shading, soft rim lighting::"
-  },
-  {
-    id: "minimal-4koma",
-    name: "미니멀 4컷 에세이툰",
-    tag: "1.6::simple rounded lineart, flat pastel fills, clean uncluttered composition, modern 4-koma essay comic style::"
-  },
-  {
-    id: "mono-eye-accent",
-    name: "고대비 모노톤+눈동자 강조",
-    tag: "1.6::high-contrast monochrome manga ink, halftone screentone shadows, sharp linework, single vivid eye colour accent::"
-  },
-  {
-    id: "gouache-anime",
-    name: "구아슈 회화풍 애니",
-    tag: "1.6::hand-painted gouache background texture, clean expressive anime character lineart, warm sunlit nostalgic palette::"
-  },
-  {
-    id: "canon-00083-84",
-    name: "00083·84 순정 정본 직계",
-    tag: "1.6::crisp thin anime lineart, clean soft cel shading, subtle cheek highlight, slightly desaturated everyday background::"
-  }
-];
+// 화풍 선택기는 없다(v88). 시리즈별 기본 화풍 `COMIC_SERIES[].style` 한 줄이 그 시리즈의 유일한
+// 화풍이고, 카드 본문(`card.body`)에는 그 문장이 그대로 들어간다. 카드마다 화풍을 바꾸지 않는다.
 
 // 중요 비트 — 1칸(풀블리드) 고정. 표지와 클라이맥스가 여기에 든다(성민 님 확정).
 const COMIC_KEY_BEATS = new Set(["cover", "climax"]);
@@ -1273,11 +1221,6 @@ function comicSeriesById(id) {
   return COMIC_SERIES.find(series => series.id === id) ?? null;
 }
 
-function comicStyleById(id) {
-  if (!id) return null;
-  return COMIC_STYLE_PRESETS.find(preset => preset.id === id) ?? null;
-}
-
 function comicCardById(id) {
   return [...COMIC_EPISODES, ...COMIC_PRESETS].find(card => card.id === id) ?? null;
 }
@@ -1364,8 +1307,8 @@ function comicSubtitlePairs(card) {
 }
 
 // 조립 함수 — 공통 → DNA → 말풍선 관습 → 패널 → Text. 카드의 `body`는 이 결과만 쓴다.
-// `options.style`을 주면 시리즈 화풍 한 줄만 그 태그로 바꾼다(테스트 화풍 10종).
-function buildComicPrompt(card, options = {}) {
+// 화풍 줄은 시리즈의 기본 화풍(`series.style`) 하나뿐이고, 카드별 치환은 없다(v88).
+function buildComicPrompt(card) {
   const series = comicSeriesById(card.series);
   const panels = card.panels;
   const layout = COMIC_LAYOUTS[panels.length];
@@ -1377,7 +1320,7 @@ function buildComicPrompt(card, options = {}) {
   if (panels.length > 1) {
     lines.push("1.5::thin black panel borders, narrow white gutters between panels, equal panel spacing::,");
   }
-  lines.push(`${options.style ?? series.style},`);
+  lines.push(`${series.style},`);
   lines.push(`palette: ${series.palette},`);
   lines.push(`setting: ${card.scene},`);
   for (const member of comicCast(card)) {
@@ -1394,19 +1337,6 @@ function buildComicPrompt(card, options = {}) {
     : `1.6::${COMIC_LETTERING_EN}::,`);
   lines.push(`Text: ${comicTextBlock(card).join("\n")}`);
   return lines.join("\n");
-}
-
-// 테스트 화풍 적용 본문 — 카드 본문에서 시리즈 화풍 한 줄만 프리셋 태그로 바꾼 결과.
-// 같은 카드·같은 화풍은 한 번만 조립한다(카드 29장 × 화풍 10종).
-const COMIC_STYLE_BODIES = new Map();
-function comicPromptWithStyle(card, styleId) {
-  const preset = comicStyleById(styleId);
-  if (!card || !preset) return card?.body ?? "";
-  const key = `${card.id}::${preset.id}`;
-  if (!COMIC_STYLE_BODIES.has(key)) {
-    COMIC_STYLE_BODIES.set(key, buildComicPrompt(card, { style: preset.tag }));
-  }
-  return COMIC_STYLE_BODIES.get(key);
 }
 
 // 검수용 집계 — 화면 배지와 테스트가 같은 값을 본다.
