@@ -91,6 +91,7 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
 
 - 첫 결과에는 카드 ID, 시드, 해상도, 모델·LoRA 강도를 기록한다. 카메라를 비교할 때는 같은 인물·의상·장소에 렌즈 높이와 그에 맞는 배경 기준을 바꾼다. 모델이 어떻게 읽었는지는 눈높이, 윗면·아랫면, 발 아래 여백을 보고 판단한다.
 - 가슴이 작아 보이는 컷에서는 옷의 두께, 앞가슴을 가리는 팔이나 소품, 빛과 카메라 위치를 확인한다. 아오와 시온 카드에는 이미 볼륨 표현이 있다. `AO-NEW61`과 `AO-NEW62`는 같은 피팅 구도의 니트와 베스트, `SI-NEW51`과 `SI-NEW61`은 같은 비커 구도의 셔츠·베스트와 리브드 니트다. 비교할 때 시드를 `fixed`로 둔다.
+  - **2026-12-10 화수 님 제보 분석**: 가슴 DNA(`curvy voluptuous figure with a large heavy bust`)는 8블록 개편 10컷(K01~K04)에도 그대로 들어 있었는데도 아오·시온의 볼륨이 줄어 보였다. 원인은 DNA가 아니라 ⑴ 옷 문장에서 `fitted`를 빼고 셔츠·조끼·코트를 겹쳐 입힌 것 ⑵ 앞가슴을 지나는 팔·소품(책·코트 깃·손목시계) ⑶ 잠금 문구가 옷 문단과 꼬리 두 번에 들어간 것 ⑷ `clean flat cel shading`에서 `sharp white highlights`를 빼 윤곽이 평평해진 것이다. 이에 v89부터 아오·시온 카드는 **고정 DNA 그대로 + 첫 옷 문장에 핏(`fitted`) 명시 + 잠금 문구 1회**로 쓴다.
 - 모치즈키 LoRA의 영향을 확인하려면 실제 워크플로에서 쓰고 있는지 먼저 보고, 같은 `SI-NEW61`과 시드에서 그 LoRA의 강도 한 항목을 바꾼다. `1.0` 사용 중이라면 `0.65`는 비교값이다. 이 강도에서 결과가 어떻게 나오는지는 생성으로 확인해야 한다.
 - 업로드된 **카라 반실사** JSON은 Krea 2 Turbo, `8 steps`, `CFG 1.0`, `euler / simple`, 시드 `randomize`로 기록돼 있다. Darkbrush·멜랑콜리·니지시스가 연결된 그래프여서, 카라선화의 실제 LoRA 체인은 생성한 PNG의 워크플로에서 확인해야 한다. Turbo의 8스텝·CFG 1은 공식 템플릿의 기본값이다. [Krea 2 ComfyUI 가이드](https://docs.comfy.org/tutorials/image/krea/krea-2)
 
@@ -107,7 +108,7 @@ NijiSIS, semi-realistic anime fashion editorial. A woman in her mid-20s pauses n
 | **애니메 (`anime`)** | `krea2_anime_tuned_turbo_fp8_scaled.safetensors` (단독 Turbo) · CLIP `qwen3vl_4b_fp8_scaled.safetensors` · VAE `qwen_image_vae.safetensors` · `ModelSamplingFlux` fixed shift `1.15` · 별도 화풍 LoRA 없음 | `anime illustration of ...` 자연어 문장 + `-tag` 제외 태그(capgen 포맷). 8 steps · CFG 1.0 · euler/simple, 네거티브 없음. 기존 카드 본문은 Anima 태그 문법이므로 새 문법으로 다시 쓴다 |
 | **반실사 (`semireal`)** | UNet `애니반실사(Krea2)_무검열터보_다시와.safetensors` + CLIP `qwen3vl_4b_fp8_scaled.safetensors` + VAE `애니(Anima)전용_색감보정VAE.safetensors` + LoRA 마스터피스 `1.30`, 멜랑콜리 `1.00`, 니지시스 `1.00` | `NijiSIS, ...` 접두어 및 캐릭터 고정 DNA 유지 |
 | **예쁜선화 (`prettyline`)** | 선화 계열 워크플로 | 가는 선·흰 배경·저채도 색면 공통 유지 |
-| **카라선화 (`lineart`)** | 선화 계열 워크플로 | 굵은 검은 선·셀 명암·캐릭터별 시그니처 컬러(아오 코발트블루, 시온 아이스 시안, 민티 민트) 유지 |
+| **카라선화 (`lineart`)** | 선화 계열 워크플로 | 민티 00011·00012 확정 톤(`crisp clean black ink lineart with sharp delicate contours and detailed eyelashes, clean flat cel shading with crisp sunlit diagonal shadows and subtle hair tone gradations`) + 페일 쿨그레이·소프트 아이보리 바탕 + 캐릭터별 시그니처 1색(아오 코발트블루, 시온 아이스 시안, 민티 시포엄 민트) |
 | **한국인 실사(인스타) (`insta`)** | `krea2_turbo_1.0.safetensors` + RawGirl [Krea2] v3.0 (0.70) | `Realistic candid smartphone photograph, natural Instagram daily snapshot of ...` / 일반 모드 전용 일상 40장 |
 
 - **Anima 프롬프팅 구조**: 단부루 소문자 태그(밑줄 대신 공백)와 간결한 자연어 장면 묘사를 `[품질] [인원] [캐릭터/작품] [포즈·구도·의상·조명]` 순으로 배치한다. [Anima 프롬프팅 가이드](https://yodayo.com/posts/7bc3e4a3-a0ed-46ea-b157-060786f15146) · [Anima 자연어 서사 팁](https://note.com/stick_gen/n/n63b608b13a80?hl=en)
@@ -1005,3 +1006,53 @@ Min(@karina) 님 비서 세린 님 확정 기준으로, `src/prompts-adult.js`�
 - v73 958장은 공백만 빼고 **원문과 완전히 같다** — 카드 수·ID·제목·태그·`shot`·`ratio`·`lora`·본문 글자 전수 대조(차이 0). 283장 모두 8문단.
 - `scripts/invariants.mjs` 위반 0건(일반 2,562 · 성인 2,514 · 업로드 197).
 - 새 검사 「전 카탈로그(조립 함수 출력물 포함) 프롬프트 문단(`\n\n`) 누락 0건」이 ⑴ 9개 파일 전수 본문 문단 유무·경계 공백 ⑵ v73 958장·5문단 이상 ⑶ 만화 조립 결과 = `body`·첫 문단 헤더·마지막 문단 `Text:` ⑷ 포맷 슬롯 치환 뒤 문단 유지를 확인한다.
+
+## 33. v89 — 카라선화 전체 8블록 개편 (2026-12-10)
+
+화수 님이 직전 `카라선화` 개편 10컷 샘플을 보고 **"여기서 쓴 프롬포트 기준으로 카라선화 전체 프롬포트 수정해. 수위, 포즈, 의상등을 말하는게 아니라, 프롬포트 작성법을 말한겁니다. 그리고, 역시나 아오 시온의 가슴 사이즈가 줄었습니다."**라고 지시했다. 이번 버전은 **작성법(8블록)과 확정 톤**만 전 카탈로그에 적용하고, 카드의 **수위·포즈·의상·장면은 그대로 둔다**(§30-4 유지 사항과 같은 원칙).
+
+### 33-1. 대상과 수량
+
+| 카탈로그 | 파일 | 장수 |
+|---|---|---|
+| 일반 `lineart` | `src/prompts.js` `PROMPT_CATALOG.lineart` | 634 (ao 189 · sion 178 · minty 188 · others 79) |
+| 성인 `lineart` | `src/prompts-adult.js` `ADULT_PROMPT_CATALOG.lineart` | 328 (ao 102 · sion 98 · minty 78 · others 50) |
+| 배경화면 `lineart` | `src/prompts-wallpaper.js` `WALLPAPER_CATALOG.lineart` | 8 |
+| 합계 | | **970** |
+
+- **X 업로드 카라선화 9장**(`UP-X-AO01~03` · `UP-X-SION01~03` · `UP-X-MINTY01~03`)은 업로드 전용 레이아웃(설명문·판매용 분리)을 유지하고 **헤더 `LINE_HEAD`와 팔레트 문장만** 확정 톤으로 바꿨다.
+- **성인 OC v76 12장**(`prompts-oc-v76.js` `OC_V76_ADULT.lineart`, 노을)과 **카라 애니메**는 이번 범위 밖이다(별도 세트).
+- §21 성민 님 전용 제작실·타 화풍 검증 카드는 건드리지 않았다.
+
+### 33-2. 8블록 골격
+
+카드 `body`는 빈 줄(`\n\n`)로 끊은 여덟 문단이다.
+
+| 블록 | 내용 |
+|---|---|
+| ① 헤더 | `masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ` + 확정 톤 + `vertical 9:16 frame.` |
+| ② 카메라 3층 | 거리 · 앵글 · 렌즈감(24·28·35·50·85mm) · 크롭 위/아래 끝점 · 시점 근거 면을 한 문장에 |
+| ③ DNA | 아오·시온·민티는 §7-1 고정 DNA 원문 그대로, `others`는 카드의 외형 절 |
+| ④ 의상·손·자세 | 카드 원문 문장 유지(아오·시온은 첫 옷 문장에 `fitted` 핏 명시) |
+| ⑤ 표정 | 입·시선·고개만. 눈 표정 형용사(`alluring half-lidded eyes` 등) 금지 |
+| ⑥ 배경·여백 | 장소·소품·빈 공간. 원문 배경 문장 유지 |
+| ⑦ 빛·팔레트 | 광원 1 + 반사면 1 + `quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear <시그니처> accent on eyes, nails, and <초점 소품>, clean sunlit atmosphere` |
+| ⑧ 마감 | 일반 `Tasteful non-explicit framing, every garment stays fully in place and opaque. -text, -watermark` / 성인 `-text, -watermark` |
+
+- 잠금 문구는 **일반 카드만, 1회**. 성인 카드에는 넣지 않는다(§7-1 v31).
+- 이미 8블록으로 손수 쓴 카드(§22 v78·v76 계열)는 **문장을 건드리지 않고 톤·팔레트만 바꿔 끼운다**(`toneOnly` 경로). 기계적으로 다시 쓰면 카메라·장면 문장이 뭉개지기 때문이다.
+
+### 33-3. 아오·시온 볼륨 보완
+
+- 고정 DNA의 `curvy voluptuous figure with a large heavy bust, narrow waist …`(시온은 `large breasts` 중복 포함)를 **그대로 1회** 넣는다.
+- 첫 옷 문장에 `fitted` 계열 핏 단어가 없으면 붙인다(`In a …` → `In a fitted …`). 이미 `fitted`·`hugging`이 있으면 두 번 쓰지 않는다.
+- `Modest neckline` 계열 목선 가드와 `Tasteful non-explicit framing …` 2회 중복을 없앴다.
+- 수위·포즈·의상·장소는 바꾸지 않았다(§21 보존 원칙).
+
+### 33-4. 도구와 검수
+
+- `scripts/lib/lineart8.mjs` — 문장 분해·역할 분류·8블록 조립·톤 전용 경로.
+- `scripts/upgrade-lineart-v89.mjs` — 적용기(`--dry` 검사 모드). 카드 ID로 `body` 리터럴만 치환한다.
+- `scripts/verify-lineart-v89.mjs` — 970장 전수 검수기(8블록 · 확정 톤 헤더 · 프레임 문장 · 카메라 3층 · 잠금 문구 1회 · `-text, -watermark` · 옛 톤 0건 · DNA 1회 · 시그니처 팔레트 · 볼륨 DNA).
+- `node scripts/invariants.mjs` 위반 0 · `npm run build` 성공 · `npm test`에 「카라선화 970장은 8블록·확정 톤·카메라 3층·시그니처 1색으로 통일되고 옛 톤이 남지 않는다 (v89)」 검사를 추가했다.
+- 폐지 문구(`bold black ink` · `hard black ink shadows` · `desaturated greys` · `limited pop-art palette` · `Modest neckline` · `sharp white highlights`)는 970장에서 **0건**이다.

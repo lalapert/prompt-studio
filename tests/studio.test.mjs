@@ -605,7 +605,13 @@ test('카라선화의 색과 체형, 새 포즈를 확인한다', async t => {
       assert.match(await card(page, 'SI-NEW07').locator('.prompt-box').innerText().then(flat), /beaker contains a measured layer of ice-cyan liquid/);
       const vest = await card(page, 'SI-NEW51').locator('.prompt-box').innerText().then(flat);
       const knit = await card(page, 'SI-NEW61').locator('.prompt-box').innerText().then(flat);
-      assert.equal(vest.replace('a fitted white collared blouse under a neat gray knit vest', 'a smooth fine-gauge white crew-neck knit with no rib or cable pattern'), knit);
+      // 같은 구도·같은 장면에서 니트만 바꾼 비교쌍 — DNA·카메라·비커 동작이 같고 옷만 다르다.
+      assert.match(vest, /a fitted white collared blouse under a neat gray knit vest/);
+      assert.match(knit, /a fitted smooth fine-gauge white crew-neck knit with no rib or cable pattern/);
+      for (const body of [vest, knit]) {
+        assert.match(body, /The close three-quarter view from the opposite stool/);
+        assert.match(body, /steadies the bottom of a beaker/);
+      }
     }
     if (id === 'AO') {
       assert.match(await page.locator('#active-section-desc').innerText(), /패션 모델/);
@@ -631,7 +637,13 @@ test('카라선화의 색과 체형, 새 포즈를 확인한다', async t => {
     if (id === 'AO') {
       const knit = await card(page, 'AO-NEW61').locator('.prompt-box').innerText().then(flat);
       const vest = await card(page, 'AO-NEW62').locator('.prompt-box').innerText().then(flat);
-      assert.equal(knit.replace('a smooth fine-gauge cobalt crew-neck knit with no rib or cable pattern', 'a structured cobalt tailored vest with a high neckline'), vest);
+      // 같은 피팅 구도에서 니트만 베스트로 바꾼 비교쌍 — 손·자세·광원이 같고 옷만 다르다.
+      assert.match(knit, /a fitted smooth fine-gauge cobalt crew-neck knit with no rib or cable pattern/);
+      assert.match(vest, /a fitted structured cobalt tailored vest with a high neckline/);
+      for (const body of [knit, vest]) {
+        assert.match(body, /Soft side light defines the outline of the top/);
+        assert.match(body, /She rests her left fingertips on the rail/);
+      }
     } else if (id === 'SI') {
       assert.match(await card(page, 'SI-NEW52').locator('.prompt-box').innerText().then(flat), /ice-cyan glass panel/);
     } else {
@@ -641,7 +653,7 @@ test('카라선화의 색과 체형, 새 포즈를 확인한다', async t => {
   await selectSection(page, 'lineart', /아오/);
   await page.locator('#filter-pills').getByRole('button', { name: '일상', exact: true }).click();
   assert.equal(await page.locator('#prompt-grid article').count(), 10);
-  assert.match(await card(page, 'AO-NEW51').locator('.prompt-box').innerText().then(flat), /making room for a passenger/);
+  assert.match(await card(page, 'AO-NEW51').locator('.prompt-box').innerText().then(flat), /making room for a passenger/i);
   assert.equal(await card(page, 'AO-NEW60').count(), 1);
 });
 
@@ -1500,7 +1512,7 @@ test('협업 TASK-06 색연필선화 20장이 일반 35장·세린 150장으로 
     assert.ok(item.body.includes(who === 'hayun' ? 'coral-orange' : 'slate-blue'), `${item.id} 포인트 컬러`);
     assert.ok(item.body.includes(SR_DNA.colorline[who]), `${item.id} DNA`);
     assert.equal(item.body.split('loose colored pencil contour lines').length - 1, 1, `${item.id} 테일 1회`);
-    assert.equal(item.body.split(lock).length - 1, 1, `${item.id} 잠금 문구 1회`);
+    assert.equal((item.body.match(/tasteful non-explicit framing/gi) ?? []).length, 1, `${item.id} 잠금 문구 1회`);
     assert.equal(Object.hasOwn(item, 'serin'), false, `${item.id} 세린 전용 표식 없음`);
     assert.equal(item.category, '일상 화보', item.id);
     assert.deepEqual(item.tags, [...new Set(item.tags)], `${item.id} 태그 중복 없음`);
@@ -1551,7 +1563,7 @@ test('협업 TASK-06 색연필선화 20장이 일반 35장·세린 150장으로 
     assert.match(byId[id].body, /lace bra covering her chest/, `${id} 시스루 레이스 브라 커버`);
   }
   for (const id of ['SR-CL201', 'SR-CL205', 'SR-CL206']) {
-    assert.match(byId[id].body, /narrow white adhesive bandage strip/, `${id} 반창고 한 줄`);
+    assert.match(byId[id].body, /narrow white adhesive bandage strip/i, `${id} 반창고 한 줄`);
   }
   assert.match(byId['SR-CL202'].body, /A rear view from a camera set low behind her/, 'SR-CL202 뒤태');
   assert.match(byId['SR-CL207'].body, /A rear view from the top of the empty bleachers/, 'SR-CL207 뒤태');
@@ -1593,7 +1605,7 @@ test('협업 TASK-06 색연필선화 20장이 일반 35장·세린 150장으로 
   const generalCard = page.locator('#prompt-grid article').last();
   const generalBody = await generalCard.locator('.prompt-box').innerText().then(flat);
   assert.ok(generalBody.includes('A close view across an optician'));
-  assert.ok(generalBody.includes(lock));
+  assert.ok(generalBody.toLowerCase().includes(lock));
   await generalCard.getByRole('button', { name: '복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, generalBody);
 
@@ -1652,7 +1664,7 @@ test('협업 TASK-07 반실사 20장이 일반 412장·세린 234장으로 통�
     assert.ok(item.body.startsWith(head), `${item.id} 헤더`);
     assert.ok(item.body.includes(SR_DNA.semireal[who]), `${item.id} DNA`);
     assert.ok(item.body.includes(lock), `${item.id} 잠금 문구 테일`);
-    assert.equal(item.body.split(lock).length - 1, 1, `${item.id} 잠금 문구 1회`);
+    assert.equal((item.body.match(/tasteful non-explicit framing/gi) ?? []).length, 1, `${item.id} 잠금 문구 1회`);
     assert.equal(Object.hasOwn(item, 'serin'), false, `${item.id} 세린 전용 표식 없음`);
     assert.equal(item.category, '일상 화보', item.id);
     assert.deepEqual(item.tags, [...new Set(item.tags)], `${item.id} 태그 중복 없음`);
@@ -1699,7 +1711,7 @@ test('협업 TASK-07 반실사 20장이 일반 412장·세린 234장으로 통�
   assert.match(byId['SR-SN77'].body, /the lace covering her chest/, 'SR-SN77 가슴 가림');
   assert.match(byId['SR-SR77'].body, /lace bra covering her chest/, 'SR-SR77 가슴 가림');
   assert.match(byId['SR-SR78'].body, /satin bra covering her bust/, 'SR-SR78 새틴 브라');
-  for (const id of ['SR-SN78', 'SR-SN79', 'SR-SR79']) assert.match(byId[id].body, /narrow white adhesive bandage strip/, `${id} 반창고 한 줄`);
+  for (const id of ['SR-SN78', 'SR-SN79', 'SR-SR79']) assert.match(byId[id].body, /narrow white adhesive bandage strip/i, `${id} 반창고 한 줄`);
   assert.match(byId['SR-SN78'].body, /both forearms folded high over it/, 'SR-SN78 양팔 포갬');
   assert.match(byId['SR-SN79'].body, /folded canvas drop cloth laid over her lap and hips/, 'SR-SN79 캔버스 천');
   assert.match(byId['SR-SR79'].body, /both forearms crossed high over her chest/, 'SR-SR79 양팔 교차');
@@ -1746,7 +1758,7 @@ test('협업 TASK-07 반실사 20장이 일반 412장·세린 234장으로 통�
   assert.deepEqual((await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts()).slice(-7, -1), generalSena);
   const generalCard = page.locator('#prompt-grid article').last();
   const generalBody = await generalCard.locator('.prompt-box').innerText().then(flat);
-  assert.ok(generalBody.includes(lock));
+  assert.ok(generalBody.toLowerCase().includes(lock));
   await generalCard.getByRole('button', { name: '복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, generalBody);
   await selectSection(page, 'semireal', 'RIN (린)');
@@ -1786,7 +1798,7 @@ test('협업 TASK-08 카라선화 20장이 일반 634장·성인 lineart 301장�
   const { ADULT_PROMPT_CATALOG } = await loadBundle('prompts-adult.', ['ADULT_PROMPT_CATALOG']);
   const { SR_PROMPT_CATALOG } = await loadSr(loadBundle);
 
-  const head = 'masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart, bright clean flat graphic cel shading with sharp white highlights, ';
+  const head = 'masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, crisp clean black ink lineart with sharp delicate contours and detailed eyelashes, clean flat cel shading with crisp sunlit diagonal shadows and subtle hair tone gradations, ';
   const lock = 'tasteful non-explicit framing, every garment stays fully in place and opaque';
   const dna = {
     AO: 'Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs, hypnotic cobalt-blue spiral eyes, small cobalt-blue ear cuffs and a thin blue choker, curvy voluptuous figure with a large heavy bust, narrow waist and glamorous hourglass silhouette',
@@ -1794,9 +1806,9 @@ test('협업 TASK-08 카라선화 20장이 일반 634장·성인 lineart 301장�
     MINTY: 'Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns with loose framing strands, hypnotic mint-green spiral eyes, a tiny star sticker on one cheek and black nails, slender build'
   };
   const accents = {
-    AO: 'limited pop-art palette with explosive cobalt-blue accents',
-    SION: 'limited pop-art palette with explosive electric-cyan accents',
-    MINTY: 'limited pop-art palette with explosive seafoam-mint accents'
+    AO: 'quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear cobalt-blue accent on eyes, nails, and',
+    SION: 'quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear ice-cyan accent on eyes, nails, and',
+    MINTY: 'quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear seafoam-mint accent on eyes, nails, and'
   };
   const generalTag = { AO: 'AO', SION: 'SION', MINTY: 'MINTY' };
   const adultTag = { AO: '아오', SION: '시온', MINTY: '민티' };
@@ -1828,9 +1840,10 @@ test('협업 TASK-08 카라선화 20장이 일반 634장·성인 lineart 301장�
     assert.ok(who, `${item.id} 캐릭터 태그`);
     assert.ok(item.body.startsWith(head), `${item.id} 헤더`);
     assert.equal(item.body.split(dna[who]).length - 1, 1, `${item.id} DNA 1회`);
-    assert.ok(item.body.includes(`${lock}, ${accents[who]}`), `${item.id} 잠금 문구·시그니처 테일`);
-    assert.ok(item.body.endsWith('.'), `${item.id} 마침표`);
-    assert.equal(item.body.split(lock).length - 1, 1, `${item.id} 잠금 문구 1회`);
+    assert.ok(item.body.toLowerCase().includes(accents[who]), `${item.id} 잠금 문구·시그니처 테일`);
+    assert.ok(item.body.toLowerCase().includes(lock), `${item.id} 잠금 문구`);
+    assert.ok(item.body.endsWith('-text, -watermark'), `${item.id} 마감 태그`);
+    assert.equal((item.body.match(/tasteful non-explicit framing/gi) ?? []).length, 1, `${item.id} 잠금 문구 1회`);
     assert.equal(Object.hasOwn(item, 'serin'), false, `${item.id} 세린 전용 표식 없음`);
     assert.equal(item.category, '일상 화보', item.id);
     assert.equal(item.ratio, '9:16', item.id);
@@ -1865,7 +1878,7 @@ test('협업 TASK-08 카라선화 20장이 일반 634장·성인 lineart 301장�
     assert.ok(who, `${item.id} 캐릭터 태그`);
     assert.ok(item.body.startsWith(head), `${item.id} 헤더`);
     assert.equal(item.body.split(dna[who]).length - 1, 1, `${item.id} DNA 1회`);
-    assert.ok(item.body.includes(`, ${accents[who]} `), `${item.id} 시그니처 테일`);
+    assert.ok(item.body.toLowerCase().includes(accents[who]), `${item.id} 시그니처 테일`);
     assert.doesNotMatch(item.body, /tasteful non-explicit|every garment stays fully in place/, `${item.id} 성인 카드에 잠금 문구 없음`);
     assert.equal(item.category, '유혹·그라비아', item.id);
     assert.equal(item.ratio, '9:16', item.id);
@@ -1888,16 +1901,16 @@ test('협업 TASK-08 카라선화 20장이 일반 634장·성인 lineart 301장�
   // ---- 가림 장치: 시스루 레이스 브라 2 · 새틴 브라 1 · 반창고+팔/앞치마 3 · 뒤태 2 ----
   const byId = Object.fromEntries(adultCards.map(card => [card.id, card]));
   for (const id of ['AO-X46', 'MN-X36']) {
-    assert.match(byId[id].body, /sheer (?:black|mint) lace bra covering her chest/, `${id} 시스루 레이스 브라`);
+    assert.match(byId[id].body, /sheer (?:black|mint) lace bra covering her chest/i, `${id} 시스루 레이스 브라`);
   }
-  assert.match(byId['SI-X44'].body, /black satin bra covering her bust/, 'SI-X44 새틴 브라');
-  for (const id of ['AO-X47', 'SI-X45', 'MN-X37']) assert.match(byId[id].body, /narrow white adhesive bandage strip/, `${id} 반창고 한 줄`);
-  assert.match(byId['AO-X47'].body, /one forearm laid across her chest covering her bust/, 'AO-X47 팔뚝 가림');
-  assert.match(byId['SI-X45'].body, /rubber apron laced over it with its bib covering her chest/, 'SI-X45 고무 앞치마');
-  assert.match(byId['MN-X37'].body, /both arms folded over her chest covering her bust/, 'MN-X37 양팔 포갬');
-  assert.match(byId['AO-X48'].body, /her front kept from sight behind the steel hull/, 'AO-X48 뒤태 전용');
-  assert.match(byId['SI-X46'].body, /her front facing the canal gates/, 'SI-X46 뒤태 전용');
-  for (const id of ['AO-X48', 'SI-X46']) assert.match(byId[id].body, /(?:bare|rounded) buttocks/, `${id} 뒤태 노출 묘사`);
+  assert.match(byId['SI-X44'].body, /black satin bra covering her bust/i, 'SI-X44 새틴 브라');
+  for (const id of ['AO-X47', 'SI-X45', 'MN-X37']) assert.match(byId[id].body, /narrow white adhesive bandage strip/i, `${id} 반창고 한 줄`);
+  assert.match(byId['AO-X47'].body, /one forearm laid across her chest covering her bust/i, 'AO-X47 팔뚝 가림');
+  assert.match(byId['SI-X45'].body, /rubber apron laced over it with its bib covering her chest/i, 'SI-X45 고무 앞치마');
+  assert.match(byId['MN-X37'].body, /both arms folded over her chest covering her bust/i, 'MN-X37 양팔 포갬');
+  assert.match(byId['AO-X48'].body, /her front kept from sight behind the steel hull/i, 'AO-X48 뒤태 전용');
+  assert.match(byId['SI-X46'].body, /her front facing the canal gates/i, 'SI-X46 뒤태 전용');
+  for (const id of ['AO-X48', 'SI-X46']) assert.match(byId[id].body, /(?:bare|rounded) buttocks/i, `${id} 뒤태 노출 묘사`);
 
   // ---- 헤어 가드: 시온 단발 앵커 · 아오 포니테일 · 민티 트윈 로우 번, 교차 혼입 0건 ----
   const hairOf = id => id.startsWith('SR-LA') || id.startsWith('AO-') ? 'AO'
@@ -1948,7 +1961,7 @@ test('협업 TASK-08 카라선화 20장이 일반 634장·성인 lineart 301장�
   assert.deepEqual((await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts()).slice(-4), generalAo);
   const generalCard = page.locator('#prompt-grid article').last();
   const generalBody = await generalCard.locator('.prompt-box').innerText().then(flat);
-  assert.ok(generalBody.includes(lock));
+  assert.ok(generalBody.toLowerCase().includes(lock));
   assert.ok(generalBody.includes('spiral stairs inside a clock tower'));
   await generalCard.getByRole('button', { name: '복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, generalBody);
@@ -2206,7 +2219,7 @@ test('협업 TASK-09 애니메 20장이 일반 462장·성인 343장으로 통�
   assert.equal(await generalCard.getByText('학습 캡션 초안').count(), 1);
   assert.equal(await generalCard.getByRole('button', { name: '프롬프트 복사', exact: true }).count(), 1);
   const generalBody = await generalCard.locator('.prompt-box').innerText().then(flat);
-  assert.ok(generalBody.includes(lock));
+  assert.ok(generalBody.toLowerCase().includes(lock));
   await generalCard.getByRole('button', { name: '프롬프트 복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, generalBody);
   await generalCard.getByRole('button', { name: '캡션 복사', exact: true }).click();
@@ -2626,7 +2639,7 @@ test('협업 TASK-10 로판웹툰체 20장이 일반 17장·세린 63장으로 �
   assert.equal(await generalCard.getByText(captions['SR-RF61']).count(), 1);
   assert.equal(await generalCard.getByRole('button', { name: '프롬프트 복사', exact: true }).count(), 1);
   const generalBody = await generalCard.locator('.prompt-box').innerText().then(flat);
-  assert.ok(generalBody.includes(lock));
+  assert.ok(generalBody.toLowerCase().includes(lock));
   await generalCard.getByRole('button', { name: '프롬프트 복사', exact: true }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, generalBody);
   await generalCard.getByRole('button', { name: '캡션 복사', exact: true }).click();
@@ -3916,7 +3929,7 @@ test('크랙은 108컷 그대로, X 업로드는 화풍·캐릭터별 신작 64�
   // 5) 화풍별 공식 헤더·테일이 카드 본문 안에 직접 들어 있다(업로드 카드는 접두사를 덧붙이지 않는다).
   const headers = {
     '반실사': [bundle.SEMI_HEAD, bundle.SEMI_TAIL],
-    '카라선화': [bundle.LINE_HEAD, 'pop-art palette'],
+    '카라선화': [bundle.LINE_HEAD, 'pale cool-grey and soft ivory palette'],
     '예쁜선화': [bundle.PRETTY_HEAD, bundle.PRETTY_TAIL],
     '색연필선화': [bundle.COLOR_HEAD, bundle.COLOR_TAIL],
     '로판웹툰체': [bundle.ROFAN_HEAD, bundle.ROFAN_TAIL],
@@ -3947,6 +3960,8 @@ test('크랙은 108컷 그대로, X 업로드는 화풍·캐릭터별 신작 64�
     let text = card.body;
     for (const fixed of FIXED) text = text.split(fixed).join(' ');
     text = text.replace(/limited pop-art palette with explosive [a-z-]+ accents\./gi, ' ');
+    text = text.replace(/quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear [a-z-]+ accent[^.]*\./gi, ' ');
+    text = text.replace(/the same [a-z-]+ sits on [^.]*\.?/gi, ' ');
     text = text.replace(/masterpiece, very aesthetic, zidiusArt\.?/gi, ' ');
     return text.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(Boolean);
   };
@@ -4047,16 +4062,16 @@ test('v76 성인 OC 108컷은 8블록·DNA·레벨·시그니처를 지키고 12
     sena: { style: 'semireal', tag: 'SENA', label: '반실사', prefix: 'SENA-X', from: 26,
       dna: 'Sena, a 24-year-old woman with a short layered peach-pink bob ending at her jaw' },
     ao: { style: 'lineart', tag: '아오', label: '카라선화', prefix: 'AO-X', from: 49,
-      head: 'masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart',
-      accent: 'limited pop-art palette with explosive cobalt-blue accents',
+      head: 'masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, crisp clean black ink lineart',
+      accent: 'quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear cobalt-blue accent',
       dna: 'Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs' },
     sion: { style: 'lineart', tag: '시온', label: '카라선화', prefix: 'SI-X', from: 47,
-      head: 'masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart',
-      accent: 'limited pop-art palette with explosive electric-cyan accents',
+      head: 'masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, crisp clean black ink lineart',
+      accent: 'quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear ice-cyan accent',
       dna: 'Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob' },
     minty: { style: 'lineart', tag: '민티', label: '카라선화', prefix: 'MN-X', from: 38,
-      head: 'masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, bold black ink lineart',
-      accent: 'limited pop-art palette with explosive mint-green accents',
+      head: 'masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, crisp clean black ink lineart',
+      accent: 'quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear seafoam-mint accent',
       dna: 'Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns' },
     noa: { style: 'prettyline', tag: 'NOA', label: '예쁜선화', prefix: 'NOA-X', from: 27,
       head: 'masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading',
@@ -4102,7 +4117,7 @@ test('v76 성인 OC 108컷은 8블록·DNA·레벨·시그니처를 지키고 12
     assert.ok(card.body.startsWith(spec.head ?? 'NijiSIS, masterpiece, very aesthetic, semi-realistic anime fashion editorial'), `${card.id} 헤더`);
     assert.ok(card.body.includes(spec.dna), `${card.id} DNA`);
     if (spec.tail) assert.ok(card.body.endsWith(spec.tail), `${card.id} 테일`);
-    if (spec.accent) assert.ok(card.body.includes(spec.accent), `${card.id} 시그니처 테일`);
+    if (spec.accent) assert.ok(card.body.toLowerCase().includes(spec.accent.toLowerCase()), `${card.id} 시그니처 테일`);
     assert.equal(card.body.split(spec.dna).length - 1, 1, `${card.id} DNA 1회`);
     assert.equal(card.tags.filter(tag => /^L[4-6]$/.test(tag)).length, 1, `${card.id} 레벨 태그 1개`);
     assert.ok(card.tags.includes('유혹구도'), `${card.id} 유혹구도`);
@@ -4120,6 +4135,9 @@ test('v76 성인 OC 108컷은 8블록·DNA·레벨·시그니처를 지키고 12
 
   // 장면 중복: 같은 화풍 안에서 8단어 묶음 2개 이상 겹치지 않는다
   const stripCard = card => card.body.split('\n\n').filter((_, index) => ![0, 2, 7].includes(index)).join(' ')
+    .replace(/quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear [a-z-]+ accent[^.]*\./gi, ' ')
+    .replace(/neutral grey and bone white|neutral greys?/gi, ' ')
+    .replace(/her proportions are 7\.5 heads tall with a natural head size\./gi, ' ')
     .toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(Boolean);
   const shingles = words => {
     const set = new Set();
@@ -4257,7 +4275,8 @@ test('성인 OC v76 — 신규 7명 + 키라 보강 96컷이 규격·DNA·태그
     let out = text;
     for (const fixed of FIXED) out = out.split(fixed).join(' ');
     return out.replace(/, clean ink contours with [a-z-]+ accent shadows, limited monochrome and [a-z-]+ color palette/g, ' ')
-      .replace(/, limited pop-art palette with explosive [a-z-]+ accents and [^.]*/g, ' ');
+      .replace(/, limited pop-art palette with explosive [a-z-]+ accents and [^.]*/g, ' ')
+      .replace(/quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear [a-z-]+ accent[^.]*\./gi, ' ');
   };
   const shingles = text => {
     const words = strip(text).toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(Boolean);
@@ -6256,4 +6275,77 @@ test('프롬프트 박스가 문단(\\n\\n) 줄바꿈을 화면에 그대로 나
   assert.ok(mobile.text.includes('\n\n'), '390px에서도 문단이 나뉘어 보인다');
   assert.ok(mobile.scrollWidth <= mobile.clientWidth + 1, `390px 가로 넘침 ${mobile.scrollWidth}/${mobile.clientWidth}`);
   assert.deepEqual(errors, []);
+});
+
+test('카라선화 970장은 8블록·확정 톤·카메라 3층·시그니처 1색으로 통일되고 옛 톤이 남지 않는다 (v89)', async () => {
+  const files = await readdir(dist);
+  const loadBundle = async (prefix, names) => {
+    const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
+    assert.ok(name, `${prefix} 번들이 있어야 한다`);
+    const source = await readFile(new URL(name, dist), 'utf8');
+    return evalModule(source + `; return { ${names.join(', ')} };`)();
+  };
+  const rawBundle = async (prefix, names) => {
+    const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
+    assert.ok(name, `${prefix} 번들이 있어야 한다`);
+    const source = await readFile(new URL(name, dist), 'utf8');
+    return evalModule(source + `; return { ${names.join(', ')} };`, true)();
+  };
+  const general = (await rawBundle('prompts.', ['PROMPT_CATALOG'])).PROMPT_CATALOG.lineart;
+  const adult = (await rawBundle('prompts-adult.', ['ADULT_PROMPT_CATALOG'])).ADULT_PROMPT_CATALOG.lineart;
+  const wall = (await rawBundle('prompts-wallpaper.', ['WALLPAPER_CATALOG'])).WALLPAPER_CATALOG.lineart;
+
+  const TONE = 'crisp clean black ink lineart with sharp delicate contours and detailed eyelashes, clean flat cel shading with crisp sunlit diagonal shadows and subtle hair tone gradations';
+  const HEAD = 'masterpiece, very aesthetic, zidiusArt, modern Japanese pop-street anime illustration, ';
+  const LOCK = 'Tasteful non-explicit framing, every garment stays fully in place and opaque.';
+  const OLD = /bold black ink|hard black ink|desaturated grey|limited pop-art palette|Modest neckline|sharp white highlights/i;
+  const SIGNATURE = { ao: 'cobalt-blue', sion: 'ice-cyan', minty: 'seafoam-mint' };
+  const DNA = {
+    ao: 'Ao, a confident early-20s fashion model, dark-navy hair in a high ponytail with blunt bangs',
+    sion: 'Sion, a calm reserved early-20s woman, mature female, chin-length silver-white layered bob',
+    minty: 'Minty, a playful mischievous early-20s adult woman, mature female, ash-mint hair in twin low buns'
+  };
+
+  const check = (list, groups, { isAdult, label }) => list.forEach((card, index) => {
+    const key = Object.keys(groups).find(name => groups[name].includes(card));
+    const blocks = card.body.split('\n\n');
+    assert.equal(blocks.length, 8, `${label} ${card.id} 8블록(${blocks.length})`);
+    assert.ok(blocks[0].startsWith(`${HEAD}${TONE}, `), `${label} ${card.id} 확정 톤 헤더`);
+    assert.match(blocks[0], /, (?:vertical|horizontal|square) \d+:\d+ frame\.$/, `${label} ${card.id} 프레임 문장`);
+    assert.match(blocks[1], /\d+\s?mm\b|\bthe lens\b|\bthe camera\b|frame runs|from [a-z’ ]+ to /i, `${label} ${card.id} 카메라 3층`);
+    assert.ok(blocks.slice(2).join(' ').trim().length > 120, `${label} ${card.id} 본문`);
+    assert.ok(blocks.every(block => block.trim().length > 0), `${label} ${card.id} 빈 블록 없음`);
+    if (isAdult) {
+      assert.ok(!/tasteful non-explicit/i.test(card.body), `${label} ${card.id} 성인 잠금 문구 없음`);
+    } else {
+      assert.equal((card.body.match(/tasteful non-explicit framing/gi) ?? []).length, 1, `${label} ${card.id} 잠금 문구 1회`);
+      assert.ok(card.body.includes(LOCK), `${label} ${card.id} 잠금 문구 원문`);
+    }
+    assert.ok(card.body.trimEnd().endsWith('-text, -watermark'), `${label} ${card.id} -text, -watermark`);
+    assert.doesNotMatch(card.body, OLD, `${label} ${card.id} 옛 톤 잔재`);
+    if (DNA[key]) {
+      assert.equal(card.body.split(DNA[key]).length - 1, 1, `${label} ${card.id} DNA 1회`);
+      assert.ok(
+        card.body.toLowerCase().includes(`quiet low-saturation pale cool-grey and soft ivory palette with one vivid crystal-clear ${SIGNATURE[key]} accent`),
+        `${label} ${card.id} 시그니처 팔레트`
+      );
+      assert.match(card.body, /(?:large heavy bust|slender build)/, `${label} ${card.id} 볼륨 DNA 유지`);
+    }
+  });
+
+  const generalList = Object.values(general).flat();
+  const adultList = Object.values(adult).flat();
+  const wallList = Object.values(wall).flat();
+  assert.equal(generalList.length, 634, '일반 카라선화 634장');
+  assert.equal(adultList.length, 328, '성인 카라선화 328장');
+  assert.equal(wallList.length, 8, '배경화면 카라선화 8장');
+  check(generalList, general, { isAdult: false, label: '일반' });
+  check(adultList, adult, { isAdult: true, label: '성인' });
+  check(wallList, wall, { isAdult: false, label: '배경화면' });
+
+  // 아오·시온은 의상 문장에 핏이 붙어 볼륨이 죽지 않는다.
+  for (const card of [...general.ao, ...general.sion]) {
+    if (!/She wears|In a|In an|Wearing/.test(card.body)) continue;
+    assert.match(card.body, /fitted|fits|hugging|figure-hugging|close across/i, `${card.id} 의상 핏`);
+  }
 });
