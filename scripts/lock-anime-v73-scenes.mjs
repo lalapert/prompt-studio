@@ -46,12 +46,22 @@ for (const work of ANIME_V73_WORKS) {
   }
 }
 
+// v92(2026-12-10 성민 님 지시): 호시노는 `a small girl` 표현을 지우고 6.5등신으로 고정했고,
+// 내려다보는 하이앵글에서 머리가 커 보이던 두 컷(05·09)의 카메라를 눈높이·턱높이로 내렸다.
+// 표를 다시 떠도 이 두 값은 v92 값으로 되돌린다.
+const V92_CAMERA_FIX = {
+  'KA-HOSHINOG05': 'From the far side at eye level with a 50mm lens; the frame opens on the top of her hair and closes at mid-thigh, above the knee, with the bicycle at her elbow carrying the lens height.',
+  'KA-HOSHINOG09': 'An arm length out at eye level with a 28mm lens, framing from the crown of her head to the middle of her thigh; the torii base at her hip fixes the camera height.'
+};
+for (const [id, camera] of Object.entries(V92_CAMERA_FIX)) if (lock[id]) lock[id].camera = camera;
+
 const ids = Object.keys(lock).sort();
 const body = ids.map(id => `  ${JSON.stringify(id)}: ${JSON.stringify(lock[id])}`).join(',\n');
 const file = `// v90 확정 장면 고정표 — scripts/lock-anime-v73-scenes.mjs 가 생성한다. 직접 고치지 말 것.
 // 기준 커밋: ${ref} (${git('rev-parse', '--short', ref).trim()})
 // 제목·장소 태그·shot·카메라(②)·표정(⑤)·배경(⑥)·소품을 v90 그대로 못 박는다.
 // DNA(③)·의상(④)·조명(⑦)은 v91이 새로 쓰므로 여기에 없다.
+// v92: 호시노 05·09 카메라만 눈높이·턱높이로 내렸다(V92_CAMERA_FIX).
 
 export const ANIME_V73_SCENE_LOCK = {
 ${body}

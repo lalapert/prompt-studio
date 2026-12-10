@@ -16,11 +16,14 @@ const load = (file, names) => new Function(`${read(file)}; return { ${names.join
 
 const { ANIME_V73_WORKS, ANIME_V73_ADULT_WORKS } = load('src/prompts-anime-v73.js', ['ANIME_V73_WORKS', 'ANIME_V73_ADULT_WORKS']);
 const { ANIME_V75_WORKS, ANIME_V75_ADULT_WORKS } = load('src/prompts-anime-v75.js', ['ANIME_V75_WORKS', 'ANIME_V75_ADULT_WORKS']);
+const { ANIME_V92_WORKS, ANIME_V92_ADULT_WORKS } = load('src/prompts-anime-v92.js', ['ANIME_V92_WORKS', 'ANIME_V92_ADULT_WORKS']);
 
 const cards = [
   ...ANIME_V73_WORKS.flatMap(work => work.anime),
   ...ANIME_V73_ADULT_WORKS.flatMap(work => work.anime),
-  ...ANIME_V75_ADULT_WORKS.flatMap(work => work.anime)
+  ...ANIME_V75_ADULT_WORKS.flatMap(work => work.anime),
+  ...ANIME_V92_WORKS.flatMap(work => work.anime),
+  ...ANIME_V92_ADULT_WORKS.flatMap(work => work.anime)
 ].filter(card => /^KA-/.test(card.id));
 
 const violations = [];

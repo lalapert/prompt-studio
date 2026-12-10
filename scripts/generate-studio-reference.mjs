@@ -19,6 +19,7 @@ const { PROMPT_CATALOG, WORK_CATALOG } = load('src/prompts.js', ['PROMPT_CATALOG
 const { ADULT_PROMPT_CATALOG, ADULT_WORK_CATALOG } = load('src/prompts-adult.js', ['ADULT_PROMPT_CATALOG', 'ADULT_WORK_CATALOG']);
 const { ANIME_V73_WORKS, ANIME_V73_ADULT_WORKS } = load('src/prompts-anime-v73.js', ['ANIME_V73_WORKS', 'ANIME_V73_ADULT_WORKS']);
 const { ANIME_V75_WORKS, ANIME_V75_ADULT_WORKS } = load('src/prompts-anime-v75.js', ['ANIME_V75_WORKS', 'ANIME_V75_ADULT_WORKS']);
+const { ANIME_V92_WORKS, ANIME_V92_ADULT_WORKS } = load('src/prompts-anime-v92.js', ['ANIME_V92_WORKS', 'ANIME_V92_ADULT_WORKS']);
 
 const appSource = read('src/app.js');
 const koreanTable = new Function(`${appSource.match(/const X_CHAR_KOREAN = \{[\s\S]*?\n\};/)[0]}; return X_CHAR_KOREAN;`)();
@@ -101,12 +102,12 @@ const STYLE_ASSETS = [
     id: 'anime',
     style: '카라 애니메 (Krea 2 Anime-tuned = 카라2-애니메)',
     model: '카라2-애니메.safetensors (krea2_anime_tuned_turbo_fp8_scaled) · qwen_image_vae',
-    lora: '마스터피스 0.5 + 멜랑콜리 0.3 (선명한 캐릭터 컷은 마스터피스 0.5 단독) · 8 steps · CFG 1.0',
+    lora: '기본 마스터피스 0.5 + 멜랑콜리 0.3 (선명한 캐릭터 컷은 마스터피스 0.5 단독) · 고대비·분위기 테스트 마스터피스 1.0 + 멜랑콜리 0.5 · 8 steps · CFG 1.0',
     ratio: '2:3 (832×1248) · ModelSamplingFlux shift 1.15',
     prefix: 'masterpiece, best quality, very aesthetic, 1girl, solo, ',
     suffix: 'top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. … Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look.',
-    note: '접두 뒤에 `<캐릭터 태그>, <작품 태그>,`를 붙이고, 그다음 규격 블록(접미 앞부분) → 장면 문장 → 테일 순서입니다. 카드 끝에는 `-tag` 제외 태그가 붙지 않습니다(자연어 문법).',
-    sample: [...works(ANIME_V73_WORKS), ...works(ANIME_V75_WORKS)]
+    note: '접두 뒤에 `<캐릭터 태그>, <작품 태그>,`를 붙이고, 그다음 규격 블록(접미 앞부분) → 장면 문장 → 테일 순서입니다. 카드 끝에는 `-tag` 제외 태그가 붙지 않습니다(자연어 문법). 제목의 `LoRA 1.0`은 신규 LoRA 조합(마스터피스 1.0 + 멜랑콜리 0.5) 고대비·분위기 테스트 카드이고, `LoRA 0.5`는 기본값(0.5+0.3) 카드입니다.',
+    sample: [...works(ANIME_V73_WORKS), ...works(ANIME_V75_WORKS), ...works(ANIME_V92_WORKS)]
   },
   {
     id: 'anime-anima',
@@ -201,7 +202,9 @@ const keyOf = card => {
 // 카드 본문에서 캐릭터 묘사 문장을 뽑는다. 자연어 카드는 `An anime illustration of X, <DNA>.`,
 // 태그 카드는 `1girl, solo, <캐릭터>, <작품>, <태그…>, top-tier` 블록을 정본으로 본다.
 const dnaOf = body => {
-  const sentence = body.match(/An anime illustration of [^,]+, (a[n]? [^.]*)\./);
+  // v92: 호시노 정본에 `6.5-head`가 들어가면서 `[^.]*`가 `6`에서 끊겼다.
+  // 문장 끝은 마침표 뒤에 공백+대문자가 오는 자리로 본다.
+  const sentence = body.match(/An anime illustration of [^,]+, (a[n]? .+?)\.(?=\s+[A-Z])/);
   if (sentence) return { text: sentence[1].trim(), kind: '자연어 묘사' };
   const tags = body.match(/1girl, solo, ([^,]+, [^,]+, .*?), (?:top-tier|Dazzling|[A-Z])/);
   if (tags) return { text: tags[1].trim(), kind: '태그 묘사' };
@@ -226,6 +229,8 @@ for (const work of ANIME_V73_WORKS) for (const card of work.anime ?? []) collect
 for (const work of ANIME_V73_ADULT_WORKS) for (const card of work.anime ?? []) collect(card, work.title);
 for (const work of ANIME_V75_WORKS) for (const card of work.anime ?? []) collect(card, work.title);
 for (const work of ANIME_V75_ADULT_WORKS) for (const card of work.anime ?? []) collect(card, work.title);
+for (const work of ANIME_V92_WORKS) for (const card of work.anime ?? []) collect(card, work.title);
+for (const work of ANIME_V92_ADULT_WORKS) for (const card of work.anime ?? []) collect(card, work.title);
 
 const characters = [...characterMap.values()]
   .map(entry => {

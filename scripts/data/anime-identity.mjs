@@ -731,12 +731,24 @@ export const IDENTITY = {
   },
   hoshino: {
     en: 'Hoshino',
-    identity: 'a small girl with a round face, long wavy pink hair with a straight fringe, one orange eye and one blue eye, and a pink halo floating above her head',
-    figure: 'A small light frame',
+    // v92(2026-12-10 성민 님 지시): `a small girl`를 지우고 6.5등신 비율을 못 박는다.
+    // 내려다보는 하이앵글에서 머리가 커 보이던 컷은 카메라를 눈높이·턱높이로 내렸다.
+    identity: 'a petite teenage girl with balanced 6.5-head anime proportions and a round face, long wavy pink hair with a straight fringe, one orange eye and one blue eye, and a pink halo floating above her head',
+    figure: 'A petite light frame with balanced six-and-a-half-head proportions',
     palette: ['pink', 'white', 'navy'],
     fabric: 'cotton',
     signature: 'the pink halo above her head',
-    lock: 'a round face, one orange and one blue eye, and a pink halo',
+    lock: 'a round face, one orange and one blue eye, a pink halo and balanced 6.5-head proportions',
+    style: 'casual'
+  },
+  aris: {
+    en: 'Aris',
+    identity: 'a bright girl with a round face, long straight navy-blue hair with a blunt fringe, wide blue eyes with a curious shine, and a white headband over her crown',
+    figure: 'A light slim frame with narrow shoulders',
+    palette: ['white', 'navy', 'sky blue'],
+    fabric: 'cotton',
+    signature: 'the white headband over her crown',
+    lock: 'a round face, wide blue eyes and a white headband',
     style: 'casual'
   },
   'asuma-toki': {
@@ -955,7 +967,7 @@ export const IDENTITY = {
 export const MINOR_KEYS = new Set([
   'shinobu-kocho', 'kochou-shinobu', 'kanroji-mitsuri', 'yunyun', 'aqua', 'darkness',
   'ayanami-rei', 'souryuu-asuka-langley', 'violet-evergarden', 'kurokawa-akane', 'hoshino-ai',
-  'mikasa-ackerman', 'hoshino', 'asuma-toki', 'misono-mika', 'hayase-yuuka', 'shiroko',
+  'mikasa-ackerman', 'hoshino', 'asuma-toki', 'misono-mika', 'hayase-yuuka', 'shiroko', 'aris',
   'tsukatsuki-rio', 'asuna', 'gotoh-hitori', 'nishikigi-chisato', 'maomao', 'zen-in-maki',
   'kugisaki-nobara', 'niijima-makoto', 'fern', 'frieren', 'artoria-pendragon', 'kitagawa-marin',
   'hu-tao', 'power', 'reze', 'ellen-joe', 'zero-two'

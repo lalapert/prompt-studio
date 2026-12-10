@@ -6,7 +6,7 @@
 
 | 작업 유형 | 베이스 체크포인트 / UNET | CLIP / VAE | LoRA 체인 및 권장 강도 | 샘플러 · 해상도 · 비고 |
 | :--- | :--- | :--- | :--- | :--- |
-| **애니메 (`anime` · `카라2-애니메` = Krea 2 Anime-tuned, 2026-12-05 9장 테스트 확정)** | `카라2-애니메.safetensors` (= `krea2_anime_tuned_turbo_fp8_scaled.safetensors`, 단독 Turbo) · 하이브리드 시 `krea2_anime_tuned_raw` 0→2 steps + `turbo` 2→8 steps | CLIP: `qwen3vl_4b_fp8_scaled.safetensors`<br>VAE: `qwen_image_vae.safetensors` | 1. `실사(Krea2)전용_화질미감강화_마스터피스` (**0.5**)<br>2. `실사(Krea2)전용_감성색감_멜랑콜리` (**0.3**)<br>선명한 캐릭터 컷은 마스터피스 **0.5** 단독(멜랑콜리 OFF)<br>`ModelSamplingFlux` **fixed shift 1.15** (`base_shift = max_shift = 1.15`) | `steps: 8`, `cfg: 1.0`, `euler` / `simple` (8GB VRAM 권장값)<br>프롬프트는 `anime illustration of ...` 자연어 + `-tag` 제외 태그(capgen 포맷), 네거티브 없음<br>기존 Anima(호세키) 카드는 가끔 쓰는 보조 옵션으로 유지 |
+| **애니메 (`anime` · `카라2-애니메` = Krea 2 Anime-tuned, 2026-12-05 9장 테스트 확정)** | `카라2-애니메.safetensors` (= `krea2_anime_tuned_turbo_fp8_scaled.safetensors`, 단독 Turbo) · 하이브리드 시 `krea2_anime_tuned_raw` 0→2 steps + `turbo` 2→8 steps | CLIP: `qwen3vl_4b_fp8_scaled.safetensors`<br>VAE: `qwen_image_vae.safetensors` | 1. `실사(Krea2)전용_화질미감강화_마스터피스` (**0.5**)<br>2. `실사(Krea2)전용_감성색감_멜랑콜리` (**0.3**)<br>선명한 캐릭터 컷은 마스터피스 **0.5** 단독(멜랑콜리 OFF)<br>고대비·분위기 테스트는 마스터피스 **1.0** + 멜랑콜리 **0.5**(합산 1.5 · 2026-12-10 추가)<br>`ModelSamplingFlux` **fixed shift 1.15** (`base_shift = max_shift = 1.15`) | `steps: 8`, `cfg: 1.0`, `euler` / `simple` (8GB VRAM 권장값)<br>프롬프트는 `anime illustration of ...` 자연어 + `-tag` 제외 태그(capgen 포맷), 네거티브 없음<br>기존 Anima(호세키) 카드는 가끔 쓰는 보조 옵션으로 유지 |
 | **반실사 · Krea2 무검열터보 (메인 / 애니→반실사 변환)** | `애니반실사(Krea2)_무검열터보_다시와.safetensors` | CLIP: `qwen3vl_4b_fp8_scaled.safetensors` (`type: krea2`)<br>VAE: `애니(Anima)전용_색감보정VAE.safetensors` | 1. `실사(Krea2)전용_화질미감강화_마스터피스.safetensors` (**1.30**)<br>2. `멜랑콜리` (**1.00**)<br>3. `니지시스` (**1.00**) | `steps: 8`, `cfg: 1.0`, `euler` / `simple`<br>플라스틱 광택 방지를 위해 `convertAnimeToSemireal()` 매트 피부 앵커 사용 |
 | **반실사 · SERA (LoRA 사용, Turbo)** | `애니반실사(Krea2)_공식터보_NVFP4.safetensors` | CLIP: `qwen3vl_4b_fp8_scaled.safetensors` (`type: krea2`)<br>VAE: `애니(Anima)전용_색감보정VAE.safetensors` | 1. `SERA_krea2_v1_000001250.safetensors` (**0.60~0.70**)<br>2. `화질미감강화_마스터피스` (**0.70~0.90**, 또는 OFF) | `steps: 8`, `cfg: 1.0`, `euler` / `simple`<br>`2:3 (832×1248)` 또는 `9:16 (768×1344)` |
 | **반실사 · SERA (LoRA 사용, Raw)** | `krea/Krea-2-Raw` (비증류 원본) | CLIP: `qwen3vl_4b_fp8_scaled.safetensors`<br>VAE: `애니(Anima)전용_색감보정VAE.safetensors` | 1. `SERA_krea2_v1_000001500.safetensors` (**0.80~0.90**)<br>2. 스타일 LoRA 선택 적용 (**0.60~0.80**) | `steps: 20~28`, `cfg: 3.5~4.5`, `euler` / `simple`<br>`2:3 (832×1248)` |
@@ -68,8 +68,9 @@
 | :--- | :--- | :--- | :--- |
 | **기본 (Best)** | 1. `실사(Krea2)전용_화질미감강화_마스터피스`<br>2. `실사(Krea2)전용_감성색감_멜랑콜리` | **0.5**<br>**0.3** | 차분한 색·깨끗한 선·정돈된 얼굴. 일상·화보·분위기 컷의 기본값 |
 | **선명 (Sharp)** | `실사(Krea2)전용_화질미감강화_마스터피스` 단독 | **0.5** | 캐릭터 중심·얼굴이 또렷해야 하는 컷. 멜랑콜리는 OFF |
+| **고대비·분위기 테스트 (2026-12-10 신규 LoRA 조합)** | 1. `화질미감강화_마스터피스`<br>2. `감성색감_멜랑콜리` | **1.0**<br>**0.5** | 강한 명암·깊은 색온도·무거운 여백. 원작 전투·밤·실내 분위기 컷에 쓰는 **테스트 옵션**이며 기본값은 아니다 |
 
-- **주의**: 두 조합 모두 0.5/0.3처럼 낮게 건다. 1.0 근처로 올리면 애니 특유의 색이 눌리고 선이 뭉개진다. 멜랑콜리를 0.3 위로 올리면 전체가 흐려지므로 밝고 맑은 컷에는 끈다.
+- **주의**: 두 조합 모두 0.5/0.3처럼 낮게 건다. 1.0 근처로 올리면 애니 특유의 색이 눌리고 선이 뭉개진다. 멜랑콜리를 0.3 위로 올리면 전체가 흐려지므로 밝고 맑은 컷에는 끈다. 그래서 신규 LoRA 조합(`마스터피스 1.0 + 멜랑콜리 0.5`, 합산 1.5)은 **고대비·분위기 테스트 전용 옵션**이다 — 원작 전투 장면·밤·실내처럼 명암이 필요한 컷에서만 쓰고, 피부가 흐려지거나 선이 뭉개지면 바로 기본값(0.5+0.3)으로 돌린다. 같은 프롬프트를 두 세팅으로 한 장씩 뽑아 비교하는 용도다.
 - **Anima 유지**: 기존 Anima(호세키) 카드 본문과 세팅은 지우지 않고 **가끔 쓰는 보조 옵션**으로 남긴다(사용자 요청). Anima 카드는 단부루 태그 문법이라 `카라2-애니메`에서 그대로 쓰면 색이 뭉치므로, 필요할 때는 Anima 모델로 따로 돌린다.
 - **앱 반영**: `src/app.js`의 `STYLE_RECIPES.anime` 레시피 카드와 `index.html`의 애니메 배너가 같은 수치를 보여주고, `tests/studio.test.mjs`의 **「애니메는 카라2-애니메 확정 세팅을 보여준다」**가 문구를 검사한다.
 
