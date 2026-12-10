@@ -180,6 +180,11 @@ mergeAnimeWorks(WORK_CATALOG, ANIME_V93_WORKS);
 // 성행위 묘사 컷 26장. 전부 성인 카드라 성인 작품 목록에만 붙인다(일반 화면은 그대로).
 mergeAnimeWorks(ADULT_WORK_CATALOG, ANIME_V94_ADULT_WORKS);
 
+// v95(2026-12-10 세린 부장 지시 · Min 님 측 v94와 별도 편성): 성인 확정 캐릭터의 원작 의상·배경
+// 성인 솔로 컷과 비노골적 2인(1boy, 1girl) 로맨스 컷. 둘 다 성인 카탈로그에만 붙는다(일반 화면 불변).
+mergeAnimeWorks(ADULT_WORK_CATALOG, ANIME_V95_ADULT_WORKS);
+mergeAnimeWorks(ADULT_WORK_CATALOG, ANIME_V95_ROMANCE_WORKS);
+
 // ── 성인 OC(v76) 확장 카드 병합 ─────────────────────────────────────────────
 // 하리 님 지시(2026-12-09): 성인 OC 컷 대량 추가. 루나(@kimhwasu7)가 맡는 12명(세라·린·세나·아오·시온·
 // 민티·베라·노아·이브·노엘·다인·하윤)과 겹치지 않도록 `src/prompts-oc-v76.js`에 신규 OC 7명 + 키라 12컷을
@@ -562,7 +567,8 @@ function xAnimeCharacterKey(card) {
   // v83(2026-12-10): 본문이 문단(`\n\n`)으로 나뉘어 있어도 캐릭터를 읽도록 줄바꿈을 공백으로 편다.
   const body = card.body.replace(/\s*\n+\s*/g, " ");
   const nl = body.match(/^anime illustration of ([^,]+?)(?: from [^,]+)?, /);
-  const tag = body.match(/1girl, solo, ([^,]+)/);
+  // v95: 2인 로맨스 컷은 `1boy, 1girl, hetero, <태그>,` 헤더를 쓴다.
+  const tag = body.match(/1girl, solo, ([^,]+)/) ?? body.match(/1boy, 1girl, hetero, ([^,]+)/);
   const raw = (nl ? nl[1] : tag ? tag[1] : "").split(" from ")[0];
   const key = xSlug(raw);
   // 아스나는 블루 아카이브와 SAO 두 사람이다. 카드 본문의 작품 표기(`asuna \\(sao\\)`,
@@ -1505,7 +1511,7 @@ function buildFullPrompt(item) {
 
 function cleanAnimePromptCore(fullPrompt) {
   return fullPrompt
-    .replace(/^masterpiece,\s*best quality,\s*very aesthetic,\s*(?:1girl,\s*solo,\s*)?/i, "")
+    .replace(/^masterpiece,\s*best quality,\s*very aesthetic,\s*(?:(?:1girl,\s*solo|1boy,\s*1girl,\s*hetero),\s*)?/i, "")
     .replace(/^masterpiece,\s*/i, "")
     .replace(/top-tier 2D anime illustration,?/gi, "")
     .replace(/modern 2025 anime illustration,?/gi, "")

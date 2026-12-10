@@ -292,7 +292,8 @@ const WORK_SCENE_KINDS = [
   { id: 'original', label: '원작 재현', tags: ['원작 재현', '원작 의상', '원작 배경'] },
   { id: 'battle', label: '전투', tags: ['전투', '액션'] },
   { id: 'story', label: '애니 상황', tags: ['애니 상황', '애니이식'] },
-  { id: 'daily', label: '일상', tags: ['일상', '일상 화보'] }
+  { id: 'daily', label: '일상', tags: ['일상', '일상 화보'] },
+  { id: 'romance', label: '로맨스·밀착', tags: ['로맨스', '밀착'] }
 ];
 
 // v94(2026-12-10): 실제 2인 카드(`1boy, 1girl, <태그>,`)도 같은 캐릭터로 센다. 솔로 카드만
