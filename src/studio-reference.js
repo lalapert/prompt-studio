@@ -369,7 +369,7 @@ const STUDIO_CHARACTER_DNA = [
   },
   {
     "key": "asuna",
-    "name": "아스나",
+    "name": "아스나 (블루 아카이브)",
     "work": "블루 아카이브",
     "kind": "자연어 묘사",
     "dna": "a cheerful young woman with a round face, long sandy blonde hair with a soft fringe, bright blue eyes with an open curve, and a short summer scarf looped at her neck",

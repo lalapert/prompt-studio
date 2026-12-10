@@ -23343,11 +23343,11 @@ const WORK_CATALOG = [
       {
         "id": "BA_ASUNA05",
         "title": "아스나 05 · 스카이블루 미니 하이칼라 원피스 버블티 테이블 기대기",
-        "category": "아스나",
+        "category": "아스나 (블루 아카이브)",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
         "tags": [
-          "아스나",
+          "아스나 (블루 아카이브)",
           "카페",
           "파르페",
           "상반신",
@@ -23427,11 +23427,11 @@ const WORK_CATALOG = [
       {
         "id": "BA_ASUNA04",
         "title": "아스나 04 · 하이앵글 셔츠 단추 풀고 숙인 쇄골·레이스 브라 유혹 시선",
-        "category": "아스나",
+        "category": "아스나 (블루 아카이브)",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
-          "아스나",
+          "아스나 (블루 아카이브)",
           "테라스",
           "하늘",
           "와이드",
@@ -23470,11 +23470,11 @@ const WORK_CATALOG = [
       {
         "id": "BA_ASUNA01",
         "title": "아스나 01 · 햇살 응접실의 반짝이는 메이드 인사",
-        "category": "아스나",
+        "category": "아스나 (블루 아카이브)",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
         "tags": [
-          "아스나",
+          "아스나 (블루 아카이브)",
           "메이드",
           "햇살",
           "전신"
@@ -23555,11 +23555,11 @@ const WORK_CATALOG = [
       {
         "id": "BA_ASUNA02",
         "title": "아스나 02 · 네온 라운지 스포트라이트 바니걸 포즈",
-        "category": "아스나",
+        "category": "아스나 (블루 아카이브)",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
-          "아스나",
+          "아스나 (블루 아카이브)",
           "라운지",
           "네온",
           "상반신"
@@ -23599,9 +23599,9 @@ const WORK_CATALOG = [
         "title": "아스나 06 · 비치클럽 카바나 풀 반도 비키니 & 파스텔 셔츠",
         "shot": "upper",
         "ratio": "9:16",
-        "category": "아스나",
+        "category": "아스나 (블루 아카이브)",
         "tags": [
-          "아스나",
+          "아스나 (블루 아카이브)",
           "메이드",
           "유혹구도"
         ],
@@ -23795,11 +23795,11 @@ const WORK_CATALOG = [
       {
         "id": "BA_ASUNA03",
         "title": "아스나 03 · 여름 소나기 분수 광장 팔 벌린 젖은 셔츠",
-        "category": "아스나",
+        "category": "아스나 (블루 아카이브)",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
-          "아스나",
+          "아스나 (블루 아카이브)",
           "역광",
           "클로즈업",
           "미소",
@@ -24729,11 +24729,11 @@ const WORK_CATALOG = [
       {
         "id": "SAO_ASUNA05",
         "title": "아스나 05 · 아침 안개 낀 석조 성채 다리 위의 출진",
-        "category": "아스나",
+        "category": "아스나 (SAO)",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
         "tags": [
-          "아스나",
+          "아스나 (SAO)",
           "성채",
           "아침안개",
           "전신",
@@ -24744,11 +24744,11 @@ const WORK_CATALOG = [
       {
         "id": "SAO_ASUNA02",
         "title": "아스나 02 · 별빛 호숫가 오두막 창가의 고요한 미소",
-        "category": "아스나",
+        "category": "아스나 (SAO)",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
-          "아스나",
+          "아스나 (SAO)",
           "호수",
           "별빛",
           "감성",
@@ -24759,11 +24759,11 @@ const WORK_CATALOG = [
       {
         "id": "SAO_ASUNA03",
         "title": "아스나 03 · 벚꽃 흩날리는 부유성 언덕의 뒤돌아봄",
-        "category": "아스나",
+        "category": "아스나 (SAO)",
         "shot": "wide",
         "ratio": "2:3 (832×1248)",
         "tags": [
-          "아스나",
+          "아스나 (SAO)",
           "벚꽃",
           "언덕",
           "와이드",
@@ -24774,11 +24774,11 @@ const WORK_CATALOG = [
       {
         "id": "SAO_ASUNA01",
         "title": "아스나 01 · 아인크라드 석양 하늘의 섬광 레이피어",
-        "category": "아스나",
+        "category": "아스나 (SAO)",
         "shot": "full",
         "ratio": "2:3 (832×1248)",
         "tags": [
-          "아스나",
+          "아스나 (SAO)",
           "레이피어",
           "노을",
           "로우앵글",
@@ -24789,11 +24789,11 @@ const WORK_CATALOG = [
       {
         "id": "SAO_ASUNA04",
         "title": "아스나 04 · 흐린 벚꽃숲 꽃잎 사이 잔잔한 뒤돌아봄",
-        "category": "아스나",
+        "category": "아스나 (SAO)",
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
-          "아스나",
+          "아스나 (SAO)",
           "전투",
           "클로즈업",
           "눈빛",
