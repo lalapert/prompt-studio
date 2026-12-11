@@ -20258,11 +20258,13 @@ const WORK_CATALOG = [
         "ratio": "2:3 (832×1248)",
         "tags": [
           "엘렌 조",
+          "전투",
           "적란운",
           "역광",
           "로우앵글"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ellen joe, zenless zone zero, shark girl, short black hair,\n\nred inner hair, red eyes, sharp teeth, maid headdress, black maid dress, shark tail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nEllen Joe wearing a fitted white sleeveless crop tank top, loose open dark zip jacket slipping off one shoulder, and black denim shorts.\n\nDramatic low-angle shot looking up as she sits casually on a metal rooftop railing, glancing down over her shoulder with a cool alluring gaze.\n\nTowering sunlit white cumulonimbus clouds fill the deep cobalt summer sky behind her,\n\ndazzling overexposed white backlight rim glow outlining her hair, shoulders and legs, her sneakers set on the rooftop ledge,\n\ncrisp cool blue ambient shadows, floating light motes,\n\nno 3D look. tasteful non-explicit framing, every garment stays fully in place and opaque."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ellen joe, zenless zone zero, shark girl, short black hair,\n\nred inner hair, red eyes, sharp teeth, maid headdress, black maid dress, shark tail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nEllen Joe wearing a fitted white sleeveless crop tank top, loose open dark zip jacket slipping off one shoulder, and black denim shorts.\n\nDramatic low-angle shot looking up as she sits casually on a metal rooftop railing, glancing down over her shoulder with a cool alluring gaze.\n\nTowering sunlit white cumulonimbus clouds fill the deep cobalt summer sky behind her,\n\ndazzling overexposed white backlight rim glow outlining her hair, shoulders and legs, her sneakers set on the rooftop ledge,\n\ncrisp cool blue ambient shadows, floating light motes,\n\nno 3D look. tasteful non-explicit framing, every garment stays fully in place and opaque.",
+        "battleTags": ["무기", "스킬"]
       },
       {
         "id": "JANEDOE07",
