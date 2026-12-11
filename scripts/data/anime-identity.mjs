@@ -1,4 +1,4 @@
-// 카라 애니메 캐릭터 정본 아이덴티티 표 (v98, 2026-12-11 전수 재검수).
+// 카라 애니메 캐릭터 정본 아이덴티티 표 (v100, 2026-12-11 시노부 두 벌 통합 → 87명).
 //
 // 성민 님 지적(세린 부전달): 「카라2 애니메 캐릭터 테스트 중 얼굴이나 의상·소품이 간혹
 // 이상하게 나오는 현상」. 원인은 ⑴ 카드마다 같던 1문장 DNA에 얼굴형·눈 모양·앞머리·
@@ -656,17 +656,6 @@ export const IDENTITY = {
     lock: 'a round face, violet eyes and black hair fading to purple at the tips',
     style: 'fantasy'
   },
-  'kochou-shinobu': {
-    en: 'Kochou Shinobu',
-    work: 'Kimetsu no Yaiba',
-    identity: 'a small composed young woman with a round face and pointed chin, a soft fringe over black hair fading to purple at the tips and gathered at her nape, violet eyes with curved lids that smile at the corners, and a butterfly hair ornament at the back of her head',
-    figure: 'A small light frame with narrow shoulders',
-    palette: ['violet', 'black', 'butterfly purple'],
-    fabric: 'silk',
-    signature: 'the butterfly hair ornament at the back of her head',
-    lock: 'a round face, violet eyes and black hair fading to purple at the tips',
-    style: 'fantasy'
-  },
   'kanroji-mitsuri': {
     en: 'Kanroji Mitsuri',
     work: 'Kimetsu no Yaiba',
@@ -1115,7 +1104,7 @@ export const IDENTITY = {
 };
 /** 미성년·학생 명단 — 성인 컷 0 · 일상 패션만 · 체형은 성적 묘사 없이 적는다. */
 export const MINOR_KEYS = new Set([
-  'shinobu-kocho', 'kochou-shinobu', 'kanroji-mitsuri', 'yunyun', 'aqua', 'darkness',
+  'shinobu-kocho', 'kanroji-mitsuri', 'yunyun', 'aqua', 'darkness',
   'ayanami-rei', 'souryuu-asuka-langley', 'violet-evergarden', 'kurokawa-akane', 'hoshino-ai',
   'mikasa-ackerman', 'hoshino', 'asuma-toki', 'misono-mika', 'hayase-yuuka', 'shiroko', 'aris',
   'tsukatsuki-rio', 'asuna', 'gotoh-hitori', 'nishikigi-chisato', 'maomao', 'zen-in-maki',
@@ -1134,7 +1123,7 @@ export const TAG_ALIASES = {
   'the shorekeeper': 'the-shorekeeper', 'yor forger': 'yor-forger', "jeanne d'arc (alter)": 'jeanne-d-arc',
   'katsuragi misato': 'katsuragi-misato', 'tifa lockhart': 'tifa-lockhart', 'aerith gainsborough': 'aerith',
   'kusanagi motoko': 'kusanagi-motoko', 'faye valentine': 'faye-valentine', '2b': '2b', ubel: 'ubel',
-  'shinobu kocho': 'shinobu-kocho', 'kochou shinobu': 'kochou-shinobu', 'kanroji mitsuri': 'kanroji-mitsuri',
+  'shinobu kocho': 'shinobu-kocho', 'kochou shinobu': 'shinobu-kocho', 'kanroji mitsuri': 'kanroji-mitsuri',
   'ayanami rei': 'ayanami-rei', 'souryuu asuka langley': 'souryuu-asuka-langley', 'violet evergarden': 'violet-evergarden',
   'kurokawa akane': 'kurokawa-akane', 'hoshino ai': 'hoshino-ai', 'mikasa ackerman': 'mikasa-ackerman',
   'asuma toki': 'asuma-toki', 'misono mika': 'misono-mika', 'hayase yuuka': 'hayase-yuuka',

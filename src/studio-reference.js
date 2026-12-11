@@ -136,20 +136,20 @@ const STUDIO_CHARACTER_DNA = [
     "cards": 25
   },
   {
+    "key": "shinobu-kocho",
+    "name": "시노부",
+    "work": "귀멸의 칼날",
+    "kind": "자연어 묘사",
+    "dna": "a small composed young woman with a round face and pointed chin, a soft fringe over black hair fading to purple at the tips and gathered at her nape, violet eyes with curved lids that smile at the corners, and a butterfly hair ornament at the back of her head",
+    "cards": 34
+  },
+  {
     "key": "kanroji-mitsuri",
     "name": "칸로지 미츠리",
     "work": "귀멸의 칼날",
     "kind": "자연어 묘사",
     "dna": "a cheerful young woman with a soft round face, a soft fringe over braided pink hair tipped green hanging over both shoulders, bright green eyes with a cheerful upper lid and a small mole under one eye, and the green-tipped braid falling over one shoulder",
     "cards": 15
-  },
-  {
-    "key": "kochou-shinobu",
-    "name": "코쵸우 시노부",
-    "work": "귀멸의 칼날",
-    "kind": "자연어 묘사",
-    "dna": "a small composed young woman with a round face and pointed chin, a soft fringe over black hair fading to purple at the tips and gathered at her nape, violet eyes with curved lids that smile at the corners, and a butterfly hair ornament at the back of her head",
-    "cards": 34
   },
   {
     "key": "kitagawa-marin",

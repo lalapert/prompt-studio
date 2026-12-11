@@ -286,3 +286,9 @@ export const ROMANCE_V95 = [
     colors: ['violet', 'pink'], accent: 'her curled tail'
   }
 ];
+
+/** v100 — 2인 로맨스에서 가드 문장을 내용에 맞게 바꾸는 장면(위 SOLO_CONTENT_GUARD_TITLES와 같은 이유). */
+export const ROMANCE_CONTENT_GUARD_TITLES = new Set([
+  '늦은 사무소의 손목', '뒷방의 어깨에 기댄 이마', '캠프 옆의 턱 맞댐', '천수각 베란다의 포옹',
+  '선실의 벽에 기댄 등', '승강장의 마지막 열차', '거울 앞의 턱', '세이프하우스의 침대 끝'
+]);

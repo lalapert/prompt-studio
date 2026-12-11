@@ -497,3 +497,18 @@ export const SOLO_V95 = [
     colors: ['wine red', 'black'], accent: 'her burning runes'
   }
 ];
+
+/**
+ * v100(2026-12-11) — 카드 내용과 '모든 의상이 제자리에' 가드가 부딪히는 장면.
+ *
+ * 이 장면들은 의상 블록이 어깨 노출·지퍼·단추·넥타이 이완을 이미 서술한다. 그래서
+ * `every garment stays fully in place and opaque` 가드는 같은 카드에서 정면으로 모순된다.
+ * 수위·포즈·의상은 그대로 두고 편집증적 가드 문장만
+ * `nothing is removed and no skin beyond the described neckline and shoulders is shown.` 으로 바꾼다
+ * (설계안 v1 §2.5·§7.3 판단).
+ */
+export const SOLO_CONTENT_GUARD_TITLES = new Set([
+  '브리핑룸의 지도', '옥상의 바람', '휴게실의 라커', '바 뒷방의 마사지', '벙커의 정비대',
+  '발코니의 뇌광', '베란다의 밤 벚꽃', '정거장의 바', '선실의 창', '폐광 행성의 먼지',
+  '라멘 바의 늦은 손님', '아파트의 늦은 맥주', '펜트하우스의 단말', '룬 훈련장의 불빛'
+]);

@@ -19226,7 +19226,8 @@ const WORK_CATALOG = [
           "로우앵글",
           "애니이식"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, fern \\(sousou no frieren\\), sousou no frieren, long purple hair, purple eyes,\n\nblack coat, white dress, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Fern wearing her long black belted mage coat over a white dress and holding her tall dark wooden staff with a violet gemstone.\n\nDynamic low-angle Dutch-tilt action shot inside a rain-lashed stone courtyard at night.\n\nShe plants one boot forward and thrusts her staff ahead as a blinding barrage of violet-white Zoltraak mana rings flares into the dark sky, whipping her long purple hair and black coat dramatically behind her.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, fern \\(sousou no frieren\\), sousou no frieren, long purple hair, purple eyes,\n\nblack coat, white dress, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Fern wearing her long black belted mage coat over a white dress and holding her tall dark wooden staff with a violet gemstone.\n\nDynamic low-angle Dutch-tilt action shot inside a rain-lashed stone courtyard at night.\n\nShe plants one boot forward and thrusts her staff ahead as a blinding barrage of violet-white Zoltraak mana rings flares into the dark sky, whipping her long purple hair and black coat dramatically behind her.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque.",
+        "battleTags": ["무기", "스킬"]
       },
       {
         "id": "UBEL02",
@@ -19343,7 +19344,8 @@ const WORK_CATALOG = [
           "전투",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, power \\(chainsaw man\\), chainsaw man, strawberry blonde hair, red horns,\n\nsharp teeth, yellow cross eyes, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist,\n\nwide hips, a natural bust line and thigh curve,\n\nlow side angle at a windy railway crossing,\n\nwearing an oversized red hoodie and knee-length plaid pleated skirt fluttering in a passing train's gust and riding up slightly above the knee, striped knee socks, both hands slapping her skirt down while yelling with an indignant grin,\n\norange late-afternoon sun.\n\ntasteful non-explicit framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, power \\(chainsaw man\\), chainsaw man, strawberry blonde hair, red horns,\n\nsharp teeth, yellow cross eyes, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist,\n\nwide hips, a natural bust line and thigh curve,\n\nlow side angle at a windy railway crossing,\n\nwearing an oversized red hoodie and knee-length plaid pleated skirt fluttering in a passing train's gust and riding up slightly above the knee, striped knee socks, both hands slapping her skirt down while yelling with an indignant grin,\n\norange late-afternoon sun.\n\ntasteful non-explicit framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look.",
+        "battleTags": ["무기", "스킬"]
       },
       {
         "id": "REZE05",
@@ -19460,7 +19462,8 @@ const WORK_CATALOG = [
           "광기",
           "애니이식"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, power \\(chainsaw man\\), chainsaw man, strawberry blonde hair, red horns,\n\nsharp teeth, yellow cross eyes, white dress shirt, black necktie, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Power wearing a loosely knotted Public Safety white dress shirt, crooked black tie, open dark blazer and slacks.\n\nRazor-sharp cinematic close-up in a dimly lit concrete parking garage.\n\nGlowing crimson droplets crystallize into a spear blade beside her cheek as she grins wildly with bared fangs, stark red backlight carving dramatic shadows across her face.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, power \\(chainsaw man\\), chainsaw man, strawberry blonde hair, red horns,\n\nsharp teeth, yellow cross eyes, white dress shirt, black necktie, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Power wearing a loosely knotted Public Safety white dress shirt, crooked black tie, open dark blazer and slacks.\n\nRazor-sharp cinematic close-up in a dimly lit concrete parking garage.\n\nGlowing crimson droplets crystallize into a spear blade beside her cheek as she grins wildly with bared fangs, stark red backlight carving dramatic shadows across her face.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque.",
+        "battleTags": ["무기", "스킬"]
       },
       {
         "id": "REZE09",
@@ -19574,7 +19577,8 @@ const WORK_CATALOG = [
           "전신",
           "애니이식"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, power \\(chainsaw man\\), chainsaw man, strawberry blonde hair, red horns,\n\nsharp teeth, yellow cross eyes, white dress shirt, black necktie, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Power wearing a loosely knotted Public Safety white dress shirt, crooked black tie, open dark blazer and slacks.\n\nExplosive low-angle Dutch-tilt action shot atop a rain-slicked Tokyo rooftop at twilight. She leaps forward swinging a massive crystalline crimson blood-scythe in a glowing arc,\n\nher strawberry-blonde hair and open blazer whipping wildly against towering neon billboards, her boots off the rain-slicked rooftop.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, power \\(chainsaw man\\), chainsaw man, strawberry blonde hair, red horns,\n\nsharp teeth, yellow cross eyes, white dress shirt, black necktie, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Power wearing a loosely knotted Public Safety white dress shirt, crooked black tie, open dark blazer and slacks.\n\nExplosive low-angle Dutch-tilt action shot atop a rain-slicked Tokyo rooftop at twilight. She leaps forward swinging a massive crystalline crimson blood-scythe in a glowing arc,\n\nher strawberry-blonde hair and open blazer whipping wildly against towering neon billboards, her boots off the rain-slicked rooftop.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque.",
+        "battleTags": ["무기", "스킬"]
       },
       {
         "id": "REZE08",
@@ -19923,13 +19927,15 @@ const WORK_CATALOG = [
         "shot": "full",
         "ratio": "2:3 (832×1248)",
         "tags": [
+          "전투",
           "버니스",
           "화염",
           "액션",
           "신규",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, burnice white, zenless zone zero, blonde hair, twin tails,\n\nred eyes, choker, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\ndynamic slight camera tilt rear three-quarter view,\n\nvoluptuous hourglass figure, narrow waist, wide hips,\n\na natural bust line and thigh curve wearing a sleek figure-hugging sleeveless high-neck white-and-gold mini dress with a fully closed back,\n\naccentuating her narrow waist and hips, glancing back over her shoulder with flushed cheeks and captivating half-lidded eyes,\n\nbright luminous pure white studio circular spotlight with crisp drop shadow backdrop,\n\nher white heels set on the white studio floor.\n\ntasteful non-explicit framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, burnice white, zenless zone zero, blonde hair, twin tails,\n\nred eyes, choker, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\ndynamic slight camera tilt rear three-quarter view,\n\nvoluptuous hourglass figure, narrow waist, wide hips,\n\na natural bust line and thigh curve wearing a sleek figure-hugging sleeveless high-neck white-and-gold mini dress with a fully closed back,\n\naccentuating her narrow waist and hips, glancing back over her shoulder with flushed cheeks and captivating half-lidded eyes,\n\nbright luminous pure white studio circular spotlight with crisp drop shadow backdrop,\n\nher white heels set on the white studio floor.\n\ntasteful non-explicit framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look.",
+        "battleTags": ["무기", "스킬"]
       },
       {
         "id": "MIYABI02",
@@ -19985,7 +19991,8 @@ const WORK_CATALOG = [
           "전투",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ellen joe, zenless zone zero, shark girl, short black hair,\n\nred inner hair, red eyes, sharp teeth, shark tail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist,\n\nwide hips, a natural bust line and thigh curve,\n\nlow-angle view under a dripping train station awning at dusk,\n\na raindrop-speckled pale blue oversized button-up shirt knotted at her waist with the top two buttons open over a fitted navy lace-trim camisole, and dark denim shorts,\n\nshaking water from a folded umbrella that failed her, droplets beading on her shoulders and jawline, wry flushed smirk at the viewer.\n\ntasteful non-explicit framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ellen joe, zenless zone zero, shark girl, short black hair,\n\nred inner hair, red eyes, sharp teeth, shark tail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist,\n\nwide hips, a natural bust line and thigh curve,\n\nlow-angle view under a dripping train station awning at dusk,\n\na raindrop-speckled pale blue oversized button-up shirt knotted at her waist with the top two buttons open over a fitted navy lace-trim camisole, and dark denim shorts,\n\nshaking water from a folded umbrella that failed her, droplets beading on her shoulders and jawline, wry flushed smirk at the viewer.\n\ntasteful non-explicit framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look.",
+        "battleTags": ["무기", "스킬"]
       },
       {
         "id": "JANEDOE01",
@@ -20128,7 +20135,8 @@ const WORK_CATALOG = [
           "얼음",
           "전신"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ellen joe, zenless zone zero, shark girl, short black hair,\n\nred inner hair, red eyes, sharp teeth, maid headdress, black maid dress, shark tail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nEllen Joe wearing a detailed black-and-white frilled gothic maid uniform with white lace headpiece and choker,\n\na single glossy dark-gray shark tail curving cleanly to one side behind her.\n\nWaist-up three-quarter action stance with her right arm bent naturally at her side resting the sleek crimson-and-black shark-shears handle lightly over her right shoulder and her left hand resting casually on her hip.\n\nFrost blooms along her path as translucent cyan-blue ice crystals and sharp frost shards erupt across the lower foreground against a deep indigo night backdrop. Dazzling cyan rim lighting, crisp cool ambient shadows, sparkling ice light motes,\n\nno 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ellen joe, zenless zone zero, shark girl, short black hair,\n\nred inner hair, red eyes, sharp teeth, maid headdress, black maid dress, shark tail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nEllen Joe wearing a detailed black-and-white frilled gothic maid uniform with white lace headpiece and choker,\n\na single glossy dark-gray shark tail curving cleanly to one side behind her.\n\nWaist-up three-quarter action stance with her right arm bent naturally at her side resting the sleek crimson-and-black shark-shears handle lightly over her right shoulder and her left hand resting casually on her hip.\n\nFrost blooms along her path as translucent cyan-blue ice crystals and sharp frost shards erupt across the lower foreground against a deep indigo night backdrop. Dazzling cyan rim lighting, crisp cool ambient shadows, sparkling ice light motes,\n\nno 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque.",
+        "battleTags": ["무기", "스킬"]
       },
       {
         "id": "JANEDOE06",
@@ -21068,13 +21076,15 @@ const WORK_CATALOG = [
         "shot": "upper",
         "ratio": "2:3 (832×1248)",
         "tags": [
+          "전투",
           "이슈타르",
           "마력",
           "밤하늘",
           "액션",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ishtar \\(fate\\), long twin-tailed black hair, crimson red eyes, golden crown headpiece,\n\ncrimson and gold Mesopotamian outfit, gold jewelry, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering,\n\nsoft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, a natural bust line and thigh curve,\n\neye-level side view in golden late-afternoon sun,\n\nsitting on the bow of a wooden sailboat, wearing a gold-trimmed red linen blouse fluttering in the sea breeze and a long white wrap skirt, her legs tightly crossed, one hand holding a wide sun hat in place, skin glistening with sea spray, confident sidelong smile.\n\ntasteful non-explicit framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, ishtar \\(fate\\), long twin-tailed black hair, crimson red eyes, golden crown headpiece,\n\ncrimson and gold Mesopotamian outfit, gold jewelry, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering,\n\nsoft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips, a natural bust line and thigh curve,\n\neye-level side view in golden late-afternoon sun,\n\nsitting on the bow of a wooden sailboat, wearing a gold-trimmed red linen blouse fluttering in the sea breeze and a long white wrap skirt, her legs tightly crossed, one hand holding a wide sun hat in place, skin glistening with sea spray, confident sidelong smile.\n\ntasteful non-explicit framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look.",
+        "battleTags": ["무기", "스킬"]
       },
       {
         "id": "SABER02",
@@ -21420,7 +21430,8 @@ const WORK_CATALOG = [
           "애니이식",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, souryuu asuka langley, long orange-red hair, blue eyes, red interface headset clips, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering,\n\nsoft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration.\n\nbright sunlit pavilion arch backdrop,\n\nslender hourglass figure, narrow waist, graceful hip curve,\n\naccentuated collarbone and thigh silhouette wearing a figure-hugging cherry-red silk high-collar dress with short puffed sleeves, gold piping and high side slits, sheer black thigh-high stockings, standing on tiptoe on a wooden step stool to hang a paper lantern,\n\nseen from a low side angle through dappled lattice shadows,\n\nglancing back with a proud pout and pink-tinged cheeks.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. tasteful non-explicit framing, every garment stays fully in place and opaque."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, souryuu asuka langley, long orange-red hair, blue eyes, red interface headset clips, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering,\n\nsoft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration.\n\nbright sunlit pavilion arch backdrop,\n\nslender hourglass figure, narrow waist, graceful hip curve,\n\naccentuated collarbone and thigh silhouette wearing a figure-hugging cherry-red silk high-collar dress with short puffed sleeves, gold piping and high side slits, sheer black thigh-high stockings, standing on tiptoe on a wooden step stool to hang a paper lantern,\n\nseen from a low side angle through dappled lattice shadows,\n\nglancing back with a proud pout and pink-tinged cheeks.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. tasteful non-explicit framing, every garment stays fully in place and opaque.",
+        "battleTags": ["무기", "스킬"]
       },
       {
         "id": "ASUKA02",
@@ -22090,7 +22101,7 @@ const WORK_CATALOG = [
           "이나즈마",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, raiden shogun, genshin impact, long braided purple hair, violet eyes,\n\nmole under eye, obi, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist,\n\nwide hips, a natural bust line and thigh curve,\n\nhigh-angle view as she floats on her back in a lantern-lit indoor bath pool at night,\n\nwearing a deep violet short-sleeved rash guard over a fitted opaque high-neck one-piece swimsuit, with an opaque lavender kimono-style cover-up tied closed and spreading around her on the water,\n\nfloating flower petals drifting past her shoulders, calm half-lidded eyes and a faint smile.\n\ntasteful non-explicit framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, raiden shogun, genshin impact, long braided purple hair, violet eyes,\n\nmole under eye, obi, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist,\n\nwide hips, a natural bust line and thigh curve,\n\nhigh-angle view as she floats on her back in a lantern-lit indoor bath pool at night,\n\nwearing a deep violet short-sleeved rash guard over a fitted opaque high-neck one-piece swimsuit, with an opaque lavender kimono-style cover-up tied closed and left folded on the poolside stone,\n\nfloating flower petals drifting past her shoulders, calm half-lidded eyes and a faint smile.\n\ntasteful non-explicit framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "HUTAO02",
@@ -22762,7 +22773,7 @@ const WORK_CATALOG = [
           "달빛",
           "로우앵글"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kochou shinobu, kimetsu no yaiba, black hair with purple tips, butterfly hair ornament,\n\nviolet eyes, white butterfly-wing haori, dark demon slayer uniform, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Shinobu Kocho wearing her dark uniform beneath a flowing white butterfly-wing haori with cyan and lavender edges.\n\nGraceful low-angle full-body shot leaping through cascading glowing purple wisteria blossoms under a huge full moon as luminous violet butterflies and a sharp cyan blade flare trail behind her, her sandals braced on the night-lit path.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, shinobu kocho, kimetsu no yaiba, black hair with purple tips, butterfly hair ornament,\n\nviolet eyes, white butterfly-wing haori, dark demon slayer uniform, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Shinobu Kocho wearing her dark uniform beneath a flowing white butterfly-wing haori with cyan and lavender edges.\n\nGraceful low-angle full-body shot leaping through cascading glowing purple wisteria blossoms under a huge full moon as luminous violet butterflies and a sharp cyan blade flare trail behind her, her sandals braced on the night-lit path.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque."
       },
       {
         "id": "SHINOBU05",
@@ -22777,7 +22788,8 @@ const WORK_CATALOG = [
           "상반신",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kochou shinobu, kimetsu no yaiba, black hair with purple tips, butterfly hair ornament,\n\nviolet eyes, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nfrom above, bright airy sunlit infirmary studio backdrop,\n\nvoluptuous hourglass figure, narrow waist, wide hips,\n\na natural bust line and thigh curve wearing a fitted white nurse coat dress with butterfly-shaped buttons fastened all the way up and a lilac-trimmed nurse cap,\n\nseated with her legs tightly crossed at a small wooden infirmary desk scattered with glass medicine vials, resting her chin on her interlaced fingers beside a folded blood pressure cuff, gazing up at the camera with a calm sly smile and narrowed teasing eyes.\n\ntasteful non-explicit framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, shinobu kocho, kimetsu no yaiba, black hair with purple tips, butterfly hair ornament,\n\nviolet eyes, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nfrom above, bright airy sunlit infirmary studio backdrop,\n\nvoluptuous hourglass figure, narrow waist, wide hips,\n\na natural bust line and thigh curve wearing a fitted white nurse coat dress with butterfly-shaped buttons fastened all the way up and a lilac-trimmed nurse cap,\n\nseated with her legs tightly crossed at a small wooden infirmary desk scattered with glass medicine vials, resting her chin on her interlaced fingers beside a folded blood pressure cuff, gazing up at the camera with a calm sly smile and narrowed teasing eyes.\n\ntasteful non-explicit framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look.",
+        "battleTags": ["무기", "스킬"]
       },
       {
         "id": "MITSURI04",
@@ -22792,7 +22804,8 @@ const WORK_CATALOG = [
           "와이드",
           "애니이식"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kanroji mitsuri, kimetsu no yaiba, braided pink hair with green tips, bright green eyes,\n\nmole under eye, white haori, dark demon slayer uniform, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Mitsuri Kanroji wearing her crisp white haori over her dark Demon Slayer uniform, pleated skirt, and striped green knee socks. Sweeping widescreen anime action still mid-air above dark cedar treetops under a huge luminous moon.\n\nHer ribbon blade traces glowing crimson-pink arcs across the starry night sky, sparks and swirling leaves trailing in her wake.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kanroji mitsuri, kimetsu no yaiba, braided pink hair with green tips, bright green eyes,\n\nmole under eye, white haori, dark demon slayer uniform, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Mitsuri Kanroji wearing her crisp white haori over her dark Demon Slayer uniform, pleated skirt, and striped green knee socks. Sweeping widescreen anime action still mid-air above dark cedar treetops under a huge luminous moon.\n\nHer ribbon blade traces glowing crimson-pink arcs across the starry night sky, sparks and swirling leaves trailing in her wake.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque.",
+        "battleTags": ["무기", "스킬"]
       },
       {
         "id": "MITSURI01",
@@ -22807,7 +22820,8 @@ const WORK_CATALOG = [
           "로우앵글",
           "애니이식"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kanroji mitsuri, kimetsu no yaiba, braided pink hair with green tips, bright green eyes,\n\nmole under eye, white haori, dark demon slayer uniform, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Mitsuri Kanroji wearing her crisp white haori over her dark Demon Slayer uniform, pleated skirt, and striped green knee socks.\n\nExhilarating low-angle Dutch-tilt action shot leaping high through a twilight forest clearing as her razor-thin whip-like pink nichirin blade curls in a dazzling ribbon of glowing rose-gold slashes around her.\n\nHer white haori and pink-green braids billow wildly against a blazing crimson sunset.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kanroji mitsuri, kimetsu no yaiba, braided pink hair with green tips, bright green eyes,\n\nmole under eye, white haori, dark demon slayer uniform, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Mitsuri Kanroji wearing her crisp white haori over her dark Demon Slayer uniform, pleated skirt, and striped green knee socks.\n\nExhilarating low-angle Dutch-tilt action shot leaping high through a twilight forest clearing as her razor-thin whip-like pink nichirin blade curls in a dazzling ribbon of glowing rose-gold slashes around her.\n\nHer white haori and pink-green braids billow wildly against a blazing crimson sunset.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque.",
+        "battleTags": ["무기", "스킬"]
       },
       {
         "id": "MITSURI02",
@@ -22836,7 +22850,7 @@ const WORK_CATALOG = [
           "햇살",
           "상반신"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kochou shinobu, kimetsu no yaiba, black hair with purple tips, butterfly hair ornament,\n\nviolet eyes, white butterfly-wing haori, dark demon slayer uniform, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Shinobu Kocho wearing her butterfly haori.\n\nAiry high-key medium portrait pausing in a sunlit wooden corridor open to blooming wisteria,\n\noverexposed morning daylight rimming her hair and butterfly pin.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, shinobu kocho, kimetsu no yaiba, black hair with purple tips, butterfly hair ornament,\n\nviolet eyes, white butterfly-wing haori, dark demon slayer uniform, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Shinobu Kocho wearing her butterfly haori.\n\nAiry high-key medium portrait pausing in a sunlit wooden corridor open to blooming wisteria,\n\noverexposed morning daylight rimming her hair and butterfly pin.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque."
       },
       {
         "id": "SHINOBU03",
@@ -22851,7 +22865,7 @@ const WORK_CATALOG = [
           "와이드",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kochou shinobu, kimetsu no yaiba, black hair with purple tips, butterfly hair ornament,\n\nviolet eyes, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nbright blue summer sky and sunlit stadium backdrop,\n\nvoluptuous hourglass figure, narrow waist, wide hips,\n\na natural bust line and thigh curve wearing a cropped purple-and-white long-sleeve cheer top with a butterfly emblem and a pleated skirt with white over-knee socks, sitting sideways on the front-row bench with her legs tightly crossed, retying a sneaker lace with a pom-pom resting in her lap,\n\nviewed from a gentle high angle, soft closed-eye smile toward the camera.\n\ntasteful non-explicit framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, shinobu kocho, kimetsu no yaiba, black hair with purple tips, butterfly hair ornament,\n\nviolet eyes, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nbright blue summer sky and sunlit stadium backdrop,\n\nvoluptuous hourglass figure, narrow waist, wide hips,\n\na natural bust line and thigh curve wearing a cropped purple-and-white long-sleeve cheer top with a butterfly emblem and a pleated skirt with white over-knee socks, sitting sideways on the front-row bench with her legs tightly crossed, retying a sneaker lace with a pom-pom resting in her lap,\n\nviewed from a gentle high angle, soft closed-eye smile toward the camera.\n\ntasteful non-explicit framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
       },
       {
         "id": "SHINOBU02",
@@ -22865,7 +22879,7 @@ const WORK_CATALOG = [
           "달빛",
           "클로즈업"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kochou shinobu, kimetsu no yaiba, black hair with purple tips, butterfly hair ornament,\n\nviolet eyes, white butterfly-wing haori, dark demon slayer uniform, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Shinobu Kocho wearing her butterfly haori.\n\nIntimate close-up seated along a night-lit wooden veranda as a single glowing translucent butterfly hovers near her fingertip, cool silver night light illuminating her serene enigmatic smile.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, shinobu kocho, kimetsu no yaiba, black hair with purple tips, butterfly hair ornament,\n\nviolet eyes, white butterfly-wing haori, dark demon slayer uniform, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Shinobu Kocho wearing her butterfly haori.\n\nIntimate close-up seated along a night-lit wooden veranda as a single glowing translucent butterfly hovers near her fingertip, cool silver night light illuminating her serene enigmatic smile.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque."
       },
       {
         "id": "MITSURI05",
@@ -23202,7 +23216,8 @@ const WORK_CATALOG = [
           "로우앵글",
           "애니이식"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, mikasa ackerman, shingeki no kyojin, short black bob hair, dark grey eyes,\n\nred scarf, survey corps jacket, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Mikasa Ackerman wearing her cropped tan Survey Corps jacket with Wings of Freedom insignia, white shirt, brown leather ODM harness straps, and dual ultra-hard steel blades.\n\nExhilarating low-angle Dutch-tilt action shot soaring mid-air above sunlit European red-tiled rooftops and towering stone walls.\n\nSteel ODM anchor cables streak diagonally across the golden sky with bursts of white gas steam as her crimson scarf whips violently behind her dual raised blades, her ODM boots trailing above the red rooftops.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, mikasa ackerman, shingeki no kyojin, short black bob hair, dark grey eyes,\n\nred scarf, survey corps jacket, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Mikasa Ackerman wearing her cropped tan Survey Corps jacket with Wings of Freedom insignia, white shirt, brown leather ODM harness straps, and dual ultra-hard steel blades.\n\nExhilarating low-angle Dutch-tilt action shot soaring mid-air above sunlit European red-tiled rooftops and towering stone walls.\n\nSteel ODM anchor cables streak diagonally across the golden sky with bursts of white gas steam as her crimson scarf whips violently behind her dual raised blades, her ODM boots trailing above the red rooftops.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque.",
+        "battleTags": ["무기", "스킬"]
       },
       {
         "id": "MIKASA02",
@@ -24046,12 +24061,14 @@ const WORK_CATALOG = [
         "shot": "full",
         "ratio": "2:3 (832×1248)",
         "tags": [
+          "전투",
           "치사토",
           "액션",
           "노을",
           "로우앵글"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, nishikigi chisato, lycoris recoil, short blonde bob hair, red ribbon hairclip,\n\nbright red eyes, crimson Lycoris uniform dress, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Chisato Nishikigi wearing her signature red-and-navy Lycoris belted dress uniform with crisp white collar and knee-high socks.\n\nKinetic slight low-angle Dutch-tilt full-body shot leaping smoothly across a sunlit glass terrace overlooking Tokyo Tower in the last low light,\n\nher crimson Lycoris skirt and red ribbon billowing dramatically against glowing clouds.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, nishikigi chisato, lycoris recoil, short blonde bob hair, red ribbon hairclip,\n\nbright red eyes, crimson Lycoris uniform dress, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Chisato Nishikigi wearing her signature red-and-navy Lycoris belted dress uniform with crisp white collar and knee-high socks.\n\nKinetic slight low-angle Dutch-tilt full-body shot leaping smoothly across a sunlit glass terrace overlooking Tokyo Tower in the last low light,\n\nher crimson Lycoris skirt and red ribbon billowing dramatically against glowing clouds.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque.",
+        "battleTags": ["무기", "스킬"]
       }
     ],
     "cinematic": []
@@ -24135,7 +24152,8 @@ const WORK_CATALOG = [
           "전신",
           "애니이식"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kusanagi motoko, short dark indigo bob hair, crimson-violet eyes, sleek tactical jacket, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering,\n\nsoft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration.\n\nMotoko Kusanagi wearing a high-collared matte-black tactical jacket over a sleek dark bodysuit.\n\nTense low-angle full-body shot wading ankle-deep through flooded neon market alleys with her futuristic matte-black tactical carbine lowered. Glowing shop signs mirror vividly across the disturbed water, her boots in the floodwater's shallows.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kusanagi motoko, short dark indigo bob hair, crimson-violet eyes, sleek tactical jacket, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering,\n\nsoft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration.\n\nMotoko Kusanagi wearing a high-collared matte-black tactical jacket over a sleek dark bodysuit.\n\nTense low-angle full-body shot wading ankle-deep through flooded neon market alleys with her futuristic matte-black tactical carbine lowered. Glowing shop signs mirror vividly across the disturbed water, her boots in the floodwater's shallows.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque.",
+        "battleTags": ["무기", "스킬"]
       },
       {
         "id": "MOTOKO06",
@@ -24440,7 +24458,8 @@ const WORK_CATALOG = [
           "로우앵글",
           "애니이식"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, zen'in maki, jujutsu kaisen, dark green hair in ponytail, glasses,\n\nfierce eyes, dark jujutsu tech uniform, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Maki Zenin wearing her sleek fitted dark-navy sleeveless Jujutsu High combat top, dark cargo trousers, and gripping her ornate Split Soul Katana.\n\nBlistering low-angle Dutch-tilt action shot inside a burning traditional Japanese estate courtyard at night.\n\nMid-slash with her Split Soul Katana trailing blinding sparks and howling embers, towering flames illuminating her fierce,\n\nunyielding expression, her boots planted in the burning courtyard's gravel.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, zen'in maki, jujutsu kaisen, dark green hair in ponytail, glasses,\n\nfierce eyes, dark jujutsu tech uniform, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Maki Zenin wearing her sleek fitted dark-navy sleeveless Jujutsu High combat top, dark cargo trousers, and gripping her ornate Split Soul Katana.\n\nBlistering low-angle Dutch-tilt action shot inside a burning traditional Japanese estate courtyard at night.\n\nMid-slash with her Split Soul Katana trailing blinding sparks and howling embers, towering flames illuminating her fierce,\n\nunyielding expression, her boots planted in the burning courtyard's gravel.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque.",
+        "battleTags": ["무기", "스킬"]
       },
       {
         "id": "NOBARA05",
@@ -24470,7 +24489,8 @@ const WORK_CATALOG = [
           "전투",
           "애니이식"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, zen'in maki, jujutsu kaisen, dark green hair in ponytail, glasses,\n\nfierce eyes, dark jujutsu tech uniform, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Maki Zenin wearing her sleek fitted dark-navy sleeveless Jujutsu High combat top, dark cargo trousers, and gripping her ornate Split Soul Katana.\n\nIntense cinematic close-up in dramatic chiaroscuro lighting.\n\nGlowing orange battle embers drift past her cheek as her golden-amber eyes lock onto the viewer with cold, razor-sharp predator focus.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, zen'in maki, jujutsu kaisen, dark green hair in ponytail, glasses,\n\nfierce eyes, dark jujutsu tech uniform, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Maki Zenin wearing her sleek fitted dark-navy sleeveless Jujutsu High combat top, dark cargo trousers, and gripping her ornate Split Soul Katana.\n\nIntense cinematic close-up in dramatic chiaroscuro lighting.\n\nGlowing orange battle embers drift past her cheek as her golden-amber eyes lock onto the viewer with cold, razor-sharp predator focus.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque.",
+        "battleTags": ["무기", "스킬"]
       },
       {
         "id": "NOBARA01",
@@ -24485,7 +24505,8 @@ const WORK_CATALOG = [
           "로우앵글",
           "애니이식"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kugisaki nobara, jujutsu kaisen, short ginger-brown bob hair, amber eyes,\n\ndark jujutsu tech uniform, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Nobara Kugisaki wearing her tailored dark-navy Jujutsu High jacket with gold swirl button, dark skirt, brown utility belt, and holding her black steel hammer.\n\nDynamic low-angle Dutch-tilt action shot in a rain-drenched Shibuya neon crosswalk at midnight.\n\nRaising her steel hammer as glowing cyan-and-gold cursed energy sparks violently around floating iron nails before her, flashing a fearless, wild grin, her boots on the wet crosswalk stripes.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kugisaki nobara, jujutsu kaisen, short ginger-brown bob hair, amber eyes,\n\ndark jujutsu tech uniform, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Nobara Kugisaki wearing her tailored dark-navy Jujutsu High jacket with gold swirl button, dark skirt, brown utility belt, and holding her black steel hammer.\n\nDynamic low-angle Dutch-tilt action shot in a rain-drenched Shibuya neon crosswalk at midnight.\n\nRaising her steel hammer as glowing cyan-and-gold cursed energy sparks violently around floating iron nails before her, flashing a fearless, wild grin, her boots on the wet crosswalk stripes.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque.",
+        "battleTags": ["무기", "스킬"]
       },
       {
         "id": "NOBARA02",
@@ -24560,7 +24581,8 @@ const WORK_CATALOG = [
           "와이드",
           "애니이식"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kugisaki nobara, jujutsu kaisen, short ginger-brown bob hair, amber eyes,\n\ndark jujutsu tech uniform, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Nobara Kugisaki wearing her tailored dark-navy Jujutsu High jacket with gold swirl button, dark skirt, brown utility belt, and holding her black steel hammer.\n\nDramatic widescreen movie still inside a dimly lit shattered Shibuya subway platform.\n\nFlickering overhead fluorescent tubes and surging blue cursed sparks light her combat stance amid drifting dust, her boots on the platform's cracked tiles.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, kugisaki nobara, jujutsu kaisen, short ginger-brown bob hair, amber eyes,\n\ndark jujutsu tech uniform, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Nobara Kugisaki wearing her tailored dark-navy Jujutsu High jacket with gold swirl button, dark skirt, brown utility belt, and holding her black steel hammer.\n\nDramatic widescreen movie still inside a dimly lit shattered Shibuya subway platform.\n\nFlickering overhead fluorescent tubes and surging blue cursed sparks light her combat stance amid drifting dust, her boots on the platform's cracked tiles.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque.",
+        "battleTags": ["무기", "스킬"]
       }
     ]
   },
@@ -24687,7 +24709,8 @@ const WORK_CATALOG = [
           "와이드",
           "애니이식"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, texas \\(arknights\\), arknights, wolf ears, wolf tail,\n\nlong straight black hair, golden-amber eyes, dark tactical trench coat, white shirt, red tie, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Texas the Omertosa wearing her tailored matte-black Siracusan mafia trench coat with crimson lining, white collared shirt, dark tie,\n\nand gripping her glowing Originium-etched sword.\n\nExplosive widescreen action still descending grand rain-slicked marble opera steps as glowing azure-and-gold spectral swords rain down from the stormy night sky behind her, her boots on the opera house's marble steps.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, texas \\(arknights\\), arknights, wolf ears, wolf tail,\n\nlong straight black hair, golden-amber eyes, dark tactical trench coat, white shirt, red tie, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Texas the Omertosa wearing her tailored matte-black Siracusan mafia trench coat with crimson lining, white collared shirt, dark tie,\n\nand gripping her glowing Originium-etched sword.\n\nExplosive widescreen action still descending grand rain-slicked marble opera steps as glowing azure-and-gold spectral swords rain down from the stormy night sky behind her, her boots on the opera house's marble steps.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque.",
+        "battleTags": ["무기", "스킬"]
       },
       {
         "id": "SURTR05",
@@ -24703,7 +24726,8 @@ const WORK_CATALOG = [
           "애니이식",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, surtr \\(arknights\\), arknights, long crimson-red hair, small dark curved horns,\n\nviolet eyes, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist,\n\nwide hips, a natural bust line and thigh curve,\n\ndutch-angle medium shot against a fiery orange sunset,\n\nleaning back on a weathered lifeguard tower railing,\n\nwearing a fitted opaque high-neck black one-piece swimsuit under a completely unbuttoned crimson linen beach shirt hanging wide open and black cutoff shorts, a cold soda can in one hand, skin glistening after a swim,\n\nwind-swept hair and a cool half-lidded smirk.\n\ntasteful non-explicit framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, surtr \\(arknights\\), arknights, long crimson-red hair, small dark curved horns,\n\nviolet eyes, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist,\n\nwide hips, a natural bust line and thigh curve,\n\ndutch-angle medium shot against a fiery orange sunset,\n\nleaning back on a weathered lifeguard tower railing,\n\nwearing a fitted opaque high-neck black one-piece swimsuit under a completely unbuttoned crimson linen beach shirt hanging wide open and black cutoff shorts, a cold soda can in one hand, skin glistening after a swim,\n\nwind-swept hair and a cool half-lidded smirk.\n\ntasteful non-explicit framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look.",
+        "battleTags": ["무기", "스킬"]
       },
       {
         "id": "SURTR04",
@@ -24800,7 +24824,8 @@ const WORK_CATALOG = [
           "애니이식",
           "감성구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, asuna \\(sao\\), long chestnut-orange hair, braided half-up crown, hazel eyes,\n\nwhite and red Knights of the Blood uniform, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering,\n\nsoft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration.\n\nsoft overcast portrait in a quiet cherry blossom grove,\n\nlooking back across her shoulder as falling petals drift past her face, gentle wistful smile in misty diffused daylight.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, asuna \\(sao\\), long chestnut-orange hair, braided half-up crown, hazel eyes,\n\nwhite and red Knights of the Blood uniform, top-tier 2D anime illustration, modern 2025 anime illustration, delicate painterly rendering,\n\nsoft luminous skin, translucent hair highlights, fine wispy lineart, subtle film grain, slight chromatic aberration.\n\nsoft overcast portrait in a quiet cherry blossom grove,\n\nlooking back across her shoulder as falling petals drift past her face, gentle wistful smile in misty diffused daylight.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque.",
+        "battleTags": ["무기", "스킬"]
       }
     ]
   },
@@ -24866,7 +24891,8 @@ const WORK_CATALOG = [
           "전신",
           "애니이식"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, niijima makoto, persona 5, short dark brown bob hair with braided headband, crimson eyes,\n\ndark biker jacket or Shujin uniform, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Makoto Niijima wearing her form-fitting matte-black-and-navy armored leather biker bodysuit,\n\nspiked silver shoulder pauldrons, flowing dark scarf, and sleek iron mask.\n\nKinetic low-angle full-body shot inside a shadowed red-lit Metaverse subway corridor,\n\nbrass knuckles sparking with glowing azure nuclear energy as she plants her armored boots in a fierce martial arts stance.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, niijima makoto, persona 5, short dark brown bob hair with braided headband, crimson eyes,\n\ndark biker jacket or Shujin uniform, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Makoto Niijima wearing her form-fitting matte-black-and-navy armored leather biker bodysuit,\n\nspiked silver shoulder pauldrons, flowing dark scarf, and sleek iron mask.\n\nKinetic low-angle full-body shot inside a shadowed red-lit Metaverse subway corridor,\n\nbrass knuckles sparking with glowing azure nuclear energy as she plants her armored boots in a fierce martial arts stance.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. Tasteful non-explicit framing, every garment stays fully in place and opaque.",
+        "battleTags": ["무기", "스킬"]
       },
       {
         "id": "MAKOTO01",
@@ -24949,7 +24975,8 @@ const WORK_CATALOG = [
           "와이드",
           "애니이식"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, tifa lockhart, final fantasy vii, long straight black hair, crimson eyes,\n\nwhite fitted crop tank top, black mini skirt, dark fingerless gloves, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Tifa Lockhart wearing her iconic fitted white cropped tank top with dark suspenders, pleated black leather miniskirt, red-and-black combat gloves, elbow guard,\n\nand sleek dark thigh-highs. Sweeping widescreen movie still vaulting gracefully across rusted steel catwalks high above Midgar's vast slums at blazing sunset, glowing sparks and long jet-black hair streaming through golden smoke, her boots off the rusted catwalk mid-vault.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. tasteful non-explicit framing, every garment stays fully in place and opaque."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, tifa lockhart, final fantasy vii, long straight black hair, crimson eyes,\n\nwhite fitted crop tank top, black mini skirt, dark fingerless gloves, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. Tifa Lockhart wearing her iconic fitted white cropped tank top with dark suspenders, pleated black leather miniskirt, red-and-black combat gloves, elbow guard,\n\nand sleek dark thigh-highs. Sweeping widescreen movie still vaulting gracefully across rusted steel catwalks high above Midgar's vast slums at blazing sunset, glowing sparks and long jet-black hair streaming through golden smoke, her boots off the rusted catwalk mid-vault.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look. tasteful non-explicit framing, every garment stays fully in place and opaque.",
+        "battleTags": ["무기", "스킬"]
       },
       {
         "id": "TIFA02",
@@ -25093,7 +25120,8 @@ const WORK_CATALOG = [
           "전투",
           "유혹구도"
         ],
-        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, changli \\(wuthering waves\\), wuthering waves, long ivory-white hair with crimson tips, amber-red eyes,\n\nornate crimson and white silk phoenix dress, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips,\n\na natural bust line and thigh curve, over-the-shoulder rear view from slightly above on a vermilion bridge over a lotus pond, turning her head back with a knowing smile, a folding fan half open at her shoulder,\n\nwearing a cropped embroidered crimson jacket buttoned over a fitted opaque black silk top and a long silk side-slit skirt, sheer black tights,\n\nwarm sunset glow and drifting lantern reflections.\n\ntasteful non-explicit framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+        "body": "masterpiece, best quality, very aesthetic, 1girl, solo, changli \\(wuthering waves\\), wuthering waves, long ivory-white hair with crimson tips, amber-red eyes,\n\nornate crimson and white silk phoenix dress, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration. voluptuous hourglass figure, narrow waist, wide hips,\n\na natural bust line and thigh curve, over-the-shoulder rear view from slightly above on a vermilion bridge over a lotus pond, turning her head back with a knowing smile, a folding fan half open at her shoulder,\n\nwearing a cropped embroidered crimson jacket buttoned over a fitted opaque black silk top and a long silk side-slit skirt, sheer black tights,\n\nwarm sunset glow and drifting lantern reflections.\n\ntasteful non-explicit framing, every garment stays fully in place and opaque. Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look.",
+        "battleTags": ["무기", "스킬"]
       },
       {
         "id": "CAMELLYA06",

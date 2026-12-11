@@ -535,7 +535,7 @@ const X_CHAR_KOREAN = {
   himeko: "히메코", "hoshino-ai": "호시노 아이", "kurokawa-akane": "쿠로카와 아카네",
   frieren: "프리렌", fern: "페른", ubel: "위벨", "mikasa-ackerman": "미카사 아커만",
   "artoria-pendragon": "아르토리아", ishtar: "이슈타르", "jeanne-d-arc": "잔느 얼터",
-  "jeanne-d-arc-alter": "잔느 얼터", "kochou-shinobu": "코쵸우 시노부", "kanroji-mitsuri": "칸로지 미츠리",
+  "jeanne-d-arc-alter": "잔느 얼터", "shinobu-kocho": "시노부", "kanroji-mitsuri": "칸로지 미츠리",
   "kitagawa-marin": "키타가와 마린", "kusanagi-motoko": "쿠사나기 모토코", "faye-valentine": "페이 발렌타인",
   camellya: "카멜리아", changli: "장리", yinlin: "음림", "the-shorekeeper": "쇼어키퍼",
   surtr: "수르트", texas: "텍사스", aqua: "아쿠아", darkness: "다크니스", wiz: "위즈", yunyun: "융융",
@@ -560,7 +560,9 @@ const X_CHAR_ALIASES = {
   yor: "yor-forger", jane: "jane-doe", n2b: "2b", ai: "hoshino-ai", hoshino: "hoshino-blue-archive",
   "aerith-gainsborough": "aerith", "jeanne-d-arc": "jeanne-d-arc-alter",
   raiden: "raiden-shogun", arle: "arlecchino", misato: "katsuragi-misato", tifa: "tifa-lockhart",
-  "shinobu-kocho": "kochou-shinobu", jeanne: "jeanne-d-arc-alter",
+  jeanne: "jeanne-d-arc-alter",
+  // v100: 시노부 두 벌 통합 — 옛 태그(`kochou shinobu`)를 쓰는 레거시 카드도 한 키로 모은다.
+  "kochou-shinobu": "shinobu-kocho",
   // 아스나는 작품이 다르다 — 블루 아카이브와 SAO를 한 키로 묶지 않는다(v93).
   asuna: "asuna-blue-archive"
 };
@@ -913,7 +915,8 @@ function getWorkBrowserRows() {
   const rows = getVisibleWorks().map(work => {
     const cards = work[state.style] ?? [];
     const counts = workCharacterCounts(work.title, cards);
-    const kinds = { original: 0, battle: 0, story: 0, daily: 0 };
+    // v100: kinds를 WORK_SCENE_KINDS에서 만든다 — 손으로 적던 때 romance 집계만 빠져 있었다.
+    const kinds = Object.fromEntries(WORK_SCENE_KINDS.map(kind => [kind.id, 0]));
     for (const card of cards) for (const kind of sceneKindsOfCard(card)) kinds[kind] = (kinds[kind] ?? 0) + 1;
     const characters = [...counts.entries()]
       .map(([key, count]) => ({ key, count, label: characterLabelOf(work.title, key) }))
@@ -936,7 +939,7 @@ function getWorkBrowserRows() {
     if (known.has(prompt.target)) continue;
     const cards = getPrompts(state.style, prompt.target);
     if (!cards.length) continue;
-    const kinds = { original: 0, battle: 0, story: 0, daily: 0 };
+    const kinds = Object.fromEntries(WORK_SCENE_KINDS.map(kind => [kind.id, 0]));
     for (const card of cards) for (const kind of sceneKindsOfCard(card)) kinds[kind] = (kinds[kind] ?? 0) + 1;
     const title = WORKS_BY_ID[prompt.target]?.title ?? prompt.workTitle ?? prompt.target;
     rows.push({
@@ -962,7 +965,7 @@ function othersWorkRow() {
   const catalog = state.adult ? ADULT_PROMPT_CATALOG : PROMPT_CATALOG;
   const cards = catalog?.[state.style]?.others ?? [];
   if (!cards.length) return null;
-  const kinds = { original: 0, battle: 0, story: 0, daily: 0 };
+  const kinds = Object.fromEntries(WORK_SCENE_KINDS.map(kind => [kind.id, 0]));
   for (const card of cards) for (const kind of sceneKindsOfCard(card)) kinds[kind] = (kinds[kind] ?? 0) + 1;
   return {
     title: "Others",
@@ -1740,7 +1743,10 @@ function renderXHeader(section) {
   const description = document.getElementById("active-section-desc");
   const adult = list.filter(isAdultRated).length;
   const teen = list.filter(item => isSeventeenRated(item) && !isAdultRated(item)).length;
-  description.textContent = `${styleLabel} ${list.length}컷 (전연령 ${list.length - adult - teen} · 17+ ${teen} · 성인 19+ ${adult}) · 위에서 화풍과 캐릭터를 골라 바로 복사하세요. ${section?.summary ?? ""}`;
+  // v100: 업로드 화면 요약 줄에도 원작·전투 컷 수를 적는다(작품 도감과 같은 표기).
+  const original = list.filter(item => sceneKindsOfCard(item).includes('original')).length;
+  const battle = list.filter(item => sceneKindsOfCard(item).includes('battle')).length;
+  description.textContent = `${styleLabel} ${list.length}컷 (전연령 ${list.length - adult - teen} · 17+ ${teen} · 성인 19+ ${adult}) · 원작 ${original} · 전투 ${battle} · 위에서 화풍과 캐릭터를 골라 바로 복사하세요. ${section?.summary ?? ""}`;
   description.hidden = false;
   document.getElementById("mobile-active-label").textContent = `X 업로드 · ${styleLabel}${charMeta ? ` · ${charMeta.label}` : ""}`;
   document.getElementById("recipe-enhance-badge").hidden = true;
@@ -1893,7 +1899,8 @@ function renderFilters() {
     : [...new Set(list.map(i => categoryLabel(i.category)))].filter(Boolean);
   const shots = new Set(list.map(item => item.shot));
   // v92: 원작 재현(원작 의상·배경·전투) 카드를 한 번에 골라 보는 알약을 더한다.
-  const tagPills = ["유혹구도", "행위묘사", "원작 재현"].map(tag => {
+  // v100: 전투·액션 태그 알약을 더해 성인·X 업로드 화면에서도 전투 컷만 골라 볼 수 있게 한다.
+  const tagPills = ["유혹구도", "행위묘사", "원작 재현", "전투", "액션"].map(tag => {
     const count = list.filter(item => (item.tags || []).includes(tag)).length;
     return count ? { id: "tag:" + tag, label: `${tag} (${count})` } : null;
   }).filter(Boolean);
@@ -1971,7 +1978,7 @@ function getFilteredPrompts() {
 
     if (state.search) {
       const group = isUploadMenu() && item.group ? getUploadGroupMeta(item.group) : null;
-      const hay = `${item.id} ${item.title} ${item.category} ${(item.tags||[]).join(" ")} ${buildFullPrompt(item)} ${item.caption ?? ""} ${item.work ?? ""} ${item.character ?? ""} ${group?.label ?? ""}`.toLowerCase();
+      const hay = `${item.id} ${item.title} ${item.category} ${(item.tags||[]).join(" ")} ${(item.battleTags||[]).join(" ")} ${buildFullPrompt(item)} ${item.caption ?? ""} ${item.work ?? ""} ${item.character ?? ""} ${group?.label ?? ""}`.toLowerCase();
       if (!hay.includes(state.search)) return false;
     }
     return true;
