@@ -24,6 +24,10 @@
 // v83: 말풍선은 `large roomy white oval speech bubbles with wide white padding` + `crisp bold black
 // comic sans-serif English lettering`. 영어 대사 아래 자막 한 줄이 들어갈 흰 여백을 비워 둔다.
 // 대사·UI·캡션·효과음 모두 영어로 굽고 한글 번역을 `ko`로 붙인다(`comicDialoguePairs`).
+// v99(2026-12-11): 무대사 컷은 말풍선을 언급하지 않는다. v97까지 무대사 칸에 넣던
+// `no speech bubble in this panel`은 이미지 모델이 부정어를 버리고 `speech bubble` 토큰에 반응해
+// 표지·내레이션 컷에 가짜 말풍선과 깨진 글씨를 만들었다. 무대사 칸은 긍정 구도 문장만 쓰고,
+// 말풍선이 0개인 카드는 시리즈 `bubbleRule`·`COMIC_LETTERING_EN` 대신 전용 문장을 쓴다.
 
 // 한 페이지의 컷 배치 문구. 컷 수 = panels.length.
 const COMIC_LAYOUTS = {
@@ -2645,6 +2649,27 @@ function comicPeople(card) {
   return Math.max(1, Math.min(4, count));
 }
 
+// v99(2026-12-11) 무대사 컷 핫픽스: 이미지 모델은 부정어 `no`를 버리고 명사 토큰(`speech bubble`)에
+// 반응한다. v97까지 무대사 칸에 넣던 `no speech bubble in this panel` 때문에 표지·내레이션 컷에
+// 가짜 말풍선 3~4개와 깨진 글씨가 생겼다(성민 님 실기 `CM-MV-01-00`·`CM-MV-01-01`).
+// 이제 무대사 칸은 말풍선을 아예 언급하지 않고 긍정 표현만 쓴다 — 칸 문장과 카드 본문 모두
+// `speech bubble`·`bubble` 토큰 0건이고, `scripts/audit-comic-bubble.mjs`가 전수로 확인한다.
+const COMIC_SILENT_PANEL = "clean uncluttered composition, every face and hand clearly drawn, wide open empty space kept around the head and shoulders";
+
+// 말풍선이 하나도 없는 카드(무대사 카드)의 레터링 문장 — 굽는 글자가 있는 자리만 가리키고
+// 말풍선은 언급하지 않는다. 굽는 글자가 한 줄도 없으면 선화만 남긴다.
+function comicSilentLettering(card) {
+  const targets = new Set();
+  for (const panel of card.panels) {
+    if (panel.caption) targets.add("caption box");
+    if (panel.ui) targets.add("interface window");
+    if (panel.sfx) targets.add("hand-lettered sound effect");
+  }
+  const guard = "no Korean characters, no watermark, no signature";
+  if (!targets.size) return `clean crisp linework, every face and hand clearly drawn, clear calm background, ${guard}`;
+  return `crisp bold black comic sans-serif English lettering inside the ${[...targets].join(" and ")} only, every letter cleanly formed and easy to read, ${guard}`;
+}
+
 function comicPanelPrompt(panel) {
   const head = [`Panel ${panel.no}: ${[panel.shot, panel.angle].filter(Boolean).join(", ")}`, panel.action];
   if (panel.expression) head.push(`1.6::${panel.expression}::`);
@@ -2666,7 +2691,7 @@ function comicPanelPrompt(panel) {
       head.push(`1.6::one large roomy white oval speech bubble at the ${bubble.position}, wide white padding inside, the tail points toward the speaker's mouth${shape}${order}::`);
     });
   } else {
-    head.push("no speech bubble in this panel");
+    head.push(`1.4::${COMIC_SILENT_PANEL}::`);
   }
   if (panel.sfx) {
     head.push(`1.4::one small handwritten English sound effect at the ${panel.sfx.position}, away from every face::`);
@@ -2749,14 +2774,23 @@ function buildComicPrompt(card) {
   const cast = comicCast(card).map(member => `1.8::${card.dna?.[member.id] ?? member.dna}::,`);
   cast.push("1.9::every character keeps exactly the same face shape, hair and outfit in every panel, both eyes clearly visible, normal human ears::,");
 
-  const rules = [`1.7::${series.bubbleRule}::,`];
+  // v99: 말풍선이 하나도 없는 카드는 말풍선 규칙 줄 대신 긍정 구도 규칙을 쓴다(부정어 "no black thought
+  // bubbles"도 무대사 컷에 가짜 말풍선을 부른다). 문단 수는 그대로 6블록 규격을 지킨다.
+  const bubbleTotal = panels.reduce((sum, panel) => sum + comicPanelBubbles(panel).length, 0);
+  const rules = bubbleTotal
+    ? [`1.7::${series.bubbleRule}::,`]
+    : ["1.5::cinematic staging, open calm space kept around every face, the expressions telling the story::,"];
   if (panels.length > 1) {
     rules.push("1.7::the same camera height and distance across all panels, only the bodies, hands and props move::,");
   }
 
   const lettering = card.lettering === "post"
-    ? "1.6::no text anywhere in the illustration, speech bubbles left completely empty, no watermark, no signature::,"
-    : `1.6::${COMIC_LETTERING_EN}::,`;
+    ? bubbleTotal
+      ? "1.6::no text anywhere in the illustration, speech bubbles left completely empty, no watermark, no signature::,"
+      : "1.6::no text anywhere in the illustration, no Korean characters, no watermark, no signature::,"
+    : bubbleTotal
+      ? `1.6::${COMIC_LETTERING_EN}::,`
+      : `1.6::${comicSilentLettering(card)}::,`;
 
   // v97: 무대사 카드(Text 0줄)는 `Text:` 문단을 아예 두지 않는다. 빈 `Text: ` 줄이 남으면 안 된다.
   const textLines = comicTextBlock(card);

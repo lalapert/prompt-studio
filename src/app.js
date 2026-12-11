@@ -2764,6 +2764,11 @@ function renderComicCard(card) {
   const stats = card.stats ?? comicCardStats(card);
   const role = COMIC_ROLE_LABELS[card.pageRole] ?? card.pageRole;
   const pairs = comicDialoguePairs(card);
+  // v99: 무대사 컷은 프롬프트에 말풍선을 넣지 않는다(v97까지의 `no speech bubble in this panel`이
+  // 오히려 가짜 말풍선을 불렀다). 그래도 말풍선이 나오면 모델 네거티브로 빼도록 카드에서 안내한다.
+  const silentHint = stats.bubbles
+    ? stats.silent ? `무대사 ${stats.silent}칸 · 대사가 없는 칸은 프롬프트가 말풍선을 언급하지 않습니다.` : ""
+    : "말풍선 없는 카드 · 이 카드의 프롬프트는 말풍선을 언급하지 않습니다.";
   const lineHtml = pairs.map(pair => {
     // v97: 2줄 말풍선은 줄 단위 길이로 배지·경고를 본다(굽는 글자 1줄 기준).
     const lines = pair.en.split("\n");
@@ -2801,6 +2806,7 @@ function renderComicCard(card) {
         <span class="ml-auto text-[10px] text-slate-500">${stats.lines}/${stats.maxLines}줄 · 말풍선 ${stats.bubbles} · 무대사 ${stats.silent}칸</span>
       </div>
       <p class="rounded-lg border border-white/5 bg-surface-950/40 px-2 py-1 text-[10px] leading-relaxed text-slate-400">검수 · ${escapeHtml(card.review ?? "")}</p>
+      ${silentHint ? `<p class="rounded-lg border border-sky-400/15 bg-sky-500/5 px-2 py-1 text-[10px] leading-relaxed text-sky-200/80">${silentHint} 그래도 말풍선이 나오면 네거티브 프롬프트(또는 <code>--no</code>)에 <code>speech bubble, text bubble</code>을 넣어 주세요.</p>` : ""}
     </article>`;
 }
 
