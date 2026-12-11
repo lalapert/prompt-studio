@@ -2828,7 +2828,9 @@ function copyComicConti(cardId) {
   const card = comicCardById(cardId);
   if (!card) return;
   const head = `${card.id} · ${card.title} · ${card.template} ${card.panels.length}칸 · ${COMIC_ROLE_LABELS[card.pageRole] ?? card.pageRole}`;
-  const pairs = comicDialoguePairs(card).map(pair => `${pair.en} / ${pair.ko}`).join("\n");
+  // 2줄 대사는 한 줄 안에서 ` / `로 접어 어디까지가 영문·한글인지 보이게 한다(P3-4).
+  const flat = value => String(value ?? "").replace(/\n/g, " / ");
+  const pairs = comicDialoguePairs(card).map(pair => `${flat(pair.en)} / ${flat(pair.ko)}`).join("\n");
   const panels = card.panels.map(panel => {
     const bits = [`${panel.no}. ${panel.shot}/${panel.angle}`, panel.action, panel.expression];
     // v97: 2말풍선 컷은 말풍선마다 한 줄씩 남긴다(`02-07`·`04-02`·`05-03`).
