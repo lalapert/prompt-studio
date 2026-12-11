@@ -30,7 +30,9 @@ const CARD_FILES = [
   ['prompts-anime-v95.js', ['ANIME_V95_ADULT_WORKS', 'ANIME_V95_ROMANCE_WORKS']],
   ['prompts-anime-v96.js', ['ANIME_V96_WORKS', 'ANIME_V96_ADULT_WORKS']],
   // v102(2026-12-11): 원작 의상·스킨·전투씬 144장도 같은 정본 DNA·가드를 쓴다.
-  ['prompts-anime-v102.js', ['ANIME_V102_WORKS']]
+  ['prompts-anime-v102.js', ['ANIME_V102_WORKS']],
+  // v103(2026-12-12): 2배치 신규 6명 144장도 같다.
+  ['prompts-anime-v103.js', ['ANIME_V103_WORKS']]
 ];
 
 const cards = [];

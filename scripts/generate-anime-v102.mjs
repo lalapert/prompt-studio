@@ -76,7 +76,7 @@ const GAZES_V102 = [
   'rest on her own hands', 'lift past the camera', 'follow one slow horizontal line',
   'stay unreadable', 'find the open sky', 'settle out of sight',
   'travel slowly sideways', 'meet the viewer steadily', 'drop to her wrist',
-  'hold on a distant point', 'hold the empty street', 'rest where the light falls',
+  'hold on a distant point', 'hold a point far off', 'rest where the light falls',
   'flick aside and back', 'stay wide and clear', 'fix on the middle distance',
   'settle on the lens', 'drift down and away', 'hold level and calm'
 ];
@@ -164,6 +164,8 @@ const report = [];
 const tasks = [];
 
 for (const [identityKey, outfit] of Object.entries(ORIGINAL_OUTFITS)) {
+  // v103(2026-12-12)부터 같은 사전에 2배치가 들어간다. v102는 1배치만 생성한다.
+  if ((outfit.batch ?? 1) !== 1) continue;
   const look = IDENTITY[identityKey];
   if (!look) throw new Error(`정본 아이덴티티 없음: ${identityKey}`);
   const workTitle = outfit.work;
