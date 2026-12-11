@@ -4,7 +4,7 @@
 // MUSE_PROMPT_CATALOG를 동적으로 조회하므로 나중에 할당해도 보인다.
 // ID 규칙: MU-FIREFLY-001~100 / MU-FIREFLY-T001~050, MU-JADE-001~100 / MU-JADE-T001~050.
 // 카라애니메 완매 100장(19금) + 티징 50장(21차 배치). 완매 DNA 정본: scripts/data/anime-identity.mjs `ruan-mei` 항목 1048행 (muse-space 브랜치 c82a0d1, 텍스트만 읽어 확인 — 클론 코드는 실행하지 않음). MINOR_KEYS에 없음, DNA 보고서 §4 성인 53명 목록 포함, scripts/data/anime-v96-adult.mjs에 'ruan-mei' 성인 섹션 있음 — 성인 캐릭터 확인됨. 참고: tests/studio.test.mjs에는 'ruan-mei'가 아예 없어, 해당 파일의 성인 로스터는 v96 이전 시점의 부분 로스터로 보인다. 웹 교차 확인: 공식 확정 나이 없음, 팬 추정 일관되게 35-40세(wotpack 생물학적 ~35세, Charlie INTEL 35-40, progameguides 36), 전승 기반 가이드는 실제 나이 50-120세·외모 20대 후반/30대 초반으로 추정, 지니어스 클럽 #81·생명과학 전문가·시뮬레이션 우주 공동 개발·얼음/화합 5성·1.6 버전 데뷔. 학생·미성년 지정 없음. 불일치 1건(보고서에만 기록, 카드는 정본 DNA 준수): 팬덤 위키는 터쿼이즈 눈·터쿼이즈 줄무늬가 있는 긴 갈색 머리와 황금 DNA 헤어핀으로 그리나, 정본표는 민트그린 눈과 매화 장식으로 반쯤 고정한 긴 밤색 머리이다.
-// 카라애니메 경류 100장(19금) + 티징 50장(22차 배치). 경류 DNA 정본: scripts/data/anime-identity.mjs `jingliu` 항목 1059행 (muse-space 브랜치 d2865100, 텍스트만 읽어 확인 — 클론 코드는 실행하지 않음). MINOR_KEYS에 없음, DNA 보고서 §4 성인 53명 목록 포함, scripts/data/anime-v96-adult.mjs에 'jingliu' 성인 섹션 있음, tests/studio.test.mjs 성인 로스터 7604행에 ['붕괴: 스타레일', '경류', 'jingliu'] 있음 — 성인 캐릭터 확인됨. 웹 교차 확인: 공식 확정 나이 없음, 팬 추정 일관되게 1800세 이상(TheGamer·Prima Games·Charlie INTEL·esportstales — HSR 최고령 캐릭터, 창성 파괴 생존자, 구름 위 5전사 결성 당시 이미 천 살 가까이), wotpack 생물학적 나이 25-40세, progameguides 외형 30대 중후반, 전대 검수·구름 위 5전사 '무결의 섬광'·경원과 블레이드의 스승·얼음/파멸 5성·1.4 버전 데뷔·마각의 몸. 학생·미성년 지정 없음. 불일치 1건(보고서에만 기록, 카드는 정본 DNA 준수): 일부 팬아트는 찢어진 천 안대나 짧은 머리로 그리나, 정본표는 서리빛 눈꺼풀의 크림슨 눈과 허리를 넘는 긴 흰 머리이다.
+// 카라애니메 경류 100장(19금) + 티징 68장(22차 배치: 기존 가리기 티징 50장 + 암시 티징 18장 추가, T051~T068). 경류 DNA 정본: scripts/data/anime-identity.mjs `jingliu` 항목 1059행 (muse-space 브랜치 d2865100, 텍스트만 읽어 확인 — 클론 코드는 실행하지 않음). MINOR_KEYS에 없음, DNA 보고서 §4 성인 53명 목록 포함, scripts/data/anime-v96-adult.mjs에 'jingliu' 성인 섹션 있음, tests/studio.test.mjs 성인 로스터 7604행에 ['붕괴: 스타레일', '경류', 'jingliu'] 있음 — 성인 캐릭터 확인됨. 웹 교차 확인: 공식 확정 나이 없음, 팬 추정 일관되게 1800세 이상(TheGamer·Prima Games·Charlie INTEL·esportstales — HSR 최고령 캐릭터, 창성 파괴 생존자, 구름 위 5전사 결성 당시 이미 천 살 가까이), wotpack 생물학적 나이 25-40세, progameguides 외형 30대 중후반, 전대 검수·구름 위 5전사 '무결의 섬광'·경원과 블레이드의 스승·얼음/파멸 5성·1.4 버전 데뷔·마각의 몸. 학생·미성년 지정 없음. 불일치 1건(보고서에만 기록, 카드는 정본 DNA 준수): 일부 팬아트는 찢어진 천 안대나 짧은 머리로 그리나, 정본표는 서리빛 눈꺼풀의 크림슨 눈과 허리를 넘는 긴 흰 머리이다.
 MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
   {
     "id": "MU-FIREFLY-001",
@@ -9926,7 +9926,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
   },
   {
     "id": "MU-JINGLIU-T002",
-    "title": "뮤즈 경류 T02 · 여운·서리 낀 유리 실루엣 · LoRA 0.5",
+    "title": "뮤즈 경류 T02 · 욕조 뒷모습·로우앵글 · LoRA 0.5",
     "shot": "upper",
     "ratio": "2:3 (832×1248)",
     "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
@@ -9940,11 +9940,11 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
       "TEASE",
       "유혹구도"
     ],
-    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom the far side at eye level on a 50mm lens; the frame opens on the top of her long white hair and closes at a point just above her knees, the Cloud Knight training hall bench edge at her hip carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nA soft silhouette behind the frosted glass of the bathroom door, her long white hair falling loose over her bare shoulders, the shape of her body blurred by the steam, one hand pressed flat against the glass.\n\nHer mouth curves at one corner, her chin lifts with the wind, and her crimson eyes narrow the smallest amount.\n\nA Cloud Knight archive room at night, polished wooden floor, a rack of sealed scrolls on the wall, and a single ice blue paper lantern glowing in the corner.\n\nDim ice blue lamplight from the paper lantern, and the archive floor keeps a warm sheen. White and ice blue carry the frame, and her silver moon clasp catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom the far side at eye level on a 50mm lens; the frame opens on the top of her long white hair and closes at a point just above her knees, the Cloud Knight training hall bench edge at her hip carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe is seen from a low angle below, the camera looking up at her, She is seen from behind in the warm bath, clear water around her bare shoulders, a white towel draped over the rim beside her, her long white hair falling down her back.\n\nHer mouth curves at one corner, her chin lifts with the wind, and her crimson eyes narrow the smallest amount.\n\nA Cloud Knight archive room at night, polished wooden floor, a rack of sealed scrolls on the wall, and a single ice blue paper lantern glowing in the corner.\n\nDim ice blue lamplight from the paper lantern, and the archive floor keeps a warm sheen. White and ice blue carry the frame, and her silver moon clasp catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
   },
   {
     "id": "MU-JINGLIU-T003",
-    "title": "뮤즈 경류 T03 · 여운·흐트러진 시트 · LoRA 0.5",
+    "title": "뮤즈 경류 T03 · 욕조 뒷모습·클로즈업 · LoRA 0.5",
     "shot": "full",
     "ratio": "2:3 (832×1248)",
     "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
@@ -9958,7 +9958,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
       "TEASE",
       "유혹구도"
     ],
-    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom one side, three-quarter angle at eye level on a 50mm lens; the frame opens on the top of her long white hair and closes at her knees, the archive room pillar beside her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe lies on the rumpled white bed among tangled sheets, her dark blue sash and white robe tossed aside on the floor, her long white hair spread across the pillow, her cheeks flushed and her breathing still uneven.\n\nHer lips part on a breathless cry, her throat arches, and her eyes close.\n\nA Xianzhou Luofu rooftop garden late at night with a white stone railing, a glowing route sign on the wall, and the starfield laid out below.\n\nCool overhead tubes and one pale ice blue lamp at the far end. The table surface returns a pale ceiling strip. The frame holds white and crimson; her long white hair picks the brightest edge.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom one side, three-quarter angle at eye level on a 50mm lens; the frame opens on the top of her long white hair and closes at her knees, the archive room pillar beside her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe is framed in a close crop on her upper body and face, She is seen from behind in the warm bath, clear water around her bare shoulders, a white towel draped over the rim beside her, her long white hair falling down her back.\n\nHer lips part on a breathless cry, her throat arches, and her eyes close.\n\nA Xianzhou Luofu rooftop garden late at night with a white stone railing, a glowing route sign on the wall, and the starfield laid out below.\n\nCool overhead tubes and one pale ice blue lamp at the far end. The table surface returns a pale ceiling strip. The frame holds white and crimson; her long white hair picks the brightest edge.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
   },
   {
     "id": "MU-JINGLIU-T004",
@@ -9998,7 +9998,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
   },
   {
     "id": "MU-JINGLIU-T006",
-    "title": "뮤즈 경류 T06 · 여운·꽉 잡은 시트 · LoRA 0.5",
+    "title": "뮤즈 경류 T06 · 라텍스 뒷모습·어깨 너머 · LoRA 0.5",
     "shot": "upper",
     "ratio": "2:3 (832×1248)",
     "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
@@ -10012,7 +10012,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
       "TEASE",
       "유혹구도"
     ],
-    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom below at a steep low angle on a 24mm lens; the frame opens on her bare feet and closes at her chest, the carved bedpost behind her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nA close crop on her hand gripping the white bed sheet tight, her knuckles pale, the sheets twisted around her, her long white hair spilling over the pillow beside her flushed cheek.\n\nHer mouth rests in a calm half smile, her head tilts to one side, and her crimson eyes stay level and cold.\n\nA Cloud Knight training hall on the Xianzhou Luofu after midnight, a long wooden bench with stacked practice swords, an ice blue desk lamp, and a tall window over the starfield.\n\nA single cool ice blue lamp against a cold spill from the corridor, and the bench keeps a long pale smear. Ice blue and white carry the frame, and her silver moon clasp catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom below at a steep low angle on a 24mm lens; the frame opens on her bare feet and closes at her chest, the carved bedpost behind her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe is seen over one shoulder, her head turned back toward the camera, She is seen from behind in a glossy black latex suit, the tight material catching the light, her long white hair over one shoulder, one hand resting on her hip.\n\nHer mouth rests in a calm half smile, her head tilts to one side, and her crimson eyes stay level and cold.\n\nA Cloud Knight training hall on the Xianzhou Luofu after midnight, a long wooden bench with stacked practice swords, an ice blue desk lamp, and a tall window over the starfield.\n\nA single cool ice blue lamp against a cold spill from the corridor, and the bench keeps a long pale smear. Ice blue and white carry the frame, and her silver moon clasp catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
   },
   {
     "id": "MU-JINGLIU-T007",
@@ -10034,7 +10034,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
   },
   {
     "id": "MU-JINGLIU-T008",
-    "title": "뮤즈 경류 T08 · 여운·여운 · LoRA 0.5",
+    "title": "뮤즈 경류 T08 · 라텍스 뒷모습·클로즈업 · LoRA 0.5",
     "shot": "upper",
     "ratio": "2:3 (832×1248)",
     "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
@@ -10048,7 +10048,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
       "TEASE",
       "유혹구도"
     ],
-    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom directly above, top-down shot on a 35mm lens; the frame opens on her long white hair spread across the bed and closes at her knees, the white sheets beneath her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe sits on the edge of the bed with her long white hair loose and tangled, her cheeks flushed, her lips parted on a slow breath, her dark blue sash slipping from one shoulder.\n\nHer mouth holds a teasing smile, her chin lifts, and her crimson eyes narrow with quiet amusement.\n\nA Cloud Knight archive room at night, polished wooden floor, a rack of sealed scrolls on the wall, and a single ice blue paper lantern glowing in the corner.\n\nDim ice blue lamplight from the paper lantern, and the archive floor keeps a warm sheen. White and ice blue carry the frame, and her silver moon clasp catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom directly above, top-down shot on a 35mm lens; the frame opens on her long white hair spread across the bed and closes at her knees, the white sheets beneath her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe is framed in a close crop on her upper body and face, She is seen from behind in a glossy black latex suit, the tight material catching the light, her long white hair over one shoulder, one hand resting on her hip.\n\nHer mouth holds a teasing smile, her chin lifts, and her crimson eyes narrow with quiet amusement.\n\nA Cloud Knight archive room at night, polished wooden floor, a rack of sealed scrolls on the wall, and a single ice blue paper lantern glowing in the corner.\n\nDim ice blue lamplight from the paper lantern, and the archive floor keeps a warm sheen. White and ice blue carry the frame, and her silver moon clasp catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
   },
   {
     "id": "MU-JINGLIU-T009",
@@ -10070,7 +10070,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
   },
   {
     "id": "MU-JINGLIU-T010",
-    "title": "뮤즈 경류 T10 · 여운·반쯤 벗겨진 무릎 · LoRA 0.5",
+    "title": "뮤즈 경류 T10 · 라텍스 뒷모습·거울 앞 · LoRA 0.5",
     "shot": "upper",
     "ratio": "2:3 (832×1248)",
     "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
@@ -10084,7 +10084,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
       "TEASE",
       "유혹구도"
     ],
-    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nClose at eye level on an 85mm lens; the frame opens on the top of her long white hair and closes at her waist, the white garden pavilion chair beside her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe kneels on the bed with her white robe half slipped from her shoulders, her dark blue sash loose at her waist, her head bowed and her long white hair falling forward over her face.\n\nHer mouth curves in a slow satisfied smile, her chin rests low, and her crimson eyes stay half-lidded.\n\nA dim Xianzhou Luofu inn room with a rumpled white bed, a dark blue sash lying on the nightstand, and the curtains half drawn.\n\nSoft afternoon light across the rooftop stone, and the water tank throws a dull ice blue line. Ice blue and white set the palette, and her silver moon clasp keeps the one note.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nClose at eye level on an 85mm lens; the frame opens on the top of her long white hair and closes at her waist, the white garden pavilion chair beside her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe stands before the tall mirror, her reflection caught in the glass, She is seen from behind in a glossy black latex suit, the tight material catching the light, her long white hair over one shoulder, one hand resting on her hip.\n\nHer mouth curves in a slow satisfied smile, her chin rests low, and her crimson eyes stay half-lidded.\n\nA dim Xianzhou Luofu inn room with a rumpled white bed, a dark blue sash lying on the nightstand, and the curtains half drawn.\n\nSoft afternoon light across the rooftop stone, and the water tank throws a dull ice blue line. Ice blue and white set the palette, and her silver moon clasp keeps the one note.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
   },
   {
     "id": "MU-JINGLIU-T011",
@@ -10124,7 +10124,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
   },
   {
     "id": "MU-JINGLIU-T013",
-    "title": "뮤즈 경류 T13 · 여운·파트너의 손만 · LoRA 0.5",
+    "title": "뮤즈 경류 T13 · 경기 수영복·클로즈업 · LoRA 0.5",
     "shot": "full",
     "ratio": "2:3 (832×1248)",
     "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
@@ -10138,7 +10138,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
       "TEASE",
       "유혹구도"
     ],
-    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nA few paces away at eye level on a 28mm lens; the frame opens on the top of her long white hair and closes at her ankles, the Luofu rooftop railing behind her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe leans back against the bedpost, a man's hand resting on her waist at the edge of the frame, her long white hair loose, her crimson eyes half closed and her lips parted.\n\nHer lips tremble open, her head drops forward, and her crimson eyes lose focus.\n\nJingliu's quiet quarters on the Xianzhou Luofu at night, a low white sofa, a dark blue silk throw over the armrest, a tea set on the low table, and a tall bookshelf by the window.\n\nSoft morning daylight through the half-drawn curtains, and the white sofa keeps a pale glow. White and ice blue carry the frame, and her long white hair catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nA few paces away at eye level on a 28mm lens; the frame opens on the top of her long white hair and closes at her ankles, the Luofu rooftop railing behind her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe is framed in a close crop on her upper body and face, She stands in a dark competition swimsuit with pale ice blue side panels, one arm raised, water droplets running down her arm and shoulder.\n\nHer lips tremble open, her head drops forward, and her crimson eyes lose focus.\n\nJingliu's quiet quarters on the Xianzhou Luofu at night, a low white sofa, a dark blue silk throw over the armrest, a tea set on the low table, and a tall bookshelf by the window.\n\nSoft morning daylight through the half-drawn curtains, and the white sofa keeps a pale glow. White and ice blue carry the frame, and her long white hair catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
   },
   {
     "id": "MU-JINGLIU-T014",
@@ -10160,7 +10160,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
   },
   {
     "id": "MU-JINGLIU-T015",
-    "title": "뮤즈 경류 T15 · 여운·커튼 뒤 실루엣 · LoRA 0.5",
+    "title": "뮤즈 경류 T15 · 경기 수영복·거울 앞 · LoRA 0.5",
     "shot": "full",
     "ratio": "2:3 (832×1248)",
     "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
@@ -10174,7 +10174,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
       "TEASE",
       "유혹구도"
     ],
-    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom one side, three-quarter angle at eye level on a 50mm lens; the frame opens on the top of her long white hair and closes at her knees, the archive room pillar beside her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nA soft silhouette behind the half-drawn curtain, her long white hair and bare shoulders outlined against the light, the shape of her body swaying slowly behind the fabric.\n\nHer lips part on a breathless cry, her throat arches, and her eyes close.\n\nA Xianzhou Luofu rooftop garden late at night with a white stone railing, a glowing route sign on the wall, and the starfield laid out below.\n\nCool overhead tubes and one pale ice blue lamp at the far end. The table surface returns a pale ceiling strip. The frame holds white and crimson; her long white hair picks the brightest edge.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom one side, three-quarter angle at eye level on a 50mm lens; the frame opens on the top of her long white hair and closes at her knees, the archive room pillar beside her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe stands before the tall mirror, her reflection caught in the glass, She stands in a dark competition swimsuit with pale ice blue side panels, one arm raised, water droplets running down her arm and shoulder.\n\nHer lips part on a breathless cry, her throat arches, and her eyes close.\n\nA Xianzhou Luofu rooftop garden late at night with a white stone railing, a glowing route sign on the wall, and the starfield laid out below.\n\nCool overhead tubes and one pale ice blue lamp at the far end. The table surface returns a pale ceiling strip. The frame holds white and crimson; her long white hair picks the brightest edge.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
   },
   {
     "id": "MU-JINGLIU-T016",
@@ -10196,7 +10196,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
   },
   {
     "id": "MU-JINGLIU-T017",
-    "title": "뮤즈 경류 T17 · 여운·바닥에 흩어진 옷 · LoRA 0.5",
+    "title": "뮤즈 경류 T17 · 옷 갈아입기 뒷모습·로우앵글 · LoRA 0.5",
     "shot": "full",
     "ratio": "2:3 (832×1248)",
     "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
@@ -10210,7 +10210,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
       "TEASE",
       "유혹구도"
     ],
-    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom behind, rear three-quarter angle at eye level on an 85mm lens; the frame opens on the top of her long white hair and closes at her calves, the garden pavilion doorway behind her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe stands barefoot on the wooden floor in a half-open white robe, her dark blue sash and the rest of her clothes scattered across the floor behind her, her cheeks flushed.\n\nHer lips press together then part, her head turns away, and her eyes glance back over her shoulder.\n\nA late-night Xianzhou Luofu tea house with a long white counter, hanging ice blue lanterns, rows of small cups, and a narrow table lit by one lamp.\n\nLow lamplight from the bedside lamp, and the rumpled sheets keep a soft glow. White and ice blue carry the frame, and her long white hair catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom behind, rear three-quarter angle at eye level on an 85mm lens; the frame opens on the top of her long white hair and closes at her calves, the garden pavilion doorway behind her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe is seen from a low angle below, the camera looking up at her, She is seen from behind in front of the open wardrobe, a black lace bra held in one hand, her bare back to the camera, a black skirt at her waist.\n\nHer lips press together then part, her head turns away, and her eyes glance back over her shoulder.\n\nA late-night Xianzhou Luofu tea house with a long white counter, hanging ice blue lanterns, rows of small cups, and a narrow table lit by one lamp.\n\nLow lamplight from the bedside lamp, and the rumpled sheets keep a soft glow. White and ice blue carry the frame, and her long white hair catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
   },
   {
     "id": "MU-JINGLIU-T018",
@@ -10250,7 +10250,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
   },
   {
     "id": "MU-JINGLIU-T020",
-    "title": "뮤즈 경류 T20 · 여운·시트에 가려진 몸 · LoRA 0.5",
+    "title": "뮤즈 경류 T20 · 옷 갈아입기 뒷모습·거울 앞 · LoRA 0.5",
     "shot": "upper",
     "ratio": "2:3 (832×1248)",
     "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
@@ -10264,7 +10264,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
       "TEASE",
       "유혹구도"
     ],
-    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom directly above, top-down shot on a 35mm lens; the frame opens on her long white hair spread across the bed and closes at her knees, the white sheets beneath her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe lies under the white sheet pulled up to her chest, her bare shoulders visible above it, her long white hair loose across the pillow, her crimson eyes looking up with a drowsy smile.\n\nHer mouth holds a teasing smile, her chin lifts, and her crimson eyes narrow with quiet amusement.\n\nA Cloud Knight archive room at night, polished wooden floor, a rack of sealed scrolls on the wall, and a single ice blue paper lantern glowing in the corner.\n\nDim ice blue lamplight from the paper lantern, and the archive floor keeps a warm sheen. White and ice blue carry the frame, and her silver moon clasp catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom directly above, top-down shot on a 35mm lens; the frame opens on her long white hair spread across the bed and closes at her knees, the white sheets beneath her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe stands before the tall mirror, her reflection caught in the glass, She is seen from behind in front of the open wardrobe, a black lace bra held in one hand, her bare back to the camera, a black skirt at her waist.\n\nHer mouth holds a teasing smile, her chin lifts, and her crimson eyes narrow with quiet amusement.\n\nA Cloud Knight archive room at night, polished wooden floor, a rack of sealed scrolls on the wall, and a single ice blue paper lantern glowing in the corner.\n\nDim ice blue lamplight from the paper lantern, and the archive floor keeps a warm sheen. White and ice blue carry the frame, and her silver moon clasp catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
   },
   {
     "id": "MU-JINGLIU-T021",
@@ -10286,7 +10286,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
   },
   {
     "id": "MU-JINGLIU-T022",
-    "title": "뮤즈 경류 T22 · 여운·거울 앞 여운 · LoRA 0.5",
+    "title": "뮤즈 경류 T22 · 자전거 뒷모습·로우앵글 · LoRA 0.5",
     "shot": "upper",
     "ratio": "2:3 (832×1248)",
     "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
@@ -10300,7 +10300,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
       "TEASE",
       "유혹구도"
     ],
-    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nClose at eye level on an 85mm lens; the frame opens on the top of her long white hair and closes at her waist, the white garden pavilion chair beside her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe stands before the tall mirror with her robe half open, her long white hair tangled, her cheeks flushed, studying her own reflection with a slow satisfied smile.\n\nHer mouth curves in a slow satisfied smile, her chin rests low, and her crimson eyes stay half-lidded.\n\nA dim Xianzhou Luofu inn room with a rumpled white bed, a dark blue sash lying on the nightstand, and the curtains half drawn.\n\nSoft afternoon light across the rooftop stone, and the water tank throws a dull ice blue line. Ice blue and white set the palette, and her silver moon clasp keeps the one note.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nClose at eye level on an 85mm lens; the frame opens on the top of her long white hair and closes at her waist, the white garden pavilion chair beside her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe is seen from a low angle below, the camera looking up at her, She is seen from behind on a red bicycle, a white and black sports shirt and dark cycling shorts, her long white hair tucked under a small cap.\n\nHer mouth curves in a slow satisfied smile, her chin rests low, and her crimson eyes stay half-lidded.\n\nA dim Xianzhou Luofu inn room with a rumpled white bed, a dark blue sash lying on the nightstand, and the curtains half drawn.\n\nSoft afternoon light across the rooftop stone, and the water tank throws a dull ice blue line. Ice blue and white set the palette, and her silver moon clasp keeps the one note.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
   },
   {
     "id": "MU-JINGLIU-T023",
@@ -10340,7 +10340,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
   },
   {
     "id": "MU-JINGLIU-T025",
-    "title": "뮤즈 경류 T25 · 여운·문간 실루엣 · LoRA 0.5",
+    "title": "뮤즈 경류 T25 · 자전거 뒷모습·거울 앞 · LoRA 0.5",
     "shot": "full",
     "ratio": "2:3 (832×1248)",
     "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
@@ -10354,7 +10354,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
       "TEASE",
       "유혹구도"
     ],
-    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nA few paces away at eye level on a 28mm lens; the frame opens on the top of her long white hair and closes at her ankles, the Luofu rooftop railing behind her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nA man's silhouette fills the doorway behind her as she turns back over one shoulder, her white robe slipping from one shoulder, her long white hair falling over her bare back.\n\nHer lips tremble open, her head drops forward, and her crimson eyes lose focus.\n\nJingliu's quiet quarters on the Xianzhou Luofu at night, a low white sofa, a dark blue silk throw over the armrest, a tea set on the low table, and a tall bookshelf by the window.\n\nSoft morning daylight through the half-drawn curtains, and the white sofa keeps a pale glow. White and ice blue carry the frame, and her long white hair catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nA few paces away at eye level on a 28mm lens; the frame opens on the top of her long white hair and closes at her ankles, the Luofu rooftop railing behind her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe stands before the tall mirror, her reflection caught in the glass, She is seen from behind on a red bicycle, a white and black sports shirt and dark cycling shorts, her long white hair tucked under a small cap.\n\nHer lips tremble open, her head drops forward, and her crimson eyes lose focus.\n\nJingliu's quiet quarters on the Xianzhou Luofu at night, a low white sofa, a dark blue silk throw over the armrest, a tea set on the low table, and a tall bookshelf by the window.\n\nSoft morning daylight through the half-drawn curtains, and the white sofa keeps a pale glow. White and ice blue carry the frame, and her long white hair catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
   },
   {
     "id": "MU-JINGLIU-T026",
@@ -10394,7 +10394,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
   },
   {
     "id": "MU-JINGLIU-T028",
-    "title": "뮤즈 경류 T28 · 여운·흐트러진 머리와 숨소리 · LoRA 0.5",
+    "title": "뮤즈 경류 T28 · 얼굴 클로즈업·클로즈업 · LoRA 0.5",
     "shot": "upper",
     "ratio": "2:3 (832×1248)",
     "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
@@ -10408,7 +10408,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
       "TEASE",
       "유혹구도"
     ],
-    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom behind and below, low rear angle on a 35mm lens; the frame opens on her calves and closes at her shoulders, the dark archive cabinet behind her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nA close crop on her face, her long white hair tangled and loose, her cheeks flushed, her lips parted on a slow uneven breath, her crimson eyes half-lidded.\n\nHer mouth opens in a silent moan, her eyes squeeze shut, and her head falls back.\n\nA dim Xianzhou Luofu inn room with a rumpled white bed, a dark blue sash lying on the nightstand, and the curtains half drawn.\n\nSoft afternoon light across the rooftop stone, and the water tank throws a dull ice blue line. Ice blue and white set the palette, and her silver moon clasp keeps the one note.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom behind and below, low rear angle on a 35mm lens; the frame opens on her calves and closes at her shoulders, the dark archive cabinet behind her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe is framed in a close crop on her upper body and face, A close crop on her face, crimson eyes looking up, a large dark can held close in the foreground, her cheeks flushed.\n\nHer mouth opens in a silent moan, her eyes squeeze shut, and her head falls back.\n\nA dim Xianzhou Luofu inn room with a rumpled white bed, a dark blue sash lying on the nightstand, and the curtains half drawn.\n\nSoft afternoon light across the rooftop stone, and the water tank throws a dull ice blue line. Ice blue and white set the palette, and her silver moon clasp keeps the one note.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
   },
   {
     "id": "MU-JINGLIU-T029",
@@ -10430,7 +10430,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
   },
   {
     "id": "MU-JINGLIU-T030",
-    "title": "뮤즈 경류 T30 · 여운·파트너의 어깨에 손 · LoRA 0.5",
+    "title": "뮤즈 경류 T30 · 얼굴 클로즈업·거울 앞 · LoRA 0.5",
     "shot": "upper",
     "ratio": "2:3 (832×1248)",
     "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
@@ -10444,7 +10444,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
       "TEASE",
       "유혹구도"
     ],
-    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom below at a steep low angle on a 24mm lens; the frame opens on her bare feet and closes at her chest, the carved bedpost behind her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe kneels on the bed facing the camera, one hand resting on a man's bare shoulder at the edge of the frame, her robe half open, her head tilted back.\n\nHer mouth rests in a calm half smile, her head tilts to one side, and her crimson eyes stay level and cold.\n\nA Cloud Knight training hall on the Xianzhou Luofu after midnight, a long wooden bench with stacked practice swords, an ice blue desk lamp, and a tall window over the starfield.\n\nA single cool ice blue lamp against a cold spill from the corridor, and the bench keeps a long pale smear. Ice blue and white carry the frame, and her silver moon clasp catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom below at a steep low angle on a 24mm lens; the frame opens on her bare feet and closes at her chest, the carved bedpost behind her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe stands before the tall mirror, her reflection caught in the glass, A close crop on her face, crimson eyes looking up, a large dark can held close in the foreground, her cheeks flushed.\n\nHer mouth rests in a calm half smile, her head tilts to one side, and her crimson eyes stay level and cold.\n\nA Cloud Knight training hall on the Xianzhou Luofu after midnight, a long wooden bench with stacked practice swords, an ice blue desk lamp, and a tall window over the starfield.\n\nA single cool ice blue lamp against a cold spill from the corridor, and the bench keeps a long pale smear. Ice blue and white carry the frame, and her silver moon clasp catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
   },
   {
     "id": "MU-JINGLIU-T031",
@@ -10484,7 +10484,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
   },
   {
     "id": "MU-JINGLIU-T033",
-    "title": "뮤즈 경류 T33 · 여운·김 서린 거울 실루엣 · LoRA 0.5",
+    "title": "뮤즈 경류 T33 · 서핑보드 가리기·클로즈업 · LoRA 0.5",
     "shot": "full",
     "ratio": "2:3 (832×1248)",
     "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
@@ -10498,7 +10498,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
       "TEASE",
       "유혹구도"
     ],
-    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom above and one side, high three-quarter angle on a 50mm lens; the frame opens on the top of her long white hair and closes at her thighs, the dark wooden floor beneath her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nA soft silhouette behind the steamed bathroom mirror, her long white hair and bare shoulders blurred by the fog, one hand wiping a clear patch in the glass.\n\nHer lips part in a soft gasp, her head tilts back, and her crimson eyes half close.\n\nA Xianzhou Luofu rooftop garden late at night with a white stone railing, a glowing route sign on the wall, and the starfield laid out below.\n\nCool overhead tubes and one pale ice blue lamp at the far end. The table surface returns a pale ceiling strip. The frame holds white and crimson; her long white hair picks the brightest edge.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom above and one side, high three-quarter angle on a 50mm lens; the frame opens on the top of her long white hair and closes at her thighs, the dark wooden floor beneath her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe is framed in a close crop on her upper body and face, She stands on the beach holding a tall surfboard upright in front of her body, her bare shoulders and legs visible at the edges of the board.\n\nHer lips part in a soft gasp, her head tilts back, and her crimson eyes half close.\n\nA Xianzhou Luofu rooftop garden late at night with a white stone railing, a glowing route sign on the wall, and the starfield laid out below.\n\nCool overhead tubes and one pale ice blue lamp at the far end. The table surface returns a pale ceiling strip. The frame holds white and crimson; her long white hair picks the brightest edge.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
   },
   {
     "id": "MU-JINGLIU-T034",
@@ -10538,7 +10538,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
   },
   {
     "id": "MU-JINGLIU-T036",
-    "title": "뮤즈 경류 T36 · 여운·빈자리 남은 침대 · LoRA 0.5",
+    "title": "뮤즈 경류 T36 · 라운저 비키니·어깨 너머 · LoRA 0.5",
     "shot": "upper",
     "ratio": "2:3 (832×1248)",
     "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
@@ -10552,7 +10552,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
       "TEASE",
       "유혹구도"
     ],
-    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom above, high-angle shot on a 50mm lens; the frame opens on the top of her long white hair and closes at her hips, the polished training hall floor beneath her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe lies stretched out on the rumpled bed, the sheets twisted around her legs, the other side of the bed still warm and empty, her long white hair spread across the pillow.\n\nHer mouth holds a cold level line, her chin stays level, and her crimson eyes look straight down the lens.\n\nA Cloud Knight training hall on the Xianzhou Luofu after midnight, a long wooden bench with stacked practice swords, an ice blue desk lamp, and a tall window over the starfield.\n\nA single cool ice blue lamp against a cold spill from the corridor, and the bench keeps a long pale smear. Ice blue and white carry the frame, and her silver moon clasp catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom above, high-angle shot on a 50mm lens; the frame opens on the top of her long white hair and closes at her hips, the polished training hall floor beneath her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe is seen over one shoulder, her head turned back toward the camera, She reclines on a beach lounger in a black bikini top, a wide-brimmed hat with an ice blue flower shading her face, her legs stretched out and crossed at the ankles.\n\nHer mouth holds a cold level line, her chin stays level, and her crimson eyes look straight down the lens.\n\nA Cloud Knight training hall on the Xianzhou Luofu after midnight, a long wooden bench with stacked practice swords, an ice blue desk lamp, and a tall window over the starfield.\n\nA single cool ice blue lamp against a cold spill from the corridor, and the bench keeps a long pale smear. Ice blue and white carry the frame, and her silver moon clasp catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
   },
   {
     "id": "MU-JINGLIU-T037",
@@ -10574,7 +10574,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
   },
   {
     "id": "MU-JINGLIU-T038",
-    "title": "뮤즈 경류 T38 · 여운·풀린 허리띠 · LoRA 0.5",
+    "title": "뮤즈 경류 T38 · 라운저 비키니·클로즈업 · LoRA 0.5",
     "shot": "upper",
     "ratio": "2:3 (832×1248)",
     "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
@@ -10588,7 +10588,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
       "TEASE",
       "유혹구도"
     ],
-    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom the far side at eye level on a 50mm lens; the frame opens on the top of her long white hair and closes at a point just above her knees, the Cloud Knight training hall bench edge at her hip carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe stands with her dark blue sash undone and hanging loose, her white robe open at the front, one hand holding the fabric closed at her chest, her cheeks flushed.\n\nHer mouth curves at one corner, her chin lifts with the wind, and her crimson eyes narrow the smallest amount.\n\nA Cloud Knight archive room at night, polished wooden floor, a rack of sealed scrolls on the wall, and a single ice blue paper lantern glowing in the corner.\n\nDim ice blue lamplight from the paper lantern, and the archive floor keeps a warm sheen. White and ice blue carry the frame, and her silver moon clasp catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom the far side at eye level on a 50mm lens; the frame opens on the top of her long white hair and closes at a point just above her knees, the Cloud Knight training hall bench edge at her hip carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe is framed in a close crop on her upper body and face, She reclines on a beach lounger in a black bikini top, a wide-brimmed hat with an ice blue flower shading her face, her legs stretched out and crossed at the ankles.\n\nHer mouth curves at one corner, her chin lifts with the wind, and her crimson eyes narrow the smallest amount.\n\nA Cloud Knight archive room at night, polished wooden floor, a rack of sealed scrolls on the wall, and a single ice blue paper lantern glowing in the corner.\n\nDim ice blue lamplight from the paper lantern, and the archive floor keeps a warm sheen. White and ice blue carry the frame, and her silver moon clasp catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
   },
   {
     "id": "MU-JINGLIU-T039",
@@ -10628,7 +10628,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
   },
   {
     "id": "MU-JINGLIU-T041",
-    "title": "뮤즈 경류 T41 · 여운·고개 숙인 무릎 · LoRA 0.5",
+    "title": "뮤즈 경류 T41 · 책으로 가리기·어깨 너머 · LoRA 0.5",
     "shot": "full",
     "ratio": "2:3 (832×1248)",
     "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
@@ -10642,7 +10642,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
       "TEASE",
       "유혹구도"
     ],
-    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom behind, rear three-quarter angle at eye level on an 85mm lens; the frame opens on the top of her long white hair and closes at her calves, the garden pavilion doorway behind her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe kneels on the white bed with her head bowed, her long white hair falling forward like a curtain, her robe half slipped from her shoulders, her breathing slow and uneven.\n\nHer lips press together then part, her head turns away, and her eyes glance back over her shoulder.\n\nA late-night Xianzhou Luofu tea house with a long white counter, hanging ice blue lanterns, rows of small cups, and a narrow table lit by one lamp.\n\nLow lamplight from the bedside lamp, and the rumpled sheets keep a soft glow. White and ice blue carry the frame, and her long white hair catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom behind, rear three-quarter angle at eye level on an 85mm lens; the frame opens on the top of her long white hair and closes at her calves, the garden pavilion doorway behind her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe is seen over one shoulder, her head turned back toward the camera, She reclines on the bed in a black lace bra, a thick book held low over her stomach, her bare shoulders and legs visible around it.\n\nHer lips press together then part, her head turns away, and her eyes glance back over her shoulder.\n\nA late-night Xianzhou Luofu tea house with a long white counter, hanging ice blue lanterns, rows of small cups, and a narrow table lit by one lamp.\n\nLow lamplight from the bedside lamp, and the rumpled sheets keep a soft glow. White and ice blue carry the frame, and her long white hair catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
   },
   {
     "id": "MU-JINGLIU-T042",
@@ -10700,7 +10700,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
   },
   {
     "id": "MU-JINGLIU-T045",
-    "title": "뮤즈 경류 T45 · 여운·허리에 닿은 손 · LoRA 0.5",
+    "title": "뮤즈 경류 T45 · 책으로 가리기·거울 앞 · LoRA 0.5",
     "shot": "full",
     "ratio": "2:3 (832×1248)",
     "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
@@ -10714,7 +10714,7 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
       "TEASE",
       "유혹구도"
     ],
-    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom above and one side, high three-quarter angle on a 50mm lens; the frame opens on the top of her long white hair and closes at her thighs, the dark wooden floor beneath her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe leans forward over the bed, a man's hand resting on the small of her back at the edge of the frame, her long white hair falling over one shoulder, her lips parted.\n\nHer lips part in a soft gasp, her head tilts back, and her crimson eyes half close.\n\nA Xianzhou Luofu rooftop garden late at night with a white stone railing, a glowing route sign on the wall, and the starfield laid out below.\n\nCool overhead tubes and one pale ice blue lamp at the far end. The table surface returns a pale ceiling strip. The frame holds white and crimson; her long white hair picks the brightest edge.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom above and one side, high three-quarter angle on a 50mm lens; the frame opens on the top of her long white hair and closes at her thighs, the dark wooden floor beneath her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe stands before the tall mirror, her reflection caught in the glass, She reclines on the bed in a black lace bra, a thick book held low over her stomach, her bare shoulders and legs visible around it.\n\nHer lips part in a soft gasp, her head tilts back, and her crimson eyes half close.\n\nA Xianzhou Luofu rooftop garden late at night with a white stone railing, a glowing route sign on the wall, and the starfield laid out below.\n\nCool overhead tubes and one pale ice blue lamp at the far end. The table surface returns a pale ceiling strip. The frame holds white and crimson; her long white hair picks the brightest edge.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
   },
   {
     "id": "MU-JINGLIU-T046",
@@ -10805,5 +10805,329 @@ MUSE_PROMPT_CATALOG["anime"]["work:붕괴: 스타레일"] = [
       "유혹구도"
     ],
     "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom the far side at eye level on a 50mm lens; the frame opens on the top of her long white hair and closes at a point just above her knees, the Cloud Knight training hall bench edge at her hip carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe stands before the tall mirror, her reflection caught in the glass, She stands on the beach in an ice blue bikini, her arms crossed tightly over her chest, water droplets on her shoulders, her long white hair blowing in the sea wind.\n\nHer mouth curves at one corner, her chin lifts with the wind, and her crimson eyes narrow the smallest amount.\n\nA Cloud Knight archive room at night, polished wooden floor, a rack of sealed scrolls on the wall, and a single ice blue paper lantern glowing in the corner.\n\nDim ice blue lamplight from the paper lantern, and the archive floor keeps a warm sheen. White and ice blue carry the frame, and her silver moon clasp catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+  },
+  {
+    "id": "MU-JINGLIU-T051",
+    "title": "뮤즈 경류 T51 · 여운·서리 낀 유리 실루엣 · LoRA 0.5",
+    "shot": "upper",
+    "ratio": "2:3 (832×1248)",
+    "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
+    "category": "티징",
+    "characterKey": "jingliu",
+    "tags": [
+      "카라 애니메",
+      "경류",
+      "뮤즈",
+      "L4",
+      "TEASE",
+      "유혹구도"
+    ],
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom the far side at eye level on a 50mm lens; the frame opens on the top of her long white hair and closes at a point just above her knees, the Cloud Knight training hall bench edge at her hip carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nA soft silhouette behind the frosted glass of the bathroom door, her long white hair falling loose over her bare shoulders, the shape of her body blurred by the steam, one hand pressed flat against the glass.\n\nHer mouth curves at one corner, her chin lifts with the wind, and her crimson eyes narrow the smallest amount.\n\nA Cloud Knight archive room at night, polished wooden floor, a rack of sealed scrolls on the wall, and a single ice blue paper lantern glowing in the corner.\n\nDim ice blue lamplight from the paper lantern, and the archive floor keeps a warm sheen. White and ice blue carry the frame, and her silver moon clasp catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+  },
+  {
+    "id": "MU-JINGLIU-T052",
+    "title": "뮤즈 경류 T52 · 여운·흐트러진 시트 · LoRA 0.5",
+    "shot": "full",
+    "ratio": "2:3 (832×1248)",
+    "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
+    "category": "티징",
+    "characterKey": "jingliu",
+    "tags": [
+      "카라 애니메",
+      "경류",
+      "뮤즈",
+      "L4",
+      "TEASE",
+      "유혹구도"
+    ],
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom one side, three-quarter angle at eye level on a 50mm lens; the frame opens on the top of her long white hair and closes at her knees, the archive room pillar beside her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe lies on the rumpled white bed among tangled sheets, her dark blue sash and white robe tossed aside on the floor, her long white hair spread across the pillow, her cheeks flushed and her breathing still uneven.\n\nHer lips part on a breathless cry, her throat arches, and her eyes close.\n\nA Xianzhou Luofu rooftop garden late at night with a white stone railing, a glowing route sign on the wall, and the starfield laid out below.\n\nCool overhead tubes and one pale ice blue lamp at the far end. The table surface returns a pale ceiling strip. The frame holds white and crimson; her long white hair picks the brightest edge.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+  },
+  {
+    "id": "MU-JINGLIU-T053",
+    "title": "뮤즈 경류 T53 · 여운·꽉 잡은 시트 · LoRA 0.5",
+    "shot": "upper",
+    "ratio": "2:3 (832×1248)",
+    "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
+    "category": "티징",
+    "characterKey": "jingliu",
+    "tags": [
+      "카라 애니메",
+      "경류",
+      "뮤즈",
+      "L4",
+      "TEASE",
+      "유혹구도"
+    ],
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom below at a steep low angle on a 24mm lens; the frame opens on her bare feet and closes at her chest, the carved bedpost behind her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nA close crop on her hand gripping the white bed sheet tight, her knuckles pale, the sheets twisted around her, her long white hair spilling over the pillow beside her flushed cheek.\n\nHer mouth rests in a calm half smile, her head tilts to one side, and her crimson eyes stay level and cold.\n\nA Cloud Knight training hall on the Xianzhou Luofu after midnight, a long wooden bench with stacked practice swords, an ice blue desk lamp, and a tall window over the starfield.\n\nA single cool ice blue lamp against a cold spill from the corridor, and the bench keeps a long pale smear. Ice blue and white carry the frame, and her silver moon clasp catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+  },
+  {
+    "id": "MU-JINGLIU-T054",
+    "title": "뮤즈 경류 T54 · 여운·여운 · LoRA 0.5",
+    "shot": "upper",
+    "ratio": "2:3 (832×1248)",
+    "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
+    "category": "티징",
+    "characterKey": "jingliu",
+    "tags": [
+      "카라 애니메",
+      "경류",
+      "뮤즈",
+      "L4",
+      "TEASE",
+      "유혹구도"
+    ],
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom directly above, top-down shot on a 35mm lens; the frame opens on her long white hair spread across the bed and closes at her knees, the white sheets beneath her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe sits on the edge of the bed with her long white hair loose and tangled, her cheeks flushed, her lips parted on a slow breath, her dark blue sash slipping from one shoulder.\n\nHer mouth holds a teasing smile, her chin lifts, and her crimson eyes narrow with quiet amusement.\n\nA Cloud Knight archive room at night, polished wooden floor, a rack of sealed scrolls on the wall, and a single ice blue paper lantern glowing in the corner.\n\nDim ice blue lamplight from the paper lantern, and the archive floor keeps a warm sheen. White and ice blue carry the frame, and her silver moon clasp catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+  },
+  {
+    "id": "MU-JINGLIU-T055",
+    "title": "뮤즈 경류 T55 · 여운·반쯤 벗겨진 무릎 · LoRA 0.5",
+    "shot": "upper",
+    "ratio": "2:3 (832×1248)",
+    "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
+    "category": "티징",
+    "characterKey": "jingliu",
+    "tags": [
+      "카라 애니메",
+      "경류",
+      "뮤즈",
+      "L4",
+      "TEASE",
+      "유혹구도"
+    ],
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nClose at eye level on an 85mm lens; the frame opens on the top of her long white hair and closes at her waist, the white garden pavilion chair beside her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe kneels on the bed with her white robe half slipped from her shoulders, her dark blue sash loose at her waist, her head bowed and her long white hair falling forward over her face.\n\nHer mouth curves in a slow satisfied smile, her chin rests low, and her crimson eyes stay half-lidded.\n\nA dim Xianzhou Luofu inn room with a rumpled white bed, a dark blue sash lying on the nightstand, and the curtains half drawn.\n\nSoft afternoon light across the rooftop stone, and the water tank throws a dull ice blue line. Ice blue and white set the palette, and her silver moon clasp keeps the one note.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+  },
+  {
+    "id": "MU-JINGLIU-T056",
+    "title": "뮤즈 경류 T56 · 여운·파트너의 손만 · LoRA 0.5",
+    "shot": "full",
+    "ratio": "2:3 (832×1248)",
+    "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
+    "category": "티징",
+    "characterKey": "jingliu",
+    "tags": [
+      "카라 애니메",
+      "경류",
+      "뮤즈",
+      "L4",
+      "TEASE",
+      "유혹구도"
+    ],
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nA few paces away at eye level on a 28mm lens; the frame opens on the top of her long white hair and closes at her ankles, the Luofu rooftop railing behind her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe leans back against the bedpost, a man's hand resting on her waist at the edge of the frame, her long white hair loose, her crimson eyes half closed and her lips parted.\n\nHer lips tremble open, her head drops forward, and her crimson eyes lose focus.\n\nJingliu's quiet quarters on the Xianzhou Luofu at night, a low white sofa, a dark blue silk throw over the armrest, a tea set on the low table, and a tall bookshelf by the window.\n\nSoft morning daylight through the half-drawn curtains, and the white sofa keeps a pale glow. White and ice blue carry the frame, and her long white hair catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+  },
+  {
+    "id": "MU-JINGLIU-T057",
+    "title": "뮤즈 경류 T57 · 여운·커튼 뒤 실루엣 · LoRA 0.5",
+    "shot": "full",
+    "ratio": "2:3 (832×1248)",
+    "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
+    "category": "티징",
+    "characterKey": "jingliu",
+    "tags": [
+      "카라 애니메",
+      "경류",
+      "뮤즈",
+      "L4",
+      "TEASE",
+      "유혹구도"
+    ],
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom one side, three-quarter angle at eye level on a 50mm lens; the frame opens on the top of her long white hair and closes at her knees, the archive room pillar beside her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nA soft silhouette behind the half-drawn curtain, her long white hair and bare shoulders outlined against the light, the shape of her body swaying slowly behind the fabric.\n\nHer lips part on a breathless cry, her throat arches, and her eyes close.\n\nA Xianzhou Luofu rooftop garden late at night with a white stone railing, a glowing route sign on the wall, and the starfield laid out below.\n\nCool overhead tubes and one pale ice blue lamp at the far end. The table surface returns a pale ceiling strip. The frame holds white and crimson; her long white hair picks the brightest edge.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+  },
+  {
+    "id": "MU-JINGLIU-T058",
+    "title": "뮤즈 경류 T58 · 여운·바닥에 흩어진 옷 · LoRA 0.5",
+    "shot": "full",
+    "ratio": "2:3 (832×1248)",
+    "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
+    "category": "티징",
+    "characterKey": "jingliu",
+    "tags": [
+      "카라 애니메",
+      "경류",
+      "뮤즈",
+      "L4",
+      "TEASE",
+      "유혹구도"
+    ],
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom behind, rear three-quarter angle at eye level on an 85mm lens; the frame opens on the top of her long white hair and closes at her calves, the garden pavilion doorway behind her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe stands barefoot on the wooden floor in a half-open white robe, her dark blue sash and the rest of her clothes scattered across the floor behind her, her cheeks flushed.\n\nHer lips press together then part, her head turns away, and her eyes glance back over her shoulder.\n\nA late-night Xianzhou Luofu tea house with a long white counter, hanging ice blue lanterns, rows of small cups, and a narrow table lit by one lamp.\n\nLow lamplight from the bedside lamp, and the rumpled sheets keep a soft glow. White and ice blue carry the frame, and her long white hair catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+  },
+  {
+    "id": "MU-JINGLIU-T059",
+    "title": "뮤즈 경류 T59 · 여운·시트에 가려진 몸 · LoRA 0.5",
+    "shot": "upper",
+    "ratio": "2:3 (832×1248)",
+    "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
+    "category": "티징",
+    "characterKey": "jingliu",
+    "tags": [
+      "카라 애니메",
+      "경류",
+      "뮤즈",
+      "L4",
+      "TEASE",
+      "유혹구도"
+    ],
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom directly above, top-down shot on a 35mm lens; the frame opens on her long white hair spread across the bed and closes at her knees, the white sheets beneath her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe lies under the white sheet pulled up to her chest, her bare shoulders visible above it, her long white hair loose across the pillow, her crimson eyes looking up with a drowsy smile.\n\nHer mouth holds a teasing smile, her chin lifts, and her crimson eyes narrow with quiet amusement.\n\nA Cloud Knight archive room at night, polished wooden floor, a rack of sealed scrolls on the wall, and a single ice blue paper lantern glowing in the corner.\n\nDim ice blue lamplight from the paper lantern, and the archive floor keeps a warm sheen. White and ice blue carry the frame, and her silver moon clasp catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+  },
+  {
+    "id": "MU-JINGLIU-T060",
+    "title": "뮤즈 경류 T60 · 여운·거울 앞 여운 · LoRA 0.5",
+    "shot": "upper",
+    "ratio": "2:3 (832×1248)",
+    "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
+    "category": "티징",
+    "characterKey": "jingliu",
+    "tags": [
+      "카라 애니메",
+      "경류",
+      "뮤즈",
+      "L4",
+      "TEASE",
+      "유혹구도"
+    ],
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nClose at eye level on an 85mm lens; the frame opens on the top of her long white hair and closes at her waist, the white garden pavilion chair beside her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe stands before the tall mirror with her robe half open, her long white hair tangled, her cheeks flushed, studying her own reflection with a slow satisfied smile.\n\nHer mouth curves in a slow satisfied smile, her chin rests low, and her crimson eyes stay half-lidded.\n\nA dim Xianzhou Luofu inn room with a rumpled white bed, a dark blue sash lying on the nightstand, and the curtains half drawn.\n\nSoft afternoon light across the rooftop stone, and the water tank throws a dull ice blue line. Ice blue and white set the palette, and her silver moon clasp keeps the one note.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+  },
+  {
+    "id": "MU-JINGLIU-T061",
+    "title": "뮤즈 경류 T61 · 여운·문간 실루엣 · LoRA 0.5",
+    "shot": "full",
+    "ratio": "2:3 (832×1248)",
+    "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
+    "category": "티징",
+    "characterKey": "jingliu",
+    "tags": [
+      "카라 애니메",
+      "경류",
+      "뮤즈",
+      "L4",
+      "TEASE",
+      "유혹구도"
+    ],
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nA few paces away at eye level on a 28mm lens; the frame opens on the top of her long white hair and closes at her ankles, the Luofu rooftop railing behind her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nA man's silhouette fills the doorway behind her as she turns back over one shoulder, her white robe slipping from one shoulder, her long white hair falling over her bare back.\n\nHer lips tremble open, her head drops forward, and her crimson eyes lose focus.\n\nJingliu's quiet quarters on the Xianzhou Luofu at night, a low white sofa, a dark blue silk throw over the armrest, a tea set on the low table, and a tall bookshelf by the window.\n\nSoft morning daylight through the half-drawn curtains, and the white sofa keeps a pale glow. White and ice blue carry the frame, and her long white hair catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+  },
+  {
+    "id": "MU-JINGLIU-T062",
+    "title": "뮤즈 경류 T62 · 여운·흐트러진 머리와 숨소리 · LoRA 0.5",
+    "shot": "upper",
+    "ratio": "2:3 (832×1248)",
+    "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
+    "category": "티징",
+    "characterKey": "jingliu",
+    "tags": [
+      "카라 애니메",
+      "경류",
+      "뮤즈",
+      "L4",
+      "TEASE",
+      "유혹구도"
+    ],
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom behind and below, low rear angle on a 35mm lens; the frame opens on her calves and closes at her shoulders, the dark archive cabinet behind her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nA close crop on her face, her long white hair tangled and loose, her cheeks flushed, her lips parted on a slow uneven breath, her crimson eyes half-lidded.\n\nHer mouth opens in a silent moan, her eyes squeeze shut, and her head falls back.\n\nA dim Xianzhou Luofu inn room with a rumpled white bed, a dark blue sash lying on the nightstand, and the curtains half drawn.\n\nSoft afternoon light across the rooftop stone, and the water tank throws a dull ice blue line. Ice blue and white set the palette, and her silver moon clasp keeps the one note.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+  },
+  {
+    "id": "MU-JINGLIU-T063",
+    "title": "뮤즈 경류 T63 · 여운·파트너의 어깨에 손 · LoRA 0.5",
+    "shot": "upper",
+    "ratio": "2:3 (832×1248)",
+    "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
+    "category": "티징",
+    "characterKey": "jingliu",
+    "tags": [
+      "카라 애니메",
+      "경류",
+      "뮤즈",
+      "L4",
+      "TEASE",
+      "유혹구도"
+    ],
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom below at a steep low angle on a 24mm lens; the frame opens on her bare feet and closes at her chest, the carved bedpost behind her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe kneels on the bed facing the camera, one hand resting on a man's bare shoulder at the edge of the frame, her robe half open, her head tilted back.\n\nHer mouth rests in a calm half smile, her head tilts to one side, and her crimson eyes stay level and cold.\n\nA Cloud Knight training hall on the Xianzhou Luofu after midnight, a long wooden bench with stacked practice swords, an ice blue desk lamp, and a tall window over the starfield.\n\nA single cool ice blue lamp against a cold spill from the corridor, and the bench keeps a long pale smear. Ice blue and white carry the frame, and her silver moon clasp catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+  },
+  {
+    "id": "MU-JINGLIU-T064",
+    "title": "뮤즈 경류 T64 · 여운·김 서린 거울 실루엣 · LoRA 0.5",
+    "shot": "full",
+    "ratio": "2:3 (832×1248)",
+    "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
+    "category": "티징",
+    "characterKey": "jingliu",
+    "tags": [
+      "카라 애니메",
+      "경류",
+      "뮤즈",
+      "L4",
+      "TEASE",
+      "유혹구도"
+    ],
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom above and one side, high three-quarter angle on a 50mm lens; the frame opens on the top of her long white hair and closes at her thighs, the dark wooden floor beneath her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nA soft silhouette behind the steamed bathroom mirror, her long white hair and bare shoulders blurred by the fog, one hand wiping a clear patch in the glass.\n\nHer lips part in a soft gasp, her head tilts back, and her crimson eyes half close.\n\nA Xianzhou Luofu rooftop garden late at night with a white stone railing, a glowing route sign on the wall, and the starfield laid out below.\n\nCool overhead tubes and one pale ice blue lamp at the far end. The table surface returns a pale ceiling strip. The frame holds white and crimson; her long white hair picks the brightest edge.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+  },
+  {
+    "id": "MU-JINGLIU-T065",
+    "title": "뮤즈 경류 T65 · 여운·빈자리 남은 침대 · LoRA 0.5",
+    "shot": "upper",
+    "ratio": "2:3 (832×1248)",
+    "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
+    "category": "티징",
+    "characterKey": "jingliu",
+    "tags": [
+      "카라 애니메",
+      "경류",
+      "뮤즈",
+      "L4",
+      "TEASE",
+      "유혹구도"
+    ],
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom above, high-angle shot on a 50mm lens; the frame opens on the top of her long white hair and closes at her hips, the polished training hall floor beneath her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe lies stretched out on the rumpled bed, the sheets twisted around her legs, the other side of the bed still warm and empty, her long white hair spread across the pillow.\n\nHer mouth holds a cold level line, her chin stays level, and her crimson eyes look straight down the lens.\n\nA Cloud Knight training hall on the Xianzhou Luofu after midnight, a long wooden bench with stacked practice swords, an ice blue desk lamp, and a tall window over the starfield.\n\nA single cool ice blue lamp against a cold spill from the corridor, and the bench keeps a long pale smear. Ice blue and white carry the frame, and her silver moon clasp catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+  },
+  {
+    "id": "MU-JINGLIU-T066",
+    "title": "뮤즈 경류 T66 · 여운·풀린 허리띠 · LoRA 0.5",
+    "shot": "upper",
+    "ratio": "2:3 (832×1248)",
+    "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
+    "category": "티징",
+    "characterKey": "jingliu",
+    "tags": [
+      "카라 애니메",
+      "경류",
+      "뮤즈",
+      "L4",
+      "TEASE",
+      "유혹구도"
+    ],
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom the far side at eye level on a 50mm lens; the frame opens on the top of her long white hair and closes at a point just above her knees, the Cloud Knight training hall bench edge at her hip carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe stands with her dark blue sash undone and hanging loose, her white robe open at the front, one hand holding the fabric closed at her chest, her cheeks flushed.\n\nHer mouth curves at one corner, her chin lifts with the wind, and her crimson eyes narrow the smallest amount.\n\nA Cloud Knight archive room at night, polished wooden floor, a rack of sealed scrolls on the wall, and a single ice blue paper lantern glowing in the corner.\n\nDim ice blue lamplight from the paper lantern, and the archive floor keeps a warm sheen. White and ice blue carry the frame, and her silver moon clasp catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+  },
+  {
+    "id": "MU-JINGLIU-T067",
+    "title": "뮤즈 경류 T67 · 여운·고개 숙인 무릎 · LoRA 0.5",
+    "shot": "full",
+    "ratio": "2:3 (832×1248)",
+    "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
+    "category": "티징",
+    "characterKey": "jingliu",
+    "tags": [
+      "카라 애니메",
+      "경류",
+      "뮤즈",
+      "L4",
+      "TEASE",
+      "유혹구도"
+    ],
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom behind, rear three-quarter angle at eye level on an 85mm lens; the frame opens on the top of her long white hair and closes at her calves, the garden pavilion doorway behind her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe kneels on the white bed with her head bowed, her long white hair falling forward like a curtain, her robe half slipped from her shoulders, her breathing slow and uneven.\n\nHer lips press together then part, her head turns away, and her eyes glance back over her shoulder.\n\nA late-night Xianzhou Luofu tea house with a long white counter, hanging ice blue lanterns, rows of small cups, and a narrow table lit by one lamp.\n\nLow lamplight from the bedside lamp, and the rumpled sheets keep a soft glow. White and ice blue carry the frame, and her long white hair catches the light.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
+  },
+  {
+    "id": "MU-JINGLIU-T068",
+    "title": "뮤즈 경류 T68 · 여운·허리에 닿은 손 · LoRA 0.5",
+    "shot": "full",
+    "ratio": "2:3 (832×1248)",
+    "lora": "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
+    "category": "티징",
+    "characterKey": "jingliu",
+    "tags": [
+      "카라 애니메",
+      "경류",
+      "뮤즈",
+      "L4",
+      "TEASE",
+      "유혹구도"
+    ],
+    "body": "masterpiece, best quality, very aesthetic, 1girl, solo, jingliu, honkai star rail, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom above and one side, high three-quarter angle on a 50mm lens; the frame opens on the top of her long white hair and closes at her thighs, the dark wooden floor beneath her carrying the lens height\n\nAn anime illustration of Jingliu, a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp. A tall lean frame with square shoulders. The silver moon clasp on her dark blue sash is her own signature piece on every card. She is Jingliu from Honkai: Star Rail. Her palette stays white, ice blue and crimson. 1.2::a narrow sharp face, crimson eyes and long white hair from a centre part stay exactly the same::\n\nShe leans forward over the bed, a man's hand resting on the small of her back at the edge of the frame, her long white hair falling over one shoulder, her lips parted.\n\nHer lips part in a soft gasp, her head tilts back, and her crimson eyes half close.\n\nA Xianzhou Luofu rooftop garden late at night with a white stone railing, a glowing route sign on the wall, and the starfield laid out below.\n\nCool overhead tubes and one pale ice blue lamp at the far end. The table surface returns a pale ceiling strip. The frame holds white and crimson; her long white hair picks the brightest edge.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
   }
 ];
