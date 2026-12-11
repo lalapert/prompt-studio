@@ -54,9 +54,9 @@ check(settings.size === adult.length, `배경 문장 고유값 ${settings.size}�
 const cameras = new Set(adult.map(card => card.body.split('\n\n')[1]));
 check(cameras.size === adult.length, `카메라 문장 고유값 ${cameras.size}종/60장`);
 const perChar = new Map();
-for (const card of adult) perChar.set(card.category, (perChar.get(card.category) ?? 0) + 1);
+for (const card of adult) perChar.set(card.tags[1], (perChar.get(card.tags[1]) ?? 0) + 1);
 
-check(auditAdultCards(adult.map(card => ({ ...card, body: card.body.replace(/\s+/g, ' ') }))) .length === 0, `auditAdultCards ${JSON.stringify(auditAdultCards(adult))}`);
+check(auditAdultCards(adult.map(card => ({ ...card, body: card.body.replace(/\s+/g, ' ') }))).length === 0, `auditAdultCards ${JSON.stringify(auditAdultCards(adult))}`);
 check(auditAdultNudity(adult.map(card => ({ ...card, body: card.body.replace(/\s+/g, ' ') }))).length === 0, `auditAdultNudity ${JSON.stringify(auditAdultNudity(adult))}`);
 check(auditGeneralCards(general.map(card => ({ ...card, body: card.body.replace(/\s+/g, ' ') }))).length === 0, `auditGeneralCards ${JSON.stringify(auditGeneralCards(general).slice(0, 5))}`);
 check(findDuplicates([...general, ...adult]).length === 0, `ID·본문·제목 중복 ${JSON.stringify(findDuplicates([...general, ...adult]).slice(0, 5))}`);
