@@ -1,7 +1,7 @@
-// 뮤즈 전용 공간 카탈로그 — 반실사 SERA/RIN/SENA 각 150장(1·2차) + 예쁜선화 NOA 100장(19금) + 티징 50장(3차 배치).
+// 뮤즈 전용 공간 카탈로그 — 반실사 SERA/RIN/SENA 각 150장(1·2차) + 예쁜선화 NOA 150장(3차) + VERA 100장(19금) + 티징 50장(4차 배치).
 // 기존 카탈로그와 분리된 네임스페이스(MUSE_PROMPT_CATALOG)로 관리한다.
 // ID 규칙: MU-<MODEL>-001~100 (19금), MU-<MODEL>-T001~050 (티징, TEASE 태그). 태그에는 L4/L5/L6 중 하나를 정확히 하나씩 단다.
-// 예쁜선화 NOA는 3색 엄격 제한(검정·흰색·코발트블루만). LoRA 0.9 = CHECKPOINT §3 실측 범위(마스터피스 0.8~1.0, 멜랑콜리 0.0~0.3 권장).
+// 예쁜선화는 3색 엄격 제한(검정·흰색·시그니처 1색만; VERA는 에메랄드그린). LoRA 0.9 = CHECKPOINT §3 실측 범위(마스터피스 0.8~1.0, 멜랑콜리 0.0~0.3 권장).
 const MUSE_PROMPT_CATALOG = {
   "semireal": {
     "sera": [
@@ -9212,6 +9212,2308 @@ const MUSE_PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe kneels on the white rug wearing her long jet-black hair and both hands covering her bare chest, her arms crossed tightly over her chest, as she looks up with half-lidded eyes,\n\ncool annoyed blush with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      }
+    ],
+    "vera": [
+      {
+        "id": "MU-VERA-001",
+        "title": "뮤즈 베라 01 · 거울 앞 자기만족 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe stands before the tall mirror wearing nothing, one hand sliding down her own stomach while the other cups her breast, her hips rocking slowly against her own touch,\n\noverwhelmed expression, head thrown back, mouth open, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-002",
+        "title": "뮤즈 베라 02 · 샤워 자위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe stands beneath the shower head wearing nothing, clear water streaming down her bare body, one hand braced on the white tiles while the other moves between her thighs, her head tilted back under the spray,\n\ncool annoyed blush with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-003",
+        "title": "뮤즈 베라 03 · 침대 위 자위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe lies on her back on the white bed wearing nothing, knees drawn up and falling open, one hand teasing her own breast while the other moves in a slow steady rhythm between her legs,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-004",
+        "title": "뮤즈 베라 04 · 소파 위 자위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe reclines on the black leather sofa wearing nothing, one leg hooked over the armrest, her fingers moving in slow circles while her other hand grips the cushion,\n\nbreathless smile, cheeks flushed, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-005",
+        "title": "뮤즈 베라 05 · 욕조 자위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe sinks into the white bath wearing nothing, clear water around her bare shoulders, one hand sliding under the water while her head rests back on the rim,\n\narched back, eyes closed, lips parted in a moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-006",
+        "title": "뮤즈 베라 06 · 창가 자위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe kneels on the white window seat wearing nothing, one hand pressed to the glass while the other moves between her thighs,\n\nsultry half-lidded gaze and soft parted lips, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-007",
+        "title": "뮤즈 베라 07 · 의자 자위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe sits astride the black wooden chair wearing nothing, facing its back, her hands gripping the top rail as her hips roll in slow circles,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-008",
+        "title": "뮤즈 베라 08 · 바닥 자위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe lies on the white rug wearing nothing, one arm thrown over her eyes, her free hand moving steadily while her hips lift off the floor,\n\na lazy smile with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-009",
+        "title": "뮤즈 베라 09 · 침대 엎드린 자위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe lies face down on the white bed wearing nothing, a white pillow clutched to her chest, her hips grinding slowly against the mattress edge,\n\neyes squeezed shut, mouth open in a silent moan, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-010",
+        "title": "뮤즈 베라 10 · 드레싱룸 자위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe sits before the vanity mirror wearing nothing but black stockings, one leg propped on the stool, her fingers moving while she watches herself in the glass,\n\nteasing smile, tongue touching her lower lip, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-011",
+        "title": "뮤즈 베라 11 · 수건 자위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe sits on the white bed wrapped only in a loose white towel that has slipped open, one hand holding the towel to her chest while the other moves beneath it,\n\noverwhelmed expression, head thrown back, mouth open, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-012",
+        "title": "뮤즈 베라 12 · 베개 자위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe lies on her stomach hugging a white pillow wearing nothing, her hips pressing and rocking against the pillow in a slow rhythm,\n\ncool annoyed blush with half-lidded eyes, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-013",
+        "title": "뮤즈 베라 13 · 욕실 거울 자위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe leans against the white bathroom sink wearing nothing, one hand gripping the counter while the other moves between her legs,\n\ndazed pleasure, unfocused eyes and parted lips, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-014",
+        "title": "뮤즈 베라 14 · 침대 옆 자위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe kneels beside the white bed wearing nothing, elbows on the mattress, one hand moving between her thighs while her forehead rests on her folded arms,\n\nbreathless smile, cheeks flushed, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-015",
+        "title": "뮤즈 베라 15 · 소파 등받이 자위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe kneels on the black sofa wearing nothing, facing the backrest, her hands gripping it while her hips rock against the cushion edge,\n\narched back, eyes closed, lips parted in a moan, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-016",
+        "title": "뮤즈 베라 16 · 책상 자위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe sits on the edge of the white desk wearing nothing, legs dangling, one hand braced behind her while the other moves in a steady rhythm,\n\nsultry half-lidded gaze and soft parted lips, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-017",
+        "title": "뮤즈 베라 17 · 침대 무릎 자위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe kneels on the white bed wearing nothing, one hand on the headboard, her hips rocking slowly as her other hand moves between her thighs,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-018",
+        "title": "뮤즈 베라 18 · 거울 앞 의자 자위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe sits astride the black chair before the tall mirror wearing nothing, facing the glass, her hands gripping the chair back as her hips roll in slow circles,\n\na lazy smile with half-lidded eyes, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-019",
+        "title": "뮤즈 베라 19 · 침대 정상위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe lies on her back on the white bed wearing nothing while a man in a black shirt kneels between her legs, his hands holding her hips as he pushes into her in a slow deep rhythm, her legs wrapped around his waist,\n\neyes squeezed shut, mouth open in a silent moan, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-020",
+        "title": "뮤즈 베라 20 · 호텔 정상위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe lies on the white bed wearing nothing while a man leans over her, one arm braced beside her head, his hips moving against hers as she arches her back and clutches his shoulders,\n\nteasing smile, tongue touching her lower lip, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-021",
+        "title": "뮤즈 베라 21 · 소파 정상위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe lies back on the black sofa wearing nothing while a man kneels between her thighs, his hands pinning her wrists to the cushions as he thrusts into her,\n\noverwhelmed expression, head thrown back, mouth open, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-022",
+        "title": "뮤즈 베라 22 · 바닥 정상위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe lies on the white rug wearing nothing while a man lies over her, their bodies pressed together, his hips rolling against hers as her fingers dig into his back,\n\ncool annoyed blush with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-023",
+        "title": "뮤즈 베라 23 · 욕조 정상위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe lies back in the white bath wearing nothing, clear water lapping at her bare skin, while a man kneels between her legs and pushes into her under the water,\n\ndazed pleasure, unfocused eyes and parted lips, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-024",
+        "title": "뮤즈 베라 24 · 침대 다리 올린 정상위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe lies on her back with her legs hooked over a man's shoulders wearing nothing, his hands gripping her ankles as he drives into her,\n\nbreathless smile, cheeks flushed, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-025",
+        "title": "뮤즈 베라 25 · 책상 정상위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe lies back on the white desk wearing nothing, a man standing between her legs, his hands holding her thighs as he thrusts into her,\n\narched back, eyes closed, lips parted in a moan, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-026",
+        "title": "뮤즈 베라 26 · 카펫 정상위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe lies on the white carpet wearing nothing while a man settles between her legs, his weight pressing her into the floor as their hips meet,\n\nsultry half-lidded gaze and soft parted lips, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-027",
+        "title": "뮤즈 베라 27 · 침대 이불 정상위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe lies half-buried in the tangled white sheets wearing nothing while a man moves over her, one hand tangled in her hair, his hips working in a steady rhythm,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-028",
+        "title": "뮤즈 베라 28 · 창가 정상위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe lies on the white window seat wearing nothing while a man kneels over her, his hands framing her face as he pushes into her,\n\na lazy smile with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-029",
+        "title": "뮤즈 베라 29 · 침대 느린 정상위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe lies on her back wearing nothing, a man moving over her in slow deep strokes, her hands sliding down his back as she lifts her hips to meet him,\n\neyes squeezed shut, mouth open in a silent moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-030",
+        "title": "뮤즈 베라 30 · 소파 팔걸이 정상위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe lies across the black sofa arm wearing nothing while a man stands between her legs, his hands on her waist as he thrusts into her,\n\nteasing smile, tongue touching her lower lip, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-031",
+        "title": "뮤즈 베라 31 · 기승위 침대 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe rides on top of a man lying on the white bed wearing nothing, her hands braced on his chest, her hips rolling in slow circles as she takes him deep,\n\noverwhelmed expression, head thrown back, mouth open, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-032",
+        "title": "뮤즈 베라 32 · 기승위 소파 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe straddles a man seated on the black sofa wearing nothing, her knees on either side of his hips, her hands gripping the backrest as she bounces gently,\n\ncool annoyed blush with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-033",
+        "title": "뮤즈 베라 33 · 기승위 의자 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe rides a man seated on the black wooden chair wearing nothing, her arms around his neck, her hips grinding against him,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-034",
+        "title": "뮤즈 베라 34 · 기승위 역방향 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe rides a man lying on the white bed facing away from him wearing nothing, her hands on his shins, her hips moving in a slow steady rhythm,\n\nbreathless smile, cheeks flushed, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-035",
+        "title": "뮤즈 베라 35 · 기승위 욕조 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe straddles a man reclining in the white bath wearing nothing, clear water splashing around them, her hands on his shoulders as she rides him,\n\narched back, eyes closed, lips parted in a moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-036",
+        "title": "뮤즈 베라 36 · 기승위 바닥 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe rides a man lying on the white rug wearing nothing, her hair falling forward over her shoulders, her hips rolling as she leans down to kiss him,\n\nsultry half-lidded gaze and soft parted lips, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-037",
+        "title": "뮤즈 베라 37 · 기승위 침대 머리 젖힘 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe rides a man on the white bed wearing nothing, her head thrown back, her hands tangled in her own hair as her hips move in a fast rhythm,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-038",
+        "title": "뮤즈 베라 38 · 기승위 소파 팔걸이 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe straddles a man on the black sofa wearing nothing, one hand on the armrest for balance, her hips grinding slowly against him,\n\na lazy smile with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-039",
+        "title": "뮤즈 베라 39 · 기승위 창가 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe rides a man seated on the white window seat wearing nothing, her hands pressed to the glass as she moves,\n\neyes squeezed shut, mouth open in a silent moan, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-040",
+        "title": "뮤즈 베라 40 · 기승위 느린 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe rides a man lying on the white bed wearing nothing, moving in slow deep circles, her hands sliding down her own stomach,\n\nteasing smile, tongue touching her lower lip, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-041",
+        "title": "뮤즈 베라 41 · 기승위 카운터 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe rides a man seated on the white kitchen counter wearing nothing, her hands on his shoulders, her hips rolling as the counter shakes beneath them,\n\noverwhelmed expression, head thrown back, mouth open, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-042",
+        "title": "뮤즈 베라 42 · 기승위 의자 뒤 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe rides a man seated in the black armchair wearing nothing, her back to his chest, his hands on her waist guiding her hips,\n\ncool annoyed blush with half-lidded eyes, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-043",
+        "title": "뮤즈 베라 43 · 후배위 침대 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe kneels on all fours on the white bed wearing nothing, a man kneeling behind her, his hands gripping her hips as he thrusts into her from behind,\n\ndazed pleasure, unfocused eyes and parted lips, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-044",
+        "title": "뮤즈 베라 44 · 후배위 소파 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe kneels on the black sofa wearing nothing, elbows on the backrest, a man standing behind her, his hands on her waist as he drives into her,\n\nbreathless smile, cheeks flushed, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-045",
+        "title": "뮤즈 베라 45 · 후배위 책상 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe bends over the white desk wearing nothing, her hands flat on its surface, a man behind her holding her hips as he pushes into her,\n\narched back, eyes closed, lips parted in a moan, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-046",
+        "title": "뮤즈 베라 46 · 후배위 벽 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe stands bent over against the white wall wearing nothing, her palms flat on the plaster, a man behind her with one hand on her hip as he thrusts into her,\n\nsultry half-lidded gaze and soft parted lips, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-047",
+        "title": "뮤즈 베라 47 · 후배위 욕실 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe kneels on the white bathroom tiles wearing nothing, hands braced on the tub edge, a man kneeling behind her as he moves in a steady rhythm,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-048",
+        "title": "뮤즈 베라 48 · 후배위 침대 머리 숙임 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe kneels on the white bed wearing nothing, her upper body pressed flat to the mattress, a man behind her gripping her hips as he drives deep,\n\na lazy smile with half-lidded eyes, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-049",
+        "title": "뮤즈 베라 49 · 후배위 거울 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe kneels before the tall mirror wearing nothing, a man behind her, their reflections caught in the glass as he thrusts into her from behind,\n\neyes squeezed shut, mouth open in a silent moan, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-050",
+        "title": "뮤즈 베라 50 · 후배위 소파 등받이 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe leans over the black sofa back wearing nothing, a man standing behind her, his hands holding her waist as he pushes into her,\n\nteasing smile, tongue touching her lower lip, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-051",
+        "title": "뮤즈 베라 51 · 후배위 바닥 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe kneels on the white rug wearing nothing, a man kneeling behind her, one hand on her lower back as he moves against her,\n\noverwhelmed expression, head thrown back, mouth open, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-052",
+        "title": "뮤즈 베라 52 · 후배위 창가 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe bends over the white window sill wearing nothing, a man behind her as he thrusts into her,\n\ncool annoyed blush with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-053",
+        "title": "뮤즈 베라 53 · 후배위 카운터 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe bends over the white kitchen counter wearing nothing, a man behind her, her hands gripping the counter edge as he thrusts into her,\n\ndazed pleasure, unfocused eyes and parted lips, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-054",
+        "title": "뮤즈 베라 54 · 후배위 침대 모서리 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe kneels at the edge of the white bed wearing nothing, her upper body hanging over the side, a man standing behind her holding her hips,\n\nbreathless smile, cheeks flushed, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-055",
+        "title": "뮤즈 베라 55 · 서서 벽 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe stands pinned against the white wall wearing nothing, one leg hooked around a man's waist, his hands holding her thighs as he thrusts into her,\n\narched back, eyes closed, lips parted in a moan, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-056",
+        "title": "뮤즈 베라 56 · 서서 안아올림 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe is lifted off the floor in a man's arms wearing nothing, her legs wrapped around his waist, his hands under her thighs as he moves against her,\n\nsultry half-lidded gaze and soft parted lips, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-057",
+        "title": "뮤즈 베라 57 · 서서 뒤에서 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe stands facing the white wall wearing nothing, a man pressed behind her, one hand flat on the wall beside her head as he pushes into her from behind,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-058",
+        "title": "뮤즈 베라 58 · 서서 거울 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe stands before the mirror wearing nothing, a man behind her with his hands on her hips, their reflections meeting as he thrusts into her,\n\na lazy smile with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-059",
+        "title": "뮤즈 베라 59 · 서서 샤워 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe stands under the shower wearing nothing, a man pressed against her back, clear water running down their bodies as he moves behind her,\n\neyes squeezed shut, mouth open in a silent moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-060",
+        "title": "뮤즈 베라 60 · 서서 문 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe stands with her back to the white door wearing nothing, a man pinning her there, his hands on her wrists above her head as he pushes into her,\n\nteasing smile, tongue touching her lower lip, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-061",
+        "title": "뮤즈 베라 61 · 서서 침대 모서리 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe stands at the white bed's edge wearing nothing, bent forward with her hands on the mattress, a man behind her holding her hips,\n\noverwhelmed expression, head thrown back, mouth open, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-062",
+        "title": "뮤즈 베라 62 · 서서 주방 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe stands at the white kitchen counter wearing nothing, a man behind her, her hands gripping the counter edge as he thrusts into her from behind,\n\ncool annoyed blush with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-063",
+        "title": "뮤즈 베라 63 · 서서 발코니 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe stands on the white balcony wearing nothing, a man behind her with his arms around her waist as he moves against her,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-064",
+        "title": "뮤즈 베라 64 · 서서 복도 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe stands in the white hallway wearing nothing, a man pressing her against the wall, one hand over her mouth as he pushes into her,\n\nbreathless smile, cheeks flushed, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-065",
+        "title": "뮤즈 베라 65 · 스푼 자세 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "스푼·옆 자세",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe lies on her side on the white bed wearing nothing, a man spooned behind her, his arm draped over her waist as he pushes into her in slow strokes,\n\narched back, eyes closed, lips parted in a moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-066",
+        "title": "뮤즈 베라 66 · 옆으로 누운 자세 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "스푼·옆 자세",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe lies on her side wearing nothing, one leg lifted over a man's hip, his hand holding her thigh as he moves against her,\n\nsultry half-lidded gaze and soft parted lips, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-067",
+        "title": "뮤즈 베라 67 · 소파 스푼 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "스푼·옆 자세",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe lies curled on the black sofa wearing nothing, a man behind her, his hand sliding over her hip as he pushes into her from behind,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-068",
+        "title": "뮤즈 베라 68 · 침대 옆 자세 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "스푼·옆 자세",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe lies on her side with her back to a man wearing nothing, his chest pressed to her back, his hips moving in slow deep strokes,\n\na lazy smile with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-069",
+        "title": "뮤즈 베라 69 · 욕조 옆 자세 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "스푼·옆 자세",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe lies on her side in the white bath wearing nothing, a man behind her in the clear water, his arm around her waist as he moves against her,\n\neyes squeezed shut, mouth open in a silent moan, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-070",
+        "title": "뮤즈 베라 70 · 침대 다리 걸친 옆 자세 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "스푼·옆 자세",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe lies on her side wearing nothing, her top leg draped over a man's waist, his hand on her ankle as he moves against her,\n\nteasing smile, tongue touching her lower lip, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-071",
+        "title": "뮤즈 베라 71 · 무릎 꿇은 오랄 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "오랄",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "오랄암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe kneels before a seated man wearing nothing, her hands on his thighs, her mouth taking him in slow deep movements while she looks up at him,\n\noverwhelmed expression, head thrown back, mouth open, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-072",
+        "title": "뮤즈 베라 72 · 침대 오랄 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "오랄",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "오랄암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe kneels on the white bed wearing nothing, a man lying back before her, her head moving over him in a steady rhythm, one hand gripping the base,\n\ncool annoyed blush with half-lidded eyes, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-073",
+        "title": "뮤즈 베라 73 · 서서 오랄 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "오랄",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "오랄암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe kneels on the white floor wearing nothing, a man standing before her, her hands on his hips as she takes him into her mouth,\n\ndazed pleasure, unfocused eyes and parted lips, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-074",
+        "title": "뮤즈 베라 74 · 옆 누운 오랄 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "오랄",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "오랄암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe lies on her side on the white bed wearing nothing, a man kneeling beside her, her mouth working over him while her free hand strokes his thigh,\n\nbreathless smile, cheeks flushed, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-075",
+        "title": "뮤즈 베라 75 · 무릎 꿇고 뒤에서 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "오랄",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "오랄암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe kneels on the white bed wearing nothing, a man behind her, his hand in her hair as he guides her head down over him,\n\narched back, eyes closed, lips parted in a moan, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-076",
+        "title": "뮤즈 베라 76 · 소파 오랄 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "오랄",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "오랄암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe kneels between a seated man's legs on the black sofa wearing nothing, her hands on his knees, her mouth moving over him in a slow rhythm,\n\nsultry half-lidded gaze and soft parted lips, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-077",
+        "title": "뮤즈 베라 77 · 남자 둘 침대 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe lies on the white bed wearing nothing between two men, one kissing her neck while the other moves between her legs, her hands gripping the white sheets,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-078",
+        "title": "뮤즈 베라 78 · 남자 둘 소파 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe kneels on the black sofa wearing nothing between two men, one behind her thrusting into her while the other stands before her, her mouth taking him in,\n\na lazy smile with half-lidded eyes, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-079",
+        "title": "뮤즈 베라 79 · 남자 둘 샤워 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe stands under the shower wearing nothing between two men, clear water running down their bodies, one behind her and one kissing her chest,\n\neyes squeezed shut, mouth open in a silent moan, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-080",
+        "title": "뮤즈 베라 80 · 남자 둘 침대 동시 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe lies on her back wearing nothing while one man pushes into her and another kneels beside her head, her hand wrapping around him as she takes him into her mouth,\n\nteasing smile, tongue touching her lower lip, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-081",
+        "title": "뮤즈 베라 81 · 남자 둘 거울 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe stands before the mirror wearing nothing between two men, one behind her holding her hips while the other kisses her throat,\n\noverwhelmed expression, head thrown back, mouth open, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-082",
+        "title": "뮤즈 베라 82 · 남자 둘 책상 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe bends over the white desk wearing nothing while one man thrusts into her from behind and another stands before her, her hands gripping the desk edge,\n\ncool annoyed blush with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-083",
+        "title": "뮤즈 베라 83 · 남자 둘 욕조 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe reclines in the white bath wearing nothing between two men, one kissing her shoulder while the other's hands slide over her body under the clear water,\n\ndazed pleasure, unfocused eyes and parted lips, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-084",
+        "title": "뮤즈 베라 84 · 남자 둘 침대 기승위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe rides one man lying on the white bed wearing nothing while another kneels behind her, his hands on her waist as he pushes into her from behind,\n\nbreathless smile, cheeks flushed, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-085",
+        "title": "뮤즈 베라 85 · 남자 둘 서서 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe stands between two men wearing nothing, one pressed to her front and one to her back, their hands roaming over her bare skin,\n\narched back, eyes closed, lips parted in a moan, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-086",
+        "title": "뮤즈 베라 86 · 남자 둘 바닥 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe lies on the white rug wearing nothing between two men, one moving over her while the other kneels beside her, her hand stroking him,\n\nsultry half-lidded gaze and soft parted lips, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-087",
+        "title": "뮤즈 베라 87 · 남자 셋 침대 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "단체·세 명 이상",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe lies on the white bed wearing nothing surrounded by three men, one moving between her legs, one kissing her chest, one guiding her hand to him,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-088",
+        "title": "뮤즈 베라 88 · 남자 셋 소파 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "단체·세 명 이상",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe kneels on the black sofa wearing nothing among three men, one behind her, one before her mouth, one holding her hand to his chest,\n\na lazy smile with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-089",
+        "title": "뮤즈 베라 89 · 남자 셋 방 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "단체·세 명 이상",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe stands in the white room wearing nothing surrounded by three men in black shirts, hands on her bare body from every side, her head thrown back,\n\neyes squeezed shut, mouth open in a silent moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-090",
+        "title": "뮤즈 베라 90 · 남자 셋 욕실 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "단체·세 명 이상",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe kneels on the white bathroom tiles wearing nothing among three men, steam around them, one behind her while the others crowd close,\n\nteasing smile, tongue touching her lower lip, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-091",
+        "title": "뮤즈 베라 91 · 남자 셋 침대 동시 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "단체·세 명 이상",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe lies on her back wearing nothing while three men take turns, one between her legs, one at her mouth, one caressing her breast,\n\noverwhelmed expression, head thrown back, mouth open, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-092",
+        "title": "뮤즈 베라 92 · 남자 셋 서서 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "단체·세 명 이상",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe stands against the white wall wearing nothing surrounded by three men, one thrusting into her from behind while another kisses her throat,\n\ncool annoyed blush with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-093",
+        "title": "뮤즈 베라 93 · 란제리 유혹 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "유혹·란제리",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe leans against the white doorframe in a black lace bra and matching briefs, one strap slipped off her shoulder, her fingers toying with the clasp as she looks back,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-094",
+        "title": "뮤즈 베라 94 · 젖은 셔츠 유혹 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "유혹·란제리",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe stands in the white room wearing a soaked white shirt hanging open over a black satin bra, clear water dripping down her collarbone, one hand wringing the shirt hem,\n\nbreathless smile, cheeks flushed, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-095",
+        "title": "뮤즈 베라 95 · 침대 란제리 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "유혹·란제리",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe lies on the white bed in a sheer black babydoll, the hem ridden up her thighs, one hand sliding down her stomach as she arches her back,\n\narched back, eyes closed, lips parted in a moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-096",
+        "title": "뮤즈 베라 96 · 욕실 수건 유혹 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "유혹·란제리",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe stands in the white bathroom wrapped in a white towel that has slipped low on her hips, steam around her bare shoulders, one hand holding the towel in place,\n\nsultry half-lidded gaze and soft parted lips, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-097",
+        "title": "뮤즈 베라 97 · 거울 란제리 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "유혹·란제리",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe stands before the mirror in a black lace bodysuit, one leg propped on the stool, her hands smoothing the lace over her hips,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-098",
+        "title": "뮤즈 베라 98 · 소파 비키니 유혹 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "유혹·란제리",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe reclines on the black lounger in a glossy black strappy bikini, one string untied and draped down her arm, clear water droplets on her waist,\n\na lazy smile with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-099",
+        "title": "뮤즈 베라 99 · 침실 슬립 유혹 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "유혹·란제리",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe sits on the edge of the white bed in a thin black silk slip dress, the strap fallen off one shoulder, her legs crossed as she leans toward the viewer,\n\neyes squeezed shut, mouth open in a silent moan, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-100",
+        "title": "뮤즈 베라 100 · 주방 앞치마 유혹 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "유혹·란제리",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe stands in the white kitchen wearing only a white apron over bare skin, the ties loose at her back, one hand holding a white cup as she looks over her shoulder,\n\nteasing smile, tongue touching her lower lip, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T001",
+        "title": "뮤즈 베라 T01 · 타월·거울 앞 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe stands before the tall mirror wearing a white towel wrapped around her body, the towel slipped low on her hips, one hand holding it in place, as she looks at her own reflection,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T002",
+        "title": "뮤즈 베라 T02 · 타월·침대 가장자리 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe sits on the edge of the white bed wearing a white towel wrapped around her body, the towel slipped low on her hips, one hand holding it in place, as she leans toward the viewer,\n\na lazy smile with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T003",
+        "title": "뮤즈 베라 T03 · 타월·소파 위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe reclines on the black sofa wearing a white towel wrapped around her body, the towel slipped low on her hips, one hand holding it in place, as she arches her back,\n\neyes squeezed shut, mouth open in a silent moan, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T004",
+        "title": "뮤즈 베라 T04 · 타월·창가 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe stands at the white window wearing a white towel wrapped around her body, the towel slipped low on her hips, one hand holding it in place, as she looks over her shoulder,\n\nteasing smile, tongue touching her lower lip, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T005",
+        "title": "뮤즈 베라 T05 · 타월·바닥 무릎 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe kneels on the white rug wearing a white towel wrapped around her body, the towel slipped low on her hips, one hand holding it in place, as she looks up with half-lidded eyes,\n\noverwhelmed expression, head thrown back, mouth open, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T006",
+        "title": "뮤즈 베라 T06 · 시트·거울 앞 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe stands before the tall mirror wearing a white sheet wrapped around her body, the sheet slipping from one shoulder, one hand holding it to her chest, as she looks at her own reflection,\n\ncool annoyed blush with half-lidded eyes, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T007",
+        "title": "뮤즈 베라 T07 · 시트·침대 가장자리 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe sits on the edge of the white bed wearing a white sheet wrapped around her body, the sheet slipping from one shoulder, one hand holding it to her chest, as she leans toward the viewer,\n\ndazed pleasure, unfocused eyes and parted lips, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T008",
+        "title": "뮤즈 베라 T08 · 시트·소파 위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe reclines on the black sofa wearing a white sheet wrapped around her body, the sheet slipping from one shoulder, one hand holding it to her chest, as she arches her back,\n\nbreathless smile, cheeks flushed, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T009",
+        "title": "뮤즈 베라 T09 · 시트·창가 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe stands at the white window wearing a white sheet wrapped around her body, the sheet slipping from one shoulder, one hand holding it to her chest, as she looks over her shoulder,\n\narched back, eyes closed, lips parted in a moan, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T010",
+        "title": "뮤즈 베라 T10 · 시트·바닥 무릎 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe kneels on the white rug wearing a white sheet wrapped around her body, the sheet slipping from one shoulder, one hand holding it to her chest, as she looks up with half-lidded eyes,\n\nsultry half-lidded gaze and soft parted lips, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T011",
+        "title": "뮤즈 베라 T11 · 젖은 셔츠·거울 앞 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe stands before the tall mirror wearing a soaked white shirt hanging open over a black satin bra, clear water dripping down her collarbone, one hand wringing the shirt hem, as she looks at her own reflection,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T012",
+        "title": "뮤즈 베라 T12 · 젖은 셔츠·침대 가장자리 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe sits on the edge of the white bed wearing a soaked white shirt hanging open over a black satin bra, clear water dripping down her collarbone, one hand wringing the shirt hem, as she leans toward the viewer,\n\na lazy smile with half-lidded eyes, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T013",
+        "title": "뮤즈 베라 T13 · 젖은 셔츠·소파 위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe reclines on the black sofa wearing a soaked white shirt hanging open over a black satin bra, clear water dripping down her collarbone, one hand wringing the shirt hem, as she arches her back,\n\neyes squeezed shut, mouth open in a silent moan, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T014",
+        "title": "뮤즈 베라 T14 · 젖은 셔츠·창가 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe stands at the white window wearing a soaked white shirt hanging open over a black satin bra, clear water dripping down her collarbone, one hand wringing the shirt hem, as she looks over her shoulder,\n\nteasing smile, tongue touching her lower lip, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T015",
+        "title": "뮤즈 베라 T15 · 젖은 셔츠·바닥 무릎 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe kneels on the white rug wearing a soaked white shirt hanging open over a black satin bra, clear water dripping down her collarbone, one hand wringing the shirt hem, as she looks up with half-lidded eyes,\n\noverwhelmed expression, head thrown back, mouth open, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T016",
+        "title": "뮤즈 베라 T16 · 슬립·거울 앞 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe stands before the tall mirror wearing a thin black silk slip dress, one strap fallen off her shoulder, the hem riding up her thighs, as she looks at her own reflection,\n\ncool annoyed blush with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T017",
+        "title": "뮤즈 베라 T17 · 슬립·침대 가장자리 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe sits on the edge of the white bed wearing a thin black silk slip dress, one strap fallen off her shoulder, the hem riding up her thighs, as she leans toward the viewer,\n\ndazed pleasure, unfocused eyes and parted lips, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T018",
+        "title": "뮤즈 베라 T18 · 슬립·소파 위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe reclines on the black sofa wearing a thin black silk slip dress, one strap fallen off her shoulder, the hem riding up her thighs, as she arches her back,\n\nbreathless smile, cheeks flushed, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T019",
+        "title": "뮤즈 베라 T19 · 슬립·창가 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe stands at the white window wearing a thin black silk slip dress, one strap fallen off her shoulder, the hem riding up her thighs, as she looks over her shoulder,\n\narched back, eyes closed, lips parted in a moan, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T020",
+        "title": "뮤즈 베라 T20 · 슬립·바닥 무릎 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe kneels on the white rug wearing a thin black silk slip dress, one strap fallen off her shoulder, the hem riding up her thighs, as she looks up with half-lidded eyes,\n\nsultry half-lidded gaze and soft parted lips, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T021",
+        "title": "뮤즈 베라 T21 · 란제리·거울 앞 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe stands before the tall mirror wearing a black lace bra and matching briefs, one strap slipped off her shoulder, her fingers toying with the clasp, as she looks at her own reflection,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T022",
+        "title": "뮤즈 베라 T22 · 란제리·침대 가장자리 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe sits on the edge of the white bed wearing a black lace bra and matching briefs, one strap slipped off her shoulder, her fingers toying with the clasp, as she leans toward the viewer,\n\na lazy smile with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T023",
+        "title": "뮤즈 베라 T23 · 란제리·소파 위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe reclines on the black sofa wearing a black lace bra and matching briefs, one strap slipped off her shoulder, her fingers toying with the clasp, as she arches her back,\n\neyes squeezed shut, mouth open in a silent moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T024",
+        "title": "뮤즈 베라 T24 · 란제리·창가 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe stands at the white window wearing a black lace bra and matching briefs, one strap slipped off her shoulder, her fingers toying with the clasp, as she looks over her shoulder,\n\nteasing smile, tongue touching her lower lip, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T025",
+        "title": "뮤즈 베라 T25 · 란제리·바닥 무릎 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe kneels on the white rug wearing a black lace bra and matching briefs, one strap slipped off her shoulder, her fingers toying with the clasp, as she looks up with half-lidded eyes,\n\noverwhelmed expression, head thrown back, mouth open, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T026",
+        "title": "뮤즈 베라 T26 · 비키니·거울 앞 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe stands before the tall mirror wearing a glossy black strappy bikini, one string untied and draped down her arm, clear water droplets on her waist, as she looks at her own reflection,\n\ncool annoyed blush with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T027",
+        "title": "뮤즈 베라 T27 · 비키니·침대 가장자리 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe sits on the edge of the white bed wearing a glossy black strappy bikini, one string untied and draped down her arm, clear water droplets on her waist, as she leans toward the viewer,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T028",
+        "title": "뮤즈 베라 T28 · 비키니·소파 위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe reclines on the black sofa wearing a glossy black strappy bikini, one string untied and draped down her arm, clear water droplets on her waist, as she arches her back,\n\nbreathless smile, cheeks flushed, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T029",
+        "title": "뮤즈 베라 T29 · 비키니·창가 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe stands at the white window wearing a glossy black strappy bikini, one string untied and draped down her arm, clear water droplets on her waist, as she looks over her shoulder,\n\narched back, eyes closed, lips parted in a moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T030",
+        "title": "뮤즈 베라 T30 · 비키니·바닥 무릎 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe kneels on the white rug wearing a glossy black strappy bikini, one string untied and draped down her arm, clear water droplets on her waist, as she looks up with half-lidded eyes,\n\nsultry half-lidded gaze and soft parted lips, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T031",
+        "title": "뮤즈 베라 T31 · 가운·거울 앞 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe stands before the tall mirror wearing a white bathrobe hanging open over a black lace bra, the belt loose at her waist, one hand holding the robe shut, as she looks at her own reflection,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T032",
+        "title": "뮤즈 베라 T32 · 가운·침대 가장자리 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe sits on the edge of the white bed wearing a white bathrobe hanging open over a black lace bra, the belt loose at her waist, one hand holding the robe shut, as she leans toward the viewer,\n\na lazy smile with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T033",
+        "title": "뮤즈 베라 T33 · 가운·소파 위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe reclines on the black sofa wearing a white bathrobe hanging open over a black lace bra, the belt loose at her waist, one hand holding the robe shut, as she arches her back,\n\neyes squeezed shut, mouth open in a silent moan, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T034",
+        "title": "뮤즈 베라 T34 · 가운·창가 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe stands at the white window wearing a white bathrobe hanging open over a black lace bra, the belt loose at her waist, one hand holding the robe shut, as she looks over her shoulder,\n\nteasing smile, tongue touching her lower lip, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T035",
+        "title": "뮤즈 베라 T35 · 가운·바닥 무릎 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe kneels on the white rug wearing a white bathrobe hanging open over a black lace bra, the belt loose at her waist, one hand holding the robe shut, as she looks up with half-lidded eyes,\n\noverwhelmed expression, head thrown back, mouth open, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T036",
+        "title": "뮤즈 베라 T36 · 앞치마·거울 앞 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe stands before the tall mirror wearing a white apron worn over bare skin, the ties loose at her back, one hand holding a white cup, as she looks at her own reflection,\n\ncool annoyed blush with half-lidded eyes, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T037",
+        "title": "뮤즈 베라 T37 · 앞치마·침대 가장자리 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe sits on the edge of the white bed wearing a white apron worn over bare skin, the ties loose at her back, one hand holding a white cup, as she leans toward the viewer,\n\ndazed pleasure, unfocused eyes and parted lips, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T038",
+        "title": "뮤즈 베라 T38 · 앞치마·소파 위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe reclines on the black sofa wearing a white apron worn over bare skin, the ties loose at her back, one hand holding a white cup, as she arches her back,\n\nbreathless smile, cheeks flushed, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T039",
+        "title": "뮤즈 베라 T39 · 앞치마·창가 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe stands at the white window wearing a white apron worn over bare skin, the ties loose at her back, one hand holding a white cup, as she looks over her shoulder,\n\narched back, eyes closed, lips parted in a moan, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T040",
+        "title": "뮤즈 베라 T40 · 앞치마·바닥 무릎 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe kneels on the white rug wearing a white apron worn over bare skin, the ties loose at her back, one hand holding a white cup, as she looks up with half-lidded eyes,\n\nsultry half-lidded gaze and soft parted lips, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T041",
+        "title": "뮤즈 베라 T41 · 거품 목욕·거울 앞 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe stands before the tall mirror wearing a white bath full of foam, bubbles clinging to her bare shoulders, one hand trailing through the foam, as she looks at her own reflection,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T042",
+        "title": "뮤즈 베라 T42 · 거품 목욕·침대 가장자리 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe sits on the edge of the white bed wearing a white bath full of foam, bubbles clinging to her bare shoulders, one hand trailing through the foam, as she leans toward the viewer,\n\na lazy smile with half-lidded eyes, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T043",
+        "title": "뮤즈 베라 T43 · 거품 목욕·소파 위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe reclines on the black sofa wearing a white bath full of foam, bubbles clinging to her bare shoulders, one hand trailing through the foam, as she arches her back,\n\neyes squeezed shut, mouth open in a silent moan, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T044",
+        "title": "뮤즈 베라 T44 · 거품 목욕·창가 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe stands at the white window wearing a white bath full of foam, bubbles clinging to her bare shoulders, one hand trailing through the foam, as she looks over her shoulder,\n\nteasing smile, tongue touching her lower lip, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T045",
+        "title": "뮤즈 베라 T45 · 거품 목욕·바닥 무릎 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe kneels on the white rug wearing a white bath full of foam, bubbles clinging to her bare shoulders, one hand trailing through the foam, as she looks up with half-lidded eyes,\n\noverwhelmed expression, head thrown back, mouth open, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T046",
+        "title": "뮤즈 베라 T46 · 손으로 가리기·거울 앞 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe stands before the tall mirror wearing her long straight pale hair and both hands covering her bare chest, her arms crossed tightly over her chest, as she looks at her own reflection,\n\ncool annoyed blush with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T047",
+        "title": "뮤즈 베라 T47 · 손으로 가리기·침대 가장자리 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe sits on the edge of the white bed wearing her long straight pale hair and both hands covering her bare chest, her arms crossed tightly over her chest, as she leans toward the viewer,\n\ndazed pleasure, unfocused eyes and parted lips, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T048",
+        "title": "뮤즈 베라 T48 · 손으로 가리기·소파 위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe reclines on the black sofa wearing her long straight pale hair and both hands covering her bare chest, her arms crossed tightly over her chest, as she arches her back,\n\nbreathless smile, cheeks flushed, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T049",
+        "title": "뮤즈 베라 T49 · 손으로 가리기·창가 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe stands at the white window wearing her long straight pale hair and both hands covering her bare chest, her arms crossed tightly over her chest, as she looks over her shoulder,\n\narched back, eyes closed, lips parted in a moan, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      },
+      {
+        "id": "MU-VERA-T050",
+        "title": "뮤즈 베라 T50 · 손으로 가리기·바닥 무릎 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "VERA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe kneels on the white rug wearing her long straight pale hair and both hands covering her bare chest, her arms crossed tightly over her chest, as she looks up with half-lidded eyes,\n\nsultry half-lidded gaze and soft parted lips, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
       }
     ]
   }
