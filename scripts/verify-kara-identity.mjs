@@ -8,7 +8,7 @@
 //   ⑦ 정본 묘사가 다섯 앵커를 다 갖췄는가 — 눈색/동공 · 앞머리 · 헤어 실루엣 · 고유 장식
 //      (2B처럼 원작이 눈을 가리는 캐릭터는 blindfold가 눈 앵커를 대신한다)
 //
-// 검사 범위도 v91의 v73·v75·v92·v95에서 v73~v96 전체(색연필선화에서 옮긴 CL-* 20장 포함)로 넓혔다.
+// 검사 범위도 v91의 v73·v75·v92·v95에서 v73~v102 전체(색연필선화에서 옮긴 CL-* 20장 포함)로 넓혔다.
 //
 // 사용: node scripts/verify-kara-identity.mjs          (위반이 있으면 exit 1)
 //       node scripts/verify-kara-identity.mjs --json   (요약만 JSON으로)
@@ -28,7 +28,11 @@ const CARD_FILES = [
   ['prompts-anime-v93.js', ['ANIME_V93_WORKS']],
   ['prompts-anime-v94.js', ['ANIME_V94_ADULT_WORKS']],
   ['prompts-anime-v95.js', ['ANIME_V95_ADULT_WORKS', 'ANIME_V95_ROMANCE_WORKS']],
-  ['prompts-anime-v96.js', ['ANIME_V96_WORKS', 'ANIME_V96_ADULT_WORKS']]
+  ['prompts-anime-v96.js', ['ANIME_V96_WORKS', 'ANIME_V96_ADULT_WORKS']],
+  // v102(2026-12-11): 원작 의상·스킨·전투씬 144장도 같은 정본 DNA·가드를 쓴다.
+  ['prompts-anime-v102.js', ['ANIME_V102_WORKS']],
+  // v103(2026-12-12): 2배치 신규 6명 144장도 같다.
+  ['prompts-anime-v103.js', ['ANIME_V103_WORKS']]
 ];
 
 const cards = [];
