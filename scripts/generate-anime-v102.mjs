@@ -76,7 +76,7 @@ const GAZES_V102 = [
   'rest on her own hands', 'lift past the camera', 'follow one slow horizontal line',
   'stay unreadable', 'find the open sky', 'settle out of sight',
   'travel slowly sideways', 'meet the viewer steadily', 'drop to her wrist',
-  'hold on a distant point', 'hold the empty street', 'rest where the light falls',
+  'hold on a distant point', 'hold a point far off', 'rest where the light falls',
   'flick aside and back', 'stay wide and clear', 'fix on the middle distance',
   'settle on the lens', 'drift down and away', 'hold level and calm'
 ];

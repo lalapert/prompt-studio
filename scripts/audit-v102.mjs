@@ -133,13 +133,19 @@ add('사전', 'A·B형 전투 장면 = plan.battle', Object.values(OUTFITS_V102)
 // 옷과 자세가 물리적으로 어긋나는 조합(힐 신고 물에 들어감, 샌들 신고 눈밭, 트레인 끌고
 // 사다리 오르기, 맨발로 깨진 유리 위)을 데이터 문장 단위로 본다. 카드 본문이 아니라
 // 사전의 `outfit`·`setting`·`detail`·`pose`를 직접 읽으므로 생성 전에 잡힌다.
+// 이 검사는 batch 1·2를 가리지 않고 전부 본다(v103 데이터도 같은 물리 규칙을 지켜야 한다).
 const POSE_OUTFIT_TRAPS = [
   { name: '힐·펌프스 + 물에 들어감', outfit: /\b(?:heels?|pumps|stilettos?)\b/i, scene: /\b(?:wading|in the water|into the surf|thigh-deep|standing in water)\b/i },
   { name: '샌들 + 눈·얼음', outfit: /\bsandals?\b/i, scene: /\b(?:snow|frost|ice)\b/i },
   { name: '울 코트·모피 + 물놀이', outfit: /\b(?:wool coat|fur|parka|winter coat)\b/i, scene: /\b(?:swimming|wading|in the water|into the surf)\b/i },
-  { name: '트레인 드레스 + 등반', outfit: /\b(?:train|gown)\b/i, scene: /\b(?:ladder|climbing|scaling)\b/i },
+  { name: '트레인 드레스 + 등반', outfit: /\b(?:train|gown)\b/i, scene: /\b(?:climbing|climbs|scaling|scales the|on the ladder|up the ladder|on the rungs)\b/i },
   { name: '맨발 + 거친 바닥', outfit: /\bbare feet\b/i, scene: /\b(?:gravel|broken glass|snow)\b/i },
-  { name: '수영복 + 실내 집무', outfit: /\b(?:bikini|swimsuit|one-piece)\b/i, scene: /\b(?:office|desk|boardroom|council)\b/i }
+  { name: '수영복 + 실내 집무', outfit: /\b(?:bikini|swimsuit|one-piece)\b/i, scene: /\b(?:office|desk|boardroom|council)\b/i },
+  // 세린 요청 P3(2026-12-12): 바닥에 끌리는 길이의 옷은 무릎을 꿇거나 엎드린 자세에서
+  // 밑단이 접히고 깔린 자리가 화면에 남는다. 구도상 피할 수 없으면 옷이나 자세를 바꾼다.
+  { name: '바닥길이·트레인 + 무릎/엎드림', outfit: /\b(?:floor[- ]length|full[- ]length|trailing|sweeping (?:hem|skirt|gown)|hem (?:brushing|dragging|sweeping|pools?))\b/i, scene: /\b(?:kneel(?:s|ing)?|on one knee|crouch(?:es|ing|ed)?|prone|face[- ]down|crawl(?:s|ing)?)\b/i },
+  // 모래·해변에서 힐은 발이 파묻혀 접지가 무너진다(부츠·샌들은 접지면을 적어 통과).
+  { name: '힐·펌프스 + 모래', outfit: /\b(?:heels?|pumps|stilettos?)\b/i, scene: /\b(?:sand|beach|beaches|dunes?|shoreline)\b/i }
 ];
 const poseOutfitHits = [];
 for (const [key, outfit] of Object.entries(ORIGINAL_OUTFITS)) {
