@@ -1468,7 +1468,7 @@ v83~v100은 영어 대사를 그림에 구웠고(v99까지 34자·2줄 제한), 
 ### 41-5. 검수
 
 - `node scripts/generate-anime-v102.mjs` — 144장 생성(8단어 겹침·조합 흔적 검사 포함, 실패 시 데이터를 고치라는 오류로 멈춤).
-- `node scripts/audit-v102.mjs --md` — 자체 **33지표 100/100**(수량·배치·규격·태그·경계·문장·사전·문서).
+- `node scripts/audit-v102.mjs --md` — 자체 **35지표 100/100**(수량·배치·규격·태그·경계·문장·사전·설계안 §5·문서). 설계안 §5의 5검사 중 마지막 `자세-의상 금지 조합 0`과 A형 피격 컷 검사를 이번에 넣었습니다.
 - `npm test` **119개** — v102 검사 3개(144장 규격·사전·화면 전투 필터) + 전투 총계 107장 + 자산 목록.
 - `node scripts/invariants.mjs` 위반 0(일반 3,375 · 성인 2,686 · 업로드 197) · `node scripts/verify-kara-identity.mjs` 2,070장·정본 87/87 위반 0 · `node scripts/audit-identity-v98.mjs --strict` 만점 87명.
 

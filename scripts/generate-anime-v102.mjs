@@ -39,13 +39,13 @@ const { WORK_INDEX, characterKeyOfCard } = load('src/work-index.js', ['WORK_INDE
 // v73의 같은 어휘를 그대로 쓰면 기존 카드와 8단어가 겹친다(마키마 77장 등). 그래서 원작
 // 카드용으로 어휘를 새로 적었다. 표정은 캐릭터 안에서 세 절 조합이 겹치지 않게 돌린다.
 const MOUTHS_V102 = [
-  'curves at one corner without opening', 'stays gently closed', 'parts on a quiet breath',
+  'curves at one corner with her lips together', 'stays gently closed', 'parts on a quiet breath',
   'presses into a soft line', 'holds a small level smile', 'turns up at the very edge',
   'relaxes a fraction', 'sets firm and even', 'opens a little on a word',
   'keeps a mild curve', 'tightens and eases again', 'stays still and composed',
   'lifts into a knowing smile', 'draws thin for an instant', 'settles into calm',
   'curves with a trace of irony', 'rests half open', 'closes over a held breath',
-  'eases into a faint smirk', 'holds its shape without effort', 'barely moves at all',
+  'eases into a faint smirk', 'holds its shape with ease', 'barely moves at all',
   'softens at the lower lip', 'flattens and recovers', 'widens slightly',
   'keeps its own counsel', 'falls into a neutral line', 'turns down for a heartbeat',
   'shapes a silent word', 'stays quiet and level', 'warms into a small smile',
@@ -54,30 +54,30 @@ const MOUTHS_V102 = [
   'bites down on a smile', 'stays slack and untroubled', 'draws back from her teeth',
   'settles into a considering line', 'lifts a little at the corner', 'stays firmly closed',
   'loses its tension by degrees', 'curves as though at a private joke', 'holds a flat refusal',
-  'gives nothing away at all', 'softens without opening'
+  'gives away only a trace', 'softens with her lips together'
 ];
 const CHINS_V102 = [
   'dips toward her collar', 'lifts to the light', 'turns a fraction aside',
   'stays perfectly level', 'tilts just off centre', 'drops an inch',
   'swings toward the sound', 'is carried a little high', 'settles toward her shoulder',
   'eases forward', 'pulls back a touch', 'angles over her shoulder',
-  'sinks as she listens', 'points at the far door', 'holds its line',
+  'sinks as she listens', 'lifts toward the open air', 'holds its line',
   'rises past the frame', 'turns from the glare', 'rests low',
   'inclines to one side', 'is held quite still', 'drops behind her fist',
-  'lifts with her breath', 'turns to the window', 'stays tucked down',
-  'presses toward her hand', 'swings away from the lamp', 'settles square to the lens',
+  'lifts with her breath', 'turns toward the distance', 'stays tucked down',
+  'presses toward her hand', 'swings aside and back', 'settles square to the lens',
   'eases back', 'tips toward the floor', 'comes up slowly'
 ];
 const GAZES_V102 = [
   'hold the lens and stay', 'drift past her shoulder', 'rest on something small',
-  'slide toward the light', 'settle beyond the frame', 'keep to the floorboards',
-  'narrow against the glare', 'fix on the far wall', 'wander toward the sound',
+  'slide toward the light', 'settle beyond the frame', 'keep low and steady',
+  'narrow against the glare', 'fix on a point far off', 'wander toward the sound',
   'lower under their lashes', 'cut sideways and back', 'hold steady and cool',
-  'rest on her own hands', 'lift past the camera', 'follow the line of the room',
-  'stay unreadable', 'find the window', 'settle out of sight',
-  'travel along the counter', 'meet the viewer without blinking', 'drop to her wrist',
-  'hold on a distant point', 'move over the crowd', 'rest where the light falls',
-  'flick to the door', 'stay wide and clear', 'fix on the middle distance',
+  'rest on her own hands', 'lift past the camera', 'follow one slow horizontal line',
+  'stay unreadable', 'find the open sky', 'settle out of sight',
+  'travel slowly sideways', 'meet the viewer steadily', 'drop to her wrist',
+  'hold on a distant point', 'hold the empty street', 'rest where the light falls',
+  'flick aside and back', 'stay wide and clear', 'fix on the middle distance',
   'settle on the lens', 'drift down and away', 'hold level and calm'
 ];
 const PLACEMENTS_V102 = [
@@ -86,9 +86,9 @@ const PLACEMENTS_V102 = [
 ];
 const SPACES_V102 = [
   'the upper register stays empty', 'open air keeps the top clear', 'the back plane falls away quiet',
-  'a calm margin sits above her', 'the far depth reads soft and flat', 'nothing presses in above',
+  'a calm margin sits above her', 'the far depth reads soft and flat', 'the air above stays open',
   'the background keeps its distance', 'the top of the frame breathes', 'empty air fills the top third',
-  'space opens over her head', 'the frame leaves her headroom', 'the backdrop holds no weight',
+  'space opens over her head', 'the frame leaves her headroom', 'the backdrop stays flat and light',
   'the edges settle into silence', 'depth runs out behind her', 'the upper band stays plain',
   'the distance stays undisturbed'
 ];
@@ -226,14 +226,16 @@ function cameraSentence(task, index, attempt) {
 }
 
 function expressionSentence(task, index, attempt) {
-  const salt = hashOf(`expr|${index}|${attempt}`);
+  const salt = hashOf(`expr|${task.outfit.prefix}|${index}|${attempt}`);
   // 입은 캐릭터 안에서 한 번만 쓴다 — 같은 입 문구가 두 카드에 나오면 "her mouth …, her chin"
   // 구간이 8단어로 겹친다. 나머지 두 절은 30×30 조합을 훑는다.
-  const mouthIndex = (index * 7 + attempt) % MOUTHS_V102.length;
+  // 캐릭터마다 시작점을 옮겨(charSalt) 같은 순번의 카드가 다른 캐릭터와 같은 표정 문장이 되지 않게 한다.
+  const charSalt = hashOf(task.outfit.prefix) % 97;
+  const mouthIndex = (index * 7 + attempt + charSalt) % MOUTHS_V102.length;
   if (task.usedMouths.has(mouthIndex)) return null;
   const mouth = MOUTHS_V102[mouthIndex];
-  const chin = take(CHINS_V102, index * 5 + Math.floor(attempt / 30) * 7);
-  const gaze = take(GAZES_V102, index * 7 + Math.floor(attempt / 900) * 11);
+  const chin = take(CHINS_V102, index * 5 + charSalt + Math.floor(attempt / 30) * 7);
+  const gaze = take(GAZES_V102, index * 7 + charSalt * 3 + Math.floor(attempt / 900) * 11);
   const variants = [
     `Her mouth ${mouth}, her chin ${chin}, and her eyes ${gaze}.`,
     `Her mouth ${mouth}; her chin ${chin}; her eyes ${gaze}.`,

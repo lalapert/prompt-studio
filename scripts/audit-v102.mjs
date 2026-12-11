@@ -126,6 +126,35 @@ add('사전', '원작 복장 사전 6명·24장면', Object.entries(ORIGINAL_OUT
 add('사전', '복장 이름 캐릭터별 24종(같은 옷 재사용 0)', Object.values(ORIGINAL_OUTFITS).filter(outfit => new Set(outfit.looks.map(look => look.ko)).size === 24).length, Object.values(ORIGINAL_OUTFITS).every(outfit => new Set(outfit.looks.map(look => look.ko)).size === 24));
 add('사전', 'A·B형 전투 장면 = plan.battle', Object.values(ORIGINAL_OUTFITS).every(outfit => outfit.looks.filter(look => look.battle).length === outfit.plan.battle) ? '일치' : '불일치', Object.values(ORIGINAL_OUTFITS).every(outfit => outfit.looks.filter(look => look.battle).length === outfit.plan.battle));
 
+// ── 설계안 §5 'PR 공통 규칙' 5검사 중 자세-의상 금지 조합 ────────────────────
+// 옷과 자세가 물리적으로 어긋나는 조합(힐 신고 물에 들어감, 샌들 신고 눈밭, 트레인 끌고
+// 사다리 오르기, 맨발로 깨진 유리 위)을 데이터 문장 단위로 본다. 카드 본문이 아니라
+// 사전의 `outfit`·`setting`·`detail`·`pose`를 직접 읽으므로 생성 전에 잡힌다.
+const POSE_OUTFIT_TRAPS = [
+  { name: '힐·펌프스 + 물에 들어감', outfit: /\b(?:heels?|pumps|stilettos?)\b/i, scene: /\b(?:wading|in the water|into the surf|thigh-deep|standing in water)\b/i },
+  { name: '샌들 + 눈·얼음', outfit: /\bsandals?\b/i, scene: /\b(?:snow|frost|ice)\b/i },
+  { name: '울 코트·모피 + 물놀이', outfit: /\b(?:wool coat|fur|parka|winter coat)\b/i, scene: /\b(?:swimming|wading|in the water|into the surf)\b/i },
+  { name: '트레인 드레스 + 등반', outfit: /\b(?:train|gown)\b/i, scene: /\b(?:ladder|climbing|scaling)\b/i },
+  { name: '맨발 + 거친 바닥', outfit: /\bbare feet\b/i, scene: /\b(?:gravel|broken glass|snow)\b/i },
+  { name: '수영복 + 실내 집무', outfit: /\b(?:bikini|swimsuit|one-piece)\b/i, scene: /\b(?:office|desk|boardroom|council)\b/i }
+];
+const poseOutfitHits = [];
+for (const [key, outfit] of Object.entries(ORIGINAL_OUTFITS)) {
+  for (const look of outfit.looks) {
+    const sceneText = `${look.setting} ${look.detail} ${look.pose}`;
+    for (const trap of POSE_OUTFIT_TRAPS) {
+      if (trap.outfit.test(look.outfit) && trap.scene.test(sceneText)) {
+        poseOutfitHits.push(`${outfit.ko}/${look.ko}: ${trap.name}`);
+      }
+    }
+  }
+}
+add('설계안 §5', '자세-의상 금지 조합 0', poseOutfitHits.length ? poseOutfitHits.join(', ') : '0건', poseOutfitHits.length === 0);
+
+// A형 전투 배열 — 설계안 §4.5는 A형 8장을 "무기 3 + 필살 3 + 피격·전후 2"로 정한다.
+const hitLooks = Object.values(ORIGINAL_OUTFITS).flatMap(outfit => outfit.looks.filter(look => look.hit).map(look => `${outfit.ko}/${look.ko}`));
+add('설계안 §5', 'A형 전투 피격 컷 1~2장', `${hitLooks.length}장 (${hitLooks.join(' · ')})`, hitLooks.length >= 1 && hitLooks.length <= 2);
+
 // ── 문서 ─────────────────────────────────────────────────────────────────────
 const rules = read('PROMPT_WRITING_RULES.md');
 const readme = read('README.md');
