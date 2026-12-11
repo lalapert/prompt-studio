@@ -23,6 +23,19 @@ npm run preview
 
 체크, 직접 추가한 카드, 커스텀 OC는 브라우저의 로컬 저장소에 있습니다. 기존 Pages 주소를 같은 브라우저 프로필에서 다시 열면 이전 데이터를 읽습니다. 내려받은 HTML, 다른 도메인, 다른 프로필은 각자의 저장 공간을 사용합니다.
 
+## 만화 연재 v101 — 무글자 생성 + 코드 말풍선 합성 (2026-12-11)
+
+그림에 글자를 굽지 않습니다. **Krea 2는 사람·배경·표정·짧은 효과음만** 그리고, 말풍선·캡션·UI 창·화수 헤더는 **`scripts/compose_webtoon_bubbles.py`가 코드로** 그립니다. 그림에 구운 영어 말풍선 위치가 컷마다 달라 한글 자막이 겹치고, 표지 제목·화수까지 그림에 섞여 다시 그려야 했던 v83~v100의 문제를 없앱니다. 최신 대본(**16:29 KST, 세린 부장(@karina) 전달 정본**)으로 《마법학교 악역 영애라구요?》 1~5화 45장의 대사·한영 병기를 다시 넣었습니다.
+
+- **무글자 프롬프트**: 70장 전부 `speech bubble`·`caption`·`lettering`·`typography`·`title`·`Text:` 토큰 **0건**(전수 감사 `node scripts/audit-comic-bubble.mjs`, 테스트 `tests/comic-bubble.test.mjs`). 본문 마지막 문단은 `pure illustration only … no Korean characters, no watermark, no signature`.
+- **상단 25~30% 여백 지시**: 모든 카드에 `the top twenty-five to thirty percent of the frame left completely clear and empty, every face, hand and prop kept in the lower seventy percent of the frame`, 칸마다 `the top twenty-five to thirty percent of this panel kept completely clear, the figure set low in the frame`. 말풍선이 앉을 자리를 구도로 미리 비웁니다.
+- **말풍선 3종**: `[일반]` → `speech`(진짜 타원 + 두꺼운 검정 테두리 + 뾰족 꼬리) · `[생각]` → `thought`(타원 + 점점 작아지는 구슬 꼬리 `o O`) · `[외침]` → `burst`(뾰족 폭발형 + 뾰족 꼬리). 긴 `[일반]` 대사는 문장 경계에서 **연결 2말풍선**(겹친 타원 하나, 4컷).
+- **한글 메인 + 영어 번역**: 한글이 크고 굵게(폰트가 Regular뿐이라 획을 덧그려 굵게), 바로 아래 영어가 조금 작고 깔끔하게. **글자 길이에 맞춰 말풍선이 자동으로 커지고**, 칸에 다 들어가지 않으면 글자 크기를 5.5%씩 줄여 다시 배치합니다. 한 칸에 2~5개 말풍선이 와도 서로 겹치지 않게 위에서 아래로 쌓습니다.
+- **상단 화수·표지 헤더**: `1화`/`EPISODE 1`/표지 제목(한·영)을 **그림 위로 캔버스를 늘려** 띠에 그립니다(그림 안 캡션 아님). 표지 5장·예고 5장은 제목 헤더, 나머지 컷은 화수 헤더입니다.
+- **합성 입력(overlay) JSON**: 카드 1장 = JSON 1개. `node scripts/export-comic-overlay.mjs --out <폴더>`가 70장을, `--card <ID>`가 한 장을, `--dialogue <새 대본.json>`이 **대사만 갈아끼운** 결과를 내보냅니다(그림은 그대로). 화면의 `합성 JSON 복사` 버튼이 카드 1장 JSON을 클립보드로 넘깁니다.
+- **합성 실행**: `python3 scripts/compose_webtoon_bubbles.py art.png -o out.png --overlay CM-MV-01-02.json` (`--no-header` · `--pairs`(기존 자막 파이프라인 호환) · `--report` · `--debug`). Pillow만 있으면 됩니다.
+- **최신 대본 반영**: 45장 = 5화 × 9장(표지 1 + 본편 7 + 예고 1). 대사·한영 병기는 대본 원문에서 그대로 파싱했고, 등장인물 표에 **마리**(전속 하녀)·**비비안 로즈필드**(추종자)를 더했으며, 셀리아나 DNA를 대본의 **은발·붉은 눈**으로 맞췄습니다. 반전 스포일러(`혼의 씨앗`·몸 잠식)는 데이터에 0건입니다.
+
 ## 성인 억지 의상 교정 · 전투 필터 · 시노부 키 통합 (v100, 2026-12-11)
 
 승인된 설계안(`2026-12-11_1315_[설계]_성인-억지의상-전수검수-및-원작의상-전투씬-확충설계안_v1`)의 1차 PR입니다. `main` `2f5b710`(v98) 위에서 작업했고 **머지·배포는 하지 않습니다**(하린 측 교차검수용 PR 오픈까지).
@@ -109,14 +122,14 @@ npm run preview
 
 - **가변 하이브리드**: 표지 **1칸 고정** → 전개는 **2·3·4칸 자유 배분** → 클라이맥스는 **1칸 풀블리드**(회차마다 최소 1장). 템플릿 이름 `P1`~`P4`는 컷 수를 뜻하고, 한 회차에서 섞어 씁니다. 카드의 컷 수는 `panelCount`(1~4) 필드, 표지·클라이맥스는 `isKeyBeat`, 클라이맥스는 `isClimax`로 표시하며 세 필드 모두 `panels`·`pageRole`에서 파생합니다. 5칸 이상은 쓰지 않습니다(템플릿 예시 `CM-TP-04`는 4칸).
 - **화풍은 시리즈 기본 화풍 하나만 (v88)**: 시리즈마다 확정된 기본 화풍 한 줄(`series.style`)만 씁니다 — 마법학교 `clean anime cel shading, bold outlines, slightly desaturated school colours` · 연애 시뮬레이션 `clean modern webtoon lineart, soft cel shading, gentle pastel tones` · 악녀 빙의 `delicate rofan manhwa rendering, soft gradient cel shading, luminous eyes, thin elegant lineart` · 템플릿 `clean anime cel shading, bold outlines, readable shapes`. v82에서 시험용으로 넣었던 **테스트 화풍 10종 패널·화풍 치환·화풍 배지는 폐지**했고, 화면에는 화풍 선택기가 없습니다. 카드 본문의 화풍 문장은 시리즈 기본 화풍 그대로이며 카드별로 바뀌지 않습니다.
-- **대사는 영문 레터링 + 한글 자막**(`lettering: "baked"`, v83 · 말풍선 2개·2줄 v97): 말풍선에는 **영어 대사**를 굽고(컷당 말풍선 2개까지 · 한 말풍선 2줄 · 줄당 영문 34자 이내), **한글 번역**은 생성된 이미지의 말풍선 안, 영어 바로 아래 흰 여백에 자막으로 합성합니다. 말풍선은 `large roomy white oval speech bubbles with wide white padding` · `crisp bold black comic sans-serif English lettering` 기준이고, 꼬리 가드(`the tail points toward the speaker's mouth`)는 기본 포함입니다. UI 창은 좌상단 2행 고정이고 한 컷에 말풍선과 같이 두지 않습니다.
+- **대사는 코드가 그린다 (v101)**: 카드의 `text`(영문)·`ko`(한글)는 그림에 굽는 문장이 아니라 `compose_webtoon_bubbles.py`의 입력입니다. 프롬프트에는 말풍선·캡션·레터링 문구가 없고, 상단 25~30% 여백만 구도로 비웁니다. UI 창은 좌상단 2행 고정이고 한 컷에 말풍선과 같이 두지 않습니다.
 - **영어 원문 + 한글 번역 쌍**: 카드마다 영어 원문(`text`·`ui.lines`·`caption.lines`·`sfx.text`)과 한글 번역(`ko`)을 함께 두고, 카드 목록에 두 줄로 보여 줍니다. `대사 쌍 복사`는 영어/한글 쌍을, `프롬프트 복사`·`Text만 복사`는 영어만 내보냅니다.
 - **자막 합성 스크립트**: `scripts/compose_ko_subtitle.py`(저장소 편입, v86) — 말풍선·영어 글자 bbox를 자동 검출해 영어 바로 아래 흰 여백 가운데에 `(번역문)`을 은은한 짙은 회색 고딕(#686868)으로 넣습니다(`--subtitle` · `--pairs` · `--report` · `--debug`). 크기는 **영어 글자 높이 × 1.14**(샘플 3360×5024에서 글자 70px → 번역문 80px, v87에서 55px에서 키움)이고, 말풍선 흰 폭 90% · 여백 높이 80% · 아래 안전 여백(폰트의 10%, 최소 4px)을 넘으면 자동 축소하며 여백이 넓어도 영어 글자 높이의 1.45배를 넘지 않습니다(`--size-ratio` · `--max-size-ratio`). **번역문에 `\n`이 있으면 줄 단위로 그립니다(v97)** — 줄 수·줄간격·가운데 정렬·윤곽선·패딩을 `multiline_textbbox`·`multiline_text`로 계산해 둘째 줄 높이까지 아래 여백에서 빼고, 가장 넓은 줄이 흰 폭을 넘지 않을 때까지 줄입니다. 1줄 출력은 v87까지의 결과와 픽셀 단위로 같습니다. `scripts/verify-ko-subtitle-multiline.py`가 1줄·2줄·2말풍선·좁은 여백 5케이스를 합성해 여백 이탈·잘림·영어 겹침 0을 확인합니다. 화면 빌드에는 들어가지 않는 실행 도구이며 `opencv-python` · `numpy` · `Pillow`가 필요합니다.
 - **시리즈 4종**: ① 마법학교에 떨어진 덕후 ② 연애 시뮬레이션 창이 뜨는 학교 연애 ③ 악녀 빙의했는데 악역 연기를 못함 — 각 1화 7페이지(표지 + 6비트). ④ 마법학교 악역 영애라구요? — 회차 9컷 **single-cut** 45장(1~5화). 5번 시리즈는 비워 두었습니다. 템플릿 P1~P4 빈틀 4장도 함께 있습니다.
-- **카드**: 템플릿·컷 수·역할(표지/도입/전개/반전/클라이맥스/펀치라인)·`영문 레터링 + 한글 자막`·`풀블리드`·`중요 비트 · 1칸 고정`, 컷 분배 미리보기, 줄별 글자수(영문), `프롬프트 복사` · `Text만 복사` · `대사 쌍 복사` · `콘티 복사`.
+- **카드**: 템플릿·컷 수·역할(표지/도입/전개/반전/클라이맥스/펀치라인)·`무글자 그림 + 말풍선 합성`·생각/외침/연결 배지·`풀블리드`·`중요 비트 · 1칸 고정`·`상단 헤더` 표시, 컷 분배 미리보기(대사·생각·외침·연결), 줄별 글자수, `프롬프트 복사` · `Text만 복사` · `대사 쌍 복사` · `콘티 복사` · `합성 JSON 복사`.
 - **데이터**: `src/prompts-comic.js`. `body`는 `buildComicPrompt()`가 `panels`·`ui`·`caption`·`sfx`에서 파생하며, 테스트가 조립 결과와 카드 본문이 같은지 확인합니다. 고유명사 금지어 목록도 이 파일에 있습니다.
-- **무대사 컷은 말풍선을 언급하지 않음 (v99, 2026-12-11)**: 표지·내레이션처럼 대사가 없는 컷은 프롬프트에 말풍선 문구를 넣지 않습니다. v97까지 쓰던 `no speech bubble in this panel`은 이미지 모델이 부정어 `no`를 버리고 `speech bubble` 토큰에 반응해 가짜 말풍선 3~4개와 깨진 글씨를 만들었습니다(성민 님 실기 `CM-MV-01-00`·`CM-MV-01-01`). 지금은 무대사 컷에 긍정 구도 문장만 들어가고(`speech bubble`·`bubble` 토큰 0건, 전 카드 전수 검사 `node scripts/audit-comic-bubble.mjs`), 무대사 카드는 시리즈 말풍선 규칙·말풍선 레터링 문장 대신 캡션·UI·효과음 자리만 가리키는 레터링 문장을 씁니다. 그래도 말풍선이 나오면 카드에 안내된 대로 네거티브 프롬프트(또는 `--no`)에 `speech bubble, text bubble`을 넣습니다.
-- **검증**: `npm test` 103개 통과(만화 연재 8개 + v99 무대사 4개). 규칙은 [프롬프트 작성 규칙 §23·§26·§27](PROMPT_WRITING_RULES.md)에 정리했습니다.
+- **말풍선 토큰 0건 (v99 → v101)**: v97까지 무대사 컷에 쓰던 `no speech bubble in this panel`은 이미지 모델이 부정어 `no`를 버리고 `speech bubble` 토큰에 반응해 가짜 말풍선과 깨진 글씨를 만들었습니다(성민 님 실기). v101은 대사가 있는 컷까지 포함해 **모든 프롬프트에서 말풍선·캡션·레터링 토큰을 0건**으로 두고(`node scripts/audit-comic-bubble.mjs` 전수 검사), 글자는 합성기가 그립니다.
+- **검증**: `npm test` 113개 통과(만화 연재 8개 + 무글자/합성 회귀 7개 + 합성 파이프라인 6개). 규칙은 [프롬프트 작성 규칙 §23·§26·§27](PROMPT_WRITING_RULES.md)에 정리했습니다.
 
 ## 포맷 템플릿 — 의상 분해도 · 화풍 공식 · 은밀 관찰 앵글 (v85, 2026-12-10)
 

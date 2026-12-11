@@ -1393,3 +1393,45 @@ coming loose over one shoulder and her head tipped against the blind.
 - `npm run build` 통과 · `npm test` **103개** 통과(v95 잠금 문구 검사를 두 표기 허용으로 바꾸고, v100 검사 3개 추가 — 교정 문장·전투 태그/알약·시노부 통합).
 - `node scripts/invariants.mjs` 위반 0(일반 3,231 · 성인 2,686 · 업로드 197) · `node scripts/verify-kara-identity.mjs` 위반 0(1,926장 · 정본 87/87) · `node scripts/audit-identity-v98.mjs --strict` 만점 87명.
 - `node scripts/audit-kara-v100.mjs` 자체 30지표 **100/100** · `node scripts/generate-anime-v95.mjs` 자체 검사 통과.
+
+## 40. v101 — 만화 연재 무글자 생성 + 코드 말풍선 합성 (2026-12-11)
+
+세린 부장(@karina) 전달 · 하리 님 지시. 최신 대본(16:29 KST, 지민 보관함 `episodes-1-3.md`·`episodes-4-5.md`·`manhwa-bible.md`)을 정본으로 삼아 《마법학교 악역 영애라구요?》 1~5화 45장을 다시 쓰고, 그림과 글자의 역할을 나눴습니다.
+
+### 40-1. 왜 바꾸나
+
+v83~v100은 영어 대사를 그림에 구웠고(v99까지 34자·2줄 제한), 한글은 `compose_ko_subtitle.py`가 영어 아래 흰 여백에 얹었습니다. 이미지 모델이 그린 말풍선 위치·크기가 컷마다 달라 자막이 겹치거나 잘렸고, 표지 제목·화수까지 그림에 섞여 다시 그려야 했습니다. v101은 **그림은 그림만, 글자는 코드만** 맡깁니다.
+
+### 40-2. 프롬프트 규칙 (70장 전수)
+
+- 말풍선·캡션·레터링·타이포·제목·`Text:` 토큰 **0건**. 부정어도 쓰지 않는다(v99 교훈: `no speech bubble`이 오히려 말풍선을 부른다).
+- 상단 여백을 구도로 명시한다 — 카드: `the top twenty-five to thirty percent of the frame left completely clear and empty, every face, hand and prop kept in the lower seventy percent of the frame` / 칸: `the top twenty-five to thirty percent of this panel kept completely clear, the figure set low in the frame`.
+- 마지막 문단은 마감 가드 `pure illustration only, crisp clean linework, …, no Korean characters, no watermark, no signature`.
+- 본문은 5문단(페이지 헤더 / DNA / 여백·카메라 규칙 / 패널 / 마감)이고 한글 0자다.
+- 효과음(SFX)만 짧은 영문 한 마디를 그림에 남긴다(`crack`·`knock`·`creak` 등).
+
+### 40-3. 데이터 규칙
+
+- 대사 한 줄 = `{ position, type, text(영문), ko(한글), tail?, connect? }`. `type`은 `speech`(일반)·`thought`(생각)·`burst`(외침).
+- 긴 `[일반]` 대사는 문장 경계에서 두 말풍선으로 나누고 둘 다 `connect: true`(겹친 타원 하나로 그린다).
+- 표지·예고의 제목과 화수는 카드의 `header`(`kind`·`labelKo`·`labelEn`·`titleKo`·`titleEn`·`subtitleKo`·`subtitleEn`)에만 두고, 그림 안 캡션으로 넣지 않는다.
+- 카드 1장 = 합성 JSON 1개(`comicOverlay`). `scripts/export-comic-overlay.mjs`가 70장을 내보내고, `--dialogue <새 대본.json>`으로 대사만 갈아끼운다.
+
+### 40-4. 합성 규칙 (`scripts/compose_webtoon_bubbles.py`)
+
+- 한글이 메인(크고, 획을 덧그려 굵게), 영어는 바로 아래 작게(짙은 회색).
+- `speech`: 진짜 타원 + 두꺼운 검정 테두리 + 뾰족 꼬리(방향 지정). 이어지는 대사는 두 타원을 겹친 합집합 윤곽.
+- `thought`: 타원 + 점점 작아지는 구슬 꼬리 3개(뾰족 꼬리 금지).
+- `burst`: 뾰족 폭발형(13스파이크) + 뾰족 꼬리.
+- `caption`/`ui`: 흰 사각 박스 + 얇은 테두리, 좌상단(UI)·지정 위치(캡션).
+- 상단 헤더: 캔버스를 위로 늘려 띠에 화수·표지 제목을 그린다(표지 17.5%·예고 13.5%·본편 8.5% 높이).
+- 배치: 앵커에서 시작해 겹치면 아래로 쌓고, 칸을 넘치면 글자 크기를 5.5%씩 줄여 재배치. 말풍선이 칸 아래쪽에 내려앉으면 꼬리를 위로 뒤집는다.
+- 길이 상한은 합성기가 접으므로 v97의 34자 제한을 폐기했다(`COMIC_LIMITS.dialogueEn: 400`, 한글 180).
+
+### 40-5. 검증
+
+- `node scripts/audit-comic-bubble.mjs` — 70장 전수 글자 토큰 0건·상자 125개·헤더 70개.
+- `tests/comic-bubble.test.mjs` 7개 — 무글자 프롬프트·여백 문장·overlay 완전성·말풍선 3종·연결·헤더.
+- `tests/webtoon-overlay.test.mjs` 6개 — 70장 JSON 내보내기·새 대본 교체·실제 합성(Pillow 있을 때)·캡션 박스·`--pairs` 호환.
+- `tests/studio.test.mjs` 만화 8개 — 70장 규격·최신 대본 45장·화면·대사 쌍.
+- `npm test` 113개 · `node scripts/invariants.mjs` 위반 0 · `node scripts/verify-kara-identity.mjs` 위반 0.

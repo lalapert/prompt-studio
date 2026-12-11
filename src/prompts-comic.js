@@ -1,33 +1,41 @@
 // 「만화 연재」 카탈로그 (v80, 2026-12-09 · v82 가변 하이브리드 필드 ·
-// v83 영문 레터링 + 한글 자막 여백 구조 · v88 시리즈 기본 화풍만).
+// v88 시리즈 기본 화풍만 · v101 무글자 생성 + 코드 말풍선 합성).
 //
 // 하리 님 지시: 최상단 `배경화면 화보` 옆에 「만화 연재(만화 제작실)」 메뉴를 신설한다.
 // 세린 부장(@karina) 전달로 성민 님 확정 기준을 반영했다.
 //  - 가변 하이브리드 포맷: 표지 1칸 → 전개는 2·3·4칸 자유 배분 → 클라이맥스는 1장 1칸 풀블리드.
-//  - 말풍선 글자는 **영어**(lettering: "baked")로 굽고, 한글 번역은 말풍선 안 영어 바로 아래
-//    흰 여백에 자막으로 합성한다(`work/comic-subtitle/compose_ko_subtitle.py`). v83 개편.
-//    이유: 한글을 이미지에 직접 굽으면 글자가 깨졌다(2026-12-09 성민 님 확인).
-//  - 카드의 영어 원문은 `text`, 한글 번역은 `ko`에 함께 둔다. 프롬프트 `Text:` 블록에는
-//    영어만 들어가고, 화면·복사에서는 두 줄을 쌍으로 본다.
-//  - 말풍선 꼬리 가드(`the tail points toward the speaker's mouth`)를 카드 기본값으로 넣는다.
 //  - 고유명사(작품·학교·인물·주문 이름)는 어느 카드에도 넣지 않는다. 테스트가 금지어 목록으로 검사한다.
 //
 // 카드의 `body`는 손으로 쓰지 않는다. `panels`·`caption`·`ui`·`sfx`에서 `buildComicPrompt()`가 파생한다.
 // 그래야 카드마다 문장이 흩어지지 않고, 검수(글자수·말풍선·무대사 비율)가 한 곳에서 돈다.
 //
 // 성민 님 전용 프롬프트 제작실(PROMPT_WRITING_RULES.md §21)과는 완전히 별개다. 이 파일은 카탈로그
-// 데이터만 담고, 제작실의 localStorage(`sera_studio_workspace_v1`)를 읽거나 쓰지 않는다.
+// 데이터만 담고, 제작실의 localStorage(`sera_studio_workspace_v1`)을 읽거나 쓰지 않는다.
 //
 // v82: 한 슬라이드는 1~4칸(`panelCount`)이고 표지·중요·클라이맥스 비트는 1칸(풀블리드) 고정이다.
 // v88: 화풍은 시리즈마다 확정된 기본 화풍(`series.style`) 하나만 쓴다. v82의 테스트 화풍 10종은
 // 성민 님이 마법학교 기본 화풍을 확정하면서 폐지했다(카탈로그에 화풍 선택기·치환 없음).
-// v83: 말풍선은 `large roomy white oval speech bubbles with wide white padding` + `crisp bold black
-// comic sans-serif English lettering`. 영어 대사 아래 자막 한 줄이 들어갈 흰 여백을 비워 둔다.
-// 대사·UI·캡션·효과음 모두 영어로 굽고 한글 번역을 `ko`로 붙인다(`comicDialoguePairs`).
 // v99(2026-12-11): 무대사 컷은 말풍선을 언급하지 않는다. v97까지 무대사 칸에 넣던
 // `no speech bubble in this panel`은 이미지 모델이 부정어를 버리고 `speech bubble` 토큰에 반응해
-// 표지·내레이션 컷에 가짜 말풍선과 깨진 글씨를 만들었다. 무대사 칸은 긍정 구도 문장만 쓰고,
-// 말풍선이 0개인 카드는 시리즈 `bubbleRule`·`COMIC_LETTERING_EN` 대신 전용 문장을 쓴다.
+// 표지·내레이션 컷에 가짜 말풍선과 깨진 글씨를 만들었다. 무대사 칸은 긍정 구도 문장만 쓴다.
+//
+// v101(2026-12-11, 세린 부장(@karina) 지시 — 하리 님 전달): **이미지에 글자를 한 자도 굽지 않는다.**
+//  - v83~v100은 영어 대사를 말풍선에 구웠고, 그 위에 한글 자막을 `compose_ko_subtitle.py`로 얹었다.
+//    모델이 만든 말풍선 위치·크기가 매 컷 달라 자막이 겹치거나 잘렸고, 표지 제목·화수까지 그림에
+//    섞여 들어가 다시 그려야 했다. 그래서 역할을 완전히 나눈다.
+//  - 이미지 생성(Krea 2)은 **사람·배경·표정·효과음만** 그린다. 말풍선·캡션 박스·UI 창 글자·
+//    화수·표지 제목·타이포그래피는 프롬프트에서 전부 빠진다. 대신 말풍선이 앉을 상단 여백
+//    (upper-left / upper-right breathing room)을 구도로 비워 둔다.
+//  - 글자는 `scripts/compose_webtoon_bubbles.py`가 코드로 그린다. 한글 메인이 크고 굵게, 바로 아래
+//    영어 번역이 조금 작게. 말풍선 3종(대사 `speech` / 생각 `thought` / 외침 `burst`), 이어지는
+//    대사의 연결 타원(overlapping ovals), 캡션 박스, 상단 화수·표지 헤더를 모두 지원한다.
+//  - 카드의 영어 원문은 `text`, 한글 번역은 `ko`에 그대로 둔다. 이제 이 값들은 그림에 굽는 문장이
+//    아니라 **합성 입력(overlay)** 이다. `comicOverlay(card)`가 그 JSON을 만들고,
+//    `scripts/export-comic-overlay.mjs`가 카드별 JSON 파일로 떨어뜨린다.
+//  - 새 대본·대사는 그 JSON만 갈아끼우면 바로 적용된다(카드 데이터는 그대로).
+//
+// 말풍선/글자 토큰은 프롬프트 본문에 0건이어야 한다. `node scripts/audit-comic-bubble.mjs`와
+// `tests/comic-bubble.test.mjs`가 70장 전수로 확인한다(v99에서 배운 것: 부정어도 명사 토큰을 부른다).
 
 // 한 페이지의 컷 배치 문구. 컷 수 = panels.length.
 const COMIC_LAYOUTS = {
@@ -82,25 +90,34 @@ const COMIC_KEY_BEATS = new Set(["cover", "climax"]);
 // 영어는 한 줄 폭이 곧 말풍선 폭이라 34자, UI 24자, 캡션 24자, 효과음 12자까지.
 // v97: 긴 대사는 한 말풍선 2줄 또는 2말풍선으로 나눈다(컷당 말풍선 2개까지, 세린 확정 ①).
 //      1슬라이드 1컷 포맷(`format: "single-cut"`)은 P1의 Text 2줄 상한을 3줄까지 연다(2말풍선 컷 1장).
+// v101: 말풍선이 그림에 구워지지 않으므로 "말풍선 두 줄에 들어가는 34자" 제한은 폐기했다.
+// 대본이 긴 대사·2~3줄 연결 대사를 허용하고, 코드가 글자 폭에 맞춰 말풍선을 키우거나 줄인다.
+// 아래 값은 말풍선이 화면을 덮지 않을 만큼의 상한(합성기가 자동으로 접는다).
 const COMIC_LIMITS = {
-  dialogue: 20,
-  dialogueEn: 34,
-  caption: 20,
-  captionEn: 24,
-  ui: 20,
-  uiEn: 24,
+  dialogue: 180,
+  dialogueEn: 400,
+  caption: 60,
+  captionEn: 120,
+  ui: 40,
+  uiEn: 80,
   sfx: 4,
   sfxEn: 12,
-  bubblesPerPanel: 2,
-  singleCutMaxLines: 3
+  bubblesPerPanel: 5,
+  singleCutMaxLines: 9
 };
 
-// v83 말풍선 기준 — 성민 님이 가장 잘 나온다고 확정한 문구 그대로.
-// 큰 타원 + 넓은 흰 여백 + 또렷한 검정 영문 레터링. 영어 대사 아래에 자막 한 줄이 들어갈
-// 빈 흰 줄을 비워 두게 한다(자막은 `compose_ko_subtitle.py`가 합성).
-const COMIC_BUBBLE_PAD = "large roomy white oval speech bubbles with wide white padding";
-const COMIC_BUBBLE_ROOM = "each bubble kept big enough for two short English lines and one blank subtitle line under them";
-const COMIC_LETTERING_EN = "crisp bold black comic sans-serif English lettering inside the speech bubbles and interface windows only, the English line sits in the upper half of its bubble with a blank white gap under it, no Korean characters, no watermark, no signature";
+// v101 무글자 생성 기준. 이미지에는 글자가 없고, 말풍선이 앉을 자리만 구도로 비워 둔다.
+// `COMIC_ART_HEADROOM`은 상단 여백(좌·우 코너), `COMIC_ART_CLEAN`은 무대사 칸의 긍정 구도 문장,
+// `COMIC_ART_FINISH`는 카드 본문 마지막 문단(그림 마감 + 워터마크 금지)이다.
+// 세 문장 모두 말풍선·캡션·레터링·타이포·제목 토큰을 쓰지 않는다(모델이 그 단어에 반응한다).
+const COMIC_ART_HEADROOM = "the top twenty-five to thirty percent of the frame left completely clear and empty, every face, hand and prop kept in the lower seventy percent of the frame, a simple quiet background in that upper band, the upper-left and upper-right corners kept uncluttered";
+const COMIC_ART_CLEAN = "clean uncluttered composition, every face and hand clearly drawn, wide open empty space kept around the head and shoulders";
+const COMIC_ART_FINISH = "pure illustration only, crisp clean linework, every face and hand clearly drawn, no Korean characters, no watermark, no signature";
+
+// 말풍선 3종 — 코드 합성기가 그리는 모양 이름. 데이터의 `type`이 이 값을 덮어쓴다.
+const COMIC_BUBBLE_TYPES = ["speech", "thought", "burst"];
+// 말풍선 꼬리 방향. 코드가 이 방향으로 꼬리를 그린다(생각 말풍선은 구슬 꼬리).
+const COMIC_TAILS = ["down", "down left", "down right", "up", "up left", "up right"];
 
 // 고유명사 금지어 — 상표 리스크를 피하고 더 많은 독자에게 열린 이야기로 쓴다.
 const COMIC_FORBIDDEN = [
@@ -114,6 +131,7 @@ const COMIC_SERIES = [
   {
     id: "wizotaku",
     title: "마법학교에 떨어진 덕후",
+    titleEn: "DROPPED INTO A MAGIC SCHOOL",
     short: "마법학교 덕후",
     logline: "예측은 다 맞는데, 왜 다들 나를 피하지?",
     genre: "판타지 개그 순애",
@@ -121,9 +139,7 @@ const COMIC_SERIES = [
     palette: "muted grey-green school stone, one warm amber accent, low saturation",
     style: "1.6::clean anime cel shading, bold outlines, slightly desaturated school colours::",
     place: "an old stone magic school with moving staircases and floating candles",
-    bubbleRule: `${COMIC_BUBBLE_PAD}, ${COMIC_BUBBLE_ROOM}, for spoken lines only, no black thought bubbles, no jagged bubbles`,
-    bubbleConvention: "white",
-    lettering: "baked",
+    lettering: "post",
     defaultTemplate: "P3",
     cast: [
       {
@@ -143,6 +159,7 @@ const COMIC_SERIES = [
   {
     id: "simdate",
     title: "연애 시뮬레이션 창이 뜨는 학교 연애",
+    titleEn: "A DATING SIM WINDOW AT SCHOOL",
     short: "연애 시뮬레이션",
     logline: "고백하면 뜨는 창 — 문제는 그 창이 상대에게도 보인다는 것",
     genre: "학원 개그 순애",
@@ -150,9 +167,7 @@ const COMIC_SERIES = [
     palette: "muted cream, dusty mint interface, soft navy blazer",
     style: "1.6::clean modern webtoon lineart, soft cel shading, gentle pastel tones::",
     place: "a sunlit high school classroom with a wide window and rows of desks",
-    bubbleRule: `${COMIC_BUBBLE_PAD}, ${COMIC_BUBBLE_ROOM}, for spoken lines only, no jagged bubbles, the interface window is the only inner voice`,
-    bubbleConvention: "white",
-    lettering: "baked",
+    lettering: "post",
     defaultTemplate: "P2",
     cast: [
       {
@@ -173,6 +188,7 @@ const COMIC_SERIES = [
   {
     id: "villainess",
     title: "악녀 빙의했는데 악역 연기를 못함",
+    titleEn: "I CANNOT ACT LIKE A VILLAINESS",
     short: "악녀 빙의",
     logline: "악녀답게 살겠다고 다짐했는데, 빵 하나 때문에 성인(聖人)으로 추앙받는다",
     genre: "중세 로판 개그",
@@ -180,9 +196,7 @@ const COMIC_SERIES = [
     palette: "deep wine red and black, cold marble grey, one candle-gold accent",
     style: "1.6::delicate rofan manhwa rendering, soft gradient cel shading, luminous eyes, thin elegant lineart::",
     place: "a marble ballroom and a narrow market alley in a medieval fantasy capital",
-    bubbleRule: `${COMIC_BUBBLE_PAD}, ${COMIC_BUBBLE_ROOM}, for spoken lines only, no black thought bubbles, no jagged bubbles`,
-    bubbleConvention: "white",
-    lettering: "baked",
+    lettering: "post",
     defaultTemplate: "P3",
     cast: [
       {
@@ -222,6 +236,7 @@ const COMIC_SERIES = [
   {
     id: "magicvillainess",
     title: "마법학교 악역 영애라구요?",
+    titleEn: "THE VILLAINESS OF THE MAGIC SCHOOL?",
     short: "마법학교 악역 영애",
     logline: "죽음 엔딩을 피하려 착하게 살았더니, 괴롭혀야 할 여주인공이 보이지 않는다",
     genre: "로판 빙의 · 마법학교 · 미스터리 서스펜스",
@@ -229,9 +244,7 @@ const COMIC_SERIES = [
     palette: "quiet low-saturation palette of cold silver and faded violet, deep wine-red trim as the one strong colour, a single warm candle-gold accent, muted suspense atmosphere",
     style: "1.6::delicate rofan manhwa rendering, soft gradient cel shading, luminous eyes, thin elegant lineart::",
     place: "a white royal magic academy floating on a lake, tall arched halls, marble staircases, leaded windows",
-    bubbleRule: `${COMIC_BUBBLE_PAD}, ${COMIC_BUBBLE_ROOM}, for spoken lines only, no black thought bubbles, no jagged bubbles, a blank white subtitle strip kept clear along the bottom inside every bubble for a later small Korean subtitle line`,
-    bubbleConvention: "white",
-    lettering: "baked",
+    lettering: "post",
     defaultTemplate: "P1",
     format: "single-cut",
     cutsPerEpisode: 9,
@@ -239,7 +252,17 @@ const COMIC_SERIES = [
       {
         id: "celiana",
         role: "셀리아나 벨루아 (빙의한 몸)",
-        dna: "a seventeen-year-old noble girl with long silver-lavender hair falling past her waist, a slender build, pale skin, violet-grey eyes with a faint silver ring around the iris, a black-and-ivory academy uniform with a high lace collar, a fitted dark bodice over an ivory blouse, a small silver bell-shaped hairpin on the left side of her head, a faint glowing magic mark on the back of her right hand"
+        dna: "a seventeen-year-old noble girl with long silver hair falling past her waist, a slender build, pale skin, crimson eyes with a faint silver ring around the iris, a black-and-ivory academy uniform with a high lace collar, a fitted dark bodice over an ivory blouse, a small silver bell-shaped hairpin on the left side of her head, a faint glowing magic mark on the back of her right hand"
+      },
+      {
+        id: "mari",
+        role: "마리 (전속 하녀)",
+        dna: "a maid of twenty-five with brown hair pinned under a white cap, a plain dark dress with a white apron, a ring of keys at her waist, quick worried eyes"
+      },
+      {
+        id: "vivian",
+        role: "비비안 로즈필드 (추종자)",
+        dna: "a noble girl of seventeen with chestnut hair in tight curls, a pale rose gown with pearl buttons at the wrist, a small jewelled fan, a thin permanent smile"
       },
       {
         id: "heoni",
@@ -282,12 +305,13 @@ const COMIC_SERIES = [
         dna: "a grey-haired dormitory keeper in her sixties with a heavy key ring on her belt, rolled sleeves, an ink-stained ledger open in front of her, spectacles pushed up into her hair"
       }
     ],
-    anchors: ["silver-lavender hair", "violet-grey eyes", "silver bell-shaped hairpin", "faint glowing magic mark on the back of her right hand"],
+    anchors: ["silver hair", "crimson eyes", "silver bell-shaped hairpin", "faint glowing magic mark on the back of her right hand"],
     note: "1화 1컷(현실 세계)만 윤헤온(heoni)이고, 나머지 44컷은 전부 셀리아나의 몸이다. 셀리아나 DNA는 44컷에서 한 글자도 바꾸지 않으며, 수면 컷 3장(01-02·03-03·04-07)만 나이트가운 DNA로 바꿔 입는다(얼굴·머리·눈·머리핀·오른손등 마크 동일). 캡션은 1슬라이드 1컷 포맷에 맞춰 표지 외 내레이션 6컷·예고 5컷에도 허용한다. 표지마다 표지 색을 달리해 회차를 구분한다."
   },
   {
     id: "templates",
     title: "템플릿 4종",
+    titleEn: "TEMPLATES P1-P4",
     short: "템플릿 P1~P4",
     logline: "내 스토리를 끼워 넣는 P1~P4 빈틀",
     genre: "범용 기본틀",
@@ -295,9 +319,7 @@ const COMIC_SERIES = [
     palette: "neutral warm grey, one accent colour of your choice",
     style: "1.6::clean anime cel shading, bold outlines, readable shapes::",
     place: "replace this with your own location",
-    bubbleRule: `${COMIC_BUBBLE_PAD}, ${COMIC_BUBBLE_ROOM}, for spoken lines only, no black thought bubbles, no jagged bubbles`,
-    bubbleConvention: "white",
-    lettering: "baked",
+    lettering: "post",
     templateSet: true,
     defaultTemplate: "P3",
     cast: [
@@ -325,8 +347,17 @@ const COMIC_EPISODES = [
     pageRole: "cover",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1080×1350)",
+    header: {
+      kind: "cover",
+      labelKo: "1화",
+      labelEn: "EPISODE 1",
+      titleKo: "마법학교에 떨어진 덕후",
+      titleEn: "DROPPED INTO A MAGIC SCHOOL",
+      subtitleKo: "그리고 계단",
+      subtitleEn: "And the Staircase",
+    },
     scene: "the bottom of a wide stone staircase inside an old magic school at dusk",
     panels: [
       {
@@ -335,7 +366,6 @@ const COMIC_EPISODES = [
         angle: "low angle",
         action: "the boy stands small at the bottom of the staircase, robe too big, one hand on his keyring",
         expression: "chin lifted, eyes shining, mouth slightly open",
-        caption: { position: "upper left", lines: ["DROPPED INTO A", "MAGIC SCHOOL"], ko: ["마법학교에 떨어진", "설정 덕후"] }
       }
     ],
     description: "표지. 1칸. 제목 2행 + 계단 아래 뒷모습. 대사 0 — 표지는 얼굴보다 장소와 제목이 먼저다.",
@@ -350,7 +380,7 @@ const COMIC_EPISODES = [
     pageRole: "intro",
     template: "P1",
     fullBleed: false,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1080×1350)",
     scene: "a vast stone hall where candles float in mid air and a staircase slides sideways",
     panels: [
@@ -384,7 +414,7 @@ const COMIC_EPISODES = [
     pageRole: "develop",
     template: "P2",
     fullBleed: false,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1080×1350)",
     scene: "the same stone hall, the floating staircase drifting behind them",
     panels: [
@@ -426,7 +456,7 @@ const COMIC_EPISODES = [
     pageRole: "develop",
     template: "P3",
     fullBleed: false,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1080×1350)",
     scene: "a long school corridor with tall windows, students in identical robes",
     panels: [
@@ -477,7 +507,7 @@ const COMIC_EPISODES = [
     pageRole: "twist",
     template: "P1",
     fullBleed: false,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1080×1350)",
     scene: "the same corridor, the staircase groaning as it slides past a window",
     panels: [
@@ -511,7 +541,7 @@ const COMIC_EPISODES = [
     pageRole: "climax",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1080×1350)",
     scene: "the stone corridor, background blurred away",
     panels: [
@@ -539,7 +569,7 @@ const COMIC_EPISODES = [
     pageRole: "punchline",
     template: "P1",
     fullBleed: false,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1080×1350)",
     scene: "the corridor outside the classroom, afternoon light",
     panels: [
@@ -578,8 +608,17 @@ const COMIC_EPISODES = [
     pageRole: "cover",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1080×1350)",
+    header: {
+      kind: "cover",
+      labelKo: "1화",
+      labelEn: "EPISODE 1",
+      titleKo: "연애 시뮬레이션 창이 뜨는 학교 연애",
+      titleEn: "A DATING SIM WINDOW AT SCHOOL",
+      subtitleKo: "호감도 +3",
+      subtitleEn: "Affection +3",
+    },
     scene: "an empty classroom in late afternoon, desks glowing in low sun",
     panels: [
       {
@@ -588,7 +627,6 @@ const COMIC_EPISODES = [
         angle: "eye level",
         action: "the girl stands alone between the desks, looking up at something above her head",
         expression: "eyes round, lips pressed together",
-        caption: { position: "upper left", lines: ["A DATING SIM", "WINDOW AT SCHOOL"], ko: ["연애 시뮬레이션 창이", "뜨는 학교"] }
       }
     ],
     description: "표지. 1칸. 제목 2행 + 빈 허공을 보는 시선. 이 시선이 이 작품의 시그니처다.",
@@ -603,7 +641,7 @@ const COMIC_EPISODES = [
     pageRole: "intro",
     template: "P1",
     fullBleed: false,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1080×1350)",
     scene: "the same classroom, the boy sitting at a desk by the window",
     panels: [
@@ -635,7 +673,7 @@ const COMIC_EPISODES = [
     pageRole: "develop",
     template: "P2",
     fullBleed: false,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1080×1350)",
     scene: "the same classroom, the same window behind him",
     panels: [
@@ -680,7 +718,7 @@ const COMIC_EPISODES = [
     pageRole: "develop",
     template: "P3",
     fullBleed: false,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1080×1350)",
     scene: "the classroom, classmates at the back desks pretending to study",
     panels: [
@@ -732,7 +770,7 @@ const COMIC_EPISODES = [
     pageRole: "twist",
     template: "P2",
     fullBleed: false,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1080×1350)",
     scene: "the same classroom, the light turning orange",
     panels: [
@@ -775,7 +813,7 @@ const COMIC_EPISODES = [
     pageRole: "climax",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1080×1350)",
     scene: "the classroom, background blurred to soft cream",
     panels: [
@@ -802,7 +840,7 @@ const COMIC_EPISODES = [
     pageRole: "punchline",
     template: "P2",
     fullBleed: false,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1080×1350)",
     scene: "the classroom door, the corridor beyond",
     panels: [
@@ -828,6 +866,8 @@ const COMIC_EPISODES = [
         action: "he looks down at his sleeve, then at her",
         expression: "amused, lips pressed thin",
         bubble: "upper right",
+        tail: "up right",
+        type: "burst",
         text: "It can't go negative!",
         ko: "마이너스는 안 돼…!"
       }
@@ -847,8 +887,17 @@ const COMIC_EPISODES = [
     template: "P1",
     fullBleed: true,
     cast: ["heroine", "ringleader", "enforcer"],
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1080×1350)",
+    header: {
+      kind: "cover",
+      labelKo: "1화",
+      labelEn: "EPISODE 1",
+      titleKo: "악녀 빙의했는데 악역 연기를 못함",
+      titleEn: "I CANNOT ACT LIKE A VILLAINESS",
+      subtitleKo: "이번 생엔 악녀",
+      subtitleEn: "This Life, the Villainess",
+    },
     scene: "the top of a marble staircase in a candlelit ballroom",
     panels: [
       {
@@ -857,7 +906,6 @@ const COMIC_EPISODES = [
         angle: "low angle",
         action: "she stands at the top of the staircase, fan open, chin lifted",
         expression: "cool and distant, eyes half-lidded",
-        caption: { position: "upper left", lines: ["REBORN AS THE", "VILLAINESS"], ko: ["악녀 빙의했는데", "악역 연기를 못함"] }
       }
     ],
     description: "표지. 1칸. 계단 위 전신 + 제목 2행. 악녀처럼 보이지만 눈은 이미 착하다.",
@@ -873,7 +921,7 @@ const COMIC_EPISODES = [
     template: "P1",
     fullBleed: false,
     cast: ["heroine"],
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1080×1350)",
     scene: "a tall gilt mirror in a dark dressing room",
     panels: [
@@ -911,7 +959,7 @@ const COMIC_EPISODES = [
     cast: ["heroine", "orphan"],
     expressionBreak: true,
     expressionBreakNote: "1화 1번째 붕괴 — 3칸 사과. 2화부터는 회차당 1회",
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1080×1350)",
     scene: "a narrow market alley with wooden stalls and hanging cloth",
     panels: [
@@ -957,7 +1005,7 @@ const COMIC_EPISODES = [
     fullBleed: false,
     cast: ["heroine", "orphan"],
     people: 3,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1080×1350)",
     scene: "the market alley, people gathering around the stalls",
     panels: [
@@ -1012,7 +1060,7 @@ const COMIC_EPISODES = [
     template: "P1",
     fullBleed: false,
     cast: ["heroine", "duke"],
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1080×1350)",
     scene: "the edge of the market, a black carriage stopped under a stone arch",
     panels: [
@@ -1052,7 +1100,7 @@ const COMIC_EPISODES = [
     cast: ["heroine"],
     expressionBreak: true,
     expressionBreakNote: "1화 2번째 붕괴 — 클라이맥스. 2화부터는 회차당 1회",
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1080×1350)",
     scene: "the market alley, background blurred into warm brown",
     panels: [
@@ -1081,7 +1129,7 @@ const COMIC_EPISODES = [
     fullBleed: false,
     cast: ["heroine", "orphan", "duke"],
     people: 4,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1080×1350)",
     scene: "the market alley, the carriage door open behind them",
     panels: [
@@ -1092,26 +1140,15 @@ const COMIC_EPISODES = [
         action: "the orphan hugs her leg while the duke steps down from the carriage",
         expression: "she freezes with both hands in the air",
         bubble: "lower right",
+        tail: "up left",
+        type: "burst",
         text: "She's an angel!",
         ko: "천사님이야!"
-      },
-      {
-        no: 2,
-        shot: "wide shot",
-        angle: "eye level",
-        action: "the crowd kneels and the duke offers his gloved hand",
-        expression: "she stares at the hand, horrified",
-        bubble: "upper left",
-        text: "I can't be the villain.",
-        ko: "악녀는… 못 되겠다."
       }
     ],
     description: "펀치라인 1줄. 손을 내미는 남주와 무릎 꿇은 군중 사이에서 악녀 포기를 선언한다.",
     review: "2칸 · 대사 2 · 마지막 줄 1줄"
   },
-  // ── 시리즈 5 · 《마법학교 악역 영애라구요?》 1~5화 45장 (v97, 2026-12-11 하린 전달 → 세린 확정 ②안) ──
-  // 1슬라이드 1컷 45장. 회차마다 9컷(표지 1 + 본편 7 + 예고 1), page 0~8.
-  // 수면 DNA 카드 3장(01-02·03-03·04-07)은 `dna`로 셀리아나 복장만 바꿔 입는다.
   {
     id: "CM-MV-01-00",
     series: "magicvillainess",
@@ -1121,8 +1158,17 @@ const COMIC_EPISODES = [
     pageRole: "cover",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
+    header: {
+      kind: "cover",
+      labelKo: "1화",
+      labelEn: "EPISODE 1",
+      titleKo: "마법학교 악역 영애라구요?",
+      titleEn: "THE VILLAINESS OF THE MAGIC SCHOOL?",
+      subtitleKo: "눈을 뜨니 악역 영애",
+      subtitleEn: "I Wake Up as the Villainess"
+    },
     cast: ["celiana"],
     people: 1,
     scene: "a tall gilt-framed mirror in a dark noble bedroom before dawn, silver moonlight lying across the floor boards, the canopy bed blurred behind her",
@@ -1132,18 +1178,13 @@ const COMIC_EPISODES = [
         shot: "close-up",
         angle: "eye level",
         action: "she stands before the mirror with one hand lifted to her own cheek, her reflection filling the glass, the room dark behind her",
-        expression: "shocked, eyes wide, lips parted, no smile at all",
-        caption: {
-          position: "upper left",
-          lines: ["THE VILLAINESS OF", "THE MAGIC SCHOOL? EP 1"],
-          ko: ["마법학교 악역 영애라구요?", "제1화"]
-        }
+        expression: "shocked, eyes wide, lips parted, no smile at all"
       }
     ],
     description: "표지. 1칸. 거울 속 은발 얼굴 + 작품명 2행 + EP 1. 독자는 이 얼굴을 주인공으로 기억한다. 표지 색은 은회색+촛불 금.",
     review: "표지 1칸 · 제목 2행 · 대사 0 · 거울 클로즈업"
   },
-  {
+{
     id: "CM-MV-01-01",
     series: "magicvillainess",
     ep: 1,
@@ -1152,206 +1193,319 @@ const COMIC_EPISODES = [
     pageRole: "intro",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
     cast: ["heoni"],
     people: 1,
-    scene: "a small student room in the real world late at night, a desk lamp off, only a bedside lamp lighting the bed, clothes over the chair, a phone face-down on the blanket",
+    scene: "a dark modern bedroom at 2:13 a.m., the bed and an open paperback filling the lower half of the frame",
     panels: [
       {
         no: 1,
-        shot: "medium shot",
+        shot: "close-up",
         angle: "high angle",
-        action: "she lies on her stomach across the bed with the paperback held open flat in both hands, the phone face-down on the blanket beside her elbow, one foot lifted behind her",
-        expression: "eyes heavy and absorbed, mouth slightly open, close to sleep",
-        caption: {
-          position: "lower left",
-          lines: ["2:13 AM."],
-          ko: ["밤 2시 13분."]
-        }
+        action: "she lies on her stomach on the blanket, the open novel propped on the pillow, the last page turned, only her hands and the edge of the book in frame",
+        expression: "not shown, only her hands and the printed page",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "thought",
+            text: "Arcana Royal Magic Academy. Six affinities — fire, water, wind, earth, light, darkness. There, the villainess Celiana Bellua bullies the commoner heroine Riana, gets reported by four male leads, and is executed. …Wait. This is the novel I was just reading.",
+            ko: "아르카나 왕립 마법학교. 불·물·바람·흙·빛·어둠, 여섯 속성의 마법사들이 모이는 곳. 거기서 악역 영애 셀리아나 벨루아는 평민 여주 리아나를 괴롭히다가, 남주 네 명한테 고발당해서 처형당해. ……아니, 잠깐. 이거, 내가 방금까지 읽던 소설이잖아?"
+          },
+          {
+            position: "upper left",
+            type: "thought",
+            text: "Ha. I thought getting possessed by a villainess only happened in novels. The entrance ceremony is tomorrow, and in this body my ending is execution or life in prison. …Fine. If I don't want to die, I have to live kindly.",
+            ko: "하, 진짜. 악역으로 빙의하는 건 소설에서나 있는 일인 줄 알았지. 내일이면 입학식인데, 이 몸으로 가면 내 결말은 처형 아니면 종신 감옥이야. ……좋아. 죽기 싫으면, 착하게 사는 수밖에."
+          }
+        ]
       }
     ],
-    description: "빙의 전날 밤. 현실의 윤헤온. 시계 캡션은 화면 아래쪽에 둔다 — 이 컷의 시간이 이야기의 시작점이다.",
-    review: "1칸 · 캡션 1줄(하단) · 무대사 · DNA 둘 다 손에 든 책과 엎드린 폰으로 정합"
+    description: "밤 2시 13분. 침대에 엎드려 소설을 읽는 윤헤온. 책 마지막 페이지에 \"셀리아나 벨루아는 처형당했다.\" 구도: 침대와 책이 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 2 · thought"
   },
-  {
+{
     id: "CM-MV-01-02",
     series: "magicvillainess",
     ep: 1,
     page: 2,
-    title: "01화 · 2컷 — 낯선 천장",
+    title: "01화 · 2컷 — 낯선 천장, 샹들리에",
     pageRole: "develop",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
-    cast: ["celiana"],
-    people: 1,
-    scene: "a noble bedroom with a canopy bed and a crystal chandelier at daybreak, grey light through tall leaded windows, a full-length mirror at the foot of the bed",
+    cast: ["celiana", "mari"],
+    people: 2,
+    scene: "a noble bedroom with a chandelier at dawn, a tall gilt mirror at the foot of the canopy bed",
     panels: [
       {
         no: 1,
-        shot: "medium close-up",
+        shot: "medium shot",
         angle: "eye level",
-        action: "she sits up hard in the canopy bed, the sheets pooled at her waist, a plain ivory nightgown with long sleeves and a high neckline covering her to the collarbone, her own reflection in the mirror at the foot of the bed showing long silver hair that is not hers",
-        expression: "terrified, eyes wide, mouth open in a scream",
-        bubble: "upper right",
-        text: "Ahh!",
-        ko: "꺄아아악!"
+        action: "she bolts upright in the bed, one hand at her throat, staring at her own reflection in the mirror while the maid rushes in at the bed's edge",
+        expression: "shocked, eyes wide, lips parted, the maid's hands half raised",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "burst",
+            text: "Aaaah! Whose face is this?! Silver hair, red eyes… No way — Celiana Bellua?!",
+            ko: "꺄아아악! 이 얼굴, 누구야! 은발에 붉은 눈…… 설마, 셀리아나 벨루아?!"
+          },
+          {
+            position: "upper left",
+            type: "speech",
+            text: "My lady! Are you all right? Everything's ready for the entrance ceremony — why are you so startled…?",
+            ko: "영애님! 괜찮으세요? 입학식 준비는 다 됐는데, 왜 그렇게 놀라세요……?",
+            tail: "down"
+          },
+          {
+            position: "upper right",
+            type: "thought",
+            text: "Mari. Celiana's personal maid. In the original, she helped Celiana's dirty work. But those eyes… she looks genuinely worried. …First rule: don't get caught. Act like nothing happened. Confidently.",
+            ko: "마리. 셀리아나의 전속 하녀. 원작에서는 셀리아나의 악행을 도왔던 사람. 근데 지금 이 눈빛, 진짜 걱정하는 눈빛인데? ……일단, 들키면 안 돼. 아무것도 모르는 척, 당당하게."
+          }
+        ]
       }
     ],
-    dna: {
-      celiana: "a seventeen-year-old noble girl with long silver-lavender hair falling past her waist, a slender build, pale skin, violet-grey eyes with a faint silver ring around the iris, a plain ivory nightgown with long sleeves, a high neckline and a modest calf-length hem, fully covering her, a small silver bell-shaped hairpin on the left side of her head, a faint glowing magic mark on the back of her right hand"
-    },
-    description: "첫 전환. 천장이 아니라 거울을 보여 줘야 '다른 몸'이 한 컷에 읽힌다. 비명은 짧게 1줄.",
-    review: "1칸 · 대사 1줄 · 거울 반영 필수 · 나이트가운 DNA(수면 컷)"
+    description: "낯선 천장, 샹들리에. 눈을 뜬 윤헤온이 거울 속 은발의 얼굴을 본다. 옆에서 하녀 마리가 놀란 표정. 구도: 거울 속 얼굴이 중앙 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 3 · burst·speech·thought"
   },
-  {
+{
     id: "CM-MV-01-03",
     series: "magicvillainess",
     ep: 1,
     page: 3,
-    title: "01화 · 3컷 — 입학 안내장",
+    title: "01화 · 3컷 — 입학식 당일 아침, 학교 정문 앞",
     pageRole: "develop",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
-    cast: ["celiana"],
-    people: 1,
-    scene: "a carved writing desk beside a tall window in the morning, an embossed enrolment card lying on the blotter, a quill and seal beside it",
+    cast: ["celiana", "student"],
+    people: 3,
+    scene: "the white stone gate of a magic academy on the first morning of term, a wide staircase behind it",
     panels: [
       {
         no: 1,
-        shot: "close-up",
-        angle: "high angle",
-        action: "her hand lifts the embossed enrolment card from the desk, the raised seal catching the morning light, her sleeve at the edge of the frame",
-        expression: "no face in frame, only her jaw edge and the hand, the jaw held tight",
-        bubble: "upper left",
-        text: "(The villainess from the novel…\nCeliana Bellua…?)",
-        ko: "(소설 속 악역 영애,\n셀리아나 벨루아……?)"
+        shot: "wide shot",
+        angle: "eye level",
+        action: "she walks through the gate with her chin level, two students whispering behind their hands at the edge of the frame",
+        expression: "calm and composed, the students half turned and murmuring",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "speech",
+            text: "That's Lady Bellua. They say she tore a commoner scholarship student's dress at last year's ball…",
+            ko: "저기, 벨루아 영애야. 작년 연회 때 평민 장학생 드레스를 찢었다던데……",
+            tail: "down"
+          },
+          {
+            position: "upper left",
+            type: "speech",
+            text: "She even broke off her engagement to Lord Lucas of the northern duchy. Got caught bullying the heroine.",
+            ko: "북부 공작가 장남 루카스 님이랑 약혼까지 파혼했다며. 여주를 괴롭히다가 걸렸대.",
+            tail: "down"
+          },
+          {
+            position: "upper right",
+            type: "thought",
+            text: "Right. That's the real Celiana Bellua. Blinded by jealousy, she bullied the heroine, and in the end her scheme was exposed at the year-end ball — Crown Prince Kaien reported her, and she was executed. …And now that body is mine? That's not even funny. No — it's not funny at all. I'll really die!",
+            ko: "그래, 맞아. 셀리아나 벨루아는 원래 그런 악역이야. 질투심에 눈이 멀어서 여주를 괴롭히고, 결국 연말 무도회에서 모함이 들통나서 황태자 카이엔한테 고발당하고 처형당하는 여자. ……근데 지금 그 몸이 나라고? 웃기지도 않네. 아니, 웃기지 않아. 진짜 죽는다고!"
+          }
+        ]
       }
     ],
-    description: "상황을 설명하는 컷이지만 설명 독백은 쓰지 않는다. 안내장 소품 + 이름 한 번으로 '소설 속 인물'임을 전달한다.",
-    review: "1칸 · 독백 1줄 → 한 말풍선 2줄(32·18자) · 손 클로즈업"
+    description: "입학식 당일 아침, 학교 정문 앞. 학생들의 수군거림. 윤헤온이 당당하게 걷는다. 구도: 정문과 학생들이 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 3 · speech·thought"
   },
-  {
+{
     id: "CM-MV-01-04",
     series: "magicvillainess",
     ep: 1,
     page: 4,
-    title: "01화 · 4컷 — 수정구가 금이 간다",
-    pageRole: "twist",
+    title: "01화 · 4컷 — 입학식 마나 측정식",
+    pageRole: "develop",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
-    cast: ["celiana"],
-    people: 1,
-    scene: "the entrance hall of a white marble academy, rows of uniformed students watching from both sides, the watching students blurred at the edges of the frame, a crystal measuring orb on a stone pedestal",
+    cast: ["celiana", "elizabeth"],
+    people: 2,
+    scene: "a marble hall with a raised dais and a large crystal orb on a stand",
     panels: [
       {
         no: 1,
         shot: "medium shot",
         angle: "eye level",
-        action: "her palm pressed flat on the crystal orb, the orb juddering against the pedestal, a hairline crack splitting across the glass and light leaking out of it",
-        expression: "teeth clenched, eyes shut, shoulders braced",
-        sfx: { position: "lower right", text: "crack", ko: "째액", note: "대본 효과음: 수정구 금 가는 소리 (SFX: crystal cracking)" }
+        action: "the professor gestures at the orb on the dais while she stands at its edge with one hand lifted",
+        expression: "the professor matter of fact, the students watching the orb",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "speech",
+            text: "The magic mark on the back of your hand mirrors your mana. Touch the crystal, and your affinity will show.",
+            ko: "손등의 마법 마크가 마나를 비춥니다. 수정구에 손을 대면, 여러분의 속성이 드러날 겁니다.",
+            tail: "down",
+            connect: true
+          },
+          {
+            position: "upper right",
+            type: "speech",
+            text: "Fire, water, wind, earth, light, darkness — one of six. If your emotions run wild, your mana will go berserk, so calm your heart.",
+            ko: "불·물·바람·흙·빛·어둠, 여섯 속성 중 하나. 감정이 격해지면 마나가 폭주하니, 마음을 가라앉히고.",
+            tail: "down",
+            connect: true
+          },
+          {
+            position: "upper left",
+            type: "thought",
+            text: "The mana measurement. The first event of the original's first chapter. Celiana is darkness affinity — top of her class. But the problem is her mana is so strong that one flicker of emotion almost shatters the crystal. …Calm down, Heon. You're the reader who finished the novel. You know how this scene goes.",
+            ko: "마나 측정식. 원작 1화의 첫 사건이야. 셀리아나는 어둠 속성, 그것도 수석급. 근데 문제는 마나가 너무 강해서, 감정만 흔들려도 수정구가 깨질 뻔했다는 거. ……침착해, 윤헤온. 넌 소설을 끝까지 읽은 독자야. 이 장면, 어떻게 넘어가는지 알아."
+          }
+        ]
       }
     ],
-    description: "첫 위기. 대사 없는 연출 컷 — 소리와 금 간 수정구만. 폭주를 설명하지 않고 그림으로만 보여 준다.",
-    review: "1칸 · 무대사 · 효과음 1(째액) · 금이 간 수정구 클로즈"
+    description: "입학식 마나 측정식. 단상 위 수정구. 교수가 측정 방식을 설명한다. 윤헤온이 손을 댄다. 구도: 수정구와 단상이 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 3 · speech·thought"
   },
-  {
+{
     id: "CM-MV-01-05",
     series: "magicvillainess",
     ep: 1,
     page: 5,
-    title: "01화 · 5컷 — 어둠 속성",
-    pageRole: "climax",
+    title: "01화 · 5컷 — 수정구가 격하게 흔들리고 금이 간다",
+    pageRole: "twist",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
     cast: ["celiana"],
     people: 1,
-    scene: "the marble entrance hall, the crowd drawn back, the cracked measuring orb close in front of her",
+    scene: "the same marble hall, the crystal orb shaking violently on its stand with a hairline crack glowing",
     panels: [
       {
         no: 1,
         shot: "close-up",
         angle: "eye level",
-        action: "her eyes closed, silver-violet light running from her fingertips into the cracked orb, the cracks knitting shut under her hand",
-        expression: "calm, lashes lowered, lips relaxed, the first steady breath of the chapter",
-        bubble: "upper right",
-        text: "Celiana Bellua — Dark affinity!",
-        ko: "셀리아나 벨루아, 어둠 속성!"
+        action: "she has her eyes shut and her fingertips just above the orb, strands of pale violet light running from her fingers into the crystal as it settles",
+        expression: "brows drawn, jaw tight, absolute concentration",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "burst",
+            text: "Ah, wait! Don't break, don't break, don't break—",
+            ko: "앗, 잠깐만! 깨지면 안 돼, 깨지면 안 돼, 깨지면 안 돼——"
+          },
+          {
+            position: "upper left",
+            type: "thought",
+            text: "Yes, this is it. Don't suppress the mana — let it flow out gently through my fingertips. If you force a rampage down, it only explodes worse. Like opening a waterway, slowly. …Hold on, crystal. Please hold.",
+            ko: "그래, 이거야. 마나를 억누르는 게 아니라, 손끝으로 살살 흘려보내는 거. 폭주는 힘으로 누르면 더 터져. 물길을 트듯이, 천천히. ……됐다. 수정구, 제발 버텨줘."
+          },
+          {
+            position: "upper right",
+            type: "speech",
+            text: "Celiana Bellua — darkness affinity! And… a top-class amount of mana!",
+            ko: "셀리아나 벨루아 — 어둠 속성! 그것도…… 수석급 마나량입니다!",
+            tail: "down"
+          }
+        ]
       }
     ],
-    description: "클라이맥스. 폭주를 막은 순간 — 손끝과 수정구, 그리고 판정 대사. 발화자는 화면 밖 측정관이라 말풍선 꼬리는 위쪽 바깥을 향한다.",
-    review: "1칸 · 대사 1줄 · 손+수정구 클로즈업"
+    description: "수정구가 격하게 흔들리고 금이 간다. 윤헤온이 눈을 감고 손끝에서 은보라색 빛을 흘려보낸다. 수정구가 안정된다. 구도: 흔들리는 수정구가 중앙 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 3 · burst·speech·thought"
   },
-  {
+{
     id: "CM-MV-01-06",
     series: "magicvillainess",
     ep: 1,
     page: 6,
-    title: "01화 · 6컷 — ……너, 누구냐",
-    pageRole: "twist",
+    title: "01화 · 6컷 — 카이엔이 윤헤온을 뚫어지게 본다",
+    pageRole: "climax",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
     cast: ["celiana", "kaien"],
     people: 2,
-    scene: "the entrance hall after the measurement, students drawing back on both sides, the retreating students blurred behind them, the pedestal and orb behind them",
+    scene: "a corridor beside the entrance hall, tall windows on one side",
     panels: [
       {
         no: 1,
         shot: "medium shot",
-        angle: "low angle",
-        action: "he stops a step away and looks straight down at her, one gloved hand loose at his side, her shoulder in the near foreground",
-        expression: "cold, unreadable, eyes narrowed to a blade's width",
-        bubble: "upper left",
-        text: "……Who are you?",
-        ko: "……너, 누구냐."
+        angle: "eye level",
+        action: "the crown prince stands face to face with her, his eyes hard; she meets his stare with a small composed smile",
+        expression: "his face cold and unreadable, hers calm with one eyebrow barely raised",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "speech",
+            text: "…Who are you? The Celiana Bellua I know was never that calm.",
+            ko: "……너, 누구냐. 셀리아나 벨루아는 원래 저렇게 침착하지 않았어.",
+            tail: "down"
+          },
+          {
+            position: "upper left",
+            type: "speech",
+            text: "Oh my, what an honor — His Highness the Crown Prince, interested in me. A person can change in a single day, even on entrance ceremony day. Aren't you a little different now from this morning, Your Highness?",
+            ko: "어머, 황태자 전하께서 제게 관심을 가져주시다니 영광이네요. 사람은 입학식 하루 만에도 달라질 수 있는 법이죠. 전하도, 오늘 아침이랑 지금이랑 조금 다르지 않으세요?",
+            tail: "down"
+          },
+          {
+            position: "upper right",
+            type: "thought",
+            text: "Kaien Arden. In the original, the Crown Prince who ordered Celiana's execution. And now he's standing here, suspecting me. If he finds out, it's over. Smile, Heon. Smile confidently. A villainess is always confident, right?",
+            ko: "카이엔 아르덴. 원작에서 셀리아나의 처형을 명령한 황태자. 지금 내 앞에서 의심하고 있어. 들키면 끝이야. 웃어, 윤헤온. 당당하게 웃어. 악역 영애는 원래 당당하잖아."
+          }
+        ]
       }
     ],
-    description: "긴장축의 시작. 로우앵글로 카이엔을 세우고, 셀리아나의 어깨를 앞에 두어 시선의 방향을 만든다.",
-    review: "1칸 · 대사 1줄 · 2인(로우앵글)"
+    description: "카이엔이 윤헤온을 뚫어지게 본다. 윤헤온이 능청스럽게 웃으며 받아친다. 구도: 두 사람이 마주 보는 구도, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 3 · speech·thought"
   },
-  {
+{
     id: "CM-MV-01-07",
     series: "magicvillainess",
     ep: 1,
     page: 7,
-    title: "01화 · 7컷 — 해 질 녘 기숙사",
+    title: "01화 · 7컷 — 해 질 녘 기숙사 앞",
     pageRole: "punchline",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
     cast: ["celiana"],
     people: 1,
-    scene: "the courtyard in front of a stone dormitory at sunset, long shadows across the paving, the lake pale behind the roofs",
+    scene: "the dormitory courtyard at dusk, the noble dormitory behind her and the lake beyond",
     panels: [
       {
         no: 1,
         shot: "full shot",
         angle: "eye level",
-        action: "she walks alone toward the dormitory doors with her school bag in one hand, her shadow stretched long ahead of her",
-        expression: "not shown, only her back and shoulders, the shoulders squared",
-        caption: {
-          position: "lower left",
-          lines: ["To survive, I have to", "be kind."],
-          ko: ["죽지 않으려면,", "착하게 살아야 해."]
-        }
+        action: "she walks away from the camera alone, one hand at her cuff, the dormitory windows lighting up beyond her",
+        expression: "not shown, only her back and the set of her shoulders",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "thought",
+            text: "All right, let's sum it up. My ending has two versions. Execution, or life in prison. There's only one way out. Live the exact opposite of the original. Kindly — and cleverly. Not the Celiana who bullied the heroine, but the Celiana who helps people. …To survive, I have to be kind. That's all.",
+            ko: "좋아, 정리하자. 내 결말은 두 가지야. 처형, 아니면 종신 감옥. 그걸 피하는 방법은 하나. 원작이랑 정반대로 사는 거. 착하게, 그리고 똑똑하게. 여주를 괴롭히던 셀리아나 말고, 사람들을 돕는 셀리아나로. ……죽지 않으려면, 착하게 살아야 해. 그거면 돼."
+          },
+          {
+            position: "upper left",
+            type: "speech",
+            text: "All right, Celiana Bellua. From now on, I'll live your life for you. Let's get along.",
+            ko: "자, 셀리아나 벨루아. 이제부터 네 인생, 내가 대신 살아줄게. 잘 부탁해.",
+            tail: "down"
+          }
+        ]
       }
     ],
-    description: "1화의 다짐. 뒷모습 전신 + 하단 내레이션 2행. 이 문장이 1~5화 전부의 동력이다.",
-    review: "1칸 · 내레이션 2행(하단) · 전신 뒷모습"
+    description: "해 질 녘 기숙사 앞. 혼자 걷는 윤헤온의 뒷모습. 아스트라관(귀족 기숙사)이 보인다. 구도: 뒷모습과 기숙사가 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 2 · speech·thought"
   },
-  {
+{
     id: "CM-MV-01-08",
     series: "magicvillainess",
     ep: 1,
@@ -1360,8 +1514,15 @@ const COMIC_EPISODES = [
     pageRole: "preview",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
+    header: {
+      kind: "preview",
+      labelKo: "다음 화",
+      labelEn: "NEXT EPISODE",
+      titleKo: "제2화 — 착한 악역 영애",
+      titleEn: "EP 2 — THE KIND VILLAINESS"
+    },
     cast: ["celiana"],
     people: 1,
     scene: "a stone training yard at dawn, wooden swords racked along the wall, frost on the ground",
@@ -1371,18 +1532,13 @@ const COMIC_EPISODES = [
         shot: "medium shot",
         angle: "eye level",
         action: "she stands at the edge of the yard, half turned toward the reader, one hand coming up as if to stop something, a cracked blade lying in the grass in the foreground",
-        expression: "sharp, mouth set, eyes on something just out of frame",
-        caption: {
-          position: "lower left",
-          lines: ["EP 2 — THE KIND", "VILLAINESS"],
-          ko: ["제2화 — 착한", "악역 영애"]
-        }
+        expression: "sharp, mouth set, eyes on something just out of frame"
       }
     ],
     description: "다음 화 예고. 금 간 검을 앞에 두고 손을 드는 실루엣으로 2화의 사건을 미리 보여 준다. 본편 마지막 컷의 해 질 녘에서 아침으로 넘어간다.",
     review: "1칸 · 예고 캡션 2행 · 대사 0"
   },
-  {
+{
     id: "CM-MV-02-00",
     series: "magicvillainess",
     ep: 2,
@@ -1391,8 +1547,17 @@ const COMIC_EPISODES = [
     pageRole: "cover",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
+    header: {
+      kind: "cover",
+      labelKo: "2화",
+      labelEn: "EPISODE 2",
+      titleKo: "마법학교 악역 영애라구요?",
+      titleEn: "THE VILLAINESS OF THE MAGIC SCHOOL?",
+      subtitleKo: "착한 악역 영애",
+      subtitleEn: "The Kind Villainess"
+    },
     cast: ["celiana", "lucas"],
     people: 2,
     scene: "a stone training yard in clear morning light, wooden swords racked along the wall, sand scuffed by boots",
@@ -1402,219 +1567,356 @@ const COMIC_EPISODES = [
         shot: "medium shot",
         angle: "eye level",
         action: "she has thrown one hand up and caught his raised forearm mid-swing, her other arm braced across her body, the blade still above her head",
-        expression: "urgent, eyes fixed on the blade, lips pressed tight",
-        caption: {
-          position: "upper left",
-          lines: ["THE VILLAINESS OF", "THE MAGIC SCHOOL? EP 2"],
-          ko: ["마법학교 악역 영애라구요?", "제2화"]
-        }
+        expression: "urgent, eyes fixed on the blade, lips pressed tight"
       }
     ],
     description: "2화 표지. 손을 뻗어 검을 막는 순간을 정지 화면으로. 표지 색은 아침 모래빛+짙은 남색.",
     review: "표지 1칸 · 제목 2행 · 대사 0 · 2인"
   },
-  {
+{
     id: "CM-MV-02-01",
     series: "magicvillainess",
     ep: 2,
     page: 1,
-    title: "02화 · 1컷 — 그 검, 부러질 거예요",
+    title: "02화 · 1컷 — 검술 수업",
     pageRole: "intro",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
     cast: ["celiana", "lucas"],
     people: 2,
-    scene: "the stone training yard, other students frozen mid-drill around them, the other students blurred behind them, a rack of practice swords behind",
+    scene: "a swordsmanship training yard with a rack of practice swords along one wall",
     panels: [
       {
         no: 1,
         shot: "medium shot",
-        angle: "low angle",
-        action: "her hand locked around his wrist, his cracked blade still raised above her head, his body twisted toward her",
-        expression: "shouting, eyes wide, brows drawn down",
-        bubble: "upper right",
-        text: "Wait! That sword will break!",
-        ko: "잠깐! 그 검, 부러질 거예요!"
+        angle: "eye level",
+        action: "she runs in and catches the swordsman's forearm mid-swing, the cracked blade halted above them, dust rising from the sand",
+        expression: "urgent, eyes wide and fixed on the blade",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "burst",
+            text: "Wait! That sword is going to break! If you swing it now, the shards will fly!",
+            ko: "잠깐! 그 검, 부러질 거예요! 지금 휘두르면 파편이 튀어요!"
+          },
+          {
+            position: "upper left",
+            type: "thought",
+            text: "The first event of the original's second chapter. Lucas's sword is cracked from too much mana poured into it. If he swings it as is, the sword shatters and his hand gets hurt. And the students will blame Celiana again. …No. Not this time. I'll stop it.",
+            ko: "원작 2화의 첫 사건. 루카스의 검은 마나가 과하게 주입돼서 금이 가 있어. 그대로 휘두르면 검이 부서지고, 루카스 손이 다쳐. 그리고 그걸 본 학생들이 또 셀리아나 탓을 하지. ……아니, 이번엔 달라. 내가 막을 거야."
+          },
+          {
+            position: "upper right",
+            type: "speech",
+            text: "…What? My sword is cracked? How did you know that?",
+            ko: "……뭐? 내 검에 금이 갔다고? 어떻게 알았지, 넌.",
+            tail: "down"
+          }
+        ]
       }
     ],
-    description: "2화의 첫 사건. 손이 검을 잡는 접점을 화면 중앙에. 로우앵글로 위에서 내려오는 검을 강조한다.",
-    review: "1칸 · 대사 1줄 · 손 접점 중앙"
+    description: "검술 수업. 루카스가 휘두르는 검에 금이 가 있다. 윤헤온이 달려가 그의 팔을 잡는다. 구도: 검과 두 사람이 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 3 · burst·speech·thought"
   },
-  {
+{
     id: "CM-MV-02-02",
     series: "magicvillainess",
     ep: 2,
     page: 2,
-    title: "02화 · 2컷 — 어떻게 알았지",
-    pageRole: "twist",
-    template: "P1",
-    fullBleed: true,
-    lettering: "baked",
-    ratio: "4:5 (1440×1800)",
-    cast: ["celiana", "lucas"],
-    people: 2,
-    scene: "the training yard, the snapped blade half-buried in the sand at their feet",
-    panels: [
-      {
-        no: 1,
-        shot: "medium close-up",
-        angle: "eye level",
-        action: "he has lowered the hilt and the broken blade stands in the sand between them, his eyes coming up to her face",
-        expression: "startled, eyes wide, jaw slack for a breath",
-        bubble: "lower right",
-        text: "……How did you know?",
-        ko: "……어떻게 알았지?"
-      }
-    ],
-    description: "파국 직전에 멈춘 순간. 부러진 검을 아래쪽에 두고 루카스의 얼굴로 시선을 모은다. 무표정한 인물이 처음 흔들리는 컷.",
-    review: "1칸 · 대사 1줄 · 부러진 검 하단"
-  },
-  {
-    id: "CM-MV-02-03",
-    series: "magicvillainess",
-    ep: 2,
-    page: 3,
-    title: "02화 · 3컷 — 그거 폭발해요",
+    title: "02화 · 2컷 — 루카스가 검을 내려놓자, 검이 그대로 부러진다",
     pageRole: "develop",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
-    cast: ["celiana", "sion"],
+    cast: ["celiana", "lucas"],
     people: 2,
-    scene: "a cluttered magic tower laboratory in the afternoon, glassware on every bench, a pressurised flask glowing dull red",
+    scene: "the same training yard, the broken blade lying in the sand between them",
     panels: [
       {
         no: 1,
         shot: "medium shot",
         angle: "eye level",
-        action: "she wraps both hands around his wrist and pulls the glowing flask out of his grip, his notes sliding off the bench",
-        expression: "alarmed, teeth pressed together, eyes on the flask",
-        bubble: "upper left",
-        text: "Sion, that will explode!",
-        ko: "시온 씨, 그거 폭발해요!"
+        action: "the blade has snapped clean in two at his feet; he stares at her with the hilt still in his hand",
+        expression: "his surprise held in check, hers steady and slightly tired",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "speech",
+            text: "When too much mana is poured into a sword, the crack glows white. Lord— no, Lucas. Swordsmanship needs skill, but it also needs a heart that cherishes the sword.",
+            ko: "검에 마나가 과하게 들어가면, 금이 간 자리가 하얗게 빛나요. 전하—— 아니, 루카스 님. 검술은 실력도 중요하지만, 검을 아끼는 마음도 중요하죠.",
+            tail: "down"
+          },
+          {
+            position: "upper left",
+            type: "thought",
+            text: "Lucas Eisenhardt. Eldest son of the northern duchy, Celiana's former fiancé in the original. They broke off the engagement after Celiana bullied the heroine. So this man should hate me. But… why is he looking at me like that? Don't tell me — already?",
+            ko: "루카스 아이젠하르트. 북부 공작가 장남, 원작에서 셀리아나의 전 약혼자. 셀리아나가 여주를 괴롭힌 뒤 파혼했지. 그래서 지금 이 남자는 나를 싫어해야 정상이야. 근데…… 왜 이렇게 쳐다보는 거야? 설마, 벌써?"
+          },
+          {
+            position: "upper right",
+            type: "speech",
+            text: "…Thank you. Thanks to you, my hand is fine. …Celiana.",
+            ko: "……고맙다. 네 덕에 손을 다치지 않았어. ……셀리아나.",
+            tail: "down"
+          }
+        ]
       }
     ],
-    description: "두 번째 사건. 플라스크의 붉은 빛만 화면에서 채도가 높다. 손이 두 개 겹치는 그림이라 손 모양은 단순하게.",
-    review: "1칸 · 대사 1줄 · 2인"
+    description: "루카스가 검을 내려놓자, 검이 그대로 부러진다. 놀란 루카스가 윤헤온을 본다. 구도: 부러진 검이 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 3 · speech·thought"
   },
-  {
+{
+    id: "CM-MV-02-03",
+    series: "magicvillainess",
+    ep: 2,
+    page: 3,
+    title: "02화 · 3컷 — 오후 연구실",
+    pageRole: "develop",
+    template: "P1",
+    fullBleed: true,
+    lettering: "post",
+    ratio: "4:5 (1440×1800)",
+    cast: ["celiana", "sion"],
+    people: 2,
+    scene: "a cluttered magic tower laboratory with glassware along the benches",
+    panels: [
+      {
+        no: 1,
+        shot: "medium shot",
+        angle: "eye level",
+        action: "she grabs the researcher's wrist and lifts an overheated flask out of his hands, heat shimmering above the glass",
+        expression: "her face set, his mouth open in mid-sentence",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "burst",
+            text: "Sion, that's going to explode! Put it down right now!",
+            ko: "시온 씨, 그거 폭발해요! 당장 내려놔요!"
+          },
+          {
+            position: "upper left",
+            type: "thought",
+            text: "The second event of the original's second chapter. Sion's flask, overloaded with mana, overheats and explodes. Half the lab is destroyed, Sion is hospitalized for a month. And that accident is what makes him lead the charge against Celiana. …Not this time. That won't happen. Not on my watch.",
+            ko: "원작 2화의 두 번째 사건. 시온이 마나를 너무 많이 넣은 플라스크가 과열돼서 터져. 연구실이 반쯤 날아가고, 시온은 한 달 동안 입원해. 그리고 그 사고를 계기로, 시온은 셀리아나를 고발하는 데 앞장서지. ……이번엔 없어. 그런 일, 없을 거야."
+          },
+          {
+            position: "upper right",
+            type: "speech",
+            text: "Huh? Huh? It's going to explode? Wait, how did you—",
+            ko: "어? 어어? 폭발한다고? 잠깐, 너 어떻게——",
+            tail: "down"
+          }
+        ]
+      }
+    ],
+    description: "오후 연구실. 과열된 플라스크를 든 시온. 윤헤온이 그의 손을 잡고 플라스크를 치운다. 구도: 연구실 책상과 플라스크가 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 3 · burst·speech·thought"
+  },
+{
     id: "CM-MV-02-04",
     series: "magicvillainess",
     ep: 2,
     page: 4,
-    title: "02화 · 4컷 — 우연이 두 번은 없어",
-    pageRole: "twist",
+    title: "02화 · 4컷 — 빈 통 안에서 플라스크가 터진다",
+    pageRole: "develop",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
     cast: ["celiana", "sion"],
     people: 2,
-    scene: "the laboratory, smoke curling out of a dented metal bin in the corner, glass grit on the floor",
+    scene: "the laboratory, a metal bin in the foreground, thin smoke rising from it",
     panels: [
       {
         no: 1,
-        shot: "medium close-up",
+        shot: "medium shot",
         angle: "eye level",
-        action: "he leans over the smoking bin, then turns his head toward her without straightening up, his glasses catching the lamplight",
-        expression: "unsettled, eyes sharp behind the lenses, mouth flat",
-        bubble: "upper right",
-        text: "Coincidence doesn't happen twice.",
-        ko: "우연이 두 번은 없어."
+        action: "the flask has burst inside the bin, smoke curling up, and the researcher turns from it to stare at her",
+        expression: "his eyes wide with curiosity more than fear, her expression carefully blank",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "speech",
+            text: "Coincidence doesn't happen twice. The sword, and now the flask. How did you know? Don't tell me… are you using foresight magic? Or were you watching me?",
+            ko: "우연이 두 번은 없어. 검도, 플라스크도. 너, 대체 어떻게 안 거야? 설마…… 예지 마법이라도 쓰는 거야? 아니면, 나를 지켜보고 있었던 거야?",
+            tail: "down"
+          },
+          {
+            position: "upper left",
+            type: "speech",
+            text: "Watching you? That's too much. I'm just… a lucky person. And Sion, you'd better use mana sparingly in the lab. One explosion is quite enough, don't you think?",
+            ko: "지켜보다니요, 너무하시네요. 전 그저…… 운이 좋은 편이에요. 그리고 시온 씨, 연구실에서는 마나를 아껴 쓰는 게 좋을 거예요. 폭발은 한 번으로 족하잖아요?",
+            tail: "down"
+          },
+          {
+            position: "upper right",
+            type: "thought",
+            text: "Sion Berheim. Top researcher of the Magic Tower, and curiosity is his disease. Once he latches on, he digs until the end. I can't get caught. 'I'm just lucky' — I'll hold the line with that. For now.",
+            ko: "시온 베르하임. 마법탑 수석 연구생, 호기심이 병이야. 한 번 꽂히면 끝까지 캐물어. 들키면 안 돼. '운이 좋아서' — 이걸로 버텨. 당분간은."
+          }
+        ]
       }
     ],
-    description: "시온의 집요함이 시작되는 컷. 연기와 유리 가루로 사건의 결과를 보여 주고, 얼굴은 반쯤만 든다.",
-    review: "1칸 · 대사 1줄 · 연기 소품"
+    description: "빈 통 안에서 플라스크가 터진다. 놀란 시온이 윤헤온을 본다. 구도: 터지는 플라스크와 두 사람이 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 3 · speech·thought"
   },
-  {
+{
     id: "CM-MV-02-05",
     series: "magicvillainess",
     ep: 2,
     page: 5,
-    title: "02화 · 5컷 — 식당의 시선",
-    pageRole: "develop",
+    title: "02화 · 5컷 — 저녁 식당",
+    pageRole: "twist",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
-    cast: ["celiana", "theo", "kaien"],
-    people: 3,
-    scene: "a long dining hall at dinner, candlelit tables down both sides, a tall window wall on the left, rain starting on the glass",
+    cast: ["celiana", "vivian", "theo", "kaien"],
+    people: 4,
+    scene: "the student dining hall in the evening, long tables under warm lamps",
     panels: [
       {
         no: 1,
         shot: "wide shot",
         angle: "eye level",
-        action: "the sandy-haired boy drops into the seat beside her with a full tray, while across the hall the crown prince stands with a cup in his hand and watches the two of them",
-        expression: "the sandy-haired boy cheerful and completely unguarded; the crown prince still and unreadable"
+        action: "a noble girl leans in with a sharp smile while she answers with a level look; a younger knight's son has just set his tray down beside her, the crown prince watching from the far end",
+        expression: "the girl's sneer, her own faint smile, the boy bright and pleased",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "speech",
+            text: "Oh my, Lady Celiana. Why are you pretending to be so kind these days? Trying to look good to the commoners?",
+            ko: "어머, 셀리아나 님. 요즘 왜 이렇게 착한 척을 하세요? 평민들한테 잘 보이려고요?",
+            tail: "down"
+          },
+          {
+            position: "upper left",
+            type: "speech",
+            text: "Pretending? Vivian, I've always been a kind person. I was just hiding it before.",
+            ko: "착한 척이요? 비비안 님, 전 원래 착한 사람이에요. 다만, 예전에는 그걸 숨겼을 뿐이죠.",
+            tail: "down",
+            connect: true
+          },
+          {
+            position: "upper left",
+            type: "speech",
+            text: "And commoner or noble — what's wrong with being liked? You should smile sometimes too, Vivian. Frowning gives you wrinkles.",
+            ko: "그리고 평민이든 귀족이든, 사람한테 잘 보이는 게 뭐가 나빠요? 비비안 님도, 가끔은 웃어보세요. 인상 쓰면 주름져요.",
+            tail: "down",
+            connect: true
+          },
+          {
+            position: "upper right",
+            type: "speech",
+            text: "Wow, Lady Celiana. I heard about the swordsmanship class. They said you were amazing! Can I sit next to you?",
+            ko: "와, 셀리아나 님. 아까 검술 수업 얘기 들었어요. 멋있었대요! 옆에 앉아도 돼요?",
+            tail: "down"
+          },
+          {
+            position: "upper left",
+            type: "thought",
+            text: "Theo Winter. Second son of the knight commander's family, bright and sharp for a first-year. In the original, he was the first to befriend the heroine. …And Vivian is Celiana's follower. My change must bother her most. I need to be careful.",
+            ko: "테오 윈터. 기사단장 가문의 차남, 밝고 눈치 빠른 1학년. 원작에서는 여주를 가장 먼저 친구로 받아들인 애. ……비비안은 셀리아나의 추종자. 내가 달라진 게 제일 거슬리는 사람이겠지. 조심해야 해."
+          }
+        ]
       }
     ],
-    description: "대사 없는 연출 컷. 한 화면에 호의(테오)와 경계(카이엔)를 나란히 둔다. 캡션은 대본 표기(무대사)만 남기고 비워 둔다.",
-    review: "1칸 · 무대사(대본 표기 유지) · 3인 와이드 · 액션 고유명사 제거"
+    description: "저녁 식당. 비비안이 윤헤온을 빈정거린다. 윤헤온이 사이다처럼 받아치고, 테오가 옆에 앉는다. 멀리서 카이엔이 이 풍경을 본다. 구도: 식당 테이블이 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 5 · speech·thought"
   },
-  {
+{
     id: "CM-MV-02-06",
     series: "magicvillainess",
     ep: 2,
     page: 6,
-    title: "02화 · 6컷 — 명단 위의 이름",
+    title: "02화 · 6컷 — 밤 기숙사",
     pageRole: "climax",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
     cast: ["celiana"],
     people: 1,
-    scene: "a single dormitory room at night, one candle, a long printed enrolment list unrolled across the desk",
+    scene: "a dormitory room at night, one candle and a long enrollment list unrolled on the desk",
     panels: [
       {
         no: 1,
         shot: "close-up",
         angle: "high angle",
-        action: "her fingertip stops beside one printed name on the enrolment list, the paper curling at the edge, the candle flame doubled on the wax",
-        expression: "no full face, only her cheek and lowered eyes, the brow furrowed",
-        bubble: "upper left",
-        text: "(The heroine of the original…\nRiana… Why can't I see her?)",
-        ko: "(원작 여주인공 리아나……\n왜 안 보이지?)"
+        action: "she leans over the list with one finger stopped on a name, the candle flame leaning in the dark",
+        expression: "focused, brows drawn, lips pressed",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "thought",
+            text: "Riana Wales. Commoner scholarship student, light affinity. The heroine of the original. She's definitely on the enrollment list. But… why can't I see her? Not at the entrance ceremony, not in class, not in the dining hall. In the original, she was surrounded by the male leads from day one. Did I change something, so the heroine didn't come? Or… is there another reason?",
+            ko: "리아나 웨일즈. 평민 장학생, 빛 속성. 원작의 여주인공. 입학 명단에는 분명히 있어. 그런데…… 왜 안 보이지? 입학식에도, 수업에도, 식당에도 없었어. 원작에서는 입학 첫날부터 남주들한테 둘러싸여 있었는데. 내가 뭘 바꿔서, 여주가 안 온 건가? 아니면…… 다른 이유가 있는 건가?"
+          },
+          {
+            position: "upper left",
+            type: "speech",
+            text: "The heroine of the original, Riana… why can't I see her? Don't tell me I ruined the original.",
+            ko: "원작 여주인공 리아나…… 왜 안 보이지? 설마, 내가 원작을 망친 건가.",
+            tail: "down"
+          }
+        ]
       }
     ],
-    description: "2화의 미스터리 씨앗. 명단의 이름은 글자로 굽지 않고 손끝 위치로만 가리킨다. 독백 1줄이 이 컷의 전부.",
-    review: "1칸 · 독백 1줄 → 한 말풍선 2줄(31·29자) · 명단 클로즈업"
+    description: "밤 기숙사. 윤헤온이 입학 명단을 본다. 명단 속 \"리아나 웨일즈\"라는 이름. 구도: 명단과 촛불이 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 2 · speech·thought"
   },
-  {
+{
     id: "CM-MV-02-07",
     series: "magicvillainess",
     ep: 2,
     page: 7,
-    title: "02화 · 7컷 — 영혼에 씨앗을",
+    title: "02화 · 7컷 — 복도",
     pageRole: "punchline",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
     cast: ["celiana", "sion"],
     people: 2,
-    scene: "a torchlit stone corridor at night, tall windows showing the black lake, a doorway open behind him",
+    scene: "a stone corridor at night, a doorway open behind him",
     panels: [
       {
         no: 1,
         shot: "medium shot",
         angle: "eye level",
-        action: "he steps out of the doorway and falls into step beside her, notes clutched to his chest, the torch flames bending as he passes",
+        action: "the researcher steps out of a doorway and falls into step beside her, notes clutched to his chest",
         expression: "too casual, eyes bright with curiosity, a small unreadable smile",
         bubbles: [
-          { position: "upper right", text: "Hey, Celiana.", ko: "셀리아나, 잠깐." },
-          { position: "lower right", text: "Forbidden magic… they say\nit plants a seed in a soul.", ko: "금단의 마법 말이야.\n영혼에 씨앗을 심는 마법이 있대." }
+          {
+            position: "upper right",
+            type: "speech",
+            text: "Celiana, wait. Have you heard of forbidden magic? Magic that touches the soul, they say. Strictly banned even by the Magic Tower. …Are you interested in that sort of thing?",
+            ko: "셀리아나, 잠깐. 금단의 마법 얘기, 들어봤어? 영혼을 건드리는 마법이 있대. 마법탑에서도 엄격히 금지된 거. ……너, 그런 거에 관심 있어?",
+            tail: "down"
+          },
+          {
+            position: "upper left",
+            type: "speech",
+            text: "Forbidden magic? I'm not interested in anything that dangerous. And you, Sion — it's barely been a day since you blew up the lab, and already you're on forbidden magic?",
+            ko: "금단의 마법요? 전 그런 위험한 건 관심 없어요. 시온 씨야말로, 연구실에서 폭발시킨 지 얼마나 됐다고 벌써 금단의 마법이에요?",
+            tail: "down"
+          },
+          {
+            position: "upper right",
+            type: "thought",
+            text: "Forbidden magic. Magic that touches the soul. …Why bring that up now, of all times? Don't tell me Sion knows something. No, it's just curiosity for now. …Right?",
+            ko: "금단의 마법. 영혼을 건드리는 마법. ……왜 하필 지금, 그 얘기를 꺼내는 거야? 설마, 시온이 뭔가를 알고 있는 건가? 아니, 아직은 그냥 호기심이겠지. ……그렇겠지?"
+          }
         ]
       }
     ],
-    description: "2화의 마지막 훅. '혼의 씨앗'이라는 이름은 쓰지 않고 일반론으로만. 복도 어둠과 횃불만, 개그 없음.",
-    review: "1칸 · 대사 분할 = 말풍선 2개(위 → 아래) · 2인 야간 복도"
+    description: "복도. 시온이 윤헤온을 불러세운다. 구도: 복도와 두 사람이 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 3 · speech·thought"
   },
-  {
+{
     id: "CM-MV-02-08",
     series: "magicvillainess",
     ep: 2,
@@ -1623,8 +1925,15 @@ const COMIC_EPISODES = [
     pageRole: "preview",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
+    header: {
+      kind: "preview",
+      labelKo: "다음 화",
+      labelEn: "NEXT EPISODE",
+      titleKo: "제3화 — 보이지 않는 여주인공",
+      titleEn: "EP 3 — THE HEROINE WHO NEVER SHOWS UP"
+    },
     cast: ["celiana"],
     people: 1,
     scene: "a narrow corridor in the plain students' dormitory, bare walls, a closed door at the far end with a small brass nameplate",
@@ -1634,18 +1943,13 @@ const COMIC_EPISODES = [
         shot: "full shot",
         angle: "eye level",
         action: "she stands before the closed door with one hand lifted to knock, the corridor empty behind her",
-        expression: "not shown, only her raised hand and stiff shoulders",
-        caption: {
-          position: "lower left",
-          lines: ["EP 3 — THE HEROINE", "WHO NEVER SHOWS UP"],
-          ko: ["제3화 — 보이지 않는", "여주인공"]
-        }
+        expression: "not shown, only her raised hand and stiff shoulders"
       }
     ],
     description: "3화 예고. 문 앞에 선 뒷모습 하나로 '없는 사람'을 예고한다.",
     review: "1칸 · 예고 캡션 2행 · 대사 0"
   },
-  {
+{
     id: "CM-MV-03-00",
     series: "magicvillainess",
     ep: 3,
@@ -1654,8 +1958,17 @@ const COMIC_EPISODES = [
     pageRole: "cover",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
+    header: {
+      kind: "cover",
+      labelKo: "3화",
+      labelEn: "EPISODE 3",
+      titleKo: "마법학교 악역 영애라구요?",
+      titleEn: "THE VILLAINESS OF THE MAGIC SCHOOL?",
+      subtitleKo: "보이지 않는 여주인공",
+      subtitleEn: "The Heroine Who Never Shows Up"
+    },
     cast: ["celiana"],
     people: 1,
     scene: "a narrow corridor in the plain students' dormitory, bare stone walls, a dark wooden door with a small brass nameplate at shoulder height",
@@ -1665,219 +1978,309 @@ const COMIC_EPISODES = [
         shot: "medium shot",
         angle: "eye level",
         action: "she stands still in front of the locked door, one hand at her side, the nameplate catching the last light",
-        expression: "jaw set, eyes on the nameplate, the mouth a flat line",
-        caption: {
-          position: "upper left",
-          lines: ["THE VILLAINESS OF", "THE MAGIC SCHOOL? EP 3"],
-          ko: ["마법학교 악역 영애라구요?", "제3화"]
-        }
+        expression: "jaw set, eyes on the nameplate, the mouth a flat line"
       }
     ],
     description: "3화 표지. 잠긴 문과 명패. 표지 색은 회청색+녹슨 놋쇠. 3화부터 미스터리가 전면으로 나온다.",
     review: "표지 1칸 · 제목 2행 · 대사 0 · 문과 명패"
   },
-  {
+{
     id: "CM-MV-03-01",
     series: "magicvillainess",
     ep: 3,
     page: 1,
-    title: "03화 · 1컷 — 대답 없는 노크",
+    title: "03화 · 1컷 — 루미에르관(평민 기숙사) 앞",
     pageRole: "intro",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
     cast: ["celiana"],
     people: 1,
-    scene: "the dark wooden door of the plain dormitory room, dust thick on the frame, the corridor silent behind her",
+    scene: "the corridor of the commoners' dormitory, a closed door with a name plate at eye level",
     panels: [
       {
         no: 1,
-        shot: "close-up",
+        shot: "medium shot",
         angle: "eye level",
-        action: "her knuckles stop against the dark wood mid-knock, her cuff at the edge of the frame, dust hanging in the light",
-        expression: "no face in frame, only the hand and the sleeve",
-        sfx: { position: "lower right", text: "knock", ko: "똑똑", note: "대본 효과음: 문 두드리는 소리, 대답 없음 (SFX: knocking, no answer)" }
+        action: "she stands at the door with her knuckles raised against the wood, the name plate beside her hand",
+        expression: "careful, uncertain, the mouth set",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "speech",
+            text: "Riana Wales… this is Riana Wales's room, right? Are you there?",
+            ko: "리아나 웨일즈…… 여기, 리아나 웨일즈 방 맞죠? 계세요?",
+            tail: "down"
+          },
+          {
+            position: "upper left",
+            type: "thought",
+            text: "Lumiere Hall. The dorm for commoner scholarship students. In the original, Riana lived here. Light affinity, huge mana, bright and diligent. The heroine all four male leads fell for. …But why no answer? Is no one inside?",
+            ko: "루미에르관. 평민 장학생들이 사는 기숙사. 원작에서는 리아나가 여기서 살았어. 빛 속성, 마나가 크고, 밝고 성실한 애. 남주 네 명이 다 마음을 줬던 여주인공. ……근데 왜 대답이 없지? 방 안에 아무도 없는 건가?"
+          }
+        ],
+        sfx: {
+          position: "lower right",
+          text: "knock",
+          ko: "똑똑"
+        }
       }
     ],
-    description: "대사 없는 연출 컷. 노크 소리와 침묵만. 문 안쪽이 보이지 않게 각도를 잡아 답답함을 만든다.",
-    review: "1칸 · 무대사 · 효과음 1(똑똑) · 손 클로즈업"
+    description: "루미에르관(평민 기숙사) 앞. 리아나의 방 문이 잠겨 있다. 명패에 \"리아나 웨일즈\". 윤헤온이 문을 두드린다. 구도: 문과 명패가 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 2 · speech·thought"
   },
-  {
+{
     id: "CM-MV-03-02",
     series: "magicvillainess",
     ep: 3,
     page: 2,
-    title: "03화 · 2컷 — 그 방은 비어 있어요",
+    title: "03화 · 2컷 — 지나가던 평민 학생이 말한다",
     pageRole: "develop",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
     cast: ["celiana", "student"],
     people: 2,
-    scene: "the plain dormitory corridor, a wicker laundry basket against the wall, a small window at the far end",
+    scene: "the same corridor, a scholarship student with a laundry basket on one hip",
     panels: [
       {
         no: 1,
         shot: "medium shot",
         angle: "eye level",
-        action: "the plain-uniformed girl shifts her laundry basket to her other hip and nods at the closed door, half a step away from it",
-        expression: "awkward, eyes averted, mouth pulled to one side",
-        bubble: "upper left",
-        text: "That room's been empty\nsince the entrance ceremony.",
-        ko: "그 방, 입학식 이후로\n비어 있어요."
+        action: "the student answers her from the side, the basket balanced against her apron, and she listens with her hand still on the door",
+        expression: "the student matter of fact, her own face going still",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "speech",
+            text: "That room's been empty since the entrance ceremony. The luggage is there, but no one's ever seen the person. They say she enrolled, but she's never come to class. Strange, isn't it?",
+            ko: "그 방, 입학식 이후로 비어 있어요. 짐은 있는데, 사람은 안 보여요. 입학은 했다는데, 수업에 나온 적이 없대요. 이상하죠?",
+            tail: "down"
+          },
+          {
+            position: "upper left",
+            type: "thought",
+            text: "She enrolled, but she's never come to class. The luggage is there, but no one's there. …That never happened in the original. Riana was at school from day one. What went wrong? Did I change the original, so the heroine didn't come? Or… did something happen to the heroine?",
+            ko: "입학은 했는데, 수업에 나온 적이 없다. 짐은 있는데, 사람은 없다. ……원작에서는 이런 일 없었어. 리아나는 입학 첫날부터 학교에 있었어. 뭐가 잘못된 거야? 내가 원작을 바꿔서, 여주가 안 온 건가? 아니면…… 여주한테 무슨 일이 생긴 건가?"
+          }
+        ]
       }
     ],
-    description: "정보를 주는 컷. 증언자는 시선을 피하고, 셀리아나의 손은 문고리에 남아 있다.",
-    review: "1칸 · 대사 1줄 → 한 말풍선 2줄(22·28자) · 2인"
+    description: "지나가던 평민 학생이 말한다. 윤헤온이 굳은 표정으로 듣는다. 구도: 복도와 두 사람이 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 2 · speech·thought"
   },
-  {
+{
     id: "CM-MV-03-03",
     series: "magicvillainess",
     ep: 3,
     page: 3,
-    title: "03화 · 3컷 — 그 몸은, 내 거야",
-    pageRole: "twist",
+    title: "03화 · 3컷 — 밤 기숙사 방",
+    pageRole: "develop",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
     cast: ["celiana"],
     people: 1,
-    scene: "a dreamlike empty room with black windows and no furniture, mist along the floor, the edges of the frame fading out",
+    scene: "a strange dim room with a curtained bed, seen as if through sleep",
     panels: [
       {
         no: 1,
-        shot: "full shot",
-        angle: "high angle",
-        action: "she stands barefoot in the middle of the empty dream room in a plain ivory nightgown, fully covered to the collarbone, the mist circling her ankles, no door anywhere in the walls",
-        expression: "frightened, searching the dark, lips parted",
-        bubble: "upper right",
-        text: "……That body is mine.",
-        ko: "……그 몸은, 내 거야."
+        shot: "wide shot",
+        angle: "eye level",
+        action: "a dream image of the room, softened at the edges, a figure just out of frame at the curtain",
+        expression: "not shown, only the empty room and the curtain moving",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "speech",
+            text: "…That body is mine.",
+            ko: "……그 몸은, 내 거야.",
+            tail: "down"
+          },
+          {
+            position: "upper left",
+            type: "thought",
+            text: "This voice… whose is it? A strange room, a strange voice. But why does it feel so familiar? …It's a dream. Just a dream. Two weeks since I woke up as a villainess, and now even my dreams are strange.",
+            ko: "이 목소리…… 누구야? 낯선 방, 낯선 목소리. 근데 왜 이렇게 익숙하지? ……꿈이야. 그냥 꿈이야. 악역 영애로 빙의한 지 2주 만에, 이제 꿈까지 이상해지네."
+          },
+          {
+            position: "upper right",
+            type: "burst",
+            text: "Hah!",
+            ko: "헉!"
+          }
+        ]
       }
     ],
-    dna: {
-      celiana: "a seventeen-year-old noble girl with long silver-lavender hair falling past her waist, a slender build, pale skin, violet-grey eyes with a faint silver ring around the iris, a plain ivory nightgown with long sleeves, a high neckline and a modest calf-length hem, fully covering her, a small silver bell-shaped hairpin on the left side of her head, a faint glowing magic mark on the back of her right hand"
-    },
-    description: "꿈 컷. 화자는 화면에 없다 — 말풍선 꼬리는 어둠 속으로 향한다. 방의 경계는 흐리게 지워 꿈임을 표시.",
-    review: "1칸 · 대사 1줄 · 화자 미노출 · 나이트가운 DNA(꿈 컷)"
+    description: "밤 기숙사 방. 잠든 윤헤온의 꿈속 장면: 낯선 방, 낯선 목소리. 구도: 꿈속 낯선 방이 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 3 · burst·speech·thought"
   },
-  {
+{
     id: "CM-MV-03-04",
     series: "magicvillainess",
     ep: 3,
     page: 4,
-    title: "03화 · 4컷 — 뒤틀린 마크",
-    pageRole: "twist",
+    title: "03화 · 4컷 — 거울 앞의 윤헤온",
+    pageRole: "develop",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
     cast: ["celiana"],
     people: 1,
-    scene: "a dark dressing room, a tall mirror catching a single candle, the rest of the room out of focus",
+    scene: "a dormitory room before a freestanding mirror, morning light",
     panels: [
       {
         no: 1,
-        shot: "extreme close-up",
+        shot: "close-up",
         angle: "eye level",
-        action: "her right hand rests flat against the mirror glass, the dark coiled magic mark on the back of her hand twisting against its own reflection",
-        expression: "reflected eyes wide above the hand, breath fogging the glass"
+        action: "she holds the back of her hand up beside her reflection, the magic mark on her skin catching the light",
+        expression: "uneasy, eyes narrowed at her own hand",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "thought",
+            text: "…The mark looks twisted. The magic mark on the back of my hand. They say a magic mark mirrors a mage's soul. Then what is this…? Is something wrong with my soul? …No, it must be my imagination. The mirror is weird. Yes, it's the mirror's fault.",
+            ko: "……마크가, 뒤틀려 보여. 내 손등의 마법 마크. 마법 마크는 마법사의 영혼 상태를 비춘다고 했지. 그럼 이건…… 뭐야? 내 영혼에 이상이 생겼다는 거야? ……아니, 착각일 거야. 거울이 이상한 거야. 그래, 거울 탓이야."
+          },
+          {
+            position: "upper left",
+            type: "speech",
+            text: "A twisted mark… don't tell me this body doesn't fit me.",
+            ko: "마크가 뒤틀리다니…… 설마, 내가 이 몸에 안 맞는 건가.",
+            tail: "down"
+          }
+        ]
       }
     ],
-    description: "3화의 핵심 복선. 마크와 반사면을 한 화면에. 무대사 — 독자가 먼저 알아채야 하는 컷이다.",
-    review: "1칸 · 무대사(대본 표기 유지) · 익스트림 클로즈업"
+    description: "거울 앞의 윤헤온. 손등의 마법 마크가 뒤틀려 보인다. 구도: 거울과 손등 마크가 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 2 · speech·thought"
   },
-  {
+{
     id: "CM-MV-03-05",
     series: "magicvillainess",
     ep: 3,
     page: 5,
-    title: "03화 · 5컷 — 마법 마크는 영혼을 비춘다",
-    pageRole: "develop",
+    title: "03화 · 5컷 — 다음 날 아침, 마나학 수업",
+    pageRole: "twist",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
     cast: ["celiana", "elizabeth"],
     people: 2,
-    scene: "a tiered lecture room with tall windows, a chart of magic marks unrolled over the board, students bent over their notes",
+    scene: "a mana studies classroom with slate diagrams of magic marks on the wall",
     panels: [
       {
         no: 1,
         shot: "medium shot",
         angle: "eye level",
-        action: "the professor taps the chart with her measuring rod, her spectacles flashing as she turns her head toward the back rows",
-        expression: "matter-of-fact, mouth a thin line, eyes ahead",
-        bubble: "upper left",
-        text: "A magic mark mirrors\nthe state of the soul.",
-        ko: "마법 마크는 영혼의\n상태를 비춥니다."
+        action: "the professor points at a diagram of a mark while she listens with her marked hand tucked under her sleeve",
+        expression: "the professor grave, her face carefully neutral",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "speech",
+            text: "A magic mark mirrors the state of the soul. If a mark fades or twists, it means something is wrong with the mana. That is not something to take lightly.",
+            ko: "마법 마크는 영혼의 상태를 비춥니다. 마크가 흐려지거나 뒤틀리면, 그건 마나에 이상이 생겼다는 신호예요. 가볍게 넘길 일이 아닙니다.",
+            tail: "down"
+          },
+          {
+            position: "upper left",
+            type: "thought",
+            text: "…Did you hear that? A twisted mark means something's wrong with the soul. If what I saw in the mirror last night wasn't my imagination… what's going to happen to me? …Calm down. Nothing is certain yet. A fading mark could just be fatigue. Yes, fatigue.",
+            ko: "……들었지? 마크가 뒤틀리면, 영혼에 이상이 있다는 거야. 어젯밤 거울에서 본 게 착각이 아니었다면…… 나, 어떻게 되는 거야? ……침착해. 아직 아무것도 확실하지 않아. 마크가 흐려지는 건, 피로 때문일 수도 있잖아. 그래, 피로야."
+          }
+        ]
       }
     ],
-    description: "복선의 해설 컷. 교수는 칠판을 보고, 셀리아나는 뒤쪽에서 손을 감춘다. 설명은 대사 1줄로만.",
-    review: "1칸 · 대사 1줄 → 한 말풍선 2줄(20·21자) · 2인"
+    description: "다음 날 아침, 마나학 수업. 엘리자베스 교수가 마크의 의미를 설명한다. 윤헤온이 손을 감추며 듣는다. 구도: 교실과 교수가 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 2 · speech·thought"
   },
-  {
+{
     id: "CM-MV-03-06",
     series: "magicvillainess",
     ep: 3,
     page: 6,
-    title: "03화 · 6컷 — 서랍 속 일기장",
-    pageRole: "develop",
+    title: "03화 · 6컷 — 오후, 셀리아나의 방 책상",
+    pageRole: "climax",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
     cast: ["celiana"],
     people: 1,
-    scene: "her dormitory room in the late afternoon, a writing desk with the drawer half open, dust turning in a shaft of light",
+    scene: "a noble dormitory room, a desk drawer pulled open in the afternoon light",
     panels: [
       {
         no: 1,
         shot: "close-up",
         angle: "high angle",
-        action: "her fingers lift a cracked leather diary out of the half-open drawer, dust turning in the light above it",
-        expression: "no face in frame, only her hand and the curve of her wrist",
-        sfx: { position: "lower right", text: "creak", ko: "끼익", note: "대본 효과음: 서랍 열리는 소리 (SFX: drawer opening)" }
+        action: "she lifts an old leather diary out of the open drawer, dust on its cover",
+        expression: "curious and hesitant, lips slightly parted",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "thought",
+            text: "Celiana's desk drawer. …What is this diary? It's old. It looks ancient — did Celiana write it? Or… did someone else hide it here? …Should I open it? No, reading someone else's diary so casually… but wait, I'm the owner of this room now. It's fine to open it, right?",
+            ko: "셀리아나의 방 책상 서랍. ……뭐야, 이 일기장은? 낡았네. 오래된 것 같은데, 셀리아나가 쓴 거야? 아니면…… 다른 사람이 숨겨둔 거야? ……열어볼까? 아니, 남의 일기를 함부로…… 근데, 이 방 주인이 지금 나잖아. 열어봐도 되겠지?"
+          }
+        ],
+        sfx: {
+          position: "lower right",
+          text: "creak",
+          ko: "끼익"
+        }
       }
     ],
-    description: "발견의 컷. 낡은 가죽 일기장만 클로즈업. 소리는 서랍 하나로 충분하다.",
-    review: "1칸 · 무대사 · 효과음 1(끼익) · 손+일기장"
+    description: "오후, 셀리아나의 방 책상. 윤헤온이 서랍을 연다. 낡은 일기장을 발견한다. 구도: 책상과 서랍이 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 1 · thought"
   },
-  {
+{
     id: "CM-MV-03-07",
     series: "magicvillainess",
     ep: 3,
     page: 7,
-    title: "03화 · 7컷 — 이 세상은 소설이다",
-    pageRole: "climax",
+    title: "03화 · 7컷 — 일기장 첫 줄 클로즈업",
+    pageRole: "punchline",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
     cast: ["celiana"],
     people: 1,
-    scene: "the diary open on the desk under the window light, one line of faded ink across the first page",
+    scene: "the same desk, the diary open under a candle",
     panels: [
       {
         no: 1,
         shot: "extreme close-up",
         angle: "high angle",
-        action: "the open diary fills the frame, the first line of faded ink sharp, her thumb holding the page flat at the corner",
-        expression: "not shown",
-        caption: {
-          position: "lower left",
-          lines: ["This world is a novel."],
-          ko: ["이 세상은 소설이다."]
-        }
+        action: "the open first page of the diary fills the lower frame, her trembling fingers at its edge",
+        expression: "not shown, only her hand at the page",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "speech",
+            text: "This world is a novel.",
+            ko: "이 세상은 소설이다.",
+            tail: "down"
+          },
+          {
+            position: "upper left",
+            type: "thought",
+            text: "…This world is a novel? What does that mean? Who wrote this diary? Celiana? Or… someone else? …My heart is racing. This one line feels like the start of some enormous secret.",
+            ko: "……이 세상은 소설이다? 무슨 뜻이야, 이게? 누가 쓴 거야, 이 일기장. 셀리아나야? 아니면…… 다른 누군가야? ……가슴이 뛰네. 이 한 줄이, 뭔가 엄청난 비밀의 시작 같은데."
+          }
+        ]
       }
     ],
-    description: "3화의 마지막 한 줄. 일기장 첫 줄만 화면에 남기고 손끝을 모서리에 둔다. 이 문장이 1부 반전의 첫 조각.",
-    review: "1칸 · 내레이션 1줄 · 익스트림 클로즈업"
+    description: "일기장 첫 줄 클로즈업. 윤헤온의 떨리는 손. 구도: 일기장이 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 2 · speech·thought"
   },
-  {
+{
     id: "CM-MV-03-08",
     series: "magicvillainess",
     ep: 3,
@@ -1886,8 +2289,15 @@ const COMIC_EPISODES = [
     pageRole: "preview",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
+    header: {
+      kind: "preview",
+      labelKo: "다음 화",
+      labelEn: "NEXT EPISODE",
+      titleKo: "제4화 — 비어 있는 방",
+      titleEn: "EP 4 — THE EMPTY ROOM"
+    },
     cast: ["celiana"],
     people: 1,
     scene: "a long plain dormitory corridor at midday, tall narrow windows throwing bars of light across the floor",
@@ -1897,18 +2307,13 @@ const COMIC_EPISODES = [
         shot: "wide shot",
         angle: "eye level",
         action: "she walks down the empty corridor toward the closed door at the far end, the light bars cutting across her path",
-        expression: "not shown, small in frame, the walk unhurried and deliberate",
-        caption: {
-          position: "lower left",
-          lines: ["EP 4 — THE EMPTY", "ROOM"],
-          ko: ["제4화 — 비어 있는", "방"]
-        }
+        expression: "not shown, small in frame, the walk unhurried and deliberate"
       }
     ],
     description: "4화 예고. 긴 복도와 작은 인물. 빈 방으로 걸어 들어가는 구도를 예고한다.",
     review: "1칸 · 예고 캡션 2행 · 대사 0"
   },
-  {
+{
     id: "CM-MV-04-00",
     series: "magicvillainess",
     ep: 4,
@@ -1917,8 +2322,17 @@ const COMIC_EPISODES = [
     pageRole: "cover",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
+    header: {
+      kind: "cover",
+      labelKo: "4화",
+      labelEn: "EPISODE 4",
+      titleKo: "마법학교 악역 영애라구요?",
+      titleEn: "THE VILLAINESS OF THE MAGIC SCHOOL?",
+      subtitleKo: "비어 있는 방",
+      subtitleEn: "The Empty Room"
+    },
     cast: ["celiana"],
     people: 1,
     scene: "the end of a plain dormitory corridor, one door ajar over a room of covered furniture and dust, grey afternoon light",
@@ -1928,221 +2342,322 @@ const COMIC_EPISODES = [
         shot: "medium shot",
         angle: "high angle",
         action: "she stands at the threshold with the door half open, one hand on the frame, dust hanging in the air of the room beyond",
-        expression: "still, eyes lowered into the room, no expression she can keep",
-        caption: {
-          position: "upper left",
-          lines: ["THE VILLAINESS OF", "THE MAGIC SCHOOL? EP 4"],
-          ko: ["마법학교 악역 영애라구요?", "제4화"]
-        }
+        expression: "still, eyes lowered into the room, no expression she can keep"
       }
     ],
     description: "4화 표지. 문틈과 먼지. 표지 색은 먼지 낀 회갈색+창백한 금. 3화 표지(잠긴 문)와 구분되게 문이 반쯤 열려 있다.",
     review: "표지 1칸 · 제목 2행 · 대사 0"
   },
-  {
+{
     id: "CM-MV-04-01",
     series: "magicvillainess",
     ep: 4,
     page: 1,
-    title: "04화 · 1컷 — 잠긴 손잡이",
+    title: "04화 · 1컷 — 루미에르관 복도",
     pageRole: "intro",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
     cast: ["celiana"],
     people: 1,
-    scene: "the door at the end of the plain dormitory corridor, dust thick on the handle, the wallpaper faded at the frame",
-    panels: [
-      {
-        no: 1,
-        shot: "medium close-up",
-        angle: "low angle",
-        action: "her hand closes around the tarnished handle and turns it until the lock stops, her shadow falling across the door",
-        expression: "eyes lowered, mouth tight, chin down"
-      }
-    ],
-    description: "대사 없는 컷. 손잡이가 돌아가다 멈추는 것만 보여 준다.",
-    review: "1칸 · 무대사(대본 표기 유지) · 손+문"
-  },
-  {
-    id: "CM-MV-04-02",
-    series: "magicvillainess",
-    ep: 4,
-    page: 2,
-    title: "04화 · 2컷 — 입학은 했는데",
-    pageRole: "develop",
-    template: "P1",
-    fullBleed: true,
-    lettering: "baked",
-    ratio: "4:5 (1440×1800)",
-    cast: ["celiana", "keeper"],
-    people: 2,
-    scene: "the dormitory office, a wide ledger open on the counter, keys hanging in rows on the wall behind",
+    scene: "the commoners' dormitory corridor in daylight, the same closed door",
     panels: [
       {
         no: 1,
         shot: "medium shot",
         angle: "eye level",
-        action: "the keeper sets a heavy key ring down and opens the ledger with one finger, not looking up",
-        expression: "sorry, tired, the mouth working before the words come",
+        action: "she stands square in front of the door with one hand on the frame, the name plate beside her shoulder",
+        expression: "determined, chin set",
         bubbles: [
-          { position: "upper right", text: "She enrolled.", ko: "입학은 했는데," },
-          { position: "lower right", text: "She never came to class.", ko: "수업에 나온 적이 없어요." }
+          {
+            position: "upper right",
+            type: "thought",
+            text: "Riana's room. In episode 3 I only knocked and left. This time I need to check properly. That room — luggage inside, no person — what's really in there? …A noble lady coming to the commoners' dorm must look strange. Still, I have to go.",
+            ko: "리아나의 방. 3화에서 문만 두드리고 돌아갔지. 이번엔 제대로 확인해 봐야 해. 짐은 있는데 사람이 없다던 그 방, 대체 안에 뭐가 있는 거야? ……귀족 영애가 평민 기숙사에 오는 게 이상해 보이겠지. 그래도, 가야 해."
+          },
+          {
+            position: "upper left",
+            type: "speech",
+            text: "Riana Wales, are you there? I'm Celiana Bellua. Just a moment, can we talk…?",
+            ko: "리아나 웨일즈, 계세요? 전 셀리아나 벨루아예요. 잠깐만, 얘기 좀…….",
+            tail: "down"
+          }
         ]
       }
     ],
-    description: "증언 컷. 장부와 열쇠로 '관리하는 사람'임을 한눈에. 시선은 장부에 둔다.",
-    review: "1칸 · 대사 분할 = 말풍선 2개(위 → 아래) · 2인"
+    description: "루미에르관 복도. 윤헤온이 리아나의 방 문 앞에 선다. 문은 잠겨 있다. 구도: 문과 복도가 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 2 · speech·thought"
   },
-  {
+{
+    id: "CM-MV-04-02",
+    series: "magicvillainess",
+    ep: 4,
+    page: 2,
+    title: "04화 · 2컷 — 기숙사 관리인이 말한다",
+    pageRole: "develop",
+    template: "P1",
+    fullBleed: true,
+    lettering: "post",
+    ratio: "4:5 (1440×1800)",
+    cast: ["celiana", "keeper"],
+    people: 2,
+    scene: "the same corridor, the dormitory keeper with a heavy key ring at her belt",
+    panels: [
+      {
+        no: 1,
+        shot: "medium shot",
+        angle: "eye level",
+        action: "the keeper answers her with a ledger under one arm, and she listens with her arms folded tight",
+        expression: "the keeper sorry but firm, her own expression hardening",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "speech",
+            text: "That room? She enrolled, but she's never come to class. Her luggage arrived on entrance ceremony day, but no one's seen her since. They say even her parents can't be reached.",
+            ko: "그 방 말입니까? 입학은 했는데, 수업에 나온 적이 없어요. 짐은 입학식 날 들어왔는데, 그 뒤로 아무도 못 봤대요. 부모님한테 연락도 안 된다고 하더라고요.",
+            tail: "down"
+          },
+          {
+            position: "upper left",
+            type: "thought",
+            text: "Even her parents can't be reached? …Then where is Riana right now? In the original, Riana was at school from day one. Bright and diligent, surrounded by the male leads. But now no one's seen her. …This isn't because I changed the original. Something else happened to her.",
+            ko: "부모님한테 연락도 안 돼? ……그럼, 리아나는 지금 어디에 있는 거야? 원작에서는 리아나가 입학 첫날부터 학교에 있었어. 밝고 성실하게, 남주들한테 둘러싸여서. 근데 지금은 아무도 못 봤대. ……이건, 내가 원작을 바꾼 탓이 아니야. 뭔가 다른 일이 생긴 거야."
+          }
+        ]
+      }
+    ],
+    description: "기숙사 관리인이 말한다. 윤헤온이 굳은 표정으로 듣는다. 구도: 관리인과 윤헤온이 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 2 · speech·thought"
+  },
+{
     id: "CM-MV-04-03",
     series: "magicvillainess",
     ep: 4,
     page: 3,
-    title: "04화 · 3컷 — 방 안",
-    pageRole: "twist",
+    title: "04화 · 3컷 — 창문 틈으로 본 리아나의 방 안",
+    pageRole: "develop",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
     cast: ["celiana"],
     people: 1,
-    scene: "the closed dormitory room seen through a curtained window, a made bed and strapped luggage inside, a desk filmed with dust",
+    scene: "a glimpse through a narrow window gap into an unused dormitory room",
     panels: [
       {
         no: 1,
         shot: "wide shot",
-        angle: "eye level through glass",
-        action: "she leans close to the glass with one hand on the frame, the room visible past the edge of the curtain, her reflection laid over the empty bed",
-        expression: "hollow, reflected in the glass, eyes on the made bed"
+        angle: "eye level",
+        action: "through the gap: a made bed, luggage set down unopened, dust on the desk, no one inside",
+        expression: "not shown, only the still interior",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "thought",
+            text: "…Look. The bed is made, the luggage is set down, dust is piling on the desk. It looks like a room someone was about to live in. No — a room prepared for someone who never came. Riana… where are you? Don't tell me you're sick or something?",
+            ko: "……봐. 침대는 정리돼 있고, 짐은 놓여 있고, 책상에는 먼지가 쌓여 있어. 누가 살다 만 방 같아. 아니, 살려고 준비만 하고, 오지 못한 방. 리아나…… 너, 대체 어디 있는 거야? 설마, 아프기라도 한 거야?"
+          },
+          {
+            position: "upper left",
+            type: "speech",
+            text: "Luggage, but no person… this room is too quiet.",
+            ko: "짐은 있는데, 사람은 없다…… 이 방, 너무 조용해.",
+            tail: "down"
+          }
+        ]
       }
     ],
-    description: "핵심 이미지. 유리에 비친 얼굴과 빈 침대를 겹친다. 짐은 있는데 사람이 없다는 사실을 한 컷으로.",
-    review: "1칸 · 무대사(대본 표기 유지) · 유리 반영"
+    description: "창문 틈으로 본 리아나의 방 안. 정리된 침대, 놓인 짐, 먼지 쌓인 책상. 구도: 창문 틈 시점이 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 2 · speech·thought"
   },
-  {
+{
     id: "CM-MV-04-04",
     series: "magicvillainess",
     ep: 4,
     page: 4,
-    title: "04화 · 4컷 — 출석 기록",
+    title: "04화 · 4컷 — 도서관",
     pageRole: "develop",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
     cast: ["celiana"],
     people: 1,
-    scene: "a library reading room at dusk, long tables, a stack of attendance ledgers, green lamps lit",
+    scene: "the academy library, tall shelves and a long reading table",
     panels: [
       {
         no: 1,
         shot: "close-up",
         angle: "high angle",
-        action: "her finger runs down a column of attendance marks and stops at a row of empty boxes, the ledger page lit by the green lamp",
-        expression: "no full face, only her brow and eyes above the page",
-        bubble: "upper left",
-        text: "(No one has seen her.\nNot once.)",
-        ko: "(아무도 본 적이 없어.\n단 한 번도.)"
+        action: "she bends over an open attendance ledger, one finger on an empty column, a stack of records beside her",
+        expression: "focused, the mouth tight",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "thought",
+            text: "Attendance records. Riana Wales — not a single attendance record since the entrance ceremony. No classes, no practical exams, no dorm meal records. …No one has seen her. Not once. The heroine of the original, never once at school? …This isn't just strange. This is an incident.",
+            ko: "출석 기록. 리아나 웨일즈, 입학식 이후 출석 기록이 하나도 없어. 수업도, 실기 평가도, 기숙사 식사 기록도. ……아무도 본 적이 없어. 단 한 번도. 원작의 여주인공이, 학교에 한 번도 안 나왔다고? ……이건, 이상한 정도가 아니야. 이건, 사건이야."
+          },
+          {
+            position: "upper left",
+            type: "speech",
+            text: "…Right. This isn't just 'not showing up.' Someone is hiding Riana. Or… Riana is in a state where she can't come.",
+            ko: "……맞아. 이건 그냥 '안 보이는' 게 아니야. 누군가, 리아나를 숨기고 있는 거야. 아니면…… 리아나가, 올 수 없는 상태인 거야.",
+            tail: "down"
+          }
+        ]
       }
     ],
-    description: "확인의 컷. 빈 출석란과 손끝만. 독백으로 의문을 한 번 더 조인다.",
-    review: "1칸 · 독백 한 말풍선 2줄(21·10자) · 장부 클로즈업"
+    description: "도서관. 윤헤온이 출석 기록을 뒤진다. 리아나의 이름 옆, 빈 출석란. 구도: 도서관 책상과 기록부가 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 2 · speech·thought"
   },
-  {
+{
     id: "CM-MV-04-05",
     series: "magicvillainess",
     ep: 4,
     page: 5,
-    title: "04화 · 5컷 — 왜 그녀를 찾지",
+    title: "04화 · 5컷 — 복도",
     pageRole: "twist",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
     cast: ["celiana", "kaien"],
     people: 2,
-    scene: "a corridor junction with a tall arched window, evening light on the stone, a stairwell behind him",
+    scene: "a corridor between the library and the hall, tall windows on one side",
     panels: [
       {
         no: 1,
         shot: "medium shot",
-        angle: "low angle",
-        action: "he steps into her path and plants one hand on the window frame, blocking the way without touching her",
-        expression: "narrowed, searching her face, the jaw tight",
-        bubble: "upper right",
-        text: "Why are you looking for her?",
-        ko: "왜 그녀를 찾고 있지?"
+        angle: "eye level",
+        action: "the crown prince steps into her path and she stops, chin up, meeting his eyes",
+        expression: "his suspicion plain, hers steady and a little tired",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "speech",
+            text: "Why are you looking for her? Celiana Bellua, why would you look for a commoner scholarship student? …Don't tell me you're going to bully her again. Like before.",
+            ko: "왜 그녀를 찾고 있지? 셀리아나 벨루아, 네가 평민 장학생을 찾는 이유가 뭐야? ……설마, 또 괴롭히려는 거야? 예전처럼.",
+            tail: "down"
+          },
+          {
+            position: "upper left",
+            type: "speech",
+            text: "Bully her, Your Highness? I'm not that kind of person. …Not anymore. Riana Wales enrolled, but she's never come to school.",
+            ko: "괴롭히다니요, 전하. 전 그런 사람 아니에요. ……이제는. 리아나 웨일즈는 입학은 했는데, 학교에 나온 적이 없어요.",
+            tail: "down",
+            connect: true
+          },
+          {
+            position: "upper left",
+            type: "speech",
+            text: "I'm looking for her because I'm worried. Don't you think that's strange too, Your Highness?",
+            ko: "그게 걱정돼서 찾는 거예요. 전하도, 이상하다고 생각 안 하세요?",
+            tail: "down",
+            connect: true
+          },
+          {
+            position: "upper right",
+            type: "thought",
+            text: "Kaien Arden. In the original, the man who ordered Celiana's execution. Right now he's standing here, suspecting me. 'Like before'… right, the original Celiana bullied the heroine. So of course Kaien suspects me. But it's unfair. I didn't come to bully her. I came… to save her.",
+            ko: "카이엔 아르덴. 원작에서 셀리아나의 처형을 명령한 사람. 지금 내 앞에서, 나를 의심하고 있어. '예전처럼'이라…… 그래, 원작 셀리아나는 여주를 괴롭혔지. 그래서 카이엔이 날 의심하는 건 당연해. 근데, 억울하네. 난 괴롭히러 온 게 아니야. 난…… 구하러 온 거야."
+          }
+        ]
       }
     ],
-    description: "카이엔의 추궁. 길을 막는 손 하나로 압박을 만들고, 얼굴은 로우앵글로.",
-    review: "1칸 · 대사 1줄 · 2인(로우앵글)"
+    description: "복도. 카이엔이 윤헤온의 앞을 막아선다. 구도: 복도와 두 사람이 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 4 · speech·thought"
   },
-  {
+{
     id: "CM-MV-04-06",
     series: "magicvillainess",
     ep: 4,
     page: 6,
-    title: "04화 · 6컷 — ……도와줘",
+    title: "04화 · 6컷 — 밤 기숙사 방",
     pageRole: "climax",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
     cast: ["celiana"],
     people: 1,
-    scene: "the dreamlike empty room again, darker now, mist rising past her knees, a faint light at the far wall",
+    scene: "a dream image of a dim unfamiliar room at night",
     panels: [
       {
         no: 1,
-        shot: "close-up",
+        shot: "wide shot",
         angle: "eye level",
-        action: "her face fills the frame inside the dream, a thin thread of white light reflected in her eyes, the mist at the frame edges",
-        expression: "eyes wide, listening, lips slightly open, no breath",
-        bubble: "upper left",
-        text: "……Help me.",
-        ko: "……도와줘."
+        action: "the same strange room as before, the curtain barely stirring, the bed empty in the dark",
+        expression: "not shown, only the empty room",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "speech",
+            text: "…Help me.",
+            ko: "……도와줘.",
+            tail: "down"
+          },
+          {
+            position: "upper left",
+            type: "thought",
+            text: "This voice… it's the one from the dream in episode 3. The one that said, 'That body is mine.' But this time it's different. This time… it's asking for help. Who are you? Why are you asking me for help? …Don't tell me — Riana? Is it you, asking me for help?",
+            ko: "이 목소리…… 3화 꿈에서 들었던 그 목소리야. '그 몸은, 내 거야'라고 했던 그 목소리. 근데 이번엔 달라. 이번엔…… 도와달라고 해. 누구야, 너는? 왜 나한테 도와달라고 하는 거야? ……설마, 리아나야? 네가, 나한테 도와달라고 하는 거야?"
+          },
+          {
+            position: "upper right",
+            type: "burst",
+            text: "Hah…!",
+            ko: "헉……!"
+          }
+        ]
       }
     ],
-    description: "4화 클라이맥스. 꿈속 목소리가 처음으로 도움을 청한다. 화자 미노출 — 빛만 눈에 비친다.",
-    review: "1칸 · 대사 1줄 · 얼굴 클로즈업"
+    description: "밤 기숙사 방. 잠든 윤헤온. 꿈속, 낯선 방에서 들리는 목소리. 구도: 꿈속 낯선 방이 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 3 · burst·speech·thought"
   },
-  {
+{
     id: "CM-MV-04-07",
     series: "magicvillainess",
     ep: 4,
     page: 7,
-    title: "04화 · 7컷 — 그녀를 찾아야 해",
+    title: "04화 · 7컷 — 벌떡 일어난 윤헤온",
     pageRole: "punchline",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
     cast: ["celiana"],
     people: 1,
-    scene: "her dormitory room at night, curtains half open on a starless sky, the diary and a candle on the desk",
+    scene: "a dormitory room at night, the window open onto a dark sky",
     panels: [
       {
         no: 1,
         shot: "medium shot",
         angle: "eye level",
-        action: "she sits bolt upright in bed in a plain ivory nightgown, the sheets twisted around her legs, staring at the window, one hand flat on the mattress",
-        expression: "determined, jaw set, eyes clear for the first time in the episode",
-        caption: {
-          position: "lower left",
-          lines: ["I have to find her."],
-          ko: ["그녀를 찾아야 해."]
-        }
+        action: "she sits up on the edge of the bed and looks out at the night sky, one hand on the sill",
+        expression: "resolved, eyes steady",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "thought",
+            text: "…It was a dream. But why does it feel so vivid? Riana Wales. The heroine who enrolled but no one's ever seen. A voice in my dream, asking for help. …Too many coincidences to call it coincidence. This isn't a coincidence. Something happened to Riana.",
+            ko: "……꿈이었어. 근데, 왜 이렇게 생생하지? 리아나 웨일즈. 입학은 했는데, 아무도 못 본 여주인공. 꿈속에서 도와달라는 목소리. ……우연이라고 하기엔, 너무 겹쳐. 이건, 우연이 아니야. 리아나한테, 무슨 일이 생긴 거야."
+          },
+          {
+            position: "upper left",
+            type: "speech",
+            text: "I have to find her. Riana Wales — I have to find her. Because she's the heroine of the original — no, because she's a person. If someone needs help, you go. That's all.",
+            ko: "그녀를 찾아야 해. 리아나 웨일즈를, 내가 찾아야 해. 원작의 여주인공이니까, 아니—— 사람이니까. 누군가 도움이 필요하다면, 가야 하는 거잖아.",
+            tail: "down"
+          }
+        ]
       }
     ],
-    dna: {
-      celiana: "a seventeen-year-old noble girl with long silver-lavender hair falling past her waist, a slender build, pale skin, violet-grey eyes with a faint silver ring around the iris, a plain ivory nightgown with long sleeves, a high neckline and a modest calf-length hem, fully covering her, a small silver bell-shaped hairpin on the left side of her head, a faint glowing magic mark on the back of her right hand"
-    },
-    description: "결심의 컷. 꿈에서 깨어난 직후의 눈. 4화는 이 결심에서 끊는다.",
-    review: "1칸 · 내레이션 1줄 · 상반신 · 나이트가운 DNA(수면→기상 컷)"
+    description: "벌떡 일어난 윤헤온. 창밖 밤하늘을 본다. 결심한 눈빛. 구도: 창가와 윤헤온이 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 2 · speech·thought"
   },
-  {
+{
     id: "CM-MV-04-08",
     series: "magicvillainess",
     ep: 4,
@@ -2151,8 +2666,15 @@ const COMIC_EPISODES = [
     pageRole: "preview",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
+    header: {
+      kind: "preview",
+      labelKo: "다음 화",
+      labelEn: "NEXT EPISODE",
+      titleKo: "제5화 — 마크의 경고",
+      titleEn: "EP 5 — THE MARK'S WARNING"
+    },
     cast: ["celiana"],
     people: 1,
     scene: "a lecture room window seat in the late afternoon, dust in the light, the courtyard far below",
@@ -2162,18 +2684,13 @@ const COMIC_EPISODES = [
         shot: "close-up",
         angle: "high angle",
         action: "she turns her right hand over in the window light, the back of the hand half in shadow, the mark barely visible",
-        expression: "worried, eyes lowered to her own hand",
-        caption: {
-          position: "lower left",
-          lines: ["EP 5 — THE MARK'S", "WARNING"],
-          ko: ["제5화 — 마크의", "경고"]
-        }
+        expression: "worried, eyes lowered to her own hand"
       }
     ],
     description: "5화 예고. 손등 하나로 '마크의 경고'를 예고한다. 4화의 결심에서 5화의 불안으로 넘어간다.",
     review: "1칸 · 예고 캡션 2행 · 대사 0"
   },
-  {
+{
     id: "CM-MV-05-00",
     series: "magicvillainess",
     ep: 5,
@@ -2182,8 +2699,17 @@ const COMIC_EPISODES = [
     pageRole: "cover",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
+    header: {
+      kind: "cover",
+      labelKo: "5화",
+      labelEn: "EPISODE 5",
+      titleKo: "마법학교 악역 영애라구요?",
+      titleEn: "THE VILLAINESS OF THE MAGIC SCHOOL?",
+      subtitleKo: "마크의 경고",
+      subtitleEn: "The Mark's Warning"
+    },
     cast: ["celiana"],
     people: 1,
     scene: "a dark stone alcove off a lecture corridor, one narrow window, cold blue light on her raised hand",
@@ -2193,220 +2719,323 @@ const COMIC_EPISODES = [
         shot: "close-up",
         angle: "eye level",
         action: "she holds her right hand up between her face and the window, turning it slowly, the magic mark fading at the edge of the skin",
-        expression: "still, eyes fixed on the mark, the mouth slightly open",
-        caption: {
-          position: "upper left",
-          lines: ["THE VILLAINESS OF", "THE MAGIC SCHOOL? EP 5"],
-          ko: ["마법학교 악역 영애라구요?", "제5화"]
-        }
+        expression: "still, eyes fixed on the mark, the mouth slightly open"
       }
     ],
     description: "5화 표지. 손등과 얼굴을 한 프레임에. 표지 색은 차가운 청회색+창백한 금 — 1화 표지의 촛불 금과 대비.",
     review: "표지 1칸 · 제목 2행 · 대사 0"
   },
-  {
+{
     id: "CM-MV-05-01",
     series: "magicvillainess",
     ep: 5,
     page: 1,
-    title: "05화 · 1컷 — 네 마크가 흐려지고 있어",
-    pageRole: "twist",
+    title: "05화 · 1컷 — 마나학 수업",
+    pageRole: "intro",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
     cast: ["celiana", "elizabeth"],
     people: 2,
-    scene: "the tiered lecture room, students bent over their notes, a chart of magic marks on the board behind",
+    scene: "a mana studies classroom, the professor standing beside her desk",
     panels: [
       {
         no: 1,
-        shot: "medium shot",
+        shot: "close-up",
         angle: "eye level",
-        action: "the professor's hand catches her wrist and turns the back of her hand toward the window light, spectacles sliding down her nose",
-        expression: "startled, holding very still, eyes on the professor's face",
-        bubble: "upper right",
-        text: "Your mark is fading.",
-        ko: "네 마크가 흐려지고 있어."
+        action: "the professor takes her wrist and turns her hand over to the light, her sleeve pushed back",
+        expression: "the professor's face going still, her own mouth tightening",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "speech",
+            text: "Celiana, show me the back of your hand. …Your mark is fading. I told you a magic mark mirrors the state of the soul. A fading mark means something is wrong with the mana.",
+            ko: "셀리아나, 손등을 보여주겠니? ……네 마크가 흐려지고 있어. 마법 마크는 영혼의 상태를 비춘다고 했지. 마크가 흐려진다는 건, 마나에 이상이 생겼다는 뜻이야.",
+            tail: "down"
+          },
+          {
+            position: "upper left",
+            type: "thought",
+            text: "…Did you hear that? My mark is fading. What I saw in the mirror in episode 3 — the twisted mark — wasn't my imagination. A mark mirrors the soul. So does that mean something's wrong with my soul… no, with my mana? …Calm down. No one knows what this means yet. I just need to look into it quietly, by myself.",
+            ko: "……들었지? 마크가 흐려지고 있어. 3화에서 거울 속 마크가 뒤틀려 보였던 게, 착각이 아니었어. 마크는 영혼의 상태를 비춘대. 그럼 내 영혼에…… 아니, 내 마나에 이상이 생겼다는 거야? ……침착해. 아직 아무도, 이게 무슨 뜻인지 모르는 거야. 나만, 조용히 알아보면 돼."
+          }
+        ]
       }
     ],
-    description: "5화의 경고. 교수가 손목을 잡는 접점 하나로 긴장을 만든다. 배경 학생은 흐리게.",
-    review: "1칸 · 대사 1줄 · 2인"
+    description: "마나학 수업. 엘리자베스 교수가 윤헤온의 손등을 보고 멈칫한다. 구도: 교실과 교수가 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 2 · speech·thought"
   },
-  {
+{
     id: "CM-MV-05-02",
     series: "magicvillainess",
     ep: 5,
     page: 2,
-    title: "05화 · 2컷 — 손을 감춘다",
+    title: "05화 · 2컷 — 윤헤온이 손을 소매로 감춘다",
     pageRole: "develop",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
-    cast: ["celiana"],
-    people: 1,
-    scene: "the lecture room, rows of students behind her blurred out of focus, the window light cutting across the desks",
+    cast: ["celiana", "vivian"],
+    people: 2,
+    scene: "the same classroom, students turning in their seats",
     panels: [
       {
         no: 1,
-        shot: "medium close-up",
+        shot: "medium shot",
         angle: "eye level",
-        action: "she pulls her cuff down over her hand and folds both hands under the desk, the room's eyes on her back",
-        expression: "fixed, blank, ears red, eyes straight ahead"
+        action: "she pulls her sleeve down over her hand while a noble girl leans over from the next desk with a thin smile",
+        expression: "the girl's mocking smile, her own polite blank look",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "speech",
+            text: "Oh my, Lady Celiana. Your mark is fading — is something wrong? Don't tell me you're exhausted from using too much magic?",
+            ko: "어머, 셀리아나 님. 마크가 흐려지다니, 무슨 일 있으세요? 설마, 마법을 너무 써서 지친 거예요?",
+            tail: "down"
+          },
+          {
+            position: "upper left",
+            type: "speech",
+            text: "Thank you for worrying, Vivian. I'm fine. I just… haven't been sleeping well lately. What's the big deal about a fading mark? It can fade when you're tired, can't it?",
+            ko: "걱정해 줘서 고마워요, 비비안 님. 전 괜찮아요. 그냥…… 요즘 잠을 좀 못 잤을 뿐이에요. 마크가 흐려지는 게 뭐 대수라고요? 피로하면 흐려질 수도 있는 거죠.",
+            tail: "down"
+          },
+          {
+            position: "upper right",
+            type: "thought",
+            text: "…Vivian. Celiana's follower. The person most bothered by my change. She heard about the mark. Now the rumor will spread through the whole school. 'Lady Bellua's mark is fading.' …It's fine. A rumor is just a rumor. The real problem is that even I don't know why my mark is fading.",
+            ko: "……비비안. 셀리아나의 추종자. 내가 달라진 게 제일 거슬리는 사람. 마크 얘기를 저 애가 들었어. 이제 학교 전체에 소문이 퍼지겠지. '벨루아 영애의 마크가 흐려진다'고. ……괜찮아. 소문은 소문일 뿐이야. 진짜 문제는, 내 마크가 왜 흐려지는지, 나도 모른다는 거야."
+          }
+        ]
       }
     ],
-    description: "대사 없는 컷. 소매를 당기는 손과 붉어진 귀만. 소문이 도는 느낌은 배경 시선으로.",
-    review: "1칸 · 무대사(대본 표기 유지) · 상반신"
+    description: "윤헤온이 손을 소매로 감춘다. 교실의 시선이 느껴진다. 비비안이 빈정거린다. 구도: 교실과 학생들이 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 3 · speech·thought"
   },
-  {
+{
     id: "CM-MV-05-03",
     series: "magicvillainess",
     ep: 5,
     page: 3,
-    title: "05화 · 3컷 — 영혼에 남는 흔적",
+    title: "05화 · 3컷 — 연구실",
     pageRole: "develop",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
     cast: ["celiana", "sion"],
     people: 2,
-    scene: "the laboratory at night, one lamp, an old ledger with a cracked binding open on the bench",
-    panels: [
-      {
-        no: 1,
-        shot: "medium shot",
-        angle: "high angle",
-        action: "he slides the old ledger toward her with one finger under a line of faded script, the lamp light in his glasses",
-        expression: "quiet, watching her instead of the page, mouth a flat line",
-        bubbles: [
-          { position: "upper left", text: "Forbidden magic leaves a trace.", ko: "금단의 마법은 흔적을 남겨." },
-          { position: "lower left", text: "On the soul.", ko: "영혼에." }
-        ]
-      }
-    ],
-    description: "복선의 심화. 기록을 밀어 주는 손과 시선의 방향이 반대인 것이 이 컷의 긴장.",
-    review: "1칸 · 대사 분할 = 말풍선 2개(위 → 아래) · 2인"
-  },
-  {
-    id: "CM-MV-05-04",
-    series: "magicvillainess",
-    ep: 5,
-    page: 4,
-    title: "05화 · 4컷 — 거울 속 낯선 방",
-    pageRole: "twist",
-    template: "P1",
-    fullBleed: true,
-    lettering: "baked",
-    ratio: "4:5 (1440×1800)",
-    cast: ["celiana"],
-    people: 1,
-    scene: "a narrow stair landing with a full-length magic mirror in a black iron frame, a cold sconce burning beside it",
+    scene: "the magic tower laboratory, an old record book open on the bench",
     panels: [
       {
         no: 1,
         shot: "medium shot",
         angle: "eye level",
-        action: "she stands before the mirror, and behind her reflection a dim empty room shows through the glass for the length of one breath",
-        expression: "frozen, eyes fixed on the glass, the lips parting without sound"
+        action: "the researcher pushes an old record across the bench toward her, pages browned at the edges",
+        expression: "his eyes bright, hers careful",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "speech",
+            text: "Celiana, look at this record. Forbidden magic leaves a trace. On the soul. It's strictly banned even by the Magic Tower — so why does a record like this still exist? …Are you interested in this sort of thing?",
+            ko: "셀리아나, 이 기록 봐봐. 금단의 마법은 흔적을 남긴대. 영혼에. 마법탑에서도 엄격히 금지된 마법인데, 왜 이런 기록이 남아 있는 거지? ……너, 이런 거에 관심 있어?",
+            tail: "down"
+          },
+          {
+            position: "upper left",
+            type: "speech",
+            text: "Forbidden magic leaves a trace? …Then how do you recognize that trace?",
+            ko: "금단의 마법은 흔적을 남긴다고요? ……그럼, 그 흔적은 어떻게 알아보는 거예요?",
+            tail: "down",
+            connect: true
+          },
+          {
+            position: "upper left",
+            type: "speech",
+            text: "Ah, no. I'm just curious. And you, Sion — why are you reading such a dangerous record?",
+            ko: "아, 아니에요. 그냥 궁금해서요. 시온 씨야말로, 이런 위험한 기록을 왜 보고 있는 거예요?",
+            tail: "down",
+            connect: true
+          },
+          {
+            position: "upper right",
+            type: "thought",
+            text: "Forbidden magic leaves a trace. On the soul. …Then is my fading mark one of those traces? No, I don't know anything yet. Sion is just a curious researcher. But… why bring up forbidden magic now, of all times? Too many coincidences to call it coincidence.",
+            ko: "금단의 마법은 흔적을 남긴대. 영혼에. ……그럼, 내 마크가 흐려지는 것도, 그런 흔적일까? 아니, 아직은 아무것도 몰라. 시온은 그냥 호기심이 많은 연구생일 뿐이야. 근데…… 왜 하필 지금, 금단의 마법 얘기를 꺼내는 거야? 우연이라고 하기엔, 너무 겹쳐."
+          }
+        ]
       }
     ],
-    description: "5화의 초자연 컷. 거울 속 방은 흐릿하게 한 겹만 — 설명하지 않는다. 무대사.",
-    review: "1칸 · 무대사(대본 표기 유지) · 거울"
+    description: "연구실. 시온이 오래된 기록을 펼쳐 보인다. 구도: 연구실 책상과 오래된 기록이 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 4 · speech·thought"
   },
-  {
+{
+    id: "CM-MV-05-04",
+    series: "magicvillainess",
+    ep: 5,
+    page: 4,
+    title: "05화 · 4컷 — 마법 거울 앞의 윤헤온",
+    pageRole: "develop",
+    template: "P1",
+    fullBleed: true,
+    lettering: "post",
+    ratio: "4:5 (1440×1800)",
+    cast: ["celiana"],
+    people: 1,
+    scene: "a small room with a tall magic mirror on a stand, its surface faintly clouded",
+    panels: [
+      {
+        no: 1,
+        shot: "medium shot",
+        angle: "eye level",
+        action: "she stands before the magic mirror with one hand raised to the glass, a dim room faintly visible in the reflection behind her own face",
+        expression: "uneasy, eyes searching the glass",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "thought",
+            text: "A magic mirror. They said it's a communication tool… but why do I see a strange room in the mirror? It's exactly like the room from the dream in episode 3. A strange room, a strange voice. 'That body is mine.' 'Help me.' …Is the mirror showing me something? Or is something wrong inside my head?",
+            ko: "마법 거울. 통신용 마법 도구라던데…… 근데 왜, 거울 속에 낯선 방이 보이는 거야? 3화 꿈에서 본 그 방이랑 똑같아. 낯선 방, 낯선 목소리. '그 몸은, 내 거야.' '도와줘.' ……거울이, 뭔가를 보여주고 있는 거야? 아니면, 내 머릿속이 이상해진 거야?"
+          },
+          {
+            position: "upper left",
+            type: "speech",
+            text: "…Mirror, what are you showing me? Is that Riana's room? Or… is it my dream?",
+            ko: "……거울아, 네가 보여주는 게 뭐야? 리아나의 방이야? 아니면…… 내 꿈이야?",
+            tail: "down"
+          }
+        ]
+      }
+    ],
+    description: "마법 거울 앞의 윤헤온. 거울 속에 낯선 방의 잔상이 스친다. 구도: 마법 거울과 윤헤온이 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 2 · speech·thought"
+  },
+{
     id: "CM-MV-05-05",
     series: "magicvillainess",
     ep: 5,
     page: 5,
-    title: "05화 · 5컷 — 누구의 글씨지",
-    pageRole: "develop",
+    title: "05화 · 5컷 — 밤 기숙사 방",
+    pageRole: "twist",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
     cast: ["celiana"],
     people: 1,
-    scene: "her dormitory room at night, a candle guttering, the cracked leather diary open on the desk",
+    scene: "a dormitory room at night, the diary and a candle on the desk",
     panels: [
       {
         no: 1,
         shot: "close-up",
         angle: "high angle",
-        action: "she turns the page of the diary with one finger, the ink dense and slanted, the candle flame bending toward the paper",
-        expression: "no full face, only her chin and lowered eyes, the brow drawn",
-        bubble: "upper left",
-        text: "(Whose handwriting is this?)",
-        ko: "(이건 누구의 글씨지?)"
+        action: "she opens the diary to its next page with both hands, the candle flame leaning toward her",
+        expression: "hesitant, brows drawn",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "thought",
+            text: "The diary. The one I found in Celiana's desk drawer in episode 3. The first line was 'This world is a novel.' …Then what's on the next page? Whose handwriting is this? Celiana's? Or… someone else's? …Should I open it? No, it's scary. But not opening it feels even scarier.",
+            ko: "일기장. 3화에서 셀리아나의 방 서랍에서 찾은 그 일기장. 첫 줄은 '이 세상은 소설이다.'였지. ……그럼, 다음 장에는 뭐가 적혀 있을까? 이건 누구의 글씨지? 셀리아나야? 아니면…… 다른 누군가야? ……열어볼까? 아니, 무섭네. 근데, 안 열어보면 더 무서울 것 같아."
+          },
+          {
+            position: "upper left",
+            type: "speech",
+            text: "Whose handwriting is this? Celiana… did you write this?",
+            ko: "이건 누구의 글씨지? 셀리아나…… 네가 쓴 거야?",
+            tail: "down"
+          }
+        ]
       }
     ],
-    description: "의문의 컷. 글씨를 판독하지 않고 손끝과 눈만. 독자는 아직 답을 갖지 못한다.",
-    review: "1칸 · 독백 1줄 · 일기장 클로즈업"
+    description: "밤 기숙사 방. 윤헤온이 일기장의 다음 장을 펼친다. 구도: 일기장과 촛불이 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 2 · speech·thought"
   },
-  {
+{
     id: "CM-MV-05-06",
     series: "magicvillainess",
     ep: 5,
     page: 6,
-    title: "05화 · 6컷 — 이대로 죽지 않겠어",
+    title: "05화 · 6컷 — 일기장 한 줄 클로즈업",
     pageRole: "climax",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
     cast: ["celiana"],
     people: 1,
-    scene: "the open diary under the candle, one line pressed deep into the paper, wax pooled at the rim of the holder",
+    scene: "the diary page under candlelight, a single line of handwriting",
     panels: [
       {
         no: 1,
         shot: "extreme close-up",
         angle: "high angle",
-        action: "one line of hard slanted ink fills the frame, the paper still curled from the pen, her thumb at the edge of the page",
-        expression: "not shown",
-        caption: {
-          position: "lower left",
-          lines: ["I won't die like this."],
-          ko: ["이대로 죽지 않겠어."]
-        }
+        action: "the page in close-up, one line of ink in a narrow hand, the candle glow along the paper edge",
+        expression: "not shown, only the page and her fingertips",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "speech",
+            text: "I won't die like this.",
+            ko: "이대로 죽지 않겠어.",
+            tail: "down"
+          },
+          {
+            position: "upper left",
+            type: "thought",
+            text: "…'I won't die like this.' Who is saying this, and to whom? If Celiana wrote it… then Celiana didn't want to die? In the original, she was executed. …Then whoever wrote this diary did something to avoid death? What did they do?",
+            ko: "……'이대로 죽지 않겠어.' 누가, 누구한테 하는 말이야? 셀리아나가 쓴 거라면…… 셀리아나는, 죽기 싫었던 거야? 원작에서는 처형당했는데. ……그럼, 이 일기장을 쓴 사람은, 죽음을 피하려고 뭔가를 한 거야? 뭘, 한 거야?"
+          }
+        ]
       }
     ],
-    description: "5화 클라이맥스. 일기장 한 줄만. 누가 누구에게 한 말인지 밝히지 않는다 — 반전의 여지.",
-    review: "1칸 · 내레이션 1줄 · 익스트림 클로즈업"
+    description: "일기장 한 줄 클로즈업. 셀리아나의 필체. 구도: 일기장 한 줄이 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 2 · speech·thought"
   },
-  {
+{
     id: "CM-MV-05-07",
     series: "magicvillainess",
     ep: 5,
     page: 7,
-    title: "05화 · 7컷 — 이 세계에 뭔가 있어",
+    title: "05화 · 7컷 — 일기장을 덮는 윤헤온의 떨리는 손",
     pageRole: "punchline",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
     cast: ["celiana"],
     people: 1,
-    scene: "her dormitory room at night, the window glass black, the candle burned low, the diary closed on the desk",
+    scene: "the dormitory room at night, darkness pressed against the window",
     panels: [
       {
         no: 1,
-        shot: "close-up",
-        angle: "high angle",
-        action: "her trembling hand closes the diary and stays flat on the cover, the candle flame the only light left",
-        expression: "not shown, only her hand and wrist, the fingers pressed hard on the leather",
-        caption: {
-          position: "lower right",
-          lines: ["Something is wrong", "with this world."],
-          ko: ["이 세계에", "뭔가 있어."]
-        }
+        shot: "medium shot",
+        angle: "eye level",
+        action: "she closes the diary with one hand and looks toward the dark window, her shoulders set",
+        expression: "troubled but decided",
+        bubbles: [
+          {
+            position: "upper right",
+            type: "thought",
+            text: "…Something is wrong. Something is wrong with this world. Riana is nowhere, my mark is fading, and a strange voice in my dreams asks for help. The diary says, 'This world is a novel,' and 'I won't die like this.' …This isn't a coincidence. It's all connected. But how is it connected?",
+            ko: "……뭔가 잘못됐어. 이 세계에 뭔가 있어. 리아나는 안 보이고, 내 마크는 흐려지고, 꿈속에서는 낯선 목소리가 도와달라고 해. 일기장에는 '이 세상은 소설이다', '이대로 죽지 않겠어'라고 적혀 있어. ……이건, 우연이 아니야. 전부, 연결돼 있어. 근데, 어떻게 연결되는 거지?"
+          },
+          {
+            position: "upper left",
+            type: "speech",
+            text: "…All right. Even if it's scary, I have to find out. Riana, the mark, the diary — all of it. To survive in this world, I need to know the truth.",
+            ko: "……좋아. 무서워도, 알아봐야 해. 리아나도, 마크도, 일기장도. 내가 이 세계에서 살아남으려면, 진실을 알아야 해.",
+            tail: "down"
+          }
+        ]
       }
     ],
-    description: "5화의 마지막. 떨리는 손과 꺼져 가는 촛불. 1부 중반의 불안을 여기서 최대로.",
-    review: "1칸 · 내레이션 2행 · 손 클로즈업"
+    description: "일기장을 덮는 윤헤온의 떨리는 손. 창밖, 어둠이 깊어진다. 구도: 일기장과 창밖 어둠이 아래쪽, 그림 위쪽에 말풍선 여백.",
+    review: "1칸 풀블리드 · 대사 2 · speech·thought"
   },
-  {
+{
     id: "CM-MV-05-08",
     series: "magicvillainess",
     ep: 5,
@@ -2415,8 +3044,15 @@ const COMIC_EPISODES = [
     pageRole: "preview",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1440×1800)",
+    header: {
+      kind: "preview",
+      labelKo: "다음 화",
+      labelEn: "NEXT EPISODE",
+      titleKo: "제6화 — 곧 공개",
+      titleEn: "EP 6 — COMING SOON"
+    },
     cast: ["celiana"],
     people: 1,
     scene: "the lake below the academy at night, black water, the lit windows of the school reflected in it",
@@ -2426,12 +3062,7 @@ const COMIC_EPISODES = [
         shot: "full shot",
         angle: "low angle",
         action: "she stands at the lake wall with her back to the reader, the wind pulling at her hair, the school's reflection broken on the water",
-        expression: "not shown, only her back and the wind",
-        caption: {
-          position: "lower left",
-          lines: ["EP 6 — COMING", "SOON"],
-          ko: ["제6화 —", "곧 공개"]
-        }
+        expression: "not shown, only her back and the wind"
       }
     ],
     description: "6화 예고. 호수와 등불, 바람. 다음 화가 곧 온다는 것만 남긴다.",
@@ -2450,7 +3081,7 @@ const COMIC_PRESETS = [
     pageRole: "page",
     template: "P1",
     fullBleed: true,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1080×1350)",
     scene: "replace this with your location, one clear place, no other props",
     panels: [
@@ -2477,7 +3108,7 @@ const COMIC_PRESETS = [
     pageRole: "page",
     template: "P2",
     fullBleed: false,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1080×1350)",
     scene: "replace this with one location that stays the same in all three panels",
     panels: [
@@ -2522,7 +3153,7 @@ const COMIC_PRESETS = [
     pageRole: "page",
     template: "P3",
     fullBleed: false,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1080×1350)",
     scene: "replace this with one location, four panels in the same light",
     panels: [
@@ -2577,7 +3208,7 @@ const COMIC_PRESETS = [
     pageRole: "page",
     template: "P4",
     fullBleed: false,
-    lettering: "baked",
+    lettering: "post",
     ratio: "4:5 (1080×1350)",
     scene: "replace this with one location, four panels, the same room and seat",
     panels: [
@@ -2649,49 +3280,80 @@ function comicPeople(card) {
   return Math.max(1, Math.min(4, count));
 }
 
-// v99(2026-12-11) 무대사 컷 핫픽스: 이미지 모델은 부정어 `no`를 버리고 명사 토큰(`speech bubble`)에
-// 반응한다. v97까지 무대사 칸에 넣던 `no speech bubble in this panel` 때문에 표지·내레이션 컷에
-// 가짜 말풍선 3~4개와 깨진 글씨가 생겼다(성민 님 실기 `CM-MV-01-00`·`CM-MV-01-01`).
-// 이제 무대사 칸은 말풍선을 아예 언급하지 않고 긍정 표현만 쓴다 — 칸 문장과 카드 본문 모두
-// `speech bubble`·`bubble` 토큰 0건이고, `scripts/audit-comic-bubble.mjs`가 전수로 확인한다.
-const COMIC_SILENT_PANEL = "clean uncluttered composition, every face and hand clearly drawn, wide open empty space kept around the head and shoulders";
+// v101(2026-12-11) 무글자 생성: 이미지 모델은 부정어 `no`를 버리고 명사 토큰(`speech bubble`)에
+// 반응한다(v99 실기). 그래서 무대사 칸이든 대사 칸이든 프롬프트에는 말풍선·캡션·레터링 토큰을
+// 한 개도 쓰지 않는다. 칸 문장은 "그림"과 "비워 둘 자리"만 긍정형으로 말한다.
+const COMIC_SILENT_PANEL = COMIC_ART_CLEAN;
 
-// 말풍선이 하나도 없는 카드(무대사 카드)의 레터링 문장 — 굽는 글자가 있는 자리만 가리키고
-// 말풍선은 언급하지 않는다. 굽는 글자가 한 줄도 없으면 선화만 남긴다.
-function comicSilentLettering(card) {
-  const targets = new Set();
-  for (const panel of card.panels) {
-    if (panel.caption) targets.add("caption box");
-    if (panel.ui) targets.add("interface window");
-    if (panel.sfx) targets.add("hand-lettered sound effect");
-  }
-  const guard = "no Korean characters, no watermark, no signature";
-  if (!targets.size) return `clean crisp linework, every face and hand clearly drawn, clear calm background, ${guard}`;
-  return `crisp bold black comic sans-serif English lettering inside the ${[...targets].join(" and ")} only, every letter cleanly formed and easy to read, ${guard}`;
+// 말풍선 모양 — 데이터의 `type`이 우선이고, 없으면 괄호 독백은 생각 말풍선으로 본다.
+function comicBubbleType(bubble) {
+  if (COMIC_BUBBLE_TYPES.includes(bubble.type)) return bubble.type;
+  const text = String(bubble.text ?? "").trim();
+  return /^\([\s\S]*\)$/.test(text) ? "thought" : "speech";
 }
 
+// 꼬리 방향 — 화자 쪽으로. `tail`이 있으면 그대로 쓴다. 위쪽 말풍선은 아래로, 아래쪽은 위로.
+function comicBubbleTail(bubble) {
+  if (COMIC_TAILS.includes(bubble.tail)) return bubble.tail;
+  return String(bubble.position ?? "upper left").startsWith("lower") ? "up" : "down";
+}
+
+// 연결 말풍선 — 이어지는 두 대사를 겹친 타원 하나로 그린다(첫 개체 start, 마지막 end).
+// `connect`가 붙은 이웃끼리만 한 줄기로 묶는다(한 칸에 여러 대사가 있어도 짝이 섞이지 않는다).
+function comicBubbleChain(bubble, index, bubbles) {
+  if (!bubble.connect) return "none";
+  const linkedPrev = Boolean(bubbles?.[index - 1]?.connect);
+  const linkedNext = Boolean(bubbles?.[index + 1]?.connect);
+  if (!linkedPrev && linkedNext) return "start";
+  if (linkedPrev && linkedNext) return "middle";
+  if (linkedPrev && !linkedNext) return "end";
+  return "none";
+}
+
+// 컷당 말풍선 목록. 단일 대사 컷은 `bubble`/`text`/`ko`에서 만들되, 모양(`type`)·꼬리(`tail`)·
+// 연결(`connect`)은 컷 필드에 있어도 잃지 않게 옮긴다(v101 — 생각·외침·연결 말풍선).
+function comicPanelBubbles(panel) {
+  if (Array.isArray(panel.bubbles) && panel.bubbles.length) return panel.bubbles;
+  if (!panel.bubble) return [];
+  const bubble = { position: panel.bubble, text: panel.text ?? "", ko: panel.ko ?? "" };
+  for (const key of ["type", "tail", "connect"]) {
+    if (panel[key] !== undefined) bubble[key] = panel[key];
+  }
+  return [bubble];
+}
+
+// 한 칸에서 글자가 앉을 자리(말풍선·캡션·UI)의 방향 목록.
+function comicPanelAnchors(panel) {
+  const anchors = comicPanelBubbles(panel).map(bubble => bubble.position);
+  if (panel.caption) anchors.push(panel.caption.position);
+  if (panel.ui) anchors.push(panel.ui.position);
+  return anchors.filter(Boolean).map(value => String(value).toLowerCase());
+}
+
+// 칸별 여백 힌트 — 글자가 앉을 쪽만 비워 두라고 긍정형으로 말한다(말풍선·캡션 토큰 없음).
+function comicHeadroomHint(panel) {
+  const anchors = comicPanelAnchors(panel);
+  if (!anchors.length) return COMIC_SILENT_PANEL;
+  const vertical = new Set(anchors.map(anchor => anchor.split(" ")[0]));
+  const sides = new Set(anchors.map(anchor => anchor.split(" ").slice(1).join(" ")).filter(Boolean));
+  const side = sides.size === 1 ? [...sides][0] : "";
+  if (vertical.has("upper") && vertical.has("lower")) {
+    return "clear quiet open space kept along both the top and the bottom of the frame, the faces left clear in the middle band";
+  }
+  if (vertical.has("upper")) {
+    return `the top twenty-five to thirty percent of this panel kept completely clear, the figure set low in the frame, the upper ${side || "edge"} left as simple quiet background`;
+  }
+  return `clear quiet open space kept along the bottom of the frame, the lower ${side || "edge"} kept simple and uncluttered`;
+}
+
+// 칸 문장 — 그림 지시만 남긴다. 글자·말풍선·캡션·UI 창 글자는 한 줄도 들어가지 않는다.
+// 효과음은 짧은 영문 한 마디(CRACK 등)만 그림에 남기는 예외다(하리 님 지시).
 function comicPanelPrompt(panel) {
   const head = [`Panel ${panel.no}: ${[panel.shot, panel.angle].filter(Boolean).join(", ")}`, panel.action];
   if (panel.expression) head.push(`1.6::${panel.expression}::`);
-  if (panel.caption) {
-    head.push(`1.5::a white rectangular caption box at the ${panel.caption.position} with ${panel.caption.lines.length} lines of bold English text::`);
-  }
+  head.push(`1.5::${comicHeadroomHint(panel)}::`);
   if (panel.ui) {
-    head.push(`1.7::a small square white interface window with a thin black border at the ${panel.ui.position}, exactly ${panel.ui.lines.length} lines of English text inside::`);
-  }
-  // v97: 말풍선은 컷당 1개(`bubble`) 또는 2개(`bubbles`)다. 2개인 컷은 아래쪽 말풍선이 나중 대사다.
-  const bubbles = comicPanelBubbles(panel);
-  if (bubbles.length) {
-    bubbles.forEach((bubble, index) => {
-      const lines = String(bubble.text ?? "").split("\n").length;
-      const shape = lines > 1 ? ", holding exactly two short English lines, the first line directly above the second" : "";
-      const order = bubbles.length === 1 ? ""
-        : index === 0 ? ", this is the first of two bubbles and it sits above the second"
-        : ", this is the second bubble and it sits below the first one, the later line always lower on the page";
-      head.push(`1.6::one large roomy white oval speech bubble at the ${bubble.position}, wide white padding inside, the tail points toward the speaker's mouth${shape}${order}::`);
-    });
-  } else {
-    head.push(`1.4::${COMIC_SILENT_PANEL}::`);
+    head.push(`1.5::a plain white window with a thin dark border at the upper left of this panel, left completely empty::`);
   }
   if (panel.sfx) {
     head.push(`1.4::one small handwritten English sound effect at the ${panel.sfx.position}, away from every face::`);
@@ -2699,16 +3361,8 @@ function comicPanelPrompt(panel) {
   return `${head.join(", ")},`;
 }
 
-// 한 컷에 붙는 말풍선 목록 — v96까지는 컷당 1개(`bubble`), v97 《마법학교 악역 영애라구요?》는
-// 긴 대사를 둘로 나눈 컷 3장(`02-07`·`04-02`·`05-03`)이 `bubbles` 배열을 쓴다.
-// 조립·자막 쌍·콘티 복사·미리보기가 모두 이 함수 하나만 본다.
-function comicPanelBubbles(panel) {
-  if (Array.isArray(panel.bubbles) && panel.bubbles.length) return panel.bubbles;
-  return panel.bubble ? [{ position: panel.bubble, text: panel.text ?? "", ko: panel.ko ?? "" }] : [];
-}
-
-// 카드의 `Text:` 목록. 순서는 대사 → UI·캡션 → 효과음(연구 §4-5 규칙 11).
-// 한 말풍선의 대사가 2줄이면 `Text:`도 줄 단위로 전개한다(v97 — 굽는 글자 1줄 = 1쌍).
+// 카드의 글자 목록 — 이제 "그림에 굽는 문장"이 아니라 합성기가 그릴 문장이다.
+// 순서는 대사 → UI·캡션 → 효과음(연구 §4-5 규칙 11).
 function comicTextBlock(card) {
   const dialogue = card.panels.flatMap(panel => comicPanelBubbles(panel)
     .flatMap(bubble => String(bubble.text ?? "").split("\n"))
@@ -2719,45 +3373,116 @@ function comicTextBlock(card) {
   return [...dialogue, ...interfaceLines, ...captionLines, ...sounds];
 }
 
-// 카드가 이미지에 굽는 글자를 영어/한글 쌍으로 모두 모은다(화면·복사용).
-// 프롬프트 `Text:` 블록에는 영어만 들어가고, 한글은 이 쌍으로만 본다.
-// 쌍의 단위는 말풍선 1개다 — 자막 합성 파이프라인이 말풍선마다 번역 하나를 넣기 때문이다.
-// 2줄 말풍선의 `en`·`ko`는 `\n`을 품은 두 줄이고, `Text:` 줄 수와 맞출 때는 줄 단위로 편다.
+// 카드의 한글/영문 쌍(화면·복사·합성 입력용). 쌍의 단위는 말풍선·박스 1개다.
 function comicDialoguePairs(card) {
   const pairs = [];
   for (const panel of card.panels) {
     for (const bubble of comicPanelBubbles(panel)) {
-      if (bubble.text) pairs.push({ panel: panel.no, kind: "대사", en: bubble.text, ko: bubble.ko ?? "" });
+      if (bubble.text) pairs.push({ panel: panel.no, kind: "대사", type: comicBubbleType(bubble), en: bubble.text, ko: bubble.ko ?? "" });
     }
     if (panel.ui) {
       panel.ui.lines.forEach((line, i) => {
-        pairs.push({ panel: panel.no, kind: "UI", en: line, ko: panel.ui.ko?.[i] ?? "" });
+        pairs.push({ panel: panel.no, kind: "UI", type: "ui", en: line, ko: panel.ui.ko?.[i] ?? "" });
       });
     }
     if (panel.caption) {
       panel.caption.lines.forEach((line, i) => {
-        pairs.push({ panel: panel.no, kind: "캡션", en: line, ko: panel.caption.ko?.[i] ?? "" });
+        pairs.push({ panel: panel.no, kind: "캡션", type: "caption", en: line, ko: panel.caption.ko?.[i] ?? "" });
       });
     }
     if (panel.sfx) {
-      pairs.push({ panel: panel.no, kind: "효과음", en: panel.sfx.text, ko: panel.sfx.ko ?? "" });
+      pairs.push({ panel: panel.no, kind: "효과음", type: "sfx", en: panel.sfx.text, ko: panel.sfx.ko ?? "" });
     }
   }
   return pairs;
 }
 
-// 자막 합성 파이프라인 입력(`compose_ko_subtitle.py --pairs`)에 그대로 넣는 대사 쌍.
-// 말풍선은 위→아래 순서로 잡히므로 카드 순서를 그대로 따르고, 2말풍선 컷은 두 쌍이 된다.
+// 자막 합성 입력(`compose_ko_subtitle.py --pairs`)과 같은 모양의 대사 쌍.
+// 말풍선은 위→아래 순서이므로 카드 순서를 그대로 따르고, 2말풍선 칸은 두 쌍이 된다.
 function comicSubtitlePairs(card) {
   return card.panels.flatMap(panel => comicPanelBubbles(panel)
     .filter(bubble => bubble.text)
     .map(bubble => ({ panel: panel.no, en: bubble.text, ko: bubble.ko ?? "" })));
 }
 
-// 조립 함수 — 공통 → DNA → 말풍선 관습 → 패널 → Text. 카드의 `body`는 이 결과만 쓴다.
-// 화풍 줄은 시리즈의 기본 화풍(`series.style`) 하나뿐이고, 카드별 치환은 없다(v88).
-// 본문은 빈 줄(`\n\n`)로 나눈 6문단이다(v84 문단 규격, 2026-12-10) — ① 페이지·구도 헤더
-// ② 캐릭터 DNA·고정 가드 ③ 말풍선·카메라 규칙 ④ 패널별 지시 ⑤ 글자 가드 ⑥ Text.
+// 카드 상단 헤더 — 화수·표지 제목은 그림에 굽지 않고 이미지 위쪽 띠에 코드가 그린다.
+// 표지·예고는 카드의 `header`가 제목을 갖고, 나머지 컷은 시리즈 제목 + 화수만 쓴다.
+function comicHeader(card) {
+  const series = comicSeriesById(card.series);
+  if (!series) return null;
+  const explicit = card.header ?? {};
+  const ep = explicit.ep ?? card.ep;
+  return {
+    kind: explicit.kind ?? (card.pageRole === "cover" ? "cover" : card.pageRole === "preview" ? "preview" : "episode"),
+    ep,
+    labelKo: explicit.labelKo ?? (series.templateSet ? "템플릿" : `${ep}화`),
+    labelEn: explicit.labelEn ?? (series.templateSet ? "TEMPLATE" : `EP. ${ep}`),
+    titleKo: explicit.titleKo ?? series.title,
+    titleEn: explicit.titleEn ?? series.titleEn ?? "",
+    subtitleKo: explicit.subtitleKo ?? "",
+    subtitleEn: explicit.subtitleEn ?? ""
+  };
+}
+
+// 한 칸에 그릴 글자 상자 목록 — 종류 · 자리 · 꼬리 · 연결 · 영문 · 한글.
+// 이 배열이 그대로 `scripts/compose_webtoon_bubbles.py`의 입력이 된다.
+function comicPanelBoxes(panel) {
+  const boxes = [];
+  const bubbles = comicPanelBubbles(panel);
+  bubbles.forEach((bubble, index) => {
+    boxes.push({
+      kind: comicBubbleType(bubble),
+      anchor: bubble.position ?? "upper left",
+      tail: comicBubbleTail(bubble),
+      chain: comicBubbleChain(bubble, index, bubbles),
+      en: bubble.text ?? "",
+      ko: bubble.ko ?? ""
+    });
+  });
+  if (panel.caption) {
+    boxes.push({
+      kind: "caption",
+      anchor: panel.caption.position,
+      tail: "none",
+      chain: "none",
+      en: panel.caption.lines.join("\n"),
+      ko: (panel.caption.ko ?? []).join("\n")
+    });
+  }
+  if (panel.ui) {
+    boxes.push({
+      kind: "ui",
+      anchor: panel.ui.position,
+      tail: "none",
+      chain: "none",
+      en: panel.ui.lines.join("\n"),
+      ko: (panel.ui.ko ?? []).join("\n")
+    });
+  }
+  return boxes;
+}
+
+// 합성 입력(overlay) — 카드 1장 = 그림 1장 = JSON 1개.
+// 새 대본·대사는 이 JSON의 `boxes`만 갈아끼우면 바로 다시 합성된다.
+function comicOverlay(card) {
+  const ratio = /(\d+)×(\d+)/.exec(card.ratio ?? "");
+  return {
+    version: 1,
+    id: card.id,
+    series: card.series,
+    ep: card.ep,
+    page: card.page,
+    pageRole: card.pageRole,
+    image: { width: Number(ratio?.[1] ?? 1080), height: Number(ratio?.[2] ?? 1350) },
+    header: comicHeader(card),
+    panelCount: card.panels.length,
+    boxes: card.panels.flatMap(panel => comicPanelBoxes(panel).map(box => ({ panel: panel.no, ...box })))
+  };
+}
+
+// 조립 함수 — 공통 → DNA → 구도 → 패널 → 마감. 카드의 `body`는 이 결과만 쓴다.
+// 본문은 빈 줄(`\n\n`)로 나눈 문단이다: ① 페이지·구도 헤더 ② 캐릭터 DNA·고정 가드
+// ③ 상단 여백 규칙 ④ 패널별 지시 ⑤ 마감 가드. 글자 문단(`Text:`)은 없다(v101).
 function buildComicPrompt(card) {
   const series = comicSeriesById(card.series);
   const panels = card.panels;
@@ -2774,33 +3499,17 @@ function buildComicPrompt(card) {
   const cast = comicCast(card).map(member => `1.8::${card.dna?.[member.id] ?? member.dna}::,`);
   cast.push("1.9::every character keeps exactly the same face shape, hair and outfit in every panel, both eyes clearly visible, normal human ears::,");
 
-  // v99: 말풍선이 하나도 없는 카드는 말풍선 규칙 줄 대신 긍정 구도 규칙을 쓴다(부정어 "no black thought
-  // bubbles"도 무대사 컷에 가짜 말풍선을 부른다). 문단 수는 그대로 6블록 규격을 지킨다.
-  const bubbleTotal = panels.reduce((sum, panel) => sum + comicPanelBubbles(panel).length, 0);
-  const rules = bubbleTotal
-    ? [`1.7::${series.bubbleRule}::,`]
-    : ["1.5::cinematic staging, open calm space kept around every face, the expressions telling the story::,"];
+  const rules = [`1.7::${series.artRule ?? COMIC_ART_HEADROOM}::,`];
   if (panels.length > 1) {
     rules.push("1.7::the same camera height and distance across all panels, only the bodies, hands and props move::,");
   }
 
-  const lettering = card.lettering === "post"
-    ? bubbleTotal
-      ? "1.6::no text anywhere in the illustration, speech bubbles left completely empty, no watermark, no signature::,"
-      : "1.6::no text anywhere in the illustration, no Korean characters, no watermark, no signature::,"
-    : bubbleTotal
-      ? `1.6::${COMIC_LETTERING_EN}::,`
-      : `1.6::${comicSilentLettering(card)}::,`;
-
-  // v97: 무대사 카드(Text 0줄)는 `Text:` 문단을 아예 두지 않는다. 빈 `Text: ` 줄이 남으면 안 된다.
-  const textLines = comicTextBlock(card);
   return [
     head,
     cast,
     rules,
     panels.map(comicPanelPrompt),
-    [lettering],
-    ...(textLines.length ? [[`Text: ${textLines.join("\n")}`]] : [])
+    [`1.6::${COMIC_ART_FINISH}::`]
   ].filter(group => group.length).map(group => group.join("\n")).join("\n\n");
 }
 
@@ -2811,7 +3520,10 @@ function comicCardStats(card) {
     .flatMap(bubble => String(bubble.text ?? "").split("\n"))
     .filter(line => line.length > 0));
   const bubbles = card.panels.reduce((sum, panel) => sum + comicPanelBubbles(panel).length, 0);
-  // 무대사 = 이미지에 굽는 글자가 하나도 없는 컷(대사·UI·캡션·효과음 0).
+  const boxes = card.panels.flatMap(comicPanelBoxes);
+  const kinds = boxes.reduce((count, box) => ({ ...count, [box.kind]: (count[box.kind] ?? 0) + 1 }), {});
+  const chains = boxes.filter(box => box.chain === "start").length;
+  // 무대사 = 이 칸에 그릴 글자가 하나도 없는 칸(대사·UI·캡션·효과음 0).
   const silent = card.panels.filter(panel => !panel.text && !panel.bubbles?.length && !panel.ui && !panel.caption && !panel.sfx).length;
   const series = comicSeriesById(card.series);
   const template = COMIC_TEMPLATES[card.template];
@@ -2825,6 +3537,13 @@ function comicCardStats(card) {
     koMissing: pairs.filter(pair => !pair.ko).length,
     pairs: pairs.length,
     bubbles,
+    boxes: boxes.length,
+    speech: kinds.speech ?? 0,
+    thought: kinds.thought ?? 0,
+    burst: kinds.burst ?? 0,
+    captions: kinds.caption ?? 0,
+    interface: kinds.ui ?? 0,
+    chains,
     silent,
     maxLines
   };
