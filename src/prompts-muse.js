@@ -1,8 +1,8 @@
-// 뮤즈 전용 공간 카탈로그 — 반실사 SERA/RIN/SENA 각 150장(1·2차) + 예쁜선화 NOA 150장(3차) + VERA 150장(4차) + KIRA 100장(19금) + 티징 50장(5차 배치).
+// 뮤즈 전용 공간 카탈로그 — 반실사 SERA/RIN/SENA 각 150장(1·2차) + 예쁜선화 NOA 150장(3차) + VERA 150장(4차) + KIRA 150장(5차) + 로판풍 EVE 100장(19금) + 티징 50장(6차 배치).
 // 기존 카탈로그와 분리된 네임스페이스(MUSE_PROMPT_CATALOG)로 관리한다.
 // ID 규칙: MU-<MODEL>-001~100 (19금), MU-<MODEL>-T001~050 (티징, TEASE 태그). 태그에는 L4/L5/L6 중 하나를 정확히 하나씩 단다.
-// 예쁜선화는 3색 엄격 제한(검정·흰색·시그니처 1색만; KIRA는 크림슨레드). LoRA 0.9 = CHECKPOINT §3 실측 범위(마스터피스 0.8~1.0, 멜랑콜리 0.0~0.3 권장).
-// KIRA DNA 정본: src/prompts-adult.js SR-PK01~58 (muse-space 브랜치, 로컬 클론 읽기 전용 확인).
+// 로판풍 EVE: 트리거 @irt_5433, irt_5433 style 맨 앞, LoRA irt_5433 0.9 (범위 0.8~1.0), Shift 6.0, 8 steps, CFG 1.0, 비율 2:3 (832×1248).
+// EVE DNA 정본: src/prompts-adult.js rofan.eve SR-RF01~ (muse-space 브랜치, 로컬 클론 읽기 전용 확인).
 const MUSE_PROMPT_CATALOG = {
   "semireal": {
     "sera": [
@@ -13817,6 +13817,2310 @@ const MUSE_PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe stands before the tall mirror, her reflection caught in the glass, wearing a black bikini top, her arms crossed tightly over her chest as she holds the bikini top in place, clear water droplets on her bare skin,\n\nbreathless smile, cheeks flushed, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      }
+    ]
+  },
+  "rofan": {
+    "eve": [
+      {
+        "id": "MU-EVE-001",
+        "title": "뮤즈 이브 01 · 거울 앞 자기만족 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom above and one side, high three-quarter angle on a 50mm lens, the frame opens on the top of her hair and closes at her thighs, the velvet rug beneath her carrying the lens height,\n\nshe stands before the tall gilded mirror wearing nothing, one hand sliding down her own stomach while the other cups her breast, her hips rocking slowly against her own touch,\n\nhead tilted back, throat exposed, lips parted in a soft cry, soft light through the tall curtains, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer knees press into the silk mattress. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-002",
+        "title": "뮤즈 이브 02 · 욕실 자기만족 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the gilded mirror edge beside her carrying the lens height,\n\nshe stands beneath the marble bath chamber shower wearing nothing, clear water streaming down her bare body, one hand braced on the white tiles while the other moves between her thighs, her head tilted back under the spray,\n\ncool annoyed blush with half-lidded eyes, warm lamplight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet press into the polished marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-003",
+        "title": "뮤즈 이브 03 · 침대 위 자기만족 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nstraight on, frontal close shot on an 85mm lens, the frame opens on the top of her hair and closes at her hips, the white plaster wall behind her carrying the lens height,\n\nshe lies on her back on the silk bed wearing nothing, knees drawn up and falling open, one hand teasing her own breast while the other moves in a slow steady rhythm between her legs,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet rest on the burgundy velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-004",
+        "title": "뮤즈 이브 04 · 소파 위 자기만족 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the polished marble floor beneath her carrying the lens height,\n\nshe reclines on the burgundy velvet chaise wearing nothing, one leg hooked over the armrest, her fingers moving in slow circles while her other hand grips the cushion,\n\nbreathless smile, cheeks flushed, warm light from the chandelier, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer toes curl against the silk sheets. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-005",
+        "title": "뮤즈 이브 05 · 욕조 자기만족 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the garden terrace balustrade behind her carrying the lens height,\n\nshe sinks into the white marble bath wearing nothing, clear water around her bare shoulders, one hand sliding under the water while her head rests back on the rim,\n\neyes squeezed shut, mouth open in a silent moan, golden afternoon light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dangle above the marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-006",
+        "title": "뮤즈 이브 06 · 창가 자기만족 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the marble fireplace edge beside her carrying the lens height,\n\nshe kneels on the velvet window seat wearing nothing, one hand pressed to the glass while the other moves between her thighs,\n\nbiting her lower lip, eyes locked on the camera, warm firelight from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dig into the velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-007",
+        "title": "뮤즈 이브 07 · 의자 자기만족 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the dark wooden desk beside her carrying the lens height,\n\nshe sits astride the dark wooden chair wearing nothing, facing its back, her hands gripping the top rail as her hips roll in slow circles,\n\noverwhelmed expression, head thrown back, mouth open, soft light through the tall curtains, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer knees press into the silk mattress. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-008",
+        "title": "뮤즈 이브 08 · 바닥 자기만족 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom behind and below, low rear angle on a 35mm lens, the frame opens on her calves and closes at her shoulders, the black lacquered piano behind her carrying the lens height,\n\nshe lies on the burgundy velvet rug wearing nothing, one arm thrown over her eyes, her free hand moving steadily while her hips lift off the floor,\n\nsultry half-lidded gaze and soft parted lips, warm lamplight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet press into the polished marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-009",
+        "title": "뮤즈 이브 09 · 침대 엎드린 자기만족 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the tall library curtain edge behind her carrying the lens height,\n\nshe lies face down on the silk bed wearing nothing, a white pillow clutched to her chest, her hips grinding slowly against the mattress edge,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet rest on the burgundy velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-010",
+        "title": "뮤즈 이브 10 · 화장대 자기만족 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom below at a steep low angle on a 24mm lens, the frame opens on her bare feet and closes at her chest, the carved bedpost behind her carrying the lens height,\n\nshe sits before the vanity mirror wearing nothing but black stockings, one leg propped on the stool, her fingers moving while she watches herself in the glass,\n\na lazy smile with half-lidded eyes, warm light from the chandelier, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer toes curl against the silk sheets. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-011",
+        "title": "뮤즈 이브 11 · 수건 자기만족 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the velvet chaise back behind her carrying the lens height,\n\nshe sits on the silk bed wrapped only in a loose white towel that has slipped open, one hand holding the towel to her chest while the other moves beneath it,\n\narched back, eyes closed, lips parted in a moan, golden afternoon light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dangle above the marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-012",
+        "title": "뮤즈 이브 12 · 베개 자기만족 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the burgundy velvet cushions and closes at her knees, the silk sheets beneath her carrying the lens height,\n\nshe lies on her stomach hugging a white pillow wearing nothing, her hips pressing and rocking against the pillow in a slow rhythm,\n\nteasing smile, tongue touching her lower lip, warm firelight from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dig into the velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-013",
+        "title": "뮤즈 이브 13 · 세면대 자기만족 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom above and one side, high three-quarter angle on a 50mm lens, the frame opens on the top of her hair and closes at her thighs, the velvet rug beneath her carrying the lens height,\n\nshe leans against the white marble sink wearing nothing, one hand gripping the counter while the other moves between her legs,\n\nhead tilted back, throat exposed, lips parted in a soft cry, soft light through the tall curtains, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer knees press into the silk mattress. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-014",
+        "title": "뮤즈 이브 14 · 침대 옆 자기만족 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the gilded mirror edge beside her carrying the lens height,\n\nshe kneels beside the silk bed wearing nothing, elbows on the mattress, one hand moving between her thighs while her forehead rests on her folded arms,\n\ncool annoyed blush with half-lidded eyes, warm lamplight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet press into the polished marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-015",
+        "title": "뮤즈 이브 15 · 소파 등받이 자기만족 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nstraight on, frontal close shot on an 85mm lens, the frame opens on the top of her hair and closes at her hips, the white plaster wall behind her carrying the lens height,\n\nshe kneels on the burgundy velvet chaise wearing nothing, facing the backrest, her hands gripping it while her hips rock against the cushion edge,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet rest on the burgundy velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-016",
+        "title": "뮤즈 이브 16 · 책상 자기만족 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the polished marble floor beneath her carrying the lens height,\n\nshe sits on the edge of the dark wooden desk wearing nothing, legs dangling, one hand braced behind her while the other moves in a steady rhythm,\n\nbreathless smile, cheeks flushed, warm light from the chandelier, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer toes curl against the silk sheets. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-017",
+        "title": "뮤즈 이브 17 · 침대 정상위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "정상위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the garden terrace balustrade behind her carrying the lens height,\n\nshe lies on her back on the silk bed wearing nothing while a man in a black shirt kneels between her legs, his hands holding her hips as he pushes into her in a slow deep rhythm, her legs wrapped around his waist,\n\neyes squeezed shut, mouth open in a silent moan, golden afternoon light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dangle above the marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-018",
+        "title": "뮤즈 이브 18 · 저택 정상위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "정상위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the marble fireplace edge beside her carrying the lens height,\n\nshe lies on the silk bed wearing nothing while a man leans over her, one arm braced beside her head, his hips moving against hers as she arches her back and clutches his shoulders,\n\nbiting her lower lip, eyes locked on the camera, warm firelight from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dig into the velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-019",
+        "title": "뮤즈 이브 19 · 소파 정상위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "정상위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the dark wooden desk beside her carrying the lens height,\n\nshe lies back on the burgundy velvet chaise wearing nothing while a man kneels between her thighs, his hands pinning her wrists to the cushions as he thrusts into her,\n\noverwhelmed expression, head thrown back, mouth open, soft light through the tall curtains, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer knees press into the silk mattress. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-020",
+        "title": "뮤즈 이브 20 · 바닥 정상위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "정상위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom behind and below, low rear angle on a 35mm lens, the frame opens on her calves and closes at her shoulders, the black lacquered piano behind her carrying the lens height,\n\nshe lies on the burgundy velvet rug wearing nothing while a man lies over her, their bodies pressed together, his hips rolling against hers as her fingers dig into his back,\n\nsultry half-lidded gaze and soft parted lips, warm lamplight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet press into the polished marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-021",
+        "title": "뮤즈 이브 21 · 욕조 정상위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "정상위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the tall library curtain edge behind her carrying the lens height,\n\nshe lies back in the white marble bath wearing nothing, clear water lapping at her bare skin, while a man kneels between her legs and pushes into her under the water,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet rest on the burgundy velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-022",
+        "title": "뮤즈 이브 22 · 침대 다리 올린 정상위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "정상위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom below at a steep low angle on a 24mm lens, the frame opens on her bare feet and closes at her chest, the carved bedpost behind her carrying the lens height,\n\nshe lies on her back with her legs hooked over a man's shoulders wearing nothing, his hands gripping her ankles as he drives into her,\n\na lazy smile with half-lidded eyes, warm light from the chandelier, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer toes curl against the silk sheets. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-023",
+        "title": "뮤즈 이브 23 · 책상 정상위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "정상위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the velvet chaise back behind her carrying the lens height,\n\nshe lies back on the dark wooden desk wearing nothing, a man standing between her legs, his hands holding her thighs as he thrusts into her,\n\narched back, eyes closed, lips parted in a moan, golden afternoon light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dangle above the marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-024",
+        "title": "뮤즈 이브 24 · 카펫 정상위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "정상위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the burgundy velvet cushions and closes at her knees, the silk sheets beneath her carrying the lens height,\n\nshe lies on the burgundy velvet carpet wearing nothing while a man settles between her legs, his weight pressing her into the floor as their hips meet,\n\nteasing smile, tongue touching her lower lip, warm firelight from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dig into the velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-025",
+        "title": "뮤즈 이브 25 · 침대 이불 정상위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "정상위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom above and one side, high three-quarter angle on a 50mm lens, the frame opens on the top of her hair and closes at her thighs, the velvet rug beneath her carrying the lens height,\n\nshe lies half-buried in the tangled silk sheets wearing nothing while a man moves over her, one hand tangled in her hair, his hips working in a steady rhythm,\n\nhead tilted back, throat exposed, lips parted in a soft cry, soft light through the tall curtains, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer knees press into the silk mattress. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-026",
+        "title": "뮤즈 이브 26 · 창가 정상위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "정상위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the gilded mirror edge beside her carrying the lens height,\n\nshe lies on the velvet window seat wearing nothing while a man kneels over her, his hands framing her face as he pushes into her,\n\ncool annoyed blush with half-lidded eyes, warm lamplight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet press into the polished marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-027",
+        "title": "뮤즈 이브 27 · 침대 느린 정상위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "정상위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nstraight on, frontal close shot on an 85mm lens, the frame opens on the top of her hair and closes at her hips, the white plaster wall behind her carrying the lens height,\n\nshe lies on her back wearing nothing, a man moving over her in slow deep strokes, her hands sliding down his back as she lifts her hips to meet him,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet rest on the burgundy velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-028",
+        "title": "뮤즈 이브 28 · 소파 팔걸이 정상위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "정상위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the polished marble floor beneath her carrying the lens height,\n\nshe lies across the burgundy velvet chaise arm wearing nothing while a man stands between her legs, his hands on her waist as he thrusts into her,\n\nbreathless smile, cheeks flushed, warm light from the chandelier, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer toes curl against the silk sheets. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-029",
+        "title": "뮤즈 이브 29 · 기승위 침대 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "기승위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the garden terrace balustrade behind her carrying the lens height,\n\nshe rides on top of a man lying on the silk bed wearing nothing, her hands braced on his chest, her hips rolling in slow circles as she takes him deep,\n\neyes squeezed shut, mouth open in a silent moan, golden afternoon light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dangle above the marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-030",
+        "title": "뮤즈 이브 30 · 기승위 소파 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "기승위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the marble fireplace edge beside her carrying the lens height,\n\nshe straddles a man seated on the burgundy velvet chaise wearing nothing, her knees on either side of his hips, her hands gripping the backrest as she bounces gently,\n\nbiting her lower lip, eyes locked on the camera, warm firelight from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dig into the velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-031",
+        "title": "뮤즈 이브 31 · 기승위 의자 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "기승위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the dark wooden desk beside her carrying the lens height,\n\nshe rides a man seated on the dark wooden chair wearing nothing, her arms around his neck, her hips grinding against him,\n\noverwhelmed expression, head thrown back, mouth open, soft light through the tall curtains, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer knees press into the silk mattress. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-032",
+        "title": "뮤즈 이브 32 · 기승위 역방향 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "기승위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom behind and below, low rear angle on a 35mm lens, the frame opens on her calves and closes at her shoulders, the black lacquered piano behind her carrying the lens height,\n\nshe rides a man lying on the silk bed facing away from him wearing nothing, her hands on his shins, her hips moving in a slow steady rhythm,\n\nsultry half-lidded gaze and soft parted lips, warm lamplight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet press into the polished marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-033",
+        "title": "뮤즈 이브 33 · 기승위 욕조 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "기승위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the tall library curtain edge behind her carrying the lens height,\n\nshe straddles a man reclining in the white marble bath wearing nothing, clear water splashing around them, her hands on his shoulders as she rides him,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet rest on the burgundy velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-034",
+        "title": "뮤즈 이브 34 · 기승위 바닥 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "기승위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom below at a steep low angle on a 24mm lens, the frame opens on her bare feet and closes at her chest, the carved bedpost behind her carrying the lens height,\n\nshe rides a man lying on the burgundy velvet rug wearing nothing, her hair falling forward over her shoulders, her hips rolling as she leans down to kiss him,\n\na lazy smile with half-lidded eyes, warm light from the chandelier, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer toes curl against the silk sheets. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-035",
+        "title": "뮤즈 이브 35 · 기승위 침대 머리 젖힘 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "기승위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the velvet chaise back behind her carrying the lens height,\n\nshe rides a man on the silk bed wearing nothing, her head thrown back, her hands tangled in her own hair as her hips move in a fast rhythm,\n\narched back, eyes closed, lips parted in a moan, golden afternoon light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dangle above the marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-036",
+        "title": "뮤즈 이브 36 · 기승위 소파 팔걸이 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "기승위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the burgundy velvet cushions and closes at her knees, the silk sheets beneath her carrying the lens height,\n\nshe straddles a man on the burgundy velvet chaise wearing nothing, one hand on the armrest for balance, her hips grinding slowly against him,\n\nteasing smile, tongue touching her lower lip, warm firelight from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dig into the velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-037",
+        "title": "뮤즈 이브 37 · 기승위 창가 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "기승위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom above and one side, high three-quarter angle on a 50mm lens, the frame opens on the top of her hair and closes at her thighs, the velvet rug beneath her carrying the lens height,\n\nshe rides a man seated on the velvet window seat wearing nothing, her hands pressed to the glass as she moves,\n\nhead tilted back, throat exposed, lips parted in a soft cry, soft light through the tall curtains, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer knees press into the silk mattress. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-038",
+        "title": "뮤즈 이브 38 · 기승위 느린 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "기승위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the gilded mirror edge beside her carrying the lens height,\n\nshe rides a man lying on the silk bed wearing nothing, moving in slow deep circles, her hands sliding down her own stomach,\n\ncool annoyed blush with half-lidded eyes, warm lamplight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet press into the polished marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-039",
+        "title": "뮤즈 이브 39 · 기승위 식탁 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "기승위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nstraight on, frontal close shot on an 85mm lens, the frame opens on the top of her hair and closes at her hips, the white plaster wall behind her carrying the lens height,\n\nshe rides a man seated on the long dining table wearing nothing, her hands on his shoulders, her hips rolling as the table shakes beneath them,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet rest on the burgundy velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-040",
+        "title": "뮤즈 이브 40 · 기승위 의자 뒤 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "기승위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the polished marble floor beneath her carrying the lens height,\n\nshe rides a man seated in the black armchair wearing nothing, her back to his chest, his hands on her waist guiding her hips,\n\nbreathless smile, cheeks flushed, warm light from the chandelier, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer toes curl against the silk sheets. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-041",
+        "title": "뮤즈 이브 41 · 후배위 침대 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "후배위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the garden terrace balustrade behind her carrying the lens height,\n\nshe kneels on all fours on the silk bed wearing nothing, a man kneeling behind her, his hands gripping her hips as he thrusts into her from behind,\n\neyes squeezed shut, mouth open in a silent moan, golden afternoon light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dangle above the marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-042",
+        "title": "뮤즈 이브 42 · 후배위 소파 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "후배위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the marble fireplace edge beside her carrying the lens height,\n\nshe kneels on the burgundy velvet chaise wearing nothing, elbows on the backrest, a man standing behind her, his hands on her waist as he drives into her,\n\nbiting her lower lip, eyes locked on the camera, warm firelight from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dig into the velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-043",
+        "title": "뮤즈 이브 43 · 후배위 책상 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "후배위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the dark wooden desk beside her carrying the lens height,\n\nshe bends over the dark wooden desk wearing nothing, her hands flat on its surface, a man behind her holding her hips as he pushes into her,\n\noverwhelmed expression, head thrown back, mouth open, soft light through the tall curtains, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer knees press into the silk mattress. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-044",
+        "title": "뮤즈 이브 44 · 후배위 벽 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "후배위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom behind and below, low rear angle on a 35mm lens, the frame opens on her calves and closes at her shoulders, the black lacquered piano behind her carrying the lens height,\n\nshe stands bent over against the white plaster wall wearing nothing, her palms flat on the plaster, a man behind her with one hand on her hip as he thrusts into her,\n\nsultry half-lidded gaze and soft parted lips, warm lamplight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet press into the polished marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-045",
+        "title": "뮤즈 이브 45 · 후배위 욕실 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "후배위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the tall library curtain edge behind her carrying the lens height,\n\nshe kneels on the white marble tiles wearing nothing, hands braced on the tub edge, a man kneeling behind her as he moves in a steady rhythm,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet rest on the burgundy velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-046",
+        "title": "뮤즈 이브 46 · 후배위 침대 머리 숙임 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "후배위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom below at a steep low angle on a 24mm lens, the frame opens on her bare feet and closes at her chest, the carved bedpost behind her carrying the lens height,\n\nshe kneels on the silk bed wearing nothing, her upper body pressed flat to the mattress, a man behind her gripping her hips as he drives deep,\n\na lazy smile with half-lidded eyes, warm light from the chandelier, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer toes curl against the silk sheets. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-047",
+        "title": "뮤즈 이브 47 · 후배위 거울 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "후배위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the velvet chaise back behind her carrying the lens height,\n\nshe kneels before the tall gilded mirror wearing nothing, a man behind her, their reflections caught in the glass as he thrusts into her from behind,\n\narched back, eyes closed, lips parted in a moan, golden afternoon light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dangle above the marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-048",
+        "title": "뮤즈 이브 48 · 후배위 소파 등받이 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "후배위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the burgundy velvet cushions and closes at her knees, the silk sheets beneath her carrying the lens height,\n\nshe leans over the burgundy velvet chaise back wearing nothing, a man standing behind her, his hands holding her waist as he pushes into her,\n\nteasing smile, tongue touching her lower lip, warm firelight from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dig into the velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-049",
+        "title": "뮤즈 이브 49 · 후배위 바닥 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "후배위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom above and one side, high three-quarter angle on a 50mm lens, the frame opens on the top of her hair and closes at her thighs, the velvet rug beneath her carrying the lens height,\n\nshe kneels on the burgundy velvet rug wearing nothing, a man kneeling behind her, one hand on her lower back as he moves against her,\n\nhead tilted back, throat exposed, lips parted in a soft cry, soft light through the tall curtains, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer knees press into the silk mattress. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-050",
+        "title": "뮤즈 이브 50 · 후배위 창가 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "후배위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the gilded mirror edge beside her carrying the lens height,\n\nshe bends over the velvet window sill wearing nothing, a man behind her as he thrusts into her,\n\ncool annoyed blush with half-lidded eyes, warm lamplight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet press into the polished marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-051",
+        "title": "뮤즈 이브 51 · 후배위 식탁 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "후배위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nstraight on, frontal close shot on an 85mm lens, the frame opens on the top of her hair and closes at her hips, the white plaster wall behind her carrying the lens height,\n\nshe bends over the long dining table wearing nothing, a man behind her, her hands gripping the table edge as he thrusts into her,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet rest on the burgundy velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-052",
+        "title": "뮤즈 이브 52 · 후배위 침대 모서리 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "후배위",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the polished marble floor beneath her carrying the lens height,\n\nshe kneels at the edge of the silk bed wearing nothing, her upper body hanging over the side, a man standing behind her holding her hips,\n\nbreathless smile, cheeks flushed, warm light from the chandelier, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer toes curl against the silk sheets. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-053",
+        "title": "뮤즈 이브 53 · 서서 벽 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "서서 하는 상황",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the garden terrace balustrade behind her carrying the lens height,\n\nshe stands pinned against the white plaster wall wearing nothing, one leg hooked around a man's waist, his hands holding her thighs as he thrusts into her,\n\neyes squeezed shut, mouth open in a silent moan, golden afternoon light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dangle above the marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-054",
+        "title": "뮤즈 이브 54 · 서서 안아올림 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "서서 하는 상황",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the marble fireplace edge beside her carrying the lens height,\n\nshe is lifted off the floor in a man's arms wearing nothing, her legs wrapped around his waist, his hands under her thighs as he moves against her,\n\nbiting her lower lip, eyes locked on the camera, warm firelight from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dig into the velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-055",
+        "title": "뮤즈 이브 55 · 서서 뒤에서 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "서서 하는 상황",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the dark wooden desk beside her carrying the lens height,\n\nshe stands facing the white plaster wall wearing nothing, a man pressed behind her, one hand flat on the wall beside her head as he pushes into her from behind,\n\noverwhelmed expression, head thrown back, mouth open, soft light through the tall curtains, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer knees press into the silk mattress. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-056",
+        "title": "뮤즈 이브 56 · 서서 거울 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "서서 하는 상황",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom behind and below, low rear angle on a 35mm lens, the frame opens on her calves and closes at her shoulders, the black lacquered piano behind her carrying the lens height,\n\nshe stands before the gilded mirror wearing nothing, a man behind her with his hands on her hips, their reflections meeting as he thrusts into her,\n\nsultry half-lidded gaze and soft parted lips, warm lamplight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet press into the polished marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-057",
+        "title": "뮤즈 이브 57 · 서서 샤워 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "서서 하는 상황",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the tall library curtain edge behind her carrying the lens height,\n\nshe stands under the marble shower wearing nothing, a man pressed against her back, clear water running down their bodies as he moves behind her,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet rest on the burgundy velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-058",
+        "title": "뮤즈 이브 58 · 서서 문 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "서서 하는 상황",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom below at a steep low angle on a 24mm lens, the frame opens on her bare feet and closes at her chest, the carved bedpost behind her carrying the lens height,\n\nshe stands with her back to the tall wooden door wearing nothing, a man pinning her there, his hands on her wrists above her head as he pushes into her,\n\na lazy smile with half-lidded eyes, warm light from the chandelier, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer toes curl against the silk sheets. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-059",
+        "title": "뮤즈 이브 59 · 서서 침대 모서리 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "서서 하는 상황",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the velvet chaise back behind her carrying the lens height,\n\nshe stands at the silk bed's edge wearing nothing, bent forward with her hands on the mattress, a man behind her holding her hips,\n\narched back, eyes closed, lips parted in a moan, golden afternoon light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dangle above the marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-060",
+        "title": "뮤즈 이브 60 · 서서 서재 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "서서 하는 상황",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the burgundy velvet cushions and closes at her knees, the silk sheets beneath her carrying the lens height,\n\nshe stands at the dark wooden bookcase wearing nothing, a man behind her, her hands gripping the shelf edge as he thrusts into her from behind,\n\nteasing smile, tongue touching her lower lip, warm firelight from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dig into the velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-061",
+        "title": "뮤즈 이브 61 · 서서 테라스 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "서서 하는 상황",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom above and one side, high three-quarter angle on a 50mm lens, the frame opens on the top of her hair and closes at her thighs, the velvet rug beneath her carrying the lens height,\n\nshe stands on the garden terrace wearing nothing, a man behind her with his arms around her waist as he moves against her,\n\nhead tilted back, throat exposed, lips parted in a soft cry, soft light through the tall curtains, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer knees press into the silk mattress. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-062",
+        "title": "뮤즈 이브 62 · 서서 복도 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "서서 하는 상황",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the gilded mirror edge beside her carrying the lens height,\n\nshe stands in the marble hallway wearing nothing, a man pressing her against the wall, one hand over her mouth as he pushes into her,\n\ncool annoyed blush with half-lidded eyes, warm lamplight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet press into the polished marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-063",
+        "title": "뮤즈 이브 63 · 스푼 자세 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "스푼·옆 자세",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nstraight on, frontal close shot on an 85mm lens, the frame opens on the top of her hair and closes at her hips, the white plaster wall behind her carrying the lens height,\n\nshe lies on her side on the silk bed wearing nothing, a man spooned behind her, his arm draped over her waist as he pushes into her in slow strokes,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet rest on the burgundy velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-064",
+        "title": "뮤즈 이브 64 · 옆으로 누운 자세 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "스푼·옆 자세",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the polished marble floor beneath her carrying the lens height,\n\nshe lies on her side wearing nothing, one leg lifted over a man's hip, his hand holding her thigh as he moves against her,\n\nbreathless smile, cheeks flushed, warm light from the chandelier, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer toes curl against the silk sheets. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-065",
+        "title": "뮤즈 이브 65 · 소파 스푼 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "스푼·옆 자세",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the garden terrace balustrade behind her carrying the lens height,\n\nshe lies curled on the burgundy velvet chaise wearing nothing, a man behind her, his hand sliding over her hip as he pushes into her from behind,\n\neyes squeezed shut, mouth open in a silent moan, golden afternoon light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dangle above the marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-066",
+        "title": "뮤즈 이브 66 · 침대 옆 자세 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "스푼·옆 자세",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the marble fireplace edge beside her carrying the lens height,\n\nshe lies on her side with her back to a man wearing nothing, his chest pressed to her back, his hips moving in slow deep strokes,\n\nbiting her lower lip, eyes locked on the camera, warm firelight from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dig into the velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-067",
+        "title": "뮤즈 이브 67 · 욕조 옆 자세 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "스푼·옆 자세",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the dark wooden desk beside her carrying the lens height,\n\nshe lies on her side in the white marble bath wearing nothing, a man behind her in the clear water, his arm around her waist as he moves against her,\n\noverwhelmed expression, head thrown back, mouth open, soft light through the tall curtains, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer knees press into the silk mattress. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-068",
+        "title": "뮤즈 이브 68 · 침대 다리 걸친 옆 자세 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "스푼·옆 자세",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom behind and below, low rear angle on a 35mm lens, the frame opens on her calves and closes at her shoulders, the black lacquered piano behind her carrying the lens height,\n\nshe lies on her side wearing nothing, her top leg draped over a man's waist, his hand on her ankle as he moves against her,\n\nsultry half-lidded gaze and soft parted lips, warm lamplight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet press into the polished marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-069",
+        "title": "뮤즈 이브 69 · 무릎 꿇은 오랄 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "오랄",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "오랄암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the tall library curtain edge behind her carrying the lens height,\n\nshe kneels before a seated man wearing nothing, her hands on his thighs, her mouth taking him in slow deep movements while she looks up at him,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet rest on the burgundy velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-070",
+        "title": "뮤즈 이브 70 · 침대 오랄 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "오랄",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "오랄암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom below at a steep low angle on a 24mm lens, the frame opens on her bare feet and closes at her chest, the carved bedpost behind her carrying the lens height,\n\nshe kneels on the silk bed wearing nothing, a man lying back before her, her head moving over him in a steady rhythm, one hand gripping the base,\n\na lazy smile with half-lidded eyes, warm light from the chandelier, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer toes curl against the silk sheets. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-071",
+        "title": "뮤즈 이브 71 · 서서 오랄 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "오랄",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "오랄암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the velvet chaise back behind her carrying the lens height,\n\nshe kneels on the marble floor wearing nothing, a man standing before her, her hands on his hips as she takes him into her mouth,\n\narched back, eyes closed, lips parted in a moan, golden afternoon light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dangle above the marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-072",
+        "title": "뮤즈 이브 72 · 옆 누운 오랄 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "오랄",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "오랄암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the burgundy velvet cushions and closes at her knees, the silk sheets beneath her carrying the lens height,\n\nshe lies on her side on the silk bed wearing nothing, a man kneeling beside her, her mouth working over him while her free hand strokes his thigh,\n\nteasing smile, tongue touching her lower lip, warm firelight from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dig into the velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-073",
+        "title": "뮤즈 이브 73 · 무릎 꿇고 뒤에서 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "오랄",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "오랄암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom above and one side, high three-quarter angle on a 50mm lens, the frame opens on the top of her hair and closes at her thighs, the velvet rug beneath her carrying the lens height,\n\nshe kneels on the silk bed wearing nothing, a man behind her, his hand in her hair as he guides her head down over him,\n\nhead tilted back, throat exposed, lips parted in a soft cry, soft light through the tall curtains, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer knees press into the silk mattress. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-074",
+        "title": "뮤즈 이브 74 · 소파 오랄 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "오랄",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "오랄암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the gilded mirror edge beside her carrying the lens height,\n\nshe kneels between a seated man's legs on the burgundy velvet chaise wearing nothing, her hands on his knees, her mouth moving over him in a slow rhythm,\n\ncool annoyed blush with half-lidded eyes, warm lamplight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet press into the polished marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-075",
+        "title": "뮤즈 이브 75 · 남자 둘 침대 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "단체·두 명",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nstraight on, frontal close shot on an 85mm lens, the frame opens on the top of her hair and closes at her hips, the white plaster wall behind her carrying the lens height,\n\nshe lies on the silk bed wearing nothing between two men, one kissing her neck while the other moves between her legs, her hands gripping the silk sheets,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet rest on the burgundy velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-076",
+        "title": "뮤즈 이브 76 · 남자 둘 소파 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "단체·두 명",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the polished marble floor beneath her carrying the lens height,\n\nshe kneels on the burgundy velvet chaise wearing nothing between two men, one behind her thrusting into her while the other stands before her, her mouth taking him in,\n\nbreathless smile, cheeks flushed, warm light from the chandelier, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer toes curl against the silk sheets. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-077",
+        "title": "뮤즈 이브 77 · 남자 둘 샤워 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "단체·두 명",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the garden terrace balustrade behind her carrying the lens height,\n\nshe stands under the marble shower wearing nothing between two men, clear water running down their bodies, one behind her and one kissing her chest,\n\neyes squeezed shut, mouth open in a silent moan, golden afternoon light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dangle above the marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-078",
+        "title": "뮤즈 이브 78 · 남자 둘 침대 동시 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "단체·두 명",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the marble fireplace edge beside her carrying the lens height,\n\nshe lies on her back wearing nothing while one man pushes into her and another kneels beside her head, her hand wrapping around him as she takes him into her mouth,\n\nbiting her lower lip, eyes locked on the camera, warm firelight from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dig into the velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-079",
+        "title": "뮤즈 이브 79 · 남자 둘 거울 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "단체·두 명",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the dark wooden desk beside her carrying the lens height,\n\nshe stands before the gilded mirror wearing nothing between two men, one behind her holding her hips while the other kisses her throat,\n\noverwhelmed expression, head thrown back, mouth open, soft light through the tall curtains, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer knees press into the silk mattress. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-080",
+        "title": "뮤즈 이브 80 · 남자 둘 책상 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "단체·두 명",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom behind and below, low rear angle on a 35mm lens, the frame opens on her calves and closes at her shoulders, the black lacquered piano behind her carrying the lens height,\n\nshe bends over the dark wooden desk wearing nothing while one man thrusts into her from behind and another stands before her, her hands gripping the desk edge,\n\nsultry half-lidded gaze and soft parted lips, warm lamplight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet press into the polished marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-081",
+        "title": "뮤즈 이브 81 · 남자 둘 욕조 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "단체·두 명",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the tall library curtain edge behind her carrying the lens height,\n\nshe reclines in the white marble bath wearing nothing between two men, one kissing her shoulder while the other's hands slide over her body under the clear water,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet rest on the burgundy velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-082",
+        "title": "뮤즈 이브 82 · 남자 둘 침대 기승위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "단체·두 명",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom below at a steep low angle on a 24mm lens, the frame opens on her bare feet and closes at her chest, the carved bedpost behind her carrying the lens height,\n\nshe rides one man lying on the silk bed wearing nothing while another kneels behind her, his hands on her waist as he pushes into her from behind,\n\na lazy smile with half-lidded eyes, warm light from the chandelier, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer toes curl against the silk sheets. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-083",
+        "title": "뮤즈 이브 83 · 남자 둘 서서 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "단체·두 명",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the velvet chaise back behind her carrying the lens height,\n\nshe stands between two men wearing nothing, one pressed to her front and one to her back, their hands roaming over her bare skin,\n\narched back, eyes closed, lips parted in a moan, golden afternoon light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dangle above the marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-084",
+        "title": "뮤즈 이브 84 · 남자 둘 바닥 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "단체·두 명",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the burgundy velvet cushions and closes at her knees, the silk sheets beneath her carrying the lens height,\n\nshe lies on the burgundy velvet rug wearing nothing between two men, one moving over her while the other kneels beside her, her hand stroking him,\n\nteasing smile, tongue touching her lower lip, warm firelight from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dig into the velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-085",
+        "title": "뮤즈 이브 85 · 남자 셋 침대 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "단체·세 명 이상",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom above and one side, high three-quarter angle on a 50mm lens, the frame opens on the top of her hair and closes at her thighs, the velvet rug beneath her carrying the lens height,\n\nshe lies on the silk bed wearing nothing surrounded by three men, one moving between her legs, one kissing her chest, one guiding her hand to him,\n\nhead tilted back, throat exposed, lips parted in a soft cry, soft light through the tall curtains, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer knees press into the silk mattress. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-086",
+        "title": "뮤즈 이브 86 · 남자 셋 소파 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "단체·세 명 이상",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the gilded mirror edge beside her carrying the lens height,\n\nshe kneels on the burgundy velvet chaise wearing nothing among three men, one behind her, one before her mouth, one holding her hand to his chest,\n\ncool annoyed blush with half-lidded eyes, warm lamplight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet press into the polished marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-087",
+        "title": "뮤즈 이브 87 · 남자 셋 응접실 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "단체·세 명 이상",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nstraight on, frontal close shot on an 85mm lens, the frame opens on the top of her hair and closes at her hips, the white plaster wall behind her carrying the lens height,\n\nshe stands in the drawing room wearing nothing surrounded by three men in black shirts, hands on her bare body from every side, her head thrown back,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet rest on the burgundy velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-088",
+        "title": "뮤즈 이브 88 · 남자 셋 욕실 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "단체·세 명 이상",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the polished marble floor beneath her carrying the lens height,\n\nshe kneels on the white marble tiles wearing nothing among three men, steam around them, one behind her while the others crowd close,\n\nbreathless smile, cheeks flushed, warm light from the chandelier, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer toes curl against the silk sheets. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-089",
+        "title": "뮤즈 이브 89 · 남자 셋 침대 동시 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "단체·세 명 이상",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the garden terrace balustrade behind her carrying the lens height,\n\nshe lies on her back wearing nothing while three men take turns, one between her legs, one at her mouth, one caressing her breast,\n\neyes squeezed shut, mouth open in a silent moan, golden afternoon light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dangle above the marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-090",
+        "title": "뮤즈 이브 90 · 남자 셋 서서 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "단체·세 명 이상",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the marble fireplace edge beside her carrying the lens height,\n\nshe stands against the white plaster wall wearing nothing surrounded by three men, one thrusting into her from behind while another kisses her throat,\n\nbiting her lower lip, eyes locked on the camera, warm firelight from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dig into the velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-091",
+        "title": "뮤즈 이브 91 · 란제리 유혹 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·란제리",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the dark wooden desk beside her carrying the lens height,\n\nshe leans against the marble doorframe in a black lace bra and matching briefs, one strap slipped off her shoulder, her fingers toying with the clasp as she looks back,\n\noverwhelmed expression, head thrown back, mouth open, soft light through the tall curtains, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer knees press into the silk mattress. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-092",
+        "title": "뮤즈 이브 92 · 젖은 셔츠 유혹 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·란제리",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom behind and below, low rear angle on a 35mm lens, the frame opens on her calves and closes at her shoulders, the black lacquered piano behind her carrying the lens height,\n\nshe stands in the drawing room wearing a soaked white shirt hanging open over a black satin bra, clear water dripping down her collarbone, one hand wringing the shirt hem,\n\nsultry half-lidded gaze and soft parted lips, warm lamplight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet press into the polished marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-093",
+        "title": "뮤즈 이브 93 · 침대 란제리 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·란제리",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the tall library curtain edge behind her carrying the lens height,\n\nshe lies on the silk bed in a sheer black babydoll, the hem ridden up her thighs, one hand sliding down her stomach as she arches her back,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet rest on the burgundy velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-094",
+        "title": "뮤즈 이브 94 · 욕실 수건 유혹 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·란제리",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom below at a steep low angle on a 24mm lens, the frame opens on her bare feet and closes at her chest, the carved bedpost behind her carrying the lens height,\n\nshe stands in the marble bath chamber wrapped in a white towel that has slipped low on her hips, steam around her bare shoulders, one hand holding the towel in place,\n\na lazy smile with half-lidded eyes, warm light from the chandelier, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer toes curl against the silk sheets. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-095",
+        "title": "뮤즈 이브 95 · 거울 란제리 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·란제리",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the velvet chaise back behind her carrying the lens height,\n\nshe stands before the gilded mirror in a black lace bodysuit, one leg propped on the stool, her hands smoothing the lace over her hips,\n\narched back, eyes closed, lips parted in a moan, golden afternoon light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dangle above the marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-096",
+        "title": "뮤즈 이브 96 · 테라스 비키니 유혹 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·란제리",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the burgundy velvet cushions and closes at her knees, the silk sheets beneath her carrying the lens height,\n\nshe reclines on the garden terrace lounger in a glossy black strappy bikini, one string untied and draped down her arm, clear water droplets on her waist,\n\nteasing smile, tongue touching her lower lip, warm firelight from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dig into the velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-097",
+        "title": "뮤즈 이브 97 · 침실 슬립 유혹 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·란제리",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom above and one side, high three-quarter angle on a 50mm lens, the frame opens on the top of her hair and closes at her thighs, the velvet rug beneath her carrying the lens height,\n\nshe sits on the edge of the silk bed in a thin black silk slip dress, the strap fallen off one shoulder, her legs crossed as she leans toward the viewer,\n\nhead tilted back, throat exposed, lips parted in a soft cry, soft light through the tall curtains, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer knees press into the silk mattress. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-098",
+        "title": "뮤즈 이브 98 · 주방 앞치마 유혹 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·란제리",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the gilded mirror edge beside her carrying the lens height,\n\nshe stands in the manor kitchen wearing only a white apron over bare skin, the ties loose at her back, one hand holding a white cup as she looks over her shoulder,\n\ncool annoyed blush with half-lidded eyes, warm lamplight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet press into the polished marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-099",
+        "title": "뮤즈 이브 99 · 버건디 란제리 유혹 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·란제리",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nstraight on, frontal close shot on an 85mm lens, the frame opens on the top of her hair and closes at her hips, the white plaster wall behind her carrying the lens height,\n\nshe lies on the silk bed in a burgundy lace bra and matching briefs, the bra strap slipped down her arm, one hand trailing down her stomach,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet rest on the burgundy velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-100",
+        "title": "뮤즈 이브 100 · 버건디 드레스 유혹 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "유혹·란제리",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the polished marble floor beneath her carrying the lens height,\n\nshe stands in the drawing room in a burgundy satin slip dress with a thigh-high slit, one hand lifting the hem as she looks over her shoulder,\n\nbreathless smile, cheeks flushed, warm light from the chandelier, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer toes curl against the silk sheets. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T001",
+        "title": "뮤즈 이브 T01 · 욕조 뒷모습·어깨 너머 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the dark wooden desk beside her carrying the lens height,\n\nshe turns her back to the camera and looks back over her shoulder, wearing a thin-strap black bathing dress, her bare back to the camera as she leans both arms on the rim of the white marble bath, clear water around her hips,\n\noverwhelmed expression, head thrown back, mouth open, soft light through the tall curtains, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer knees press into the silk mattress. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T002",
+        "title": "뮤즈 이브 T02 · 욕조 뒷모습·로우앵글 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom behind and below, low rear angle on a 35mm lens, the frame opens on her calves and closes at her shoulders, the black lacquered piano behind her carrying the lens height,\n\nshe is seen from a low angle below, the camera looking up at her, wearing a thin-strap black bathing dress, her bare back to the camera as she leans both arms on the rim of the white marble bath, clear water around her hips,\n\nsultry half-lidded gaze and soft parted lips, warm lamplight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet press into the polished marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T003",
+        "title": "뮤즈 이브 T03 · 욕조 뒷모습·클로즈업 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the tall library curtain edge behind her carrying the lens height,\n\nshe is framed in a close crop on her upper body and face, wearing a thin-strap black bathing dress, her bare back to the camera as she leans both arms on the rim of the white marble bath, clear water around her hips,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet rest on the burgundy velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T004",
+        "title": "뮤즈 이브 T04 · 욕조 뒷모습·삼사분면 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom below at a steep low angle on a 24mm lens, the frame opens on her bare feet and closes at her chest, the carved bedpost behind her carrying the lens height,\n\nshe stands in a three-quarter angle, her body turned halfway toward the camera, wearing a thin-strap black bathing dress, her bare back to the camera as she leans both arms on the rim of the white marble bath, clear water around her hips,\n\na lazy smile with half-lidded eyes, warm light from the chandelier, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer toes curl against the silk sheets. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T005",
+        "title": "뮤즈 이브 T05 · 욕조 뒷모습·거울 앞 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the velvet chaise back behind her carrying the lens height,\n\nshe stands before the tall gilded mirror, her reflection caught in the glass, wearing a thin-strap black bathing dress, her bare back to the camera as she leans both arms on the rim of the white marble bath, clear water around her hips,\n\narched back, eyes closed, lips parted in a moan, golden afternoon light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dangle above the marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T006",
+        "title": "뮤즈 이브 T06 · 비단 슬립 뒷모습·어깨 너머 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the burgundy velvet cushions and closes at her knees, the silk sheets beneath her carrying the lens height,\n\nshe turns her back to the camera and looks back over her shoulder, wearing a thin black silk slip dress, her bare back to the camera, one hand resting on her hip,\n\nteasing smile, tongue touching her lower lip, warm firelight from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dig into the velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T007",
+        "title": "뮤즈 이브 T07 · 비단 슬립 뒷모습·로우앵글 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom above and one side, high three-quarter angle on a 50mm lens, the frame opens on the top of her hair and closes at her thighs, the velvet rug beneath her carrying the lens height,\n\nshe is seen from a low angle below, the camera looking up at her, wearing a thin black silk slip dress, her bare back to the camera, one hand resting on her hip,\n\nhead tilted back, throat exposed, lips parted in a soft cry, soft light through the tall curtains, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer knees press into the silk mattress. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T008",
+        "title": "뮤즈 이브 T08 · 비단 슬립 뒷모습·클로즈업 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the gilded mirror edge beside her carrying the lens height,\n\nshe is framed in a close crop on her upper body and face, wearing a thin black silk slip dress, her bare back to the camera, one hand resting on her hip,\n\ncool annoyed blush with half-lidded eyes, warm lamplight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet press into the polished marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T009",
+        "title": "뮤즈 이브 T09 · 비단 슬립 뒷모습·삼사분면 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nstraight on, frontal close shot on an 85mm lens, the frame opens on the top of her hair and closes at her hips, the white plaster wall behind her carrying the lens height,\n\nshe stands in a three-quarter angle, her body turned halfway toward the camera, wearing a thin black silk slip dress, her bare back to the camera, one hand resting on her hip,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet rest on the burgundy velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T010",
+        "title": "뮤즈 이브 T10 · 비단 슬립 뒷모습·거울 앞 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the polished marble floor beneath her carrying the lens height,\n\nshe stands before the tall gilded mirror, her reflection caught in the glass, wearing a thin black silk slip dress, her bare back to the camera, one hand resting on her hip,\n\nbreathless smile, cheeks flushed, warm light from the chandelier, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer toes curl against the silk sheets. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T011",
+        "title": "뮤즈 이브 T11 · 젖은 가운·어깨 너머 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the garden terrace balustrade behind her carrying the lens height,\n\nshe turns her back to the camera and looks back over her shoulder, wearing a soaked white gown clinging to her bare shoulders, clear water droplets on her collarbone, one arm raised high above her head,\n\neyes squeezed shut, mouth open in a silent moan, golden afternoon light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dangle above the marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T012",
+        "title": "뮤즈 이브 T12 · 젖은 가운·로우앵글 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the marble fireplace edge beside her carrying the lens height,\n\nshe is seen from a low angle below, the camera looking up at her, wearing a soaked white gown clinging to her bare shoulders, clear water droplets on her collarbone, one arm raised high above her head,\n\nbiting her lower lip, eyes locked on the camera, warm firelight from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dig into the velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T013",
+        "title": "뮤즈 이브 T13 · 젖은 가운·클로즈업 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the dark wooden desk beside her carrying the lens height,\n\nshe is framed in a close crop on her upper body and face, wearing a soaked white gown clinging to her bare shoulders, clear water droplets on her collarbone, one arm raised high above her head,\n\noverwhelmed expression, head thrown back, mouth open, soft light through the tall curtains, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer knees press into the silk mattress. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T014",
+        "title": "뮤즈 이브 T14 · 젖은 가운·삼사분면 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom behind and below, low rear angle on a 35mm lens, the frame opens on her calves and closes at her shoulders, the black lacquered piano behind her carrying the lens height,\n\nshe stands in a three-quarter angle, her body turned halfway toward the camera, wearing a soaked white gown clinging to her bare shoulders, clear water droplets on her collarbone, one arm raised high above her head,\n\nsultry half-lidded gaze and soft parted lips, warm lamplight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet press into the polished marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T015",
+        "title": "뮤즈 이브 T15 · 젖은 가운·거울 앞 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the tall library curtain edge behind her carrying the lens height,\n\nshe stands before the tall gilded mirror, her reflection caught in the glass, wearing a soaked white gown clinging to her bare shoulders, clear water droplets on her collarbone, one arm raised high above her head,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet rest on the burgundy velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T016",
+        "title": "뮤즈 이브 T16 · 옷 갈아입기 뒷모습·어깨 너머 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom below at a steep low angle on a 24mm lens, the frame opens on her bare feet and closes at her chest, the carved bedpost behind her carrying the lens height,\n\nshe turns her back to the camera and looks back over her shoulder, wearing only a black skirt, her bare back to the camera as she holds a black lace bra before the tall wardrobe, her hair falling over one shoulder,\n\na lazy smile with half-lidded eyes, warm light from the chandelier, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer toes curl against the silk sheets. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T017",
+        "title": "뮤즈 이브 T17 · 옷 갈아입기 뒷모습·로우앵글 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the velvet chaise back behind her carrying the lens height,\n\nshe is seen from a low angle below, the camera looking up at her, wearing only a black skirt, her bare back to the camera as she holds a black lace bra before the tall wardrobe, her hair falling over one shoulder,\n\narched back, eyes closed, lips parted in a moan, golden afternoon light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dangle above the marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T018",
+        "title": "뮤즈 이브 T18 · 옷 갈아입기 뒷모습·클로즈업 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the burgundy velvet cushions and closes at her knees, the silk sheets beneath her carrying the lens height,\n\nshe is framed in a close crop on her upper body and face, wearing only a black skirt, her bare back to the camera as she holds a black lace bra before the tall wardrobe, her hair falling over one shoulder,\n\nteasing smile, tongue touching her lower lip, warm firelight from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dig into the velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T019",
+        "title": "뮤즈 이브 T19 · 옷 갈아입기 뒷모습·삼사분면 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom above and one side, high three-quarter angle on a 50mm lens, the frame opens on the top of her hair and closes at her thighs, the velvet rug beneath her carrying the lens height,\n\nshe stands in a three-quarter angle, her body turned halfway toward the camera, wearing only a black skirt, her bare back to the camera as she holds a black lace bra before the tall wardrobe, her hair falling over one shoulder,\n\nhead tilted back, throat exposed, lips parted in a soft cry, soft light through the tall curtains, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer knees press into the silk mattress. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T020",
+        "title": "뮤즈 이브 T20 · 옷 갈아입기 뒷모습·거울 앞 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the gilded mirror edge beside her carrying the lens height,\n\nshe stands before the tall gilded mirror, her reflection caught in the glass, wearing only a black skirt, her bare back to the camera as she holds a black lace bra before the tall wardrobe, her hair falling over one shoulder,\n\ncool annoyed blush with half-lidded eyes, warm lamplight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet press into the polished marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T021",
+        "title": "뮤즈 이브 T21 · 정원 분수·어깨 너머 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nstraight on, frontal close shot on an 85mm lens, the frame opens on the top of her hair and closes at her hips, the white plaster wall behind her carrying the lens height,\n\nshe turns her back to the camera and looks back over her shoulder, wearing tight black shorts and a white shirt, seated at the edge of the garden fountain, her back to the camera, clear water sparkling around her,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet rest on the burgundy velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T022",
+        "title": "뮤즈 이브 T22 · 정원 분수·로우앵글 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the polished marble floor beneath her carrying the lens height,\n\nshe is seen from a low angle below, the camera looking up at her, wearing tight black shorts and a white shirt, seated at the edge of the garden fountain, her back to the camera, clear water sparkling around her,\n\nbreathless smile, cheeks flushed, warm light from the chandelier, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer toes curl against the silk sheets. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T023",
+        "title": "뮤즈 이브 T23 · 정원 분수·클로즈업 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the garden terrace balustrade behind her carrying the lens height,\n\nshe is framed in a close crop on her upper body and face, wearing tight black shorts and a white shirt, seated at the edge of the garden fountain, her back to the camera, clear water sparkling around her,\n\neyes squeezed shut, mouth open in a silent moan, golden afternoon light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dangle above the marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T024",
+        "title": "뮤즈 이브 T24 · 정원 분수·삼사분면 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the marble fireplace edge beside her carrying the lens height,\n\nshe stands in a three-quarter angle, her body turned halfway toward the camera, wearing tight black shorts and a white shirt, seated at the edge of the garden fountain, her back to the camera, clear water sparkling around her,\n\nbiting her lower lip, eyes locked on the camera, warm firelight from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dig into the velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T025",
+        "title": "뮤즈 이브 T25 · 정원 분수·거울 앞 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the dark wooden desk beside her carrying the lens height,\n\nshe stands before the tall gilded mirror, her reflection caught in the glass, wearing tight black shorts and a white shirt, seated at the edge of the garden fountain, her back to the camera, clear water sparkling around her,\n\noverwhelmed expression, head thrown back, mouth open, soft light through the tall curtains, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer knees press into the silk mattress. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T026",
+        "title": "뮤즈 이브 T26 · 얼굴 클로즈업·어깨 너머 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom behind and below, low rear angle on a 35mm lens, the frame opens on her calves and closes at her shoulders, the black lacquered piano behind her carrying the lens height,\n\nshe turns her back to the camera and looks back over her shoulder, wearing a black velvet dress, her flushed face filling the frame, a tall wine glass held in the foreground half-covering the lens,\n\nsultry half-lidded gaze and soft parted lips, warm lamplight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet press into the polished marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T027",
+        "title": "뮤즈 이브 T27 · 얼굴 클로즈업·로우앵글 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the tall library curtain edge behind her carrying the lens height,\n\nshe is seen from a low angle below, the camera looking up at her, wearing a black velvet dress, her flushed face filling the frame, a tall wine glass held in the foreground half-covering the lens,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet rest on the burgundy velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T028",
+        "title": "뮤즈 이브 T28 · 얼굴 클로즈업·클로즈업 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom below at a steep low angle on a 24mm lens, the frame opens on her bare feet and closes at her chest, the carved bedpost behind her carrying the lens height,\n\nshe is framed in a close crop on her upper body and face, wearing a black velvet dress, her flushed face filling the frame, a tall wine glass held in the foreground half-covering the lens,\n\na lazy smile with half-lidded eyes, warm light from the chandelier, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer toes curl against the silk sheets. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T029",
+        "title": "뮤즈 이브 T29 · 얼굴 클로즈업·삼사분면 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the velvet chaise back behind her carrying the lens height,\n\nshe stands in a three-quarter angle, her body turned halfway toward the camera, wearing a black velvet dress, her flushed face filling the frame, a tall wine glass held in the foreground half-covering the lens,\n\narched back, eyes closed, lips parted in a moan, golden afternoon light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dangle above the marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T030",
+        "title": "뮤즈 이브 T30 · 얼굴 클로즈업·거울 앞 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the burgundy velvet cushions and closes at her knees, the silk sheets beneath her carrying the lens height,\n\nshe stands before the tall gilded mirror, her reflection caught in the glass, wearing a black velvet dress, her flushed face filling the frame, a tall wine glass held in the foreground half-covering the lens,\n\nteasing smile, tongue touching her lower lip, warm firelight from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dig into the velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T031",
+        "title": "뮤즈 이브 T31 · 거울 가리기·어깨 너머 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom above and one side, high three-quarter angle on a 50mm lens, the frame opens on the top of her hair and closes at her thighs, the velvet rug beneath her carrying the lens height,\n\nshe turns her back to the camera and looks back over her shoulder, a tall gilded mirror held vertically before her bare body, one finger pressed to her lips, a black lace mask on her face,\n\nhead tilted back, throat exposed, lips parted in a soft cry, soft light through the tall curtains, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer knees press into the silk mattress. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T032",
+        "title": "뮤즈 이브 T32 · 거울 가리기·로우앵글 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the gilded mirror edge beside her carrying the lens height,\n\nshe is seen from a low angle below, the camera looking up at her, a tall gilded mirror held vertically before her bare body, one finger pressed to her lips, a black lace mask on her face,\n\ncool annoyed blush with half-lidded eyes, warm lamplight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet press into the polished marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T033",
+        "title": "뮤즈 이브 T33 · 거울 가리기·클로즈업 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nstraight on, frontal close shot on an 85mm lens, the frame opens on the top of her hair and closes at her hips, the white plaster wall behind her carrying the lens height,\n\nshe is framed in a close crop on her upper body and face, a tall gilded mirror held vertically before her bare body, one finger pressed to her lips, a black lace mask on her face,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet rest on the burgundy velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T034",
+        "title": "뮤즈 이브 T34 · 거울 가리기·삼사분면 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the polished marble floor beneath her carrying the lens height,\n\nshe stands in a three-quarter angle, her body turned halfway toward the camera, a tall gilded mirror held vertically before her bare body, one finger pressed to her lips, a black lace mask on her face,\n\nbreathless smile, cheeks flushed, warm light from the chandelier, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer toes curl against the silk sheets. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T035",
+        "title": "뮤즈 이브 T35 · 거울 가리기·거울 앞 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the garden terrace balustrade behind her carrying the lens height,\n\nshe stands before the tall gilded mirror, her reflection caught in the glass, a tall gilded mirror held vertically before her bare body, one finger pressed to her lips, a black lace mask on her face,\n\neyes squeezed shut, mouth open in a silent moan, golden afternoon light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dangle above the marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T036",
+        "title": "뮤즈 이브 T36 · 테라스 란제리·어깨 너머 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the marble fireplace edge beside her carrying the lens height,\n\nshe turns her back to the camera and looks back over her shoulder, wearing a black bikini top, reclining on the terrace lounger with her knees raised and her bare feet toward the camera, both hands covering her lower body,\n\nbiting her lower lip, eyes locked on the camera, warm firelight from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dig into the velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T037",
+        "title": "뮤즈 이브 T37 · 테라스 란제리·로우앵글 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the dark wooden desk beside her carrying the lens height,\n\nshe is seen from a low angle below, the camera looking up at her, wearing a black bikini top, reclining on the terrace lounger with her knees raised and her bare feet toward the camera, both hands covering her lower body,\n\noverwhelmed expression, head thrown back, mouth open, soft light through the tall curtains, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer knees press into the silk mattress. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T038",
+        "title": "뮤즈 이브 T38 · 테라스 란제리·클로즈업 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom behind and below, low rear angle on a 35mm lens, the frame opens on her calves and closes at her shoulders, the black lacquered piano behind her carrying the lens height,\n\nshe is framed in a close crop on her upper body and face, wearing a black bikini top, reclining on the terrace lounger with her knees raised and her bare feet toward the camera, both hands covering her lower body,\n\nsultry half-lidded gaze and soft parted lips, warm lamplight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet press into the polished marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T039",
+        "title": "뮤즈 이브 T39 · 테라스 란제리·삼사분면 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the tall library curtain edge behind her carrying the lens height,\n\nshe stands in a three-quarter angle, her body turned halfway toward the camera, wearing a black bikini top, reclining on the terrace lounger with her knees raised and her bare feet toward the camera, both hands covering her lower body,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet rest on the burgundy velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T040",
+        "title": "뮤즈 이브 T40 · 테라스 란제리·거울 앞 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom below at a steep low angle on a 24mm lens, the frame opens on her bare feet and closes at her chest, the carved bedpost behind her carrying the lens height,\n\nshe stands before the tall gilded mirror, her reflection caught in the glass, wearing a black bikini top, reclining on the terrace lounger with her knees raised and her bare feet toward the camera, both hands covering her lower body,\n\na lazy smile with half-lidded eyes, warm light from the chandelier, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer toes curl against the silk sheets. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T041",
+        "title": "뮤즈 이브 T41 · 책으로 가리기·어깨 너머 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the velvet chaise back behind her carrying the lens height,\n\nshe turns her back to the camera and looks back over her shoulder, wearing a black lace bra under an open white shirt, reclining with one arm behind her head, a thick leather-bound book held over her lower body,\n\narched back, eyes closed, lips parted in a moan, golden afternoon light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dangle above the marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T042",
+        "title": "뮤즈 이브 T42 · 책으로 가리기·로우앵글 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the burgundy velvet cushions and closes at her knees, the silk sheets beneath her carrying the lens height,\n\nshe is seen from a low angle below, the camera looking up at her, wearing a black lace bra under an open white shirt, reclining with one arm behind her head, a thick leather-bound book held over her lower body,\n\nteasing smile, tongue touching her lower lip, warm firelight from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dig into the velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T043",
+        "title": "뮤즈 이브 T43 · 책으로 가리기·클로즈업 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom above and one side, high three-quarter angle on a 50mm lens, the frame opens on the top of her hair and closes at her thighs, the velvet rug beneath her carrying the lens height,\n\nshe is framed in a close crop on her upper body and face, wearing a black lace bra under an open white shirt, reclining with one arm behind her head, a thick leather-bound book held over her lower body,\n\nhead tilted back, throat exposed, lips parted in a soft cry, soft light through the tall curtains, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer knees press into the silk mattress. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T044",
+        "title": "뮤즈 이브 T44 · 책으로 가리기·삼사분면 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the gilded mirror edge beside her carrying the lens height,\n\nshe stands in a three-quarter angle, her body turned halfway toward the camera, wearing a black lace bra under an open white shirt, reclining with one arm behind her head, a thick leather-bound book held over her lower body,\n\ncool annoyed blush with half-lidded eyes, warm lamplight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet press into the polished marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T045",
+        "title": "뮤즈 이브 T45 · 책으로 가리기·거울 앞 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nstraight on, frontal close shot on an 85mm lens, the frame opens on the top of her hair and closes at her hips, the white plaster wall behind her carrying the lens height,\n\nshe stands before the tall gilded mirror, her reflection caught in the glass, wearing a black lace bra under an open white shirt, reclining with one arm behind her head, a thick leather-bound book held over her lower body,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet rest on the burgundy velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T046",
+        "title": "뮤즈 이브 T46 · 팔로 가리기 비키니·어깨 너머 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the polished marble floor beneath her carrying the lens height,\n\nshe turns her back to the camera and looks back over her shoulder, wearing a black bikini top, her arms crossed tightly over her chest as she holds the bikini top in place, clear water droplets on her bare skin,\n\nbreathless smile, cheeks flushed, warm light from the chandelier, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer toes curl against the silk sheets. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T047",
+        "title": "뮤즈 이브 T47 · 팔로 가리기 비키니·로우앵글 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the garden terrace balustrade behind her carrying the lens height,\n\nshe is seen from a low angle below, the camera looking up at her, wearing a black bikini top, her arms crossed tightly over her chest as she holds the bikini top in place, clear water droplets on her bare skin,\n\neyes squeezed shut, mouth open in a silent moan, golden afternoon light, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dangle above the marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T048",
+        "title": "뮤즈 이브 T48 · 팔로 가리기 비키니·클로즈업 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the marble fireplace edge beside her carrying the lens height,\n\nshe is framed in a close crop on her upper body and face, wearing a black bikini top, her arms crossed tightly over her chest as she holds the bikini top in place, clear water droplets on her bare skin,\n\nbiting her lower lip, eyes locked on the camera, warm firelight from the hearth, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet dig into the velvet rug. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T049",
+        "title": "뮤즈 이브 T49 · 팔로 가리기 비키니·삼사분면 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the dark wooden desk beside her carrying the lens height,\n\nshe stands in a three-quarter angle, her body turned halfway toward the camera, wearing a black bikini top, her arms crossed tightly over her chest as she holds the bikini top in place, clear water droplets on her bare skin,\n\noverwhelmed expression, head thrown back, mouth open, soft light through the tall curtains, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer knees press into the silk mattress. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
+      },
+      {
+        "id": "MU-EVE-T050",
+        "title": "뮤즈 이브 T50 · 팔로 가리기 비키니·거울 앞 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3 (832×1248)",
+        "category": "티징",
+        "tags": [
+          "EVE",
+          "로판웹툰체",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "@irt_5433, irt_5433 style, soft rofan manhwa illustration, delicate cel shading, luminous anime eyes, Eve,\n\nA 27-year-old sultry, self-possessed woman with deep burgundy waves, sharp almond-shaped amber eyes, a black velvet choker, delicate collarbones and a slim graceful figure with a large bust on a slender frame, a slim narrow waist, slim narrow hips and long lean legs,\n\nfrom behind and below, low rear angle on a 35mm lens, the frame opens on her calves and closes at her shoulders, the black lacquered piano behind her carrying the lens height,\n\nshe stands before the tall gilded mirror, her reflection caught in the glass, wearing a black bikini top, her arms crossed tightly over her chest as she holds the bikini top in place, clear water droplets on her bare skin,\n\nsultry half-lidded gaze and soft parted lips, warm lamplight, soft rofan manhwa rendering with warm gradient tones, clean expressive linework.\n\nHer bare feet press into the polished marble floor. Soft rofan manhwa rendering with warm gradient tones, clean expressive linework."
       }
     ]
   }
