@@ -1,7 +1,8 @@
-// 뮤즈 전용 공간 카탈로그 — 반실사 SERA/RIN/SENA 각 150장(1·2차) + 예쁜선화 NOA 150장(3차) + VERA 100장(19금) + 티징 50장(4차 배치).
+// 뮤즈 전용 공간 카탈로그 — 반실사 SERA/RIN/SENA 각 150장(1·2차) + 예쁜선화 NOA 150장(3차) + VERA 150장(4차) + KIRA 100장(19금) + 티징 50장(5차 배치).
 // 기존 카탈로그와 분리된 네임스페이스(MUSE_PROMPT_CATALOG)로 관리한다.
 // ID 규칙: MU-<MODEL>-001~100 (19금), MU-<MODEL>-T001~050 (티징, TEASE 태그). 태그에는 L4/L5/L6 중 하나를 정확히 하나씩 단다.
-// 예쁜선화는 3색 엄격 제한(검정·흰색·시그니처 1색만; VERA는 에메랄드그린). LoRA 0.9 = CHECKPOINT §3 실측 범위(마스터피스 0.8~1.0, 멜랑콜리 0.0~0.3 권장).
+// 예쁜선화는 3색 엄격 제한(검정·흰색·시그니처 1색만; KIRA는 크림슨레드). LoRA 0.9 = CHECKPOINT §3 실측 범위(마스터피스 0.8~1.0, 멜랑콜리 0.0~0.3 권장).
+// KIRA DNA 정본: src/prompts-adult.js SR-PK01~58 (muse-space 브랜치, 로컬 클론 읽기 전용 확인).
 const MUSE_PROMPT_CATALOG = {
   "semireal": {
     "sera": [
@@ -11514,6 +11515,2308 @@ const MUSE_PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA neat elegant adult woman in her mid-20s with long straight pale hair, see-through bangs, vivid emerald-green eyes, emerald-green drop earrings and a thin silver chain necklace, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe kneels on the white rug wearing her long straight pale hair and both hands covering her bare chest, her arms crossed tightly over her chest, as she looks up with half-lidded eyes,\n\nsultry half-lidded gaze and soft parted lips, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and emerald-green color palette."
+      }
+    ],
+    "kira": [
+      {
+        "id": "MU-KIRA-001",
+        "title": "뮤즈 키라 01 · 거울 앞 자기만족 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe stands before the tall mirror wearing nothing, one hand sliding down her own stomach while the other cups her breast, her hips rocking slowly against her own touch,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-002",
+        "title": "뮤즈 키라 02 · 샤워 자위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe stands beneath the shower head wearing nothing, clear water streaming down her bare body, one hand braced on the white tiles while the other moves between her thighs, her head tilted back under the spray,\n\na lazy smile with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-003",
+        "title": "뮤즈 키라 03 · 침대 위 자위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe lies on her back on the white bed wearing nothing, knees drawn up and falling open, one hand teasing her own breast while the other moves in a slow steady rhythm between her legs,\n\narched back, eyes closed, lips parted in a moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-004",
+        "title": "뮤즈 키라 04 · 소파 위 자위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom behind and below, low rear angle on a 35mm lens, the frame opens on her calves and closes at her shoulders, the black sofa back behind her carrying the lens height,\n\nshe reclines on the black leather sofa wearing nothing, one leg hooked over the armrest, her fingers moving in slow circles while her other hand grips the cushion,\n\nteasing smile, tongue touching her lower lip, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dig into the white rug. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-005",
+        "title": "뮤즈 키라 05 · 욕조 자위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe sinks into the white bath wearing nothing, clear water around her bare shoulders, one hand sliding under the water while her head rests back on the rim,\n\nhead tilted back, throat exposed, lips parted in a soft cry, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer knees press into the white mattress. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-006",
+        "title": "뮤즈 키라 06 · 창가 자위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom below at a steep low angle on a 24mm lens, the frame opens on her bare feet and closes at her chest, the white bed edge behind her carrying the lens height,\n\nshe kneels on the white window seat wearing nothing, one hand pressed to the glass while the other moves between her thighs,\n\ncool annoyed blush with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-007",
+        "title": "뮤즈 키라 07 · 의자 자위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe sits astride the black wooden chair wearing nothing, facing its back, her hands gripping the top rail as her hips roll in slow circles,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-008",
+        "title": "뮤즈 키라 08 · 바닥 자위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe lies on the white rug wearing nothing, one arm thrown over her eyes, her free hand moving steadily while her hips lift off the floor,\n\nbreathless smile, cheeks flushed, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-009",
+        "title": "뮤즈 키라 09 · 침대 엎드린 자위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom above and one side, high three-quarter angle on a 50mm lens, the frame opens on the top of her hair and closes at her thighs, the white rug beneath her carrying the lens height,\n\nshe lies face down on the white bed wearing nothing, a white pillow clutched to her chest, her hips grinding slowly against the mattress edge,\n\neyes squeezed shut, mouth open in a silent moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-010",
+        "title": "뮤즈 키라 10 · 드레싱룸 자위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe sits before the vanity mirror wearing nothing but black stockings, one leg propped on the stool, her fingers moving while she watches herself in the glass,\n\nbiting her lower lip, eyes locked on the camera, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dig into the white rug. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-011",
+        "title": "뮤즈 키라 11 · 수건 자위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nstraight on, frontal close shot on an 85mm lens, the frame opens on the top of her hair and closes at her hips, the white wall behind her carrying the lens height,\n\nshe sits on the white bed wrapped only in a loose white towel that has slipped open, one hand holding the towel to her chest while the other moves beneath it,\n\noverwhelmed expression, head thrown back, mouth open, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer knees press into the white mattress. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-012",
+        "title": "뮤즈 키라 12 · 베개 자위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe lies on her stomach hugging a white pillow wearing nothing, her hips pressing and rocking against the pillow in a slow rhythm,\n\nsultry half-lidded gaze and soft parted lips, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-013",
+        "title": "뮤즈 키라 13 · 욕실 거울 자위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe leans against the white bathroom sink wearing nothing, one hand gripping the counter while the other moves between her legs,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-014",
+        "title": "뮤즈 키라 14 · 침대 옆 자위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe kneels beside the white bed wearing nothing, elbows on the mattress, one hand moving between her thighs while her forehead rests on her folded arms,\n\na lazy smile with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-015",
+        "title": "뮤즈 키라 15 · 소파 등받이 자위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe kneels on the black sofa wearing nothing, facing the backrest, her hands gripping it while her hips rock against the cushion edge,\n\narched back, eyes closed, lips parted in a moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-016",
+        "title": "뮤즈 키라 16 · 책상 자위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom behind and below, low rear angle on a 35mm lens, the frame opens on her calves and closes at her shoulders, the black sofa back behind her carrying the lens height,\n\nshe sits on the edge of the white desk wearing nothing, legs dangling, one hand braced behind her while the other moves in a steady rhythm,\n\nteasing smile, tongue touching her lower lip, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dig into the white rug. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-017",
+        "title": "뮤즈 키라 17 · 침대 정상위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe lies on her back on the white bed wearing nothing while a man in a black shirt kneels between her legs, his hands holding her hips as he pushes into her in a slow deep rhythm, her legs wrapped around his waist,\n\nhead tilted back, throat exposed, lips parted in a soft cry, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer knees press into the white mattress. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-018",
+        "title": "뮤즈 키라 18 · 호텔 정상위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom below at a steep low angle on a 24mm lens, the frame opens on her bare feet and closes at her chest, the white bed edge behind her carrying the lens height,\n\nshe lies on the white bed wearing nothing while a man leans over her, one arm braced beside her head, his hips moving against hers as she arches her back and clutches his shoulders,\n\ncool annoyed blush with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-019",
+        "title": "뮤즈 키라 19 · 소파 정상위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe lies back on the black sofa wearing nothing while a man kneels between her thighs, his hands pinning her wrists to the cushions as he thrusts into her,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-020",
+        "title": "뮤즈 키라 20 · 바닥 정상위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe lies on the white rug wearing nothing while a man lies over her, their bodies pressed together, his hips rolling against hers as her fingers dig into his back,\n\nbreathless smile, cheeks flushed, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-021",
+        "title": "뮤즈 키라 21 · 욕조 정상위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom above and one side, high three-quarter angle on a 50mm lens, the frame opens on the top of her hair and closes at her thighs, the white rug beneath her carrying the lens height,\n\nshe lies back in the white bath wearing nothing, clear water lapping at her bare skin, while a man kneels between her legs and pushes into her under the water,\n\neyes squeezed shut, mouth open in a silent moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-022",
+        "title": "뮤즈 키라 22 · 침대 다리 올린 정상위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe lies on her back with her legs hooked over a man's shoulders wearing nothing, his hands gripping her ankles as he drives into her,\n\nbiting her lower lip, eyes locked on the camera, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dig into the white rug. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-023",
+        "title": "뮤즈 키라 23 · 책상 정상위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nstraight on, frontal close shot on an 85mm lens, the frame opens on the top of her hair and closes at her hips, the white wall behind her carrying the lens height,\n\nshe lies back on the white desk wearing nothing, a man standing between her legs, his hands holding her thighs as he thrusts into her,\n\noverwhelmed expression, head thrown back, mouth open, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer knees press into the white mattress. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-024",
+        "title": "뮤즈 키라 24 · 카펫 정상위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe lies on the white carpet wearing nothing while a man settles between her legs, his weight pressing her into the floor as their hips meet,\n\nsultry half-lidded gaze and soft parted lips, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-025",
+        "title": "뮤즈 키라 25 · 침대 이불 정상위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe lies half-buried in the tangled white sheets wearing nothing while a man moves over her, one hand tangled in her hair, his hips working in a steady rhythm,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-026",
+        "title": "뮤즈 키라 26 · 창가 정상위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe lies on the white window seat wearing nothing while a man kneels over her, his hands framing her face as he pushes into her,\n\na lazy smile with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-027",
+        "title": "뮤즈 키라 27 · 침대 느린 정상위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe lies on her back wearing nothing, a man moving over her in slow deep strokes, her hands sliding down his back as she lifts her hips to meet him,\n\narched back, eyes closed, lips parted in a moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-028",
+        "title": "뮤즈 키라 28 · 소파 팔걸이 정상위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom behind and below, low rear angle on a 35mm lens, the frame opens on her calves and closes at her shoulders, the black sofa back behind her carrying the lens height,\n\nshe lies across the black sofa arm wearing nothing while a man stands between her legs, his hands on her waist as he thrusts into her,\n\nteasing smile, tongue touching her lower lip, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dig into the white rug. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-029",
+        "title": "뮤즈 키라 29 · 기승위 침대 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe rides on top of a man lying on the white bed wearing nothing, her hands braced on his chest, her hips rolling in slow circles as she takes him deep,\n\nhead tilted back, throat exposed, lips parted in a soft cry, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer knees press into the white mattress. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-030",
+        "title": "뮤즈 키라 30 · 기승위 소파 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom below at a steep low angle on a 24mm lens, the frame opens on her bare feet and closes at her chest, the white bed edge behind her carrying the lens height,\n\nshe straddles a man seated on the black sofa wearing nothing, her knees on either side of his hips, her hands gripping the backrest as she bounces gently,\n\ncool annoyed blush with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-031",
+        "title": "뮤즈 키라 31 · 기승위 의자 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe rides a man seated on the black wooden chair wearing nothing, her arms around his neck, her hips grinding against him,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-032",
+        "title": "뮤즈 키라 32 · 기승위 역방향 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe rides a man lying on the white bed facing away from him wearing nothing, her hands on his shins, her hips moving in a slow steady rhythm,\n\nbreathless smile, cheeks flushed, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-033",
+        "title": "뮤즈 키라 33 · 기승위 욕조 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom above and one side, high three-quarter angle on a 50mm lens, the frame opens on the top of her hair and closes at her thighs, the white rug beneath her carrying the lens height,\n\nshe straddles a man reclining in the white bath wearing nothing, clear water splashing around them, her hands on his shoulders as she rides him,\n\neyes squeezed shut, mouth open in a silent moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-034",
+        "title": "뮤즈 키라 34 · 기승위 바닥 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe rides a man lying on the white rug wearing nothing, her hair falling forward over her shoulders, her hips rolling as she leans down to kiss him,\n\nbiting her lower lip, eyes locked on the camera, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dig into the white rug. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-035",
+        "title": "뮤즈 키라 35 · 기승위 침대 머리 젖힘 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nstraight on, frontal close shot on an 85mm lens, the frame opens on the top of her hair and closes at her hips, the white wall behind her carrying the lens height,\n\nshe rides a man on the white bed wearing nothing, her head thrown back, her hands tangled in her own hair as her hips move in a fast rhythm,\n\noverwhelmed expression, head thrown back, mouth open, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer knees press into the white mattress. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-036",
+        "title": "뮤즈 키라 36 · 기승위 소파 팔걸이 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe straddles a man on the black sofa wearing nothing, one hand on the armrest for balance, her hips grinding slowly against him,\n\nsultry half-lidded gaze and soft parted lips, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-037",
+        "title": "뮤즈 키라 37 · 기승위 창가 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe rides a man seated on the white window seat wearing nothing, her hands pressed to the glass as she moves,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-038",
+        "title": "뮤즈 키라 38 · 기승위 느린 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe rides a man lying on the white bed wearing nothing, moving in slow deep circles, her hands sliding down her own stomach,\n\na lazy smile with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-039",
+        "title": "뮤즈 키라 39 · 기승위 카운터 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe rides a man seated on the white kitchen counter wearing nothing, her hands on his shoulders, her hips rolling as the counter shakes beneath them,\n\narched back, eyes closed, lips parted in a moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-040",
+        "title": "뮤즈 키라 40 · 기승위 의자 뒤 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom behind and below, low rear angle on a 35mm lens, the frame opens on her calves and closes at her shoulders, the black sofa back behind her carrying the lens height,\n\nshe rides a man seated in the black armchair wearing nothing, her back to his chest, his hands on her waist guiding her hips,\n\nteasing smile, tongue touching her lower lip, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dig into the white rug. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-041",
+        "title": "뮤즈 키라 41 · 후배위 침대 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe kneels on all fours on the white bed wearing nothing, a man kneeling behind her, his hands gripping her hips as he thrusts into her from behind,\n\nhead tilted back, throat exposed, lips parted in a soft cry, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer knees press into the white mattress. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-042",
+        "title": "뮤즈 키라 42 · 후배위 소파 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom below at a steep low angle on a 24mm lens, the frame opens on her bare feet and closes at her chest, the white bed edge behind her carrying the lens height,\n\nshe kneels on the black sofa wearing nothing, elbows on the backrest, a man standing behind her, his hands on her waist as he drives into her,\n\ncool annoyed blush with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-043",
+        "title": "뮤즈 키라 43 · 후배위 책상 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe bends over the white desk wearing nothing, her hands flat on its surface, a man behind her holding her hips as he pushes into her,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-044",
+        "title": "뮤즈 키라 44 · 후배위 벽 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe stands bent over against the white wall wearing nothing, her palms flat on the plaster, a man behind her with one hand on her hip as he thrusts into her,\n\nbreathless smile, cheeks flushed, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-045",
+        "title": "뮤즈 키라 45 · 후배위 욕실 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom above and one side, high three-quarter angle on a 50mm lens, the frame opens on the top of her hair and closes at her thighs, the white rug beneath her carrying the lens height,\n\nshe kneels on the white bathroom tiles wearing nothing, hands braced on the tub edge, a man kneeling behind her as he moves in a steady rhythm,\n\neyes squeezed shut, mouth open in a silent moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-046",
+        "title": "뮤즈 키라 46 · 후배위 침대 머리 숙임 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe kneels on the white bed wearing nothing, her upper body pressed flat to the mattress, a man behind her gripping her hips as he drives deep,\n\nbiting her lower lip, eyes locked on the camera, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dig into the white rug. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-047",
+        "title": "뮤즈 키라 47 · 후배위 거울 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nstraight on, frontal close shot on an 85mm lens, the frame opens on the top of her hair and closes at her hips, the white wall behind her carrying the lens height,\n\nshe kneels before the tall mirror wearing nothing, a man behind her, their reflections caught in the glass as he thrusts into her from behind,\n\noverwhelmed expression, head thrown back, mouth open, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer knees press into the white mattress. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-048",
+        "title": "뮤즈 키라 48 · 후배위 소파 등받이 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe leans over the black sofa back wearing nothing, a man standing behind her, his hands holding her waist as he pushes into her,\n\nsultry half-lidded gaze and soft parted lips, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-049",
+        "title": "뮤즈 키라 49 · 후배위 바닥 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe kneels on the white rug wearing nothing, a man kneeling behind her, one hand on her lower back as he moves against her,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-050",
+        "title": "뮤즈 키라 50 · 후배위 창가 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe bends over the white window sill wearing nothing, a man behind her as he thrusts into her,\n\na lazy smile with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-051",
+        "title": "뮤즈 키라 51 · 후배위 카운터 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe bends over the white kitchen counter wearing nothing, a man behind her, her hands gripping the counter edge as he thrusts into her,\n\narched back, eyes closed, lips parted in a moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-052",
+        "title": "뮤즈 키라 52 · 후배위 침대 모서리 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom behind and below, low rear angle on a 35mm lens, the frame opens on her calves and closes at her shoulders, the black sofa back behind her carrying the lens height,\n\nshe kneels at the edge of the white bed wearing nothing, her upper body hanging over the side, a man standing behind her holding her hips,\n\nteasing smile, tongue touching her lower lip, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dig into the white rug. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-053",
+        "title": "뮤즈 키라 53 · 서서 벽 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe stands pinned against the white wall wearing nothing, one leg hooked around a man's waist, his hands holding her thighs as he thrusts into her,\n\nhead tilted back, throat exposed, lips parted in a soft cry, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer knees press into the white mattress. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-054",
+        "title": "뮤즈 키라 54 · 서서 안아올림 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom below at a steep low angle on a 24mm lens, the frame opens on her bare feet and closes at her chest, the white bed edge behind her carrying the lens height,\n\nshe is lifted off the floor in a man's arms wearing nothing, her legs wrapped around his waist, his hands under her thighs as he moves against her,\n\ncool annoyed blush with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-055",
+        "title": "뮤즈 키라 55 · 서서 뒤에서 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe stands facing the white wall wearing nothing, a man pressed behind her, one hand flat on the wall beside her head as he pushes into her from behind,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-056",
+        "title": "뮤즈 키라 56 · 서서 거울 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe stands before the mirror wearing nothing, a man behind her with his hands on her hips, their reflections meeting as he thrusts into her,\n\nbreathless smile, cheeks flushed, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-057",
+        "title": "뮤즈 키라 57 · 서서 샤워 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom above and one side, high three-quarter angle on a 50mm lens, the frame opens on the top of her hair and closes at her thighs, the white rug beneath her carrying the lens height,\n\nshe stands under the shower wearing nothing, a man pressed against her back, clear water running down their bodies as he moves behind her,\n\neyes squeezed shut, mouth open in a silent moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-058",
+        "title": "뮤즈 키라 58 · 서서 문 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe stands with her back to the white door wearing nothing, a man pinning her there, his hands on her wrists above her head as he pushes into her,\n\nbiting her lower lip, eyes locked on the camera, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dig into the white rug. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-059",
+        "title": "뮤즈 키라 59 · 서서 침대 모서리 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nstraight on, frontal close shot on an 85mm lens, the frame opens on the top of her hair and closes at her hips, the white wall behind her carrying the lens height,\n\nshe stands at the white bed's edge wearing nothing, bent forward with her hands on the mattress, a man behind her holding her hips,\n\noverwhelmed expression, head thrown back, mouth open, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer knees press into the white mattress. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-060",
+        "title": "뮤즈 키라 60 · 서서 주방 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe stands at the white kitchen counter wearing nothing, a man behind her, her hands gripping the counter edge as he thrusts into her from behind,\n\nsultry half-lidded gaze and soft parted lips, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-061",
+        "title": "뮤즈 키라 61 · 서서 발코니 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe stands on the white balcony wearing nothing, a man behind her with his arms around her waist as he moves against her,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-062",
+        "title": "뮤즈 키라 62 · 서서 복도 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe stands in the white hallway wearing nothing, a man pressing her against the wall, one hand over her mouth as he pushes into her,\n\na lazy smile with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-063",
+        "title": "뮤즈 키라 63 · 스푼 자세 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "스푼·옆 자세",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe lies on her side on the white bed wearing nothing, a man spooned behind her, his arm draped over her waist as he pushes into her in slow strokes,\n\narched back, eyes closed, lips parted in a moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-064",
+        "title": "뮤즈 키라 64 · 옆으로 누운 자세 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "스푼·옆 자세",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom behind and below, low rear angle on a 35mm lens, the frame opens on her calves and closes at her shoulders, the black sofa back behind her carrying the lens height,\n\nshe lies on her side wearing nothing, one leg lifted over a man's hip, his hand holding her thigh as he moves against her,\n\nteasing smile, tongue touching her lower lip, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dig into the white rug. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-065",
+        "title": "뮤즈 키라 65 · 소파 스푼 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "스푼·옆 자세",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe lies curled on the black sofa wearing nothing, a man behind her, his hand sliding over her hip as he pushes into her from behind,\n\nhead tilted back, throat exposed, lips parted in a soft cry, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer knees press into the white mattress. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-066",
+        "title": "뮤즈 키라 66 · 침대 옆 자세 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "스푼·옆 자세",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom below at a steep low angle on a 24mm lens, the frame opens on her bare feet and closes at her chest, the white bed edge behind her carrying the lens height,\n\nshe lies on her side with her back to a man wearing nothing, his chest pressed to her back, his hips moving in slow deep strokes,\n\ncool annoyed blush with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-067",
+        "title": "뮤즈 키라 67 · 욕조 옆 자세 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "스푼·옆 자세",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe lies on her side in the white bath wearing nothing, a man behind her in the clear water, his arm around her waist as he moves against her,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-068",
+        "title": "뮤즈 키라 68 · 침대 다리 걸친 옆 자세 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "스푼·옆 자세",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe lies on her side wearing nothing, her top leg draped over a man's waist, his hand on her ankle as he moves against her,\n\nbreathless smile, cheeks flushed, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-069",
+        "title": "뮤즈 키라 69 · 무릎 꿇은 오랄 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "오랄",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "오랄암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom above and one side, high three-quarter angle on a 50mm lens, the frame opens on the top of her hair and closes at her thighs, the white rug beneath her carrying the lens height,\n\nshe kneels before a seated man wearing nothing, her hands on his thighs, her mouth taking him in slow deep movements while she looks up at him,\n\neyes squeezed shut, mouth open in a silent moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-070",
+        "title": "뮤즈 키라 70 · 침대 오랄 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "오랄",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "오랄암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe kneels on the white bed wearing nothing, a man lying back before her, her head moving over him in a steady rhythm, one hand gripping the base,\n\nbiting her lower lip, eyes locked on the camera, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dig into the white rug. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-071",
+        "title": "뮤즈 키라 71 · 서서 오랄 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "오랄",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "오랄암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nstraight on, frontal close shot on an 85mm lens, the frame opens on the top of her hair and closes at her hips, the white wall behind her carrying the lens height,\n\nshe kneels on the white floor wearing nothing, a man standing before her, her hands on his hips as she takes him into her mouth,\n\noverwhelmed expression, head thrown back, mouth open, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer knees press into the white mattress. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-072",
+        "title": "뮤즈 키라 72 · 옆 누운 오랄 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "오랄",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "오랄암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe lies on her side on the white bed wearing nothing, a man kneeling beside her, her mouth working over him while her free hand strokes his thigh,\n\nsultry half-lidded gaze and soft parted lips, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-073",
+        "title": "뮤즈 키라 73 · 무릎 꿇고 뒤에서 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "오랄",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "오랄암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe kneels on the white bed wearing nothing, a man behind her, his hand in her hair as he guides her head down over him,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-074",
+        "title": "뮤즈 키라 74 · 소파 오랄 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "오랄",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "오랄암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe kneels between a seated man's legs on the black sofa wearing nothing, her hands on his knees, her mouth moving over him in a slow rhythm,\n\na lazy smile with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-075",
+        "title": "뮤즈 키라 75 · 남자 둘 침대 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe lies on the white bed wearing nothing between two men, one kissing her neck while the other moves between her legs, her hands gripping the white sheets,\n\narched back, eyes closed, lips parted in a moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-076",
+        "title": "뮤즈 키라 76 · 남자 둘 소파 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom behind and below, low rear angle on a 35mm lens, the frame opens on her calves and closes at her shoulders, the black sofa back behind her carrying the lens height,\n\nshe kneels on the black sofa wearing nothing between two men, one behind her thrusting into her while the other stands before her, her mouth taking him in,\n\nteasing smile, tongue touching her lower lip, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dig into the white rug. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-077",
+        "title": "뮤즈 키라 77 · 남자 둘 샤워 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe stands under the shower wearing nothing between two men, clear water running down their bodies, one behind her and one kissing her chest,\n\nhead tilted back, throat exposed, lips parted in a soft cry, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer knees press into the white mattress. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-078",
+        "title": "뮤즈 키라 78 · 남자 둘 침대 동시 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom below at a steep low angle on a 24mm lens, the frame opens on her bare feet and closes at her chest, the white bed edge behind her carrying the lens height,\n\nshe lies on her back wearing nothing while one man pushes into her and another kneels beside her head, her hand wrapping around him as she takes him into her mouth,\n\ncool annoyed blush with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-079",
+        "title": "뮤즈 키라 79 · 남자 둘 거울 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe stands before the mirror wearing nothing between two men, one behind her holding her hips while the other kisses her throat,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-080",
+        "title": "뮤즈 키라 80 · 남자 둘 책상 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe bends over the white desk wearing nothing while one man thrusts into her from behind and another stands before her, her hands gripping the desk edge,\n\nbreathless smile, cheeks flushed, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-081",
+        "title": "뮤즈 키라 81 · 남자 둘 욕조 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom above and one side, high three-quarter angle on a 50mm lens, the frame opens on the top of her hair and closes at her thighs, the white rug beneath her carrying the lens height,\n\nshe reclines in the white bath wearing nothing between two men, one kissing her shoulder while the other's hands slide over her body under the clear water,\n\neyes squeezed shut, mouth open in a silent moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-082",
+        "title": "뮤즈 키라 82 · 남자 둘 침대 기승위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe rides one man lying on the white bed wearing nothing while another kneels behind her, his hands on her waist as he pushes into her from behind,\n\nbiting her lower lip, eyes locked on the camera, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dig into the white rug. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-083",
+        "title": "뮤즈 키라 83 · 남자 둘 서서 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nstraight on, frontal close shot on an 85mm lens, the frame opens on the top of her hair and closes at her hips, the white wall behind her carrying the lens height,\n\nshe stands between two men wearing nothing, one pressed to her front and one to her back, their hands roaming over her bare skin,\n\noverwhelmed expression, head thrown back, mouth open, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer knees press into the white mattress. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-084",
+        "title": "뮤즈 키라 84 · 남자 둘 바닥 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe lies on the white rug wearing nothing between two men, one moving over her while the other kneels beside her, her hand stroking him,\n\nsultry half-lidded gaze and soft parted lips, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-085",
+        "title": "뮤즈 키라 85 · 남자 셋 침대 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "단체·세 명 이상",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe lies on the white bed wearing nothing surrounded by three men, one moving between her legs, one kissing her chest, one guiding her hand to him,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-086",
+        "title": "뮤즈 키라 86 · 남자 셋 소파 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "단체·세 명 이상",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe kneels on the black sofa wearing nothing among three men, one behind her, one before her mouth, one holding her hand to his chest,\n\na lazy smile with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-087",
+        "title": "뮤즈 키라 87 · 남자 셋 방 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "단체·세 명 이상",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe stands in the white room wearing nothing surrounded by three men in black shirts, hands on her bare body from every side, her head thrown back,\n\narched back, eyes closed, lips parted in a moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-088",
+        "title": "뮤즈 키라 88 · 남자 셋 욕실 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "단체·세 명 이상",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom behind and below, low rear angle on a 35mm lens, the frame opens on her calves and closes at her shoulders, the black sofa back behind her carrying the lens height,\n\nshe kneels on the white bathroom tiles wearing nothing among three men, steam around them, one behind her while the others crowd close,\n\nteasing smile, tongue touching her lower lip, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dig into the white rug. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-089",
+        "title": "뮤즈 키라 89 · 남자 셋 침대 동시 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "단체·세 명 이상",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe lies on her back wearing nothing while three men take turns, one between her legs, one at her mouth, one caressing her breast,\n\nhead tilted back, throat exposed, lips parted in a soft cry, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer knees press into the white mattress. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-090",
+        "title": "뮤즈 키라 90 · 남자 셋 서서 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "단체·세 명 이상",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom below at a steep low angle on a 24mm lens, the frame opens on her bare feet and closes at her chest, the white bed edge behind her carrying the lens height,\n\nshe stands against the white wall wearing nothing surrounded by three men, one thrusting into her from behind while another kisses her throat,\n\ncool annoyed blush with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-091",
+        "title": "뮤즈 키라 91 · 란제리 유혹 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "유혹·란제리",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe leans against the white doorframe in a black lace bra and matching briefs, one strap slipped off her shoulder, her fingers toying with the clasp as she looks back,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-092",
+        "title": "뮤즈 키라 92 · 젖은 셔츠 유혹 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "유혹·란제리",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe stands in the white room wearing a soaked white shirt hanging open over a black satin bra, clear water dripping down her collarbone, one hand wringing the shirt hem,\n\nbreathless smile, cheeks flushed, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-093",
+        "title": "뮤즈 키라 93 · 침대 란제리 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "유혹·란제리",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom above and one side, high three-quarter angle on a 50mm lens, the frame opens on the top of her hair and closes at her thighs, the white rug beneath her carrying the lens height,\n\nshe lies on the white bed in a sheer black babydoll, the hem ridden up her thighs, one hand sliding down her stomach as she arches her back,\n\neyes squeezed shut, mouth open in a silent moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-094",
+        "title": "뮤즈 키라 94 · 욕실 수건 유혹 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "유혹·란제리",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe stands in the white bathroom wrapped in a white towel that has slipped low on her hips, steam around her bare shoulders, one hand holding the towel in place,\n\nbiting her lower lip, eyes locked on the camera, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dig into the white rug. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-095",
+        "title": "뮤즈 키라 95 · 거울 란제리 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "유혹·란제리",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nstraight on, frontal close shot on an 85mm lens, the frame opens on the top of her hair and closes at her hips, the white wall behind her carrying the lens height,\n\nshe stands before the mirror in a black lace bodysuit, one leg propped on the stool, her hands smoothing the lace over her hips,\n\noverwhelmed expression, head thrown back, mouth open, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer knees press into the white mattress. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-096",
+        "title": "뮤즈 키라 96 · 소파 비키니 유혹 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "유혹·란제리",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe reclines on the black lounger in a glossy black strappy bikini, one string untied and draped down her arm, clear water droplets on her waist,\n\nsultry half-lidded gaze and soft parted lips, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-097",
+        "title": "뮤즈 키라 97 · 침실 슬립 유혹 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "유혹·란제리",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe sits on the edge of the white bed in a thin black silk slip dress, the strap fallen off one shoulder, her legs crossed as she leans toward the viewer,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-098",
+        "title": "뮤즈 키라 98 · 주방 앞치마 유혹 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "유혹·란제리",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe stands in the white kitchen wearing only a white apron over bare skin, the ties loose at her back, one hand holding a white cup as she looks over her shoulder,\n\na lazy smile with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-099",
+        "title": "뮤즈 키라 99 · 크림슨 란제리 유혹 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "유혹·란제리",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe lies on the white bed in a crimson-red lace bra and matching briefs, the bra strap slipped down her arm, one hand trailing down her stomach,\n\narched back, eyes closed, lips parted in a moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-100",
+        "title": "뮤즈 키라 100 · 크림슨 드레스 유혹 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "유혹·란제리",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom behind and below, low rear angle on a 35mm lens, the frame opens on her calves and closes at her shoulders, the black sofa back behind her carrying the lens height,\n\nshe stands in the white room in a crimson-red satin slip dress with a thigh-high slit, one hand lifting the hem as she looks over her shoulder,\n\nteasing smile, tongue touching her lower lip, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dig into the white rug. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T001",
+        "title": "뮤즈 키라 T01 · 욕조 뒷모습·어깨 너머 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe turns her back to the camera and looks back over her shoulder, wearing a thin-strap black swimsuit, her bare back to the camera as she leans both arms on the rim of the white bathtub, clear water around her hips,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T002",
+        "title": "뮤즈 키라 T02 · 욕조 뒷모습·로우앵글 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe is seen from a low angle below, the camera looking up at her, wearing a thin-strap black swimsuit, her bare back to the camera as she leans both arms on the rim of the white bathtub, clear water around her hips,\n\nbreathless smile, cheeks flushed, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T003",
+        "title": "뮤즈 키라 T03 · 욕조 뒷모습·클로즈업 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom above and one side, high three-quarter angle on a 50mm lens, the frame opens on the top of her hair and closes at her thighs, the white rug beneath her carrying the lens height,\n\nshe is framed in a close crop on her upper body and face, wearing a thin-strap black swimsuit, her bare back to the camera as she leans both arms on the rim of the white bathtub, clear water around her hips,\n\neyes squeezed shut, mouth open in a silent moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T004",
+        "title": "뮤즈 키라 T04 · 욕조 뒷모습·삼사분면 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe stands in a three-quarter angle, her body turned halfway toward the camera, wearing a thin-strap black swimsuit, her bare back to the camera as she leans both arms on the rim of the white bathtub, clear water around her hips,\n\nbiting her lower lip, eyes locked on the camera, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dig into the white rug. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T005",
+        "title": "뮤즈 키라 T05 · 욕조 뒷모습·거울 앞 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nstraight on, frontal close shot on an 85mm lens, the frame opens on the top of her hair and closes at her hips, the white wall behind her carrying the lens height,\n\nshe stands before the tall mirror, her reflection caught in the glass, wearing a thin-strap black swimsuit, her bare back to the camera as she leans both arms on the rim of the white bathtub, clear water around her hips,\n\noverwhelmed expression, head thrown back, mouth open, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer knees press into the white mattress. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T006",
+        "title": "뮤즈 키라 T06 · 라텍스 뒷모습·어깨 너머 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe turns her back to the camera and looks back over her shoulder, wearing a glossy black latex bodysuit, her bare back to the camera, one hand resting on her hip,\n\nsultry half-lidded gaze and soft parted lips, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T007",
+        "title": "뮤즈 키라 T07 · 라텍스 뒷모습·로우앵글 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe is seen from a low angle below, the camera looking up at her, wearing a glossy black latex bodysuit, her bare back to the camera, one hand resting on her hip,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T008",
+        "title": "뮤즈 키라 T08 · 라텍스 뒷모습·클로즈업 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe is framed in a close crop on her upper body and face, wearing a glossy black latex bodysuit, her bare back to the camera, one hand resting on her hip,\n\na lazy smile with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T009",
+        "title": "뮤즈 키라 T09 · 라텍스 뒷모습·삼사분면 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe stands in a three-quarter angle, her body turned halfway toward the camera, wearing a glossy black latex bodysuit, her bare back to the camera, one hand resting on her hip,\n\narched back, eyes closed, lips parted in a moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T010",
+        "title": "뮤즈 키라 T10 · 라텍스 뒷모습·거울 앞 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom behind and below, low rear angle on a 35mm lens, the frame opens on her calves and closes at her shoulders, the black sofa back behind her carrying the lens height,\n\nshe stands before the tall mirror, her reflection caught in the glass, wearing a glossy black latex bodysuit, her bare back to the camera, one hand resting on her hip,\n\nteasing smile, tongue touching her lower lip, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dig into the white rug. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T011",
+        "title": "뮤즈 키라 T11 · 경기 수영복·어깨 너머 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe turns her back to the camera and looks back over her shoulder, wearing a glossy black one-piece swimsuit, one arm raised high above her head, clear water droplets on her bare shoulders,\n\nhead tilted back, throat exposed, lips parted in a soft cry, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer knees press into the white mattress. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T012",
+        "title": "뮤즈 키라 T12 · 경기 수영복·로우앵글 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom below at a steep low angle on a 24mm lens, the frame opens on her bare feet and closes at her chest, the white bed edge behind her carrying the lens height,\n\nshe is seen from a low angle below, the camera looking up at her, wearing a glossy black one-piece swimsuit, one arm raised high above her head, clear water droplets on her bare shoulders,\n\ncool annoyed blush with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T013",
+        "title": "뮤즈 키라 T13 · 경기 수영복·클로즈업 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe is framed in a close crop on her upper body and face, wearing a glossy black one-piece swimsuit, one arm raised high above her head, clear water droplets on her bare shoulders,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T014",
+        "title": "뮤즈 키라 T14 · 경기 수영복·삼사분면 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe stands in a three-quarter angle, her body turned halfway toward the camera, wearing a glossy black one-piece swimsuit, one arm raised high above her head, clear water droplets on her bare shoulders,\n\nbreathless smile, cheeks flushed, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T015",
+        "title": "뮤즈 키라 T15 · 경기 수영복·거울 앞 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom above and one side, high three-quarter angle on a 50mm lens, the frame opens on the top of her hair and closes at her thighs, the white rug beneath her carrying the lens height,\n\nshe stands before the tall mirror, her reflection caught in the glass, wearing a glossy black one-piece swimsuit, one arm raised high above her head, clear water droplets on her bare shoulders,\n\neyes squeezed shut, mouth open in a silent moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T016",
+        "title": "뮤즈 키라 T16 · 옷 갈아입기 뒷모습·어깨 너머 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe turns her back to the camera and looks back over her shoulder, wearing only a black skirt, her bare back to the camera as she holds a black lace bra before the white closet, her hair falling over one shoulder,\n\nbiting her lower lip, eyes locked on the camera, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dig into the white rug. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T017",
+        "title": "뮤즈 키라 T17 · 옷 갈아입기 뒷모습·로우앵글 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nstraight on, frontal close shot on an 85mm lens, the frame opens on the top of her hair and closes at her hips, the white wall behind her carrying the lens height,\n\nshe is seen from a low angle below, the camera looking up at her, wearing only a black skirt, her bare back to the camera as she holds a black lace bra before the white closet, her hair falling over one shoulder,\n\noverwhelmed expression, head thrown back, mouth open, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer knees press into the white mattress. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T018",
+        "title": "뮤즈 키라 T18 · 옷 갈아입기 뒷모습·클로즈업 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe is framed in a close crop on her upper body and face, wearing only a black skirt, her bare back to the camera as she holds a black lace bra before the white closet, her hair falling over one shoulder,\n\nsultry half-lidded gaze and soft parted lips, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T019",
+        "title": "뮤즈 키라 T19 · 옷 갈아입기 뒷모습·삼사분면 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe stands in a three-quarter angle, her body turned halfway toward the camera, wearing only a black skirt, her bare back to the camera as she holds a black lace bra before the white closet, her hair falling over one shoulder,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T020",
+        "title": "뮤즈 키라 T20 · 옷 갈아입기 뒷모습·거울 앞 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe stands before the tall mirror, her reflection caught in the glass, wearing only a black skirt, her bare back to the camera as she holds a black lace bra before the white closet, her hair falling over one shoulder,\n\na lazy smile with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T021",
+        "title": "뮤즈 키라 T21 · 자전거 뒷모습·어깨 너머 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe turns her back to the camera and looks back over her shoulder, wearing tight black cycling shorts and a white shirt, seated on a black bicycle, her back to the camera,\n\narched back, eyes closed, lips parted in a moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T022",
+        "title": "뮤즈 키라 T22 · 자전거 뒷모습·로우앵글 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom behind and below, low rear angle on a 35mm lens, the frame opens on her calves and closes at her shoulders, the black sofa back behind her carrying the lens height,\n\nshe is seen from a low angle below, the camera looking up at her, wearing tight black cycling shorts and a white shirt, seated on a black bicycle, her back to the camera,\n\nteasing smile, tongue touching her lower lip, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dig into the white rug. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T023",
+        "title": "뮤즈 키라 T23 · 자전거 뒷모습·클로즈업 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe is framed in a close crop on her upper body and face, wearing tight black cycling shorts and a white shirt, seated on a black bicycle, her back to the camera,\n\nhead tilted back, throat exposed, lips parted in a soft cry, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer knees press into the white mattress. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T024",
+        "title": "뮤즈 키라 T24 · 자전거 뒷모습·삼사분면 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom below at a steep low angle on a 24mm lens, the frame opens on her bare feet and closes at her chest, the white bed edge behind her carrying the lens height,\n\nshe stands in a three-quarter angle, her body turned halfway toward the camera, wearing tight black cycling shorts and a white shirt, seated on a black bicycle, her back to the camera,\n\ncool annoyed blush with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T025",
+        "title": "뮤즈 키라 T25 · 자전거 뒷모습·거울 앞 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe stands before the tall mirror, her reflection caught in the glass, wearing tight black cycling shorts and a white shirt, seated on a black bicycle, her back to the camera,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T026",
+        "title": "뮤즈 키라 T26 · 얼굴 클로즈업·어깨 너머 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe turns her back to the camera and looks back over her shoulder, wearing a black top, her flushed face filling the frame, a black can held in the foreground half-covering the lens,\n\nbreathless smile, cheeks flushed, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T027",
+        "title": "뮤즈 키라 T27 · 얼굴 클로즈업·로우앵글 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom above and one side, high three-quarter angle on a 50mm lens, the frame opens on the top of her hair and closes at her thighs, the white rug beneath her carrying the lens height,\n\nshe is seen from a low angle below, the camera looking up at her, wearing a black top, her flushed face filling the frame, a black can held in the foreground half-covering the lens,\n\neyes squeezed shut, mouth open in a silent moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T028",
+        "title": "뮤즈 키라 T28 · 얼굴 클로즈업·클로즈업 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe is framed in a close crop on her upper body and face, wearing a black top, her flushed face filling the frame, a black can held in the foreground half-covering the lens,\n\nbiting her lower lip, eyes locked on the camera, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dig into the white rug. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T029",
+        "title": "뮤즈 키라 T29 · 얼굴 클로즈업·삼사분면 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nstraight on, frontal close shot on an 85mm lens, the frame opens on the top of her hair and closes at her hips, the white wall behind her carrying the lens height,\n\nshe stands in a three-quarter angle, her body turned halfway toward the camera, wearing a black top, her flushed face filling the frame, a black can held in the foreground half-covering the lens,\n\noverwhelmed expression, head thrown back, mouth open, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer knees press into the white mattress. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T030",
+        "title": "뮤즈 키라 T30 · 얼굴 클로즈업·거울 앞 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe stands before the tall mirror, her reflection caught in the glass, wearing a black top, her flushed face filling the frame, a black can held in the foreground half-covering the lens,\n\nsultry half-lidded gaze and soft parted lips, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T031",
+        "title": "뮤즈 키라 T31 · 서핑보드 가리기·어깨 너머 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe turns her back to the camera and looks back over her shoulder, a tall white surfboard held vertically before her bare body, one finger pressed to her lips, black sunglasses on her face,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T032",
+        "title": "뮤즈 키라 T32 · 서핑보드 가리기·로우앵글 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe is seen from a low angle below, the camera looking up at her, a tall white surfboard held vertically before her bare body, one finger pressed to her lips, black sunglasses on her face,\n\na lazy smile with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T033",
+        "title": "뮤즈 키라 T33 · 서핑보드 가리기·클로즈업 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe is framed in a close crop on her upper body and face, a tall white surfboard held vertically before her bare body, one finger pressed to her lips, black sunglasses on her face,\n\narched back, eyes closed, lips parted in a moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T034",
+        "title": "뮤즈 키라 T34 · 서핑보드 가리기·삼사분면 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom behind and below, low rear angle on a 35mm lens, the frame opens on her calves and closes at her shoulders, the black sofa back behind her carrying the lens height,\n\nshe stands in a three-quarter angle, her body turned halfway toward the camera, a tall white surfboard held vertically before her bare body, one finger pressed to her lips, black sunglasses on her face,\n\nteasing smile, tongue touching her lower lip, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dig into the white rug. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T035",
+        "title": "뮤즈 키라 T35 · 서핑보드 가리기·거울 앞 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe stands before the tall mirror, her reflection caught in the glass, a tall white surfboard held vertically before her bare body, one finger pressed to her lips, black sunglasses on her face,\n\nhead tilted back, throat exposed, lips parted in a soft cry, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer knees press into the white mattress. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T036",
+        "title": "뮤즈 키라 T36 · 라운저 비키니·어깨 너머 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom below at a steep low angle on a 24mm lens, the frame opens on her bare feet and closes at her chest, the white bed edge behind her carrying the lens height,\n\nshe turns her back to the camera and looks back over her shoulder, wearing a black bikini top, reclining on the white lounger with her knees raised and her bare feet toward the camera, both hands covering her lower body,\n\ncool annoyed blush with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T037",
+        "title": "뮤즈 키라 T37 · 라운저 비키니·로우앵글 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe is seen from a low angle below, the camera looking up at her, wearing a black bikini top, reclining on the white lounger with her knees raised and her bare feet toward the camera, both hands covering her lower body,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T038",
+        "title": "뮤즈 키라 T38 · 라운저 비키니·클로즈업 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe is framed in a close crop on her upper body and face, wearing a black bikini top, reclining on the white lounger with her knees raised and her bare feet toward the camera, both hands covering her lower body,\n\nbreathless smile, cheeks flushed, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T039",
+        "title": "뮤즈 키라 T39 · 라운저 비키니·삼사분면 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom above and one side, high three-quarter angle on a 50mm lens, the frame opens on the top of her hair and closes at her thighs, the white rug beneath her carrying the lens height,\n\nshe stands in a three-quarter angle, her body turned halfway toward the camera, wearing a black bikini top, reclining on the white lounger with her knees raised and her bare feet toward the camera, both hands covering her lower body,\n\neyes squeezed shut, mouth open in a silent moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T040",
+        "title": "뮤즈 키라 T40 · 라운저 비키니·거울 앞 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe stands before the tall mirror, her reflection caught in the glass, wearing a black bikini top, reclining on the white lounger with her knees raised and her bare feet toward the camera, both hands covering her lower body,\n\nbiting her lower lip, eyes locked on the camera, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dig into the white rug. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T041",
+        "title": "뮤즈 키라 T41 · 책으로 가리기·어깨 너머 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nstraight on, frontal close shot on an 85mm lens, the frame opens on the top of her hair and closes at her hips, the white wall behind her carrying the lens height,\n\nshe turns her back to the camera and looks back over her shoulder, wearing a black lace bra under an open white shirt, reclining with one arm behind her head, a thick black book held over her lower body,\n\noverwhelmed expression, head thrown back, mouth open, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer knees press into the white mattress. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T042",
+        "title": "뮤즈 키라 T42 · 책으로 가리기·로우앵글 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe is seen from a low angle below, the camera looking up at her, wearing a black lace bra under an open white shirt, reclining with one arm behind her head, a thick black book held over her lower body,\n\nsultry half-lidded gaze and soft parted lips, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T043",
+        "title": "뮤즈 키라 T43 · 책으로 가리기·클로즈업 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe is framed in a close crop on her upper body and face, wearing a black lace bra under an open white shirt, reclining with one arm behind her head, a thick black book held over her lower body,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T044",
+        "title": "뮤즈 키라 T44 · 책으로 가리기·삼사분면 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe stands in a three-quarter angle, her body turned halfway toward the camera, wearing a black lace bra under an open white shirt, reclining with one arm behind her head, a thick black book held over her lower body,\n\na lazy smile with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T045",
+        "title": "뮤즈 키라 T45 · 책으로 가리기·거울 앞 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe stands before the tall mirror, her reflection caught in the glass, wearing a black lace bra under an open white shirt, reclining with one arm behind her head, a thick black book held over her lower body,\n\narched back, eyes closed, lips parted in a moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T046",
+        "title": "뮤즈 키라 T46 · 팔로 가리기 비키니·어깨 너머 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom behind and below, low rear angle on a 35mm lens, the frame opens on her calves and closes at her shoulders, the black sofa back behind her carrying the lens height,\n\nshe turns her back to the camera and looks back over her shoulder, wearing a black bikini top, her arms crossed tightly over her chest as she holds the bikini top in place, clear water droplets on her bare skin,\n\nteasing smile, tongue touching her lower lip, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dig into the white rug. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T047",
+        "title": "뮤즈 키라 T47 · 팔로 가리기 비키니·로우앵글 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe is seen from a low angle below, the camera looking up at her, wearing a black bikini top, her arms crossed tightly over her chest as she holds the bikini top in place, clear water droplets on her bare skin,\n\nhead tilted back, throat exposed, lips parted in a soft cry, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer knees press into the white mattress. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T048",
+        "title": "뮤즈 키라 T48 · 팔로 가리기 비키니·클로즈업 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom below at a steep low angle on a 24mm lens, the frame opens on her bare feet and closes at her chest, the white bed edge behind her carrying the lens height,\n\nshe is framed in a close crop on her upper body and face, wearing a black bikini top, her arms crossed tightly over her chest as she holds the bikini top in place, clear water droplets on her bare skin,\n\ncool annoyed blush with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T049",
+        "title": "뮤즈 키라 T49 · 팔로 가리기 비키니·삼사분면 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe stands in a three-quarter angle, her body turned halfway toward the camera, wearing a black bikini top, her arms crossed tightly over her chest as she holds the bikini top in place, clear water droplets on her bare skin,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
+      },
+      {
+        "id": "MU-KIRA-T050",
+        "title": "뮤즈 키라 T50 · 팔로 가리기 비키니·거울 앞 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "KIRA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA mature mid-20s alluring woman with tall slender hourglass proportions, voluptuous curvy figure, large bust, slim narrow waist, sleek jet-black layered bob hair with silver-white inner streaks, sharp defined jawline, and hypnotic crimson-red eyes, silver cross choker and ear cuffs, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe stands before the tall mirror, her reflection caught in the glass, wearing a black bikini top, her arms crossed tightly over her chest as she holds the bikini top in place, clear water droplets on her bare skin,\n\nbreathless smile, cheeks flushed, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and crimson-red color palette."
       }
     ]
   }
