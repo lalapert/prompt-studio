@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
-"""웹툰 말풍선·캡션·화수 헤더 코드 합성기 (v101, 2026-12-11).
+"""웹툰 말풍선·캡션·화수 헤더 코드 합성기 (v102, 2026-12-11).
 
 v101부터 만화 연재의 그림에는 글자를 한 자도 굽지 않는다. 이미지 생성(Krea 2)은 사람·배경·
 표정·짧은 효과음만 그리고, 이 스크립트가 대사·캡션·UI 창·화수 헤더를 그림 위에 코드로 올린다.
 
-무엇을 그리는가
-  - 일반 대사(`speech`): 진짜 타원 + 두꺼운 검정 테두리(그림자 없음) + 뾰족 꼬리.
-  - 이어지는 대사(`chain`): 두 타원을 겹쳐 이어 붙인 연결 말풍선(overlapping ovals) 하나.
-  - 생각 말풍선(`thought`): 타원 + 점점 작아지는 구슬 꼬리(`o O`). 뾰족 꼬리는 쓰지 않는다.
-  - 외침 말풍선(`burst`): 뾰족한 폭발형(starburst) 테두리 + 뾰족 꼬리.
+무엇을 그리는가 (v102 — 말풍선 모양·크기 전면 재조정)
+  - 일반 대사(`speech`): 여백 포함 텍스트 사각형에 꼭 맞춘 둥근 사각(슈퍼엘립스, 지수≈5) +
+    얇은 검정 테두리 + 흰 바탕이 남는 슬림 꼬리. (v101은 1.45배로 부푼 진짜 타원이었다.)
+  - 이어지는 대사(`chain`): 둥근 사각 두 개를 겹쳐 이어 붙인 연결 말풍선(안쪽 선 없음) 하나.
+  - 생각 말풍선(`thought`): 테두리를 따라 원을 붙인 구름형(scalloped cloud) + 점점 작아지는
+    구슬 꼬리(`. o O`, v101의 3분의 1 크기). 뾰족 꼬리는 쓰지 않는다.
+  - 외침 말풍선(`burst`): 텍스트를 감싸는 몸통 + 바깥으로 뻗는 10개 스파이크(강약 있게) + 꼬리.
   - 캡션 박스(`caption`): 흰 사각 박스 + 얇은 검정 테두리, 왼쪽 정렬.
   - UI 창(`ui`): 좌상단 흰 창 + 얇은 검정 테두리(게임 창 문법).
   - 상단 헤더: 그림 위로 캔버스를 늘려 화수·표지 제목을 띠에 그린다(그림 안에 넣지 않는다).
@@ -16,7 +18,7 @@ v101부터 만화 연재의 그림에는 글자를 한 자도 굽지 않는다. 
 글자 규칙
   - 한글이 메인: 크고 굵게(폰트가 Regular뿐이라 획을 덧그려 굵게 만든다).
   - 영어 번역은 바로 아래, 조금 작고 깔끔하게, 짙은 회색.
-  - 대사 길이에 맞춰 말풍선이 자동으로 커진다(텍스트를 재서 타원 반지름을 정한다).
+  - 대사 길이에 맞춰 말풍선이 자동으로 커진다(텍스트를 재서 둥근 사각 반지름을 정한다).
 
 입력 (둘 중 하나)
   1) `--overlay card.json` — `scripts/export-comic-overlay.mjs`가 카드에서 뽑은 합성 JSON.
@@ -35,6 +37,7 @@ v101부터 만화 연재의 그림에는 글자를 한 자도 굽지 않는다. 
 from __future__ import annotations
 
 import argparse
+import bisect
 import json
 import math
 import os
@@ -49,14 +52,21 @@ EN_INK = (74, 74, 82)       # 영어 번역(짙은 회색)
 PAPER = (255, 255, 255)     # 말풍선·헤더 바탕
 RULE = (17, 17, 20)
 
-STROKE_RATIO = 0.0062       # 말풍선 테두리 두께 / 이미지 폭 (1080 → 약 6.7px)
-KO_SIZE_RATIO = 0.036       # 한글 글자 크기 / 패널 폭 (패널 1080 → 45px)
+# v102(2026-12-11) 말풍선 정밀 조정 — v101은 말풍선이 그림의 40~50%를 덮고 글자가 거대했다.
+STROKE_RATIO = 0.0034       # 테두리 두께 / 이미지 폭 (1080 → 3.7px, v101 0.0062 = 6.7px)
+KO_SIZE_RATIO = 0.0295      # 한글 글자 크기 / 패널 폭 (패널 1080 → 32px, v101 0.036 = 39px)
 EN_SIZE_RATIO = 0.64        # 영어 크기 / 한글 크기
-PAD_RATIO = 0.72            # 말풍선 안쪽 여백 / 한글 크기
-TEXT_W_RATIO = 0.80         # 말풍선 안 텍스트 최대 폭 / 말풍선 타원 폭
-ELLIPSE_FIT = 1.45          # 타원 반지름 / 텍스트 반폭 (모서리가 타원 안에 들어가는 계수)
-BURST_FIT = 1.95            # 폭발형 반지름 계수(안쪽 원이 텍스트보다 커야 한다)
-PANEL_MARGIN_RATIO = 0.035  # 패널 가장자리 여백 / 패널 폭
+PAD_RATIO = 0.52            # 말풍선 안쪽 여백 / 한글 크기 (가로 기준, 세로는 0.82배)
+TEXT_W_RATIO = 0.40         # 일반 대사 텍스트 최대 폭 / 패널 폭
+BURST_TEXT_W_RATIO = 0.34   # 외침 텍스트 최대 폭 / 패널 폭
+SHAPE_FIT = 1.15            # 둥근 사각 반지름 / 여백 포함 텍스트 반폭 (v101 타원 1.45)
+BURST_FIT = 1.20            # 폭발형 몸통(골) 반지름 계수 — 스파이크는 골 밖으로 뻗는다
+SPIKE_RATIO = 0.34          # 폭발형 스파이크 길이 / min(몸통 반복·반높이)
+CLOUD_R_RATIO = 0.13        # 생각 구름 한 덩이 반지름 / min(텍스트 반폭·반높이)
+TAIL_BASE_RATIO = 0.11      # 꼬리 밑변 반폭 / min(a,b) (v101 0.26)
+TAIL_LEN_RATIO = 0.34       # 꼬리 길이 / min(a,b)
+BEAD_SCALES = (0.060, 0.040, 0.025)  # 생각 구슬 반지름 / min(a,b) (v101 0.20·0.13·0.075)
+PANEL_MARGIN_RATIO = 0.030  # 패널 가장자리 여백 / 패널 폭
 MIN_FONT = 14
 
 FONT_CANDIDATES = [
@@ -298,54 +308,162 @@ def tail_vector(tail: str) -> tuple[float, float]:
 
 
 # ── 도형 ─────────────────────────────────────────────────────────────────
-def ellipse_points(cx: float, cy: float, a: float, b: float, steps: int = 96) -> list[tuple[float, float]]:
-    return [(cx + a * math.cos(2 * math.pi * i / steps), cy + b * math.sin(2 * math.pi * i / steps))
-            for i in range(steps)]
+def shape_exponent(fit: float) -> float:
+    """둥근 사각 지수 — 여백 포함 텍스트 사각형의 네 모서리가 정확히 곡선 위에 오도록 맞춘다.
+
+    |x/a|^n + |y/b|^n = 1 에서 a = fit·w, b = fit·h 이면 (w/a)^n + (h/b)^n = 2·fit^-n = 1,
+    즉 n = ln2 / ln(fit). fit 1.15 → n≈5(둥근 사각), fit 1.0 → n→∞(직사각형).
+    """
+    return max(2.0, math.log(2.0) / math.log(max(fit, 1.0001)))
 
 
-def starburst_points(cx: float, cy: float, a: float, b: float, spikes: int = 14,
-                     inner: float = 0.76, twist: float = 0.0) -> list[tuple[float, float]]:
+SHAPE_EXPONENT = shape_exponent(SHAPE_FIT)
+
+
+def superellipse_points(cx: float, cy: float, a: float, b: float, exponent: float = SHAPE_EXPONENT,
+                        steps: int = 192) -> list[tuple[float, float]]:
+    """둥근 사각(슈퍼엘립스) 외곽 — 지수 2면 타원, 5~7이면 웹툰 말풍선 모양."""
+    power = 2.0 / max(2.0, exponent)
     points = []
-    total = spikes * 2
-    for i in range(total):
-        angle = 2 * math.pi * i / total + twist
-        radius = 1.0 if i % 2 == 0 else inner
-        points.append((cx + a * radius * math.cos(angle), cy + b * radius * math.sin(angle)))
+    for i in range(steps):
+        angle = 2 * math.pi * i / steps
+        ct, st = math.cos(angle), math.sin(angle)
+        x = math.copysign(abs(ct) ** power, ct) if ct else 0.0
+        y = math.copysign(abs(st) ** power, st) if st else 0.0
+        points.append((cx + a * x, cy + b * y))
     return points
 
 
-def offset_polygon(points: list[tuple[float, float]], cx: float, cy: float, scale: float) -> list[tuple[float, float]]:
-    return [(cx + (x - cx) * scale, cy + (y - cy) * scale) for x, y in points]
+def inset_points(points: list[tuple[float, float]], cx: float, cy: float, a: float, b: float,
+                 stroke: float) -> list[tuple[float, float]]:
+    """테두리 두께만큼 안으로 줄인 폴리곤(축 방향 축소) — 흰 바탕과 검정 선을 나누는 데 쓴다."""
+    kx = max(0.0, 1.0 - stroke / max(a, 1.0))
+    ky = max(0.0, 1.0 - stroke / max(b, 1.0))
+    return [(cx + (x - cx) * kx, cy + (y - cy) * ky) for x, y in points]
+
+
+def burst_outline(cx: float, cy: float, a: float, b: float, exponent: float = SHAPE_EXPONENT,
+                  spikes: int = 10, phase_dir: tuple[float, float] | None = None) -> list[tuple[float, float]]:
+    """폭발형 — 둥근 사각 몸통 둘레에 고른 간격으로 번갈아 놓는 골(몸통)과 스파이크(바깥).
+
+    스파이크 길이를 방향과 상관없이 같은 수치로 두고(법선 방향으로 뻗기), 간격은 둘레 길이로
+    나눠 박기 때문에 위·아래·모서리가 균일한 폭발형이 된다. `phase_dir`을 주면 그 방향을 골에
+    맞춰 꼬리가 스파이크와 겹치지 않게 한다.
+    """
+    ring = superellipse_points(cx, cy, a, b, exponent, steps=512)
+    if phase_dir and (phase_dir[0] or phase_dir[1]):
+        best = max(range(len(ring)),
+                   key=lambda i: (ring[i][0] - cx) * phase_dir[0] + (ring[i][1] - cy) * phase_dir[1])
+        ring = ring[best:] + ring[:best]
+    lengths = [0.0]
+    for i in range(1, len(ring)):
+        lengths.append(lengths[-1] + math.dist(ring[i - 1], ring[i]))
+    perimeter = lengths[-1] + math.dist(ring[-1], ring[0])
+    spike_len = min(a, b) * SPIKE_RATIO
+
+    def at(target: float) -> tuple[float, float]:
+        target %= perimeter
+        i = min(max(bisect.bisect_right(lengths, target) - 1, 0), len(ring) - 1)
+        end = lengths[i + 1] if i + 1 < len(lengths) else perimeter
+        span = max(1e-6, end - lengths[i])
+        frac = min(1.0, max(0.0, (target - lengths[i]) / span))
+        p1, p2 = ring[i], ring[(i + 1) % len(ring)]
+        return (p1[0] + (p2[0] - p1[0]) * frac, p1[1] + (p2[1] - p1[1]) * frac)
+
+    count = spikes * 2
+    points = []
+    for index in range(count):
+        s = perimeter * index / count
+        px, py = at(s)
+        if index % 2 == 0:
+            points.append((px, py))
+            continue
+        ax, ay = at(s - perimeter / count * 0.06)
+        bx, by = at(s + perimeter / count * 0.06)
+        tx, ty = bx - ax, by - ay
+        norm = math.hypot(tx, ty) or 1.0
+        nx, ny = ty / norm, -tx / norm
+        if nx * (px - cx) + ny * (py - cy) < 0:
+            nx, ny = -nx, -ny
+        strength = 0.74 + 0.26 * ((index * 3) % 4) / 3.0
+        points.append((px + nx * spike_len * strength, py + ny * spike_len * strength))
+    return points
+
+
+def cloud_bumps(cx: float, cy: float, a: float, b: float, r: float,
+                exponent: float = SHAPE_EXPONENT) -> list[tuple[float, float, float]]:
+    """생각 구름 — 둥근 사각 테두리를 같은 간격으로 도는 동안 원(덩이) 중심을 잡는다."""
+    ring = superellipse_points(cx, cy, a, b, exponent, steps=288)
+    lengths = [0.0]
+    for i in range(1, len(ring)):
+        lengths.append(lengths[-1] + math.dist(ring[i - 1], ring[i]))
+    perimeter = lengths[-1] + math.dist(ring[-1], ring[0])
+    count = max(8, int(round(perimeter / (r * 1.55))))
+    bumps = []
+    for k in range(count):
+        target = perimeter * k / count
+        idx = bisect.bisect_left(lengths, target) - 1
+        idx = min(max(idx, 0), len(ring) - 1)
+        end = lengths[idx + 1] if idx + 1 < len(lengths) else perimeter
+        span = max(1e-6, end - lengths[idx])
+        frac = min(1.0, max(0.0, (target - lengths[idx]) / span))
+        p1, p2 = ring[idx], ring[(idx + 1) % len(ring)]
+        bumps.append((p1[0] + (p2[0] - p1[0]) * frac, p1[1] + (p2[1] - p1[1]) * frac, r))
+    return bumps
 
 
 def spray_tail(cx: float, cy: float, a: float, b: float, direction: tuple[float, float],
-               length: float) -> list[tuple[float, float]]:
-    """뾰족 꼬리 — 타원 경계에서 화자 쪽으로 뻗는 삼각형. 밑변은 타원 안쪽에 둔다."""
+               length: float, half: float, stroke: float) -> tuple[list[tuple[float, float]], list[tuple[float, float]]]:
+    """뾰족 꼬리 — 몸통 경계에서 화자 쪽으로 뻗는 슬림한 쐐기.
+
+    바깥 삼각형과, 테두리 두께만큼 안으로 좁힌 삼각형을 함께 돌려준다. 안쪽이 흰 바탕이라
+    꼬리 끝까지 검게 칠해지던 v101의 투박한 꼬리가 사라진다.
+    """
     dx, dy = direction
     denom = math.hypot(dx / a, dy / b) or 1.0
     edge_x, edge_y = cx + dx / denom, cy + dy / denom
     tip = (edge_x + dx * length, edge_y + dy * length)
     px, py = -dy, dx
-    half = min(a, b) * 0.26
-    base_x, base_y = cx + (edge_x - cx) * 0.55, cy + (edge_y - cy) * 0.55
-    return [(base_x + px * half, base_y + py * half), tip, (base_x - px * half, base_y - py * half)]
+    base_x, base_y = cx + (edge_x - cx) * 0.72, cy + (edge_y - cy) * 0.72
+    outer = [(base_x + px * half, base_y + py * half), tip,
+             (base_x - px * half, base_y - py * half)]
+    # 안쪽 쐐기 — 옆변을 안으로 밀고, 끝점은 쐐기 각도만큼 뒤로 물린다.
+    side = math.hypot(tip[0] - outer[0][0], tip[1] - outer[0][1]) or 1.0
+    sin_half = max(0.12, half / side)
+    shrink = min(half * 0.5, stroke / sin_half)
+    inner_tip = (tip[0] - dx * shrink, tip[1] - dy * shrink)
+    inner_half = max(1.0, half - stroke * 1.25)
+    inner = [(base_x + px * inner_half, base_y + py * inner_half), inner_tip,
+             (base_x - px * inner_half, base_y - py * inner_half)]
+    return outer, inner
 
 
-def bead_tail(cx: float, cy: float, a: float, b: float, direction: tuple[float, float],
-              radius: float) -> list[tuple[float, float, float]]:
-    """생각 말풍선 구슬 꼬리 — 타원 경계 바로 밖에서 점점 작아지는 원 3개(동글동글)."""
+def bead_tail(cx: float, cy: float, a: float, b: float, direction: tuple[float, float]) -> list[tuple[float, float, float]]:
+    """생각 말풍선 구슬 꼬리 — 구름 바깥에서 화자 쪽으로 점점 작아지는 원 3개."""
     dx, dy = direction
     denom = math.hypot(dx / a, dy / b) or 1.0
     edge_x, edge_y = cx + dx / denom, cy + dy / denom
     small = min(a, b)
+    radii = [max(7.0, small * scale) for scale in BEAD_SCALES]
+    gap = max(5.0, small * 0.035)
     beads = []
-    distance = small * 0.08
-    for scale in (0.20, 0.13, 0.075):
-        r = small * scale
-        distance += r * 1.05
+    distance = radii[0] + gap * 0.6
+    for index, r in enumerate(radii):
+        if index:
+            distance += radii[index - 1] + r + gap
         beads.append((edge_x + dx * distance, edge_y + dy * distance, r))
-        distance += r * 1.05
     return beads
+
+
+def bead_chain_length(a: float, b: float) -> float:
+    """구슬 꼬리 길이(몸통 경계부터 마지막 구슬 끝까지)."""
+    small = min(a, b)
+    radii = [max(7.0, small * scale) for scale in BEAD_SCALES]
+    gap = max(5.0, small * 0.035)
+    distance = radii[0] + gap * 0.6
+    for index in range(1, len(radii)):
+        distance += radii[index - 1] + radii[index] + gap
+    return distance + radii[-1]
 
 
 # ── 합성기 ───────────────────────────────────────────────────────────────
@@ -379,13 +497,13 @@ class Composer:
 
         for panel, items in by_panel.items():
             rect = self.panel_rect(panel)
+            bubbles = [box for box in items if box.kind in BUBBLE_KINDS]
             geo: dict[int, dict] = {}
-            for attempt in range(9):
-                scale = 1 - 0.055 * attempt
+            for attempt in range(12):
+                scale = 1 - 0.03 * attempt
                 geo = {id(box): self._measure(box, rect, scale) for box in items}
-                bubbles = [box for box in items if box.kind in BUBBLE_KINDS]
                 chained = self._chain_pairs(bubbles, geo)
-                if self._place(items, geo, rect, chained):
+                if self._place(items, geo, rect, chained, strict_tail=False):
                     break
             self.geometry.update(geo)
 
@@ -395,14 +513,31 @@ class Composer:
         margin = w * PANEL_MARGIN_RATIO
         if box.kind in {"caption", "ui"}:
             return self._measure_panel_box(box, rect, base, margin)
-        text_max = w * (0.34 if box.kind == "burst" else 0.40)
+        text_max = w * (BURST_TEXT_W_RATIO if box.kind == "burst" else TEXT_W_RATIO)
         block = layout_text(box.ko, box.en, base, text_max, self.fonts)
-        fit = BURST_FIT if box.kind == "burst" else ELLIPSE_FIT
-        pad = block.ko_size * 0.16
-        a = max((block.width / 2) * fit + pad, block.ko_size * 1.25)
-        b = max((block.height / 2) * fit + pad, block.ko_size * 0.95)
-        return {"kind": box.kind, "block": block, "a": a, "b": b, "rect": rect, "margin": margin,
-                "anchor": box.anchor, "tail": box.tail}
+        pad = block.ko_size * PAD_RATIO
+        pad_x, pad_y = pad, pad * 0.82
+        # 여백까지 포함한 텍스트 사각형의 반폭·반높이
+        wc, hc = block.width / 2 + pad_x, block.height / 2 + pad_y
+        geo = {"kind": box.kind, "block": block, "rect": rect, "margin": margin,
+               "anchor": box.anchor, "tail": box.tail, "pad_x": pad_x, "pad_y": pad_y}
+        if box.kind == "thought":
+            # 구름 덩이가 테두리를 따라 붙으므로 배치용 크기는 덩이 바깥까지 포함한다.
+            r = max(4.0 * max(3.0, w * STROKE_RATIO), block.ko_size * 0.55, min(wc, hc) * CLOUD_R_RATIO)
+            inner_a, inner_b = wc + r * 0.45, hc + r * 0.45
+            geo.update({"a": inner_a + r, "b": inner_b + r, "exponent": SHAPE_EXPONENT,
+                        "cloud": (inner_a, inner_b, r)})
+            return geo
+        fit = BURST_FIT if box.kind == "burst" else SHAPE_FIT
+        a = max(wc * fit, block.ko_size * 2.0)
+        b = max(hc * fit, block.ko_size * 1.10)
+        if box.kind == "burst":
+            # 배치·충돌 계산에는 스파이크 끝까지 포함하고, 그리기는 몸통 + 스파이크로 한다.
+            spike = min(a, b) * SPIKE_RATIO
+            geo.update({"a": a + spike, "b": b + spike, "exponent": SHAPE_EXPONENT, "body": (a, b)})
+            return geo
+        geo.update({"a": a, "b": b, "exponent": SHAPE_EXPONENT})
+        return geo
 
     def _measure_panel_box(self, box: Box, rect, base: float, margin: float) -> dict:
         x, y, w, h = rect
@@ -425,14 +560,16 @@ class Composer:
                 continue
             g1, g2 = geo[id(head)], geo[id(tail)]
             g1["cx"], g1["cy"] = anchor_center(g1["anchor"], g1["rect"], g1["a"], g1["b"], g1["margin"])
-            g2["cy"] = g1["cy"] + (g1["b"] + g2["b"]) * 0.88
-            g2["cx"] = g1["cx"] + (g1["a"] + g2["a"]) * 0.06 * (1 if "right" in g2["anchor"] else -1)
+            g2["cy"] = g1["cy"] + (g1["b"] + g2["b"]) * 0.86
+            g2["cx"] = g1["cx"] + (g1["a"] + g2["a"]) * 0.04 * (1 if "right" in g2["anchor"] else -1)
             g1["chain_partner"] = g2
+            g1["chain_dy"] = (g2["cx"] - g1["cx"], g2["cy"] - g1["cy"])
             g2["chain_drawn"] = True
             chained.add(id(tail))
         return chained
 
-    def _place(self, items: list[Box], geo: dict[int, dict], rect, chained: set[int]) -> bool:
+    def _place(self, items: list[Box], geo: dict[int, dict], rect, chained: set[int],
+               strict_tail: bool = True) -> bool:
         """앵커에서 시작해, 앞 상자와 겹치면 아래(또는 위)로 밀어 쌓는다. 칸을 넘치면 False."""
         x, y, w, h = rect
         placed: list[tuple[float, float, float, float]] = []  # cx, cy, a, b
@@ -465,10 +602,20 @@ class Composer:
                 continue
             cx, cy = anchor_center(g["anchor"], rect, g["a"], g["b"], g["margin"])
             partner = g.get("chain_partner")
+            base_tail = g.get("tail", "down")
             for _ in range(8):
+                if strict_tail:
+                    g["tail"] = base_tail
+                else:
+                    g["tail"] = self._orient_tail(base_tail, g, cy, rect)
                 pair = [(cx, cy, g["a"], g["b"])]
                 if partner:
                     pair.append((partner["cx"], partner["cy"], partner["a"], partner["b"]))
+                ghost = self._bead_ghost(g, cx, cy)
+                if ghost:
+                    pair.append(ghost)
+                if partner:
+                    pair.append(self._chain_tail_ghost(g, cx, cy, partner))
                 hit = None
                 for pcx, pcy, pa, pb in placed:
                     for bx, by, ba, bb in pair:
@@ -481,35 +628,83 @@ class Composer:
                     break
                 step = hit[3] + g["b"] + g["block"].ko_size * 0.35
                 if g["anchor"].startswith("lower"):
-                    cy = hit[1] - step
+                    target = hit[1] - step
+                    # 구슬·꼬리 고스트 때문에 밀어도 제자리면 반드시 한 칸은 움직인다.
+                    cy = min(target, cy - g["block"].ko_size * 0.5)
                 else:
-                    cy = hit[1] + step
+                    target = hit[1] + step
+                    cy = max(target, cy + g["block"].ko_size * 0.5)
+            g["tail"] = base_tail if strict_tail else self._orient_tail(base_tail, g, cy, rect)
             g["cx"], g["cy"] = cx, cy
             if partner:
-                # 연결 말풍선의 둘째 타원은 첫 타원의 최종 위치를 따라간다(겹침 폭 12%).
-                dy = (g["b"] + partner["b"]) * 0.88
+                # 연결 말풍선의 둘째 타원은 첫 타원의 최종 위치를 따라간다(겹침 폭 14%).
+                dy = (g["b"] + partner["b"]) * 0.86
                 side = 1 if "right" in partner["anchor"] else -1
-                partner["cx"] = cx + (g["a"] + partner["a"]) * 0.05 * side
+                partner["cx"] = cx + (g["a"] + partner["a"]) * 0.04 * side
                 partner["cy"] = cy + dy
             top_edge = y + g["margin"]
             bottom_edge = y + h - g["margin"]
             span_bottom = cy + g["b"]
             span_top = cy - g["b"]
+            tdx, tdy = tail_vector(g.get("tail") or "down")
+            reach = self._tail_extent(g)
+            if tdy > 0:
+                span_bottom = max(span_bottom, cy + g["b"] + reach)
+            elif tdy < 0:
+                span_top = min(span_top, cy - g["b"] - reach)
             if partner:
                 span_bottom = max(span_bottom, partner["cy"] + partner["b"])
                 span_top = min(span_top, partner["cy"] - partner["b"])
             if span_top < top_edge - 2 or span_bottom > bottom_edge + 2:
                 return False
             g["cx"], g["cy"] = cx, cy
-            # 말풍선이 칸 아래쪽에 내려앉았으면 꼬리를 위로, 위쪽이면 아래로 돌린다(꼬리가 잘리지 않게).
-            if str(g["tail"]).startswith("down") and cy + g["b"] > y + h * 0.64:
-                g["tail"] = str(g["tail"]).replace("down", "up")
-            elif str(g["tail"]).startswith("up") and cy - g["b"] < y + h * 0.36:
-                g["tail"] = str(g["tail"]).replace("up", "down")
             placed.append((cx, cy, g["a"], g["b"]))
+            ghost = self._bead_ghost(g, cx, cy)
+            if ghost:
+                placed.append(ghost)
             if partner:
                 placed.append((partner["cx"], partner["cy"], partner["a"], partner["b"]))
+                placed.append(self._chain_tail_ghost(g, cx, cy, partner))
         return True
+
+    def _tail_extent(self, g: dict) -> float:
+        """몸통 경계를 넘어 꼬리·구슬이 뻗는 길이."""
+        if g["kind"] == "thought":
+            return bead_chain_length(g["a"], g["b"])
+        return max(g["block"].ko_size * 0.75, min(g["a"], g["b"]) * TAIL_LEN_RATIO)
+
+    def _orient_tail(self, base: str, g: dict, cy: float, rect) -> str:
+        """꼬리 끝이 칸 밖으로 나가면 반대쪽으로 돌린다(칸 위쪽에 붙은 말풍선은 아래로)."""
+        x, y, w, h = rect
+        margin = g["margin"]
+        reach = self._tail_extent(g)
+        low = str(base).lower()
+        if low.startswith("down") and cy + g["b"] + reach > y + h - margin:
+            return str(base).replace("down", "up")
+        if low.startswith("up") and cy - g["b"] - reach < y + margin:
+            return str(base).replace("up", "down")
+        return str(base)
+
+    def _bead_ghost(self, g: dict, cx: float, cy: float):
+        """생각 구슬이 다른 말풍선을 덮지 않도록 충돌 검사에 넣는 가상 원."""
+        if g["kind"] != "thought":
+            return None
+        dx, dy = tail_vector(g.get("tail") or "down")
+        reach = g["b"] + self._tail_extent(g) * 0.72
+        r = max(g["block"].ko_size * 0.5, 8.0)
+        return (cx + dx * reach, cy + dy * reach, r, r)
+
+    def _chain_tail_ghost(self, g: dict, cx: float, cy: float, partner: dict):
+        """연결 말풍선의 꼬리 끝도 충돌 범위에 넣어 아래 말풍선에 묻히지 않게 한다."""
+        ox, oy = g.get("chain_dy", (0.0, 0.0))
+        pdir = tail_vector(partner.get("tail") or "down")
+        norm = math.hypot(ox, oy) or 1.0
+        if (pdir[0] * -ox + pdir[1] * -oy) / norm > 0.2:
+            pdir = (-pdir[0], -pdir[1])
+        tail = max(g["block"].ko_size * 0.75, min(partner["a"], partner["b"]) * TAIL_LEN_RATIO)
+        r = max(g["block"].ko_size * 0.5, 8.0)
+        return (cx + ox + pdir[0] * (partner["b"] + tail * 0.8),
+                cy + oy + pdir[1] * (partner["b"] + tail * 0.8), r, r)
 
     def _base_size(self, panel_w: float) -> float:
         base = panel_w * KO_SIZE_RATIO
@@ -569,33 +764,45 @@ class Composer:
         block, a, b = geo["block"], geo["a"], geo["b"]
         cx, cy = shift((geo["cx"], geo["cy"]))
         direction = tail_vector(geo.get("tail") or "down")
+        exponent = geo.get("exponent", SHAPE_EXPONENT)
+        tail_len = max(block.ko_size * 0.75, min(a, b) * TAIL_LEN_RATIO)
         if box.kind == "burst":
-            body = starburst_points(cx, cy, a, b, spikes=13, inner=0.76)
-            tail = spray_tail(cx, cy, a, b, direction, max(a, b) * 0.55)
-            self.paint(page, cx, cy, a, b, polys=[body], tails=[tail])
+            a, b = geo["body"]
+            outer, inner = spray_tail(cx, cy, a, b, direction, tail_len * 1.15,
+                                      min(a, b) * TAIL_BASE_RATIO * 1.9, self.stroke)
+            outline = burst_outline(cx, cy, a, b, exponent, phase_dir=direction)
+            self.paint(page, cx, cy, a, b, shapes=[(cx, cy, a, b, exponent, "poly", outline)],
+                       tails=[(outer, inner)])
         elif box.kind == "thought":
-            beads = bead_tail(cx, cy, a, b, direction, max(a, b))
-            self.paint(page, cx, cy, a, b, ellipses=[(cx, cy, a, b)], beads=beads)
+            inner_a, inner_b, r = geo["cloud"]
+            beads = bead_tail(cx, cy, a, b, direction)
+            shapes = [(cx, cy, inner_a, inner_b, exponent, "body")]
+            shapes += [(bx, by, br, br, 2.0, "body") for bx, by, br in cloud_bumps(cx, cy, inner_a, inner_b, r, exponent)]
+            shapes += [(bx, by, br, br, 2.0, "body") for bx, by, br in beads]
+            self.paint(page, cx, cy, a, b, shapes=shapes)
         else:
             if box.chain == "end" and geo.get("chain_drawn"):
                 # 앞 타원이 이미 두 개를 합친 윤곽을 그렸다 — 여기서는 글자만 올린다.
                 pass
             else:
-                ellipses = [(cx, cy, a, b)]
+                shapes = [(cx, cy, a, b, exponent, "body")]
+                tails = []
                 partner = geo.get("chain_partner")
                 if partner:
                     pcx, pcy = shift((partner["cx"], partner["cy"]))
-                    ellipses.append((pcx, pcy, partner["a"], partner["b"]))
+                    shapes.append((pcx, pcy, partner["a"], partner["b"], exponent, "body"))
                     pdir = tail_vector(partner.get("tail") or "down")
                     # 꼬리가 앞 타원 쪽으로 향하면 반대쪽(화자 쪽)으로 뒤집는다 — 겹친 타원에 묻히지 않게.
                     toward = (cx - pcx, cy - pcy)
                     norm = math.hypot(*toward) or 1.0
                     if (pdir[0] * toward[0] + pdir[1] * toward[1]) / norm > 0.2:
                         pdir = (-pdir[0], -pdir[1])
-                    tail = spray_tail(pcx, pcy, partner["a"], partner["b"], pdir, max(partner["a"], partner["b"]) * 0.42)
+                    tails.append(spray_tail(pcx, pcy, partner["a"], partner["b"], pdir, tail_len,
+                                            min(partner["a"], partner["b"]) * TAIL_BASE_RATIO, self.stroke))
                 else:
-                    tail = spray_tail(cx, cy, a, b, direction, max(a, b) * 0.42)
-                self.paint(page, cx, cy, a, b, ellipses=ellipses, tails=[tail])
+                    tails.append(spray_tail(cx, cy, a, b, direction, tail_len,
+                                            min(a, b) * TAIL_BASE_RATIO, self.stroke))
+                self.paint(page, cx, cy, a, b, shapes=shapes, tails=tails)
         if not (box.kind == "speech" and geo.get("chain_text_skip")):
             draw_text_block(ImageDraw.Draw(page), block, cx - block.width / 2, cy - block.height / 2,
                             self.fonts, "center", block.width)
@@ -603,24 +810,25 @@ class Composer:
                 "chain": box.chain, "text": block.ko_lines + block.en_lines}
 
     # 도형 페인트 — 바깥(테두리)과 안쪽(흰 바탕)을 마스크로 나눠 한 번에 칠한다.
-    def paint(self, page, cx, cy, a, b, ellipses=None, polys=None, tails=None, beads=None) -> None:
+    # shapes: (cx, cy, a, b, 지수, 역할) / polys: 완성된 폴리곤 목록 — 바깥+안쪽을 각각 칠한다.
+    def paint(self, page, cx, cy, a, b, shapes=None, polys=None, tails=None) -> None:
         size = page.size
         outer = Image.new("L", size, 0)
         inner = Image.new("L", size, 0)
         od, ind = ImageDraw.Draw(outer), ImageDraw.Draw(inner)
         stroke = self.stroke
-        for ex, ey, ea, eb in ellipses or []:
-            od.ellipse([ex - ea, ey - eb, ex + ea, ey + eb], fill=255)
-            ind.ellipse([ex - ea + stroke, ey - eb + stroke, ex + ea - stroke, ey + eb - stroke], fill=255)
+        for shape in shapes or []:
+            sx, sy, sa, sb, sexp = shape[0], shape[1], shape[2], shape[3], shape[4]
+            points = shape[6] if len(shape) > 6 else superellipse_points(sx, sy, sa, sb, sexp)
+            od.polygon(points, fill=255)
+            ind.polygon(inset_points(points, sx, sy, sa, sb, stroke), fill=255)
         for points in polys or []:
             od.polygon(points, fill=255)
-            ind.polygon(offset_polygon(points, cx, cy, 1 - stroke / max(stroke * 4.0, a * 0.55)), fill=255)
+            ind.polygon(inset_points(points, cx, cy, a, b, stroke), fill=255)
         for tail in tails or []:
-            od.polygon(tail, fill=255)
-            ind.polygon(offset_polygon(tail, cx, cy, 0.82), fill=255)
-        for bx, by, r in beads or []:
-            od.ellipse([bx - r, by - r, bx + r, by + r], fill=255)
-            ind.ellipse([bx - r + stroke, by - r + stroke, bx + r - stroke, by + r - stroke], fill=255)
+            outer_tail, inner_tail = tail
+            od.polygon(outer_tail, fill=255)
+            ind.polygon(inner_tail, fill=255)
         outline = ImageChops.subtract(outer, inner)
         paint = Image.new("RGBA", size, (0, 0, 0, 0))
         paint.paste(Image.new("RGBA", size, PAPER + (255,)), (0, 0), inner)
