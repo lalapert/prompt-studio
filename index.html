@@ -10,6 +10,7 @@
   <link href="./styles.css" rel="stylesheet">
   <script defer src="./prompts.js"></script>
   <script defer src="./prompts-adult.js"></script>
+  <script defer src="./prompts-muse.js"></script>
   <script defer src="./prompts-wallpaper.js"></script>
   <script defer src="./prompts-upload.js"></script>
   <script defer src="./prompts-anime-v73.js"></script>
@@ -153,6 +154,10 @@
     <!-- Main Content -->
     <main class="flex-1 min-w-0 px-4 sm:px-6 lg:px-8 py-5 max-w-6xl mx-auto">
     <div id="catalog-page" class="space-y-5">
+      <!-- 뮤즈 전용 공간 배너 — 뮤즈 공간 ON일 때만 보인다 -->
+      <div id="muse-banner" hidden class="rounded-2xl border border-fuchsia-400/40 bg-fuchsia-500/10 px-4 py-3 text-xs font-semibold leading-relaxed text-fuchsia-100">
+        ✨ <span class="font-bold">뮤즈 공간 ON</span> · 반실사 SERA 성인 100장(뮤즈 전용)이 함께 표시됩니다. OFF로 바꾸면 뮤즈 전용 카드가 숨겨집니다.
+      </div>
 
       <!-- 화보·배경화면 판매 카탈로그 안내 -->
       <div id="wallpaper-banner" hidden class="rounded-2xl border border-amber-400/40 bg-amber-500/10 px-4 py-3 text-xs font-semibold leading-relaxed text-amber-100">
