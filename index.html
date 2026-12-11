@@ -22,6 +22,7 @@
   <script defer src="./prompts-oc-v76.js"></script>
   <script defer src="./prompts-comic.js"></script>
   <script defer src="./prompts-format.js"></script>
+  <script defer src="./prompts-muse.js"></script>
   <script defer src="./work-index.js"></script>
   <script defer src="./studio-reference.js"></script>
   <script defer src="./app.js"></script>
@@ -90,6 +91,13 @@
           🧩 템플릿
         </button>
         <!-- 성민 님 전용 프롬프트 제작실 — 상단 5대 메뉴 밖, 우측 전용 버튼 -->
+        <!-- 뮤즈 전용 공간 토글 — 상단 5대 메뉴 밖. 켜면 뮤즈 님만 쓰는 독립 화면이 열린다(v101). -->
+        <button id="muse-link" type="button" role="switch" aria-checked="false" aria-pressed="false" data-muse-toggle
+            onclick="toggleMuseSpace()" title="뮤즈 전용 공간 (독립 화면 · AI 비서 열람·검수 제외)"
+            class="group inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-lg border border-teal-400/30 bg-teal-500/10 px-2 py-1 text-[10px] font-semibold text-teal-200 transition hover:bg-teal-500/20 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-400 aria-checked:border-teal-300/80 aria-checked:bg-teal-500/30 aria-checked:text-white sm:text-[11px]">
+          <span aria-hidden="true">🎨</span>
+          <span data-muse-label>뮤즈 전용 OFF</span>
+        </button>
         <button id="workspace-link" type="button" aria-pressed="false" onclick="toggleWorkspace()" title="성민 님 전용 프롬프트 제작실 (브라우저 로컬 저장 전용)"
             class="whitespace-nowrap rounded-lg border border-fuchsia-500/30 bg-fuchsia-500/10 px-2 py-1 text-[10px] font-semibold text-fuchsia-200 transition hover:bg-fuchsia-500/20 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-fuchsia-400 aria-pressed:border-fuchsia-400/70 aria-pressed:bg-fuchsia-600/30 aria-pressed:text-white sm:text-[11px]">
           🛠️ 제작실
@@ -373,6 +381,108 @@
 
       <div id="format-note" class="rounded-2xl border border-white/10 bg-surface-900/50 p-3 text-[11px] leading-relaxed text-slate-400"></div>
       <div id="format-board" class="space-y-3"></div>
+    </section>
+
+    <!-- 뮤즈 전용 공간 (v101, 2026-12-11) — 상단 토글로 켜고 끄는 독립 화면.
+         일반·성인 카탈로그와 🛠️ 제작실에서 데이터·검색·필터·저장 키를 모두 분리한다.
+         저장소 슬롯 src/prompts-muse.js(빈 틀)의 값을 카드로 보여 주기만 하고, 이 화면의
+         프롬프트는 AI 비서가 열람·검수하지 않는다(PROMPT_WRITING_RULES.md §21-5). -->
+    <section id="muse-page" hidden class="space-y-4 pb-12">
+      <div class="rounded-2xl border border-teal-400/30 bg-gradient-to-br from-teal-500/10 via-surface-900 to-cyan-500/10 p-4 sm:p-5">
+        <div class="flex flex-col gap-3 lg:flex-row lg:items-start lg:justify-between">
+          <div class="min-w-0 flex-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <h2 class="text-base font-bold text-white sm:text-lg">🎨 뮤즈 전용 공간</h2>
+              <span class="rounded-md border border-teal-400/40 bg-teal-500/15 px-2 py-0.5 text-[11px] font-bold text-teal-200">독립 공간</span>
+              <span id="muse-slot-badge" class="rounded-md border border-white/10 bg-surface-950/60 px-2 py-0.5 text-[10.5px] font-semibold text-slate-300">저장소 슬롯 0</span>
+            </div>
+            <p class="mt-1 text-xs leading-relaxed text-slate-300">뮤즈 님만 쓰는 프롬프트 공간입니다. 일반·성인 카탈로그와 <b class="text-slate-100">🛠️ 제작실</b>과는 데이터·검색·필터·저장 키를 모두 나눠 두었고, 여기서 저장한 프롬프트는 카탈로그 검색·복사·TXT 내보내기에 섞이지 않습니다. 저장소 슬롯 <code class="rounded bg-black/30 px-1">src/prompts-muse.js</code>에 뮤즈 님이 직접 넣은 카드는 <b class="text-teal-200">저장소</b> 배지로 함께 보입니다.</p>
+          </div>
+          <div class="flex shrink-0 flex-wrap items-center gap-2">
+            <button id="muse-new-btn" type="button" onclick="openMuseForm()"
+              class="rounded-xl bg-gradient-to-r from-teal-600 to-cyan-600 px-3 py-2 text-xs font-bold text-white shadow transition hover:opacity-95">+ 새 프롬프트</button>
+            <button id="muse-export-btn" type="button" onclick="exportMuse()"
+              class="rounded-xl border border-white/10 bg-surface-900 px-3 py-2 text-xs font-semibold text-slate-200 transition hover:bg-surface-800">JSON 내보내기</button>
+            <button id="muse-import-btn" type="button" onclick="pickMuseFile()"
+              class="rounded-xl border border-white/10 bg-surface-900 px-3 py-2 text-xs font-semibold text-slate-200 transition hover:bg-surface-800">JSON 불러오기</button>
+            <input id="muse-import-file" type="file" accept="application/json,.json" class="hidden" onchange="importMuseFile(this)" />
+          </div>
+        </div>
+        <p id="muse-guard-badge" class="mt-3 inline-flex max-w-full items-center gap-1.5 rounded-lg border border-teal-400/25 bg-teal-500/10 px-2.5 py-1 text-[10.5px] font-semibold leading-relaxed text-teal-100">
+          🔒 뮤즈 전용 공간 — 이 화면의 프롬프트는 AI 비서 열람·검수 대상에서 제외되는 독립 공간입니다
+        </p>
+      </div>
+
+      <!-- 작성 · 수정 폼 -->
+      <form id="muse-form" hidden onsubmit="saveMusePrompt(event)" class="space-y-3 rounded-2xl border border-white/10 bg-surface-900/90 p-4 text-sm">
+        <div class="flex items-center justify-between gap-2">
+          <h3 id="muse-form-title" class="text-sm font-bold text-white">새 프롬프트 작성</h3>
+          <span class="text-[10px] text-slate-500">이 브라우저에만 저장됩니다</span>
+        </div>
+        <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+          <div>
+            <label for="muse-title" class="mb-1 block text-xs font-semibold text-slate-300">제목</label>
+            <input id="muse-title" type="text" required placeholder="제목"
+              class="w-full rounded-xl border border-white/10 bg-surface-950 px-3 py-2 text-xs text-white placeholder-slate-500 focus:border-teal-500 focus:outline-none" />
+          </div>
+          <div>
+            <label for="muse-category" class="mb-1 block text-xs font-semibold text-slate-300">카테고리</label>
+            <input id="muse-category" type="text" list="muse-category-options" placeholder="카테고리 · 화풍 태그"
+              class="w-full rounded-xl border border-white/10 bg-surface-950 px-3 py-2 text-xs text-white placeholder-slate-500 focus:border-teal-500 focus:outline-none" />
+            <datalist id="muse-category-options">
+              <option value="반실사"></option>
+              <option value="카라 애니메"></option>
+              <option value="카라선화"></option>
+              <option value="예쁜선화"></option>
+              <option value="색연필선화"></option>
+              <option value="로판웹툰체"></option>
+              <option value="한국인 실사"></option>
+              <option value="크랙"></option>
+              <option value="포스타입"></option>
+              <option value="X 업로드"></option>
+              <option value="기타"></option>
+            </datalist>
+          </div>
+        </div>
+        <div>
+          <label for="muse-tags" class="mb-1 block text-xs font-semibold text-slate-300">태그 (쉼표 구분)</label>
+          <input id="muse-tags" type="text" placeholder="태그1, 태그2"
+            class="w-full rounded-xl border border-white/10 bg-surface-950 px-3 py-2 text-xs text-white placeholder-slate-500 focus:border-teal-500 focus:outline-none" />
+        </div>
+        <div>
+          <label for="muse-memo" class="mb-1 block text-xs font-semibold text-slate-300">메모</label>
+          <textarea id="muse-memo" rows="2" placeholder="세팅 · 시드 · 수정 메모"
+            class="w-full rounded-xl border border-white/10 bg-surface-950 px-3 py-2 text-xs text-slate-200 placeholder-slate-500 focus:border-teal-500 focus:outline-none"></textarea>
+        </div>
+        <div>
+          <label for="muse-body" class="mb-1 block text-xs font-semibold text-slate-300">프롬프트 본문</label>
+          <textarea id="muse-body" rows="5" required placeholder="프롬프트 본문"
+            class="w-full rounded-xl border border-white/10 bg-surface-950 px-3 py-2 font-mono text-xs text-slate-200 placeholder-slate-500 focus:border-teal-500 focus:outline-none"></textarea>
+        </div>
+        <div class="flex items-center justify-end gap-2">
+          <button type="button" onclick="closeMuseForm()"
+            class="rounded-xl border border-white/10 px-4 py-2 text-xs font-semibold text-slate-300 transition hover:bg-surface-800">취소</button>
+          <button id="muse-save-btn" type="submit"
+            class="rounded-xl bg-teal-600 px-4 py-2 text-xs font-semibold text-white shadow transition hover:bg-teal-500">저장</button>
+        </div>
+      </form>
+
+      <!-- 검색 · 필터 -->
+      <div class="space-y-2.5 rounded-2xl border border-white/10 bg-surface-900/80 px-4 py-3">
+        <div class="flex flex-col gap-2 sm:flex-row sm:items-center">
+          <div class="relative w-full sm:max-w-sm">
+            <input id="muse-search" type="text" oninput="handleMuseSearch(this.value)" placeholder="제목 · 카테고리 · 태그 · 본문 검색..."
+              class="w-full rounded-xl border border-white/10 bg-surface-950 px-3 py-2 pr-8 text-sm text-white placeholder-slate-400 focus:border-teal-500 focus:outline-none" />
+            <button id="muse-clear-search" type="button" onclick="clearMuseSearch()" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-xs text-slate-400 hover:text-white">✕</button>
+          </div>
+          <span id="muse-count" class="text-xs font-semibold text-slate-300 sm:ml-auto">0개</span>
+        </div>
+        <div id="muse-filter-pills" class="flex flex-wrap items-center gap-1.5"></div>
+      </div>
+
+      <p class="text-[11px] leading-relaxed text-slate-500">이 화면의 프롬프트는 카탈로그 검색 · 복사 · TXT 내보내기와 🛠️ 제작실에 섞이지 않습니다. 백업은 <b class="text-slate-300">JSON 내보내기</b>로 받아 두세요. 이 브라우저에서 저장한 카드는 <code class="rounded bg-surface-850 px-1">localStorage</code>의 전용 키 하나(<code class="rounded bg-surface-850 px-1">sera_studio_muse_v1</code>)에만 들어가고 외부로 전송하지 않습니다.</p>
+
+      <div id="muse-grid" class="grid grid-cols-1 gap-4 xl:grid-cols-2"></div>
     </section>
 
     <!-- 성민 님 전용 프롬프트 제작실 (2026-12-09) — 브라우저 localStorage 전용, 카탈로그와 분리 -->

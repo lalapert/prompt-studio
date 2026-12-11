@@ -182,7 +182,7 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
     nodes => nodes.map(node => node.getAttribute('src') ?? node.getAttribute('href'))
   );
   assert.deepEqual(assets.map(name => name.replace(/\.[a-f0-9]{12}(?=\.)/, '.hash')), [
-    './styles.hash.css', './prompts.hash.js', './prompts-adult.hash.js', './prompts-wallpaper.hash.js', './prompts-upload.hash.js', './prompts-anime-v73.hash.js', './prompts-anime-v75.hash.js', './prompts-anime-v92.hash.js', './prompts-anime-v93.hash.js', './prompts-anime-v94.hash.js', './prompts-anime-v95.hash.js', './prompts-anime-v96.hash.js', './prompts-oc-v76.hash.js', './prompts-comic.hash.js', './prompts-format.hash.js', './work-index.hash.js', './studio-reference.hash.js', './app.hash.js'
+    './styles.hash.css', './prompts.hash.js', './prompts-adult.hash.js', './prompts-wallpaper.hash.js', './prompts-upload.hash.js', './prompts-anime-v73.hash.js', './prompts-anime-v75.hash.js', './prompts-anime-v92.hash.js', './prompts-anime-v93.hash.js', './prompts-anime-v94.hash.js', './prompts-anime-v95.hash.js', './prompts-anime-v96.hash.js', './prompts-oc-v76.hash.js', './prompts-comic.hash.js', './prompts-format.hash.js', './prompts-muse.hash.js', './work-index.hash.js', './studio-reference.hash.js', './app.hash.js'
   ]);
   assert.equal(await page.locator('#prompt-grid').evaluate(el => getComputedStyle(el).display), 'grid');
   assert.equal(await page.locator('#add-prompt-modal').isVisible(), false);
@@ -8019,4 +8019,136 @@ test('v100 — 시노부 두 벌이 한 키(정본 88→87)로 통합되고 카�
   assert.equal(entries.length, 1, '제작실 레퍼런스 시노부 한 항목');
   assert.equal(entries[0].key, 'shinobu-kocho');
   assert.equal(entries[0].cards, 34, '제작실 카드 수 34');
+});
+
+// 2026-12-11 성민 님 전달(뮤즈 전용 공간): 상단 `🎨 뮤즈 전용` 토글과 독립 화면.
+// 일반·성인 카탈로그·성민 님 제작실과 데이터·검색·카운트·필터·저장 키를 모두 나누고,
+// 저장소 슬롯(src/prompts-muse.js)은 빈 틀 상태로 남는다(샘플 프롬프트를 넣지 않는다).
+test('뮤즈 전용 공간 — 토글로 열고 닫으며 카탈로그·제작실과 데이터가 섞이지 않는다', async t => {
+  const context = await openContext(t);
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+
+  // 토글은 상단 5대 메뉴 밖에 있고, 6개 메뉴 구조는 그대로다.
+  const toggle = page.locator('#muse-link');
+  assert.equal(await page.locator('#main-menu [data-main-menu]').count(), 6, '상단 메뉴 구조는 그대로, 뮤즈 토글은 그 밖');
+  assert.equal((await toggle.innerText()).replace(/\s+/g, ' ').trim(), '🎨 뮤즈 전용 OFF');
+  assert.equal(await toggle.getAttribute('aria-checked'), 'false');
+  assert.equal(await page.locator('#muse-page').isVisible(), false);
+
+  // 켜면 독립 화면이 열리고 카탈로그·사이드바가 숨는다.
+  await toggle.click();
+  assert.equal(await page.locator('#muse-page').isVisible(), true);
+  assert.equal(await page.locator('#catalog-page').isVisible(), false);
+  assert.equal(await page.locator('#sidebar').isVisible(), false, '카탈로그 사이드바 숨김');
+  assert.equal(await toggle.getAttribute('aria-checked'), 'true');
+  assert.equal((await toggle.innerText()).replace(/\s+/g, ' ').trim(), '🎨 뮤즈 전용 ON');
+  assert.match(
+    (await page.locator('#muse-guard-badge').innerText()).replace(/\s+/g, ' '),
+    /뮤즈 전용 공간 — 이 화면의 프롬프트는 AI 비서 열람·검수 대상에서 제외되는 독립 공간입니다/
+  );
+
+  // 저장소 슬롯은 빈 틀 — 카드 0장, 저장소 배지 0.
+  assert.equal(await page.locator('#muse-grid article').count(), 0);
+  assert.equal((await page.locator('#muse-slot-badge').innerText()).trim(), '저장소 슬롯 0');
+  assert.match(await page.locator('#muse-grid').innerText(), /아직 뮤즈 님의 프롬프트가 없습니다/);
+
+  // 이 브라우저 저장 — 작성·저장·복사·새로고침 유지.
+  await page.locator('#muse-new-btn').click();
+  assert.equal(await page.locator('#muse-form').isVisible(), true);
+  await page.locator('#muse-title').fill('뮤즈 테스트 카드');
+  await page.locator('#muse-category').fill('기타');
+  await page.locator('#muse-tags').fill('테스트, 임시');
+  const firstBody = 'muse space temp body for ui test';
+  await page.locator('#muse-body').fill(firstBody);
+  await page.locator('#muse-save-btn').click();
+  assert.equal(await page.locator('#muse-form').isVisible(), false);
+  assert.equal(await page.locator('#muse-grid article').count(), 1);
+  assert.equal(await page.locator('#muse-grid article').getAttribute('data-muse-source'), 'local', '내 저장 카드');
+  assert.equal((await page.locator('#muse-count').innerText()).trim(), '1개');
+  const stored = await page.evaluate(() => JSON.parse(localStorage.getItem('sera_studio_muse_v1')));
+  assert.equal(stored.items.length, 1);
+  assert.equal(stored.version, 1);
+  assert.equal(await page.evaluate(() => localStorage.getItem('sera_studio_workspace_v1')), null, '제작실 키와 분리');
+  assert.equal(await page.evaluate(() => localStorage.getItem('sera_studio_custom_prompts_v3')), null, '카탈로그 직접 추가와 분리');
+
+  await page.reload();
+  assert.equal(await page.locator('#muse-page').isVisible(), true, '새로고침 뒤에도 뮤즈 화면이 열린다');
+  assert.equal(await page.locator('#muse-grid article').count(), 1);
+
+  const card = page.locator('#muse-grid article').first();
+  await card.getByRole('button', { name: '복사', exact: true }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, firstBody);
+
+  // 수정 — 새 카드를 만들지 않는다.
+  await card.getByRole('button', { name: '수정' }).click();
+  assert.equal(await page.locator('#muse-form-title').innerText(), '프롬프트 수정');
+  await page.locator('#muse-title').fill('뮤즈 테스트 카드 v2');
+  await page.locator('#muse-save-btn').click();
+  assert.equal(await page.locator('#muse-grid article').count(), 1);
+  assert.equal(await page.locator('#muse-grid article').filter({ hasText: '뮤즈 테스트 카드 v2' }).count(), 1);
+
+  // 검색 — 카탈로그 검색과 섞이지 않는다(같은 키워드로 카탈로그는 0장).
+  await page.locator('#muse-search').fill('임시');
+  assert.equal(await page.locator('#muse-grid article').count(), 1);
+  await page.locator('#muse-search').fill('없는 키워드');
+  assert.match(await page.locator('#muse-grid').innerText(), /검색 조건에 맞는 프롬프트가 없습니다/);
+  await page.locator('#muse-clear-search').click();
+  assert.equal(await page.locator('#muse-grid article').count(), 1);
+
+  // JSON 내보내기 → 불러오기(중복은 건너뜀).
+  const [download] = await Promise.all([
+    page.waitForEvent('download'),
+    page.locator('#muse-export-btn').click()
+  ]);
+  assert.match(download.suggestedFilename(), /^muse_prompt_space_\d{4}-\d{2}-\d{2}\.json$/);
+  const exported = JSON.parse(await readFile(await download.path(), 'utf8'));
+  assert.equal(exported.items.length, 1);
+
+  const dir = await mkdtemp(join(tmpdir(), 'muse-import-'));
+  const importPath = join(dir, 'muse.json');
+  await writeFile(importPath, JSON.stringify({
+    app: 'prompt-studio-muse-space',
+    version: 1,
+    items: [
+      { title: '불러온 뮤즈 카드', category: '기타', tags: [], memo: '', body: 'imported muse temp body' },
+      { title: '뮤즈 테스트 카드 v2', body: firstBody }
+    ]
+  }));
+  await page.locator('#muse-import-file').setInputFiles(importPath);
+  await page.waitForFunction(() => document.querySelectorAll('#muse-grid article').length === 2);
+  assert.equal(await page.locator('#muse-grid article').filter({ hasText: '불러온 뮤즈 카드' }).count(), 1);
+
+  // 삭제.
+  page.once('dialog', dialog => dialog.accept());
+  await page.locator('#muse-grid article').filter({ hasText: '불러온 뮤즈 카드' }).getByRole('button', { name: '삭제' }).click();
+  await page.waitForFunction(() => document.querySelectorAll('#muse-grid article').length === 1);
+
+  // 토글을 끄면 보던 카탈로그로 돌아가고, 뮤즈 카드는 카탈로그에 없다.
+  await toggle.click();
+  assert.equal(await page.locator('#muse-page').isVisible(), false);
+  assert.equal(await page.locator('#catalog-page').isVisible(), true);
+  assert.equal(await toggle.getAttribute('aria-checked'), 'false');
+  await page.locator('#search-input').fill('뮤즈 테스트 카드 v2');
+  assert.equal(await page.locator('#prompt-grid').getByText('뮤즈 테스트 카드 v2').count(), 0, '카탈로그 검색에 섞이지 않는다');
+  await page.locator('#clear-search-btn').click();
+
+  // 성민 님 제작실도 비어 있고, 뮤즈 카드는 그쪽으로 넘어가지 않는다.
+  await page.locator('#workspace-link').click();
+  assert.equal(await page.locator('#workspace-page').isVisible(), true);
+  assert.equal(await page.locator('#workspace-grid article').count(), 0);
+  assert.equal(await page.evaluate(() => localStorage.getItem('sera_studio_workspace_v1')), null);
+
+  // 모바일에서도 토글이 화면 안에서 눌린다.
+  await page.setViewportSize({ width: 390, height: 844 });
+  const box = await toggle.boundingBox();
+  assert.ok(box && box.x >= 0 && box.x + box.width <= 390.5, `뮤즈 토글이 화면 안 (${box?.x} + ${box?.width})`);
+  await toggle.click();
+  assert.equal(await page.locator('#muse-page').isVisible(), true);
+  const pageBox = await page.locator('#muse-page').boundingBox();
+  assert.ok(pageBox && pageBox.x >= 0 && pageBox.x + pageBox.width <= 390.5, '뮤즈 화면이 화면 폭 안');
+  assert.deepEqual(errors, []);
 });

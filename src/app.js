@@ -262,7 +262,10 @@ const STORAGE_KEYS = {
   adultMix: "sera_studio_adult_mix_v1",
   // 성민 님 전용 프롬프트 제작실(2026-12-09). 이 키 하나에만 저장하고 서버로 보내지 않는다.
   // 카탈로그 직접 추가(`sera_studio_custom_prompts_v3`)와도 섞지 않는다.
-  workspace: "sera_studio_workspace_v1"
+  workspace: "sera_studio_workspace_v1",
+  // 뮤즈 전용 공간(v101, 2026-12-11). 카탈로그·성민 님 제작실과 겹치지 않는 전용 키 하나뿐이다.
+  // 저장소 슬롯 `src/prompts-muse.js`(빈 틀)와는 별개로, 화면에서 저장한 카드만 이 키에 들어간다.
+  muse: "sera_studio_muse_v1"
 };
 
 const WALLPAPER_PURPOSE_FILTERS = [
@@ -441,6 +444,9 @@ const state = {
   checked: {},
   // 성민 님 전용 제작실의 화면 상태(검색·필터·수정 중인 카드). 내용은 localStorage에서 읽는다.
   workspace: { items: [], filter: "all", search: "", editingId: null },
+  // 뮤즈 전용 공간(v101)의 화면 상태. 카탈로그·제작실과 별개의 화면이며,
+  // 화면에서 저장한 카드는 전용 localStorage 키(STORAGE_KEYS.muse)에만 둔다.
+  muse: { items: [], filter: "all", search: "", editingId: null },
   // 제작실 레퍼런스(화풍 접두·접미 · 애니메 캐릭터 묘사)의 화면 상태
   // quickStyle·quickChar는 작성 폼 안 「빠른 레퍼런스」에서 고른 화풍·캐릭터다(2026-12-09).
   workspaceRef: { styleFilter: "all", charWork: "all", charSearch: "", quickStyle: "", quickStyleSearch: "", quickChar: "", quickCharSearch: "" },
@@ -459,6 +465,12 @@ function isWallpaperPage() {
 // 성민 님 전용 프롬프트 제작실 화면인가. 카탈로그·화보와 별개의 세 번째 화면이다.
 function isWorkspacePage() {
   return state.page === "workspace";
+}
+
+// 뮤즈 전용 공간(v101) 화면인가. 상단 `🎨 뮤즈 전용` 토글의 상태가 곧 이 화면이다.
+// 카탈로그·화보·제작실과 완전히 분리된 독립 화면이다.
+function isMusePage() {
+  return state.page === "muse";
 }
 
 // 「만화 연재(만화 제작실)」 화면인가. 2026-12-09 하리 님 지시로 상단 메뉴에 신설했다.
@@ -1284,8 +1296,9 @@ function loadState() {
   state.adultMix = readStored(STORAGE_KEYS.adultMix) !== false;
 
   const savedPage = readStored(STORAGE_KEYS.page);
-  state.page = savedPage === "wallpaper" || savedPage === "workspace" ? savedPage : "catalog";
+  state.page = savedPage === "wallpaper" || savedPage === "workspace" || savedPage === "muse" ? savedPage : "catalog";
   state.workspace.items = readWorkspaceItems();
+  state.muse.items = readMuseItems();
   const saved = readStored(isWallpaperPage() ? STORAGE_KEYS.wallpaperNavigation : STORAGE_KEYS.navigation);
   if (!saved || !Object.hasOwn(STYLE_RECIPES, saved.style)) return;
   state.style = saved.style;
@@ -1350,10 +1363,12 @@ const MAIN_MENU_LABELS = {
   x: "X 업로드",
   adult: "성인 카탈로그",
   // 5대 메뉴 밖의 개인 화면이라 버튼에는 넣지 않고 라벨로만 쓴다.
-  workspace: "성민 님 제작실"
+  workspace: "성민 님 제작실",
+  muse: "뮤즈 전용 공간"
 };
 
 function currentMainMenu() {
+  if (isMusePage()) return "muse";
   if (isWorkspacePage()) return "workspace";
   if (isFormatPage()) return "format";
   if (isComicPage()) return "comic";
@@ -1372,6 +1387,15 @@ function renderMainMenu() {
   if (catalogLink) catalogLink.setAttribute("aria-pressed", String(!active));
   const workspaceLink = document.getElementById("workspace-link");
   if (workspaceLink) workspaceLink.setAttribute("aria-pressed", String(active === "workspace"));
+  // 뮤즈 전용 공간 토글 — 켜져 있으면(뮤즈 화면이면) ON으로 보인다.
+  const museOn = isMusePage();
+  const museLink = document.getElementById("muse-link");
+  if (museLink) {
+    museLink.setAttribute("aria-pressed", String(museOn));
+    museLink.setAttribute("aria-checked", String(museOn));
+    const museLabel = museLink.querySelector("[data-muse-label]");
+    if (museLabel) museLabel.textContent = museOn ? "뮤즈 전용 ON" : "뮤즈 전용 OFF";
+  }
   const formatLink = document.getElementById("format-link");
   if (formatLink) formatLink.setAttribute("aria-pressed", String(active === "format"));
   const activeLabel = document.getElementById("main-menu-active-label");
@@ -1379,6 +1403,8 @@ function renderMainMenu() {
 }
 
 function openMainMenu(id) {
+  // 뮤즈 전용 공간에서 5대 메뉴를 누르면 카탈로그로 돌아간 뒤 그 화면을 연다.
+  if (isMusePage()) leaveMuseSpace();
   // 제작실에서 5대 메뉴를 누르면 카탈로그로 돌아간 뒤 그 화면을 연다.
   if (isWorkspacePage()) leaveWorkspace();
   // 「만화 연재」는 카탈로그·화보와 나란한 독립 화면이다.
@@ -2560,25 +2586,30 @@ function renderPageVisibility() {
   const workspace = isWorkspacePage();
   const comic = isComicPage();
   const format = isFormatPage();
+  const muse = isMusePage();
   const catalog = document.getElementById("catalog-page");
-  if (catalog) catalog.hidden = workspace || comic || format;
+  if (catalog) catalog.hidden = workspace || comic || format || muse;
   const page = document.getElementById("workspace-page");
   if (page) page.hidden = !workspace;
   const comicPage = document.getElementById("comic-page");
   if (comicPage) comicPage.hidden = !comic;
   const formatPage = document.getElementById("format-page");
   if (formatPage) formatPage.hidden = !format;
+  const musePage = document.getElementById("muse-page");
+  if (musePage) musePage.hidden = !muse;
   const sidebar = document.getElementById("sidebar");
-  if (sidebar) sidebar.classList.toggle("hidden", workspace || comic || format);
+  if (sidebar) sidebar.classList.toggle("hidden", workspace || comic || format || muse);
   const backdrop = document.getElementById("sidebar-backdrop");
   if (backdrop) backdrop.classList.add("hidden");
   document.body.classList.toggle("page-workspace", workspace);
   document.body.classList.toggle("page-comic", comic);
   document.body.classList.toggle("page-format", format);
+  document.body.classList.toggle("page-muse", muse);
 }
 
 function openWorkspace() {
   if (isWorkspacePage()) return;
+  if (isMusePage()) leaveMuseSpace();
   // 돌아올 자리를 남긴다(카탈로그·화보 어느 쪽에서 왔든 그대로 돌아간다).
   state.catalogReturn = { page: isWallpaperPage() ? "wallpaper" : "catalog", style: state.style, section: state.section };
   writeStored(STORAGE_KEYS.catalogReturn, state.catalogReturn);
@@ -2639,6 +2670,7 @@ const COMIC_ROLE_LABELS = {
 
 function openComicPage(seriesId) {
   const known = COMIC_SERIES.some(series => series.id === seriesId);
+  if (isMusePage()) leaveMuseSpace();
   if (isWorkspacePage()) leaveWorkspace();
   if (!isComicPage()) {
     // 돌아올 자리를 남긴다(카탈로그·화보 어느 쪽에서 왔든 그대로 돌아간다).
@@ -3464,6 +3496,397 @@ async function importWorkspaceFile(input) {
   showToast(`${added.length}개를 불러왔습니다.${skipped ? ` (${skipped})` : ""}`);
 }
 
+// ── 뮤즈 전용 공간 (v101, 2026-12-11) ────────────────────────────────────
+// 성민 님 전달 지시: "뮤즈 전용 공간을 따로 만들고, 너희는 프롬프트를 보지 마."
+// - 화면에서 저장한 카드는 이 브라우저의 localStorage(`sera_studio_muse_v1`) 하나뿐이다(서버 전송 0).
+// - 저장소 슬롯 `src/prompts-muse.js`의 `MUSE_PROMPTS`는 화면에 카드로 보여 주기만 한다(읽기 전용).
+//   화면의 작성·수정·삭제는 이 브라우저 저장분에만 적용되고 저장소 파일은 건드리지 않는다.
+// - 카탈로그(일반·성인)·성민 님 제작실과 검색·카운트·필터·저장 키를 모두 나눈다.
+// - 비서·AI 전원은 이 화면의 프롬프트를 열람·수정·검수하지 않는다(PROMPT_WRITING_RULES.md §21-5).
+//   코드는 스키마와 화면만 다룬다.
+const MUSE_ID_PATTERN = /^[A-Za-z0-9_-]{1,64}$/;
+
+function museSlotPrompts() {
+  const list = typeof MUSE_PROMPTS !== "undefined" && Array.isArray(MUSE_PROMPTS) ? MUSE_PROMPTS : [];
+  return list
+    .filter(item => item && typeof item === "object" && typeof item.body === "string" && !!item.body.trim())
+    .map((item, index) => {
+      // 저장소 카드의 id는 화면 속성에만 쓰인다. id가 없거나 형식이 다르면 순번으로 고정한다
+      // (화면을 다시 그릴 때마다 새 id를 만들지 않는다).
+      const id = typeof item.id === "string" && MUSE_ID_PATTERN.test(item.id) ? item.id : `MU-SLOT-${index + 1}`;
+      return normalizeMuseItem({ ...item, id });
+    });
+}
+
+function readMuseItems() {
+  const stored = readStored(STORAGE_KEYS.muse);
+  const list = Array.isArray(stored) ? stored : Array.isArray(stored?.items) ? stored.items : [];
+  return list
+    .filter(item => item && typeof item === "object" && typeof item.body === "string")
+    .map(normalizeMuseItem);
+}
+
+function newMuseId() {
+  return "MU-" + crypto.randomUUID();
+}
+
+function normalizeMuseItem(item) {
+  const now = new Date().toISOString();
+  const id = typeof item.id === "string" && MUSE_ID_PATTERN.test(item.id) ? item.id : newMuseId();
+  return {
+    id,
+    title: String(item.title ?? "").slice(0, 120),
+    category: String(item.category ?? "").slice(0, 60),
+    tags: Array.isArray(item.tags) ? item.tags.map(tag => String(tag)).slice(0, 20) : [],
+    memo: String(item.memo ?? ""),
+    body: String(item.body ?? ""),
+    createdAt: typeof item.createdAt === "string" ? item.createdAt : now,
+    updatedAt: typeof item.updatedAt === "string" ? item.updatedAt : now
+  };
+}
+
+function writeMuseItems(items) {
+  if (!writeStored(STORAGE_KEYS.muse, {
+    app: "prompt-studio-muse-space",
+    owner: "뮤즈 전용",
+    version: 1,
+    updatedAt: new Date().toISOString(),
+    items
+  })) return false;
+  state.muse.items = items;
+  return true;
+}
+
+function openMuseSpace() {
+  if (isMusePage()) return;
+  // 제작실 폼을 열어 둔 채로 넘어와도 저장하지 않은 입력이 화면에 남지 않게 닫는다.
+  if (isWorkspacePage()) {
+    state.workspace.editingId = null;
+    const workspaceForm = document.getElementById("workspace-form");
+    if (workspaceForm) workspaceForm.hidden = true;
+  }
+  state.catalogReturn = { page: isWallpaperPage() ? "wallpaper" : "catalog", style: state.style, section: state.section };
+  writeStored(STORAGE_KEYS.catalogReturn, state.catalogReturn);
+  state.page = "muse";
+  writeStored(STORAGE_KEYS.page, "muse");
+  state.muse.filter = "all";
+  state.muse.search = "";
+  state.muse.editingId = null;
+}
+
+function leaveMuseSpace() {
+  if (!isMusePage()) return;
+  const back = readStored(STORAGE_KEYS.catalogReturn);
+  state.page = back?.page === "wallpaper" ? "wallpaper" : "catalog";
+  writeStored(STORAGE_KEYS.page, state.page);
+  if (back && Object.hasOwn(STYLE_RECIPES, back.style)) {
+    state.style = back.style;
+    state.section = back.section;
+  }
+  state.filter = "all";
+  state.muse.editingId = null;
+  const form = document.getElementById("muse-form");
+  if (form) form.hidden = true;
+}
+
+// `🎨 뮤즈 전용` 토글 — 켜면 뮤즈 전용 공간이 열리고, 끄면 보던 카탈로그로 돌아간다.
+function toggleMuseSpace() {
+  if (isMusePage()) {
+    leaveMuseSpace();
+    showToast("뮤즈 전용 공간을 닫았습니다.");
+  } else {
+    openMuseSpace();
+    showToast("뮤즈 전용 공간을 열었습니다.");
+  }
+  renderAll();
+  window.scrollTo({ top: 0 });
+}
+
+function renderMusePage() {
+  renderPageVisibility();
+  renderMainMenu();
+  const mobileLabel = document.getElementById("mobile-active-label");
+  if (mobileLabel) mobileLabel.textContent = "뮤즈 전용 공간 · 독립 저장";
+  renderMuse();
+}
+
+function museCards() {
+  return [
+    ...museSlotPrompts().map(item => ({ ...item, source: "slot" })),
+    ...state.muse.items.map(item => ({ ...item, source: "local" }))
+  ];
+}
+
+function museCard(key) {
+  const [source, id] = String(key).split(":");
+  return museCards().find(card => card.source === source && card.id === id);
+}
+
+function renderMuse() {
+  const cards = museCards();
+  const slotCount = cards.filter(card => card.source === "slot").length;
+  const term = state.muse.search.trim().toLowerCase();
+  const categories = [...new Set(cards.map(card => card.category.trim()).filter(Boolean))];
+  if (state.muse.filter.startsWith("cat:") && !categories.includes(state.muse.filter.slice(4))) {
+    state.muse.filter = "all";
+  }
+  const visible = cards
+    .filter(card => {
+      if (state.muse.filter.startsWith("cat:") && card.category.trim() !== state.muse.filter.slice(4)) return false;
+      if (!term) return true;
+      const hay = `${card.title} ${card.category} ${card.tags.join(" ")} ${card.memo} ${card.body}`.toLowerCase();
+      return hay.includes(term);
+    })
+    .sort((a, b) => {
+      if (a.source !== b.source) return a.source === "slot" ? -1 : 1;
+      return String(b.updatedAt).localeCompare(String(a.updatedAt));
+    });
+
+  const slotBadge = document.getElementById("muse-slot-badge");
+  if (slotBadge) slotBadge.textContent = `저장소 슬롯 ${slotCount}`;
+  const count = document.getElementById("muse-count");
+  if (count) count.textContent = cards.length === visible.length ? `${visible.length}개` : `${visible.length}개 / 전체 ${cards.length}개`;
+
+  const pills = [
+    { id: "all", label: `전체 (${cards.length})` },
+    ...categories.map(category => ({
+      id: "cat:" + category,
+      label: `${category} (${cards.filter(card => card.category.trim() === category).length})`
+    }))
+  ];
+  const pillsBox = document.getElementById("muse-filter-pills");
+  if (pillsBox) {
+    pillsBox.innerHTML = pills.length > 1 ? pills.map(pill => `
+      <button type="button" onclick="setMuseFilter('${escapeHtml(pill.id)}')"
+        class="rounded-xl border px-3 py-1.5 text-xs font-semibold transition ${state.muse.filter === pill.id ? 'border-teal-500 bg-teal-600/30 text-white' : 'border-white/10 bg-surface-900 text-slate-300 hover:bg-surface-800 hover:text-white'}">
+        ${escapeHtml(pill.label)}
+      </button>
+    `).join("") : "";
+  }
+
+  const search = document.getElementById("muse-search");
+  if (search && search.value !== state.muse.search) search.value = state.muse.search;
+  const clearSearch = document.getElementById("muse-clear-search");
+  if (clearSearch) clearSearch.classList.toggle("hidden", !state.muse.search.trim());
+
+  const grid = document.getElementById("muse-grid");
+  if (!grid) return;
+  if (!cards.length) {
+    grid.innerHTML = `<div class="xl:col-span-2 rounded-2xl border border-white/10 bg-surface-900 p-10 text-center text-sm text-slate-400">
+      아직 뮤즈 님의 프롬프트가 없습니다. <button type="button" onclick="openMuseForm()" class="rounded-lg bg-teal-600 px-2.5 py-1 text-xs font-semibold text-white transition hover:bg-teal-500">+ 새 프롬프트</button>로 이 브라우저에 저장하거나, 뮤즈 님이 <code class="rounded bg-surface-850 px-1">src/prompts-muse.js</code>의 <code class="rounded bg-surface-850 px-1">MUSE_PROMPTS</code>를 채우면 이 화면에 <b class="text-teal-200">저장소</b> 카드로 나타납니다.
+    </div>`;
+    return;
+  }
+  if (!visible.length) {
+    grid.innerHTML = `<div class="xl:col-span-2 rounded-2xl border border-white/10 bg-surface-900 p-10 text-center text-sm text-slate-400">검색 조건에 맞는 프롬프트가 없습니다.</div>`;
+    return;
+  }
+  grid.innerHTML = visible.map(renderMuseCard).join("");
+}
+
+function renderMuseCard(card) {
+  const key = `${card.source}:${card.id}`;
+  const tags = card.tags ?? [];
+  const isSlot = card.source === "slot";
+  return `
+    <article data-muse-id="${escapeHtml(key)}" data-muse-source="${escapeHtml(card.source)}" class="flex flex-col justify-between rounded-2xl border ${isSlot ? 'border-teal-500/25' : 'border-teal-500/15'} bg-surface-900/90 p-4 transition-all hover:border-teal-400/40">
+      <div>
+        <div class="mb-2.5 flex items-start justify-between gap-2">
+          <div class="min-w-0">
+            <div class="mb-1 flex flex-wrap items-center gap-1.5">
+              ${card.category ? `<span class="rounded-md border border-teal-400/30 bg-teal-500/15 px-1.5 py-0.5 text-[10px] font-bold text-teal-200">${escapeHtml(card.category)}</span>` : ""}
+              <span class="rounded-md bg-surface-800 px-1.5 py-0.5 text-[10px] ${isSlot ? 'text-teal-300' : 'text-slate-400'}">${isSlot ? "저장소" : "내 저장"}</span>
+            </div>
+            <h4 class="text-sm font-bold leading-snug text-white">${escapeHtml(card.title || "(제목 없음)")}</h4>
+          </div>
+          <div class="flex shrink-0 items-center gap-1.5">
+            <button type="button" onclick="copyMusePrompt('${escapeHtml(key)}')"
+              class="rounded-xl bg-white/10 px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-teal-600">복사</button>
+            ${isSlot ? "" : `
+            <button type="button" onclick="openMuseForm('${escapeHtml(card.id)}')"
+              class="rounded-xl bg-white/5 px-2.5 py-1.5 text-xs font-semibold text-slate-300 transition hover:bg-surface-800 hover:text-white">수정</button>
+            <button type="button" onclick="deleteMusePrompt('${escapeHtml(card.id)}')"
+              class="rounded-xl bg-white/5 px-2.5 py-1.5 text-xs text-slate-400 transition hover:bg-red-600/80 hover:text-white">삭제</button>`}
+          </div>
+        </div>
+        ${card.memo ? `<p class="mb-2 whitespace-pre-wrap text-xs leading-relaxed text-slate-400">${escapeHtml(card.memo)}</p>` : ""}
+        <div class="prompt-box max-h-40 overflow-y-auto rounded-xl border border-white/5 bg-surface-950 p-3">
+          <p class="select-all whitespace-pre-wrap font-mono text-[11px] leading-relaxed text-slate-300">${escapeHtml(card.body)}</p>
+        </div>
+      </div>
+      <div class="mt-2.5 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-400">
+        <div class="flex flex-wrap gap-1">${tags.map(tag => `<span class="rounded bg-surface-850 px-1.5 py-0.5 text-[10px]">#${escapeHtml(tag)}</span>`).join("")}</div>
+        <span class="text-[10px] text-slate-500">${isSlot ? "저장소 슬롯" : `수정 ${escapeHtml(formatWorkspaceTime(card.updatedAt))}`}</span>
+      </div>
+    </article>
+  `;
+}
+
+function openMuseForm(id = null) {
+  const item = id ? state.muse.items.find(entry => entry.id === id) : null;
+  state.muse.editingId = item ? item.id : null;
+  const form = document.getElementById("muse-form");
+  if (!form) return;
+  document.getElementById("muse-form-title").textContent = item ? "프롬프트 수정" : "새 프롬프트 작성";
+  document.getElementById("muse-save-btn").textContent = item ? "수정 저장" : "저장";
+  document.getElementById("muse-title").value = item?.title ?? "";
+  document.getElementById("muse-category").value = item?.category ?? "";
+  document.getElementById("muse-tags").value = (item?.tags ?? []).join(", ");
+  document.getElementById("muse-memo").value = item?.memo ?? "";
+  document.getElementById("muse-body").value = item?.body ?? "";
+  form.hidden = false;
+  form.scrollIntoView({ block: "nearest" });
+  document.getElementById("muse-title").focus();
+}
+
+function closeMuseForm() {
+  state.muse.editingId = null;
+  const form = document.getElementById("muse-form");
+  if (!form) return;
+  form.hidden = true;
+  form.reset();
+}
+
+function saveMusePrompt(event) {
+  event.preventDefault();
+  const title = document.getElementById("muse-title").value.trim();
+  const body = document.getElementById("muse-body").value.trim();
+  if (!title || !body) {
+    showToast("제목과 프롬프트 본문을 입력해 주세요.");
+    return;
+  }
+  const category = document.getElementById("muse-category").value.trim();
+  const tags = document.getElementById("muse-tags").value.split(",").map(tag => tag.trim()).filter(Boolean);
+  const memo = document.getElementById("muse-memo").value.trim();
+  const now = new Date().toISOString();
+  const editing = state.muse.items.find(item => item.id === state.muse.editingId);
+  const items = editing
+    ? state.muse.items.map(item => item.id === editing.id
+      ? { ...item, title, category, tags, memo, body, updatedAt: now }
+      : item)
+    : [{ id: newMuseId(), title, category, tags, memo, body, createdAt: now, updatedAt: now }, ...state.muse.items];
+  if (!writeMuseItems(items)) return;
+  closeMuseForm();
+  state.muse.filter = "all";
+  state.muse.search = "";
+  renderMuse();
+  showToast(editing ? "프롬프트를 수정했습니다." : "뮤즈 전용 공간에 저장했습니다.");
+}
+
+function copyMusePrompt(key) {
+  const card = museCard(key);
+  if (!card) return;
+  copyText(card.body, `[${card.title || "뮤즈 프롬프트"}] 복사되었습니다!`);
+}
+
+function deleteMusePrompt(id) {
+  const item = state.muse.items.find(entry => entry.id === id);
+  if (!item) return;
+  if (!window.confirm(`'${item.title || "(제목 없음)"}' 프롬프트를 삭제할까요? 삭제한 프롬프트는 되돌릴 수 없습니다.`)) return;
+  const items = state.muse.items.filter(entry => entry.id !== id);
+  if (!writeMuseItems(items)) return;
+  if (state.muse.editingId === id) closeMuseForm();
+  renderMuse();
+  showToast("프롬프트를 삭제했습니다.");
+}
+
+function handleMuseSearch(value) {
+  state.muse.search = value;
+  renderMuse();
+}
+
+function clearMuseSearch() {
+  state.muse.search = "";
+  renderMuse();
+  document.getElementById("muse-search").focus();
+}
+
+function setMuseFilter(id) {
+  state.muse.filter = id;
+  renderMuse();
+}
+
+function exportMuse() {
+  const items = state.muse.items;
+  if (!items.length) {
+    showToast("내보낼 프롬프트가 없습니다.");
+    return;
+  }
+  const payload = {
+    app: "prompt-studio-muse-space",
+    owner: "뮤즈 전용",
+    version: 1,
+    exportedAt: new Date().toISOString(),
+    items
+  };
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json;charset=utf-8" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = `muse_prompt_space_${new Date().toISOString().slice(0, 10)}.json`;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+  showToast(`${items.length}개 프롬프트를 JSON으로 저장했습니다.`);
+}
+
+function pickMuseFile() {
+  document.getElementById("muse-import-file").click();
+}
+
+async function importMuseFile(input) {
+  const file = input?.files?.[0];
+  if (!file) return;
+  let parsed;
+  try {
+    parsed = JSON.parse(await file.text());
+  } catch {
+    input.value = "";
+    showToast("JSON 파일을 읽지 못했습니다.");
+    return;
+  }
+  const list = Array.isArray(parsed) ? parsed : Array.isArray(parsed?.items) ? parsed.items : null;
+  if (!list) {
+    input.value = "";
+    showToast("이 파일에는 뮤즈 전용 공간 프롬프트가 없습니다.");
+    return;
+  }
+  const seen = new Set(state.muse.items.map(item => `${item.title.trim()}\n${item.body.trim()}`));
+  const ids = new Set(state.muse.items.map(item => item.id));
+  const added = [];
+  let duplicate = 0;
+  let invalid = 0;
+  for (const raw of list) {
+    if (!raw || typeof raw !== "object" || typeof raw.body !== "string" || !raw.body.trim()) {
+      invalid += 1;
+      continue;
+    }
+    const title = String(raw.title ?? "").trim();
+    const key = `${title}\n${raw.body.trim()}`;
+    if (seen.has(key)) {
+      duplicate += 1;
+      continue;
+    }
+    const item = normalizeMuseItem({ ...raw, title: title || "(제목 없음)" });
+    if (ids.has(item.id)) item.id = newMuseId();
+    seen.add(key);
+    ids.add(item.id);
+    added.push(item);
+  }
+  input.value = "";
+  if (!added.length) {
+    showToast(duplicate ? `이미 있는 프롬프트 ${duplicate}개라 새로 넣을 것이 없습니다.` : "불러올 프롬프트가 없습니다.");
+    return;
+  }
+  if (!writeMuseItems([...added, ...state.muse.items])) return;
+  state.muse.filter = "all";
+  state.muse.search = "";
+  renderMuse();
+  const skipped = [duplicate ? `이미 있어 건너뜀 ${duplicate}개` : "", invalid ? `형식이 맞지 않아 건너뜀 ${invalid}개` : ""].filter(Boolean).join(" · ");
+  showToast(`${added.length}개를 불러왔습니다.${skipped ? ` (${skipped})` : ""}`);
+}
+
 // ── 포맷 템플릿(v85, 2026-12-10) — X 레퍼런스 2곳 분석분 ────────────────────
 // 데이터는 `src/prompts-format.js`(FORMAT_GROUPS · FORMAT_CARDS · buildFormatPrompt).
 // 카드 1장이 곧 프롬프트 1개이고, 입력한 값이 본문의 대괄호 자리를 바꾼다.
@@ -3491,6 +3914,7 @@ function formatGroupById(id) {
 }
 
 function openFormatPage(groupId) {
+  if (isMusePage()) leaveMuseSpace();
   if (isWorkspacePage()) leaveWorkspace();
   if (isComicPage()) leaveComic();
   if (!isFormatPage()) {
@@ -3662,6 +4086,10 @@ function copyFormatSkeleton(id) {
 }
 
 function renderAll() {
+  if (isMusePage()) {
+    renderMusePage();
+    return;
+  }
   if (isWorkspacePage()) {
     renderWorkspacePage();
     return;
@@ -3725,5 +4153,9 @@ window.addEventListener("storage", event => {
     // 다른 탭에서 제작실을 고쳤을 때만 다시 그린다(화면 내용은 읽지 않고 항목만 맞춘다).
     state.workspace.items = readWorkspaceItems();
     if (isWorkspacePage()) renderWorkspace();
+  } else if (event.key === STORAGE_KEYS.muse) {
+    // 다른 탭에서 뮤즈 전용 공간을 고쳤을 때만 다시 그린다.
+    state.muse.items = readMuseItems();
+    if (isMusePage()) renderMuse();
   }
 });

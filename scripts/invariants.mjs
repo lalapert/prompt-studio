@@ -248,6 +248,12 @@ if (process.argv[1] && import.meta.url === new URL(`file://${process.argv[1]}`).
     ...animeV96.ANIME_V96_ADULT_WORKS.flatMap(work => work.anime), ...groups(ocV76.OC_V76_ADULT)];
   const uploadCards = Object.values(upload.UPLOAD_PROMPT_CATALOG).flat();
 
+  // 뮤즈 전용 공간(v101)의 저장소 슬롯 — **내용은 검사하지 않는다.**
+  // `src/prompts-muse.js`의 `MUSE_PROMPTS` 선언이 있는지(구조)만 보고, 값을 읽어 찍거나
+  // 다른 카탈로그 검사에 넣지 않는다(PROMPT_WRITING_RULES.md §21-5).
+  const museSource = await readFile(new URL('../src/prompts-muse.js', import.meta.url), 'utf8');
+  const museSlotDeclared = /(?:export\s+)?(?:const|let|var)\s+MUSE_PROMPTS\s*=\s*\[/.test(museSource);
+
   const violations = [
     ...auditGeneralCards(general),
     ...auditAdultCards(adultCards),
@@ -255,13 +261,15 @@ if (process.argv[1] && import.meta.url === new URL(`file://${process.argv[1]}`).
     ...auditAdultNudity(adultCards),
     ...auditAdultNudity(uploadCards.filter(card => (card.tags ?? []).some(tag => /^L[4-6]$/.test(tag)))),
     ...findDuplicates(general),
-    ...findDuplicates(adultCards)
+    ...findDuplicates(adultCards),
+    ...(museSlotDeclared ? [] : [{ id: "MUSE_PROMPTS", reason: "뮤즈 저장소 슬롯 선언 없음" }])
   ];
   const report = {
     ok: violations.length === 0,
     generalCards: general.length,
     adultCards: adultCards.length,
     uploadCards: uploadCards.length,
+    museSlot: museSlotDeclared ? "ok" : "missing",
     violations
   };
   console.log(JSON.stringify(report, null, 2));

@@ -29,6 +29,7 @@ const assets = [
   ['prompts-oc-v76.js', readFileSync(new URL('src/prompts-oc-v76.js', root))],
   ['prompts-comic.js', readFileSync(new URL('src/prompts-comic.js', root))],
   ['prompts-format.js', readFileSync(new URL('src/prompts-format.js', root))],
+  ['prompts-muse.js', readFileSync(new URL('src/prompts-muse.js', root))],
   ['work-index.js', readFileSync(new URL('src/work-index.js', root))],
   ['studio-reference.js', readFileSync(new URL('src/studio-reference.js', root))],
   ['app.js', readFileSync(new URL('src/app.js', root))]
