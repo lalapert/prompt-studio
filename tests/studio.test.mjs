@@ -5609,8 +5609,17 @@ test('만화 연재 — 시리즈 3종이 가변 하이브리드 규격(표지 1
       assert.equal(stats.bubbles, card.panels.reduce((sum, panel) => sum + panelBubbles(panel).length, 0), `${card.id}: 말풍선 수`);
       // v83: 이미지에 굽는 글자는 영어다 — 본문에 한글이 한 자도 남으면 글자가 깨진다.
       assert.doesNotMatch(card.body, /[\uAC00-\uD7AF]/, `${card.id}: 본문에 한글 0자`);
-      assert.match(card.body, /crisp bold black comic sans-serif English lettering/, card.id);
-      assert.match(card.body, /large roomy white oval speech bubbles with wide white padding/, card.id);
+      // v99(2026-12-11): 무대사 컷 핫픽스 — 대사가 하나도 없는 카드는 말풍선 규칙·말풍선 레터링 문장을
+      // 쓰지 않고 말풍선 토큰을 0건으로 둔다. 이미지 모델이 부정어 `no speech bubble`을 버리고
+      // `speech bubble` 토큰에 반응해 표지·내레이션 컷에 가짜 말풍선·깨진 글씨가 생겼기 때문이다.
+      if (stats.bubbles) {
+        assert.match(card.body, /crisp bold black comic sans-serif English lettering/, card.id);
+        assert.match(card.body, /large roomy white oval speech bubbles with wide white padding/, card.id);
+      } else {
+        assert.doesNotMatch(card.body, /speech bubbles?|\bbubbles?\b|no speech/i, `${card.id}: 무대사 카드 말풍선 토큰 0건`);
+        assert.doesNotMatch(card.body, /no speech bubble in this panel/, `${card.id}: 옛 무대사 부정어 없음`);
+        if (lines.length) assert.match(card.body, /crisp bold black comic sans-serif English lettering/, card.id);
+      }
       assert.match(card.body, /no Korean characters, no watermark, no signature/, card.id);
       assert.doesNotMatch(card.body, /Korean lettering is rendered/, `${card.id}: 옛 한글 레터링 문구 없음`);
       assert.match(card.body, /^[1-4]pe(?:rson|ople), comic page, /, card.id);
@@ -6002,6 +6011,9 @@ test('만화 연재 화면 — 배경화면 화보 옆 메뉴에서 시리즈·�
   assert.match(await climax.innerText(), /풀블리드 1칸/, '클라이맥스 배지');
   assert.match(await page.locator('[data-comic-card="CM-WZ-01-03"]').innerText(), /4칸/, '4칸 페이지');
   assert.match(await page.locator('[data-comic-card="CM-WZ-01-02"]').innerText(), /3칸/, '3칸 페이지');
+  // v99: 무대사 칸이 있는 카드는 말풍선이 나올 때의 네거티브 안내를 함께 보여 준다.
+  assert.match(coverText, /speech bubble, text bubble/, '무대사 카드 네거티브 안내');
+  assert.match(await page.locator('[data-comic-card="CM-WZ-01-02"]').innerText(), /대사가 없는 칸은 프롬프트가 말풍선을 언급하지 않습니다/, '무대사 칸 안내');
 
   await cover.getByRole('button', { name: '프롬프트 복사' }).click();
   await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, byId('CM-WZ-01-00').body);
