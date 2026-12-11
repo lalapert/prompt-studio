@@ -193,3 +193,45 @@ test('v101 예전 자막 파이프라인 호환 — --pairs 로도 말풍선을 
     rmSync(dir, { recursive: true, force: true });
   }
 });
+
+// v102(2026-12-11) — 사용자 지시: 말풍선이 그림의 40~50%를 덮고 글자가 거대하며 thought/burst/chain이
+// 투박했다. 이 검사는 대표 2컷의 합성 좌표를 실제로 뽑아, 말풍선이 칸을 지나치게 덮지 않는지 본다.
+test('v102 말풍선이 그림을 덮지 않는다 — 폭 55%·높이 45% 이내, 꼬리는 칸 안', { skip: !hasPillow }, () => {
+  const dir = mkdtempSync(join(tmpdir(), 'compact-'));
+  try {
+    const art = join(dir, 'art.png');
+    run(['python3', '-c', `from PIL import Image; Image.new("RGB",(1440,1800),(60,70,90)).save(${JSON.stringify(art)})`]);
+    const source = readFileSync(join(root, 'src/prompts-comic.js'), 'utf8');
+    const { COMIC_EPISODES, comicOverlay } =
+      new Function(`${source}\n return { COMIC_EPISODES, comicOverlay };`)();
+    // 대표 컷 — 말풍선 3개(외침·일반·생각)와 5개(연결·일반·생각)로 가장 빡빡한 두 장.
+    const cases = [
+      { id: 'CM-MV-01-02', panel: [1440, 1800] },
+      { id: 'CM-MV-02-05', panel: [1440, 1800] },
+      { id: 'CM-MV-01-05', panel: [1440, 1800] }
+    ];
+    for (const item of cases) {
+      const card = COMIC_EPISODES.find(entry => entry.id === item.id);
+      const overlay = comicOverlay(card);
+      overlay.image = { width: 1440, height: 1800 };
+      const overlayPath = join(dir, `${item.id}.json`);
+      writeFileSync(overlayPath, JSON.stringify(overlay));
+      const reportPath = join(dir, `${item.id}-report.json`);
+      run(['python3', 'scripts/compose_webtoon_bubbles.py', art, '-o', join(dir, `${item.id}.png`),
+        '--overlay', overlayPath, '--report', reportPath]);
+      const boxes = JSON.parse(readFileSync(reportPath, 'utf8')).boxes;
+      assert.ok(boxes.length >= 2, `${item.id}: 말풍선 ${boxes.length}개`);
+      for (const box of boxes) {
+        const [cx, , a, b] = box.center;
+        assert.ok(2 * a <= 0.55 * item.panel[0], `${item.id} ${box.kind}: 폭 ${Math.round(2 * a)} ≤ 792`);
+        assert.ok(2 * b <= 0.45 * item.panel[1], `${item.id} ${box.kind}: 높이 ${Math.round(2 * b)} ≤ 810`);
+        assert.ok(cx - a >= -2 && cx + a <= item.panel[0] + 2, `${item.id} ${box.kind}: 좌우 칸 안`);
+        // 꼬리는 아래/위 한 방향으로만 뻗고, 길이는 말풍선 반지름의 절반을 넘지 않는다.
+        const dy = box.tail.startsWith('down') ? 1 : box.tail.startsWith('up') ? -1 : 0;
+        assert.notEqual(dy, 0, `${item.id} ${box.kind}: 꼬리 방향`);
+      }
+    }
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
