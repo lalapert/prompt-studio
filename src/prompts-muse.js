@@ -1,7 +1,7 @@
-// 뮤즈 전용 공간 카탈로그 — 반실사 SERA/RIN/SENA 각 100장(19금) + 티징 50장씩(2차 배치 후속).
+// 뮤즈 전용 공간 카탈로그 — 반실사 SERA/RIN/SENA 각 150장(1·2차) + 예쁜선화 NOA 100장(19금) + 티징 50장(3차 배치).
 // 기존 카탈로그와 분리된 네임스페이스(MUSE_PROMPT_CATALOG)로 관리한다.
 // ID 규칙: MU-<MODEL>-001~100 (19금), MU-<MODEL>-T001~050 (티징, TEASE 태그). 태그에는 L4/L5/L6 중 하나를 정확히 하나씩 단다.
-// 성인 OFF일 때는 TEASE 카드만 남고 19금 카드는 숨겨진다.
+// 예쁜선화 NOA는 3색 엄격 제한(검정·흰색·코발트블루만). LoRA 0.9 = CHECKPOINT §3 실측 범위(마스터피스 0.8~1.0, 멜랑콜리 0.0~0.3 권장).
 const MUSE_PROMPT_CATALOG = {
   "semireal": {
     "sera": [
@@ -6908,6 +6908,2310 @@ const MUSE_PROMPT_CATALOG = {
           "유혹구도"
         ],
         "body": "Semi-realistic anime fashion editorial.\n\nA 24-year-old adult woman with a chin-length layered peach-pink bob, slightly parted bangs with curled ends, turquoise almond-shaped eyes, warm peach blush, a small gold sunrise hairpin at her left temple, full bust, slim narrow waist, pale lemon-yellow manicure, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the bedside lamp at her shoulder carrying the lens height, a library corner,\n\nshe stands on the balcony at dusk in a sheer black lace set, the night breeze moving the fabric, one hand on the railing as she looks over her shoulder,\n\nsultry half-lidded gaze and soft parted lips, soft morning daylight, crisp studio clarity, soft luminous rim light.\n\nHer bare feet press into the mattress. Her proportions are 7.5 heads tall with a natural head size."
+      }
+    ]
+  },
+  "prettyline": {
+    "noa": [
+      {
+        "id": "MU-NOA-001",
+        "title": "뮤즈 노아 01 · 거울 앞 자기만족 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe stands before the tall mirror wearing nothing, one hand sliding down her own stomach while the other cups her breast, her hips rocking slowly against her own touch,\n\neyes squeezed shut, mouth open in a silent moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-002",
+        "title": "뮤즈 노아 02 · 샤워 자위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe stands beneath the shower head wearing nothing, clear water streaming down her bare body, one hand braced on the white tiles while the other moves between her thighs, her head tilted back under the spray,\n\nteasing smile, tongue touching her lower lip, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-003",
+        "title": "뮤즈 노아 03 · 침대 위 자위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe lies on her back on the white bed wearing nothing, knees drawn up and falling open, one hand teasing her own breast while the other moves in a slow steady rhythm between her legs,\n\noverwhelmed expression, head thrown back, mouth open, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-004",
+        "title": "뮤즈 노아 04 · 소파 위 자위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe reclines on the black leather sofa wearing nothing, one leg hooked over the armrest, her fingers moving in slow circles while her other hand grips the cushion,\n\ncool annoyed blush with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-005",
+        "title": "뮤즈 노아 05 · 욕조 자위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe sinks into the white bath wearing nothing, clear water around her bare shoulders, one hand sliding under the water while her head rests back on the rim,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-006",
+        "title": "뮤즈 노아 06 · 창가 자위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe kneels on the white window seat wearing nothing, one hand pressed to the glass while the other moves between her thighs,\n\nbreathless smile, cheeks flushed, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-007",
+        "title": "뮤즈 노아 07 · 의자 자위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe sits astride the black wooden chair wearing nothing, facing its back, her hands gripping the top rail as her hips roll in slow circles,\n\narched back, eyes closed, lips parted in a moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-008",
+        "title": "뮤즈 노아 08 · 바닥 자위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe lies on the white rug wearing nothing, one arm thrown over her eyes, her free hand moving steadily while her hips lift off the floor,\n\nsultry half-lidded gaze and soft parted lips, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-009",
+        "title": "뮤즈 노아 09 · 침대 엎드린 자위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe lies face down on the white bed wearing nothing, a white pillow clutched to her chest, her hips grinding slowly against the mattress edge,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-010",
+        "title": "뮤즈 노아 10 · 드레싱룸 자위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe sits before the vanity mirror wearing nothing but black stockings, one leg propped on the stool, her fingers moving while she watches herself in the glass,\n\na lazy smile with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-011",
+        "title": "뮤즈 노아 11 · 수건 자위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe sits on the white bed wrapped only in a loose white towel that has slipped open, one hand holding the towel to her chest while the other moves beneath it,\n\neyes squeezed shut, mouth open in a silent moan, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-012",
+        "title": "뮤즈 노아 12 · 베개 자위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe lies on her stomach hugging a white pillow wearing nothing, her hips pressing and rocking against the pillow in a slow rhythm,\n\nteasing smile, tongue touching her lower lip, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-013",
+        "title": "뮤즈 노아 13 · 욕실 거울 자위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe leans against the white bathroom sink wearing nothing, one hand gripping the counter while the other moves between her legs,\n\noverwhelmed expression, head thrown back, mouth open, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-014",
+        "title": "뮤즈 노아 14 · 침대 옆 자위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe kneels beside the white bed wearing nothing, elbows on the mattress, one hand moving between her thighs while her forehead rests on her folded arms,\n\ncool annoyed blush with half-lidded eyes, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-015",
+        "title": "뮤즈 노아 15 · 소파 등받이 자위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe kneels on the black sofa wearing nothing, facing the backrest, her hands gripping it while her hips rock against the cushion edge,\n\ndazed pleasure, unfocused eyes and parted lips, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-016",
+        "title": "뮤즈 노아 16 · 책상 자위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "혼자 하는 상황",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "유사성행위"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe sits on the edge of the white desk wearing nothing, legs dangling, one hand braced behind her while the other moves in a steady rhythm,\n\nbreathless smile, cheeks flushed, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-017",
+        "title": "뮤즈 노아 17 · 침대 정상위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe lies on her back on the white bed wearing nothing while a man in a black shirt kneels between her legs, his hands holding her hips as he pushes into her in a slow deep rhythm, her legs wrapped around his waist,\n\narched back, eyes closed, lips parted in a moan, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-018",
+        "title": "뮤즈 노아 18 · 호텔 정상위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe lies on the white bed wearing nothing while a man leans over her, one arm braced beside her head, his hips moving against hers as she arches her back and clutches his shoulders,\n\nsultry half-lidded gaze and soft parted lips, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-019",
+        "title": "뮤즈 노아 19 · 소파 정상위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe lies back on the black sofa wearing nothing while a man kneels between her thighs, his hands pinning her wrists to the cushions as he thrusts into her,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-020",
+        "title": "뮤즈 노아 20 · 바닥 정상위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe lies on the white rug wearing nothing while a man lies over her, their bodies pressed together, his hips rolling against hers as her fingers dig into his back,\n\na lazy smile with half-lidded eyes, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-021",
+        "title": "뮤즈 노아 21 · 욕조 정상위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe lies back in the white bath wearing nothing, clear water lapping at her bare skin, while a man kneels between her legs and pushes into her under the water,\n\neyes squeezed shut, mouth open in a silent moan, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-022",
+        "title": "뮤즈 노아 22 · 침대 다리 올린 정상위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe lies on her back with her legs hooked over a man's shoulders wearing nothing, his hands gripping her ankles as he drives into her,\n\nteasing smile, tongue touching her lower lip, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-023",
+        "title": "뮤즈 노아 23 · 책상 정상위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe lies back on the white desk wearing nothing, a man standing between her legs, his hands holding her thighs as he thrusts into her,\n\noverwhelmed expression, head thrown back, mouth open, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-024",
+        "title": "뮤즈 노아 24 · 카펫 정상위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe lies on the white carpet wearing nothing while a man settles between her legs, his weight pressing her into the floor as their hips meet,\n\ncool annoyed blush with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-025",
+        "title": "뮤즈 노아 25 · 침대 이불 정상위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe lies half-buried in the tangled white sheets wearing nothing while a man moves over her, one hand tangled in her hair, his hips working in a steady rhythm,\n\ndazed pleasure, unfocused eyes and parted lips, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-026",
+        "title": "뮤즈 노아 26 · 창가 정상위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe lies on the white window seat wearing nothing while a man kneels over her, his hands framing her face as he pushes into her,\n\nbreathless smile, cheeks flushed, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-027",
+        "title": "뮤즈 노아 27 · 침대 느린 정상위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe lies on her back wearing nothing, a man moving over her in slow deep strokes, her hands sliding down his back as she lifts her hips to meet him,\n\narched back, eyes closed, lips parted in a moan, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-028",
+        "title": "뮤즈 노아 28 · 소파 팔걸이 정상위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe lies across the black sofa arm wearing nothing while a man stands between her legs, his hands on her waist as he thrusts into her,\n\nsultry half-lidded gaze and soft parted lips, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-029",
+        "title": "뮤즈 노아 29 · 침대 다리 감은 정상위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe lies on the white bed wearing nothing, her legs wrapped tight around a man's waist, his hands on her hips as he moves against her,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-030",
+        "title": "뮤즈 노아 30 · 의자 정상위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "정상위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe lies back on the black chair wearing nothing while a man kneels between her legs, his hands on her knees as he pushes into her,\n\na lazy smile with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-031",
+        "title": "뮤즈 노아 31 · 기승위 침대 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe rides on top of a man lying on the white bed wearing nothing, her hands braced on his chest, her hips rolling in slow circles as she takes him deep,\n\neyes squeezed shut, mouth open in a silent moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-032",
+        "title": "뮤즈 노아 32 · 기승위 소파 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe straddles a man seated on the black sofa wearing nothing, her knees on either side of his hips, her hands gripping the backrest as she bounces gently,\n\nteasing smile, tongue touching her lower lip, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-033",
+        "title": "뮤즈 노아 33 · 기승위 의자 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe rides a man seated on the black wooden chair wearing nothing, her arms around his neck, her hips grinding against him,\n\noverwhelmed expression, head thrown back, mouth open, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-034",
+        "title": "뮤즈 노아 34 · 기승위 역방향 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe rides a man lying on the white bed facing away from him wearing nothing, her hands on his shins, her hips moving in a slow steady rhythm,\n\ncool annoyed blush with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-035",
+        "title": "뮤즈 노아 35 · 기승위 욕조 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe straddles a man reclining in the white bath wearing nothing, clear water splashing around them, her hands on his shoulders as she rides him,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-036",
+        "title": "뮤즈 노아 36 · 기승위 바닥 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe rides a man lying on the white rug wearing nothing, her hair falling forward over her shoulders, her hips rolling as she leans down to kiss him,\n\nbreathless smile, cheeks flushed, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-037",
+        "title": "뮤즈 노아 37 · 기승위 침대 머리 젖힘 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe rides a man on the white bed wearing nothing, her head thrown back, her hands tangled in her own hair as her hips move in a fast rhythm,\n\narched back, eyes closed, lips parted in a moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-038",
+        "title": "뮤즈 노아 38 · 기승위 소파 팔걸이 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe straddles a man on the black sofa wearing nothing, one hand on the armrest for balance, her hips grinding slowly against him,\n\nsultry half-lidded gaze and soft parted lips, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-039",
+        "title": "뮤즈 노아 39 · 기승위 창가 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe rides a man seated on the white window seat wearing nothing, her hands pressed to the glass as she moves,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-040",
+        "title": "뮤즈 노아 40 · 기승위 느린 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe rides a man lying on the white bed wearing nothing, moving in slow deep circles, her hands sliding down her own stomach,\n\na lazy smile with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-041",
+        "title": "뮤즈 노아 41 · 기승위 카운터 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe rides a man seated on the white kitchen counter wearing nothing, her hands on his shoulders, her hips rolling as the counter shakes beneath them,\n\neyes squeezed shut, mouth open in a silent moan, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-042",
+        "title": "뮤즈 노아 42 · 기승위 의자 뒤 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "기승위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe rides a man seated in the black armchair wearing nothing, her back to his chest, his hands on her waist guiding her hips,\n\nteasing smile, tongue touching her lower lip, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-043",
+        "title": "뮤즈 노아 43 · 후배위 침대 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe kneels on all fours on the white bed wearing nothing, a man kneeling behind her, his hands gripping her hips as he thrusts into her from behind,\n\noverwhelmed expression, head thrown back, mouth open, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-044",
+        "title": "뮤즈 노아 44 · 후배위 소파 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe kneels on the black sofa wearing nothing, elbows on the backrest, a man standing behind her, his hands on her waist as he drives into her,\n\ncool annoyed blush with half-lidded eyes, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-045",
+        "title": "뮤즈 노아 45 · 후배위 책상 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe bends over the white desk wearing nothing, her hands flat on its surface, a man behind her holding her hips as he pushes into her,\n\ndazed pleasure, unfocused eyes and parted lips, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-046",
+        "title": "뮤즈 노아 46 · 후배위 벽 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe stands bent over against the white wall wearing nothing, her palms flat on the plaster, a man behind her with one hand on her hip as he thrusts into her,\n\nbreathless smile, cheeks flushed, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-047",
+        "title": "뮤즈 노아 47 · 후배위 욕실 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe kneels on the white bathroom tiles wearing nothing, hands braced on the tub edge, a man kneeling behind her as he moves in a steady rhythm,\n\narched back, eyes closed, lips parted in a moan, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-048",
+        "title": "뮤즈 노아 48 · 후배위 침대 머리 숙임 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe kneels on the white bed wearing nothing, her upper body pressed flat to the mattress, a man behind her gripping her hips as he drives deep,\n\nsultry half-lidded gaze and soft parted lips, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-049",
+        "title": "뮤즈 노아 49 · 후배위 거울 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe kneels before the tall mirror wearing nothing, a man behind her, their reflections caught in the glass as he thrusts into her from behind,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-050",
+        "title": "뮤즈 노아 50 · 후배위 소파 등받이 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe leans over the black sofa back wearing nothing, a man standing behind her, his hands holding her waist as he pushes into her,\n\na lazy smile with half-lidded eyes, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-051",
+        "title": "뮤즈 노아 51 · 후배위 바닥 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe kneels on the white rug wearing nothing, a man kneeling behind her, one hand on her lower back as he moves against her,\n\neyes squeezed shut, mouth open in a silent moan, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-052",
+        "title": "뮤즈 노아 52 · 후배위 창가 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe bends over the white window sill wearing nothing, a man behind her as he thrusts into her,\n\nteasing smile, tongue touching her lower lip, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-053",
+        "title": "뮤즈 노아 53 · 후배위 카운터 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe bends over the white kitchen counter wearing nothing, a man behind her, her hands gripping the counter edge as he thrusts into her,\n\noverwhelmed expression, head thrown back, mouth open, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-054",
+        "title": "뮤즈 노아 54 · 후배위 침대 모서리 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "후배위",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe kneels at the edge of the white bed wearing nothing, her upper body hanging over the side, a man standing behind her holding her hips,\n\ncool annoyed blush with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-055",
+        "title": "뮤즈 노아 55 · 서서 벽 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe stands pinned against the white wall wearing nothing, one leg hooked around a man's waist, his hands holding her thighs as he thrusts into her,\n\ndazed pleasure, unfocused eyes and parted lips, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-056",
+        "title": "뮤즈 노아 56 · 서서 안아올림 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe is lifted off the floor in a man's arms wearing nothing, her legs wrapped around his waist, his hands under her thighs as he moves against her,\n\nbreathless smile, cheeks flushed, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-057",
+        "title": "뮤즈 노아 57 · 서서 뒤에서 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe stands facing the white wall wearing nothing, a man pressed behind her, one hand flat on the wall beside her head as he pushes into her from behind,\n\narched back, eyes closed, lips parted in a moan, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-058",
+        "title": "뮤즈 노아 58 · 서서 거울 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe stands before the mirror wearing nothing, a man behind her with his hands on her hips, their reflections meeting as he thrusts into her,\n\nsultry half-lidded gaze and soft parted lips, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-059",
+        "title": "뮤즈 노아 59 · 서서 샤워 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe stands under the shower wearing nothing, a man pressed against her back, clear water running down their bodies as he moves behind her,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-060",
+        "title": "뮤즈 노아 60 · 서서 문 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe stands with her back to the white door wearing nothing, a man pinning her there, his hands on her wrists above her head as he pushes into her,\n\na lazy smile with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-061",
+        "title": "뮤즈 노아 61 · 서서 침대 모서리 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe stands at the white bed's edge wearing nothing, bent forward with her hands on the mattress, a man behind her holding her hips,\n\neyes squeezed shut, mouth open in a silent moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-062",
+        "title": "뮤즈 노아 62 · 서서 주방 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe stands at the white kitchen counter wearing nothing, a man behind her, her hands gripping the counter edge as he thrusts into her from behind,\n\nteasing smile, tongue touching her lower lip, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-063",
+        "title": "뮤즈 노아 63 · 서서 발코니 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L6",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe stands on the white balcony wearing nothing, a man behind her with his arms around her waist as he moves against her,\n\noverwhelmed expression, head thrown back, mouth open, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-064",
+        "title": "뮤즈 노아 64 · 서서 복도 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "서서 하는 상황",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe stands in the white hallway wearing nothing, a man pressing her against the wall, one hand over her mouth as he pushes into her,\n\ncool annoyed blush with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-065",
+        "title": "뮤즈 노아 65 · 스푼 자세 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "스푼·옆 자세",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe lies on her side on the white bed wearing nothing, a man spooned behind her, his arm draped over her waist as he pushes into her in slow strokes,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-066",
+        "title": "뮤즈 노아 66 · 옆으로 누운 자세 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "스푼·옆 자세",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe lies on her side wearing nothing, one leg lifted over a man's hip, his hand holding her thigh as he moves against her,\n\nbreathless smile, cheeks flushed, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-067",
+        "title": "뮤즈 노아 67 · 소파 스푼 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "스푼·옆 자세",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe lies curled on the black sofa wearing nothing, a man behind her, his hand sliding over her hip as he pushes into her from behind,\n\narched back, eyes closed, lips parted in a moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-068",
+        "title": "뮤즈 노아 68 · 침대 옆 자세 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "스푼·옆 자세",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe lies on her side with her back to a man wearing nothing, his chest pressed to her back, his hips moving in slow deep strokes,\n\nsultry half-lidded gaze and soft parted lips, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-069",
+        "title": "뮤즈 노아 69 · 욕조 옆 자세 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "스푼·옆 자세",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe lies on her side in the white bath wearing nothing, a man behind her in the clear water, his arm around her waist as he moves against her,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-070",
+        "title": "뮤즈 노아 70 · 침대 다리 걸친 옆 자세 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "스푼·옆 자세",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe lies on her side wearing nothing, her top leg draped over a man's waist, his hand on her ankle as he moves against her,\n\na lazy smile with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-071",
+        "title": "뮤즈 노아 71 · 무릎 꿇은 오랄 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "오랄",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "오랄암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe kneels before a seated man wearing nothing, her hands on his thighs, her mouth taking him in slow deep movements while she looks up at him,\n\neyes squeezed shut, mouth open in a silent moan, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-072",
+        "title": "뮤즈 노아 72 · 침대 오랄 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "오랄",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "오랄암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe kneels on the white bed wearing nothing, a man lying back before her, her head moving over him in a steady rhythm, one hand gripping the base,\n\nteasing smile, tongue touching her lower lip, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-073",
+        "title": "뮤즈 노아 73 · 서서 오랄 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "오랄",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "오랄암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe kneels on the white floor wearing nothing, a man standing before her, her hands on his hips as she takes him into her mouth,\n\noverwhelmed expression, head thrown back, mouth open, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-074",
+        "title": "뮤즈 노아 74 · 옆 누운 오랄 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "오랄",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "오랄암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe lies on her side on the white bed wearing nothing, a man kneeling beside her, her mouth working over him while her free hand strokes his thigh,\n\ncool annoyed blush with half-lidded eyes, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-075",
+        "title": "뮤즈 노아 75 · 무릎 꿇고 뒤에서 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "오랄",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "오랄암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe kneels on the white bed wearing nothing, a man behind her, his hand in her hair as he guides her head down over him,\n\ndazed pleasure, unfocused eyes and parted lips, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-076",
+        "title": "뮤즈 노아 76 · 소파 오랄 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "오랄",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "오랄암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe kneels between a seated man's legs on the black sofa wearing nothing, her hands on his knees, her mouth moving over him in a slow rhythm,\n\nbreathless smile, cheeks flushed, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-077",
+        "title": "뮤즈 노아 77 · 남자 둘 침대 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe lies on the white bed wearing nothing between two men, one kissing her neck while the other moves between her legs, her hands gripping the white sheets,\n\narched back, eyes closed, lips parted in a moan, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-078",
+        "title": "뮤즈 노아 78 · 남자 둘 소파 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe kneels on the black sofa wearing nothing between two men, one behind her thrusting into her while the other stands before her, her mouth taking him in,\n\nsultry half-lidded gaze and soft parted lips, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-079",
+        "title": "뮤즈 노아 79 · 남자 둘 샤워 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe stands under the shower wearing nothing between two men, clear water running down their bodies, one behind her and one kissing her chest,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-080",
+        "title": "뮤즈 노아 80 · 남자 둘 침대 동시 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe lies on her back wearing nothing while one man pushes into her and another kneels beside her head, her hand wrapping around him as she takes him into her mouth,\n\na lazy smile with half-lidded eyes, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-081",
+        "title": "뮤즈 노아 81 · 남자 둘 거울 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe stands before the mirror wearing nothing between two men, one behind her holding her hips while the other kisses her throat,\n\neyes squeezed shut, mouth open in a silent moan, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-082",
+        "title": "뮤즈 노아 82 · 남자 둘 책상 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe bends over the white desk wearing nothing while one man thrusts into her from behind and another stands before her, her hands gripping the desk edge,\n\nteasing smile, tongue touching her lower lip, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-083",
+        "title": "뮤즈 노아 83 · 남자 둘 욕조 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe reclines in the white bath wearing nothing between two men, one kissing her shoulder while the other's hands slide over her body under the clear water,\n\noverwhelmed expression, head thrown back, mouth open, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-084",
+        "title": "뮤즈 노아 84 · 남자 둘 침대 기승위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe rides one man lying on the white bed wearing nothing while another kneels behind her, his hands on her waist as he pushes into her from behind,\n\ncool annoyed blush with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-085",
+        "title": "뮤즈 노아 85 · 남자 둘 서서 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe stands between two men wearing nothing, one pressed to her front and one to her back, their hands roaming over her bare skin,\n\ndazed pleasure, unfocused eyes and parted lips, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-086",
+        "title": "뮤즈 노아 86 · 남자 둘 바닥 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "단체·두 명",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe lies on the white rug wearing nothing between two men, one moving over her while the other kneels beside her, her hand stroking him,\n\nbreathless smile, cheeks flushed, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-087",
+        "title": "뮤즈 노아 87 · 남자 셋 침대 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "단체·세 명 이상",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe lies on the white bed wearing nothing surrounded by three men, one moving between her legs, one kissing her chest, one guiding her hand to him,\n\narched back, eyes closed, lips parted in a moan, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-088",
+        "title": "뮤즈 노아 88 · 남자 셋 소파 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "단체·세 명 이상",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe kneels on the black sofa wearing nothing among three men, one behind her, one before her mouth, one holding her hand to his chest,\n\nsultry half-lidded gaze and soft parted lips, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-089",
+        "title": "뮤즈 노아 89 · 남자 셋 방 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "단체·세 명 이상",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe stands in the white room wearing nothing surrounded by three men in black shirts, hands on her bare body from every side, her head thrown back,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-090",
+        "title": "뮤즈 노아 90 · 남자 셋 욕실 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "단체·세 명 이상",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe kneels on the white bathroom tiles wearing nothing among three men, steam around them, one behind her while the others crowd close,\n\na lazy smile with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-091",
+        "title": "뮤즈 노아 91 · 남자 셋 침대 동시 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "단체·세 명 이상",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe lies on her back wearing nothing while three men take turns, one between her legs, one at her mouth, one caressing her breast,\n\neyes squeezed shut, mouth open in a silent moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-092",
+        "title": "뮤즈 노아 92 · 남자 셋 서서 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "단체·세 명 이상",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L5",
+          "관계암시"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe stands against the white wall wearing nothing surrounded by three men, one thrusting into her from behind while another kisses her throat,\n\nteasing smile, tongue touching her lower lip, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-093",
+        "title": "뮤즈 노아 93 · 란제리 유혹 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "유혹·란제리",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe leans against the white doorframe in a black lace bra and matching briefs, one strap slipped off her shoulder, her fingers toying with the clasp as she looks back,\n\noverwhelmed expression, head thrown back, mouth open, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-094",
+        "title": "뮤즈 노아 94 · 젖은 셔츠 유혹 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "유혹·란제리",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe stands in the white room wearing a soaked white shirt hanging open over a black satin bra, clear water dripping down her collarbone, one hand wringing the shirt hem,\n\ncool annoyed blush with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-095",
+        "title": "뮤즈 노아 95 · 침대 란제리 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "유혹·란제리",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe lies on the white bed in a sheer black babydoll, the hem ridden up her thighs, one hand sliding down her stomach as she arches her back,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-096",
+        "title": "뮤즈 노아 96 · 욕실 수건 유혹 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "유혹·란제리",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe stands in the white bathroom wrapped in a white towel that has slipped low on her hips, steam around her bare shoulders, one hand holding the towel in place,\n\nbreathless smile, cheeks flushed, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-097",
+        "title": "뮤즈 노아 97 · 거울 란제리 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "유혹·란제리",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe stands before the mirror in a black lace bodysuit, one leg propped on the stool, her hands smoothing the lace over her hips,\n\narched back, eyes closed, lips parted in a moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-098",
+        "title": "뮤즈 노아 98 · 소파 비키니 유혹 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "유혹·란제리",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe reclines on the black lounger in a glossy black strappy bikini, one string untied and draped down her arm, clear water droplets on her waist,\n\nsultry half-lidded gaze and soft parted lips, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-099",
+        "title": "뮤즈 노아 99 · 침실 슬립 유혹 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "유혹·란제리",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe sits on the edge of the white bed in a thin black silk slip dress, the strap fallen off one shoulder, her legs crossed as she leans toward the viewer,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-100",
+        "title": "뮤즈 노아 100 · 주방 앞치마 유혹 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "유혹·란제리",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe stands in the white kitchen wearing only a white apron over bare skin, the ties loose at her back, one hand holding a white cup as she looks over her shoulder,\n\na lazy smile with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T001",
+        "title": "뮤즈 노아 T01 · 타월·거울 앞 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe stands before the tall mirror wearing a white towel wrapped around her body, the towel slipped low on her hips, one hand holding it in place, as she looks at her own reflection,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T002",
+        "title": "뮤즈 노아 T02 · 타월·침대 가장자리 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe sits on the edge of the white bed wearing a white towel wrapped around her body, the towel slipped low on her hips, one hand holding it in place, as she leans toward the viewer,\n\nbreathless smile, cheeks flushed, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T003",
+        "title": "뮤즈 노아 T03 · 타월·소파 위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe reclines on the black sofa wearing a white towel wrapped around her body, the towel slipped low on her hips, one hand holding it in place, as she arches her back,\n\narched back, eyes closed, lips parted in a moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T004",
+        "title": "뮤즈 노아 T04 · 타월·창가 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe stands at the white window wearing a white towel wrapped around her body, the towel slipped low on her hips, one hand holding it in place, as she looks over her shoulder,\n\nsultry half-lidded gaze and soft parted lips, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T005",
+        "title": "뮤즈 노아 T05 · 타월·바닥 무릎 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe kneels on the white rug wearing a white towel wrapped around her body, the towel slipped low on her hips, one hand holding it in place, as she looks up with half-lidded eyes,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T006",
+        "title": "뮤즈 노아 T06 · 시트·거울 앞 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe stands before the tall mirror wearing a white sheet wrapped around her body, the sheet slipping from one shoulder, one hand holding it to her chest, as she looks at her own reflection,\n\na lazy smile with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T007",
+        "title": "뮤즈 노아 T07 · 시트·침대 가장자리 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe sits on the edge of the white bed wearing a white sheet wrapped around her body, the sheet slipping from one shoulder, one hand holding it to her chest, as she leans toward the viewer,\n\neyes squeezed shut, mouth open in a silent moan, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T008",
+        "title": "뮤즈 노아 T08 · 시트·소파 위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe reclines on the black sofa wearing a white sheet wrapped around her body, the sheet slipping from one shoulder, one hand holding it to her chest, as she arches her back,\n\nteasing smile, tongue touching her lower lip, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T009",
+        "title": "뮤즈 노아 T09 · 시트·창가 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe stands at the white window wearing a white sheet wrapped around her body, the sheet slipping from one shoulder, one hand holding it to her chest, as she looks over her shoulder,\n\noverwhelmed expression, head thrown back, mouth open, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T010",
+        "title": "뮤즈 노아 T10 · 시트·바닥 무릎 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe kneels on the white rug wearing a white sheet wrapped around her body, the sheet slipping from one shoulder, one hand holding it to her chest, as she looks up with half-lidded eyes,\n\ncool annoyed blush with half-lidded eyes, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T011",
+        "title": "뮤즈 노아 T11 · 젖은 셔츠·거울 앞 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe stands before the tall mirror wearing a soaked white shirt hanging open over a black satin bra, clear water dripping down her collarbone, one hand wringing the shirt hem, as she looks at her own reflection,\n\ndazed pleasure, unfocused eyes and parted lips, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T012",
+        "title": "뮤즈 노아 T12 · 젖은 셔츠·침대 가장자리 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe sits on the edge of the white bed wearing a soaked white shirt hanging open over a black satin bra, clear water dripping down her collarbone, one hand wringing the shirt hem, as she leans toward the viewer,\n\nbreathless smile, cheeks flushed, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T013",
+        "title": "뮤즈 노아 T13 · 젖은 셔츠·소파 위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe reclines on the black sofa wearing a soaked white shirt hanging open over a black satin bra, clear water dripping down her collarbone, one hand wringing the shirt hem, as she arches her back,\n\narched back, eyes closed, lips parted in a moan, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T014",
+        "title": "뮤즈 노아 T14 · 젖은 셔츠·창가 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe stands at the white window wearing a soaked white shirt hanging open over a black satin bra, clear water dripping down her collarbone, one hand wringing the shirt hem, as she looks over her shoulder,\n\nsultry half-lidded gaze and soft parted lips, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T015",
+        "title": "뮤즈 노아 T15 · 젖은 셔츠·바닥 무릎 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe kneels on the white rug wearing a soaked white shirt hanging open over a black satin bra, clear water dripping down her collarbone, one hand wringing the shirt hem, as she looks up with half-lidded eyes,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T016",
+        "title": "뮤즈 노아 T16 · 슬립·거울 앞 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe stands before the tall mirror wearing a thin black silk slip dress, one strap fallen off her shoulder, the hem riding up her thighs, as she looks at her own reflection,\n\na lazy smile with half-lidded eyes, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T017",
+        "title": "뮤즈 노아 T17 · 슬립·침대 가장자리 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe sits on the edge of the white bed wearing a thin black silk slip dress, one strap fallen off her shoulder, the hem riding up her thighs, as she leans toward the viewer,\n\neyes squeezed shut, mouth open in a silent moan, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T018",
+        "title": "뮤즈 노아 T18 · 슬립·소파 위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe reclines on the black sofa wearing a thin black silk slip dress, one strap fallen off her shoulder, the hem riding up her thighs, as she arches her back,\n\nteasing smile, tongue touching her lower lip, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T019",
+        "title": "뮤즈 노아 T19 · 슬립·창가 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe stands at the white window wearing a thin black silk slip dress, one strap fallen off her shoulder, the hem riding up her thighs, as she looks over her shoulder,\n\noverwhelmed expression, head thrown back, mouth open, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T020",
+        "title": "뮤즈 노아 T20 · 슬립·바닥 무릎 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe kneels on the white rug wearing a thin black silk slip dress, one strap fallen off her shoulder, the hem riding up her thighs, as she looks up with half-lidded eyes,\n\ncool annoyed blush with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T021",
+        "title": "뮤즈 노아 T21 · 란제리·거울 앞 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe stands before the tall mirror wearing a black lace bra and matching briefs, one strap slipped off her shoulder, her fingers toying with the clasp, as she looks at her own reflection,\n\ndazed pleasure, unfocused eyes and parted lips, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T022",
+        "title": "뮤즈 노아 T22 · 란제리·침대 가장자리 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe sits on the edge of the white bed wearing a black lace bra and matching briefs, one strap slipped off her shoulder, her fingers toying with the clasp, as she leans toward the viewer,\n\nbreathless smile, cheeks flushed, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T023",
+        "title": "뮤즈 노아 T23 · 란제리·소파 위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe reclines on the black sofa wearing a black lace bra and matching briefs, one strap slipped off her shoulder, her fingers toying with the clasp, as she arches her back,\n\narched back, eyes closed, lips parted in a moan, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T024",
+        "title": "뮤즈 노아 T24 · 란제리·창가 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe stands at the white window wearing a black lace bra and matching briefs, one strap slipped off her shoulder, her fingers toying with the clasp, as she looks over her shoulder,\n\nsultry half-lidded gaze and soft parted lips, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T025",
+        "title": "뮤즈 노아 T25 · 란제리·바닥 무릎 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe kneels on the white rug wearing a black lace bra and matching briefs, one strap slipped off her shoulder, her fingers toying with the clasp, as she looks up with half-lidded eyes,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T026",
+        "title": "뮤즈 노아 T26 · 비키니·거울 앞 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe stands before the tall mirror wearing a glossy black strappy bikini, one string untied and draped down her arm, clear water droplets on her waist, as she looks at her own reflection,\n\na lazy smile with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T027",
+        "title": "뮤즈 노아 T27 · 비키니·침대 가장자리 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe sits on the edge of the white bed wearing a glossy black strappy bikini, one string untied and draped down her arm, clear water droplets on her waist, as she leans toward the viewer,\n\neyes squeezed shut, mouth open in a silent moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T028",
+        "title": "뮤즈 노아 T28 · 비키니·소파 위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe reclines on the black sofa wearing a glossy black strappy bikini, one string untied and draped down her arm, clear water droplets on her waist, as she arches her back,\n\nteasing smile, tongue touching her lower lip, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T029",
+        "title": "뮤즈 노아 T29 · 비키니·창가 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe stands at the white window wearing a glossy black strappy bikini, one string untied and draped down her arm, clear water droplets on her waist, as she looks over her shoulder,\n\noverwhelmed expression, head thrown back, mouth open, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T030",
+        "title": "뮤즈 노아 T30 · 비키니·바닥 무릎 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe kneels on the white rug wearing a glossy black strappy bikini, one string untied and draped down her arm, clear water droplets on her waist, as she looks up with half-lidded eyes,\n\ncool annoyed blush with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T031",
+        "title": "뮤즈 노아 T31 · 가운·거울 앞 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe stands before the tall mirror wearing a white bathrobe hanging open over a black lace bra, the belt loose at her waist, one hand holding the robe shut, as she looks at her own reflection,\n\ndazed pleasure, unfocused eyes and parted lips, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T032",
+        "title": "뮤즈 노아 T32 · 가운·침대 가장자리 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe sits on the edge of the white bed wearing a white bathrobe hanging open over a black lace bra, the belt loose at her waist, one hand holding the robe shut, as she leans toward the viewer,\n\nbreathless smile, cheeks flushed, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T033",
+        "title": "뮤즈 노아 T33 · 가운·소파 위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe reclines on the black sofa wearing a white bathrobe hanging open over a black lace bra, the belt loose at her waist, one hand holding the robe shut, as she arches her back,\n\narched back, eyes closed, lips parted in a moan, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T034",
+        "title": "뮤즈 노아 T34 · 가운·창가 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe stands at the white window wearing a white bathrobe hanging open over a black lace bra, the belt loose at her waist, one hand holding the robe shut, as she looks over her shoulder,\n\nsultry half-lidded gaze and soft parted lips, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T035",
+        "title": "뮤즈 노아 T35 · 가운·바닥 무릎 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe kneels on the white rug wearing a white bathrobe hanging open over a black lace bra, the belt loose at her waist, one hand holding the robe shut, as she looks up with half-lidded eyes,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T036",
+        "title": "뮤즈 노아 T36 · 앞치마·거울 앞 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe stands before the tall mirror wearing a white apron worn over bare skin, the ties loose at her back, one hand holding a white cup, as she looks at her own reflection,\n\na lazy smile with half-lidded eyes, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T037",
+        "title": "뮤즈 노아 T37 · 앞치마·침대 가장자리 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe sits on the edge of the white bed wearing a white apron worn over bare skin, the ties loose at her back, one hand holding a white cup, as she leans toward the viewer,\n\neyes squeezed shut, mouth open in a silent moan, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T038",
+        "title": "뮤즈 노아 T38 · 앞치마·소파 위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe reclines on the black sofa wearing a white apron worn over bare skin, the ties loose at her back, one hand holding a white cup, as she arches her back,\n\nteasing smile, tongue touching her lower lip, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T039",
+        "title": "뮤즈 노아 T39 · 앞치마·창가 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe stands at the white window wearing a white apron worn over bare skin, the ties loose at her back, one hand holding a white cup, as she looks over her shoulder,\n\noverwhelmed expression, head thrown back, mouth open, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T040",
+        "title": "뮤즈 노아 T40 · 앞치마·바닥 무릎 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe kneels on the white rug wearing a white apron worn over bare skin, the ties loose at her back, one hand holding a white cup, as she looks up with half-lidded eyes,\n\ncool annoyed blush with half-lidded eyes, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T041",
+        "title": "뮤즈 노아 T41 · 거품 목욕·거울 앞 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe stands before the tall mirror wearing a white bath full of foam, bubbles clinging to her bare shoulders, one hand trailing through the foam, as she looks at her own reflection,\n\ndazed pleasure, unfocused eyes and parted lips, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T042",
+        "title": "뮤즈 노아 T42 · 거품 목욕·침대 가장자리 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe sits on the edge of the white bed wearing a white bath full of foam, bubbles clinging to her bare shoulders, one hand trailing through the foam, as she leans toward the viewer,\n\nbreathless smile, cheeks flushed, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T043",
+        "title": "뮤즈 노아 T43 · 거품 목욕·소파 위 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom below, dramatic low-angle shot on a 35mm lens, the frame opens on her bare feet and closes at her shoulders, the black chair back behind her carrying the lens height,\n\nshe reclines on the black sofa wearing a white bath full of foam, bubbles clinging to her bare shoulders, one hand trailing through the foam, as she arches her back,\n\narched back, eyes closed, lips parted in a moan, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T044",
+        "title": "뮤즈 노아 T44 · 거품 목욕·창가 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom above, high-angle shot on a 50mm lens, the frame opens on the top of her hair and closes at her hips, the white floor beneath her carrying the lens height,\n\nshe stands at the white window wearing a white bath full of foam, bubbles clinging to her bare shoulders, one hand trailing through the foam, as she looks over her shoulder,\n\nsultry half-lidded gaze and soft parted lips, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T045",
+        "title": "뮤즈 노아 T45 · 거품 목욕·바닥 무릎 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom behind, rear three-quarter angle at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her calves, the white curtain edge behind her carrying the lens height,\n\nshe kneels on the white rug wearing a white bath full of foam, bubbles clinging to her bare shoulders, one hand trailing through the foam, as she looks up with half-lidded eyes,\n\nflushed cheeks, half-closed eyes and a soft gasp, soft light through the white curtain, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T046",
+        "title": "뮤즈 노아 T46 · 손으로 가리기·거울 앞 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nclose at eye level on an 85mm lens, the frame opens on the top of her hair and closes at her waist, the mirror edge beside her carrying the lens height,\n\nshe stands before the tall mirror wearing her long jet-black hair and both hands covering her bare chest, her arms crossed tightly over her chest, as she looks at her own reflection,\n\na lazy smile with half-lidded eyes, crisp studio light, black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T047",
+        "title": "뮤즈 노아 T47 · 손으로 가리기·침대 가장자리 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom one side, three-quarter angle at eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the black chair back beside her carrying the lens height,\n\nshe sits on the edge of the white bed wearing her long jet-black hair and both hands covering her bare chest, her arms crossed tightly over her chest, as she leans toward the viewer,\n\neyes squeezed shut, mouth open in a silent moan, soft light from the window, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet rest on the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T048",
+        "title": "뮤즈 노아 T48 · 손으로 가리기·소파 위 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nfrom directly above, top-down shot on a 35mm lens, the frame opens on her hair spread across the white pillow and closes at her knees, the white sheets beneath her carrying the lens height,\n\nshe reclines on the black sofa wearing her long jet-black hair and both hands covering her bare chest, her arms crossed tightly over her chest, as she arches her back,\n\nteasing smile, tongue touching her lower lip, soft lamplight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer toes curl against the white sheets. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T049",
+        "title": "뮤즈 노아 T49 · 손으로 가리기·창가 · LoRA 0.9",
+        "shot": "full",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\na few paces away at eye level on a 28mm lens, the frame opens on the top of her hair and closes at her ankles, the hand-drawn accent line behind her carrying the lens height,\n\nshe stands at the white window wearing her long jet-black hair and both hands covering her bare chest, her arms crossed tightly over her chest, as she looks over her shoulder,\n\noverwhelmed expression, head thrown back, mouth open, soft daylight, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet dangle above the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
+      },
+      {
+        "id": "MU-NOA-T050",
+        "title": "뮤즈 노아 T50 · 손으로 가리기·바닥 무릎 · LoRA 0.9",
+        "shot": "upper",
+        "ratio": "2:3",
+        "category": "티징",
+        "tags": [
+          "NOA",
+          "예쁜선화",
+          "뮤즈",
+          "L4",
+          "TEASE",
+          "유혹구도"
+        ],
+        "body": "masterpiece, very aesthetic, clean Japanese anime ink lineart illustration, flat minimal cel shading, pure paper-white unshaded skin, stark monochrome black ink lineart, solid pure white background with subtle hand-drawn accent lines, only one vivid accent color,\n\nA cool confident adult woman in her early 20s with long glossy jet-black wavy hair, light bangs, sharp cobalt-blue eyes, a thin silver chain earring, clear porcelain skin, full bust, slim narrow waist, bare long legs,\n\nat eye level on a 50mm lens, the frame opens on the top of her hair and closes at her knees, the mirror edge beside her carrying the lens height,\n\nshe kneels on the white rug wearing her long jet-black hair and both hands covering her bare chest, her arms crossed tightly over her chest, as she looks up with half-lidded eyes,\n\ncool annoyed blush with half-lidded eyes, soft light from the lamp, crisp black ink lineart, flat cel shading, pure white background.\n\nHer bare feet press into the white floor. Crisp black ink lineart, flat cel shading, pure white background, limited monochrome and cobalt-blue color palette."
       }
     ]
   }
