@@ -436,7 +436,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "레이 아야나미",
     "work": "신세기 에반게리온",
     "kind": "자연어 묘사",
-    "dna": "a quiet young woman with a narrow oval face, a blunt fringe over short pale blue hair cut at the jaw, red eyes with a flat calm lid, white interface headset clips at her temples, and pale skin with almost no colour in her cheeks",
+    "dna": "a quiet young woman with a narrow oval face, a blunt fringe over short pale blue hair cut at the jaw, red eyes with a flat calm lid, white interface headset clips at her temples, and pale porcelain cheeks",
     "cards": 20
   },
   {

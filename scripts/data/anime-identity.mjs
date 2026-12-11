@@ -714,7 +714,7 @@ export const IDENTITY = {
   'ayanami-rei': {
     en: 'Rei Ayanami',
     work: 'Neon Genesis Evangelion',
-    identity: 'a quiet young woman with a narrow oval face, a blunt fringe over short pale blue hair cut at the jaw, red eyes with a flat calm lid, white interface headset clips at her temples, and pale skin with almost no colour in her cheeks',
+    identity: 'a quiet young woman with a narrow oval face, a blunt fringe over short pale blue hair cut at the jaw, red eyes with a flat calm lid, white interface headset clips at her temples, and pale porcelain cheeks',
     figure: 'A small light frame with narrow shoulders',
     palette: ['pale blue', 'white', 'black'],
     fabric: 'cotton',
