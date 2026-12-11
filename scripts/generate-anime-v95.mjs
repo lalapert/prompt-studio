@@ -16,8 +16,8 @@
 // 실행: node scripts/generate-anime-v95.mjs
 import { writeFileSync } from 'node:fs';
 import { IDENTITY, MINOR_KEYS, dnaSentence, guardSentence } from './data/anime-identity.mjs';
-import { SOLO_V95 } from './data/anime-v95-solo.mjs';
-import { ROMANCE_V95 } from './data/anime-v95-romance.mjs';
+import { SOLO_V95, SOLO_CONTENT_GUARD_TITLES } from './data/anime-v95-solo.mjs';
+import { ROMANCE_V95, ROMANCE_CONTENT_GUARD_TITLES } from './data/anime-v95-romance.mjs';
 import { DISTANCES, ANGLES, CROP_TOP, CROP_UPPER, CROP_FULL } from './data/anime-v73-scenes.mjs';
 import { WORD_JOIN_TRACE, PUNCT_DEFECT } from './lib/wording.mjs';
 import { ADULT_GENITAL_FORBIDDEN, V3_TRAP, V3_SLIP, V3_MISS, ADULT_SPREAD_LEGS, auditAdultNudity } from '../scripts/invariants.mjs';
@@ -26,6 +26,10 @@ const root = new URL('../', import.meta.url);
 const SPEC = 'top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.';
 const TAIL = 'Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look.';
 const LOCK = 'tasteful non-explicit framing, every garment stays fully in place and opaque.';
+// v100: 어깨·지퍼·단추·넥타이가 열린 서술이 있는 카드는 '모든 의상이 제자리에' 가드와 모순된다.
+// 수위·포즈·의상은 그대로 두고 가드 문장만 내용에 맞춰 바꾼다(설계안 v1 §2.5).
+const CONTENT_GUARD = 'nothing is removed and no skin beyond the described neckline and shoulders are shown.';
+const guardFor = (card, titles) => (titles.has(card.title) ? CONTENT_GUARD : LOCK);
 const LORA = 'LoRA 1.0 (마스터피스 1.0 + 멜랑콜리 0.5)';
 
 // key = anime-identity.mjs 정본 key · idx = work-index.js 작품 도감 캐릭터 key · prefix = 카드 ID
@@ -67,19 +71,23 @@ function cameraOf(spec, shot, variant, ground) {
 }
 
 // 조명 문장 틀 — 같은 캐릭터 카드끼리 8단어 겹침이 생기지 않도록 어순을 8가지로 돌린다.
+// 시그니처 소품이 복수면 동사도 복수형으로 — 'her sunglasses catches' 같은 단·복수 충돌을 막는다(v100).
+const PLURAL_HEADS = /\b(?:sunglasses|glasses|charms|cords|bands|rings|epaulettes|gloves|boots|heels|ties|sleeves|plates|straps|earrings|pins|clips|ribbons|bracelets|chains|runes|feathers|tassels)\b/i;
 function lightingOf(card, index) {
   const [colorA, colorB] = card.colors;
+  const plural = PLURAL_HEADS.test(card.accent);
+  const v = (singular, plural_form) => (plural ? plural_form : singular);
   const variants = [
-    `${cap(card.light)}, and ${card.reflect}. ${cap(colorA)} and ${colorB} carry the frame, and ${card.accent} catches the light.`,
-    `${cap(card.light)}. ${cap(card.reflect)}. The frame holds ${colorA} and ${colorB}; ${card.accent} picks the brightest edge.`,
-    `${cap(card.reflect)} in ${card.light}. ${cap(colorA)} and ${colorB} set the palette, and ${card.accent} keeps the one note.`,
+    `${cap(card.light)}, and ${card.reflect}. ${cap(colorA)} and ${colorB} carry the frame, and ${card.accent} ${v('catches', 'catch')} the light.`,
+    `${cap(card.light)}. ${cap(card.reflect)}. The frame holds ${colorA} and ${colorB}; ${card.accent} ${v('picks', 'pick')} the brightest edge.`,
+    `${cap(card.reflect)} in ${card.light}. ${cap(colorA)} and ${colorB} set the palette, and ${card.accent} ${v('keeps', 'keep')} the one note.`,
     `${cap(card.light)}, while ${card.reflect}. ${cap(colorA)} and ${colorB} carry the frame, ${card.accent} taking the light.`,
-    `${cap(card.light)} over ${card.reflect}. ${cap(card.accent)} takes the light while ${colorA} and ${colorB} hold the frame.`,
-    `${cap(card.reflect)}, ${card.light}. ${cap(card.accent)} keeps one bright note, and ${colorA} with ${colorB} fills the rest.`,
-    `${cap(card.light)} and ${card.reflect} together. ${cap(colorA)} and ${colorB} divide the frame, and ${card.accent} marks the edge.`,
-    `${cap(card.reflect)} under ${card.light}. ${cap(colorB)} and ${colorA} share the frame, and ${card.accent} holds the light.`
+    `${cap(card.light)} over ${card.reflect}. ${cap(card.accent)} ${v('takes', 'take')} the light while ${colorA} and ${colorB} hold the frame.`,
+    `${cap(card.reflect)}, ${card.light}. ${cap(card.accent)} ${v('keeps', 'keep')} one bright note, and ${colorA} with ${colorB} fills the rest.`,
+    `${cap(card.light)} and ${card.reflect} together. ${cap(colorA)} and ${colorB} divide the frame, and ${card.accent} ${v('marks', 'mark')} the edge.`,
+    `${cap(card.reflect)} under ${card.light}. ${cap(colorB)} and ${colorA} share the frame, and ${card.accent} ${v('holds', 'hold')} the light.`
   ];
-  return `${variants[index % variants.length]} ${LOCK}`;
+  return `${variants[index % variants.length]} ${guardFor(card, card.guardTitles ?? new Set())}`;
 }
 
 function soloBody(char, card, index) {
@@ -134,7 +142,7 @@ const soloCards = SOLO_V95.map((card, index) => {
     lora: LORA,
     tags: ['성인', '카라 애니메', char.ko, card.level, card.tag, '원작 재현'],
     characterKey: char.idx,
-    body: soloBody(char, card, number - 1)
+    body: soloBody(char, { ...card, guardTitles: SOLO_CONTENT_GUARD_TITLES }, number - 1)
   };
 });
 
@@ -155,7 +163,7 @@ const romanceCards = ROMANCE_V95.map((card, index) => {
     tags: ['성인', '카라 애니메', char.ko, card.level, '로맨스', '원작 재현'],
     characterKey: char.idx,
     // 조명 문장 틀은 같은 캐릭터의 솔로 카드 다음 번호부터 이어 쓴다(문장 틀 겹침 방지).
-    body: romanceBody(char, card, (soloPerChar.get(card.char) ?? 0) + number - 1)
+    body: romanceBody(char, { ...card, guardTitles: ROMANCE_CONTENT_GUARD_TITLES }, (soloPerChar.get(card.char) ?? 0) + number - 1)
   };
 });
 
@@ -230,7 +238,7 @@ for (const card of all) {
   byChar.set(card.characterKey, list);
 }
 for (const [key, list] of byChar) {
-  const sets = list.map(card => runsOf(card.body.split('\n\n').slice(3, 7).join(' ').split(LOCK).join(' ')));
+  const sets = list.map(card => runsOf(card.body.split('\n\n').slice(3, 7).join(' ').split(LOCK).join(' ').split(CONTENT_GUARD).join(' ')));
   for (let a = 0; a < list.length; a += 1) {
     for (let b = a + 1; b < list.length; b += 1) {
       let shared = 0;

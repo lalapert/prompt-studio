@@ -120,7 +120,7 @@ const WORK_INDEX = [
     type: "애니",
     characters: [
       { key: "kanroji mitsuri", label: "미츠리", aliases: ["cat:칸로지 미츠리","tag:미츠리","tag:칸로지 미츠리"] },
-      { key: "kochou shinobu", label: "시노부", aliases: ["cat:코쵸우 시노부","cat:시노부","tag:시노부"] }
+      { key: "shinobu kocho", label: "시노부", aliases: ["cat:코쵸우 시노부","cat:시노부","tag:시노부"] }
     ]
   },
   {

@@ -194,7 +194,7 @@ const X_CHAR_ALIASES = {
   yor: 'yor-forger', jane: 'jane-doe', n2b: '2b', ai: 'hoshino-ai', hoshino: 'hoshino-blue-archive',
   'aerith-gainsborough': 'aerith', 'jeanne-d-arc': 'jeanne-d-arc-alter',
   raiden: 'raiden-shogun', arle: 'arlecchino', misato: 'katsuragi-misato', tifa: 'tifa-lockhart',
-  'shinobu-kocho': 'kochou-shinobu', jeanne: 'jeanne-d-arc-alter'
+  jeanne: 'jeanne-d-arc-alter', 'kochou-shinobu': 'shinobu-kocho'
 };
 const xSlug = text => String(text).toLowerCase().replace(/\\/g, '').replace(/\([^)]*\)/g, ' ')
   .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
