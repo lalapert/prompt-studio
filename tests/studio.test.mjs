@@ -7456,6 +7456,27 @@ test('v96 — 일반 탭 20컷 미만 캐릭터 0명 · 신규 6명은 일반 20
   assert.deepEqual(auditAdultNudity(v96Adult.map(card => ({ ...card, body: flat(card.body) }))), [], 'v96 성인 누드·가림 위반');
 });
 
+// v104(2026-12-12): §7-1(v50) 어휘 규칙 — 의상으로 쓴 `harness`는 지우거나 `straps`로 완화한다.
+// 젠니(zani) 정본 DNA가 `black leather harness across her chest`를 쓰고 있어 v96 카드 30장이 그 어휘를
+// 그대로 물려받았다. 정본을 `black leather chest straps`로 완화하고 카드 30장을 다시 맞췄으며,
+// 이 검사가 그 어휘가 되돌아오는 것을 막는다.
+test('v96 — 젠니 정본 DNA와 카드 30장은 §7-1(v50) 어휘 규칙을 지킨다(harness 0건)', async () => {
+  const identity = await import('../scripts/data/anime-identity.mjs');
+  const zani = identity.IDENTITY.zani;
+  assert.match(zani.identity, /black leather chest straps/, '정본 DNA에 chest straps');
+  assert.match(zani.signature, /black leather chest straps/, '시그니처에 chest straps');
+  assert.doesNotMatch(`${zani.identity} ${zani.signature}`, /harness/i, '정본 DNA·시그니처에 harness 0건');
+
+  const { v96General, v96Adult } = await loadV96();
+  const cards = [...v96General, ...v96Adult].filter(card => /, zani, wuthering waves,/.test(card.body));
+  assert.equal(cards.length, 30, '젠니 v96 카드 30장(일반 20 · 성인 10)');
+  for (const card of cards) {
+    assert.doesNotMatch(card.body, /harness/i, `${card.id} harness 0건`);
+    assert.match(card.body, /black leather chest straps/, `${card.id} chest straps`);
+    assert.equal(card.body.split(identity.dnaSentence(zani)).length - 1, 1, `${card.id} 정본 DNA 1회`);
+  }
+});
+
 test('v96 — 작품 도감은 화풍 → 작품 → 인물 → 장면 한 줄이고, 컷 수는 실물 집계다', async t => {
   const context = await openContext(t);
   const page = await context.newPage();

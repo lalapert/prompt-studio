@@ -395,19 +395,19 @@ export const ADULT_SCENES_V96 = {
   // ── 젠니 (명조: 워더링 웨이브) — 사막·바다, 흰색·흑·진홍 ───────────────────
   zani: [
     { level: 'L4', tag: '유혹구도', title: '사막 천막', shot: 'upper',
-      outfit: 'a black leather harness over a red bikini top, matching briefs and a long linen shirt worn open',
+      outfit: 'black leather chest straps over a red bikini top, matching briefs and a long linen shirt worn open',
       pose: 'sits on a rug inside a tent, one hand resting on a curved sword and the other holding a cup',
       place: 'a desert tent of dark cloth and layered rugs',
       detail: 'A lantern sits at the frame edge and the cloth walls keep the background soft.',
       light: 'lantern warmth inside the cloth', reflect: 'the brass cup answers',
       colors: ['crimson', 'sand'], accent: 'the curve of her horn', plane: 'the rug edge at her knee' },
     { level: 'L4', tag: '유혹구도', title: '모래 언덕의 밤', shot: 'upper',
-      outfit: 'a white bikini top with a black harness strap and matching briefs',
+      outfit: 'a white bikini top with black leather chest straps and matching briefs',
       pose: 'lies on her side on a dune, one arm under her head and the other drawing a line in the sand',
       place: 'a dune crest under a deep blue sky',
       detail: 'Ridges of sand run to the frame edge and the sky keeps the top open.',
       light: 'starlight and cold blue dusk', reflect: 'the sand gives back a pale sheen',
-      colors: ['white', 'deep blue'], accent: 'her harness buckle', plane: 'the sand ridge at her waist' },
+      colors: ['white', 'deep blue'], accent: 'the buckle on her chest straps', plane: 'the sand ridge at her waist' },
     { level: 'L4', tag: '유혹구도', title: '등대의 계단', shot: 'upper',
       outfit: 'a black lace bra and briefs beneath a leather jacket worn open',
       pose: 'sits on a lighthouse step, one hand gripping the rail and the other holding her jacket closed',
@@ -442,7 +442,7 @@ export const ADULT_SCENES_V96 = {
       place: 'an open plain at night with one fire',
       detail: 'The fire lights the sand edge and the dark runs to the frame.',
       light: 'firelight from below', reflect: 'the sand carries it out',
-      colors: ['crimson', 'black'], accent: 'her harness strap', plane: 'the sand at her knee' },
+      colors: ['crimson', 'black'], accent: 'the buckle on her vest', plane: 'the sand at her knee' },
     { level: 'L5', tag: '행위묘사', title: '빗속의 갑판', shot: 'upper',
       outfit: 'a white cotton tank top, a black lace bra beneath it and black shorts',
       pose: 'stands on a wet deck, one hand on a rope and the other sweeping wet hair off her brow',
@@ -463,6 +463,6 @@ export const ADULT_SCENES_V96 = {
       place: 'a cliff edge above a dark sea',
       detail: 'Grass bends at the frame edge and the sea fills the drop.',
       light: 'cold dusk over the water', reflect: 'the sea sheens far off',
-      colors: ['white', 'dusk blue'], accent: 'the harness across her back', plane: 'the cliff edge at her feet' }
+      colors: ['white', 'dusk blue'], accent: 'the low back of her gown', plane: 'the cliff edge at her feet' }
   ]
 };
