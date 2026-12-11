@@ -18,6 +18,7 @@
   <script defer src="./prompts-anime-v93.js"></script>
   <script defer src="./prompts-anime-v94.js"></script>
   <script defer src="./prompts-anime-v95.js"></script>
+  <script defer src="./prompts-anime-v96.js"></script>
   <script defer src="./prompts-oc-v76.js"></script>
   <script defer src="./prompts-comic.js"></script>
   <script defer src="./prompts-format.js"></script>
@@ -207,7 +208,7 @@
           <div id="actor-picker" role="group" aria-labelledby="actor-picker-label" class="flex min-w-0 flex-wrap gap-1.5"></div>
         </div>
         <!-- X 업로드(카라 애니메) 작품 묶음 — 80명+ 캐릭터를 작품별로 먼저 좁힌다(v93). -->
-        <div id="nav-x-work-row" hidden class="flex flex-col gap-1.5 border-t border-white/5 pt-2.5 sm:flex-row sm:gap-3">
+        <div id="nav-x-work-row" hidden class="hidden flex-col gap-1.5 border-t border-white/5 pt-2.5 sm:flex-row sm:gap-3">
           <span id="x-work-picker-label" class="w-10 shrink-0 whitespace-nowrap text-xs font-semibold text-slate-400 sm:pt-2.5">작품</span>
           <div id="x-work-picker" role="group" aria-labelledby="x-work-picker-label" class="flex min-w-0 flex-wrap gap-1.5"></div>
         </div>
@@ -218,10 +219,10 @@
         <div class="flex flex-wrap items-start justify-between gap-2">
           <div class="min-w-0">
             <h3 class="flex flex-wrap items-center gap-2 text-sm font-bold text-white">
-              <span class="rounded-md border border-indigo-500/30 bg-indigo-500/15 px-1.5 py-0.5 text-[10px] font-bold text-indigo-200">작품 도감</span>
-              <span id="work-browser-stat" class="font-semibold text-slate-300">31작품 · 82캐릭터</span>
+              <span class="rounded-md border border-indigo-500/30 bg-indigo-500/15 px-1.5 py-0.5 text-[10px] font-bold text-indigo-200">작품 → 인물 → 장면</span>
+              <span id="work-browser-stat" class="font-semibold text-slate-300">작품 · 캐릭터 · 컷</span>
             </h3>
-            <p id="work-browser-desc" class="mt-1 text-[11px] leading-relaxed text-slate-400">작품을 고르면 그 작품의 캐릭터와 원작·전투·상황 태그로 바로 좁혀집니다.</p>
+            <p id="work-browser-desc" class="mt-1 text-[11px] leading-relaxed text-slate-400">작품(상위)을 고르면 인물(하위)이 열리고, 이어서 장면·태그로 좁혀집니다.</p>
           </div>
           <div class="flex shrink-0 items-center gap-1.5">
             <button id="work-browser-toggle" type="button" aria-pressed="false" data-work-browser-toggle onclick="toggleWorkGallery()"

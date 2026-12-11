@@ -174,9 +174,6 @@ const CHARACTERS = [
     dna: 'an adult woman with long purple hair, brown eyes, and a silver cross necklace',
     accent: 'her silver cross and the beer can balanced on the counter', tone: 'carefree' },
 
-  { key: 'fubuki', prefix: 'FUBUKI', name: '후부키', en: 'Fubuki', tag: 'fubuki', series: 'one punch man', work: '원펀맨', ko: '후부키',
-    dna: 'a composed woman with short dark-green hair cut at her jaw, green eyes, and a high black fur collar',
-    accent: 'the high collar of her coat and the faint green light around her fingers', tone: 'arrogant' },
   { key: 'esdeath', prefix: 'ESDEATH', name: '에스데스', en: 'Esdeath', tag: 'esdeath', series: 'akame ga kill', work: '아카메가 벌한다', ko: '에스데스',
     dna: 'a tall imperious woman with long pale blue hair, ice-blue eyes, and silver epaulettes',
     accent: 'the thin coat of frost spreading from her palm and the silver epaulettes', tone: 'cruel' },
@@ -527,11 +524,15 @@ function composeGeneral(character, index, number, attempt) {
     : CROP_UPPER[salt('cropBottom') % CROP_UPPER.length];
 
   const lensText = `${lens === 85 ? 'an' : 'a'} ${lens}mm lens`;
-  const camera = [
+  // 2026-12-11 하린 교차검수 P2-8: `at chin height, squarely on`처럼 전치사 `on`으로 끝나는 앵글 문구 앞뒤로
+  // 렌즈 질의 `on`이 붙어 `squarely on on a 50mm lens`가 났다(이 번들 19장은 fix-word-joins 규칙으로 수선).
+  // 다시 생성해도 같은 자리가 생기지 않도록 카메라 문장에서 겹친 `on`을 하나로 되돌린다.
+  const noDoubleOn = text => text.replace(/(?<![-\w])on on\b/gi, 'on');
+  const camera = noDoubleOn([
     `${distance} ${angle.phrase} on ${lensText}; the frame opens on ${topCrop} and closes at ${bottomCrop}, ${plane} carrying the lens height.`,
     `${distance}, ${angle.phrase}, ${lensText}; ${topCrop} sits at the top of the frame and ${bottomCrop} at the bottom, with ${plane} giving the lens its height.`,
     `${distance} ${angle.phrase} with ${lensText}, framing from ${topCrop} to ${bottomCrop}; ${plane} fixes the camera height.`
-  ][salt('camera') % 3];
+  ][salt('camera') % 3]);
 
   const expression = [
     `Her mouth ${mouth}, her chin ${chin}, and her eyes ${gaze}.`,

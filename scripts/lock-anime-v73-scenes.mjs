@@ -28,6 +28,11 @@ const { ANIME_V73_WORKS } = new Function(`${source}; return { ANIME_V73_WORKS };
 const PROPS = [...new Set(PLACES.flatMap(place => place.props))].sort((a, b) => b.length - a.length);
 const propOf = text => PROPS.find(prop => text.includes(prop)) ?? '';
 
+// 2026-12-11 하린 교차검수 P2-8: v90 카메라 문장에 원래 있던 `squarely on on a 50mm lens`를 하나로 되돌린다.
+// 번들(src/prompts-anime-v73.js)도 `scripts/fix-word-joins.mjs`의 'on 중복' 규칙으로 같은 19장을 고쳤다.
+// `side-on on`·`ribbon on`처럼 원래 정상인 자리는 앞 글자가 붙임표·글자라 건드리지 않는다.
+const noDoubleOn = text => text.replace(/(?<![-\w])on on\b/gi, 'on');
+
 const lock = {};
 for (const work of ANIME_V73_WORKS) {
   for (const card of work.anime ?? []) {
@@ -38,7 +43,7 @@ for (const work of ANIME_V73_WORKS) {
       title: card.title,
       tag: card.tags[3],
       shot: card.shot,
-      camera: blocks[1],
+      camera: noDoubleOn(blocks[1]),
       expression: blocks[4],
       setting: blocks[5],
       prop: propOf(blocks[3])

@@ -17,7 +17,6 @@ export const WORK_VIBES = {
   '스파이 패밀리': ['urban', 'cozy', 'heritage'],
   'Fate/Grand Order': ['heritage', 'urban', 'night'],
   '신세기 에반게리온': ['industrial', 'urban', 'night'],
-  '원펀맨': ['urban', 'industrial', 'night'],
   '아카메가 벌한다': ['heritage', 'nature', 'industrial'],
   '파이널 판타지 VII': ['urban', 'industrial', 'nature'],
   '니어 오토마타': ['industrial', 'nature', 'heritage'],

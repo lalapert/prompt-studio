@@ -20,14 +20,19 @@ export const GUARD_REWRITES = [
   { name: 'openbone', from: /\bopenbone\b/gi, to: 'open' },
   // 소품(`a phone face down`) + 동작(`sets … down`)이 겹친 흔적.
   { name: 'down 중복', from: /\bdown down\b/gi, to: 'down' },
+  // 2026-12-11 하린 교차검수 P2-8: 앵글 문구가 전치사 `on`으로 끝나 렌즈 절의 `on`과 겹쳤다.
+  // `side-on on`·`ribbon on`처럼 원래 정상인 자리는 붙임표·글자가 앞에 있으므로 건드리지 않는다.
+  { name: 'on 중복', from: /(?<![-\w])on on\b/gi, to: 'on' },
   // 문장부호 잔재 — `fully buttoned`를 빼면서 `,.`가 남았다(VERAA12).
   { name: '쉼표·마침표 겹치', from: /,\.\s*/g, to: '. ' }
 ];
 
 // 결과 문장에 남으면 안 되는 흔적. 생성기·검증기·테스트가 이 하나를 본다.
-// `on on`(예: `squarely on on a 50mm lens`)은 v90 카메라 문장에 원래 있던 표기이고 이번 보완에서
-// 카메라 문장을 고정하기로 했으므로(지표 27) 대상이 아니다.
-export const WORD_JOIN_TRACE = /\bopenbone\b|\bfully with\b|\bdown down\b|\bwith the collar open with\b|\bwith with\b|\band and\b|\bthe the\b|\bof of\b|\ba a\b/i;
+// 2026-12-11 하린 교차검수 P2-8: 카메라 앵글 문구가 전치사 `on`으로 끝나는 탓에 렌즈 절의 `on`과
+// 붙어 `at chin height, squarely on on a 28mm lens`처럼 겹쳤다(v96 일반 26장). 이제 대상에 넣는다.
+// 다만 `side-on on the edge`의 `side-on`은 붙임표로 굳은 형용사이지 중복이 아니므로,
+// 앞 글자가 `-`나 글자·숫자면 통과시킨다(`\bon on\b`를 그대로 쓰면 성인 카드 3장이 오탐된다).
+export const WORD_JOIN_TRACE = /(?<![-\w])on on\b|\bopenbone\b|\bfully with\b|\bdown down\b|\bwith the collar open with\b|\bwith with\b|\band and\b|\bthe the\b|\bof of\b|\ba a\b/i;
 
 export const findWordJoinTrace = text => {
   const match = String(text).match(WORD_JOIN_TRACE);
