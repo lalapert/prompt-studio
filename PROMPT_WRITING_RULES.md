@@ -1602,6 +1602,8 @@ PR #81 교차검수(93.0/100 FAIL)에서 지적된 항목을 이번 배치에 �
 - 정본 DNA·가드 문장은 `… stay exactly the same::`로 끝나고 곧바로 의상 블록이 붙습니다. 그래서 **의상 문장의 첫 4단어가 캐릭터 안에서 겹치면** 8단어 창이 그대로 겹칩니다. v104도 캐릭터별 **의상 선두 4단어 24종**을 지킵니다.
 - 표정(입 48·고개 30·시선 30)·소품 위치(8)·아지랑이 여백(16) 어휘는 **v103 어휘를 재사용하지 않고 v104 전용으로 새로 적었습니다**. 배치 사이 같은 문장이 되풀이되지 않게 하려는 것입니다.
 - 빛을 받는 소품(accent)은 그 캐릭터의 **정본 DNA가 모든 카드에 보장하는 것만** 씁니다(티파 리본·2B 안대·제인 도 장갑/꼬리·아케론 붉은 끈·야에 미코 금 여우 장식·음림 은반지). 코트를 벗은 카드에서 코트가 빛을 받는 모순을 만들지 않기 위해서입니다.
+- 의상 블록이 소품 **일부만** 잃었다고 적는 장면은 `looks[].accent`로 빛이 남은 소품을 특정합니다(야에 미코 'the remaining charm', 음림 'the rings at her wrist'). 라벨 없이 'the charm'·'the ring'으로 두면 잃은 소품과 빛이 다시 부딪힙니다.
+- 정본이 눈을 가리는 캐릭터(2B)는 5블록 눈 서술을 **블라인드와 모순되지 않게** 적습니다. 정본 DNA가 `her eyes always hidden behind a black blindfold`를 고정하므로 `eyes stay open and wide` 같은 서술은 카드 안에서 곧바로 모순이 됩니다. 생성기는 이 캐릭터에 한해 'the blindfold holds her gaze back' 계열 문장을 씁니다.
 - 표정 어휘의 고개·시선 선택은 캐릭터 접두사로 솔트해, 서로 다른 캐릭터 카드가 같은 표정 문장을 갖지 않게 했습니다.
 
 ### 44-4. 금지·정합 (PR #81·#83 교차검수 지적 선반영)
@@ -1610,7 +1612,7 @@ PR #81 교차검수(93.0/100 FAIL)에서 지적된 항목을 이번 배치에 �
 |---|---|---|
 | `1girl, solo`와 다른 사람 지시 충돌 | 배경·자세에서 아이들·군중·손님·병사·상인 등 제3자 지시를 전부 제거. '객실(guest room)' 같은 장소명도 '다다미방'·'세들어 사는 방'으로 바꿔 `guests` 오탐까지 없앰 | 다른 인물 지시 0건 |
 | `harness` 어휘 금지 → `straps` | 이번 6명 복장에는 `harness`를 쓰지 않음(작성 4블록 0건) | harness 어휘 0건 |
-| 카드 내부 모순 금지 | 신발을 신었다고 적고 '벗었다'고 쓰는 카드, 코트를 벗었다고 적고 코트가 빛을 받는 카드를 사전 단계에서 제거(accent를 DNA 보장 소품으로 한정) | 사전 검사 |
+| 카드 내부 모순 금지 | 신발을 신었다고 적고 '벗었다'고 쓰는 카드, 코트를 벗었다고 적고 코트가 빛을 받는 카드를 사전 단계에서 제거(accent를 DNA 보장 소품으로 한정). v2에서 검사로 굳힘 — accent 소품이 의상 블록에서 `gone|off|lost|removed`로 적히면 실패, 블라인드 캐릭터의 5블록 눈 서술이 블라인드를 벗어나면 실패 | 사전 검사 · accent 소품 탈의·소실 0건 · 블라인드 캐릭터 5블록 눈 서술 정합 |
 | 시각 속성 부정어 → 긍정문 | `no reflection`·`without a ripple`·`never still` 같은 서술을 긍정 서술로만 작성 | 시각 부정어 0건 |
 | `camisole`에 `opaque` | 이번 배치에는 `camisole`을 쓰지 않음(사용 시 `opaque` 동반을 검사) | camisole·opaque 0건 |
 | 표정 템플릿 사물 지시 금지 | 입·고개·시선 어휘에서 창·문·카운터·손·군중 같은 사물·장소 지시를 제거 | 표정 블록 사물 지시 0건 |
@@ -1625,6 +1627,22 @@ PR #81 교차검수(93.0/100 FAIL)에서 지적된 항목을 이번 배치에 �
 
 - `node scripts/generate-anime-v104.mjs` — 144장 생성(8단어 겹침·조합 흔적 검사 포함, 실패 시 데이터를 고치라는 오류로 멈춤). 두 번 돌려 MD5 동일(재생성 멱등).
 - `node scripts/generate-anime-v102.mjs`·`generate-anime-v103.mjs` — 재생성해도 각 산출물 MD5 동일(v102 `eb7b3a8e…`, v103 `987e5ee0…`).
-- `node scripts/audit-v104.mjs --md` — 자체 **40지표 100/100**(수량·배치·규격·태그·경계·문장·사전·금지·문서).
+- `node scripts/audit-v104.mjs --md` — 자체 **42지표 100/100**(수량·배치·규격·태그·경계·문장·사전·금지·문서). v2에서 `accent 소품 탈의·소실 서술 0건`·`블라인드 캐릭터 5블록 눈 서술 정합` 두 지표를 더했습니다.
 - `npm test` **127개** — v104 검사 3개(144장 규격·사전 batch 3·화면 전투 필터) + 전투 총계 203장 + 자산 목록·작품 집계(2,271컷) 갱신.
 - `node scripts/invariants.mjs` 위반 0(일반 **3,663** · 성인 2,686 · 업로드 197) · `node scripts/verify-kara-identity.mjs` **2,358장**·정본 87/87 위반 0 · `node scripts/audit-identity-v98.mjs --strict` 만점 87명 exit 0.
+
+### 44-7. 교차검수 보완 — v1 FAIL 96.0 → v2 (2026-12-12)
+
+PR #84 1차분(`ab4ebe6`)이 세린 부장 30지표 교차검수에서 **FAIL 96.0/100**(19번 '카드 내부 모순 0건'만 실패)을 받아 보완한 내역입니다. 카드 144장 중 **30장**만 다시 쓰였습니다(2B 24장 + 손댄 6장).
+
+| 지적 | 원문 → 수정 |
+|---|---|
+| 2B 안대를 '벗었다'고 적고 빛이 안대를 비춤 (`N2BO05`) | `the blindfold off and a loose bandage at her brow` → `the blindfold in place and a loose bandage at her brow` |
+| 2B 안대 '사라짐' + 빛이 안대를 비춤 (`N2BO07`) | `the blindfold gone and the silver hair loose` → `the blindfold in place and the silver hair loose` |
+| 2B 안대 '사라짐' + 빛이 안대를 비춤 (`N2BB03`) | `The dress burned away at the hem and one sleeve, the blindfold gone and the silver hair pale with ash.` → `The dress scorched at the hem and one sleeve, the blindfold grey with ash and the silver hair pale.` |
+| 제인 도 장갑을 '벗었다'고 적고 빛이 장갑을 비춤 (`JANEO11`) | `the tail held still and the gloves off` → `the tail held still and the gloves tight` |
+| 같은 유형 추가 발견 (`N2BO08`) | `the blindfold hanging at her throat` → `the blindfold in place with her hair tied back` (정본은 안대가 두 눈을 가린 채 고정) |
+| 소품 일부 소실 + 빛이 그 소품 (`YAEB07`·`YINLINB07`) | accent를 `the remaining charm`·`the rings at her wrist`로 특정 |
+| 반지가 창턱에 놓인 장면 + 빛이 반지 (`YINLINO14`) | `the rings set on the sill` → `the rings still on her wrists` |
+| 전투 의상 파손 표현 | `burned away`(2B·야에 미코) → `scorched`, `half open at the back`(2B) → `dust-grey at the back`, `one glove missing`(제인 도) → `the gloves grey with dust` — 잠금 문구 `every garment stays fully in place and opaque`와 어긋나지 않게 |
+| 5블록 눈 서술 | 2B 24장 전부 블라인드 너머 시선으로 교체(정본 DNA 모순 제거) |

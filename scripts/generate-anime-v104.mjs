@@ -78,6 +78,21 @@ const GAZES_V104 = [
   'soften at the corners', 'travel slowly aside', 'hold their own counsel',
   'rest on the foreground', 'stay wide and watchful', 'settle into the silence'
 ];
+// 정본 DNA가 눈을 블라인드로 가리는 캐릭터용 5블록 눈 서술.
+// 정본이 "eyes always hidden behind a black blindfold"를 고정하므로, 눈을 드러내 보이는
+// 서술(예: eyes stay open and wide)은 카드 안에서 모순이 된다(PR #84 교차검수 지적).
+const VEILED_EYES_V104 = [
+  'the blindfold gives back only the light',
+  'her eyes stay unreadable behind the blindfold',
+  'the blindfold holds her gaze back',
+  'the blindfold keeps her thoughts to herself',
+  'her hidden eyes rest behind the blindfold',
+  'the blindfold holds her gaze level',
+  'her eyes rest quiet behind the blindfold',
+  'the blindfold keeps its own counsel',
+  'her eyes stay unseen behind the blindfold',
+  'the blindfold holds her attention forward'
+];
 const PLACEMENTS_V104 = [
   'at her far hip', 'behind her shoulder', 'just within her reach', 'by her rear heel',
   'along her shoulder line', 'at the near frame edge', 'a pace to her left', 'between her and the wall'
@@ -225,7 +240,18 @@ function expressionSentence(task, index, attempt) {
   const mouth = MOUTHS_V104[mouthIndex];
   const chin = take(CHINS_V104, salt + index * 5 + Math.floor(attempt / 30) * 7);
   const gaze = take(GAZES_V104, (salt >>> 7) + index * 7 + Math.floor(attempt / 900) * 11);
-  const variants = [
+  // 정본이 눈을 블라인드로 가리는 캐릭터는 눈을 드러내는 대신 블라인드 너머의 시선으로 적는다.
+  // 블라인드가 없는 캐릭터는 v104 첫 생성 문면을 그대로 쓴다(불필요한 재생성 0).
+  const eyes = task.veiled
+    ? take(VEILED_EYES_V104, (salt >>> 7) + index * 3 + Math.floor(attempt / 37) * 5)
+    : `her eyes ${gaze}`;
+  const variants = task.veiled ? [
+    `Her mouth ${mouth}, her chin ${chin}, and ${eyes}.`,
+    `Her mouth ${mouth}; her chin ${chin}; ${eyes}.`,
+    `Her mouth ${mouth} while her chin ${chin} and ${eyes}.`,
+    `Her mouth ${mouth}, chin ${chin}, ${eyes}.`,
+    `Her mouth ${mouth} and her chin ${chin}; ${eyes}.`
+  ] : [
     `Her mouth ${mouth}, her chin ${chin}, and her eyes ${gaze}.`,
     `Her mouth ${mouth}; her chin ${chin}; her eyes ${gaze}.`,
     `Her mouth ${mouth} while her chin ${chin} and her eyes ${gaze}.`,
@@ -271,7 +297,10 @@ const ACCENTS = {
   yinlin: ['the ring', 'her ring']
 };
 for (const task of tasks) {
-  task.accentFor = index => take(ACCENTS[task.identityKey], index);
+  // 장면별 accent가 있으면 그 소품을 비춘다(PR #84 교차검수 선택 반영 — 'the remaining charm' 등).
+  task.accentFor = index => task.outfit.looks[index].accent ?? take(ACCENTS[task.identityKey], index);
+  // 정본 시그니처가 블라인드면 5블록 눈 서술을 블라인드와 모순되지 않게 적는다.
+  task.veiled = /blindfold/i.test(task.look.signature ?? '');
 }
 
 function compose(task, index, attempt) {

@@ -1,4 +1,4 @@
-// 카라 애니메 v104 자체 평가 35지표 — 2026-12-12 (설계안 2차 로드맵 2배치).
+// 카라 애니메 v104 자체 평가 37지표 — 2026-12-12 (설계안 2차 로드맵 2배치).
 //
 //   node scripts/audit-v104.mjs        # JSON
 //   node scripts/audit-v104.mjs --md   # 표
@@ -139,6 +139,37 @@ add('금지', '다른 인물 지시 0건(1girl, solo 정합)', cards.filter(card
 add('금지', '시각 부정어 0건(no·without·never·nothing)', cards.filter(card => { const text = SCENE(card).replace(/non-explicit/g, ''); return NEGATION.test(text); }).length, cards.every(card => !NEGATION.test(SCENE(card).replace(/non-explicit/g, ''))));
 add('금지', '표정 블록 사물·장소 지시 0건', cards.filter(card => PROPS_IN_EXPRESSION.test(card.body.split('\n\n')[4])).length, cards.every(card => !PROPS_IN_EXPRESSION.test(card.body.split('\n\n')[4])));
 add('금지', 'camisole 사용 시 opaque 동반', cards.filter(card => /camisole/i.test(card.body) && !/opaque/i.test(card.body)).length, cards.every(card => !/camisole/i.test(card.body) || /opaque/i.test(card.body)));
+
+// ── 시그니처 소품 정합 (PR #84 교차검수 19번 '카드 내부 모순' 보완) ─────────
+// 6블록(빛)이 비추는 accent 소품을 4블록(의상)이 gone|off|lost|removed로 적으면,
+// 한 카드 안에서 그 소품이 사라졌는데 빛을 받는 모순이 된다(2B 블라인드·제인 도 장갑 등).
+const PROP_NOUN = /\b(blindfold|gloves?|ribbons?|tails?|cords?|charms?|rings?)\b/i;
+const ACCENT_RE = /(?:The light catches|The brightest edge falls on|The highlight rests on) ([^.]+)\./;
+const accentOf = card => {
+  const hit = (card.body.split('\n\n')[6] ?? '').match(ACCENT_RE);
+  const noun = hit?.[1].match(PROP_NOUN);
+  return noun ? noun[1].toLowerCase() : null;
+};
+const isRemovedIn = (clothes, prop) => {
+  const stem = prop.endsWith('s') ? prop.slice(0, -1) : prop;
+  // 소품명 바로 뒤(또는 사이에 1~2단어)에서 탈의·소실을 말하면 실패. `and` 너머 다른 소품 서술과
+  // `one charm lost`처럼 일부만 잃은 서술(카드별 accent가 남은 것으로 특정되는 경우)은 제외한다.
+  const re = new RegExp(`(?<!one )\\b${stem}s?\\b(?:\\s+(?!and\\b)[a-z-]+){0,2}\\s+(?:gone|off|lost|removed)\\b`, 'i');
+  return re.test(clothes);
+};
+const ACCENT_CONFLICTS = cards.filter(card => {
+  const prop = accentOf(card);
+  return prop ? isRemovedIn(card.body.split('\n\n')[3] ?? '', prop) : false;
+});
+add('금지', 'accent 소품 탈의·소실 서술 0건', ACCENT_CONFLICTS.length ? ACCENT_CONFLICTS.map(card => card.id).join(' ') : '0건', ACCENT_CONFLICTS.length === 0);
+
+// 정본 DNA가 눈을 블라인드로 가리는 캐릭터 — 5블록(표정)의 눈 서술이 블라인드를 거슬러
+// 눈을 드러내 보이면(예: eyes stay open and wide) 정본과 모순이다.
+const VEILED_LABELS = new Set(Object.entries(OUTFITS)
+  .filter(([key]) => /blindfold/i.test(IDENTITY[key]?.signature ?? ''))
+  .map(([, outfit]) => outfit.ko));
+const VEILED_EYE_CONFLICTS = cards.filter(card => VEILED_LABELS.has(card.tags[2]) && !/blindfold/i.test(card.body.split('\n\n')[4] ?? ''));
+add('금지', '블라인드 캐릭터 5블록 눈 서술 정합', VEILED_LABELS.size ? (VEILED_EYE_CONFLICTS.length ? VEILED_EYE_CONFLICTS.map(card => card.id).join(' ') : '0건') : '대상 없음', VEILED_EYE_CONFLICTS.length === 0);
 
 // ── 문서 ─────────────────────────────────────────────────────────────────────
 const rules = read('PROMPT_WRITING_RULES.md');
