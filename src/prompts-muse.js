@@ -1581,7 +1581,7 @@ const MUSE_PROMPT_CATALOG = {
     tries += 1;
     if (install() || tries > 50) clearInterval(timer);
   }, 200);
-  window.addEventListener("storage", function (event) {
+  if (typeof window.addEventListener === "function") window.addEventListener("storage", function (event) {
     if (event.key === KEY) {
       if (typeof window.renderAll === "function") window.renderAll();
       applyMuseUI();
