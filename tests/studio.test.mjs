@@ -6596,6 +6596,12 @@ test('전 카탈로그에 단어 접합·중복어·구두점 흔적이 없다 (
     await loadNamed('prompts-anime-v73.', ['ANIME_V73_WORKS', 'ANIME_V73_ADULT_WORKS']),
     await loadNamed('prompts-anime-v75.', ['ANIME_V75_WORKS', 'ANIME_V75_ADULT_WORKS']),
     await loadNamed('prompts-anime-v92.', ['ANIME_V92_WORKS', 'ANIME_V92_ADULT_WORKS']),
+    // v96 보완(2026-12-11 하린 교차검수 P2-4): v93~v96 번들이 이 전수 검사에서 빠져 있어
+    // `KA-V96-BURNICE-WHITEG10`의 `face down down`을 CI가 놓쳤다. 목록에 넣어 다시 놓치지 않는다.
+    await loadNamed('prompts-anime-v93.', ['ANIME_V93_WORKS']),
+    await loadNamed('prompts-anime-v94.', ['ANIME_V94_ADULT_WORKS']),
+    await loadNamed('prompts-anime-v95.', ['ANIME_V95_ADULT_WORKS', 'ANIME_V95_ROMANCE_WORKS']),
+    await loadNamed('prompts-anime-v96.', ['ANIME_V96_WORKS', 'ANIME_V96_ADULT_WORKS']),
     await loadNamed('prompts-oc-v76.', ['OC_V76_ADULT'])
   ];
   const collect = value => {
@@ -6605,7 +6611,7 @@ test('전 카탈로그에 단어 접합·중복어·구두점 흔적이 없다 (
     return Object.values(value).flatMap(collect);
   };
   const cards = sources.flatMap(collect);
-  assert.ok(cards.length > 4400, `전 카탈로그 ${cards.length}장`);
+  assert.ok(cards.length > 6000, `전 카탈로그 ${cards.length}장`);
   const traces = [];
   for (const card of cards) {
     for (const field of ['body', 'publicBody']) {
@@ -6904,7 +6910,8 @@ test('작품 도감 — 작품별 그룹·캐릭터/장면 필터·LoRA 배지�
   await page.locator('#style-picker').getByRole('button', { name: /카라 애니메/ }).click();
   assert.equal(await page.locator('#work-browser').isVisible(), true, '작품 도감 패널');
   assert.equal(await page.locator('[data-work-card]').count(), 31, '작품 카드 31개(Others 포함)');
-  assert.match(await page.locator('#work-browser-stat').innerText(), /30작품 · 87캐릭터 · 1826컷/);
+  // v96 보완(P2-5): 헤더 집계가 도감의 `Others` 13컷을 빼고 1,826으로 세고 있었다.
+  assert.match(await page.locator('#work-browser-stat').innerText(), /30작품 · 87캐릭터 · 1839컷 \(Others 13컷 포함\)/);
 
   await page.locator('[data-work-card="work:블루 아카이브"]').click();
   assert.equal(await page.locator('#active-section-title').innerText(), '블루 아카이브');
@@ -7206,7 +7213,7 @@ test('v95 카드는 성인 스위치 ON에서 작품 도감·로맨스 필터·L
   await page.reload();
 
   await page.locator('#style-picker').getByRole('button', { name: /카라 애니메/ }).click();
-  assert.match(await page.locator('#work-browser-stat').innerText(), /30작품 · 87캐릭터 · 1826컷/, '일반 화면(30작품 · 87캐릭터)');
+  assert.match(await page.locator('#work-browser-stat').innerText(), /30작품 · 87캐릭터 · 1839컷 \(Others 13컷 포함\)/, '일반 화면(30작품 · 87캐릭터 + Others 13컷)');
 
   await page.locator('[data-main-menu="adult"]').click();
   await page.waitForTimeout(300);
@@ -7390,7 +7397,7 @@ test('v96 — 작품 도감은 화풍 → 작품 → 인물 → 장면 한 줄�
   assert.equal(await page.locator('#nav-actor-row').isHidden(), true, '상단 작품 줄 없음');
   assert.equal(await page.locator('#actor-picker button').count(), 0, '상단에 작품 버튼 없음');
   assert.equal(await page.locator('#work-browser').isVisible(), true, '작품 도감 한 곳에 계층');
-  assert.equal(await page.locator('#work-browser-stat').innerText(), '30작품 · 87캐릭터 · 1826컷', '실물 집계');
+  assert.equal(await page.locator('#work-browser-stat').innerText(), '30작품 · 87캐릭터 · 1839컷 (Others 13컷 포함)', '실물 집계(작품 1,826 + Others 13)');
 
   // 작품 → 인물 → 장면 순서로만 좁힌다.
   await page.locator('[data-work-card="work:원신"]').click();
@@ -7413,5 +7420,81 @@ test('v96 — 작품 도감은 화풍 → 작품 → 인물 → 장면 한 줄�
   const adultChips = await page.locator('[data-char-chip]').allInnerTexts();
   assert.ok(adultChips.includes('전체 캐릭터 (184)'), `원신 성인 184컷(성인 164 + 신규 20) — ${adultChips.join(' / ')}`);
   assert.ok(await page.locator('#prompt-grid article [data-rate-badge="성인"]').count() > 0, '성인 배지');
+  assert.deepEqual(errors, []);
+});
+
+// v96 보완(2026-12-11 하린 교차검수 P2-1·P2-2·P2-3) — 성인 60장 카메라 3층·8블록 순서·장면 60종 고유
+test('v96 — 성인 60장은 카메라 3층·8블록 순서(의상→표정→배경→빛)를 지키고 장면이 60장 모두 다르다', async () => {
+  const { v96Adult } = await loadV96();
+  assert.equal(v96Adult.length, 60, 'v96 성인 60컷');
+  const scenes = new Set();
+  const settings = new Set();
+  const cameras = new Set();
+  for (const card of v96Adult) {
+    const blocks = card.body.split('\n\n');
+    assert.equal(blocks.length, 8, `${card.id} 8블록`);
+    // ② 카메라 3층 — 거리·앵글·mm 렌즈·크롭 위/아래 끝점·시점 근거 면
+    assert.match(blocks[1], /\d+mm lens/, `${card.id} 렌즈 mm`);
+    assert.match(blocks[1], /the top of her hair|crown of her head/, `${card.id} 크롭 위 끝점`);
+    assert.match(blocks[1], /a point just above her knees|mid-thigh, above the knee|the middle of her thigh|both shoes and a strip|both boots with/, `${card.id} 크롭 아래 끝점`);
+    assert.match(blocks[1], /carrying the lens height|fixes the camera height|giving the lens its height/, `${card.id} 시점 근거 면`);
+    // ④ 의상·포즈 / ⑤ 표정 / ⑥ 배경 / ⑦ 빛 — 규칙 순서
+    assert.match(blocks[3], /[.] She /, `${card.id} ④ 의상·포즈`);
+    assert.doesNotMatch(blocks[3], /^The setting is /, `${card.id} ④가 배경이 아님`);
+    assert.match(blocks[4], /^Her (?:lips|mouth|head|look|gaze) /, `${card.id} ⑤ 표정`);
+    assert.doesNotMatch(blocks[4], /\d+mm lens|frame opens/, `${card.id} ⑤에 카메라 문장 없음`);
+    assert.match(blocks[5], /^[A-Z].*[.] /, `${card.id} ⑥ 배경`);
+    assert.doesNotMatch(blocks[5], /^The setting is /, `${card.id} ⑥ 배경 문장`);
+    assert.ok(blocks[6].length > 40 && blocks[6].endsWith('.'), `${card.id} ⑦ 빛`);
+    scenes.add(blocks.slice(3, 7).join(' | '));
+    settings.add(blocks[6] + ' || ' + blocks[5]);
+    cameras.add(blocks[1]);
+  }
+  assert.equal(scenes.size, 60, `장면(의상·표정·배경·빛) 고유값 ${scenes.size}종/60장`);
+  assert.equal(settings.size, 60, `배경·빛 고유값 ${settings.size}종/60장`);
+  assert.equal(cameras.size, 60, `카메라 문장 고유값 ${cameras.size}종/60장`);
+
+  // 같은 캐릭터의 10장이 서로 다른 배경을 쓴다(10개 키트 재사용 금지).
+  const byCharacter = new Map();
+  for (const card of v96Adult) {
+    const key = card.tags[1];
+    const list = byCharacter.get(key) ?? [];
+    list.push(card);
+    byCharacter.set(key, list);
+  }
+  for (const [label, cards] of byCharacter) {
+    assert.equal(cards.length, 10, `${label} 성인 10컷`);
+    assert.equal(new Set(cards.map(card => card.body.split('\n\n')[5])).size, 10, `${label} 배경 10종 고유`);
+    assert.equal(new Set(cards.map(card => card.body.split('\n\n')[3])).size, 10, `${label} 의상·포즈 10종 고유`);
+  }
+});
+
+test('v96 보완 — 상단 집계에 Others 컷이 들어가고, 빈 `작품` 줄이 남지 않는다 (P2-5·P2-7)', async t => {
+  const context = await openContext(t);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+
+  await page.locator('#style-picker').getByRole('button', { name: /카라 애니메/ }).click();
+  // P2-7: `hidden` 속성 + `flex` 클래스가 겹쳐 빈 `작품` 줄이 보이던 문제.
+  assert.equal(await page.locator('#nav-x-work-row').isHidden(), true, '카라 애니메에 빈 작품 줄 없음');
+  const rowBox = await page.locator('#nav-x-work-row').boundingBox();
+  assert.ok(!rowBox || rowBox.height === 0, `작품 줄 높이 0 (${JSON.stringify(rowBox)})`);
+  assert.equal(await page.locator('#x-work-picker button').count(), 0, '작품 줄 버튼 0');
+
+  // P2-5: 헤더 집계가 도감의 Others 13컷을 빼고 세지 않는다 + Others 배지는 `기타`.
+  assert.equal(await page.locator('[data-work-card="others"]').count(), 1, 'Others 칸');
+  assert.equal(await page.locator('[data-work-card="others"]').innerText().then(text => text.includes('기타')), true, 'Others 배지 = 기타');
+  assert.equal(await page.locator('[data-work-card="work:원신"]').innerText().then(text => text.includes('기타')), false, '작품 칸 배지는 기타가 아님');
+  const stat = await page.locator('#work-browser-stat').innerText();
+  assert.match(stat, /30작품 · 87캐릭터 · 1839컷 \(Others 13컷 포함\)/, `헤더 집계 ${stat}`);
+
+  // X 업로드(카라 애니메)에서는 작품 줄이 다시 서고, 그때는 빈 줄이 아니라 버튼이 있다.
+  await page.locator('[data-main-menu="x"]').click();
+  await page.locator('#style-picker').getByRole('button', { name: /카라 애니메/ }).click();
+  await page.waitForTimeout(300);
+  assert.equal(await page.locator('#nav-x-work-row').isVisible(), true, 'X 업로드에서는 작품 줄이 보인다');
+  assert.ok(await page.locator('#x-work-picker button').count() > 1, '작품 버튼');
   assert.deepEqual(errors, []);
 });

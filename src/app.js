@@ -623,6 +623,10 @@ function renderXWorkRow() {
   if (!row || !picker) return;
   const show = isXMenu() && state.xStyle === "anime";
   row.hidden = !show;
+  // v96 보완(하린 교차검수 P2-7): `hidden` 속성만으로는 `flex` 클래스의 display 가 이겨
+  // 빈 `작품` 줄이 남았다. `hidden` 클래스를 함께 걸고, 보일 때만 `flex`를 준다.
+  row.classList.toggle("hidden", !show);
+  row.classList.toggle("flex", show);
   if (!show) {
     picker.innerHTML = "";
     return;
@@ -1023,7 +1027,15 @@ function renderWorkBrowser() {
   const stat = document.getElementById("work-browser-stat");
   const totalCards = rows.reduce((sum, row) => sum + row.total, 0);
   const characterTotal = rows.reduce((sum, row) => sum + row.characterCount, 0);
-  if (stat) stat.textContent = `${rows.length}작품 · ${characterTotal}캐릭터 · ${totalCards}컷`;
+  // v96 보완(2026-12-11 하린 교차검수 P2-5): 도감에는 `Others` 칸이 서는데 헤더 집계에서
+  // 그 컷이 빠져 있었다. Others 컷을 합계에 넣고, 합계가 어디서 왔는지 함께 적는다.
+  const othersRow = othersWorkRow();
+  const otherCards = othersRow?.total ?? 0;
+  if (stat) {
+    stat.textContent = otherCards
+      ? `${rows.length}작품 · ${characterTotal}캐릭터 · ${totalCards + otherCards}컷 (Others ${otherCards}컷 포함)`
+      : `${rows.length}작품 · ${characterTotal}캐릭터 · ${totalCards}컷`;
+  }
   const desc = document.getElementById("work-browser-desc");
   if (desc) {
     desc.textContent = allView
@@ -1044,8 +1056,7 @@ function renderWorkBrowser() {
   const grid = document.getElementById("work-browser-grid");
   if (grid) {
     grid.hidden = !state.workGalleryOpen;
-    const others = othersWorkRow();
-    const gridRows = others ? [others, ...rows] : rows;
+    const gridRows = othersRow ? [othersRow, ...rows] : rows;
     grid.innerHTML = gridRows.map(row => {
       const active = !allView && state.section === row.sectionId;
       const chips = row.characters.filter(character => character.key !== "others").slice(0, 4)
@@ -1058,7 +1069,7 @@ function renderWorkBrowser() {
         <button type="button" data-work-card="${escapeHtml(row.sectionId)}" aria-pressed="${active}" onclick="selectSection('${state.style}', '${escapeHtml(row.sectionId)}')"
           class="min-w-0 rounded-xl border px-2.5 py-2 text-left transition ${active ? 'border-indigo-400/70 bg-indigo-600/20' : 'border-white/10 bg-surface-950 hover:border-white/25 hover:bg-surface-850'}">
           <div class="flex items-center justify-between gap-1">
-            <span class="rounded bg-surface-900 px-1 py-0.5 text-[9.5px] font-bold ${row.entry?.type === '게임' ? 'text-sky-300' : 'text-fuchsia-300'}">${escapeHtml(row.entry?.type ?? '작품')}</span>
+            <span class="rounded bg-surface-900 px-1 py-0.5 text-[9.5px] font-bold ${row.isOthers ? 'text-fuchsia-300' : row.entry?.type === '게임' ? 'text-sky-300' : 'text-fuchsia-300'}">${escapeHtml(row.isOthers ? '기타' : row.entry?.type ?? '작품')}</span>
             <span class="shrink-0 text-[9.5px] text-slate-500">${row.total}컷</span>
           </div>
           <div class="mt-1 truncate text-[12px] font-bold ${active ? 'text-white' : 'text-slate-200'}">${escapeHtml(row.title)}</div>
@@ -1681,7 +1692,11 @@ function renderNavigation(sections) {
     return;
   }
   const xWorkRow = document.getElementById("nav-x-work-row");
-  if (xWorkRow) xWorkRow.hidden = true;
+  if (xWorkRow) {
+    xWorkRow.hidden = true;
+    xWorkRow.classList.add("hidden");
+    xWorkRow.classList.remove("flex");
+  }
   const styles = getVisibleStyles().map(id => [id, STYLE_RECIPES[id].label]);
   const targets = Object.entries(sections).map(([id, target]) => [id, target.title]);
   if (style === "semireal") {

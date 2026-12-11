@@ -21,7 +21,7 @@ import {
   MOUTHS, CHINS, GAZES, DISTANCES, ANGLES, LENSES, CROP_TOP, CROP_UPPER, CROP_FULL
 } from './data/anime-v73-scenes.mjs';
 import { IDENTITY, dnaSentence, guardSentence, wardrobeCandidates } from './data/anime-identity.mjs';
-import { splitAdultCard } from './lib/paragraphs-v73.mjs';
+import { ADULT_SCENES_V96 } from './data/anime-v96-adult.mjs';
 
 const root = new URL('../', import.meta.url);
 const read = file => readFileSync(new URL(file, root), 'utf8');
@@ -170,7 +170,9 @@ function dressAndLight(look, salt, pick, variant, prop, light, reflect) {
   const shoes = pick(wardrobeCandidates(look, 'shoes', [toneTop, toneExtra]), 'shoes', 'shoes');
   const extra = pick(wardrobeCandidates(look, 'extras', [toneExtra, toneTop]), 'extra', 'extra');
   const stance = pick(STANCES, 'stance', 'stance');
-  const actions = /\\bdown$/.test(prop) ? PROP_ACTIONS.filter(action => !action.startsWith('sets ')) : PROP_ACTIONS;
+  // 소품이 `down`으로 끝나면(`a phone face down`) `sets … down` 동작을 쓰지 않는다 — `face down down` 방지.
+  // (2026-12-11 하린 교차검수 P2-4: 단어 경계 앞 역슬래시가 두 번 겹쳐 적혀 가드가 늘 거짓이었다.)
+  const actions = /\bdown$/.test(prop) ? PROP_ACTIONS.filter(action => !action.startsWith('sets ')) : PROP_ACTIONS;
   const action = pick(actions, 'act', 'act', prop);
   const free = pick(FREE_ACTIONS, 'free', 'free');
   const accent = pick(ACCENT_SPOTS, 'accent', 'accent');
@@ -302,87 +304,132 @@ function composeGeneral(character, index, number, attempt) {
   };
 }
 
-// ── 성인 컷 키트 — 이너웨어(브라·비키니·보디슈트)를 반드시 포함해 가림 규칙을 지킨다 ──
-const ADULT_KITS = [
-  { level: 'L4', tag: '유혹구도', title: '바 카운터의 레이스', outfit: 'a black lace bra with sheer cups, high-waisted satin briefs and an open black blazer',
-    pose: 'leaning over a dark marble bar counter on both elbows', place: 'a dim cocktail bar with amber backlight along the bottles',
-    light: 'dim amber backlight from the bottles behind her', detail: 'a thin gold body chain across her collarbones and a coupe glass beside her hand' },
-  { level: 'L4', tag: '유혹구도', title: '호텔 체이스의 와인', outfit: 'a wine-red lace bodysuit with a plunging neckline, sheer thigh-high stockings and a garter belt',
-    pose: 'reclining on a velvet chaise with one knee raised', place: 'a hotel suite with heavy curtains and a single warm lamp',
-    light: 'one warm lamp and long soft shadows', detail: 'a loosened silk robe pooled around her elbows and her heels still on' },
-  { level: 'L6', tag: '유혹구도', title: '커튼 앞의 등', rear: true,
-    outfit: 'a backless black satin dress cut to the waist, barely held at her hips',
-    pose: 'standing with her back to the room and one hand drawing the curtain aside', place: 'floor-to-ceiling glass with the city dusk outside',
-    light: 'cool dusk light along her back', detail: 'the last light on her bare shoulder blades' },
-  { level: 'L4', tag: '유혹구도', title: '하얀 침대의 아침', outfit: 'an oversized white shirt unbuttoned to the waist over a black lace bra and matching briefs',
-    pose: 'kneeling on a rumpled white bed with one sleeve falling off her shoulder', place: 'a bright bedroom with morning light striping the sheets',
-    light: 'morning light striping the sheets', detail: 'her hair loose across one eye and the shirt hanging open at her waist' },
-  { level: 'L4', tag: '유혹구도', title: '풀사이드의 물방울', outfit: 'a wet white one-piece swimsuit clinging to her waist and hips with the straps pulled low',
-    pose: 'stepping out of a resort pool with one hand pushing her wet hair back', place: 'a resort pool deck with low sun glittering on the water',
-    light: 'warm late sun raking low across the deck', detail: 'water running down her stomach and beading on her collarbone' },
-  { level: 'L5', tag: '행위묘사', title: '욕실의 스타킹', outfit: 'a black lace-trimmed camisole and high-cut briefs with one stocking half rolled up her thigh',
-    pose: 'sitting on the edge of a marble vanity and smoothing the stocking over her knee', place: 'a steam-filled bathroom with a towel around her hair',
-    light: 'steam-softened light with pale highlights', detail: 'droplets on the mirror and the lace edge pressing against her skin' },
-  { level: 'L4', tag: '유혹구도', title: '루프탑 비키니', outfit: 'a deep navy micro bikini with thin gold ties and a sheer sarong open over one hip',
-    pose: 'arched back over a lounge chair with one arm stretched overhead', place: 'a rooftop pool at dusk with city lights beginning to glow',
-    light: 'blue dusk with warm city lights below', detail: 'the sarong falling open along her thigh' },
-  { level: 'L5', tag: '행위묘사', title: '드레싱룸의 코르셋', outfit: 'a strapless black satin corset with a lace hem and a short sheer skirt',
-    pose: 'standing in front of a mirror with both hands behind her back pulling the laces', place: 'a dressing room framed by warm bulbs around the glass',
-    light: 'warm bulbs ringing the mirror', detail: 'her reflection doubled in the mirror and the corset cinching her waist' },
-  { level: 'L4', tag: '유혹구도', title: '온실의 레오타드', outfit: 'a sleeveless black bodysuit with cut-out sides and a long open coat',
-    pose: 'stretching both arms overhead with her weight on one hip', place: 'a conservatory under a glass roof with pale green light',
-    light: 'pale green light through the glass roof', detail: 'the cut of the bodysuit baring the line of her waist and hip' },
-  { level: 'L6', tag: '유혹구도', title: '욕조에서 나온 등', rear: true,
-    outfit: 'a towel held loosely at her front with her back fully bare',
-    pose: 'seen from behind as she steps out of the bath into the bedroom', place: 'a warm bedroom with a trail of wet footprints on the floor',
-    light: 'warm lamplight and wet highlights', detail: 'her hair falling down her spine and her bare back catching the lamplight' }
+// ── 성인 표정 조합 — 입·고개·시선 세 절을 돌려 쓴다 ──────────────────────────
+// 2026-12-11 하린 교차검수 P2-3: 표정 문장까지 카드마다 달라야 장면 고유성이 선다.
+// 세 절의 어순을 6가지로 돌리고, 기존 카탈로그와 8단어가 겹치면 다음 조합으로 넘어간다.
+const ADULT_LIPS = [
+  'curve without parting', 'press into a thin line', 'hold a half-spoken word', 'ease into a mild line',
+  'loosen on a quick breath', 'flatten for a heartbeat', 'soften at the outer corners', 'stay closed and quiet',
+  'kick up at one end', 'part on a soft note', 'remain gently sealed', 'rest motionless',
+  'spill a long breath', 'flash a sliver of teeth', 'sit almost shut', 'barely divide',
+  'curl at one corner', 'catch in at one edge', 'smooth into a placid line', 'narrow for an instant',
+  'warm into a faint smile', 'dip at one side', 'tremble once and still', 'settle into repose',
+  'open a hair apart', 'tighten at the corner', 'relax into stillness', 'hold an unspoken question',
+  'shape a silent syllable', 'lift at the very edge'
+];
+const ADULT_HEADS = [
+  'set at a slight angle', 'tipping toward the light', 'cocked toward the sound', 'still and level',
+  'raised beyond the frame', 'bowing toward her hands', 'turned over one shoulder', 'drawn back a touch',
+  'angled into the glow', 'swinging back', 'leaning aside', 'bending toward the cup',
+  'level with the surface', 'falling back', 'dipping an inch', 'tucked toward the collar',
+  'pivoting to the noise', 'lowering toward the page', 'inclined to one side', 'carried high',
+  'half turned away', 'dropped a notch', 'tilted to the shoulder', 'held steady',
+  'easing forward', 'recoiling an inch', 'set square to the lens', 'along her own arm',
+  'turning inward', 'resting at ease'
+];
+const ADULT_LOOKS = [
+  'locked on the lens', 'sliding to the door', 'narrowed by the glare', 'drifting off',
+  'tracing the far lights', 'dropped into her lap', 'fixed across the water', 'slipping toward the red glow',
+  'nailed to the dial', 'meeting the lens', 'settled on a small object', 'raised over the camera',
+  'moving down the lines', 'turned inward', 'pinned dead centre', 'fixed on a small detail',
+  'wandered beyond the picture', 'answering its reflection', 'narrowed by the dark', 'following her own arm',
+  'resting far off', 'held on the folder', 'kept to the floor', 'level and closed off',
+  'absorbed by the glow', 'following the flames', 'cutting to the window bay', 'returning to her hands',
+  'soft and unreadable', 'gone past the frame'
+];
+const EXPRESSION_ORDERS = [[0, 1, 2], [1, 0, 2], [2, 0, 1], [0, 2, 1], [1, 2, 0], [2, 1, 0]];
+
+// 기존 카탈로그가 이미 쓰는 8단어 묶음 — 새 성인 카드의 표정은 이 묶음과 겹치지 않는다.
+const adultRuns = new Set();
+for (const cards of [...generalWorks.values(), ...adultWorks.values()]) {
+  for (const card of cards) for (const run of wordRuns(String(card.body))) adultRuns.add(run);
+}
+
+function adultExpression(charIndex, index, offset = 0) {
+  for (let attempt = offset; attempt < offset + 600; attempt += 1) {
+    const lips = ADULT_LIPS[(index * 7 + charIndex * 3 + attempt * 5) % ADULT_LIPS.length];
+    const head = ADULT_HEADS[(index * 11 + charIndex * 5 + attempt * 7) % ADULT_HEADS.length];
+    const look = ADULT_LOOKS[(index * 3 + charIndex * 13 + attempt * 11) % ADULT_LOOKS.length];
+    const clauses = [`her lips ${lips}`, `her head ${head}`, `her look ${look}`];
+    const picked = EXPRESSION_ORDERS[(index + charIndex + attempt) % 6].map(order => clauses[order]);
+    const sentence = `${capFirst(picked[0])}, ${picked[1]}, and ${picked[2]}.`;
+    const runs = wordRuns(sentence);
+    if ([...runs].some(run => adultRuns.has(run))) continue;
+    return sentence;
+  }
+  throw new Error(`성인 표정 조합 실패: ${charIndex}/${index}`);
+}
+
+// ── 성인 컷 — 캐릭터마다 10장면을 따로 쓴다 ────────────────────────────────
+// 2026-12-11 하린 교차검수 P2-1·P2-2·P2-3 보완:
+//   ② 카메라 3층(거리·앵글·mm·크롭 위/아래·시점 근거 면), 8블록 순서(④의상·포즈 ⑤표정 ⑥배경 ⑦빛),
+//   장면은 `scripts/data/anime-v96-adult.mjs`에서 캐릭터별 10종씩 가져와 60장이 모두 다른 배경을 쓴다.
+const REAR_DISTANCES = [
+  'Four paces behind her', 'Two steps behind her back', 'Half a room behind her',
+  'A short stride behind her', 'Five paces off her shoulder', 'Three steps off her back'
 ];
 
-const ADULT_CAMERAS = [
-  'Low angle from just below her eye line',
-  'Eye-level three-quarter view',
-  'High angle looking down at her',
-  'Straight-on view from a few steps back',
-  'Close view at chest height',
-  'Side view from hip height'
-];
-const ADULT_MOODS = [
-  'a sultry half-lidded gaze', 'a teasing smirk', 'flushed cheeks and parted lips',
-  'a confident stare', 'a lazy satisfied smile', 'an inviting look over her shoulder',
-  'a cool challenging gaze', 'a breathless open-lipped look'
-];
-const ADULT_AMBIENT = [
-  'A faint flush blooms along her neck and shoulders.',
-  'A thin sheen of moisture glistens on her skin.',
-  'The light traces the curve of her waist and hip.',
-  'A few strands of hair cling to her cheek.',
-  'The shadows deepen along her waist and thigh.',
-  'Her lips stay slightly parted.'
-];
+// 일반 컷과 같은 3층 카메라 문장 틀. 시점 근거 면(plane)은 장면마다 다르므로 문장도 60장 모두 다르다.
+function adultCamera(scene, index, charIndex) {
+  const rear = scene.shot === 'full';
+  const distance = rear
+    ? REAR_DISTANCES[(charIndex + index) % REAR_DISTANCES.length]
+    : DISTANCES[(charIndex * 3 + index * 5) % DISTANCES.length];
+  // `squarely on`처럼 전치사로 끝나는 앵글 문구는 뒤 렌즈 절과 겹쳐 읽히므로 성인 카메라에서는 뺀다.
+  const anglePool = ANGLES.filter(item => !item.phrase.endsWith(' on'));
+  const angle = anglePool[(charIndex * 7 + index * 3) % anglePool.length];
+  const lens = LENSES[(charIndex + index * 2) % LENSES.length];
+  const lensText = `${lens === 85 ? 'an' : 'a'} ${lens}mm lens`;
+  const top = CROP_TOP[index % CROP_TOP.length];
+  const bottom = rear
+    ? CROP_FULL[index % CROP_FULL.length].replace('{ground}', scene.ground)
+    : CROP_UPPER[index % CROP_UPPER.length];
+  const variants = rear ? [
+    `${distance}, ${angle.phrase} from the rear on ${lensText}; the frame opens on ${top} and closes at ${bottom}, ${scene.plane} carrying the lens height.`,
+    `${distance}, ${angle.phrase} from the rear, ${lensText}; ${top} sits at the top of the frame and ${bottom} at the bottom, with ${scene.plane} giving the lens its height.`,
+    `${distance} on ${lensText}, ${angle.phrase} from the rear; the frame runs from ${top} to ${bottom}, and ${scene.plane} fixes the camera height.`
+  ] : [
+    `${distance} ${angle.phrase} on ${lensText}; the frame opens on ${top} and closes at ${bottom}, ${scene.plane} carrying the lens height.`,
+    `${distance}, ${angle.phrase}, ${lensText}; ${top} sits at the top of the frame and ${bottom} at the bottom, with ${scene.plane} giving the lens its height.`,
+    `${distance} ${angle.phrase} with ${lensText}, framing from ${top} to ${bottom}; ${scene.plane} fixes the camera height.`
+  ];
+  return variants[(charIndex + index) % 3];
+}
 
-function adultCard(character, look, kit, index, number) {
-  const camera = kit.rear ? 'Seen from behind at hip height' : ADULT_CAMERAS[(index + number) % ADULT_CAMERAS.length];
-  const mood = ADULT_MOODS[(index * 3 + number) % ADULT_MOODS.length];
-  const body = [
-    `masterpiece, best quality, very aesthetic, 1girl, solo, ${character.tag}, ${character.series},`,
-    SPEC,
-    `${camera}.`,
+// ⑦ 빛 — 같은 문장 틀이 카드마다 되풀이되지 않게 5가지를 돌린다.
+function adultLighting(scene, charIndex, index, offset = 0) {
+  const [colorA, colorB] = scene.colors;
+  const variants = [
+    `${capFirst(scene.light)}, and ${scene.reflect}. ${capFirst(scene.accent)} holds the bright edge; ${colorA} and ${colorB} fill the rest.`,
+    `${capFirst(scene.light)}. ${capFirst(scene.reflect)}. The one note is ${scene.accent}, set against ${colorA} and ${colorB}.`,
+    `${capFirst(scene.reflect)} in that light. ${capFirst(colorA)} and ${colorB} sit behind ${scene.accent}, which takes the highlight.`,
+    `${capFirst(scene.light)}, while ${scene.reflect}. ${capFirst(scene.accent)} carries the only highlight through ${colorA} and ${colorB}.`,
+    `${capFirst(scene.light)}, and ${scene.reflect}. ${capFirst(scene.accent)} catches the edge of a frame held by ${colorA} and ${colorB}.`
+  ];
+  return variants[(charIndex * 4 + index + offset) % variants.length];
+}
+
+function adultCard(character, look, scene, charIndex, index, number, offset = 0) {
+  const blocks = [
+    `masterpiece, best quality, very aesthetic, 1girl, solo, ${character.tag}, ${character.series}, ${SPEC}`,
+    adultCamera(scene, index, charIndex),
     `${dnaSentence(look)} ${guardSentence(look)}`,
-    `The setting is ${kit.place}.`,
-    `She is ${kit.pose}, wearing ${kit.outfit}.`,
-    `The frame catches ${kit.detail}.`,
-    `Her expression is ${mood}, and the light is ${kit.light}. ${ADULT_AMBIENT[(index * 2 + number) % ADULT_AMBIENT.length]}`,
+    `${capFirst(scene.outfit)}. She ${scene.pose}.`,
+    adultExpression(charIndex, index, offset),
+    `${capFirst(scene.place)}. ${capFirst(scene.detail)}`,
+    adultLighting(scene, charIndex, index, offset),
     TAIL
-  ].join(' ');
+  ].join('\n\n');
+  const rear = scene.shot === 'full';
   return {
     id: `KA-V96-${character.prefix}X${String(number).padStart(2, '0')}`,
-    title: `${character.ko} 유혹 ${String(number).padStart(2, '0')} · ${kit.title} · LoRA 0.5`,
-    category: kit.rear ? '성인 L6' : '유혹·그라비아',
-    shot: kit.rear ? 'full' : 'upper',
+    title: `${character.ko} 유혹 ${String(number).padStart(2, '0')} · ${scene.title} · LoRA 0.5`,
+    category: rear ? '성인 L6' : '유혹·그라비아',
+    shot: scene.shot,
     ratio: '2:3 (832×1248)',
     lora: 'LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)',
-    tags: [kit.level, character.ko, '카라 애니메', kit.tag, ...(kit.rear ? ['뒷모습'] : [])],
-    body: splitAdultCard(body)
+    tags: [scene.level, character.ko, '카라 애니메', scene.tag, ...(rear ? ['뒷모습'] : [])],
+    body: blocks
   };
 }
 
@@ -443,23 +490,29 @@ for (const task of tasks) {
   report.push({ work: task.work, ko: task.ko, key: task.key, before: task.existing.length ? task.need === TARGET ? 0 : TARGET - task.need : 0, added: cards.length });
 }
 
-// 신규 인물의 성인 컷 10장 — 원작에서 성인인 캐릭터만.
+// 신규 인물의 성인 컷 10장 — 원작에서 성인인 캐릭터만. 장면은 캐릭터별로 다른 10종을 쓴다.
 for (const task of tasks.filter(item => NEW_CHARACTERS.some(fresh => fresh.key === item.key))) {
   const look = IDENTITY[task.key];
-  const cards = [];
-  for (let i = 0; i < TARGET_ADULT; i += 1) {
-    const kit = ADULT_KITS[i % ADULT_KITS.length];
-    let body;
-    let card;
-    for (let attempt = 0; attempt < 40; attempt += 1) {
-      card = adultCard(task, look, ADULT_KITS[(i + attempt) % ADULT_KITS.length], i, i + 1);
-      body = card.body;
-      if (!existingBodies.has(body) && !existingTitles.has(card.title)) break;
+  const scenes = ADULT_SCENES_V96[task.key];
+  if (!scenes || scenes.length !== TARGET_ADULT) throw new Error(`v96 성인 장면 데이터 없음: ${task.key}`);
+  const charIndex = NEW_CHARACTERS.findIndex(fresh => fresh.key === task.key);
+  const cards = scenes.map((scene, i) => {
+    // 장면 4~7블록 전체(의상·표정·배경·빛)가 기존 카탈로그·앞선 카드와 8단어도 겹치지 않을 때까지 표정을 바꿔 본다.
+    let lastHits = [];
+    for (let offset = 0; offset < 2000; offset += 37) {
+      const card = adultCard(task, look, scene, charIndex, i, i + 1, offset);
+      const runs = wordRuns(card.body.split('\n\n').slice(3, 7).join(' '));
+      const hits = [...runs].filter(run => adultRuns.has(run));
+      if (hits.length) { lastHits = hits.slice(0, 4); continue; }
+      if (existingBodies.has(card.body)) continue;
+      if (existingTitles.has(card.title)) throw new Error(`v96 성인 제목 중복: ${card.title}`);
+      for (const run of runs) adultRuns.add(run);
+      existingBodies.add(card.body);
+      existingTitles.add(card.title);
+      return card;
     }
-    existingBodies.add(body);
-    existingTitles.add(card.title);
-    cards.push(card);
-  }
+    throw new Error(`v96 성인 장면 8단어 겹침 회피 실패: ${task.key} #${i + 1} :: ${lastHits.join(' / ')}`);
+  });
   task.adultCards = cards;
 }
 

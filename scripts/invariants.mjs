@@ -226,19 +226,26 @@ if (process.argv[1] && import.meta.url === new URL(`file://${process.argv[1]}`).
   const animeExtra = await load('prompts-anime-v73.js', ['ANIME_V73_WORKS', 'ANIME_V73_ADULT_WORKS']);
   const animeV75 = await load('prompts-anime-v75.js', ['ANIME_V75_WORKS', 'ANIME_V75_ADULT_WORKS']);
   const animeV92 = await load('prompts-anime-v92.js', ['ANIME_V92_WORKS', 'ANIME_V92_ADULT_WORKS']);
+  // v96 보완(2026-12-11 하린 교차검수 P2-6): v93·v96이 이 사전 검수에서 빠져 있어
+  // `npm run check` 수치만으로는 v96 642장이 검사되지 않았다. 직접 로드 목록에 넣는다.
+  const animeV93 = await load('prompts-anime-v93.js', ['ANIME_V93_WORKS']);
   const animeV94 = await load('prompts-anime-v94.js', ['ANIME_V94_ADULT_WORKS']);
   // v95(2026-12-10): 성인 확정 캐릭터의 원작 성인 솔로 + 비노골적 2인 로맨스 카드
   const animeV95 = await load('prompts-anime-v95.js', ['ANIME_V95_ADULT_WORKS', 'ANIME_V95_ROMANCE_WORKS']);
+  const animeV96 = await load('prompts-anime-v96.js', ['ANIME_V96_WORKS', 'ANIME_V96_ADULT_WORKS']);
   const ocV76 = await load('prompts-oc-v76.js', ['OC_V76_ADULT']);
 
   const general = [...groups(prompts.PROMPT_CATALOG), ...works(prompts.WORK_CATALOG), ...groups(wallpaper.WALLPAPER_CATALOG),
     ...animeExtra.ANIME_V73_WORKS.flatMap(work => work.anime), ...animeV75.ANIME_V75_WORKS.flatMap(work => work.anime),
-    ...animeV92.ANIME_V92_WORKS.flatMap(work => work.anime)];
+    ...animeV92.ANIME_V92_WORKS.flatMap(work => work.anime),
+    ...animeV93.ANIME_V93_WORKS.flatMap(work => work.anime),
+    ...animeV96.ANIME_V96_WORKS.flatMap(work => work.anime)];
   const adultCards = [...groups(adult.ADULT_PROMPT_CATALOG), ...works(adult.ADULT_WORK_CATALOG), ...groups(wallpaper.WALLPAPER_ADULT_CATALOG),
     ...animeExtra.ANIME_V73_ADULT_WORKS.flatMap(work => work.anime), ...animeV75.ANIME_V75_ADULT_WORKS.flatMap(work => work.anime),
     ...animeV92.ANIME_V92_ADULT_WORKS.flatMap(work => work.anime), ...works(animeV94.ANIME_V94_ADULT_WORKS),
     ...animeV95.ANIME_V95_ADULT_WORKS.flatMap(work => work.anime),
-    ...animeV95.ANIME_V95_ROMANCE_WORKS.flatMap(work => work.anime), ...groups(ocV76.OC_V76_ADULT)];
+    ...animeV95.ANIME_V95_ROMANCE_WORKS.flatMap(work => work.anime),
+    ...animeV96.ANIME_V96_ADULT_WORKS.flatMap(work => work.anime), ...groups(ocV76.OC_V76_ADULT)];
   const uploadCards = Object.values(upload.UPLOAD_PROMPT_CATALOG).flat();
 
   const violations = [

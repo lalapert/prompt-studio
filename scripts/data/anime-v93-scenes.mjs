@@ -84,7 +84,7 @@ export const GENERAL_V93 = [
     pose: 'sits sideways on a wooden pew with her knees together and her hands folded over a hymn book',
     expression: 'Her mouth curves in a soft closed smile, her chin turns toward the altar, and her eyes rest half closed.',
     setting: 'A small school chapel with rows of wooden pews, a tall stained window at the end, and dust turning in the colored light. The vaulted ceiling stays in shadow.',
-    light: 'colored window light falling in long bars', reflect: 'the polished pew top carries a pink band',
+    light: 'colored daylight falling in long bars', reflect: 'the polished pew top carries a pink band',
     colors: ['pastel pink', 'white'], accent: 'her collar ribbon'
   },
   {
@@ -104,7 +104,7 @@ export const GENERAL_V93 = [
     pose: 'leans both elbows on the table with a long spoon in one hand and her cheek in the other palm',
     expression: 'Her mouth parts in a happy sigh, her chin rests in her hand, and her eyes sparkle at the cream.',
     setting: 'A bright café corner with a round marble table, a striped awning outside the window, and a tray of pastries on the counter. The window frame cuts the top of the wall.',
-    light: 'clean window light with a warm bounce', reflect: 'the parfait glass throws colored spots on the table',
+    light: 'clean daylight with a warm bounce', reflect: 'the parfait glass throws colored spots on the table',
     colors: ['white', 'sky blue'], accent: 'her summer scarf'
   },
   {
@@ -152,7 +152,7 @@ export const GENERAL_V93 = [
   {
     char: 'ganyu', kind: '전투', title: '얼음 연꽃 진형', shot: 'full', ground: 'snow',
     camera: [12, 'low', 50, 'the frozen pool edge beside her boots'],
-    outfit: 'her pale blue and violet qipao-style coat with the gold tassel at her belt, her curved horns rising above her hair, a bow of ice drawn in both hands',
+    outfit: 'her pale blue and violet high-collared silk coat with the gold tassel at her belt, her curved horns rising above her hair, a bow of ice drawn in both hands',
     pose: 'stands on a frozen pool with the bow pulled to her cheek and one knee bent, frost spreading in a ring around her feet',
     expression: 'Her mouth stays still, her chin tucks to the string, and her eyes hold the far treeline.',
     setting: 'A mountain pool frozen white with pine branches heavy with snow, a stone lantern at the edge, and the peaks standing clear beyond. The sky is pale and high.',
@@ -186,7 +186,7 @@ export const GENERAL_V93 = [
     pose: 'stands square in the dueling ring with the rapier at rest and her free hand loose behind her back',
     expression: 'Her mouth stays level, her chin lowers a fraction, and her eyes fix on the opponent line.',
     setting: 'A Fontaine dueling hall with a chalked ring on the floor, a row of tall windows, and spectators blurred behind a rail. The high ceiling is left in shadow.',
-    light: 'cool window light from one side', reflect: 'the rapier guard catches a white point',
+    light: 'cool daylight from one side', reflect: 'the rapier guard catches a white point',
     colors: ['navy', 'silver'], accent: 'her cravat'
   },
   {
@@ -269,8 +269,8 @@ export const GENERAL_V93_B = [
     outfit: 'her black and violet gown with the gold-threaded veil pinned at her crown, a fan of tarot cards laid face-down in her fingers',
     pose: 'turns one card up on the velvet table with two fingers while the others fan out in her other hand',
     expression: 'Her mouth stays secret, her chin tilts toward the card, and her heavy-lidded eyes lift to the viewer.',
-    setting: 'A dim lounge with a round velvet table, a beaded curtain at one side, and candles burning low in a cluster. The ceiling is a dark blur above the candlelight.',
-    light: 'low candlelight and gold thread catching it', reflect: 'the table velvet holds a soft red pool',
+    setting: 'A dim lounge with a round velvet table, a beaded curtain at one side, and candles burning low in a cluster. The ceiling is a dark blur above the candles.',
+    light: 'low candle glow and gold thread catching it', reflect: 'the table velvet holds a soft red pool',
     colors: ['violet', 'gold'], accent: 'her veil'
   },
   {
@@ -469,7 +469,7 @@ export const GENERAL_V93_C = [
     pose: 'spins through a burning arc with the blade trailing fire and her sleeve sweeping wide',
     expression: 'Her mouth is calm, her chin turns with the spin, and her eyes hold a steady gold light.',
     setting: 'A walled courtyard at night with a burning brazier, scorch marks across the bricks, and embers drifting up. The wall and sky above are dark.',
-    light: 'fire orange from below and cool moonlight from above', reflect: 'the blade throws orange across the bricks',
+    light: 'fire orange from below and cool night light from above', reflect: 'the blade throws orange across the bricks',
     colors: ['ivory', 'crimson'], accent: 'her phoenix feather'
   },
   {
@@ -570,8 +570,8 @@ export const GENERAL_V93_C = [
     outfit: 'her black armour half unbuckled with the silver mail showing, the headpiece pushed back, soot smeared across one cheek',
     pose: 'stands among broken pews with one gauntlet hanging at her side and the banner furled against her shoulder',
     expression: 'Her mouth is tight and quiet, her chin turns to the broken altar, and her eyes hold something unsaid.',
-    setting: 'A burnt church with collapsed roof beams, moonlight through the broken window, and ash drifting down. The sky shows through the ruined roof.',
-    light: 'cold moonlight through the hole in the roof', reflect: 'the wet stone floor holds a pale moon',
+    setting: 'A burnt church with collapsed roof beams, night light through the broken window, and ash drifting down. The sky shows through the ruined roof.',
+    light: 'cold night light through the hole in the roof', reflect: 'the wet stone floor holds a pale moon',
     colors: ['silver', 'black'], accent: 'her furled banner'
   },
   {
@@ -633,7 +633,7 @@ export const GENERAL_V93_C = [
     pose: 'grinds herbs in a mortar while looking up over her shoulder with a fixed smile',
     expression: 'Her mouth is stretched in a pleasant smile, her chin turns, and her eyes stay cold and unreadable.',
     setting: 'A small pharmacy room with shelves of labelled bottles, a hanging cloth door, and sunlight falling through a high window. The beams above are dark wood.',
-    light: 'high window light and herb dust', reflect: 'the glass bottles throw green spots',
+    light: 'high daylight and herb dust', reflect: 'the glass bottles throw green spots',
     colors: ['violet', 'black'], accent: 'her mortar'
   },
   {
@@ -653,7 +653,7 @@ export const GENERAL_V93_C = [
     pose: 'lunges with the thin blade extended and her body low, the haori snapping behind her',
     expression: 'Her mouth is still smiling, her chin points down the blade, and her eyes are sharp and cold.',
     setting: 'A forest clearing at night with a broken wooden fence, purple mist at the roots, and a few butterflies in the dark. The trees crowd the edges.',
-    light: 'moonlight through leaves and violet mist', reflect: 'the wet blade holds a moon point',
+    light: 'night light through leaves and violet mist', reflect: 'the wet blade holds a moon point',
     colors: ['violet', 'black'], accent: 'her blade'
   },
   {
