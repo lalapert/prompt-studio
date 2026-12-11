@@ -5496,11 +5496,18 @@ test('만화 연재 — 시리즈 3종이 가변 하이브리드 규격(표지 1
   } = evalModule(source + '; return { COMIC_SERIES, COMIC_EPISODES, COMIC_PRESETS, COMIC_TEMPLATES, COMIC_LIMITS, COMIC_FORBIDDEN, buildComicPrompt, comicTextBlock, comicCardStats, comicDialoguePairs, comicSubtitlePairs };', true)();
 
   const chars = value => [...value].length;
-  const storyIds = ['wizotaku', 'simdate', 'villainess'];
+  // v97: 말풍선은 컷당 1개(`bubble`) 또는 2개(`bubbles`)다. 테스트도 같은 함수로 읽는다.
+  const panelBubbles = panel => (Array.isArray(panel.bubbles) && panel.bubbles.length
+    ? panel.bubbles
+    : (panel.bubble ? [{ position: panel.bubble, text: panel.text ?? "", ko: panel.ko ?? "" }] : []));
+  const textLines = value => String(value ?? "").split("\n");
+  const isSingleCut = series => series.format === "single-cut";
+  // v97: 《마법학교 악역 영애라구요?》 1~5화 45장 — 1슬라이드 1컷 포맷(회차 9컷).
+  const storyIds = ['wizotaku', 'simdate', 'villainess', 'magicvillainess'];
   assert.deepEqual(COMIC_SERIES.filter(series => !series.templateSet).map(series => series.id), storyIds,
-    '1·2·3번 시리즈가 데이터에 있다(4번은 비워 둔다)');
+    '1~4번 시리즈가 데이터에 있다(5번은 비워 둔다)');
   assert.ok(COMIC_SERIES.some(series => series.id === 'templates' && series.templateSet), '템플릿 빈틀 묶음이 있다');
-  assert.equal(COMIC_EPISODES.length, 21, '시리즈 3종 × 1화 7페이지 = 21장');
+  assert.equal(COMIC_EPISODES.length, 66, '기존 3종 × 1화 7페이지 = 21 + 마법학교 악역 영애 5화 × 9컷 = 45');
   assert.equal(COMIC_PRESETS.length, 4, '템플릿 기본 프리셋 P1~P4 4장');
 
   for (const seriesId of storyIds) {
@@ -5508,14 +5515,27 @@ test('만화 연재 — 시리즈 3종이 가변 하이브리드 규격(표지 1
     const cards = COMIC_EPISODES.filter(card => card.series === seriesId);
     assert.ok(cards.length >= 7, `${seriesId}: 표지 + 본편 6~7비트`);
 
-    // ① 표지 1칸은 회차마다 정확히 1장
+    // ① 표지 1칸 — 기존 시리즈는 시리즈당 1장, 1슬라이드 1컷 시리즈는 회차마다 1장
     const covers = cards.filter(card => card.pageRole === 'cover');
-    assert.equal(covers.length, 1, `${seriesId}: 표지 카드 1장`);
-    assert.equal(covers[0].page, 0, `${seriesId}: 표지는 첫 장`);
-    assert.equal(covers[0].panels.length, 1, `${seriesId}: 표지는 1칸`);
-    assert.equal(covers[0].template, 'P1', `${seriesId}: 표지 템플릿 P1`);
-    const coverCaption = covers[0].panels.flatMap(panel => panel.caption?.lines ?? []);
-    assert.equal(coverCaption.length, 2, `${seriesId}: 표지 제목 2행`);
+    if (isSingleCut(series)) {
+      const eps = [...new Set(cards.map(card => card.ep))];
+      assert.equal(covers.length, eps.length, `${seriesId}: 회차마다 표지 1장 (${eps.length}화)`);
+      for (const ep of eps) {
+        const cover = covers.find(card => card.ep === ep);
+        assert.ok(cover, `${seriesId} ${ep}화: 표지 카드`);
+        assert.equal(cover.page, 0, `${seriesId} ${ep}화: 표지는 첫 장`);
+        assert.equal(cover.panels.length, 1, `${seriesId} ${ep}화: 표지는 1칸`);
+        assert.equal(cover.template, 'P1', `${seriesId} ${ep}화: 표지 템플릿 P1`);
+        assert.equal(cover.panels.flatMap(panel => panel.caption?.lines ?? []).length, 2, `${seriesId} ${ep}화: 표지 제목 2행`);
+      }
+    } else {
+      assert.equal(covers.length, 1, `${seriesId}: 표지 카드 1장`);
+      assert.equal(covers[0].page, 0, `${seriesId}: 표지는 첫 장`);
+      assert.equal(covers[0].panels.length, 1, `${seriesId}: 표지는 1칸`);
+      assert.equal(covers[0].template, 'P1', `${seriesId}: 표지 템플릿 P1`);
+      const coverCaption = covers[0].panels.flatMap(panel => panel.caption?.lines ?? []);
+      assert.equal(coverCaption.length, 2, `${seriesId}: 표지 제목 2행`);
+    }
 
     // ② 클라이맥스는 1칸 풀블리드 고정
     const climaxes = cards.filter(card => card.pageRole === 'climax');
@@ -5526,10 +5546,15 @@ test('만화 연재 — 시리즈 3종이 가변 하이브리드 규격(표지 1
       assert.match(card.body, /one single full-bleed vertical panel/, card.id);
     }
 
-    // ③ 나머지 구간은 2·3·4칸이 섞인다
+    // ③ 나머지 구간은 2·3·4칸이 섞인다 — 1슬라이드 1컷 시리즈는 전 컷 1칸이고 예고 카드가 있다
     const middle = cards.filter(card => card.pageRole !== 'cover' && card.pageRole !== 'climax');
-    const counts = new Set(middle.map(card => card.panels.length));
-    for (const n of [2, 3, 4]) assert.ok(counts.has(n), `${seriesId}: 전개에 ${n}칸 페이지가 있다`);
+    if (isSingleCut(series)) {
+      assert.ok(cards.every(card => card.panels.length === 1), `${seriesId}: 전 컷 1칸`);
+      assert.ok(cards.some(card => card.pageRole === 'preview'), `${seriesId}: 예고 카드`);
+    } else {
+      const counts = new Set(middle.map(card => card.panels.length));
+      for (const n of [2, 3, 4]) assert.ok(counts.has(n), `${seriesId}: 전개에 ${n}칸 페이지가 있다`);
+    }
     assert.ok(cards.some(card => card.pageRole === 'punchline'), `${seriesId}: 펀치라인 카드`);
 
     // ④ 카드마다 규격·글자수·조립 일치
@@ -5539,13 +5564,24 @@ test('만화 연재 — 시리즈 3종이 가변 하이브리드 규격(표지 1
       assert.ok(card.panels.length >= min && card.panels.length <= max, `${card.id}: ${card.template} 컷 수`);
       const lines = comicTextBlock(card);
       const stats = comicCardStats(card);
-      assert.ok(lines.length <= template.maxLines, `${card.id}: Text ${lines.length}줄 <= ${template.maxLines}`);
+      // v97: 1슬라이드 1컷 시리즈는 P1 Text 상한을 3줄까지 연다(`02-07` = 말풍선 2개, 첫 1줄 + 둘째 2줄).
+      const lineCap = isSingleCut(series) ? Math.max(template.maxLines, 3) : template.maxLines;
+      assert.equal(stats.maxLines, lineCap, `${card.id}: Text 줄 수 상한`);
+      assert.ok(lines.length <= lineCap, `${card.id}: Text ${lines.length}줄 <= ${lineCap}`);
       assert.equal(stats.maxLine, lines.reduce((top, line) => Math.max(top, chars(line)), 0), card.id);
+      // 무대사 카드(Text 0줄)는 `Text:` 문구 자체가 없어야 한다(빈 `Text: ` 금지).
+      if (!lines.length) assert.doesNotMatch(card.body, /Text:/, `${card.id}: 무대사 Text 문구 0`);
       for (const panel of card.panels) {
-        if (panel.text) {
-          assert.ok(chars(panel.text) <= COMIC_LIMITS.dialogueEn, `${card.id} p${panel.no} 영문 대사 ${chars(panel.text)}자`);
-          assert.ok(panel.ko && panel.ko.length > 0, `${card.id} p${panel.no}: 한글 번역 쌍`);
-          assert.ok(chars(panel.ko) <= COMIC_LIMITS.dialogue, `${card.id} p${panel.no} 한글 번역 ${chars(panel.ko)}자`);
+        const bubbles = panelBubbles(panel);
+        assert.ok(bubbles.length <= COMIC_LIMITS.bubblesPerPanel, `${card.id} p${panel.no}: 말풍선 ${bubbles.length}개 <= ${COMIC_LIMITS.bubblesPerPanel}`);
+        for (const bubble of bubbles) {
+          const en = textLines(bubble.text);
+          const ko = textLines(bubble.ko);
+          assert.ok(chars(bubble.text) > 0, `${card.id} p${panel.no}: 말풍선 대사`);
+          assert.equal(bubble.position !== undefined, true, `${card.id} p${panel.no}: 대사에는 말풍선 위치`);
+          assert.ok(ko.length >= en.length && ko.every(line => line.length > 0), `${card.id} p${panel.no}: 한글 번역 쌍`);
+          for (const line of en) assert.ok(chars(line) <= COMIC_LIMITS.dialogueEn, `${card.id} p${panel.no} 영문 대사 ${chars(line)}자`);
+          for (const line of ko) assert.ok(chars(line) <= COMIC_LIMITS.dialogue, `${card.id} p${panel.no} 한글 번역 ${chars(line)}자`);
         }
         if (panel.sfx) {
           assert.ok(chars(panel.sfx.text) <= COMIC_LIMITS.sfxEn, `${card.id} p${panel.no} 효과음`);
@@ -5555,12 +5591,12 @@ test('만화 연재 — 시리즈 3종이 가변 하이브리드 규격(표지 1
           assert.equal(panel.ui.position, 'upper left', `${card.id} p${panel.no}: UI는 좌상단 고정`);
           assert.equal(panel.ui.lines.length, 2, `${card.id} p${panel.no}: UI 2행 고정`);
           assert.equal(panel.ui.ko?.length, 2, `${card.id} p${panel.no}: UI 한글 2행 쌍`);
-          assert.equal(panel.bubble, undefined, `${card.id} p${panel.no}: 한 컷에 말풍선과 UI 동시 금지`);
+          assert.equal(bubbles.length, 0, `${card.id} p${panel.no}: 한 컷에 말풍선과 UI 동시 금지`);
           for (const line of panel.ui.lines) assert.ok(chars(line) <= COMIC_LIMITS.uiEn, `${card.id} UI 글자수`);
         }
-        if (panel.text) assert.equal(panel.bubble !== undefined, true, `${card.id} p${panel.no}: 대사에는 말풍선 위치`);
         if (panel.caption) {
-          assert.equal(card.page, 0, `${card.id}: 캡션 박스는 첫 등장 카드에만`);
+          // v97: 1슬라이드 1컷은 표지 외 내레이션·예고에도 캡션을 허용한다(세린 확정 ③).
+          if (!isSingleCut(series)) assert.equal(card.page, 0, `${card.id}: 캡션 박스는 첫 등장 카드에만`);
           assert.equal(panel.caption.ko?.length, panel.caption.lines.length, `${card.id}: 캡션 한글 쌍`);
           for (const line of panel.caption.lines) assert.ok(chars(line) <= COMIC_LIMITS.captionEn, card.id);
         }
@@ -5569,7 +5605,8 @@ test('만화 연재 — 시리즈 3종이 가변 하이브리드 규격(표지 1
       assert.equal(card.lettering, 'baked', `${card.id}: 대사 직접 렌더`);
       assert.equal(card.body, buildComicPrompt(card), `${card.id}: body는 조립 함수 결과`);
       assert.equal((card.body.match(/the tail points toward the speaker's mouth/g) ?? []).length,
-        card.panels.filter(panel => panel.bubble).length, `${card.id}: 말풍선 꼬리 가드`);
+        card.panels.reduce((sum, panel) => sum + panelBubbles(panel).length, 0), `${card.id}: 말풍선 꼬리 가드`);
+      assert.equal(stats.bubbles, card.panels.reduce((sum, panel) => sum + panelBubbles(panel).length, 0), `${card.id}: 말풍선 수`);
       // v83: 이미지에 굽는 글자는 영어다 — 본문에 한글이 한 자도 남으면 글자가 깨진다.
       assert.doesNotMatch(card.body, /[\uAC00-\uD7AF]/, `${card.id}: 본문에 한글 0자`);
       assert.match(card.body, /crisp bold black comic sans-serif English lettering/, card.id);
@@ -5579,15 +5616,19 @@ test('만화 연재 — 시리즈 3종이 가변 하이브리드 규격(표지 1
       assert.match(card.body, /^[1-4]pe(?:rson|ople), comic page, /, card.id);
       for (const member of series.cast) {
         if (card.cast && !card.cast.includes(member.id)) continue;
-        assert.ok(card.body.includes(member.dna), `${card.id}: ${member.id} DNA 1회`);
+        // v97: 수면 컷 3장은 카드 `dna`로 복장만 바꿔 입는다 — 실제로 굽는 DNA를 본다.
+        const dna = card.dna?.[member.id] ?? member.dna;
+        assert.ok(card.body.includes(dna), `${card.id}: ${member.id} DNA 1회`);
       }
       assert.equal(new Set(card.panels.map(panel => panel.no)).size, card.panels.length, `${card.id}: Panel 번호 중복 없음`);
     }
 
-    // ⑤ 소품 앵커 3종이 DNA에 남아 있다
-    for (const anchor of series.anchors) {
-      const hit = card => card.body.includes(anchor);
-      assert.ok(cards.every(hit), `${seriesId}: 앵커 "${anchor}"`);
+    // ⑤ 소품 앵커 — 앵커를 가진 인물이 나오는 카드에는 그 앵커가 DNA로 남아 있다
+    for (const anchor of series.anchors ?? []) {
+      const owner = series.cast.find(member => member.dna.includes(anchor));
+      const relevant = owner ? cards.filter(card => !card.cast || card.cast.includes(owner.id)) : cards;
+      assert.ok(relevant.length >= 1, `${seriesId}: 앵커 "${anchor}"가 나오는 카드`);
+      for (const card of relevant) assert.ok(card.body.includes(anchor), `${seriesId} ${card.id}: 앵커 "${anchor}"`);
     }
   }
 
@@ -5650,33 +5691,238 @@ test('만화 연재 — 시리즈 3종이 가변 하이브리드 규격(표지 1
   assert.equal(new Set(all.map(card => card.body)).size, all.length, '카드 본문 중복 0');
 });
 
-test('만화 연재 — 굽는 글자는 전부 영문이고 한글 번역은 대사 쌍으로만 남는다 (v83)', async () => {
+// ── v97 《마법학교 악역 영애라구요?》 1~5화 45장 (2026-12-11 하린 전달 → 세린 확정 ②안) ──────────
+// 1슬라이드 1컷 · 회차 9컷 · 2말풍선 3장 · 무대사 6장 · 캡션은 표지·내레이션·예고 · 화풍은 악녀 빙의와 같다.
+test('v97 마법학교 악역 영애 — 1~5화 45장이 1슬라이드 1컷·2말풍선·무대사·캡션·같은 화풍 규칙을 지킨다', async () => {
+  const files = await readdir(dist);
+  const name = files.find(file => file.startsWith('prompts-comic.') && file.endsWith('.js'));
+  assert.ok(name, 'dist에 prompts-comic 번들이 있어야 한다');
+  const source = await readFile(new URL(name, dist), 'utf8');
+  const {
+    COMIC_SERIES, COMIC_EPISODES, COMIC_TEMPLATES, COMIC_LIMITS,
+    comicTextBlock, comicCardStats, comicDialoguePairs, comicSubtitlePairs, comicPanelBubbles
+  } = evalModule(source + '; return { COMIC_SERIES, COMIC_EPISODES, COMIC_TEMPLATES, COMIC_LIMITS, comicTextBlock, comicCardStats, comicDialoguePairs, comicSubtitlePairs, comicPanelBubbles };', true)();
+
+  const series = COMIC_SERIES.find(item => item.id === 'magicvillainess');
+  assert.ok(series, 'magicvillainess 시리즈');
+  assert.equal(series.format, 'single-cut', '1슬라이드 1컷 포맷');
+  assert.equal(series.cutsPerEpisode, 9, '회차 9컷');
+  assert.equal(series.defaultTemplate, 'P1', '기본 템플릿 P1');
+  assert.equal(series.style, COMIC_SERIES.find(item => item.id === 'villainess').style, '악녀 빙의와 같은 화풍(세린 확정)');
+
+  const cards = COMIC_EPISODES.filter(card => card.series === 'magicvillainess');
+  assert.equal(cards.length, 45, '1~5화 × 9컷 = 45장');
+  assert.deepEqual([...new Set(cards.map(card => card.ep))], [1, 2, 3, 4, 5], '1~5화');
+  for (const ep of [1, 2, 3, 4, 5]) {
+    const epCards = cards.filter(card => card.ep === ep);
+    assert.equal(epCards.length, 9, `${ep}화 9장`);
+    assert.deepEqual(epCards.map(card => card.page), [0, 1, 2, 3, 4, 5, 6, 7, 8], `${ep}화 page 0~8`);
+    assert.equal(epCards.filter(card => card.pageRole === 'cover').length, 1, `${ep}화 표지 1장`);
+    assert.equal(epCards.filter(card => card.pageRole === 'climax').length, 1, `${ep}화 클라이맥스 1장`);
+    assert.equal(epCards.filter(card => card.pageRole === 'preview').length, 1, `${ep}화 예고 1장`);
+    assert.ok(epCards.every(card => card.panels.length === 1 && card.template === 'P1' && card.fullBleed === true),
+      `${ep}화 전 컷 1칸 풀블리드 P1`);
+  }
+  assert.equal(series.cast.length, 9, 'cast 9명');
+  assert.equal(cards.filter(card => (card.cast ?? []).includes('celiana')).length, 44, '셀리아나 44컷');
+  assert.equal(cards.filter(card => (card.cast ?? []).includes('heoni')).length, 1, '윤헤온은 01-01 1컷');
+  for (const member of series.cast) {
+    assert.ok(cards.some(card => (card.cast ?? []).includes(member.id)), `${member.id}: 최소 1컷 등장`);
+  }
+
+  // ① 2말풍선 3장 — 위 말풍선이 먼저, 아래 말풍선이 나중 대사
+  const twoBubbleCards = cards.filter(card => card.panels.some(panel => panel.bubbles?.length));
+  assert.deepEqual(twoBubbleCards.map(card => card.id), ['CM-MV-02-07', 'CM-MV-04-02', 'CM-MV-05-03'], '2말풍선 3장');
+  for (const card of twoBubbleCards) {
+    const panel = card.panels[0];
+    assert.equal(comicPanelBubbles(panel).length, 2, `${card.id}: 말풍선 2개`);
+    assert.equal(panel.bubble, undefined, `${card.id}: 단일 bubble 필드와 섞지 않는다`);
+    const [first, second] = panel.bubbles;
+    assert.match(first.position, /^upper/, `${card.id}: 첫 말풍선 위`);
+    assert.match(second.position, /^lower/, `${card.id}: 둘째 말풍선 아래`);
+    assert.match(card.body, /this is the first of two bubbles and it sits above the second/, `${card.id}: 첫 말풍선 순서 문구`);
+    assert.match(card.body, /this is the second bubble and it sits below the first one/, `${card.id}: 둘째 말풍선 순서 문구`);
+    assert.equal(comicSubtitlePairs(card).length, 2, `${card.id}: 자막 쌍 2개`);
+    assert.equal(comicCardStats(card).bubbles, 2, `${card.id}: 말풍선 수 2`);
+  }
+  // 02-07은 둘째 말풍선이 2줄이라 Text 3줄 — single-cut 예외로 P1 상한 3줄
+  const threeLine = cards.find(card => card.id === 'CM-MV-02-07');
+  assert.equal(comicTextBlock(threeLine).length, 3, '02-07 Text 3줄');
+  assert.equal(threeLine.stats.maxLines, 3, '02-07 상한 3줄');
+  assert.equal(COMIC_TEMPLATES.P1.maxLines, 2, 'P1 템플릿 기본 상한은 그대로 2줄');
+  assert.equal(COMIC_LIMITS.singleCutMaxLines, 3, '1슬라이드 1컷 예외 3줄');
+
+  // ② 긴 항목 분할 — 2줄 말풍선 6개(단일 말풍선 5장 + 02-07 둘째), 줄 길이 상한 준수
+  const twoLineBubbles = cards.flatMap(card => card.panels.flatMap(comicPanelBubbles)).filter(bubble => bubble.text.includes('\n'));
+  assert.equal(twoLineBubbles.length, 6, '2줄 말풍선 6개');
+  for (const bubble of twoLineBubbles) {
+    for (const line of bubble.text.split('\n')) assert.ok([...line].length <= COMIC_LIMITS.dialogueEn, `영문 줄 ${[...line].length}자`);
+    for (const line of bubble.ko.split('\n')) assert.ok([...line].length <= COMIC_LIMITS.dialogue, `한글 줄 ${[...line].length}자`);
+  }
+
+  // ③ 무대사 6장 — Text 0줄, `Text:` 문구 0
+  const silentCards = cards.filter(card => comicTextBlock(card).length === 0);
+  assert.deepEqual(silentCards.map(card => card.id),
+    ['CM-MV-02-05', 'CM-MV-03-04', 'CM-MV-04-01', 'CM-MV-04-03', 'CM-MV-05-02', 'CM-MV-05-04'], '무대사 6장');
+  for (const card of silentCards) {
+    assert.doesNotMatch(card.body, /Text:/, `${card.id}: Text 문구 0`);
+    assert.equal(card.stats.silent, 1, `${card.id}: 무대사 1칸`);
+  }
+
+  // ④ 캡션 — 표지 5 + 내레이션 6 + 예고 5 = 16장, 전부 2행 이내
+  const captionCards = cards.filter(card => card.panels.some(panel => panel.caption));
+  assert.equal(captionCards.length, 16, '캡션 16장');
+  assert.equal(captionCards.filter(card => card.pageRole === 'cover').length, 5, '표지 캡션 5');
+  assert.equal(captionCards.filter(card => card.pageRole === 'preview').length, 5, '예고 캡션 5');
+  assert.deepEqual(captionCards.filter(card => !['cover', 'preview'].includes(card.pageRole)).map(card => card.id),
+    ['CM-MV-01-01', 'CM-MV-01-07', 'CM-MV-03-07', 'CM-MV-04-07', 'CM-MV-05-06', 'CM-MV-05-07'], '내레이션 캡션 6');
+  for (const card of captionCards) {
+    for (const panel of card.panels.filter(item => item.caption)) {
+      assert.ok(panel.caption.lines.length <= 2, `${card.id}: 캡션 2행 이내`);
+      assert.equal(panel.caption.ko?.length, panel.caption.lines.length, `${card.id}: 캡션 한글 쌍`);
+    }
+  }
+
+  // ⑤ 수면 3장만 나이트가운 DNA — 얼굴·머리는 기본 DNA 그대로
+  const dnaCards = cards.filter(card => card.dna);
+  assert.deepEqual(dnaCards.map(card => card.id), ['CM-MV-01-02', 'CM-MV-03-03', 'CM-MV-04-07'], '수면 DNA 3장');
+  const celiana = series.cast.find(member => member.id === 'celiana');
+  for (const card of dnaCards) {
+    assert.match(card.dna.celiana, /plain ivory nightgown/, `${card.id}: 나이트가운`);
+    assert.match(card.body, /plain ivory nightgown/, `${card.id}: 본문에 나이트가운 DNA`);
+    assert.equal(card.body.includes(celiana.dna), false, `${card.id}: 기본 복장 DNA 0회`);
+    for (const part of ['long silver-lavender hair falling past her waist', 'violet-grey eyes with a faint silver ring around the iris', 'silver bell-shaped hairpin']) {
+      assert.ok(card.dna.celiana.includes(part) && card.body.includes(part), `${card.id}: ${part}`);
+    }
+  }
+
+  // ⑥ 효과음 3건 — 영문 4자 이내 + 한글 쌍
+  const sfx = cards.flatMap(card => card.panels.filter(panel => panel.sfx).map(panel => ({ card: card.id, ...panel.sfx })));
+  assert.deepEqual(sfx.map(item => item.text), ['crack', 'knock', 'creak'], '효과음 3건');
+  for (const item of sfx) assert.ok([...item.ko].length <= COMIC_LIMITS.sfx && item.ko.length > 0, `${item.card}: 효과음 한글`);
+
+  // ⑦ 안전 — 본문 한글 0자 · 금지어 0 · 대사 쌍 누락 0
+  for (const card of cards) {
+    assert.doesNotMatch(card.body, /[\uAC00-\uD7AF]/, `${card.id}: 본문 한글 0자`);
+    assert.equal(comicCardStats(card).koMissing, 0, `${card.id}: 한글 쌍 누락 0`);
+    assert.equal(comicDialoguePairs(card).length > 0, card.stats.lines > 0, `${card.id}: 대사 쌍 유무 = Text 유무`);
+  }
+});
+
+test('v97 마법학교 악역 영애 화면 — 45장·2말풍선 미리보기와 콘티 복사에 대사·한글이 빠지지 않는다', async t => {
+  const files = await readdir(dist);
+  const name = files.find(file => file.startsWith('prompts-comic.') && file.endsWith('.js'));
+  const source = await readFile(new URL(name, dist), 'utf8');
+  const { COMIC_EPISODES } = evalModule(source + '; return { COMIC_EPISODES };')();
+  const byId = id => COMIC_EPISODES.find(card => card.id === id);
+
+  const context = await openContext(t);
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+  await page.locator('[data-main-menu="comic"]').click();
+  await page.locator('[data-comic-series="magicvillainess"]').click();
+
+  assert.equal(await page.locator('#comic-board [data-comic-card]').count(), 45, '45장 렌더링');
+  assert.equal(await page.locator('#comic-board [data-comic-episode]').count(), 5, '5화');
+  assert.match(await page.locator('#comic-page').innerText(), /마법학교 악역 영애라구요?/);
+  assert.match(await page.locator('#comic-stat-series').innerText(), /시리즈 4 · 페이지 카드 66 \+ 템플릿 4/);
+
+  const expected = {
+    'CM-MV-02-07': [['Hey, Celiana.', '셀리아나, 잠깐.'], ['Forbidden magic… they say\nit plants a seed in a soul.', '금단의 마법 말이야.\n영혼에 씨앗을 심는 마법이 있대.']],
+    'CM-MV-04-02': [['She enrolled.', '입학은 했는데,'], ['She never came to class.', '수업에 나온 적이 없어요.']],
+    'CM-MV-05-03': [['Forbidden magic leaves a trace.', '금단의 마법은 흔적을 남겨.'], ['On the soul.', '영혼에.']]
+  };
+  for (const [id, bubbles] of Object.entries(expected)) {
+    const card = page.locator(`[data-comic-card="${id}"]`);
+    const text = await card.innerText();
+    for (const [en, ko] of bubbles) {
+      for (const line of en.split('\n')) assert.ok(text.includes(line), `${id}: 미리보기 영문 "${line}"`);
+      for (const line of ko.split('\n')) assert.ok(text.includes(line), `${id}: 미리보기 한글 "${line}"`);
+    }
+    assert.match(text, /·대사×2/, `${id}: 패널 미리보기 2말풍선 표식`);
+    assert.match(text, /말풍선 2/, `${id}: 말풍선 수 배지 2`);
+
+    await card.getByRole('button', { name: '콘티 복사' }).click();
+    const conti = await page.evaluate(() => navigator.clipboard.readText());
+    for (const [en, ko] of bubbles) {
+      const one = value => value.replace(/\n/g, ' / ');
+      assert.ok(conti.includes(`"${one(en)}" (${one(ko)})`), `${id}: 콘티 복사 말풍선 "${one(en)}"`);
+    }
+  }
+
+  // Text만 복사 — 02-07은 3줄, 순서는 위 말풍선 → 아래 말풍선
+  const line = page.locator('[data-comic-card="CM-MV-02-07"]');
+  await line.getByRole('button', { name: 'Text만 복사' }).click();
+  assert.equal(await page.evaluate(() => navigator.clipboard.readText()),
+    'Hey, Celiana.\nForbidden magic… they say\nit plants a seed in a soul.');
+  await line.getByRole('button', { name: '대사 쌍 복사' }).click();
+  assert.equal(await page.evaluate(() => navigator.clipboard.readText()),
+    'Hey, Celiana.\n셀리아나, 잠깐.\n\nForbidden magic… they say\nit plants a seed in a soul.\n금단의 마법 말이야.\n영혼에 씨앗을 심는 마법이 있대.');
+  await line.getByRole('button', { name: '프롬프트 복사' }).click();
+  await page.waitForFunction(async expected => (await navigator.clipboard.readText()).replace(/\n+/g, ' ') === expected, byId('CM-MV-02-07').body);
+
+  // 1366·390 모두 가로 넘침 0, 콘솔 오류 0
+  for (const width of [1366, 390]) {
+    await page.setViewportSize({ width, height: width === 390 ? 844 : 900 });
+    const widths = await page.evaluate(() => ({
+      scroll: document.documentElement.scrollWidth,
+      client: document.documentElement.clientWidth
+    }));
+    assert.ok(widths.scroll <= widths.client + 1, `${width}px 가로 스크롤 없음 (${widths.scroll}/${widths.client})`);
+    const box = await page.locator('[data-comic-card="CM-MV-02-07"]').boundingBox();
+    assert.ok(box && box.x >= 0 && box.x + box.width <= width + 0.5, `${width}px 카드 폭`);
+  }
+  assert.deepEqual(errors, []);
+});
+
+test('만화 연재 — 굽는 글자는 전부 영문이고 한글 번역은 대사 쌍으로만 남는다 (v83·v97)', async () => {
   const files = await readdir(dist);
   const name = files.find(file => file.startsWith('prompts-comic.') && file.endsWith('.js'));
   const source = await readFile(new URL(name, dist), 'utf8');
   const { COMIC_EPISODES, COMIC_PRESETS, COMIC_LIMITS, comicTextBlock, comicDialoguePairs, comicSubtitlePairs } =
     new Function(source + '; return { COMIC_EPISODES, COMIC_PRESETS, COMIC_LIMITS, comicTextBlock, comicDialoguePairs, comicSubtitlePairs };')();
 
+  // v97: 대사 쌍의 단위는 말풍선 1개다. 2줄 말풍선은 `en`·`ko`가 줄을 품고 있고,
+  // `Text:` 블록은 그 대사를 줄 단위로 전개한다 — 비교도 줄 단위로 맞춘다(굽는 글자 1줄 = 1쌍).
+  const panelBubbles = panel => (Array.isArray(panel.bubbles) && panel.bubbles.length
+    ? panel.bubbles
+    : (panel.bubble ? [{ position: panel.bubble, text: panel.text ?? "", ko: panel.ko ?? "" }] : []));
+  const textLines = value => String(value ?? "").split("\n");
+  const pairLines = pairs => pairs.flatMap(pair => textLines(pair.en));
+
   const all = [...COMIC_EPISODES, ...COMIC_PRESETS];
   for (const card of all) {
     const text = comicTextBlock(card);
-    assert.ok(text.length > 0, `${card.id}: Text 블록`);
+    const bubbles = card.panels.flatMap(panelBubbles);
+    // 무대사 카드(글자 0)는 `Text:` 문구도 없다 — 예순 줄이 있는 카드만 본다.
     for (const line of text) {
       assert.doesNotMatch(line, /[\uAC00-\uD7AF]/, `${card.id}: Text 블록은 영문만`);
     }
     // 굽는 글자마다 한글 번역 쌍이 정확히 하나씩 붙는다(순서는 달라도 개수·내용은 같다).
     const pairs = comicDialoguePairs(card);
-    assert.equal(pairs.length, text.length, `${card.id}: 굽는 글자 ${text.length} = 대사 쌍 ${pairs.length}`);
-    assert.deepEqual(pairs.map(pair => pair.en).sort(), [...text].sort(), `${card.id}: 쌍의 영문 = Text 블록`);
+    assert.equal(pairLines(pairs).length, text.length, `${card.id}: 굽는 글자 ${text.length} = 대사 쌍 줄 ${pairLines(pairs).length}`);
+    assert.deepEqual(pairLines(pairs).sort(), [...text].sort(), `${card.id}: 쌍의 영문 = Text 블록`);
     for (const pair of pairs) {
-      assert.ok(pair.ko.length > 0, `${card.id}: ${pair.kind} "${pair.en}" 한글 번역`);
-      assert.doesNotMatch(pair.ko, /[A-Za-z]{4,}/, `${card.id}: 한글 번역에 영문 문장 없음`);
+      const koLines = textLines(pair.ko);
+      assert.ok(koLines.every(line => line.length > 0), `${card.id}: ${pair.kind} "${pair.en}" 한글 번역`);
+      for (const line of koLines) assert.doesNotMatch(line, /[A-Za-z]{4,}/, `${card.id}: 한글 번역에 영문 문장 없음`);
     }
-    // 6·7절 — 자막용 쌍은 말풍선 대사만, 패널 번호 오름차순
+    // 6·7절 — 자막용 쌍은 말풍선 대사만, 패널·말풍선 순서 그대로
     const subs = comicSubtitlePairs(card);
-    assert.deepEqual(subs.map(item => item.panel), card.panels.filter(panel => panel.text).map(panel => panel.no),
+    const expected = card.panels.flatMap(panel => panelBubbles(panel)
+      .filter(bubble => bubble.text)
+      .map(bubble => ({ panel: panel.no, en: bubble.text })));
+    assert.deepEqual(subs.map(item => item.panel), expected.map(item => item.panel),
       `${card.id}: 자막 패널 순서`);
-    for (const item of subs) assert.equal(item.ko.length > 0, true, `${card.id}: 자막 번역`);
+    assert.deepEqual(subs.map(item => item.en), expected.map(item => item.en),
+      `${card.id}: 자막 말풍선 순서`);
+    for (const item of subs) {
+      assert.ok(item.ko.length > 0, `${card.id}: 자막 번역`);
+      assert.equal(textLines(item.ko).length >= textLines(item.en).length, true, `${card.id}: 자막 번역 줄 수`);
+    }
   }
 
   // 대표 예시 2장 — 01-02(빵) · 01-05(클라이맥스)
@@ -5687,9 +5933,10 @@ test('만화 연재 — 굽는 글자는 전부 영문이고 한글 번역은 �
   assert.match(climax.body, /Text: \.\.\.I'm so sorry\.$/);
   assert.deepEqual(comicSubtitlePairs(climax), [{ panel: 1, en: "...I'm so sorry.", ko: '…죄송합니다.' }]);
 
-  // 영문 상한이 데이터에 실제로 지켜진다 — 가장 긴 대사·UI·캡션
+  // 영문 상한이 데이터에 실제로 지켜진다 — 가장 긴 대사·UI·캡션(줄 단위)
   const longest = (values) => values.reduce((top, value) => Math.max(top, [...value].length), 0);
-  const maxEn = longest(all.flatMap(card => card.panels.filter(panel => panel.text).map(panel => panel.text)));
+  const maxEn = longest(all.flatMap(card => card.panels.flatMap(panelBubbles)
+    .flatMap(bubble => textLines(bubble.text))));
   assert.ok(maxEn <= COMIC_LIMITS.dialogueEn, `영문 대사 최대 ${maxEn}자 <= ${COMIC_LIMITS.dialogueEn}`);
   assert.ok(COMIC_LIMITS.dialogueEn < 40, '영문 대사는 말풍선 두 줄 안에 들어가는 길이');
 });
@@ -5741,7 +5988,7 @@ test('만화 연재 화면 — 배경화면 화보 옆 메뉴에서 시리즈·�
   assert.equal(await page.locator('#catalog-page').isHidden(), true);
   assert.equal(await page.locator('#sidebar').isHidden(), true, '만화 연재는 카탈로그 사이드바를 감춘다');
   assert.equal(await page.locator('[data-main-menu="comic"]').getAttribute('aria-pressed'), 'true');
-  assert.equal(await page.locator('#comic-series-pills button').count(), 4, '시리즈 3 + 템플릿');
+  assert.equal(await page.locator('#comic-series-pills button').count(), 5, '시리즈 4 + 템플릿');
   assert.equal(await page.locator('#comic-board [data-comic-card]').count(), 7, '1화 7페이지');
 
   const cover = page.locator('[data-comic-card="CM-WZ-01-00"]');
@@ -5820,8 +6067,13 @@ test('만화 연재 — 화풍 선택기 없이 시리즈 기본 화풍만 쓰�
     assert.equal(source.includes(gone), false, `테스트 화풍 ID 0개 (${gone})`);
   }
 
-  // ② 화풍은 시리즈 기본 화풍 한 줄 — 1.6 가중치 태그, 시리즈마다 다름, 카드 본문에 그대로 1회
-  assert.equal(new Set(COMIC_SERIES.map(series => series.style)).size, COMIC_SERIES.length, '시리즈마다 화풍이 다르다');
+  // ② 화풍은 시리즈 기본 화풍 한 줄 — 1.6 가중치 태그, 카드 본문에 그대로 1회.
+  // v97: 《마법학교 악역 영애라구요?》는 `villainess`와 같은 로판 화풍을 쓰는 것이 세린 확정이다.
+  //       그래서 "시리즈마다 다르다"를 "같은 화풍은 이 두 작품뿐"으로 좁힌다.
+  const styleGroups = new Map();
+  for (const series of COMIC_SERIES) styleGroups.set(series.style, [...(styleGroups.get(series.style) ?? []), series.id]);
+  const sharedStyles = [...styleGroups.values()].filter(ids => ids.length > 1);
+  assert.deepEqual(sharedStyles, [['villainess', 'magicvillainess']], '화풍이 겹치는 시리즈는 세린 확정 로판 두 작품뿐');
   for (const series of COMIC_SERIES) {
     assert.match(series.style, /^1\.6::.+::$/, `${series.id}: 기본 화풍 1.6 태그`);
     assert.equal(series.style, series.style.trim(), `${series.id}: 앞뒤 공백 없음`);
@@ -5833,7 +6085,7 @@ test('만화 연재 — 화풍 선택기 없이 시리즈 기본 화풍만 쓰�
     assert.ok(series, `${card.id}: 시리즈가 있다`);
     assert.equal(card.body, buildComicPrompt(card), `${card.id}: body는 조립 함수 결과`);
     assert.equal(card.body.split(series.style).length - 1, 1, `${card.id}: 시리즈 기본 화풍 1회`);
-    for (const other of COMIC_SERIES.filter(item => item.id !== card.series)) {
+    for (const other of COMIC_SERIES.filter(item => item.id !== card.series && item.style !== series.style)) {
       assert.equal(card.body.includes(other.style), false, `${card.id}: 다른 시리즈 화풍 0회`);
     }
   }
@@ -6037,7 +6289,7 @@ test('전 카탈로그(조립 함수 출력물 포함) 프롬프트 문단(\\n\\
   const animeV92 = await load('prompts-anime-v92.', ['ANIME_V92_WORKS', 'ANIME_V92_ADULT_WORKS']);
   const animeV96 = await load('prompts-anime-v96.', ['ANIME_V96_WORKS', 'ANIME_V96_ADULT_WORKS']);
   const ocV76 = await load('prompts-oc-v76.', ['OC_V76_ADULT']);
-  const comic = await load('prompts-comic.', ['COMIC_EPISODES', 'COMIC_PRESETS', 'buildComicPrompt']);
+  const comic = await load('prompts-comic.', ['COMIC_EPISODES', 'COMIC_PRESETS', 'buildComicPrompt', 'comicTextBlock']);
   const format = await load('prompts-format.', ['FORMAT_CARDS', 'FORMAT_SLOTS', 'buildFormatPrompt']);
 
   const v73Cards = [
@@ -6095,13 +6347,15 @@ test('전 카탈로그(조립 함수 출력물 포함) 프롬프트 문단(\\n\\
     assert.ok(card.body.split('\n\n').length >= 5, `${card.id}: v73 5문단 이상`);
   }
 
-  // ⑵ 조립 함수 출력물 — 만화는 `body`가 곧 조립 결과이고 6문단 규격(헤더·캐릭터·규칙·패널·글자·Text)이다.
+  // ⑵ 조립 함수 출력물 — 만화는 `body`가 곧 조립 결과이고 5~6문단 규격(헤더·캐릭터·규칙·패널·글자·Text)이다.
   for (const card of comicCards) {
     const blocks = card.body.split('\n\n');
     assert.equal(card.body, comic.buildComicPrompt(card), `${card.id}: body = 조립 결과`);
     assert.ok(blocks.length >= 5, `${card.id}: 만화 ${blocks.length}문단`);
     assert.match(blocks[0], /^[1-4]pe(?:rson|ople), comic page, /, `${card.id}: 첫 문단은 페이지 헤더`);
-    assert.match(card.body, /\n\nText: /, `${card.id}: 마지막 문단은 Text`);
+    // v97: 무대사 6장은 Text 문단이 없다. 빈 `Text: ` 줄을 남기지 않는다.
+    if (comic.comicTextBlock(card).length) assert.match(card.body, /\n\nText: /, `${card.id}: 마지막 문단은 Text`);
+    else assert.doesNotMatch(card.body, /Text:/, `${card.id}: 무대사는 Text 문단 없음`);
   }
 
   // ⑶ 포맷 템플릿은 슬롯을 채운 결과에서도 문단이 유지된다.

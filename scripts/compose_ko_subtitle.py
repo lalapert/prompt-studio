@@ -24,6 +24,12 @@
   # pairs.json: [{"en": "That trap activates at three.", "ko": "저 함정은 3시에 작동해."}, ...]
   # 괄호가 없는 번역문은 자동으로 `(번역문)`로 감싼다(--no-parens로 끔).
 
+  # 두 줄 말풍선(v97): 번역문에 `\n`이 있으면 두 줄로 그린다.
+  python3 scripts/compose_ko_subtitle.py in.png -o out.png \
+      --subtitle "(금단의 마법 말이야.\n영혼에 씨앗을 심는 마법이 있대.)"
+  # 줄 수만큼 높이·줄간격을 여백 계산에 넣고, 두 줄 전체를 가운데 정렬한다.
+  # 폭·높이는 Pillow `multiline_textbbox`로 잰다(getbbox는 `\n`을 줄바꿈으로 세지 않는다).
+
   # 검출 결과만 확인
   python3 scripts/compose_ko_subtitle.py in.png --report report.json --debug debug.png
 
@@ -65,6 +71,8 @@ INK_GAP_RATIO = 0.42              # 영어 글자 아래 → 번역문 잉크 �
 BOTTOM_MARGIN_RATIO = 0.10        # 번역문 아래 ~ 말풍선 안쪽 아래 최소 여백 (폰트 크기 대비)
 MIN_BOTTOM_MARGIN = 4             # 아래 안전 여백의 하한(px)
 TEXT_HEIGHT_RATIO = 1.04          # 한글 줄의 잉크 높이 / 폰트 크기 (Noto Sans CJK 실측)
+LINE_SPACING_RATIO = 0.16         # 줄과 줄 사이 간격 / 폰트 크기 (v97 2줄 자막)
+STROKE_RATIO = 0.0                # 자막 윤곽선 두께 / 폰트 크기 (확정 자막은 윤곽선 없음)
 MIN_FONT = 10
 
 
@@ -80,6 +88,8 @@ class Bubble:
     span_left: int = 0
     span_right: int = 0
     font_size: int = 0
+    subtitle_lines: int = 0
+    line_spacing: int = 0
     placed: bool = False
     text: str | None = None
     caption: str | None = None
@@ -361,11 +371,40 @@ def bottom_margin(size: int) -> int:
     return max(MIN_BOTTOM_MARGIN, int(round(size * BOTTOM_MARGIN_RATIO)))
 
 
-def gap_capacity(bubble: Bubble) -> float:
+_MEASURE_IMAGE = Image.new("L", (4, 4), 255)
+_MEASURE_DRAW = ImageDraw.Draw(_MEASURE_IMAGE)
+
+
+def subtitle_spacing(size: float) -> int:
+    """자막 두 줄 사이 간격(px)."""
+    return max(0, int(round(size * LINE_SPACING_RATIO)))
+
+
+def subtitle_stroke(size: float) -> int:
+    """자막 윤곽선 두께(px). 기본 0이라 확정 자막(회색 고딕)의 모양은 그대로다."""
+    return max(0, int(round(size * STROKE_RATIO)))
+
+
+def subtitle_block(font: ImageFont.FreeTypeFont, text: str,
+                   stroke: int = 0) -> tuple[tuple[int, int, int, int], int, int]:
+    """자막 블록의 bbox·폭·높이.
+
+    Pillow `getbbox()`는 `\n`을 줄바꿈으로 계산하지 않고 두 줄 폭을 합산하므로,
+    줄 수·줄간격·윤곽선·가운데 정렬을 실제로 반영하는 `multiline_textbbox`로 잰다.
+    한 줄이면 `getbbox`와 같은 값을 준다(회귀 없음).
+    """
+    box = _MEASURE_DRAW.multiline_textbbox(
+        (0, 0), text, font=font, spacing=subtitle_spacing(font.size), align="center",
+        stroke_width=stroke)
+    return box, box[2] - box[0], box[3] - box[1]
+
+
+def gap_capacity(bubble: Bubble, lines: int = 1) -> float:
     """영어 글자 아래 흰 여백이 허용하는 번역문 폰트 크기(px) 상한.
 
-    잉크 위 여백(INK_GAP_RATIO) + 한글 잉크 높이(TEXT_HEIGHT_RATIO) +
-    아래 안전 여백(BOTTOM_MARGIN_RATIO)을 합친 만큼을 여백 높이로 나눈다.
+    잉크 위 여백(INK_GAP_RATIO) + 한글 잉크 높이(TEXT_HEIGHT_RATIO × 줄 수) +
+    줄 사이 간격(LINE_SPACING_RATIO × (줄 수 − 1)) + 아래 안전 여백(BOTTOM_MARGIN_RATIO)을
+    합친 만큼을 여백 높이로 나눈다. 2줄이면 둘째 줄 높이와 줄간격도 여백에서 빠진다.
     """
     if not bubble.text_bbox:
         return float(MIN_FONT)
@@ -373,17 +412,22 @@ def gap_capacity(bubble: Bubble) -> float:
     room = bottom - bubble.text_bbox[3] - MIN_BOTTOM_MARGIN
     if room <= 0:
         return float(MIN_FONT)
-    return room / (INK_GAP_RATIO + TEXT_HEIGHT_RATIO + BOTTOM_MARGIN_RATIO)
+    lines = max(1, int(lines))
+    ink = TEXT_HEIGHT_RATIO * lines + LINE_SPACING_RATIO * (lines - 1)
+    return room / (INK_GAP_RATIO + ink + BOTTOM_MARGIN_RATIO)
 
 
 def fit_font(font_path: str, text: str, base: float, max_w: int, max_h: int,
              top_y: int | None = None, bottom_y: int | None = None) -> tuple[ImageFont.FreeTypeFont, int, int]:
-    """폭·높이·아래 여백에 맞는 폰트 크기를 고른다(기준 크기에서 줄여 내려간다)."""
+    """폭·높이·아래 여백에 맞는 폰트 크기를 고른다(기준 크기에서 줄여 내려간다).
+
+    폭·높이는 줄 단위로 계산한다 — 2줄 자막은 둘째 줄 높이까지 아래 여백에 넣고,
+    가장 넓은 줄이 말풍선 흰 폭을 넘지 않을 때까지 줄인다.
+    """
     size = max(MIN_FONT, int(round(base)))
     while size > MIN_FONT:
         font = ImageFont.truetype(font_path, size)
-        box = font.getbbox(text)
-        tw, th = box[2] - box[0], box[3] - box[1]
+        _, tw, th = subtitle_block(font, text, subtitle_stroke(size))
         fits_bottom = (top_y is None or bottom_y is None
                        or top_y + max(2, int(round(size * INK_GAP_RATIO))) + th
                        <= bottom_y - bottom_margin(size))
@@ -391,8 +435,8 @@ def fit_font(font_path: str, text: str, base: float, max_w: int, max_h: int,
             return font, tw, th
         size -= 1
     font = ImageFont.truetype(font_path, MIN_FONT)
-    box = font.getbbox(text)
-    return font, box[2] - box[0], box[3] - box[1]
+    _, tw, th = subtitle_block(font, text, subtitle_stroke(MIN_FONT))
+    return font, tw, th
 
 
 def compose(input_path: str, output_path: str, subtitles: list[str],
@@ -438,23 +482,30 @@ def compose(input_path: str, output_path: str, subtitles: list[str],
         x0, y0, x1, y1 = bubble.text_bbox
         max_w = int((bubble.span_right - bubble.span_left) * MAX_WIDTH_RATIO)
         max_h = int(bubble.gap_height * MAX_GAP_RATIO) if bubble.gap_height else int(bubble.line_advance * 0.9)
+        lines = max(1, len(str(text).split("\n")))
         # 목표 크기: 페이지 기준 크기에서 ① 영어 글자 높이 상한 ② 말풍선 여백이
-        # 허용하는 크기 ③ 가로 여백을 넘지 않는 크기( fit_font가 줄여 내려감) 중 가장 작은 값.
+        # 허용하는 크기(줄 수 반영) ③ 가로 여백을 넘지 않는 크기(fit_font가 줄여 내려감) 중 가장 작은 값.
         target = base_size
         if bubble.letter_height > 0:
             target = min(target, bubble.letter_height * max_size_ratio)
-        target = min(target, gap_capacity(bubble))
+        target = min(target, gap_capacity(bubble, lines))
         bubble_bottom = bubble.bbox[1] + bubble.bbox[3]
         font, tw, th = fit_font(font_path, text, target, max_w, max_h,
                                 top_y=y1, bottom_y=bubble_bottom)
-        box = font.getbbox(text)
+        stroke = subtitle_stroke(font.size)
+        box, tw, th = subtitle_block(font, text, stroke)
+        spacing = subtitle_spacing(font.size)
         ink_gap = max(2, int(round(font.size * INK_GAP_RATIO)))
-        draw_x = bubble.center_x - tw / 2.0 - box[0]
+        # 가운데 정렬: 가장 넓은 줄의 중심을 말풍선 중심에 맞춘다.
+        draw_x = bubble.center_x - (box[0] + box[2]) / 2.0
         ink_top = y1 + ink_gap
         draw_y = ink_top - box[1]
-        draw.text((draw_x, draw_y), text, font=font, fill=color)
+        draw.multiline_text((draw_x, draw_y), text, font=font, fill=color, align="center",
+                            spacing=spacing, stroke_width=stroke, stroke_fill=color)
 
         bubble.font_size = font.size
+        bubble.subtitle_lines = lines
+        bubble.line_spacing = spacing
         bubble.placed = True
         bubble.text = text
         bubble.caption = None
@@ -543,8 +594,9 @@ def main(argv: list[str]) -> int:
         if not b.text_bbox:
             continue
         status = "합성" if b.placed else "자막 없음"
+        lines = f" · {b.subtitle_lines}줄" if b.placed and b.subtitle_lines > 1 else ""
         print(f"  [{i + 1}] {status} · 글자 y{b.text_bbox[1]}~{b.text_bbox[3]} "
-              f"· 여백 {b.gap_height}px · 폰트 {b.font_size}px "
+              f"· 여백 {b.gap_height}px · 폰트 {b.font_size}px{lines} "
               f"· 중심 x{b.center_x:.0f}")
     if len(subtitles) > len(bubbles):
         print(f"  주의: 자막 {len(subtitles)}개 중 {len(subtitles) - len(bubbles)}개는 "
