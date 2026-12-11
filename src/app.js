@@ -190,6 +190,11 @@ mergeAnimeWorks(ADULT_WORK_CATALOG, ANIME_V95_ROMANCE_WORKS);
 mergeAnimeWorks(WORK_CATALOG, ANIME_V96_WORKS);
 mergeAnimeWorks(ADULT_WORK_CATALOG, ANIME_V96_ADULT_WORKS);
 
+// v102(2026-12-11 세린 부장 전달): 설계안 2차 PR — 원작 의상·공식 스킨·전투씬 확충 1배치.
+// 의상은 `scripts/data/original-outfits.mjs`의 원작 복장 사전에서만 뽑는다(A 4명 16+8,
+// B 1명 20+4, C 1명 24+0 = 6명 144장). 일반 작품 목록에만 붙는다.
+mergeAnimeWorks(WORK_CATALOG, ANIME_V102_WORKS);
+
 // ── 성인 OC(v76) 확장 카드 병합 ─────────────────────────────────────────────
 // 하리 님 지시(2026-12-09): 성인 OC 컷 대량 추가. 루나(@kimhwasu7)가 맡는 12명(세라·린·세나·아오·시온·
 // 민티·베라·노아·이브·노엘·다인·하윤)과 겹치지 않도록 `src/prompts-oc-v76.js`에 신규 OC 7명 + 키라 12컷을
