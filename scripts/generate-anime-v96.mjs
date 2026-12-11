@@ -235,7 +235,14 @@ function composeGeneral(character, index, number, attempt) {
   if (!dress) return null;
 
   const distance = DISTANCES[salt('distance') % DISTANCES.length];
-  const angle = ANGLES[salt('angle') % ANGLES.length];
+  // 2026-12-11 하린 교차검수 P2-8: `at chin height, squarely on`처럼 전치사 `on`으로 끝나는 앵글 문구 뒤에
+  // 렌즈 절의 `on`이 또 붙어 `squarely on on a 24mm lens`(일반 26장)가 났다. 전치사로 끝나는 앵글은
+  // 쓰지 않되, 앵글 지수 자체는 그대로 두고(다른 카드 문장이 한 글자도 밀리지 않게) 걸린 카드만 다음 앵글로 넘긴다.
+  let angleIndex = salt('angle') % ANGLES.length;
+  for (let step = 0; step < ANGLES.length && ANGLES[angleIndex].phrase.endsWith(' on'); step += 1) {
+    angleIndex = (angleIndex + 1) % ANGLES.length;
+  }
+  const angle = ANGLES[angleIndex];
   const lens = LENSES[salt('lens') % LENSES.length];
   const plane = angle.dir === 'low' ? place.planes[0] : angle.dir === 'high' ? place.planes[2] : place.planes[1];
   const topCrop = CROP_TOP[salt('cropTop') % CROP_TOP.length];
@@ -278,6 +285,8 @@ function composeGeneral(character, index, number, attempt) {
   ];
   const body = blocks.join('\n\n');
   if (existingBodies.has(body)) return null;
+  // 조립 결과에 중복 전치사(`on on`)가 남으면 이 조합은 버린다 — 위 앵글 가드가 막지만, 이중으로 세운다.
+  if (/(?<![-\w])on on\b/i.test(body)) return null;
 
   // 같은 캐릭터의 기존 카드와 8단어 이상 겹치지 않는다.
   const sceneText = [dress.outfit, expression, setting, dress.lighting].join(' ').split(LOCK).join(' ');

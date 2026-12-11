@@ -12,7 +12,10 @@ import { GUARD_REWRITES, findWordJoinTrace } from './lib/wording.mjs';
 const root = new URL('../', import.meta.url);
 const FILES = [
   'src/prompts.js', 'src/prompts-adult.js', 'src/prompts-upload.js', 'src/prompts-wallpaper.js',
-  'src/prompts-anime-v73.js', 'src/prompts-anime-v75.js', 'src/prompts-oc-v76.js'
+  'src/prompts-anime-v73.js', 'src/prompts-anime-v75.js', 'src/prompts-oc-v76.js',
+  // 2026-12-11 하린 교차검수 P2-8: v92~v96 번들이 빠져 있어 `on on`을 이 수선이 놓쳤다.
+  'src/prompts-anime-v92.js', 'src/prompts-anime-v93.js', 'src/prompts-anime-v94.js',
+  'src/prompts-anime-v95.js', 'src/prompts-anime-v96.js'
 ];
 // 일반 규칙으로는 어색해지는 두 문장만 따로 다듬는다(겹쳐 입은 옷은 `over`, 옷 주름은 `in`).
 const CONTEXT_FIXES = [
