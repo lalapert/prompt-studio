@@ -5,7 +5,8 @@
 //    상황·원작·전투·성인 태그로 바로 검색·필터되게 해라. 아스나는 블루 아카이브와 SAO를 완전히 분리.」
 //
 // 이 파일은 카드 본문을 담지 않는다. `src/prompts*.js`의 카드에서 캐릭터를 읽어 묶는 **색인**만 둔다.
-//  - 작품 31개 · 캐릭터 82명(2026-12-10 기준, v93 신작 포함 전 카탈로그)
+//  - 작품 30개 · 캐릭터 87명(2026-12-11 v96 기준 전 카탈로그). 컷 수는 여기 적지 않고
+//    화면에서 실제 카드 배열 길이를 그때그때 세어 표시한다(하드코딩 금지).
 //  - `characterKeyOfCard`는 카드 본문의 `1girl, solo, <태그>,`(v94부터 `1boy, 1girl, <태그>,`도)와
 //    카테고리·첫 태그로 캐릭터를 찾는다. 카드에 `characterKey`가 적혀 있으면 그것을 먼저 믿는다.
 //    같은 캐릭터가 배치마다 다른 카테고리(예: `아스마 토키`/`토키`)를 써도 한 사람으로 모은다.
@@ -19,268 +20,267 @@ const WORK_INDEX = [
     title: "장송의 프리렌",
     type: "애니",
     characters: [
-      { key: "ubel", label: "위벨", cards: 23, aliases: ["cat:위벨","cat:유혹·그라비아","tag:위벨","tag:유혹구도","tag:L5","tag:L4"] },
-      { key: "frieren", label: "프리렌", cards: 20, aliases: ["cat:추억","cat:마법","cat:마법서","cat:일상","cat:겨울","cat:감성","cat:프리렌","tag:프리렌"] },
-      { key: "fern", label: "페른", cards: 20, aliases: ["cat:페른","tag:페른"] }
+      { key: "ubel", label: "위벨", aliases: ["cat:위벨","cat:유혹·그라비아","tag:위벨","tag:유혹구도","tag:L5","tag:L4"] },
+      { key: "frieren", label: "프리렌", aliases: ["cat:추억","cat:마법","cat:마법서","cat:일상","cat:겨울","cat:감성","cat:프리렌","tag:프리렌"] },
+      { key: "fern", label: "페른", aliases: ["cat:페른","tag:페른"] }
     ]
   },
   {
     title: "체인소 맨",
     type: "애니",
     characters: [
-      { key: "power", label: "파워", cards: 23, aliases: ["cat:파워","tag:파워"] },
-      { key: "makima", label: "마키마", cards: 77, aliases: ["cat:마키마","tag:마키마"] },
-      { key: "reze", label: "레제", cards: 67, aliases: ["cat:비","cat:카페","cat:기차역","cat:공중전화","cat:옥상","cat:수영장","cat:꽃","cat:축제","cat:레제","tag:레제"] },
-      { key: "himeno", label: "히메노", cards: 24, aliases: ["cat:히메노"] }
+      { key: "power", label: "파워", aliases: ["cat:파워","tag:파워"] },
+      { key: "makima", label: "마키마", aliases: ["cat:마키마","tag:마키마"] },
+      { key: "reze", label: "레제", aliases: ["cat:비","cat:카페","cat:기차역","cat:공중전화","cat:옥상","cat:수영장","cat:꽃","cat:축제","cat:레제","tag:레제"] },
+      { key: "himeno", label: "히메노", aliases: ["cat:히메노"] }
     ]
   },
   {
     title: "젠레스 존 제로",
     type: "게임",
     characters: [
-      { key: "burnice white", label: "버니스", cards: 23, aliases: ["cat:버니스","tag:버니스"] },
-      { key: "ellen joe", label: "엘렌 조", cards: 20, aliases: ["cat:사복","cat:휴식","cat:전투","cat:일상","cat:메이드","cat:엘렌 조","tag:엘렌 조"] },
-      { key: "jane doe", label: "제인 도", cards: 53, aliases: ["cat:제인 도","cat:일상 화보","tag:제인도","tag:제인 도"] },
-      { key: "hoshimi miyabi", label: "미야비", cards: 32, aliases: ["cat:호시미 미야비","cat:미야비","tag:미야비"] },
-      { key: "evelyn chevalier", label: "이블린", cards: 20, aliases: ["cat:이블린","cat:이블린 슈발리에"] },
-      { key: "astra yao", label: "아스트라 야오", cards: 20, aliases: ["cat:아스트라 야오"] }
+      { key: "burnice white", label: "버니스", aliases: ["cat:버니스","tag:버니스"] },
+      { key: "ellen joe", label: "엘렌 조", aliases: ["cat:사복","cat:휴식","cat:전투","cat:일상","cat:메이드","cat:엘렌 조","tag:엘렌 조"] },
+      { key: "jane doe", label: "제인 도", aliases: ["cat:제인 도","cat:일상 화보","tag:제인도","tag:제인 도"] },
+      { key: "hoshimi miyabi", label: "미야비", aliases: ["cat:호시미 미야비","cat:미야비","tag:미야비"] },
+      { key: "evelyn chevalier", label: "이블린", aliases: ["cat:이블린","cat:이블린 슈발리에"] },
+      { key: "astra yao", label: "아스트라 야오", aliases: ["cat:아스트라 야오"] },
+      { key: "tsukishiro yanagi", label: "츠키시로 야나기", aliases: ["cat:츠키시로 야나기","tag:츠키시로 야나기"] }
     ]
   },
   {
     title: "붕괴: 스타레일",
     type: "게임",
     characters: [
-      { key: "firefly", label: "반디", cards: 21, aliases: ["cat:카페","cat:비","cat:일상","cat:우주","cat:SAM","cat:축제","cat:반딧불","cat:여행","cat:추억","tag:반디"] },
-      { key: "acheron", label: "아케론", cards: 40, aliases: ["cat:아케론","tag:아케론"] },
-      { key: "kafka", label: "카프카", cards: 55, aliases: ["cat:카프카","tag:카프카"] },
-      { key: "robin", label: "로빈", cards: 26, aliases: ["cat:로빈","tag:로빈"] },
-      { key: "sparkle", label: "스파클", cards: 25, aliases: ["cat:스파클","tag:스파클"] },
-      { key: "himeko", label: "히메코", cards: 21, aliases: ["cat:히메코"] },
-      { key: "black swan", label: "블랙 스완", cards: 21, aliases: ["cat:블랙 스완"] },
-      { key: "jade", label: "제이드", cards: 21, aliases: ["cat:제이드"] }
+      { key: "firefly", label: "반디", aliases: ["cat:카페","cat:비","cat:일상","cat:우주","cat:SAM","cat:축제","cat:반딧불","cat:여행","cat:추억","tag:반디"] },
+      { key: "acheron", label: "아케론", aliases: ["cat:아케론","tag:아케론"] },
+      { key: "kafka", label: "카프카", aliases: ["cat:카프카","tag:카프카"] },
+      { key: "robin", label: "로빈", aliases: ["cat:로빈","tag:로빈"] },
+      { key: "sparkle", label: "스파클", aliases: ["cat:스파클","tag:스파클"] },
+      { key: "himeko", label: "히메코", aliases: ["cat:히메코"] },
+      { key: "black swan", label: "블랙 스완", aliases: ["cat:블랙 스완"] },
+      { key: "jade", label: "제이드", aliases: ["cat:제이드"] },
+      { key: "ruan mei", label: "완매", aliases: ["cat:완매","tag:완매"] },
+      { key: "jingliu", label: "경류", aliases: ["cat:경류","tag:경류"] }
     ]
   },
   {
     title: "Fate/Grand Order",
     type: "게임",
     characters: [
-      { key: "ishtar", label: "이슈타르", cards: 28, aliases: ["cat:이슈타르","tag:이슈타르"] },
-      { key: "artoria pendragon", label: "아르토리아", cards: 22, aliases: ["cat:세이버","cat:아르토리아","tag:FGO"] },
-      { key: "jeanne d'arc", label: "잔느 얼터", cards: 28, aliases: ["cat:잔느 얼터","tag:잔느얼터","tag:잔느 얼터"] },
-      { key: "scathach", label: "스카사하", cards: 22, aliases: ["cat:스카사하","cat:성인 L6","tag:L6"] }
+      { key: "ishtar", label: "이슈타르", aliases: ["cat:이슈타르","tag:이슈타르"] },
+      { key: "artoria pendragon", label: "아르토리아", aliases: ["cat:세이버","cat:아르토리아","tag:FGO"] },
+      { key: "jeanne d'arc", label: "잔느 얼터", aliases: ["cat:잔느 얼터","tag:잔느얼터","tag:잔느 얼터"] },
+      { key: "scathach", label: "스카사하", aliases: ["cat:스카사하","cat:성인 L6","tag:L6"] }
     ]
   },
   {
     title: "신세기 에반게리온",
     type: "애니",
     characters: [
-      { key: "ayanami rei", label: "레이 아야나미", cards: 20, aliases: ["cat:레이","cat:레이 아야나미","tag:레이"] },
-      { key: "souryuu asuka langley", label: "아스카", cards: 20, aliases: ["cat:아스카","tag:아스카"] },
-      { key: "katsuragi misato", label: "미사토", cards: 55, aliases: ["cat:미사토","cat:카츠라기 미사토","cat:유혹·그라비아","tag:미사토","tag:유혹구도","tag:성인","tag:L4","tag:L5","tag:L6"] }
+      { key: "ayanami rei", label: "레이 아야나미", aliases: ["cat:레이","cat:레이 아야나미","tag:레이"] },
+      { key: "souryuu asuka langley", label: "아스카", aliases: ["cat:아스카","tag:아스카"] },
+      { key: "katsuragi misato", label: "미사토", aliases: ["cat:미사토","cat:카츠라기 미사토","cat:유혹·그라비아","tag:미사토","tag:유혹구도","tag:성인","tag:L4","tag:L5","tag:L6"] }
     ]
   },
   {
     title: "스파이 패밀리",
     type: "애니",
     characters: [
-      { key: "yor forger", label: "요르 포저", cards: 58, aliases: ["cat:요르 포저","cat:유혹·그라비아","tag:요르","tag:요르 포저","tag:일반","tag:유혹구도","tag:성인","tag:L4","tag:L5","tag:L6"] }
+      { key: "yor forger", label: "요르 포저", aliases: ["cat:요르 포저","cat:유혹·그라비아","tag:요르","tag:요르 포저","tag:일반","tag:유혹구도","tag:성인","tag:L4","tag:L5","tag:L6"] }
     ]
   },
   {
     title: "원신",
     type: "게임",
     characters: [
-      { key: "ganyu", label: "감우", cards: 24, aliases: ["cat:감우","tag:감우"] },
-      { key: "raiden shogun", label: "라이덴 쇼군", cards: 51, aliases: ["cat:라이덴 쇼군","tag:라이덴쇼군","tag:라이덴 쇼군"] },
-      { key: "furina", label: "푸리나", cards: 23, aliases: ["cat:푸리나","tag:푸리나"] },
-      { key: "hu tao", label: "호두", cards: 23, aliases: ["cat:호두","tag:호두"] },
-      { key: "navia", label: "나비아", cards: 27, aliases: ["cat:나비아","tag:나비아"] },
-      { key: "mualani", label: "무알라니", cards: 23, aliases: ["cat:무알라니","tag:무알라니"] },
-      { key: "arlecchino", label: "아를레키노", cards: 28, aliases: ["cat:아를레키노","tag:아를레키노"] },
-      { key: "yae miko", label: "야에 미코", cards: 21, aliases: ["cat:야에 미코"] },
-      { key: "dehya", label: "데히야", cards: 21, aliases: ["cat:데히야"] },
-      { key: "clorinde", label: "클로린드", cards: 21, aliases: ["cat:클로린드"] }
+      { key: "ganyu", label: "감우", aliases: ["cat:감우","tag:감우"] },
+      { key: "raiden shogun", label: "라이덴 쇼군", aliases: ["cat:라이덴 쇼군","tag:라이덴쇼군","tag:라이덴 쇼군"] },
+      { key: "furina", label: "푸리나", aliases: ["cat:푸리나","tag:푸리나"] },
+      { key: "hu tao", label: "호두", aliases: ["cat:호두","tag:호두"] },
+      { key: "navia", label: "나비아", aliases: ["cat:나비아","tag:나비아"] },
+      { key: "mualani", label: "무알라니", aliases: ["cat:무알라니","tag:무알라니"] },
+      { key: "arlecchino", label: "아를레키노", aliases: ["cat:아를레키노","tag:아를레키노"] },
+      { key: "yae miko", label: "야에 미코", aliases: ["cat:야에 미코"] },
+      { key: "dehya", label: "데히야", aliases: ["cat:데히야"] },
+      { key: "clorinde", label: "클로린드", aliases: ["cat:클로린드"] },
+      { key: "yelan", label: "야란", aliases: ["cat:야란","tag:야란"] },
+      { key: "xianyun", label: "한운", aliases: ["cat:한운","tag:한운"] }
     ]
   },
   {
     title: "달링 인 더 프랑키스",
     type: "애니",
     characters: [
-      { key: "zero two", label: "제로투", cards: 23, aliases: ["cat:제로투","tag:제로투","tag:일반","tag:유혹구도"] }
+      { key: "zero two", label: "제로투", aliases: ["cat:제로투","tag:제로투","tag:일반","tag:유혹구도"] }
     ]
   },
   {
     title: "귀멸의 칼날",
     type: "애니",
     characters: [
-      { key: "kanroji mitsuri", label: "미츠리", cards: 27, aliases: ["cat:칸로지 미츠리","tag:미츠리","tag:칸로지 미츠리"] },
-      { key: "kochou shinobu", label: "시노부", cards: 46, aliases: ["cat:코쵸우 시노부","cat:시노부","tag:시노부"] }
+      { key: "kanroji mitsuri", label: "미츠리", aliases: ["cat:칸로지 미츠리","tag:미츠리","tag:칸로지 미츠리"] },
+      { key: "kochou shinobu", label: "시노부", aliases: ["cat:코쵸우 시노부","cat:시노부","tag:시노부"] }
     ]
   },
   {
     title: "바이올렛 에버가든",
     type: "애니",
     characters: [
-      { key: "violet evergarden", label: "바이올렛", cards: 20, aliases: ["cat:바이올렛 에버가든","cat:바이올렛","tag:바이올렛","tag:일반"] }
+      { key: "violet evergarden", label: "바이올렛", aliases: ["cat:바이올렛 에버가든","cat:바이올렛","tag:바이올렛","tag:일반"] }
     ]
   },
   {
     title: "최애의 아이",
     type: "애니",
     characters: [
-      { key: "kurokawa akane", label: "아카네", cards: 20, aliases: ["cat:쿠로카와 아카네","tag:아카네"] },
-      { key: "hoshino ai", label: "호시노 아이", cards: 20, aliases: ["cat:호시노 아이","tag:호시노 아이"] }
+      { key: "kurokawa akane", label: "아카네", aliases: ["cat:쿠로카와 아카네","tag:아카네"] },
+      { key: "hoshino ai", label: "호시노 아이", aliases: ["cat:호시노 아이","tag:호시노 아이"] }
     ]
   },
   {
     title: "진격의 거인",
     type: "애니",
     characters: [
-      { key: "mikasa ackerman", label: "미카사", cards: 20, aliases: ["cat:미카사 아커만","tag:미카사","tag:일반"] }
+      { key: "mikasa ackerman", label: "미카사", aliases: ["cat:미카사 아커만","tag:미카사","tag:일반"] }
     ]
   },
   {
     title: "블루 아카이브",
     type: "게임",
     characters: [
-      { key: "hoshino", label: "호시노", cards: 30, aliases: ["cat:호시노","tag:호시노"] },
-      { key: "asuma toki", label: "토키", cards: 20, aliases: ["cat:아스마 토키","cat:토키","tag:토키"] },
-      { key: "misono mika", label: "미카", cards: 26, aliases: ["cat:미소노 미카","cat:미카","tag:미카"] },
-      { key: "shiroko", label: "시로코", cards: 35, aliases: ["cat:시로코","cat:일상 화보","tag:시로코"] },
-      { key: "asuna", label: "아스나 (블루 아카이브)", cards: 17, aliases: ["cat:아스나 (블루 아카이브)","tag:아스나"] },
-      { key: "hayase yuuka", label: "유우카", cards: 20, aliases: ["cat:하야세 유우카","cat:유우카","tag:유우카"] },
-      { key: "tsukatsuki rio", label: "리오", cards: 20, aliases: ["cat:츠카츠키 리오","cat:리오","tag:리오"] },
-      { key: "aris", label: "아리스", cards: 10, aliases: ["cat:아리스"] }
+      { key: "hoshino", label: "호시노", aliases: ["cat:호시노","tag:호시노"] },
+      { key: "asuma toki", label: "토키", aliases: ["cat:아스마 토키","cat:토키","tag:토키"] },
+      { key: "misono mika", label: "미카", aliases: ["cat:미소노 미카","cat:미카","tag:미카"] },
+      { key: "shiroko", label: "시로코", aliases: ["cat:시로코","cat:일상 화보","tag:시로코"] },
+      { key: "asuna", label: "아스나 (블루 아카이브)", aliases: ["cat:아스나 (블루 아카이브)","tag:아스나"] },
+      { key: "hayase yuuka", label: "유우카", aliases: ["cat:하야세 유우카","cat:유우카","tag:유우카"] },
+      { key: "tsukatsuki rio", label: "리오", aliases: ["cat:츠카츠키 리오","cat:리오","tag:리오"] },
+      { key: "aris", label: "아리스", aliases: ["cat:아리스"] }
     ]
   },
   {
     title: "봇치 더 록!",
     type: "애니",
     characters: [
-      { key: "gotoh hitori", label: "고토 히토리", cards: 20, aliases: ["cat:고토 히토리","tag:봇치","tag:일반"] }
+      { key: "gotoh hitori", label: "고토 히토리", aliases: ["cat:고토 히토리","tag:봇치","tag:일반"] }
     ]
   },
   {
     title: "그 비스크 돌은 사랑을 한다",
     type: "애니",
     characters: [
-      { key: "kitagawa marin", label: "마린", cards: 20, aliases: ["cat:키타가와 마린","tag:일반","tag:마린"] }
+      { key: "kitagawa marin", label: "마린", aliases: ["cat:키타가와 마린","tag:일반","tag:마린"] }
     ]
   },
   {
     title: "리코리스 리코일",
     type: "애니",
     characters: [
-      { key: "nishikigi chisato", label: "치사토", cards: 20, aliases: ["cat:니시키기 치사토","tag:치사토","tag:일반"] }
+      { key: "nishikigi chisato", label: "치사토", aliases: ["cat:니시키기 치사토","tag:치사토","tag:일반"] }
     ]
   },
   {
     title: "공각기동대",
     type: "애니",
     characters: [
-      { key: "kusanagi motoko", label: "모토코", cards: 26, aliases: ["cat:쿠사나기 모토코","cat:모토코","cat:유혹·그라비아","cat:성인 L6","tag:모토코","tag:쿠사나기 모토코","tag:일반","tag:유혹구도","tag:L4","tag:L5","tag:L6"] }
+      { key: "kusanagi motoko", label: "모토코", aliases: ["cat:쿠사나기 모토코","cat:모토코","cat:유혹·그라비아","cat:성인 L6","tag:모토코","tag:쿠사나기 모토코","tag:일반","tag:유혹구도","tag:L4","tag:L5","tag:L6"] }
     ]
   },
   {
     title: "약사의 혼잣말",
     type: "애니",
     characters: [
-      { key: "maomao", label: "마오마오", cards: 20, aliases: ["cat:마오마오","tag:마오마오","tag:일반"] }
+      { key: "maomao", label: "마오마오", aliases: ["cat:마오마오","tag:마오마오","tag:일반"] }
     ]
   },
   {
     title: "카우보이 비밥",
     type: "애니",
     characters: [
-      { key: "faye valentine", label: "페이", cards: 27, aliases: ["cat:페이 발렌타인","cat:페이","cat:유혹·그라비아","tag:페이","tag:페이 발렌타인","tag:일반","tag:유혹구도","tag:L4","tag:L5"] }
+      { key: "faye valentine", label: "페이", aliases: ["cat:페이 발렌타인","cat:페이","cat:유혹·그라비아","tag:페이","tag:페이 발렌타인","tag:일반","tag:유혹구도","tag:L4","tag:L5"] }
     ]
   },
   {
     title: "주술회전",
     type: "애니",
     characters: [
-      { key: "zen'in maki", label: "젠인 마키", cards: 20, aliases: ["cat:젠인 마키","tag:마키"] },
-      { key: "kugisaki nobara", label: "노바라", cards: 20, aliases: ["cat:쿠기사키 노바라","tag:노바라"] }
+      { key: "zen'in maki", label: "젠인 마키", aliases: ["cat:젠인 마키","tag:마키"] },
+      { key: "kugisaki nobara", label: "노바라", aliases: ["cat:쿠기사키 노바라","tag:노바라"] }
     ]
   },
   {
     title: "명일방주",
     type: "게임",
     characters: [
-      { key: "surtr", label: "수르트", cards: 22, aliases: ["cat:수르트","tag:수르트","tag:유혹구도"] },
-      { key: "texas", label: "텍사스", cards: 20, aliases: ["cat:텍사스","tag:텍사스"] }
+      { key: "surtr", label: "수르트", aliases: ["cat:수르트","tag:수르트","tag:유혹구도"] },
+      { key: "texas", label: "텍사스", aliases: ["cat:텍사스","tag:텍사스"] }
     ]
   },
   {
     title: "소드 아트 온라인",
     type: "애니",
     characters: [
-      { key: "asuna-sao", label: "아스나 (SAO)", cards: 5, aliases: ["cat:아스나 (SAO)","tag:아스나"] }
+      { key: "asuna-sao", label: "아스나 (SAO)", aliases: ["cat:아스나 (SAO)","tag:아스나"] }
     ]
   },
   {
     title: "페르소나 5",
     type: "게임",
     characters: [
-      { key: "niijima makoto", label: "마코토", cards: 20, aliases: ["cat:니지마 마코토","tag:마코토","tag:일반"] }
+      { key: "niijima makoto", label: "마코토", aliases: ["cat:니지마 마코토","tag:마코토","tag:일반"] }
     ]
   },
   {
     title: "파이널 판타지 VII",
     type: "게임",
     characters: [
-      { key: "tifa lockhart", label: "티파", cards: 39, aliases: ["cat:티파 록하트","tag:티파","tag:티파 록하트","tag:유혹구도","tag:성인"] },
-      { key: "aerith gainsborough", label: "에어리스", cards: 20, aliases: ["cat:에어리스","cat:성인 L6","tag:일반","tag:L4","tag:L6","tag:L5"] }
+      { key: "tifa lockhart", label: "티파", aliases: ["cat:티파 록하트","tag:티파","tag:티파 록하트","tag:유혹구도","tag:성인"] },
+      { key: "aerith gainsborough", label: "에어리스", aliases: ["cat:에어리스","cat:성인 L6","tag:일반","tag:L4","tag:L6","tag:L5"] }
     ]
   },
   {
     title: "명조: 워더링 웨이브",
     type: "게임",
     characters: [
-      { key: "yinlin", label: "음림", cards: 28, aliases: ["cat:음림","tag:음림"] },
-      { key: "changli", label: "장리", cards: 28, aliases: ["cat:장리","tag:장리"] },
-      { key: "the shorekeeper", label: "파수인", cards: 21, aliases: ["cat:파수인","tag:파수인"] },
-      { key: "camellya", label: "카멜리아", cards: 25, aliases: ["cat:카멜리아","tag:카멜리아"] },
-      { key: "chisha", label: "치샤", cards: 21, aliases: ["cat:치샤"] }
+      { key: "yinlin", label: "음림", aliases: ["cat:음림","tag:음림"] },
+      { key: "changli", label: "장리", aliases: ["cat:장리","tag:장리"] },
+      { key: "the shorekeeper", label: "파수인", aliases: ["cat:파수인","tag:파수인"] },
+      { key: "camellya", label: "카멜리아", aliases: ["cat:카멜리아","tag:카멜리아"] },
+      { key: "chisha", label: "치샤", aliases: ["cat:치샤"] },
+      { key: "zani", label: "젠니", aliases: ["cat:젠니","tag:젠니"] }
     ]
   },
   {
     title: "이 멋진 세계에 축복을!",
     type: "애니",
     characters: [
-      { key: "aqua", label: "아쿠아", cards: 25, aliases: ["cat:아쿠아","tag:아쿠아"] },
-      { key: "darkness", label: "다크니스", cards: 25, aliases: ["cat:다크니스","tag:다크니스"] },
-      { key: "wiz", label: "위즈", cards: 26, aliases: ["cat:위즈","cat:유혹·그라비아","cat:성인 L6","tag:위즈","tag:L5","tag:L4","tag:L6"] },
-      { key: "yunyun", label: "융융", cards: 20, aliases: ["cat:융융","tag:융융"] }
-    ]
-  },
-  {
-    title: "원펀맨",
-    type: "애니",
-    characters: [
-      { key: "fubuki", label: "후부키", cards: 20, aliases: ["cat:후부키","tag:일반","tag:성인"] }
+      { key: "aqua", label: "아쿠아", aliases: ["cat:아쿠아","tag:아쿠아"] },
+      { key: "darkness", label: "다크니스", aliases: ["cat:다크니스","tag:다크니스"] },
+      { key: "wiz", label: "위즈", aliases: ["cat:위즈","cat:유혹·그라비아","cat:성인 L6","tag:위즈","tag:L5","tag:L4","tag:L6"] },
+      { key: "yunyun", label: "융융", aliases: ["cat:융융","tag:융융"] }
     ]
   },
   {
     title: "아카메가 벌한다",
     type: "애니",
     characters: [
-      { key: "esdeath", label: "에스데스", cards: 20, aliases: ["cat:에스데스","cat:유혹·그라비아","cat:성인 L6","tag:일반","tag:L4","tag:L5","tag:L6"] }
+      { key: "esdeath", label: "에스데스", aliases: ["cat:에스데스","cat:유혹·그라비아","cat:성인 L6","tag:일반","tag:L4","tag:L5","tag:L6"] }
     ]
   },
   {
     title: "니어 오토마타",
     type: "게임",
     characters: [
-      { key: "2b", label: "2B", cards: 34, aliases: ["cat:2B","cat:유혹·그라비아","tag:일반","tag:성인","tag:L4","tag:L5","tag:L6"] }
+      { key: "2b", label: "2B", aliases: ["cat:2B","cat:유혹·그라비아","tag:일반","tag:성인","tag:L4","tag:L5","tag:L6"] }
     ]
   },
   {
     title: "니케",
     type: "게임",
     characters: [
-      { key: "rapi", label: "라피", cards: 23, aliases: ["cat:라피"] },
-      { key: "modernia", label: "모더니아", cards: 23, aliases: ["cat:모더니아"] }
+      { key: "rapi", label: "라피", aliases: ["cat:라피"] },
+      { key: "modernia", label: "모더니아", aliases: ["cat:모더니아"] }
     ]
   }
 ];

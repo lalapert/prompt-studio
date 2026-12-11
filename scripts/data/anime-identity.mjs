@@ -463,7 +463,7 @@ export const IDENTITY = {
     lock: 'a long narrow face, crimson eyes and long wine-red hair',
     style: 'fantasy'
   },
-  // ── 에반게리온 · 원펀맨 · 아카메가 벌한다 ───────────────────────────────────
+  // ── 에반게리온 · 아카메가 벌한다 ───────────────────────────────────────────
   'katsuragi-misato': {
     en: 'Katsuragi Misato',
     identity: 'an adult woman with a long oval face, long purple hair falling past her shoulders, brown eyes with a tired warm lid, and a silver cross pendant at her throat',
@@ -472,16 +472,6 @@ export const IDENTITY = {
     fabric: 'cotton',
     signature: 'the silver cross pendant at her throat',
     lock: 'a long oval face, brown eyes and long purple hair',
-    style: 'modern'
-  },
-  fubuki: {
-    en: 'Fubuki',
-    identity: 'a composed woman with a narrow oval face, short dark-green hair cut at her jaw, green eyes with a cool lid, and a high black fur collar around her neck',
-    figure: 'A slim frame with level shoulders',
-    palette: ['dark green', 'black', 'bone white'],
-    fabric: 'wool',
-    signature: 'the high black fur collar around her neck',
-    lock: 'a narrow oval face, green eyes and a short dark-green cut',
     style: 'modern'
   },
   esdeath: {
@@ -960,6 +950,79 @@ export const IDENTITY = {
     signature: 'the small red horns above her brow',
     lock: 'a round face, teal-green eyes, small red horns and a white headband',
     style: 'casual'
+  },
+  // ── v96 신규 성인 여캐 6명 (2026-12-11) ────────────────────────────────────
+  // 원작 설정을 그대로 옮긴 정본 묘사다. 카드마다 같은 문장으로 고정한다.
+  yelan: {
+    en: 'Yelan',
+    identity: 'a tall composed woman with a narrow oval face, dark blue hair in a short asymmetric bob with lighter tips, light emerald eyes with slit pupils, a teardrop earring at one ear, and a white fur collar draped over her shoulders',
+    figure: 'A tall slim frame with a narrow waist',
+    palette: ['dark blue', 'silver', 'emerald'],
+    fabric: 'silk',
+    signature: 'the white fur collar draped over her shoulders',
+    lock: 'a narrow oval face, slit emerald eyes and a short asymmetric blue bob',
+    style: 'fantasy'
+  },
+  xianyun: {
+    en: 'Xianyun',
+    identity: 'a tall elegant woman with a narrow face and a composed jaw, black hair with blue inner streaks gathered into a high bun pinned with a white crane feather, crimson eyes behind thin gold-rimmed glasses, and a pale blue sash at her waist',
+    figure: 'A tall slender frame with level shoulders',
+    palette: ['pale blue', 'black', 'ivory'],
+    fabric: 'silk',
+    signature: 'the white crane feather pinned in her high bun',
+    lock: 'a narrow face, crimson eyes behind gold-rimmed glasses and a high black-blue bun',
+    style: 'fantasy'
+  },
+  'ruan-mei': {
+    en: 'Ruan Mei',
+    identity: 'a serene woman with a soft oval face, long chestnut-brown hair half pinned with a plum blossom ornament, mint-green eyes with a calm lid, and a pale green shawl over her shoulders',
+    figure: 'A slim frame with a gentle slope to the shoulders',
+    palette: ['chestnut brown', 'mint green', 'ivory'],
+    fabric: 'silk',
+    signature: 'the plum blossom ornament in her half-pinned hair',
+    lock: 'a soft oval face, mint-green eyes and long chestnut hair with a plum blossom pin',
+    style: 'modern'
+  },
+  jingliu: {
+    en: 'Jingliu',
+    identity: 'a cold woman with a narrow sharp face, long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp',
+    figure: 'A tall lean frame with square shoulders',
+    palette: ['white', 'ice blue', 'crimson'],
+    fabric: 'silk',
+    signature: 'the silver moon clasp on her dark blue sash',
+    lock: 'a narrow sharp face, crimson eyes and long white hair',
+    style: 'fantasy'
+  },
+  'tsukishiro-yanagi': {
+    en: 'Tsukishiro Yanagi',
+    identity: 'a composed woman with an oval face, long pink hair falling straight past her shoulders, pink eyes behind black-framed glasses, and a black ribbon tied at her collar',
+    figure: 'A tall full-breasted frame with a narrow waist',
+    palette: ['black', 'white', 'pink'],
+    fabric: 'wool',
+    signature: 'the black-framed glasses on her nose',
+    lock: 'an oval face, pink eyes behind black-framed glasses and long pink hair',
+    style: 'tech'
+  },
+  zani: {
+    en: 'Zani',
+    identity: 'a tall woman with pale skin and an oval face, white hair with a heavy fringe, dark red eyes with slitted pupils, a beauty mark under her right eye, black ram-like horns above her brow, and a black leather harness across her chest',
+    figure: 'A tall strong frame with long limbs',
+    palette: ['white', 'black', 'crimson'],
+    fabric: 'leather',
+    signature: 'the black leather harness across her chest',
+    lock: 'an oval pale face, slitted dark red eyes and black ram-like horns',
+    style: 'tech'
+  },
+  // 소드 아트 온라인의 아스나 — 블루 아카이브 아스나(`asuna`)와 얼굴·복장을 따로 고정한다(v93 분리).
+  'asuna-sao': {
+    en: 'Asuna',
+    identity: 'a graceful young woman with a soft oval face, long chestnut-brown hair with a thin braid over one shoulder, hazel eyes with a warm lid, and a white and crimson knight coat belted at her waist',
+    figure: 'A slim frame with a narrow waist',
+    palette: ['chestnut brown', 'white', 'crimson'],
+    fabric: 'wool',
+    signature: 'the belted white and crimson knight coat',
+    lock: 'a soft oval face, hazel eyes and long chestnut hair with one thin braid',
+    style: 'fantasy'
   }
 };
 

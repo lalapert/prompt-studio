@@ -20,6 +20,12 @@ const { ADULT_PROMPT_CATALOG, ADULT_WORK_CATALOG } = load('src/prompts-adult.js'
 const { ANIME_V73_WORKS, ANIME_V73_ADULT_WORKS } = load('src/prompts-anime-v73.js', ['ANIME_V73_WORKS', 'ANIME_V73_ADULT_WORKS']);
 const { ANIME_V75_WORKS, ANIME_V75_ADULT_WORKS } = load('src/prompts-anime-v75.js', ['ANIME_V75_WORKS', 'ANIME_V75_ADULT_WORKS']);
 const { ANIME_V92_WORKS, ANIME_V92_ADULT_WORKS } = load('src/prompts-anime-v92.js', ['ANIME_V92_WORKS', 'ANIME_V92_ADULT_WORKS']);
+// v96(2026-12-11): 제작실 캐릭터 카드 수도 카탈로그 실물에서 센다. 하드코딩 값이 남지 않게
+// v93·v94·v95·v96 배치도 같은 방식으로 함께 읽는다.
+const { ANIME_V93_WORKS } = load('src/prompts-anime-v93.js', ['ANIME_V93_WORKS']);
+const { ANIME_V94_ADULT_WORKS } = load('src/prompts-anime-v94.js', ['ANIME_V94_ADULT_WORKS']);
+const { ANIME_V95_ADULT_WORKS, ANIME_V95_ROMANCE_WORKS } = load('src/prompts-anime-v95.js', ['ANIME_V95_ADULT_WORKS', 'ANIME_V95_ROMANCE_WORKS']);
+const { ANIME_V96_WORKS, ANIME_V96_ADULT_WORKS } = load('src/prompts-anime-v96.js', ['ANIME_V96_WORKS', 'ANIME_V96_ADULT_WORKS']);
 
 const appSource = read('src/app.js');
 const koreanTable = new Function(`${appSource.match(/const X_CHAR_KOREAN = \{[\s\S]*?\n\};/)[0]}; return X_CHAR_KOREAN;`)();
@@ -188,7 +194,7 @@ const X_CHAR_ALIASES = {
   yor: 'yor-forger', jane: 'jane-doe', n2b: '2b', ai: 'hoshino-ai', hoshino: 'hoshino-blue-archive',
   'aerith-gainsborough': 'aerith', 'jeanne-d-arc': 'jeanne-d-arc-alter',
   raiden: 'raiden-shogun', arle: 'arlecchino', misato: 'katsuragi-misato', tifa: 'tifa-lockhart',
-  fubuki: 'fubuki-one-punch-man', 'shinobu-kocho': 'kochou-shinobu', jeanne: 'jeanne-d-arc-alter'
+  'shinobu-kocho': 'kochou-shinobu', jeanne: 'jeanne-d-arc-alter'
 };
 const xSlug = text => String(text).toLowerCase().replace(/\\/g, '').replace(/\([^)]*\)/g, ' ')
   .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
@@ -231,6 +237,12 @@ for (const work of ANIME_V75_WORKS) for (const card of work.anime ?? []) collect
 for (const work of ANIME_V75_ADULT_WORKS) for (const card of work.anime ?? []) collect(card, work.title);
 for (const work of ANIME_V92_WORKS) for (const card of work.anime ?? []) collect(card, work.title);
 for (const work of ANIME_V92_ADULT_WORKS) for (const card of work.anime ?? []) collect(card, work.title);
+for (const work of ANIME_V93_WORKS) for (const card of work.anime ?? []) collect(card, work.title);
+for (const work of ANIME_V94_ADULT_WORKS) for (const card of work.anime ?? []) collect(card, work.title);
+for (const work of ANIME_V95_ADULT_WORKS) for (const card of work.anime ?? []) collect(card, work.title);
+for (const work of ANIME_V95_ROMANCE_WORKS) for (const card of work.anime ?? []) collect(card, work.title);
+for (const work of ANIME_V96_WORKS) for (const card of work.anime ?? []) collect(card, work.title);
+for (const work of ANIME_V96_ADULT_WORKS) for (const card of work.anime ?? []) collect(card, work.title);
 
 const characters = [...characterMap.values()]
   .map(entry => {

@@ -10096,41 +10096,6 @@ const ANIME_V73_WORKS = [
 ]
   },
   {
-    title: "원펀맨",
-    anime: [
-  {
-    id: "KA-FUBUKIG01",
-    title: "후부키 카라 01 · 실험실 · LoRA 0.5",
-    category: "후부키",
-    shot: "full",
-    ratio: "2:3 (832×1248)",
-    lora: "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
-    tags: [
-      "일반",
-      "카라 애니메",
-      "후부키",
-      "clean lab"
-    ],
-    body: "masterpiece, best quality, very aesthetic, 1girl, solo, fubuki, one punch man, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nSix paces off from just above her brow, tilted down with a 28mm lens, framing from the crown of her head to both shoes and a strip of the sealed floor; the fume hood above fixes the camera height.\n\nAn anime illustration of Fubuki, a composed woman with a narrow oval face, short dark-green hair cut at her jaw, green eyes with a cool lid, and a high black fur collar around her neck. A slim frame with level shoulders. The high black fur collar around her neck is her own signature piece on every card. Her palette stays dark green, black and bone white. 1.2::a narrow oval face, green eyes and a short dark-green cut stay exactly the same::\n\nA long-sleeved shirt in dark green wool, slim trousers in black, sneakers in bone white and a dark green scarf at her neck. She sits with her back to the wall, the near hand rests on a rack of vials, the second hand hangs loose at her side.\n\nHer mouth widens just enough to show teeth, chin juts a little forward, eyes follow the line of the road.\n\nA clean lab of steel benches — a cart of spare parts in the middle of the space. Open air above her carries the frame.\n\nBright light from an open shutter, while wet concrete holds a pale sheen. Black and bone white carry the frame, her hair ribbon catching the light. tasteful non-explicit framing, every garment stays fully in place and opaque.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-  },
-  {
-    id: "KA-FUBUKIG02",
-    title: "후부키 카라 02 · 서버실 · LoRA 0.5",
-    category: "후부키",
-    shot: "upper",
-    ratio: "2:3 (832×1248)",
-    lora: "LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)",
-    tags: [
-      "일반",
-      "카라 애니메",
-      "후부키",
-      "server room"
-    ],
-    body: "masterpiece, best quality, very aesthetic, 1girl, solo, fubuki, one punch man, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.\n\nFrom the far side from knee height, angled up on an 85mm lens; the frame opens on the top of her hair and closes at mid-thigh, above the knee, the raised floor at her boots carrying the lens height.\n\nAn anime illustration of Fubuki, a composed woman with a narrow oval face, short dark-green hair cut at her jaw, green eyes with a cool lid, and a high black fur collar around her neck. A slim frame with level shoulders. The high black fur collar around her neck is her own signature piece on every card. Her palette stays dark green, black and bone white. 1.2::a narrow oval face, green eyes and a short dark-green cut stay exactly the same::\n\nAn open cardigan in bone white wool, a pleated skirt in bone white, ankle boots in dark green and a black scarf at her neck. She steps down onto the lower level, the near hand keeps a coiled cable at her side, the second hand settles on the back of her neck.\n\nHer mouth curves without showing teeth, chin tucks toward her collar, eyes rest on the far wall.\n\nA server aisle of humming racks — a fan turning slowly just past her shoulder. Empty distance sits behind her undisturbed.\n\nFlat overhead light with hard edges, and the rail is polished at the grip. Black and bone white carry the frame, and her lapel catches the light. tasteful non-explicit framing, every garment stays fully in place and opaque.\n\nDazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look."
-  }
-]
-  },
-  {
     title: "아카메가 벌한다",
     anime: [
   {

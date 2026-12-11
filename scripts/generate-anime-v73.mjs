@@ -174,9 +174,6 @@ const CHARACTERS = [
     dna: 'an adult woman with long purple hair, brown eyes, and a silver cross necklace',
     accent: 'her silver cross and the beer can balanced on the counter', tone: 'carefree' },
 
-  { key: 'fubuki', prefix: 'FUBUKI', name: '후부키', en: 'Fubuki', tag: 'fubuki', series: 'one punch man', work: '원펀맨', ko: '후부키',
-    dna: 'a composed woman with short dark-green hair cut at her jaw, green eyes, and a high black fur collar',
-    accent: 'the high collar of her coat and the faint green light around her fingers', tone: 'arrogant' },
   { key: 'esdeath', prefix: 'ESDEATH', name: '에스데스', en: 'Esdeath', tag: 'esdeath', series: 'akame ga kill', work: '아카메가 벌한다', ko: '에스데스',
     dna: 'a tall imperious woman with long pale blue hair, ice-blue eyes, and silver epaulettes',
     accent: 'the thin coat of frost spreading from her palm and the silver epaulettes', tone: 'cruel' },

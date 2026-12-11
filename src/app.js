@@ -185,6 +185,11 @@ mergeAnimeWorks(ADULT_WORK_CATALOG, ANIME_V94_ADULT_WORKS);
 mergeAnimeWorks(ADULT_WORK_CATALOG, ANIME_V95_ADULT_WORKS);
 mergeAnimeWorks(ADULT_WORK_CATALOG, ANIME_V95_ROMANCE_WORKS);
 
+// v96(2026-12-11 세린 부장 지시): 일반 20컷 미만 캐릭터 전수 보강 + 인기 성인 여캐 6명 추가.
+// 일반 보강분은 일반 작품 목록에, 신규 인물의 성인 컷은 성인 작품 목록에만 붙인다.
+mergeAnimeWorks(WORK_CATALOG, ANIME_V96_WORKS);
+mergeAnimeWorks(ADULT_WORK_CATALOG, ANIME_V96_ADULT_WORKS);
+
 // ── 성인 OC(v76) 확장 카드 병합 ─────────────────────────────────────────────
 // 하리 님 지시(2026-12-09): 성인 OC 컷 대량 추가. 루나(@kimhwasu7)가 맡는 12명(세라·린·세나·아오·시온·
 // 민티·베라·노아·이브·노엘·다인·하윤)과 겹치지 않도록 `src/prompts-oc-v76.js`에 신규 OC 7명 + 키라 12컷을
@@ -541,10 +546,12 @@ const X_CHAR_KOREAN = {
   shiroko: "시로코", "hoshino-blue-archive": "호시노 (블루 아카이브)", "misono-mika": "미카", aris: "아리스",
   "asuma-toki": "토키", "hayase-yuuka": "유우카", "tsukatsuki-rio": "리오",
   "souryuu-asuka-langley": "아스카", "ayanami-rei": "레이 아야나미", "katsuragi-misato": "미사토",
-  "fubuki-one-punch-man": "후부키", himeno: "히메노",
+  himeno: "히메노",
   esdeath: "에스데스", "astra-yao": "아스트라 야오", rapi: "라피", modernia: "모더니아",
   scathach: "스카사하", aerith: "에어리스", "aerith-gainsborough": "에어리스", dehya: "데히야",
-  clorinde: "클로린드", jade: "제이드", chisha: "치샤"
+  clorinde: "클로린드", jade: "제이드", chisha: "치샤",
+  yelan: "야란", xianyun: "한운", "ruan-mei": "완매", jingliu: "경류",
+  "tsukishiro-yanagi": "츠키시로 야나기", zani: "젠니"
 };
 
 // 같은 캐릭터가 카드 문법마다 다른 키로 잡히지 않도록(태그 DNA / K2 자연어 DNA / X 신작 접두)
@@ -553,7 +560,7 @@ const X_CHAR_ALIASES = {
   yor: "yor-forger", jane: "jane-doe", n2b: "2b", ai: "hoshino-ai", hoshino: "hoshino-blue-archive",
   "aerith-gainsborough": "aerith", "jeanne-d-arc": "jeanne-d-arc-alter",
   raiden: "raiden-shogun", arle: "arlecchino", misato: "katsuragi-misato", tifa: "tifa-lockhart",
-  fubuki: "fubuki-one-punch-man", "shinobu-kocho": "kochou-shinobu", jeanne: "jeanne-d-arc-alter",
+  "shinobu-kocho": "kochou-shinobu", jeanne: "jeanne-d-arc-alter",
   // 아스나는 작품이 다르다 — 블루 아카이브와 SAO를 한 키로 묶지 않는다(v93).
   asuna: "asuna-blue-archive"
 };
@@ -896,7 +903,8 @@ function renderXGroupHeader(group) {
 let workBrowserCache = { key: "", rows: [] };
 
 function getWorkBrowserRows() {
-  const cacheKey = `${state.style}|${state.adult}`;
+  // 직접 추가한 카드가 생기면 캐시를 버린다(새 작품 칸이 바로 서야 한다).
+  const cacheKey = `${state.style}|${state.adult}|${state.customPrompts.length}`;
   if (workBrowserCache.key === cacheKey) return workBrowserCache.rows;
   const rows = getVisibleWorks().map(work => {
     const cards = work[state.style] ?? [];
@@ -908,6 +916,7 @@ function getWorkBrowserRows() {
       .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label, "ko"));
     return {
       title: work.title,
+      sectionId: workId(work.title),
       entry: workIndexEntry(work.title),
       total: cards.length,
       characters,
@@ -916,8 +925,52 @@ function getWorkBrowserRows() {
       adult: cards.filter(isAdultRated).length
     };
   });
+  // 직접 추가한 카드만 있는 작품(새 작품 등록)도 작품 칸으로 세운다.
+  const known = new Set(rows.map(row => row.sectionId));
+  for (const prompt of state.customPrompts) {
+    if (prompt.style !== state.style || !!prompt.adult !== state.adult) continue;
+    if (known.has(prompt.target)) continue;
+    const cards = getPrompts(state.style, prompt.target);
+    if (!cards.length) continue;
+    const kinds = { original: 0, battle: 0, story: 0, daily: 0 };
+    for (const card of cards) for (const kind of sceneKindsOfCard(card)) kinds[kind] = (kinds[kind] ?? 0) + 1;
+    const title = WORKS_BY_ID[prompt.target]?.title ?? prompt.workTitle ?? prompt.target;
+    rows.push({
+      title,
+      sectionId: prompt.target,
+      entry: workIndexEntry(title),
+      total: cards.length,
+      characters: [],
+      characterCount: 0,
+      kinds,
+      adult: cards.filter(isAdultRated).length,
+      isCustom: true
+    });
+    known.add(prompt.target);
+  }
   workBrowserCache = { key: cacheKey, rows };
   return rows;
+}
+
+// 작품으로 묶이지 않는 `others` 카드(작품 미확인·시험 컷)도 작품 카드 한 칸으로 둔다.
+// v96에서 상단 작품 줄을 없앴으므로, 이 칸이 없으면 그 카드들은 화면에서 갈 곳이 없다.
+function othersWorkRow() {
+  const catalog = state.adult ? ADULT_PROMPT_CATALOG : PROMPT_CATALOG;
+  const cards = catalog?.[state.style]?.others ?? [];
+  if (!cards.length) return null;
+  const kinds = { original: 0, battle: 0, story: 0, daily: 0 };
+  for (const card of cards) for (const kind of sceneKindsOfCard(card)) kinds[kind] = (kinds[kind] ?? 0) + 1;
+  return {
+    title: "Others",
+    sectionId: "others",
+    entry: null,
+    total: cards.length,
+    characters: [],
+    characterCount: 0,
+    kinds,
+    adult: cards.filter(isAdultRated).length,
+    isOthers: true
+  };
 }
 
 function selectWorkChar(key) {
@@ -991,8 +1044,10 @@ function renderWorkBrowser() {
   const grid = document.getElementById("work-browser-grid");
   if (grid) {
     grid.hidden = !state.workGalleryOpen;
-    grid.innerHTML = rows.map(row => {
-      const active = !allView && state.section === workId(row.title);
+    const others = othersWorkRow();
+    const gridRows = others ? [others, ...rows] : rows;
+    grid.innerHTML = gridRows.map(row => {
+      const active = !allView && state.section === row.sectionId;
       const chips = row.characters.filter(character => character.key !== "others").slice(0, 4)
         .map(character => `<span class="rounded bg-surface-950/80 px-1 py-0.5 text-[9.5px] text-slate-400">${escapeHtml(character.label)}</span>`)
         .join("");
@@ -1000,7 +1055,7 @@ function renderWorkBrowser() {
         ? `<span class="rounded bg-surface-950/80 px-1 py-0.5 text-[9.5px] text-slate-500">+${row.characterCount - 4}</span>`
         : "";
       return `
-        <button type="button" data-work-card="${escapeHtml(workId(row.title))}" aria-pressed="${active}" onclick="selectSection('${state.style}', '${escapeHtml(workId(row.title))}')"
+        <button type="button" data-work-card="${escapeHtml(row.sectionId)}" aria-pressed="${active}" onclick="selectSection('${state.style}', '${escapeHtml(row.sectionId)}')"
           class="min-w-0 rounded-xl border px-2.5 py-2 text-left transition ${active ? 'border-indigo-400/70 bg-indigo-600/20' : 'border-white/10 bg-surface-950 hover:border-white/25 hover:bg-surface-850'}">
           <div class="flex items-center justify-between gap-1">
             <span class="rounded bg-surface-900 px-1 py-0.5 text-[9.5px] font-bold ${row.entry?.type === '게임' ? 'text-sky-300' : 'text-fuchsia-300'}">${escapeHtml(row.entry?.type ?? '작품')}</span>
@@ -1632,9 +1687,28 @@ function renderNavigation(sections) {
   if (style === "semireal") {
     targets.push(...state.customModels.map(model => [model.id, model.name]));
   }
+  const actorRow = document.getElementById("nav-actor-row");
+  // v96(2026-12-11 세린 부장 지시): 카라 애니메는 상단 네비게이션에 **화풍 탭만** 둔다.
+  // 작품(상위) → 인물(하위) → 장면/태그는 아래 작품 도감 한 곳에서만 고른다 — 작품 목록이
+  // 상단 줄과 도감 박스에 두 번 나오던 중복을 없앴다.
+  if (style === "anime") {
+    if (actorRow) {
+      actorRow.hidden = true;
+      actorRow.classList.add("hidden");
+    }
+    // 숨긴 줄에 이전 화풍의 작품 버튼이 남지 않게 비운다(화면·스크린리더 모두).
+    document.getElementById("actor-picker")?.replaceChildren();
+    renderPicker("style-picker", styles, style, selectStyle);
+    return;
+  }
+  if (actorRow) {
+    actorRow.hidden = false;
+    actorRow.classList.remove("hidden");
+  }
   if (isWallpaperPage()) actorLabel.textContent = "캐릭터";
   else if (style === "prettyline") actorLabel.textContent = "목록";
-  else actorLabel.textContent = WORK_STYLES.includes(style) ? "작품" : "배우";
+  else if (style === "cinematic") actorLabel.textContent = "작품";
+  else actorLabel.textContent = "배우";
   renderPicker("style-picker", styles, style, selectStyle);
   renderPicker("actor-picker", targets, section, target => selectSection(style, target));
 }
