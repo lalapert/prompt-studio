@@ -1633,7 +1633,7 @@ PR #81 교차검수(93.0/100 FAIL)에서 지적된 항목을 이번 배치에 �
 
 ### 44-7. 교차검수 보완 — v1 FAIL 96.0 → v2 (2026-12-12)
 
-PR #84 1차분(`ab4ebe6`)이 세린 부장 30지표 교차검수에서 **FAIL 96.0/100**(19번 '카드 내부 모순 0건'만 실패)을 받아 보완한 내역입니다. 카드 144장 중 **30장**만 다시 쓰였습니다(2B 24장 + 손댄 6장).
+PR #84 1차분(`ab4ebe6`)이 세린 부장 30지표 교차검수에서 **FAIL 96.0/100**(19번 '카드 내부 모순 0건'만 실패)을 받아 보완한 내역입니다. 카드 144장 중 **33장**만 다시 쓰였습니다(2B 24장 + 손댄 9장).
 
 | 지적 | 원문 → 수정 |
 |---|---|
@@ -1644,5 +1644,5 @@ PR #84 1차분(`ab4ebe6`)이 세린 부장 30지표 교차검수에서 **FAIL 96
 | 같은 유형 추가 발견 (`N2BO08`) | `the blindfold hanging at her throat` → `the blindfold in place with her hair tied back` (정본은 안대가 두 눈을 가린 채 고정) |
 | 소품 일부 소실 + 빛이 그 소품 (`YAEB07`·`YINLINB07`) | accent를 `the remaining charm`·`the rings at her wrist`로 특정 |
 | 반지가 창턱에 놓인 장면 + 빛이 반지 (`YINLINO14`) | `the rings set on the sill` → `the rings still on her wrists` |
-| 전투 의상 파손 표현 | `burned away`(2B·야에 미코) → `scorched`, `half open at the back`(2B) → `dust-grey at the back`, `one glove missing`(제인 도) → `the gloves grey with dust` — 잠금 문구 `every garment stays fully in place and opaque`와 어긋나지 않게 |
+| 전투 의상 파손 표현 | `burned away`(2B·야에 미코) → `scorched`, `half open at the back`(2B) → `dust-grey at the back`, `one glove missing`(제인 도) → `the gloves grey with dust`, `cut away at one hip`(티파) → `torn at one hip`, `right sleeve missing`(2B) → `the repair at the right sleeve`, `torn at one strap`(제인 도) → `torn at the hem`, `caught at one shoulder`(제인 도) → `torn at one shoulder` — 잠금 문구 `every garment stays fully in place and opaque`와 어긋나지 않게 `scorched`·`dust-grey`·`torn at …` 계열로 제한 |
 | 5블록 눈 서술 | 2B 24장 전부 블라인드 너머 시선으로 교체(정본 DNA 모순 제거) |
