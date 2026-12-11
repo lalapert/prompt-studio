@@ -2626,6 +2626,7 @@ const COMIC_ROLE_LABELS = {
   twist: "반전",
   climax: "클라이맥스",
   punchline: "펀치라인",
+  preview: "다음 화 예고",
   page: "본편"
 };
 
@@ -2749,8 +2750,12 @@ function renderComicBoard() {
 
 function comicPanelPreview(card) {
   const panels = card.panels;
-  const blocks = panels.map(panel => `
-    <div class="flex flex-1 items-center justify-center border border-dashed border-slate-500/40 bg-slate-500/10 text-[10px] font-bold text-slate-400" style="min-height:${Math.max(14, Math.round(64 / panels.length))}px">${panel.no}${panel.text ? " ·대사" : panel.ui ? " ·UI" : ""}</div>`).join("");
+  const blocks = panels.map(panel => {
+    const bubbles = comicPanelBubbles(panel);
+    const mark = bubbles.length > 1 ? ` ·대사×${bubbles.length}` : bubbles.length ? " ·대사" : panel.ui ? " ·UI" : "";
+    return `
+    <div class="flex flex-1 items-center justify-center border border-dashed border-slate-500/40 bg-slate-500/10 text-[10px] font-bold text-slate-400" style="min-height:${Math.max(14, Math.round(64 / panels.length))}px">${panel.no}${mark}</div>`;
+  }).join("");
   return `<div class="flex w-[76px] shrink-0 flex-col gap-1 rounded-lg border border-white/10 bg-surface-950/70 p-1" aria-hidden="true">${blocks}</div>`;
 }
 
@@ -2760,11 +2765,14 @@ function renderComicCard(card) {
   const role = COMIC_ROLE_LABELS[card.pageRole] ?? card.pageRole;
   const pairs = comicDialoguePairs(card);
   const lineHtml = pairs.map(pair => {
-    const length = [...pair.en].length;
+    // v97: 2줄 말풍선은 줄 단위 길이로 배지·경고를 본다(굽는 글자 1줄 기준).
+    const lines = pair.en.split("\n");
+    const length = lines.reduce((top, line) => Math.max(top, [...line].length), 0);
     const over = pair.kind === "대사" ? length > COMIC_LIMITS.dialogueEn
       : pair.kind === "UI" ? length > COMIC_LIMITS.uiEn
       : pair.kind === "캡션" ? length > COMIC_LIMITS.captionEn : length > COMIC_LIMITS.sfxEn;
-    return `<li class="flex items-start justify-between gap-2 border-b border-white/5 py-1 last:border-0"><span class="min-w-0 break-words text-slate-200">${escapeHtml(pair.en)}<span class="mt-0.5 block text-[10.5px] leading-snug text-slate-400">${escapeHtml(pair.ko)}</span></span><span class="shrink-0 text-[10px] ${over ? "text-rose-300" : "text-slate-500"}">${pair.kind} ${length}자</span></li>`;
+    const lineTag = lines.length > 1 ? ` · ${lines.length}줄` : "";
+    return `<li class="flex items-start justify-between gap-2 border-b border-white/5 py-1 last:border-0"><span class="min-w-0 break-words text-slate-200">${escapeHtml(pair.en)}<span class="mt-0.5 block text-[10.5px] leading-snug text-slate-400">${escapeHtml(pair.ko)}</span></span><span class="shrink-0 text-[10px] ${over ? "text-rose-300" : "text-slate-500"}">${pair.kind} ${length}자${lineTag}</span></li>`;
   }).join("");
   return `
     <article data-comic-card="${escapeHtml(card.id)}" class="flex flex-col gap-2.5 rounded-2xl border border-white/10 bg-surface-900/70 p-3.5">
@@ -2823,7 +2831,13 @@ function copyComicConti(cardId) {
   const pairs = comicDialoguePairs(card).map(pair => `${pair.en} / ${pair.ko}`).join("\n");
   const panels = card.panels.map(panel => {
     const bits = [`${panel.no}. ${panel.shot}/${panel.angle}`, panel.action, panel.expression];
-    if (panel.bubble) bits.push(`말풍선 ${panel.bubble}${panel.text ? ` · "${panel.text}" (${panel.ko ?? ""})` : ""}`);
+    // v97: 2말풍선 컷은 말풍선마다 한 줄씩 남긴다(`02-07`·`04-02`·`05-03`).
+    for (const bubble of comicPanelBubbles(panel)) {
+      // 2줄 대사는 콘티 한 줄 안에서 ` / `로 이어 적는다(줄바꿈이 콘티 줄을 끊지 않게).
+      const en = String(bubble.text ?? "").replace(/\n/g, " / ");
+      const ko = String(bubble.ko ?? "").replace(/\n/g, " / ");
+      bits.push(`말풍선 ${bubble.position}${en ? ` · "${en}" (${ko})` : ""}`);
+    }
     if (panel.ui) bits.push(`UI ${panel.ui.position} · ${panel.ui.lines.join(" / ")} (${(panel.ui.ko ?? []).join(" / ")})`);
     if (panel.caption) bits.push(`캡션 ${panel.caption.position} · ${panel.caption.lines.join(" / ")} (${(panel.caption.ko ?? []).join(" / ")})`);
     if (panel.sfx) bits.push(`효과음 ${panel.sfx.position} · ${panel.sfx.text} (${panel.sfx.ko ?? ""})`);
