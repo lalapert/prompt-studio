@@ -1081,11 +1081,11 @@ export const IDENTITY = {
   zani: {
     en: 'Zani',
     work: 'Wuthering Waves',
-    identity: 'a tall woman with pale skin and an oval face, a heavy fringe over long white hair, dark red eyes with slitted pupils, a beauty mark under her right eye, black ram-like horns above her brow, and a black leather harness across her chest',
+    identity: 'a tall woman with pale skin and an oval face, a heavy fringe over long white hair, dark red eyes with slitted pupils, a beauty mark under her right eye, black ram-like horns above her brow, and black leather chest straps across her collarbone',
     figure: 'A tall strong frame with long limbs',
     palette: ['white', 'black', 'crimson'],
     fabric: 'leather',
-    signature: 'the black leather harness across her chest',
+    signature: 'the black leather chest straps across her collarbone',
     lock: 'an oval pale face, slitted dark red eyes and black ram-like horns',
     style: 'tech'
   },

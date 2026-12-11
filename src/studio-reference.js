@@ -244,7 +244,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "젠니",
     "work": "명조: 워더링 웨이브",
     "kind": "자연어 묘사",
-    "dna": "a tall woman with pale skin and an oval face, a heavy fringe over long white hair, dark red eyes with slitted pupils, a beauty mark under her right eye, black ram-like horns above her brow, and a black leather harness across her chest",
+    "dna": "a tall woman with pale skin and an oval face, a heavy fringe over long white hair, dark red eyes with slitted pupils, a beauty mark under her right eye, black ram-like horns above her brow, and black leather chest straps across her collarbone",
     "cards": 30
   },
   {
