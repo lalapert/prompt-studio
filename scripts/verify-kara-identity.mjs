@@ -1,117 +1,166 @@
-// 카라 애니메 캐릭터 외형 강화(v91) 검증 — 2026-12-10.
+// 카라 애니메 캐릭터 외형 강화 검증 (v98, 2026-12-11 전수 재검수).
 //
-// 성민 님 지적(세린 부전달): 「카라2 애니메 캐릭터 테스트 중 얼굴이나 의상·소품이 간혹
-// 이상하게 나오는 현상」. v91은 ⑴ 얼굴형·눈·헤어·표식을 담은 정본 DNA ⑵ 1.2:: 가드 블록
-// ⑶ 시그니처 3색 안에서만 조립하는 의상 ⑷ 목선·가슴 가드 전면 폐지 ⑸ 소녀·미성년 일상
-// 패션 선 정리를 한 번에 넣었다. 이 스크립트는 그 다섯 가지를 전수로 다시 확인한다.
+// v91이 만든 다섯 가지(정본 DNA · 1.2:: 가드 · 시그니처 3색 · 목선 가드 폐지 · 미성년 일상 선)를
+// 그대로 확인하면서, v98에서 강화한 두 가지를 더 본다.
+//   ⑥ 카드 헤더의 작품명이 정본 `work`와 같은가 — 작품명 앵커
+//      (v96까지 카드 51장은 작품 자리에 `long chestnut-orange hair` 같은 머리 묘사가 들어가
+//       작품 앵커가 아예 없었다.)
+//   ⑦ 정본 묘사가 다섯 앵커를 다 갖췄는가 — 눈색/동공 · 앞머리 · 헤어 실루엣 · 고유 장식
+//      (2B처럼 원작이 눈을 가리는 캐릭터는 blindfold가 눈 앵커를 대신한다)
 //
-// 사용: node scripts/verify-kara-identity.mjs       (위반이 있으면 exit 1)
-//       node scripts/verify-kara-identity.mjs --json (요약만 JSON으로)
+// 검사 범위도 v91의 v73·v75·v92·v95에서 v73~v96 전체(색연필선화에서 옮긴 CL-* 20장 포함)로 넓혔다.
+//
+// 사용: node scripts/verify-kara-identity.mjs          (위반이 있으면 exit 1)
+//       node scripts/verify-kara-identity.mjs --json   (요약만 JSON으로)
 import { readFileSync } from 'node:fs';
-import { IDENTITY, MINOR_KEYS, dnaSentence, guardSentence } from './data/anime-identity.mjs';
+import {
+  IDENTITY, MINOR_KEYS, dnaSentence, guardSentence, identityKeyOfTag, slugName
+} from './data/anime-identity.mjs';
 
 const root = new URL('../', import.meta.url);
 const read = file => readFileSync(new URL(file, root), 'utf8');
-const load = (file, names) => new Function(`${read(file)}; return { ${names.join(', ')} };`)();
+const load = (file, names) => new Function(`${read(`src/${file}`)}; return { ${names.join(', ')} };`)();
 
-const { ANIME_V73_WORKS, ANIME_V73_ADULT_WORKS } = load('src/prompts-anime-v73.js', ['ANIME_V73_WORKS', 'ANIME_V73_ADULT_WORKS']);
-const { ANIME_V75_WORKS, ANIME_V75_ADULT_WORKS } = load('src/prompts-anime-v75.js', ['ANIME_V75_WORKS', 'ANIME_V75_ADULT_WORKS']);
-const { ANIME_V92_WORKS, ANIME_V92_ADULT_WORKS } = load('src/prompts-anime-v92.js', ['ANIME_V92_WORKS', 'ANIME_V92_ADULT_WORKS']);
-const { ANIME_V95_ADULT_WORKS, ANIME_V95_ROMANCE_WORKS } = load('src/prompts-anime-v95.js', ['ANIME_V95_ADULT_WORKS', 'ANIME_V95_ROMANCE_WORKS']);
+const CARD_FILES = [
+  ['prompts-anime-v73.js', ['ANIME_V73_WORKS', 'ANIME_V73_ADULT_WORKS']],
+  ['prompts-anime-v75.js', ['ANIME_V75_WORKS', 'ANIME_V75_ADULT_WORKS']],
+  ['prompts-anime-v92.js', ['ANIME_V92_WORKS', 'ANIME_V92_ADULT_WORKS']],
+  ['prompts-anime-v93.js', ['ANIME_V93_WORKS']],
+  ['prompts-anime-v94.js', ['ANIME_V94_ADULT_WORKS']],
+  ['prompts-anime-v95.js', ['ANIME_V95_ADULT_WORKS', 'ANIME_V95_ROMANCE_WORKS']],
+  ['prompts-anime-v96.js', ['ANIME_V96_WORKS', 'ANIME_V96_ADULT_WORKS']]
+];
 
-const cards = [
-  ...ANIME_V73_WORKS.flatMap(work => work.anime),
-  ...ANIME_V73_ADULT_WORKS.flatMap(work => work.anime),
-  ...ANIME_V75_ADULT_WORKS.flatMap(work => work.anime),
-  ...ANIME_V92_WORKS.flatMap(work => work.anime),
-  ...ANIME_V92_ADULT_WORKS.flatMap(work => work.anime),
-  ...ANIME_V95_ADULT_WORKS.flatMap(work => work.anime),
-  ...ANIME_V95_ROMANCE_WORKS.flatMap(work => work.anime)
-].filter(card => /^KA-/.test(card.id));
+const cards = [];
+for (const [file, names] of CARD_FILES) {
+  const bundle = load(file, names);
+  for (const name of names) for (const work of bundle[name] ?? []) for (const card of work.anime ?? []) cards.push(card);
+}
 
-const violations = [];
-const push = (id, reason) => violations.push({ id, reason });
-
-/** 카드 머리 태그 → 정본 표 key. */
-const TAG_KEYS = {
-  'raiden shogun': 'raiden-shogun', 'hoshimi miyabi': 'hoshimi-miyabi', 'jane doe': 'jane-doe',
-  'burnice white': 'burnice-white', 'evelyn chevalier': 'evelyn-chevalier', 'astra yao': 'astra-yao',
-  'the shorekeeper': 'the-shorekeeper', 'yor forger': 'yor-forger', "jeanne d'arc (alter)": 'jeanne-d-arc',
-  'katsuragi misato': 'katsuragi-misato', 'tifa lockhart': 'tifa-lockhart', 'aerith gainsborough': 'aerith',
-  'kusanagi motoko': 'kusanagi-motoko', 'faye valentine': 'faye-valentine', '2b': '2b', ubel: 'ubel',
-  'shinobu kocho': 'shinobu-kocho', 'kochou shinobu': 'kochou-shinobu', 'kanroji mitsuri': 'kanroji-mitsuri',
-  'ayanami rei': 'ayanami-rei', 'souryuu asuka langley': 'souryuu-asuka-langley', 'violet evergarden': 'violet-evergarden',
-  'kurokawa akane': 'kurokawa-akane', 'hoshino ai': 'hoshino-ai', 'mikasa ackerman': 'mikasa-ackerman',
-  'asuma toki': 'asuma-toki', 'misono mika': 'misono-mika', 'hayase yuuka': 'hayase-yuuka',
-  'tsukatsuki rio': 'tsukatsuki-rio', 'gotoh hitori': 'gotoh-hitori', 'nishikigi chisato': 'nishikigi-chisato',
-  "zen'in maki": 'zen-in-maki', 'kugisaki nobara': 'kugisaki-nobara', 'niijima makoto': 'niijima-makoto',
-  'artoria pendragon': 'artoria-pendragon', 'kitagawa marin': 'kitagawa-marin', 'hu tao': 'hu-tao',
-  'ellen joe': 'ellen-joe', 'zero two': 'zero-two'
-};
-const keyOf = body => {
-  // v95: 2인 로맨스 컷은 `1boy, 1girl, hetero, <태그>,` 헤더를 쓴다.
-  const tag = body.match(/1girl, solo, ([^,]+)/) ?? body.match(/1boy, 1girl, hetero, ([^,]+)/);
-  const raw = (tag ? tag[1] : '').toLowerCase().replace(/\\/g, '');
-  return TAG_KEYS[raw] ?? raw.replace(/\s+/g, '-');
+const headerOf = body => {
+  const found = body.match(/1boy, 1girl, hetero, ([^,]+), ([^,]+),/) ??
+    body.match(/1boy, 1girl, ([^,]+), ([^,]+),/) ??
+    body.match(/1girl, solo, ([^,]+), ([^,]+),/) ?? body.match(/1girl, solo, ([^,]+),/);
+  const clean = value => String(value ?? '').replace(/\\/g, '').replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s+/g, ' ').trim();
+  return { tag: clean(found?.[1]), rawTag: String(found?.[1] ?? '').replace(/\\/g, '').trim(), series: clean(found?.[2]) };
 };
 
 const GUARD_TEXT = /modest neckline|chest fully covered|no visible cleavage|closed high neckline|high neckline|buttoned below the chest|high-coverage|fully buttoned/i;
 const OVER_WRAPPED = /\b(?:fully buttoned|buttoned to the collar|full-coverage|opaque camisole)\b/i;
 const SEXUAL_MINOR = /\b(?:voluptuous|large bust|heavy bust|bust line|cleavage|lingerie)\b/i;
-const EVERYDAY = /\b(?:sleeveless|off-shoulder|cropped|tank top|choker|shorts|skirt|tee|cardigan|jeans|sneakers|ribbon|tunic|vest|bodice|blouse|shirt|dress|robe|boots|sweater|hoodie|top|trousers)\b/i;
+// 원작 재현 컷(v93)은 교복·하오리 같은 원작 의상이 일상복 자리에 온다. 그 어휘도 정상으로 본다.
+const EVERYDAY = /\b(?:sleeveless|off-shoulder|cropped|tank top|choker|shorts|skirt|tee|cardigan|jeans|sneakers|ribbon|tunic|vest|bodice|blouse|shirt|dress|robe|boots|sweater|hoodie|top|trousers|uniform|haori|kimono|jacket|coat|apron|cloak|jumper|sailor collar)\b/i;
+const HAIR_SERIES = /\b(?:hair|eyes|bob|ponytail|braid|bangs|fringe)\b/i;
 
+// ── 정본 표 검사 ─────────────────────────────────────────────────────────────
+const words = text => ` ${String(text).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()} `;
+const hasAny = (text, list) => {
+  const padded = words(text);
+  return list.some(word => padded.includes(` ${word} `));
+};
+const EYE_COLOURS = ['amethyst', 'violet', 'purple', 'magenta', 'crimson', 'red', 'ruby', 'scarlet', 'amber', 'gold',
+  'golden', 'yellow', 'emerald', 'green', 'jade', 'mint', 'teal', 'aquamarine', 'cyan', 'ice blue', 'pale blue',
+  'sky blue', 'blue', 'navy', 'indigo', 'pink', 'rose', 'brown', 'hazel', 'grey', 'gray', 'silver', 'white', 'orange',
+  'aqua', 'chestnut'];
+const EYE_PUPILS = ['pupil', 'pupils', 'ringed', 'slit', 'slits', 'slitted', 'star shaped', 'cross shaped',
+  'flower shaped', 'half lidded', 'half open', 'half closed', 'upper lid', 'upper lids', 'calm lid', 'calm lids',
+  'level lid', 'level lids', 'still lid', 'still lids', 'soft lid', 'soft lids', 'gentle lid', 'gentle lids',
+  'cold lid', 'cold lids', 'cruel lid', 'cruel lids', 'warm lid', 'warm lids', 'flat lid', 'flat lids', 'heavy lid',
+  'heavy lids', 'eyelid', 'eyelids', 'lid', 'lids', 'lashes'];
+const BANGS = ['bangs', 'fringe', 'forelock'];
+const SILHOUETTES = ['long', 'short', 'chin length', 'shoulder length', 'to the waist', 'past her waist',
+  'to her shoulders', 'waist', 'bob', 'twintail', 'twintails', 'ponytail', 'braid', 'braided', 'bun', 'buns', 'curl',
+  'curls', 'wave', 'waves', 'straight', 'flip', 'updo', 'half up', 'gathered', 'tied', 'wound'];
+const ORNAMENTS = ['ear', 'ears', 'horn', 'horns', 'halo', 'halos', 'mask', 'masks', 'glasses', 'sunglasses',
+  'headpiece', 'headpieces', 'crown', 'crowns', 'hat', 'hats', 'veil', 'veils', 'feather', 'feathers', 'butterfly',
+  'butterflies', 'camellia', 'plum blossom', 'plum blossoms', 'fox', 'tail', 'tails', 'wing', 'wings', 'hairpin',
+  'hairpins', 'pin', 'pins', 'ornament', 'ornaments', 'hairband', 'hairbands', 'headband', 'headbands', 'hairclip',
+  'hairclips', 'clip', 'clips', 'epaulette', 'epaulettes', 'harness', 'port', 'headset', 'sash', 'brooch', 'brooches',
+  'tassel', 'tassels', 'ring', 'rings', 'ribbon', 'ribbons', 'cord', 'cords', 'plate', 'plates', 'charm', 'charms',
+  'cape', 'capes', 'capelet', 'coat', 'choker', 'chokers', 'earring', 'earrings', 'chain', 'chains', 'pendant',
+  'pendants', 'scarf', 'scarfs', 'scarves', 'freckle', 'freckles', 'mole', 'moles', 'beauty mark', 'beauty marks',
+  'scar', 'scars', 'tooth', 'teeth', 'glove', 'gloves', 'mark', 'marks'];
+
+const violations = [];
+const push = (id, reason) => violations.push({ id, reason });
+
+for (const [key, entry] of Object.entries(IDENTITY)) {
+  if (!entry.work) push(key, '정본 작품명 누락');
+  if (!entry.en) push(key, '정본 영문명 누락');
+  const identity = String(entry.identity ?? '');
+  const eyeSentence = identity.split(/(?<=[.!?])\s+/).find(part => hasAny(part, ['eyes', 'eye'])) ?? identity;
+  const hairSentence = identity.split(/(?<=[.!?])\s+/).find(part => hasAny(part, ['hair'])) ?? identity;
+  const blindfold = hasAny(identity, ['blindfold']);
+  if (!hasAny(eyeSentence, EYE_COLOURS) && !blindfold) push(key, '정본 눈색 누락');
+  if (!hasAny(eyeSentence, EYE_PUPILS) && !blindfold) push(key, '정본 동공·눈꺼풀 묘사 누락');
+  if (!hasAny(identity, BANGS)) push(key, '정본 앞머리 누락');
+  if (!hasAny(hairSentence, SILHOUETTES)) push(key, '정본 헤어 실루엣 누락');
+  if (!hasAny(identity, ORNAMENTS)) push(key, '정본 고유 장식 누락');
+  if (!/^(?:the|a|an) /.test(entry.signature)) push(key, '시그니처 소품 관사');
+  if (!entry.palette?.length || entry.palette.length !== 3) push(key, '시그니처 3색 아님');
+}
+
+// ── 카드 검사 ────────────────────────────────────────────────────────────────
 const byKey = new Map();
-const seenKeys = new Set();
 let guardHits = 0;
 let overWrapped = 0;
-
 for (const card of cards) {
-  const key = keyOf(card.body);
-  seenKeys.add(key);
+  if (!/^KA-|^CL-/.test(card.id)) continue;
+  const { tag, rawTag, series } = headerOf(card.body);
+  const key = identityKeyOfTag(rawTag || tag, series);
   const entry = IDENTITY[key];
   if (!entry) { push(card.id, `정본 아이덴티티 없음(${key})`); continue; }
+  if (!byKey.has(key)) byKey.set(key, 0);
+  byKey.set(key, byKey.get(key) + 1);
+
   const blocks = card.body.split('\n\n');
-  // v73은 8블록 고정. v75는 프레이밍 문장을 두 문단으로 나눠 9블록인 카드가 있다(기존 구조 유지).
   const expectedBlocks = card.id.startsWith('KA-V75-') ? [8, 9] : [8];
   if (!expectedBlocks.includes(blocks.length)) push(card.id, `8블록 아님(${blocks.length})`);
   const dna = blocks.find(block => block.includes('An anime illustration of '));
   if (!dna) { push(card.id, 'DNA 블록 없음'); continue; }
-  if (dna.split(dnaSentence(entry)).length !== 2) push(card.id, '정본 DNA 문장 불일치 또는 중복');
-  if (dna.split(guardSentence(entry)).length !== 2) push(card.id, '가드 블록 불일치 또는 중복');
-  if (!dna.includes(`Her palette stays ${entry.palette[0]}, ${entry.palette[1]} and ${entry.palette[2]}.`)) push(card.id, '시그니처 3색 문장 누락');
+  const expectedDna = `${dnaSentence(entry)} ${guardSentence(entry)}`;
+  if (dna !== expectedDna) push(card.id, '정본 DNA·가드 블록 불일치');
   if ((dna.match(/1\.\d+::/g) ?? []).length !== 1) push(card.id, 'Krea2 강조 문법 1회 아님');
-  if (/\bface\b/.test(entry.identity) === false) push(card.id, '얼굴형 누락');
-  if (!/\beyes?\b/.test(entry.identity)) push(card.id, '눈 묘사 누락');
-  if (!/\bhair\b/.test(entry.identity)) push(card.id, '헤어 묘사 누락');
+  if (!dna.includes(`Her palette stays ${entry.palette[0]}, ${entry.palette[1]} and ${entry.palette[2]}.`)) push(card.id, '시그니처 3색 문장 누락');
+
+  // ⑥ 작품명 앵커 — 헤더 작품 표기가 정본 work와 같아야 한다.
+  if (!series || HAIR_SERIES.test(series)) push(card.id, `헤더 작품명 누락(${series || '없음'})`);
+  else if (series.toLowerCase() !== entry.work.toLowerCase()) push(card.id, `헤더 작품명 불일치(${series})`);
+  // ⑦ 캐릭터 고유 영문명 — DNA 이름과 태그가 같은 인물을 가리켜야 한다.
+  const dnaName = dna.match(/An anime illustration of ([^,]+),/)?.[1] ?? '';
+  if (dnaName !== entry.en) push(card.id, `DNA 이름 불일치(${dnaName})`);
+  const tagSlug = slugName(tag);
+  const canon = slugName(entry.en);
+  const canonWords = new Set(canon.split('-').filter(Boolean));
+  const shared = tagSlug.split('-').filter(word => canonWords.has(word)).length;
+  if (!(tagSlug === canon || canon.startsWith(tagSlug) || tagSlug.startsWith(canon) || shared >= 2)) {
+    push(card.id, `태그 불일치(${tag})`);
+  }
+
   if (GUARD_TEXT.test(card.body) && !/a navy silk dress with a high neckline|wedding gown with a high neckline/.test(card.body)) {
     guardHits += 1;
     push(card.id, '목선·가슴 가드 잔존');
   }
   if (MINOR_KEYS.has(key)) {
-    const outfit = blocks[3] ?? '';
+    // CL-*(색연필선화에서 옮긴 20장)와 v93 원작 컷은 의상 블록 번호가 3이 아니다.
+    // 카메라·배경 문장에 옷 이름이 섞이지 않도록 DNA 블록만 빼고 전 블록에서 본다.
+    const outfit = blocks.filter((block, index) => index > 0 && block !== dna).join(' ');
     if (OVER_WRAPPED.test(outfit)) { overWrapped += 1; push(card.id, '미성년 과잉 가림 의상'); }
     if (SEXUAL_MINOR.test(card.body)) push(card.id, '미성년 성적 묘사');
     if (!EVERYDAY.test(outfit)) push(card.id, '미성년 일상 패션 어휘 누락');
   }
-  const bucket = byKey.get(key) ?? { cards: 0, general: 0 };
-  bucket.cards += 1;
-  if (card.tags.some(tag => /^L[4-6]$/.test(tag))) bucket.general += 0;
-  byKey.set(key, bucket);
 }
 
 const summary = {
   ok: violations.length === 0,
-  cards: cards.length,
-  charactersWithCards: seenKeys.size,
+  cards: cards.filter(card => /^KA-|^CL-/.test(card.id)).length,
+  charactersWithCards: byKey.size,
   identityTable: Object.keys(IDENTITY).length,
+  cardsWithoutIdentity: Object.keys(IDENTITY).filter(key => !byKey.has(key)),
   guardHits,
   overWrappedMinorOutfits: overWrapped,
   violations: violations.length
 };
 
-if (process.argv.includes('--json')) {
-  console.log(JSON.stringify({ ...summary, first: violations.slice(0, 25) }, null, 2));
-} else {
-  console.log(JSON.stringify({ ...summary, first: violations.slice(0, 25) }, null, 2));
-}
+console.log(JSON.stringify({ ...summary, first: violations.slice(0, 25) }, null, 2));
 if (!summary.ok) process.exitCode = 1;

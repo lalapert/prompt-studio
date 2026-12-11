@@ -2896,7 +2896,7 @@ test('색연필선화에 있던 애니·게임 캐릭터 4명 20장은 카라 �
   assert.deepEqual(moved.map(card => card.id.replace(/\d+$/, '')).reduce((acc, key) => (acc.includes(key) ? acc : [...acc, key]), []),
     ['CL-MK', 'CL-RZ', 'CL-JD', 'CL-SK']);
   for (const card of moved) {
-    assert.match(card.body, /^masterpiece, best quality, very aesthetic, (?:1girl, solo, [^,]+, [^,]+, )?anime illustration of /, card.id);
+    assert.match(card.body, /^masterpiece, best quality, very aesthetic, (?:1girl, solo, [^,]+, [^,]+, )?An anime illustration of /, card.id);
     assert.match(card.body, /top-tier 2D anime illustration/, card.id);
     assert.match(card.body, /tasteful non-explicit framing, every garment stays fully in place and opaque\./, card.id);
     assert.doesNotMatch(card.body, NECK_GUARD, `${card.id} 폐지된 목선 가드 없음`);
@@ -3072,7 +3072,7 @@ test('캐릭터 DNA는 직업명 없이 단발 길이를 못 박는다', async (
     .filter(card => card.id.startsWith('CL-JD') || card.tags.includes('제인 도'));
   assert.ok(janeCards.length > 0, '카라 애니메 제인 도 카드가 있어야 한다');
   for (const card of janeCards) {
-    assert.match(card.body, /chin-length ash-pink hair ending at her jaw, no long ponytail, no trailing hair ribbons/, card.id);
+    assert.match(card.body, /soft fringe over chin-length ash-pink hair ending at her jaw/, card.id);
   }
 
   const rules = await readFile(new URL('../PROMPT_WRITING_RULES.md', import.meta.url), 'utf8');
@@ -7751,4 +7751,97 @@ test('v96 보완 — 상단 집계에 Others 컷이 들어가고, 빈 `작품` �
   assert.equal(await page.locator('#nav-x-work-row').isVisible(), true, 'X 업로드에서는 작품 줄이 보인다');
   assert.ok(await page.locator('#x-work-picker button').count() > 1, '작품 버튼');
   assert.deepEqual(errors, []);
+});
+
+// ─────────────────────────────────────────────────────────────────────────────
+// v98 (2026-12-11 성민 님 지시 → 세린 부장) — 애니·게임 캐릭터 정본 DNA 전수 재검수
+// 카드마다 DNA가 흔들리지 않도록 다섯 앵커(작품명 · 고유 영문명 · 눈색/동공 · 앞머리/헤어
+// 실루엣 · 고유 장식)를 정본 표에서 강제하고, 카드 헤더의 작품 표기가 정본 work와 같은지 본다.
+// ─────────────────────────────────────────────────────────────────────────────
+test('카라 애니메 정본 DNA 88명은 다섯 앵커를 갖추고, 카드 DNA·작품명이 정본과 같다 (v98)', async () => {
+  const files = await readdir(dist);
+  const loadRaw = async (prefix, names) => {
+    const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
+    assert.ok(name, `${prefix} 번들이 있어야 한다`);
+    const source = await readFile(new URL(name, dist), 'utf8');
+    return evalModule(source + `; return { ${names.join(', ')} };`, true)();
+  };
+  const identity = await import('../scripts/data/anime-identity.mjs');
+  const bundles = await Promise.all([
+    loadRaw('prompts-anime-v73.', ['ANIME_V73_WORKS', 'ANIME_V73_ADULT_WORKS']),
+    loadRaw('prompts-anime-v75.', ['ANIME_V75_WORKS', 'ANIME_V75_ADULT_WORKS']),
+    loadRaw('prompts-anime-v92.', ['ANIME_V92_WORKS', 'ANIME_V92_ADULT_WORKS']),
+    loadRaw('prompts-anime-v93.', ['ANIME_V93_WORKS']),
+    loadRaw('prompts-anime-v94.', ['ANIME_V94_ADULT_WORKS']),
+    loadRaw('prompts-anime-v95.', ['ANIME_V95_ADULT_WORKS', 'ANIME_V95_ROMANCE_WORKS']),
+    loadRaw('prompts-anime-v96.', ['ANIME_V96_WORKS', 'ANIME_V96_ADULT_WORKS'])
+  ]);
+  const cards = bundles.flatMap(bundle => Object.values(bundle).flatMap(works => works.flatMap(work => work.anime ?? [])))
+    .filter(card => /^KA-|^CL-/.test(card.id));
+  assert.equal(cards.length, 1926, '카라 애니메 1,926장');
+
+  const words = text => ` ${String(text).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()} `;
+  const hasAny = (text, list) => {
+    const padded = words(text);
+    return list.some(word => padded.includes(` ${word} `));
+  };
+  const COLOURS = ['amethyst', 'violet', 'purple', 'magenta', 'crimson', 'red', 'ruby', 'scarlet', 'amber', 'gold',
+    'golden', 'yellow', 'emerald', 'green', 'jade', 'mint', 'teal', 'aquamarine', 'cyan', 'ice blue', 'pale blue',
+    'sky blue', 'blue', 'navy', 'indigo', 'pink', 'rose', 'brown', 'hazel', 'grey', 'gray', 'silver', 'white',
+    'orange', 'aqua', 'chestnut'];
+  const PUPILS = ['pupil', 'pupils', 'ringed', 'slit', 'slits', 'slitted', 'star shaped', 'cross shaped',
+    'flower shaped', 'half lidded', 'half open', 'half closed', 'lid', 'lids', 'eyelid', 'eyelids', 'lashes'];
+  const BANGS = ['bangs', 'fringe', 'forelock'];
+  const SHAPES = ['long', 'short', 'chin length', 'shoulder length', 'to the waist', 'past her waist',
+    'to her shoulders', 'waist', 'bob', 'twintail', 'twintails', 'ponytail', 'braid', 'braided', 'bun', 'buns',
+    'curl', 'curls', 'wave', 'waves', 'straight', 'flip', 'updo', 'half up', 'gathered', 'tied', 'wound'];
+  const ORNAMENTS = ['ear', 'ears', 'horn', 'horns', 'halo', 'halos', 'mask', 'masks', 'glasses', 'sunglasses',
+    'headpiece', 'headpieces', 'crown', 'crowns', 'hat', 'hats', 'veil', 'veils', 'feather', 'feathers', 'butterfly',
+    'butterflies', 'camellia', 'plum blossom', 'plum blossoms', 'fox', 'tail', 'tails', 'wing', 'wings', 'hairpin',
+    'hairpins', 'pin', 'pins', 'ornament', 'ornaments', 'hairband', 'hairbands', 'headband', 'headbands', 'hairclip',
+    'hairclips', 'clip', 'clips', 'epaulette', 'epaulettes', 'harness', 'port', 'headset', 'sash', 'brooch',
+    'brooches', 'tassel', 'tassels', 'ring', 'rings', 'ribbon', 'ribbons', 'cord', 'cords', 'plate', 'plates',
+    'charm', 'charms', 'cape', 'capes', 'capelet', 'coat', 'choker', 'chokers', 'earring', 'earrings', 'chain',
+    'chains', 'pendant', 'pendants', 'scarf', 'scarfs', 'scarves', 'freckle', 'freckles', 'mole', 'moles',
+    'beauty mark', 'beauty marks', 'scar', 'scars', 'tooth', 'teeth', 'glove', 'gloves', 'mark', 'marks'];
+
+  assert.equal(Object.keys(identity.IDENTITY).length, 88, '정본 표 88명');
+  for (const [key, entry] of Object.entries(identity.IDENTITY)) {
+    assert.ok(entry.work && entry.en, `${key} 작품명·영문명`);
+    const text = String(entry.identity);
+    const eye = text.split(/(?<=[.!?])\s+/).find(part => hasAny(part, ['eyes', 'eye'])) ?? text;
+    const hair = text.split(/(?<=[.!?])\s+/).find(part => hasAny(part, ['hair'])) ?? text;
+    const blindfold = hasAny(text, ['blindfold']);
+    assert.ok(hasAny(eye, COLOURS) || blindfold, `${key} 눈색`);
+    assert.ok(hasAny(eye, PUPILS) || blindfold, `${key} 동공·눈꺼풀`);
+    assert.ok(hasAny(text, BANGS), `${key} 앞머리`);
+    assert.ok(hasAny(hair, SHAPES), `${key} 헤어 실루엣`);
+    assert.ok(hasAny(text, ORNAMENTS), `${key} 고유 장식`);
+  }
+
+  const headerOf = body => {
+    const found = body.match(/1boy, 1girl, hetero, ([^,]+), ([^,]+),/) ??
+      body.match(/1boy, 1girl, ([^,]+), ([^,]+),/) ??
+      body.match(/1girl, solo, ([^,]+), ([^,]+),/) ?? body.match(/1girl, solo, ([^,]+),/);
+    const clean = value => String(value ?? '').replace(/\\/g, '').replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s+/g, ' ').trim();
+    return { tag: clean(found?.[1]), rawTag: String(found?.[1] ?? '').replace(/\\/g, '').trim(), series: clean(found?.[2]) };
+  };
+  let headerFixes = 0;
+  let hairSeries = 0;
+  for (const card of cards) {
+    const { tag, rawTag, series } = headerOf(card.body);
+    const key = identity.identityKeyOfTag(rawTag || tag, series);
+    const entry = identity.IDENTITY[key];
+    assert.ok(entry, `${card.id} 정본(${key})`);
+    assert.equal(series.toLowerCase(), entry.work.toLowerCase(), `${card.id} 헤더 작품명`);
+    if (/hair|eyes|bob|ponytail|braid|bangs|fringe/i.test(series)) hairSeries += 1;
+    const blocks = card.body.split('\n\n');
+    const dna = blocks.find(block => block.includes('An anime illustration of '));
+    assert.ok(dna, `${card.id} DNA 블록`);
+    assert.equal(dna, `${identity.dnaSentence(entry)} ${identity.guardSentence(entry)}`, `${card.id} 정본 DNA·가드`);
+    assert.equal((dna.match(/1\.\d+::/g) ?? []).length, 1, `${card.id} Krea2 강조 1회`);
+    if (series !== entry.work.toLowerCase()) headerFixes += 1;
+  }
+  assert.equal(hairSeries, 0, '헤더 작품 자리에 머리 묘사 0장');
+  assert.equal(headerFixes, 0, '헤더 작품명 불일치 0장');
 });

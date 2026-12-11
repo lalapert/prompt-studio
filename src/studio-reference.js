@@ -132,7 +132,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "쿠사나기 모토코",
     "work": "공각기동대",
     "kind": "자연어 묘사",
-    "dna": "a cool woman with a narrow face and flat cheekbones, short dark indigo hair cut in a blunt bob, crimson-violet eyes with a still lid, and a cable port at the back of her neck",
+    "dna": "a cool woman with a narrow face and flat cheekbones, a straight fringe over short dark indigo hair cut in a blunt bob, crimson-violet eyes with a still lid, and a cable port at the back of her neck",
     "cards": 25
   },
   {
@@ -140,7 +140,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "칸로지 미츠리",
     "work": "귀멸의 칼날",
     "kind": "자연어 묘사",
-    "dna": "a cheerful young woman with a soft round face, braided pink hair tipped green hanging over both shoulders, bright green eyes with an open curve, and a small mole under one eye",
+    "dna": "a cheerful young woman with a soft round face, a soft fringe over braided pink hair tipped green hanging over both shoulders, bright green eyes with a cheerful upper lid and a small mole under one eye, and the green-tipped braid falling over one shoulder",
     "cards": 15
   },
   {
@@ -148,7 +148,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "코쵸우 시노부",
     "work": "귀멸의 칼날",
     "kind": "자연어 묘사",
-    "dna": "a small composed young woman with a round face and pointed chin, black hair fading to purple at the tips gathered at her nape, violet eyes that curve up at the corners, and a butterfly hair ornament at the back of her head",
+    "dna": "a small composed young woman with a round face and pointed chin, a soft fringe over black hair fading to purple at the tips and gathered at her nape, violet eyes with curved lids that smile at the corners, and a butterfly hair ornament at the back of her head",
     "cards": 34
   },
   {
@@ -156,7 +156,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "키타가와 마린",
     "work": "그 비스크 돌은 사랑을 한다",
     "kind": "자연어 묘사",
-    "dna": "a cheerful girl with a round face, long blonde hair with pink gradient tips and a soft fringe, pink-red eyes with a bright curve, and a thin black choker at her throat",
+    "dna": "a cheerful girl with a round face, a soft fringe over long blonde hair with pink gradient tips, pink-red eyes with a bright curve and a warm upper lid, and a thin black choker at her throat",
     "cards": 14
   },
   {
@@ -164,7 +164,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "2B",
     "work": "니어 오토마타",
     "kind": "자연어 묘사",
-    "dna": "a pale android woman with a smooth oval face, short silver hair cut at the jaw with a short fringe, a black blindfold covering her eyes, and white feather trim at her collar",
+    "dna": "a pale android woman with a smooth oval face, a short fringe over short silver hair cut at the jaw, her eyes always hidden behind a black blindfold, and white feather trim at her collar",
     "cards": 38
   },
   {
@@ -172,7 +172,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "라피",
     "work": "니케",
     "kind": "자연어 묘사",
-    "dna": "a steady woman with a narrow serious face, short dark red hair cut at the jaw with a short fringe, grey eyes with a level lid, and a black tactical harness across her chest",
+    "dna": "a steady woman with a narrow serious face, a short fringe over short dark red hair cut at the jaw, grey eyes with a level lid, and a black tactical harness across her chest",
     "cards": 30
   },
   {
@@ -180,7 +180,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "모더니아",
     "work": "니케",
     "kind": "자연어 묘사",
-    "dna": "a gentle woman with a soft oval face, long white hair with a straight fringe, red eyes with a distant lid, a faint red glow at her collar, and white plates along her shoulders",
+    "dna": "a gentle woman with a soft oval face, a straight fringe over long white hair, red eyes with a distant lid, a faint red glow at her collar, and white armoured plates along her shoulders",
     "cards": 30
   },
   {
@@ -188,7 +188,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "제로투",
     "work": "달링 인 더 프랑키스",
     "kind": "자연어 묘사",
-    "dna": "a confident young woman with a round face, long pink hair with a straight fringe, teal-green eyes with a bold lid, small red horns above her brow, and a white headband across her crown",
+    "dna": "a confident young woman with a round face, a straight fringe over long pink hair, teal-green eyes with a bold lid, small red horns above her brow, and a white headband across her crown",
     "cards": 15
   },
   {
@@ -196,7 +196,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "니시키기 치사토",
     "work": "리코리스 리코일",
     "kind": "자연어 묘사",
-    "dna": "a bright girl with a round face, short blonde hair cut at the jaw, vivid red eyes with an open smile, and a red ribbon hairclip above one ear",
+    "dna": "a bright girl with a round face, a straight fringe over short blonde hair cut at the jaw, vivid red eyes with an open curve and a bright upper lid, and a red ribbon hairclip above one ear",
     "cards": 15
   },
   {
@@ -204,7 +204,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "수르트",
     "work": "명일방주",
     "kind": "자연어 묘사",
-    "dna": "a calm woman with a still oval face, long crimson hair with a straight fringe, violet eyes that stay level, small dark curved horns above her hair, and embers drifting from one fingertip",
+    "dna": "a calm woman with a still oval face, a straight fringe over long crimson hair, violet eyes that stay level under a calm lid, small dark curved horns above her hair, and embers drifting from one fingertip",
     "cards": 23
   },
   {
@@ -212,7 +212,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "텍사스",
     "work": "명일방주",
     "kind": "자연어 묘사",
-    "dna": "a quiet woman with a narrow face, long straight black hair with a soft fringe, golden-amber eyes with a flat lid, wolf ears on top of her head, and a wolf tail behind her",
+    "dna": "a quiet woman with a narrow face, a soft fringe over long straight black hair, golden-amber eyes with a flat lid, grey wolf ears on top of her head, and a wolf tail behind her",
     "cards": 25
   },
   {
@@ -220,7 +220,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "쇼어키퍼",
     "work": "명조: 워더링 웨이브",
     "kind": "자연어 묘사",
-    "dna": "a serene woman with a still oval face, long pale ice-blue hair floating a little away from her shoulders, aquamarine eyes, and blue butterflies circling her shoulders",
+    "dna": "a serene woman with a still oval face, a centre-parted fringe over long pale ice-blue hair floating a little away from her shoulders, aquamarine eyes with a still lid, and blue butterflies circling her shoulders",
     "cards": 25
   },
   {
@@ -228,7 +228,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "음림",
     "work": "명조: 워더링 웨이브",
     "kind": "자연어 묘사",
-    "dna": "a sharp woman with an oval face, long wavy crimson hair with a soft side part, emerald eyes with thin lids, and silver rings stacked at both wrists",
+    "dna": "a sharp woman with an oval face, a swept fringe over long wavy crimson hair with a soft side part, emerald eyes with thin lids, and silver rings stacked at both wrists",
     "cards": 24
   },
   {
@@ -236,7 +236,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "장리",
     "work": "명조: 워더링 웨이브",
     "kind": "자연어 묘사",
-    "dna": "an elegant woman with a long oval face, long ivory hair tipped crimson with a swept fringe, amber-red eyes, and a phoenix feather pinned in her hair",
+    "dna": "an elegant woman with a long oval face, a swept fringe over long ivory hair tipped crimson, amber-red eyes with upswept lids and a phoenix-like tilt, and a phoenix feather pinned in her hair",
     "cards": 16
   },
   {
@@ -244,7 +244,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "젠니",
     "work": "명조: 워더링 웨이브",
     "kind": "자연어 묘사",
-    "dna": "a tall woman with pale skin and an oval face, white hair with a heavy fringe, dark red eyes with slitted pupils, a beauty mark under her right eye, black ram-like horns above her brow, and a black leather harness across her chest",
+    "dna": "a tall woman with pale skin and an oval face, a heavy fringe over long white hair, dark red eyes with slitted pupils, a beauty mark under her right eye, black ram-like horns above her brow, and a black leather harness across her chest",
     "cards": 30
   },
   {
@@ -252,7 +252,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "치샤",
     "work": "명조: 워더링 웨이브",
     "kind": "자연어 묘사",
-    "dna": "a bold woman with a broad, square face, a broad brow and firm jaw, long dark hair tied high with gold ornaments, gold eyes with a hard tilt, and red cords wrapped around both wrists",
+    "dna": "a bold woman with a broad, square face, a broad brow and firm jaw, a straight fringe over long dark hair tied high with gold ornaments, gold eyes with a hard upper lid, and red cords wrapped around both wrists",
     "cards": 30
   },
   {
@@ -260,7 +260,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "카멜리아",
     "work": "명조: 워더링 웨이브",
     "kind": "자연어 묘사",
-    "dna": "a dangerous woman with a narrow face, a narrow jaw and high cheekbones, long wavy white hair tipped crimson, ruby red eyes with a feral tilt, and a single red camellia tucked above one ear",
+    "dna": "a dangerous woman with a narrow face, a narrow jaw and high cheekbones, a centre-parted fringe over long wavy white hair tipped crimson, ruby red eyes with a feral tilt and dark lashes, and a single red camellia tucked above one ear",
     "cards": 29
   },
   {
@@ -268,7 +268,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "바이올렛",
     "work": "바이올렛 에버가든",
     "kind": "자연어 묘사",
-    "dna": "a quiet young woman with an oval face, braided blonde hair wound at the back of her head with a red ribbon, blue eyes with a still lid, and a red ribbon tied at the end of her braid",
+    "dna": "a quiet young woman with an oval face, a centre-parted fringe over braided blonde hair wound at the back of her head with a red ribbon, blue eyes with a still lid, and the red ribbon tied at the end of her braid",
     "cards": 15
   },
   {
@@ -276,7 +276,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "고토 히토리",
     "work": "봇치 더 록!",
     "kind": "자연어 묘사",
-    "dna": "a shy girl with a round face that hides behind her hair, long pastel pink hair with a heavy fringe, aqua eyes that slide away from the lens, and a blue-and-yellow cube hair ornament at one side of her head",
+    "dna": "a shy girl with a round face that hides behind her hair, a heavy fringe over long pastel pink hair, aqua eyes that slide away from the lens under a nervous lid, and a blue-and-yellow cube hair ornament at one side of her head",
     "cards": 15
   },
   {
@@ -284,7 +284,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "경류",
     "work": "붕괴: 스타레일",
     "kind": "자연어 묘사",
-    "dna": "a cold woman with a narrow sharp face, long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp",
+    "dna": "a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp",
     "cards": 30
   },
   {
@@ -292,7 +292,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "로빈",
     "work": "붕괴: 스타레일",
     "kind": "자연어 묘사",
-    "dna": "a graceful woman with an oval face, long pale lavender hair with a soft side part, grey-violet eyes, small feathered ear wings, and a halo of light floating above her head",
+    "dna": "a graceful woman with an oval face, a swept fringe over long pale lavender hair with a soft side part, grey-violet eyes with a calm lid, small feathered ear wings at her temples, and a halo of light floating above her head",
     "cards": 17
   },
   {
@@ -300,7 +300,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "반디",
     "work": "붕괴: 스타레일",
     "kind": "자연어 묘사",
-    "dna": "a gentle woman with a round soft face, long silver-grey hair straight to the waist, pink-teal gradient eyes, a black hairband over her crown, and a teal ribbon at her collar",
+    "dna": "a gentle woman with a round soft face, a straight fringe over long silver-grey hair straight to the waist, pink-teal gradient eyes with a soft upper lid, a black hairband over her crown, and a teal ribbon at her collar",
     "cards": 20
   },
   {
@@ -308,7 +308,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "블랙 스완",
     "work": "붕괴: 스타레일",
     "kind": "자연어 묘사",
-    "dna": "a mysterious woman with an oval face and soft jaw, long dark hair under a gold-threaded veil pinned at her crown, violet eyes with heavy lids, and a thin gold thread at one temple",
+    "dna": "a mysterious woman with an oval face and soft jaw, a centre-parted fringe under a gold-threaded veil pinned at her crown, long dark hair, violet eyes with heavy lids, and a thin gold thread at one temple",
     "cards": 24
   },
   {
@@ -316,7 +316,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "스파클",
     "work": "붕괴: 스타레일",
     "kind": "자연어 묘사",
-    "dna": "a mischievous woman with a round face and sharp chin, dark brown hair in low twintails with a blunt fringe, red eyes with a mocking tilt, and a white fox mask pushed up on her head",
+    "dna": "a mischievous woman with a round face and sharp chin, a blunt fringe over dark brown hair in low twintails, red eyes with a mocking upper lid, and a white fox mask pushed up on her head",
     "cards": 20
   },
   {
@@ -324,7 +324,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "아케론",
     "work": "붕괴: 스타레일",
     "kind": "자연어 묘사",
-    "dna": "a quiet woman with a still oval face, long dark purple hair with red cords braided through it, violet eyes that stay half open, and a red cord knotted at her collar",
+    "dna": "a quiet woman with a still oval face, a straight fringe over long dark purple hair with red cords braided through it, violet eyes that stay half open, and a red cord knotted at her collar",
     "cards": 24
   },
   {
@@ -332,7 +332,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "완매",
     "work": "붕괴: 스타레일",
     "kind": "자연어 묘사",
-    "dna": "a serene woman with a soft oval face, long chestnut-brown hair half pinned with a plum blossom ornament, mint-green eyes with a calm lid, and a pale green shawl over her shoulders",
+    "dna": "a serene woman with a soft oval face, a straight fringe over long chestnut-brown hair half pinned with a plum blossom ornament, mint-green eyes with a calm lid, and a pale green shawl over her shoulders",
     "cards": 30
   },
   {
@@ -340,7 +340,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "제이드",
     "work": "붕괴: 스타레일",
     "kind": "자연어 묘사",
-    "dna": "a polished woman with an oval face, long dark hair in a neat wave, violet eyes with a measuring lid, a beauty mark beside her lips, and a jade ring on one finger",
+    "dna": "a polished woman with an oval face, a side-parted fringe over long dark hair in a neat wave, violet eyes with a measuring lid, a beauty mark beside her lips, and a jade ring on one finger",
     "cards": 30
   },
   {
@@ -348,7 +348,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "카프카",
     "work": "붕괴: 스타레일",
     "kind": "자연어 묘사",
-    "dna": "a poised woman with a long oval face, burgundy-purple hair falling past her shoulders, magenta eyes with a lazy upper lid, and sunglasses pushed up on her head",
+    "dna": "a poised woman with a long oval face, a side-swept fringe over burgundy-purple hair falling past her shoulders, magenta eyes with a lazy upper lid, and sunglasses pushed up on her head",
     "cards": 26
   },
   {
@@ -356,7 +356,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "히메코",
     "work": "붕괴: 스타레일",
     "kind": "자연어 묘사",
-    "dna": "an adult woman with a long oval face, long scarlet hair in thick waves past her waist, amber-gold eyes, and a thin gold chain hanging from her glasses",
+    "dna": "an adult woman with a long oval face, a side-swept fringe over long scarlet hair in thick waves past her waist, amber-gold eyes with a warm upper lid, and thin gold-rimmed glasses with a gold chain",
     "cards": 23
   },
   {
@@ -364,7 +364,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "리오",
     "work": "블루 아카이브",
     "kind": "자연어 묘사",
-    "dna": "a calm girl with an oval face, long straight black hair falling past her shoulders with a soft fringe, red eyes with a still lid, and a red geometric halo above her head",
+    "dna": "a calm girl with an oval face, a soft fringe over long straight black hair falling past her shoulders, red eyes with a still lid, and a red geometric halo above her head",
     "cards": 14
   },
   {
@@ -372,7 +372,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "미카",
     "work": "블루 아카이브",
     "kind": "자연어 묘사",
-    "dna": "a bright girl with a round face, long pastel pink hair in loose waves with a fringe, golden eyes with a wide open look, a pastel halo above her head, and small white wings at her back",
+    "dna": "a bright girl with a round face, a fringe over long pastel pink hair in loose waves, golden eyes with a wide open look and a bright upper lid, a pastel halo above her head, and small white wings at her back",
     "cards": 21
   },
   {
@@ -380,15 +380,15 @@ const STUDIO_CHARACTER_DNA = [
     "name": "시로코",
     "work": "블루 아카이브",
     "kind": "자연어 묘사",
-    "dna": "a quiet girl with a narrow oval face, long silver-white hair with soft wolf-ear tufts on top of her head, bright blue eyes with a level lid, and a pale blue halo above her head",
-    "cards": 24
+    "dna": "a quiet girl with a narrow oval face, a straight fringe over long silver-white hair with soft wolf-ear tufts on top of her head, bright blue eyes with a level lid, and a pale blue halo above her head",
+    "cards": 29
   },
   {
     "key": "aris",
     "name": "아리스",
     "work": "블루 아카이브",
     "kind": "자연어 묘사",
-    "dna": "a bright girl with a round face, long straight navy-blue hair with a blunt fringe, wide blue eyes with a curious shine, and a white headband over her crown",
+    "dna": "a bright girl with a round face, a blunt fringe over long straight navy-blue hair, wide blue eyes with a curious shine and a round upper lid, and a white headband over her crown",
     "cards": 20
   },
   {
@@ -396,7 +396,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "아스나 (블루 아카이브)",
     "work": "블루 아카이브",
     "kind": "자연어 묘사",
-    "dna": "a graceful young woman with a soft oval face, long chestnut-brown hair with a thin braid over one shoulder, hazel eyes with a warm lid, and a white and crimson knight coat belted at her waist",
+    "dna": "a graceful young woman with a soft oval face, a centre-parted fringe over long chestnut-brown hair with a thin braid over one shoulder, hazel eyes with a warm lid, and a white and crimson knight coat belted at her waist",
     "cards": 29
   },
   {
@@ -404,7 +404,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "유우카",
     "work": "블루 아카이브",
     "kind": "자연어 묘사",
-    "dna": "a studious girl with a slim oval face, dark indigo hair in low twintails with a blunt fringe, blue-violet eyes behind a serious look, and a blue geometric halo above her head",
+    "dna": "a studious girl with a slim oval face, a blunt fringe over dark indigo hair in low twintails, blue-violet eyes behind a serious upper lid, and a blue geometric halo above her head",
     "cards": 15
   },
   {
@@ -412,7 +412,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "토키",
     "work": "블루 아카이브",
     "kind": "자연어 묘사",
-    "dna": "a quiet girl with a narrow oval face, pale ash-blonde hair in a long straight cut with a blunt fringe, icy blue eyes with a flat lid, and a cyan geometric halo above her head",
+    "dna": "a quiet girl with a narrow oval face, a blunt fringe over pale ash-blonde hair in a long straight cut, icy blue eyes with a flat lid, and a cyan geometric halo above her head",
     "cards": 15
   },
   {
@@ -420,7 +420,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "호시노 (블루 아카이브)",
     "work": "블루 아카이브",
     "kind": "자연어 묘사",
-    "dna": "a petite teenage girl with balanced 6.5-head anime proportions and a round face, long wavy pink hair with a straight fringe, one orange eye and one blue eye, and a pink halo floating above her head",
+    "dna": "a petite teenage girl with balanced 6.5-head anime proportions and a round face, a straight fringe over long wavy pink hair, one orange eye and one blue eye with a bright lid, and a pink halo floating above her head",
     "cards": 25
   },
   {
@@ -428,7 +428,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "요르 포저",
     "work": "스파이 패밀리",
     "kind": "자연어 묘사",
-    "dna": "an elegant woman with a soft oval face, long straight black hair with a parted fringe, red eyes with gentle lids, and a gold hairband over her crown",
+    "dna": "an elegant woman with a soft oval face, a parted fringe over long straight black hair, red eyes with a gentle upper lid, and a gold hairband over her crown",
     "cards": 24
   },
   {
@@ -436,7 +436,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "레이 아야나미",
     "work": "신세기 에반게리온",
     "kind": "자연어 묘사",
-    "dna": "a quiet young woman with a narrow oval face, short pale blue hair cut at the jaw, red eyes with a flat calm lid, and pale skin with almost no colour in her cheeks",
+    "dna": "a quiet young woman with a narrow oval face, a blunt fringe over short pale blue hair cut at the jaw, red eyes with a flat calm lid, white interface headset clips at her temples, and pale porcelain cheeks",
     "cards": 20
   },
   {
@@ -444,7 +444,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "미사토",
     "work": "신세기 에반게리온",
     "kind": "자연어 묘사",
-    "dna": "an adult woman with a long oval face, long purple hair falling past her shoulders, brown eyes with a tired warm lid, and a silver cross pendant at her throat",
+    "dna": "an adult woman with a long oval face, a soft side-parted fringe over long purple hair falling past her shoulders, brown eyes with a tired warm lid, and a silver cross pendant at her throat",
     "cards": 23
   },
   {
@@ -452,7 +452,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "아스카",
     "work": "신세기 에반게리온",
     "kind": "자연어 묘사",
-    "dna": "a proud young woman with a pointed face and a pointed chin, long orange-red hair with a side part, blue eyes with a sharp proud tilt, and red interface headset clips at her temples",
+    "dna": "a proud young woman with a pointed face and a pointed chin, a swept fringe over long orange-red hair with a side part, blue eyes with a sharp proud upper lid, and red interface headset clips at her temples",
     "cards": 20
   },
   {
@@ -460,7 +460,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "에스데스",
     "work": "아카메가 벌한다",
     "kind": "자연어 묘사",
-    "dna": "a tall imperious woman with a long narrow face, long pale blue hair straight down her back, ice-blue eyes with a cruel lid, and silver epaulettes at her shoulders",
+    "dna": "a tall imperious woman with a long narrow face, a centre-parted fringe in long pale blue hair straight down her back, ice-blue eyes with a cruel lid, and silver epaulettes at her shoulders",
     "cards": 31
   },
   {
@@ -468,7 +468,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "마오마오",
     "work": "약사의 혼잣말",
     "kind": "자연어 묘사",
-    "dna": "a sharp young woman with a narrow oval face, dark green hair in half-up twin buns with a straight fringe, jade blue eyes that stay narrow, and a scatter of light freckles across her nose",
+    "dna": "a sharp young woman with a narrow oval face, a straight fringe over dark green hair in half-up twin buns, jade blue eyes that stay narrow under a flat lid, and a scatter of light freckles across her nose",
     "cards": 15
   },
   {
@@ -476,7 +476,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "감우",
     "work": "원신",
     "kind": "자연어 묘사",
-    "dna": "a calm woman with a soft oval face, long pale blue hair gathered at the nape, straight bangs over level brows, violet-gold eyes, and curved red-black horns rising above her hair",
+    "dna": "a calm woman with a soft oval face, straight bangs over level brows, long pale blue hair gathered at the nape, violet-gold eyes with a gentle upper lid, and curved red-black horns rising above her hair",
     "cards": 19
   },
   {
@@ -484,7 +484,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "나비아",
     "work": "원신",
     "kind": "자연어 묘사",
-    "dna": "a confident woman with a heart-shaped face, long wavy blonde hair swept to one side, bright blue eyes under lifted brows, and a wide feathered hat",
+    "dna": "a confident woman with a heart-shaped face, a side-swept fringe over long wavy blonde hair swept to one side, bright blue eyes with lifted lids, and a wide feathered hat on her head",
     "cards": 13
   },
   {
@@ -492,7 +492,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "데히야",
     "work": "원신",
     "kind": "자연어 묘사",
-    "dna": "a strong woman with a broad cheekboned face, dark sun-warmed skin, long pale blonde hair swept back, golden eyes, and gold bands around both wrists",
+    "dna": "a strong woman with a broad cheekboned face and dark sun-warmed skin, a centre-parted fringe in long pale blonde hair swept back from her face, golden eyes with a steady lid, and gold bands around both wrists with a gold earring at one ear",
     "cards": 30
   },
   {
@@ -500,7 +500,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "라이덴 쇼군",
     "work": "원신",
     "kind": "자연어 묘사",
-    "dna": "a tall composed woman with a narrow oval face, straight-cut bangs falling over her brow, amethyst eyes with crisp upper lids, long braided violet hair, and a small beauty mark under one eye",
+    "dna": "a tall composed woman with a narrow oval face, straight-cut bangs over her brow, long violet hair in a single braid past her waist, amethyst eyes with crisp upper lids and a small beauty mark under one eye, and a violet fan-shaped hairpin above one ear",
     "cards": 27
   },
   {
@@ -508,7 +508,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "무알라니",
     "work": "원신",
     "kind": "자연어 묘사",
-    "dna": "a sun-tanned woman with a round open face, short white-blue hair cut around her jaw, teal eyes, a flower hair ornament above one ear, and a scatter of freckles across her nose",
+    "dna": "a sun-tanned woman with a round open face, a soft fringe over short white-blue hair cut around her jaw, teal eyes with a bright upper lid and a scatter of freckles across her nose, and a flower hair ornament above one ear",
     "cards": 23
   },
   {
@@ -516,7 +516,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "아를레키노",
     "work": "원신",
     "kind": "자연어 묘사",
-    "dna": "a sharp elegant woman with a narrow angular face, a low ponytail of white hair streaked black over one shoulder, red cross-shaped pupils in black eyes, and a single crimson glove on her right hand",
+    "dna": "a sharp elegant woman with a narrow angular face, blunt-cut bangs over a level brow, white hair streaked black in a low ponytail over one shoulder, red cross-shaped pupils in black eyes with a cold upper lid, and a single crimson glove on her right hand",
     "cards": 13
   },
   {
@@ -524,7 +524,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "야란",
     "work": "원신",
     "kind": "자연어 묘사",
-    "dna": "a tall composed woman with a narrow oval face, dark blue hair in a short asymmetric bob with lighter tips, light emerald eyes with slit pupils, a teardrop earring at one ear, and a white fur collar draped over her shoulders",
+    "dna": "a tall composed woman with a narrow oval face, a swept fringe over dark blue hair in a short asymmetric bob with lighter tips, light emerald eyes with slit pupils, a teardrop earring at one ear, and a white fur collar draped over her shoulders",
     "cards": 30
   },
   {
@@ -532,7 +532,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "야에 미코",
     "work": "원신",
     "kind": "자연어 묘사",
-    "dna": "a poised woman with a narrow oval face, long pink hair straight to the waist, tall fox ears above her head, violet eyes with a languid upper lid, and gold fox charms in her hair",
+    "dna": "a poised woman with a narrow oval face, a blunt fringe over her brow, long pink hair straight to the waist, tall fox ears above her head, violet eyes with a languid upper lid, and gold fox charms in her hair",
     "cards": 24
   },
   {
@@ -540,7 +540,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "클로린드",
     "work": "원신",
     "kind": "자연어 묘사",
-    "dna": "a cool woman with a narrow face and level jaw, deep navy hair in a short even cut, violet eyes with calm lids, and a silver chain lying across her collar",
+    "dna": "a cool woman with a narrow face and level jaw, a straight fringe over short deep navy hair in an even cut, violet eyes with calm lids, and a silver chain lying across her collar",
     "cards": 30
   },
   {
@@ -548,7 +548,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "푸리나",
     "work": "원신",
     "kind": "자연어 묘사",
-    "dna": "a small elegant woman with a narrow face and a sharp chin, white hair streaked blue in a short outward flip, one deep blue eye and one paler blue eye, and a small top hat tilted on her head",
+    "dna": "a small elegant woman with a narrow face and a sharp chin, a side-swept fringe over short white hair streaked blue that flips outward at the jaw, one deep blue eye and one paler blue eye with a proud upper lid, and a small top hat tilted on her head",
     "cards": 24
   },
   {
@@ -556,7 +556,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "한운",
     "work": "원신",
     "kind": "자연어 묘사",
-    "dna": "a tall elegant woman with a narrow face and a composed jaw, black hair with blue inner streaks gathered into a high bun pinned with a white crane feather, crimson eyes behind thin gold-rimmed glasses, and a pale blue sash at her waist",
+    "dna": "a tall elegant woman with a narrow face and a composed jaw, a centre-parted fringe over black hair with blue inner streaks gathered into a high bun pinned with a white crane feather, crimson eyes with a calm lid behind thin gold-rimmed glasses, and a pale blue sash at her waist",
     "cards": 30
   },
   {
@@ -564,7 +564,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "호두",
     "work": "원신",
     "kind": "자연어 묘사",
-    "dna": "a playful young woman with a round face, long dark brown hair in twintails with a blunt fringe, red eyes with flower-shaped pupils, and a dark hat with plum blossoms pinned on it",
+    "dna": "a playful young woman with a round face, a blunt fringe over long dark brown hair in twintails, red eyes with flower-shaped pupils, and a dark hat with plum blossoms pinned on it",
     "cards": 16
   },
   {
@@ -572,7 +572,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "다크니스",
     "work": "이 멋진 세계에 축복을!",
     "kind": "자연어 묘사",
-    "dna": "a tall young woman with an oval face, long blonde hair pulled into a high ponytail, blue eyes with a level lid, and a black hair ribbon at her crown",
+    "dna": "a tall young woman with an oval face, a side-swept fringe over long blonde hair pulled into a high ponytail, blue eyes with a level lid, and a black hair ribbon at her crown",
     "cards": 13
   },
   {
@@ -580,7 +580,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "아쿠아",
     "work": "이 멋진 세계에 축복을!",
     "kind": "자연어 묘사",
-    "dna": "a young woman with a round face, long blue hair in a half updo with a loop of hair standing at her crown, blue eyes with a bright open look, and a white loop hair ornament on top of her head",
+    "dna": "a young woman with a round face, a straight fringe over long blue hair in a half updo with a loop of hair standing at her crown, blue eyes with a bright upper lid, and a white loop hair ornament on top of her head",
     "cards": 13
   },
   {
@@ -588,7 +588,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "위즈",
     "work": "이 멋진 세계에 축복을!",
     "kind": "자연어 묘사",
-    "dna": "a gentle woman with an oval face, long wavy brown hair falling over one eye, dark brown eyes with soft lids, and a silver brooch at her collar",
+    "dna": "a gentle woman with an oval face, a soft fringe over long wavy brown hair falling over one eye, dark brown eyes with soft lids, and a silver brooch at her collar",
     "cards": 16
   },
   {
@@ -596,7 +596,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "융융",
     "work": "이 멋진 세계에 축복을!",
     "kind": "자연어 묘사",
-    "dna": "a young woman with a round face, brown hair in soft twintails tied with pink ribbons, red eyes with a proud tilt, and a pink ribbon above each ear",
+    "dna": "a young woman with a round face, a straight fringe over brown hair in soft twintails tied with pink ribbons, red eyes with a proud upper lid, and a pink ribbon above each ear",
     "cards": 16
   },
   {
@@ -604,7 +604,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "위벨",
     "work": "장송의 프리렌",
     "kind": "자연어 묘사",
-    "dna": "a confident woman with a soft oval face, dark green hair gathered into a low side ponytail over her left shoulder with long side-swept bangs, green eyes that sit half lidded, and a faint green shimmer along one hand",
+    "dna": "a confident woman with a soft oval face, long side-swept bangs over dark green hair gathered into a low side ponytail over her left shoulder, half-lidded green eyes, and a green ribbon that ties her ponytail",
     "cards": 24
   },
   {
@@ -612,7 +612,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "페른",
     "work": "장송의 프리렌",
     "kind": "자연어 묘사",
-    "dna": "a quiet young woman with a round face, long purple hair falling straight past her waist with a straight fringe, purple eyes that stay level, and a short cape at her shoulders",
+    "dna": "a quiet young woman with a round face, a straight fringe over long purple hair falling straight past her waist, purple eyes that stay level under a calm lid, and a short cape at her shoulders",
     "cards": 15
   },
   {
@@ -620,7 +620,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "프리렌",
     "work": "장송의 프리렌",
     "kind": "자연어 묘사",
-    "dna": "an elf with a narrow oval face, long white hair in twin tails with a straight fringe, pointed ears, green eyes that stay half closed, and a white capelet over her shoulders",
+    "dna": "an elf with a narrow oval face, a straight fringe over long white hair in twin tails, pointed ears, green eyes that stay half closed, and a white capelet over her shoulders",
     "cards": 10
   },
   {
@@ -628,7 +628,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "버니스",
     "work": "젠레스 존 제로",
     "kind": "자연어 묘사",
-    "dna": "an energetic woman with a round face, blonde hair in twintails flying out at the sides, red eyes wide with mischief, a black choker at her throat, and pale ash smudges on one cheek",
+    "dna": "an energetic woman with a round face, a straight fringe over blonde hair in twintails flying out at the sides, red eyes with wide upper lids and a mischievous look, a black choker at her throat, and pale ash smudges on one cheek",
     "cards": 24
   },
   {
@@ -636,7 +636,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "아스트라 야오",
     "work": "젠레스 존 제로",
     "kind": "자연어 묘사",
-    "dna": "a glamorous woman with a soft oval face, long dark hair in loose waves, violet eyes with bright lids, and feathered ornaments pinned through her hair",
+    "dna": "a glamorous woman with a soft oval face, a side-parted fringe over long dark hair in loose waves, violet eyes with bright lids, and feathered ornaments pinned through her hair",
     "cards": 30
   },
   {
@@ -644,7 +644,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "에블린 슈발리에",
     "work": "젠레스 존 제로",
     "kind": "자연어 묘사",
-    "dna": "a lethal woman with a narrow face, short silver hair cut close at the jaw, red eyes with level lids, and a red ribbon tied at her throat",
+    "dna": "a lethal woman with a narrow face, a blunt fringe over short silver hair cut close at the jaw, red eyes with level lids, and a red ribbon tied at her throat",
     "cards": 20
   },
   {
@@ -652,7 +652,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "엘렌 조",
     "work": "젠레스 존 제로",
     "kind": "자연어 묘사",
-    "dna": "a cool girl with a narrow face, short black hair with red inner streaks cut at the jaw, red eyes with a flat lid, a sharp tooth at one corner of her smile, and a grey shark tail behind her",
+    "dna": "a cool girl with a narrow face, a blunt fringe over short black hair with red inner streaks cut at the jaw, red eyes with a flat lid, a sharp tooth at one corner of her smile, and a grey shark tail behind her",
     "cards": 9
   },
   {
@@ -660,15 +660,15 @@ const STUDIO_CHARACTER_DNA = [
     "name": "제인 도",
     "work": "젠레스 존 제로",
     "kind": "자연어 묘사",
-    "dna": "a playful woman with a heart-shaped face and a pointed chin, chin-length ash-pink hair ending at her jaw, sharp gold eyes, small dark ears on top of her head, and a slim grey rat tail",
-    "cards": 22
+    "dna": "a playful woman with a heart-shaped face and a pointed chin, a soft fringe over chin-length ash-pink hair ending at her jaw, sharp gold eyes with a sly lid, small dark mouse ears on top of her head, and a slim grey rat tail",
+    "cards": 27
   },
   {
     "key": "tsukishiro-yanagi",
     "name": "츠키시로 야나기",
     "work": "젠레스 존 제로",
     "kind": "자연어 묘사",
-    "dna": "a composed woman with an oval face, long pink hair falling straight past her shoulders, pink eyes behind black-framed glasses, and a black ribbon tied at her collar",
+    "dna": "a composed woman with an oval face, a straight fringe over long pink hair falling straight past her shoulders, pink eyes with a calm lid behind black-framed glasses, and a black ribbon tied at her collar",
     "cards": 30
   },
   {
@@ -676,7 +676,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "호시미 미야비",
     "work": "젠레스 존 제로",
     "kind": "자연어 묘사",
-    "dna": "a composed woman with a narrow oval face, tall fox ears above her head, long black hair falling straight down her back, crimson eyes with calm lids, and a white fur collar at her throat",
+    "dna": "a composed woman with a narrow oval face, a straight fringe over long black hair falling straight down her back, crimson eyes with calm lids, tall fox ears above her head, and a white fur collar at her throat",
     "cards": 37
   },
   {
@@ -684,7 +684,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "젠인 마키",
     "work": "주술회전",
     "kind": "자연어 묘사",
-    "dna": "a fierce young woman with a long narrow face, dark green hair tied back in a ponytail, sharp eyes behind thin glasses, and a small scar at one brow",
+    "dna": "a fierce young woman with a long narrow face, a straight fringe over dark green hair tied back in a ponytail, sharp dark green eyes with a flat lid behind thin glasses, and a small scar at one brow",
     "cards": 15
   },
   {
@@ -692,7 +692,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "쿠기사키 노바라",
     "work": "주술회전",
     "kind": "자연어 묘사",
-    "dna": "a confident young woman with a round face and pointed chin, short ginger-brown hair cut at the jaw with a side sweep, amber eyes with a bold tilt, and a small nail charm at one wrist",
+    "dna": "a confident young woman with a round face and pointed chin, a side-swept fringe over short ginger-brown hair cut at the jaw, amber eyes with a bold upper lid, and a small nail charm at one wrist",
     "cards": 15
   },
   {
@@ -700,7 +700,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "미카사 아커만",
     "work": "진격의 거인",
     "kind": "자연어 묘사",
-    "dna": "a composed young woman with a narrow oval face, short black hair cut at the jaw with a soft fringe, dark grey eyes with a still lid, and a red scarf wound at her neck",
+    "dna": "a composed young woman with a narrow oval face, a soft fringe over short black hair cut at the jaw, dark grey eyes with a still lid, and a red scarf wound at her neck",
     "cards": 15
   },
   {
@@ -708,23 +708,23 @@ const STUDIO_CHARACTER_DNA = [
     "name": "레제",
     "work": "체인소 맨",
     "kind": "자연어 묘사",
-    "dna": "a sly young woman with a round face, chin-length dark purple hair with a soft fringe curving at her jaw, pale green eyes with a teasing lid, and a thin black choker with a small pull-pin ring at her throat",
-    "cards": 22
+    "dna": "a sly young woman with a round face, a soft fringe curving at her jaw over chin-length dark purple hair, pale green eyes with a teasing lid, and a thin black choker with a small pull-pin ring at her throat",
+    "cards": 27
   },
   {
     "key": "makima",
     "name": "마키마",
     "work": "체인소 맨",
     "kind": "자연어 묘사",
-    "dna": "a composed woman with a narrow oval face, long strawberry-red hair in a low braid over one shoulder, pale gold ringed eyes with a level lid, and a thin black choker at her throat",
-    "cards": 42
+    "dna": "a composed woman with a narrow oval face, a straight fringe over long strawberry-red hair in a low braid over one shoulder, pale gold ringed eyes with a level lid, and a thin black choker at her throat",
+    "cards": 47
   },
   {
     "key": "power",
     "name": "파워",
     "work": "체인소 맨",
     "kind": "자연어 묘사",
-    "dna": "a wild young woman with a round face, strawberry blonde hair in a messy cut to her shoulders, yellow cross-shaped eyes with a challenge in them, small red horns above her brow, and a sharp tooth showing at one corner of her mouth",
+    "dna": "a wild young woman with a round face, a ragged fringe over strawberry blonde hair in a messy cut to her shoulders, yellow cross-shaped eyes with a challenge in them, small red horns above her brow, and a sharp tooth showing at one corner of her mouth",
     "cards": 15
   },
   {
@@ -732,7 +732,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "히메노",
     "work": "체인소 맨",
     "kind": "자연어 묘사",
-    "dna": "an adult woman with a long tired face, short messy black hair cut at her neck, one eye behind a black eyepatch, a faint scar beneath it, and a cigarette between two fingers",
+    "dna": "an adult woman with a long tired face, a ragged fringe over short messy black hair cut at her neck, one warm brown eye with a tired lid beside a black eyepatch and a faint scar beneath it, and a cigarette between two fingers",
     "cards": 30
   },
   {
@@ -740,7 +740,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "쿠로카와 아카네",
     "work": "최애의 아이",
     "kind": "자연어 묘사",
-    "dna": "a poised young woman with a slim oval face, shoulder-length navy blue hair with a soft fringe, blue eyes with star-shaped pupils and a calm lid",
+    "dna": "a poised young woman with a slim oval face, a soft fringe over shoulder-length navy blue hair, blue eyes with star-shaped pupils and a calm lid, and a single thin hairpin at one temple",
     "cards": 15
   },
   {
@@ -748,7 +748,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "호시노 아이",
     "work": "최애의 아이",
     "kind": "자연어 묘사",
-    "dna": "a radiant young woman with a round face, long dark purple hair with a fringe framing her face, magenta-violet eyes with star-shaped pupils, and a thin white hairband",
+    "dna": "a radiant young woman with a round face, a fringe framing her face over long dark purple hair, magenta-violet eyes with star-shaped pupils and bright lids, and a thin white hairband",
     "cards": 15
   },
   {
@@ -756,7 +756,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "페이 발렌타인",
     "work": "카우보이 비밥",
     "kind": "자연어 묘사",
-    "dna": "a sly woman with a heart-shaped face, short dark violet hair curling at her jaw, green eyes with a sly lid, and a yellow headband across her brow",
+    "dna": "a sly woman with a heart-shaped face, a side-swept fringe over short dark violet hair curling at her jaw, green eyes with a sly lid, and a yellow headband across her brow",
     "cards": 21
   },
   {
@@ -764,7 +764,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "에어리스",
     "work": "파이널 판타지 VII",
     "kind": "자연어 묘사",
-    "dna": "a warm woman with a round face, long chestnut-brown hair in a braid down her back with a fringe over her brow, emerald eyes, and a pink ribbon at the crown of her braid",
+    "dna": "a warm woman with a round face, a fringe over her brow on long chestnut-brown hair in a braid down her back, emerald eyes with a warm lid, and a pink ribbon at the crown of her braid",
     "cards": 30
   },
   {
@@ -772,7 +772,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "티파",
     "work": "파이널 판타지 VII",
     "kind": "자연어 묘사",
-    "dna": "a strong woman with a soft oval face, long straight black hair with a parted fringe, crimson eyes with warm lids, and a white ribbon tied in her hair",
+    "dna": "a strong woman with a soft oval face, a parted fringe over long straight black hair, crimson eyes with warm lids, and a white ribbon tied in her hair",
     "cards": 22
   },
   {
@@ -780,7 +780,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "니지마 마코토",
     "work": "페르소나 5",
     "kind": "자연어 묘사",
-    "dna": "a serious young woman with an oval face, short dark brown hair held by a braided headband across her crown, crimson eyes with a level lid, and a silver earring in one ear",
+    "dna": "a serious young woman with an oval face, a straight fringe over short dark brown hair held by a braided headband across her crown, crimson eyes with a level lid, and a silver earring in one ear",
     "cards": 15
   },
   {
@@ -788,7 +788,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "스카사하",
     "work": "Fate/Grand Order",
     "kind": "자연어 묘사",
-    "dna": "a warrior woman with a long narrow face, long wine-red hair tied back with a stray strand at her cheek, crimson eyes with a cold lid, and a silver chain across her shoulder guard",
+    "dna": "a warrior woman with a long narrow face, a straight fringe over long wine-red hair tied back with a stray strand at her cheek, crimson eyes with a cold lid, and a silver chain across her shoulder guard",
     "cards": 32
   },
   {
@@ -796,7 +796,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "아르토리아",
     "work": "Fate/Grand Order",
     "kind": "자연어 묘사",
-    "dna": "a small young woman with a round face, blonde hair in a braided bun with a short strand standing at her crown, emerald green eyes with a clear lid, and a blue ribbon at her collar",
+    "dna": "a small young woman with a round face, a straight fringe over blonde hair in a braided bun with a short strand standing at her crown, emerald green eyes with a clear lid, and a blue ribbon at her collar",
     "cards": 16
   },
   {
@@ -804,7 +804,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "이슈타르",
     "work": "Fate/Grand Order",
     "kind": "자연어 묘사",
-    "dna": "a proud woman with an oval face, long twin-tailed black hair tied high, crimson eyes with an imperious tilt, and a golden crown headpiece with jeweled arm bands",
+    "dna": "a proud woman with an oval face, a straight fringe over long twin-tailed black hair tied high, crimson eyes with an imperious tilt and a sharp upper lid, and a golden crown headpiece with jeweled arm bands",
     "cards": 16
   },
   {
@@ -812,7 +812,7 @@ const STUDIO_CHARACTER_DNA = [
     "name": "잔느 얼터",
     "work": "Fate/Grand Order",
     "kind": "자연어 묘사",
-    "dna": "a stern woman with a narrow sharp face, short silver-white hair cut at the jaw, golden-amber eyes with hard lids, and a black headpiece across her brow",
+    "dna": "a stern woman with a narrow sharp face, a blunt fringe over short silver-white hair cut at the jaw, golden-amber eyes with hard lids, and a black headpiece across her brow",
     "cards": 24
   }
 ];

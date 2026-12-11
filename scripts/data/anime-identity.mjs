@@ -1,4 +1,4 @@
-// 카라 애니메 캐릭터 정본 아이덴티티 표 (v91, 2026-12-10).
+// 카라 애니메 캐릭터 정본 아이덴티티 표 (v98, 2026-12-11 전수 재검수).
 //
 // 성민 님 지적(세린 부전달): 「카라2 애니메 캐릭터 테스트 중 얼굴이나 의상·소품이 간혹
 // 이상하게 나오는 현상」. 원인은 ⑴ 카드마다 같던 1문장 DNA에 얼굴형·눈 모양·앞머리·
@@ -130,47 +130,52 @@ export const IDENTITY = {
   // ── 원신 ──────────────────────────────────────────────────────────────────
   'raiden-shogun': {
     en: 'Raiden Shogun',
-    identity: 'a tall composed woman with a narrow oval face, straight-cut bangs falling over her brow, amethyst eyes with crisp upper lids, long braided violet hair, and a small beauty mark under one eye',
+    work: 'Genshin Impact',
+    identity: 'a tall composed woman with a narrow oval face, straight-cut bangs over her brow, long violet hair in a single braid past her waist, amethyst eyes with crisp upper lids and a small beauty mark under one eye, and a violet fan-shaped hairpin above one ear',
     figure: 'A tall slender frame with a narrow waist',
     palette: ['violet', 'deep indigo', 'pale gold'],
     fabric: 'silk',
-    signature: 'the violet hair ornament pinned above one ear',
-    lock: 'a narrow oval face, amethyst eyes and one long braided violet braid',
+    signature: 'the violet fan-shaped hairpin above one ear',
+    lock: 'straight-cut bangs, amethyst eyes with crisp upper lids and a single long violet braid',
     style: 'fantasy'
   },
   arlecchino: {
     en: 'Arlecchino',
-    identity: 'a sharp elegant woman with a narrow angular face, a low ponytail of white hair streaked black over one shoulder, red cross-shaped pupils in black eyes, and a single crimson glove on her right hand',
+    work: 'Genshin Impact',
+    identity: 'a sharp elegant woman with a narrow angular face, blunt-cut bangs over a level brow, white hair streaked black in a low ponytail over one shoulder, red cross-shaped pupils in black eyes with a cold upper lid, and a single crimson glove on her right hand',
     figure: 'A lean frame with level shoulders',
     palette: ['black', 'bone white', 'crimson'],
     fabric: 'wool',
     signature: 'the single crimson glove on her right hand',
-    lock: 'a narrow angular face, red cross-shaped pupils and a low white ponytail',
+    lock: 'blunt-cut bangs, red cross-shaped pupils and a low white ponytail streaked black',
     style: 'fantasy'
   },
   furina: {
     en: 'Furina',
-    identity: 'a small elegant woman with a narrow face and a sharp chin, white hair streaked blue in a short outward flip, one deep blue eye and one paler blue eye, and a small top hat tilted on her head',
+    work: 'Genshin Impact',
+    identity: 'a small elegant woman with a narrow face and a sharp chin, a side-swept fringe over short white hair streaked blue that flips outward at the jaw, one deep blue eye and one paler blue eye with a proud upper lid, and a small top hat tilted on her head',
     figure: 'A light compact frame with a straight back',
     palette: ['pale blue', 'bone white', 'silver'],
     fabric: 'silk',
     signature: 'the small top hat tilted on her head',
-    lock: 'a sharp chin, one deep blue and one paler blue eye, and a short blue-white flip',
+    lock: 'a sharp chin, one deep blue and one paler blue eye, and a short blue-white outward flip',
     style: 'fantasy'
   },
   ganyu: {
     en: 'Ganyu',
-    identity: 'a calm woman with a soft oval face, long pale blue hair gathered at the nape, straight bangs over level brows, violet-gold eyes, and curved red-black horns rising above her hair',
+    work: 'Genshin Impact',
+    identity: 'a calm woman with a soft oval face, straight bangs over level brows, long pale blue hair gathered at the nape, violet-gold eyes with a gentle upper lid, and curved red-black horns rising above her hair',
     figure: 'A slim frame with a gentle slope to the shoulders',
     palette: ['pale blue', 'violet', 'gold'],
     fabric: 'silk',
     signature: 'the gold tassel at her belt',
-    lock: 'a soft oval face, violet-gold eyes and curved red-black horns',
+    lock: 'straight bangs, violet-gold eyes and curved red-black horns',
     style: 'fantasy'
   },
   navia: {
     en: 'Navia',
-    identity: 'a confident woman with a heart-shaped face, long wavy blonde hair swept to one side, bright blue eyes under lifted brows, and a wide feathered hat',
+    work: 'Genshin Impact',
+    identity: 'a confident woman with a heart-shaped face, a side-swept fringe over long wavy blonde hair swept to one side, bright blue eyes with lifted lids, and a wide feathered hat on her head',
     figure: 'A full hourglass frame with a small waist',
     palette: ['ivory', 'gold', 'charcoal'],
     fabric: 'silk',
@@ -180,27 +185,30 @@ export const IDENTITY = {
   },
   'yae-miko': {
     en: 'Yae Miko',
-    identity: 'a poised woman with a narrow oval face, long pink hair straight to the waist, tall fox ears above her head, violet eyes with a languid upper lid, and gold fox charms in her hair',
+    work: 'Genshin Impact',
+    identity: 'a poised woman with a narrow oval face, a blunt fringe over her brow, long pink hair straight to the waist, tall fox ears above her head, violet eyes with a languid upper lid, and gold fox charms in her hair',
     figure: 'A tall graceful frame with a narrow waist',
     palette: ['pink', 'violet', 'gold'],
     fabric: 'silk',
     signature: 'the gold fox charms in her hair',
-    lock: 'tall fox ears, violet eyes with a languid lid and long pink hair',
+    lock: 'a blunt fringe, tall fox ears, violet eyes with a languid lid and long pink hair',
     style: 'fantasy'
   },
   mualani: {
     en: 'Mualani',
-    identity: 'a sun-tanned woman with a round open face, short white-blue hair cut around her jaw, teal eyes, a flower hair ornament above one ear, and a scatter of freckles across her nose',
+    work: 'Genshin Impact',
+    identity: 'a sun-tanned woman with a round open face, a soft fringe over short white-blue hair cut around her jaw, teal eyes with a bright upper lid and a scatter of freckles across her nose, and a flower hair ornament above one ear',
     figure: 'A compact athletic frame with strong shoulders',
     palette: ['ivory', 'teal', 'coral'],
     fabric: 'linen',
     signature: 'the flower hair ornament above one ear',
-    lock: 'a round open face, teal eyes and short white-blue hair',
+    lock: 'a round open face, teal eyes and short white-blue hair with a flower ornament',
     style: 'fantasy'
   },
   dehya: {
     en: 'Dehya',
-    identity: 'a strong woman with a broad cheekboned face, dark sun-warmed skin, long pale blonde hair swept back, golden eyes, and gold bands around both wrists',
+    work: 'Genshin Impact',
+    identity: 'a strong woman with a broad cheekboned face and dark sun-warmed skin, a centre-parted fringe in long pale blonde hair swept back from her face, golden eyes with a steady lid, and gold bands around both wrists with a gold earring at one ear',
     figure: 'A tall athletic frame with square shoulders',
     palette: ['gold', 'deep red', 'charcoal'],
     fabric: 'linen',
@@ -210,18 +218,20 @@ export const IDENTITY = {
   },
   clorinde: {
     en: 'Clorinde',
-    identity: 'a cool woman with a narrow face and level jaw, deep navy hair in a short even cut, violet eyes with calm lids, and a silver chain lying across her collar',
+    work: 'Genshin Impact',
+    identity: 'a cool woman with a narrow face and level jaw, a straight fringe over short deep navy hair in an even cut, violet eyes with calm lids, and a silver chain lying across her collar',
     figure: 'A lean upright frame with narrow hips',
     palette: ['navy', 'silver', 'bone white'],
     fabric: 'wool',
     signature: 'the silver chain across her collar',
-    lock: 'a narrow level jaw, violet eyes and a short deep navy cut',
+    lock: 'a narrow level jaw, violet eyes and a short deep navy cut with a straight fringe',
     style: 'fantasy'
   },
   // ── 붕괴: 스타레일 ─────────────────────────────────────────────────────────
   kafka: {
     en: 'Kafka',
-    identity: 'a poised woman with a long oval face, burgundy-purple hair falling past her shoulders, magenta eyes with a lazy upper lid, and sunglasses pushed up on her head',
+    work: 'Honkai: Star Rail',
+    identity: 'a poised woman with a long oval face, a side-swept fringe over burgundy-purple hair falling past her shoulders, magenta eyes with a lazy upper lid, and sunglasses pushed up on her head',
     figure: 'A tall hourglass frame with a narrow waist',
     palette: ['burgundy', 'violet', 'black'],
     fabric: 'silk',
@@ -231,7 +241,8 @@ export const IDENTITY = {
   },
   acheron: {
     en: 'Acheron',
-    identity: 'a quiet woman with a still oval face, long dark purple hair with red cords braided through it, violet eyes that stay half open, and a red cord knotted at her collar',
+    work: 'Honkai: Star Rail',
+    identity: 'a quiet woman with a still oval face, a straight fringe over long dark purple hair with red cords braided through it, violet eyes that stay half open, and a red cord knotted at her collar',
     figure: 'A tall lean frame with straight shoulders',
     palette: ['violet', 'black', 'silver'],
     fabric: 'wool',
@@ -241,7 +252,8 @@ export const IDENTITY = {
   },
   'black-swan': {
     en: 'Black Swan',
-    identity: 'a mysterious woman with an oval face and soft jaw, long dark hair under a gold-threaded veil pinned at her crown, violet eyes with heavy lids, and a thin gold thread at one temple',
+    work: 'Honkai: Star Rail',
+    identity: 'a mysterious woman with an oval face and soft jaw, a centre-parted fringe under a gold-threaded veil pinned at her crown, long dark hair, violet eyes with heavy lids, and a thin gold thread at one temple',
     figure: 'A tall soft-frame with a narrow waist',
     palette: ['violet', 'black', 'gold'],
     fabric: 'silk',
@@ -251,7 +263,8 @@ export const IDENTITY = {
   },
   firefly: {
     en: 'Firefly',
-    identity: 'a gentle woman with a round soft face, long silver-grey hair straight to the waist, pink-teal gradient eyes, a black hairband over her crown, and a teal ribbon at her collar',
+    work: 'Honkai: Star Rail',
+    identity: 'a gentle woman with a round soft face, a straight fringe over long silver-grey hair straight to the waist, pink-teal gradient eyes with a soft upper lid, a black hairband over her crown, and a teal ribbon at her collar',
     figure: 'A small light frame with soft shoulders',
     palette: ['silver', 'teal', 'black'],
     fabric: 'silk',
@@ -261,7 +274,8 @@ export const IDENTITY = {
   },
   robin: {
     en: 'Robin',
-    identity: 'a graceful woman with an oval face, long pale lavender hair with a soft side part, grey-violet eyes, small feathered ear wings, and a halo of light floating above her head',
+    work: 'Honkai: Star Rail',
+    identity: 'a graceful woman with an oval face, a swept fringe over long pale lavender hair with a soft side part, grey-violet eyes with a calm lid, small feathered ear wings at her temples, and a halo of light floating above her head',
     figure: 'A tall slim frame with a long neck',
     palette: ['lavender', 'bone white', 'gold'],
     fabric: 'silk',
@@ -271,7 +285,8 @@ export const IDENTITY = {
   },
   sparkle: {
     en: 'Sparkle',
-    identity: 'a mischievous woman with a round face and sharp chin, dark brown hair in low twintails with a blunt fringe, red eyes with a mocking tilt, and a white fox mask pushed up on her head',
+    work: 'Honkai: Star Rail',
+    identity: 'a mischievous woman with a round face and sharp chin, a blunt fringe over dark brown hair in low twintails, red eyes with a mocking upper lid, and a white fox mask pushed up on her head',
     figure: 'A small light frame with quick shoulders',
     palette: ['crimson', 'black', 'gold'],
     fabric: 'silk',
@@ -281,7 +296,8 @@ export const IDENTITY = {
   },
   himeko: {
     en: 'Himeko',
-    identity: 'an adult woman with a long oval face, long scarlet hair in thick waves past her waist, amber-gold eyes, and a thin gold chain hanging from her glasses',
+    work: 'Honkai: Star Rail',
+    identity: 'an adult woman with a long oval face, a side-swept fringe over long scarlet hair in thick waves past her waist, amber-gold eyes with a warm upper lid, and thin gold-rimmed glasses with a gold chain',
     figure: 'A mature hourglass frame with a narrow waist',
     palette: ['scarlet', 'black', 'gold'],
     fabric: 'silk',
@@ -291,7 +307,8 @@ export const IDENTITY = {
   },
   jade: {
     en: 'Jade',
-    identity: 'a polished woman with an oval face, long dark hair in a neat wave, violet eyes with a measuring lid, a beauty mark beside her lips, and a jade ring on one finger',
+    work: 'Honkai: Star Rail',
+    identity: 'a polished woman with an oval face, a side-parted fringe over long dark hair in a neat wave, violet eyes with a measuring lid, a beauty mark beside her lips, and a jade ring on one finger',
     figure: 'A tall elegant frame with a narrow waist',
     palette: ['emerald', 'gold', 'black'],
     fabric: 'silk',
@@ -302,7 +319,8 @@ export const IDENTITY = {
   // ── 젠레스 존 제로 ─────────────────────────────────────────────────────────
   'hoshimi-miyabi': {
     en: 'Hoshimi Miyabi',
-    identity: 'a composed woman with a narrow oval face, tall fox ears above her head, long black hair falling straight down her back, crimson eyes with calm lids, and a white fur collar at her throat',
+    work: 'Zenless Zone Zero',
+    identity: 'a composed woman with a narrow oval face, a straight fringe over long black hair falling straight down her back, crimson eyes with calm lids, tall fox ears above her head, and a white fur collar at her throat',
     figure: 'A tall poised frame with a narrow waist',
     palette: ['black', 'bone white', 'ice blue'],
     fabric: 'wool',
@@ -312,7 +330,8 @@ export const IDENTITY = {
   },
   'jane-doe': {
     en: 'Jane Doe',
-    identity: 'a playful woman with a heart-shaped face and a pointed chin, chin-length ash-pink hair ending at her jaw, sharp gold eyes, small dark ears on top of her head, and a slim grey rat tail',
+    work: 'Zenless Zone Zero',
+    identity: 'a playful woman with a heart-shaped face and a pointed chin, a soft fringe over chin-length ash-pink hair ending at her jaw, sharp gold eyes with a sly lid, small dark mouse ears on top of her head, and a slim grey rat tail',
     figure: 'A slim frame with a soft waist',
     palette: ['ash pink', 'black', 'gold'],
     fabric: 'leather',
@@ -322,7 +341,8 @@ export const IDENTITY = {
   },
   'burnice-white': {
     en: 'Burnice White',
-    identity: 'an energetic woman with a round face, blonde hair in twintails flying out at the sides, red eyes wide with mischief, a black choker at her throat, and pale ash smudges on one cheek',
+    work: 'Zenless Zone Zero',
+    identity: 'an energetic woman with a round face, a straight fringe over blonde hair in twintails flying out at the sides, red eyes with wide upper lids and a mischievous look, a black choker at her throat, and pale ash smudges on one cheek',
     figure: 'A compact frame with quick shoulders',
     palette: ['orange', 'black', 'crimson'],
     fabric: 'leather',
@@ -332,28 +352,31 @@ export const IDENTITY = {
   },
   'evelyn-chevalier': {
     en: 'Evelyn Chevalier',
-    identity: 'a lethal woman with a narrow face, short silver hair cut close at the jaw, red eyes with level lids, and a red ribbon tied at her throat',
+    work: 'Zenless Zone Zero',
+    identity: 'a lethal woman with a narrow face, a blunt fringe over short silver hair cut close at the jaw, red eyes with level lids, and a red ribbon tied at her throat',
     figure: 'A lean tall frame with square shoulders',
     palette: ['silver', 'black', 'crimson'],
     fabric: 'wool',
     signature: 'the red ribbon at her throat',
-    lock: 'a narrow face, red eyes and a short silver cut',
+    lock: 'a narrow face, red eyes and a short silver cut with a blunt fringe',
     style: 'tech'
   },
   'astra-yao': {
     en: 'Astra Yao',
-    identity: 'a glamorous woman with a soft oval face, long dark hair in loose waves, violet eyes with bright lids, and feathered ornaments pinned through her hair',
+    work: 'Zenless Zone Zero',
+    identity: 'a glamorous woman with a soft oval face, a side-parted fringe over long dark hair in loose waves, violet eyes with bright lids, and feathered ornaments pinned through her hair',
     figure: 'A tall hourglass frame with a narrow waist',
     palette: ['violet', 'black', 'silver'],
     fabric: 'silk',
     signature: 'the feathered ornaments in her hair',
-    lock: 'a soft oval face, violet eyes and feathered ornaments',
+    lock: 'a soft oval face, violet eyes and feathered ornaments in long dark waves',
     style: 'tech'
   },
   // ── 명조: 워더링 웨이브 ────────────────────────────────────────────────────
   camellya: {
     en: 'Camellya',
-    identity: 'a dangerous woman with a narrow face, a narrow jaw and high cheekbones, long wavy white hair tipped crimson, ruby red eyes with a feral tilt, and a single red camellia tucked above one ear',
+    work: 'Wuthering Waves',
+    identity: 'a dangerous woman with a narrow face, a narrow jaw and high cheekbones, a centre-parted fringe over long wavy white hair tipped crimson, ruby red eyes with a feral tilt and dark lashes, and a single red camellia tucked above one ear',
     figure: 'A tall lean frame with a narrow waist',
     palette: ['bone white', 'crimson', 'black'],
     fabric: 'silk',
@@ -363,7 +386,8 @@ export const IDENTITY = {
   },
   yinlin: {
     en: 'Yinlin',
-    identity: 'a sharp woman with an oval face, long wavy crimson hair with a soft side part, emerald eyes with thin lids, and silver rings stacked at both wrists',
+    work: 'Wuthering Waves',
+    identity: 'a sharp woman with an oval face, a swept fringe over long wavy crimson hair with a soft side part, emerald eyes with thin lids, and silver rings stacked at both wrists',
     figure: 'A tall slim frame with a narrow waist',
     palette: ['crimson', 'silver', 'black'],
     fabric: 'silk',
@@ -373,7 +397,8 @@ export const IDENTITY = {
   },
   changli: {
     en: 'Changli',
-    identity: 'an elegant woman with a long oval face, long ivory hair tipped crimson with a swept fringe, amber-red eyes, and a phoenix feather pinned in her hair',
+    work: 'Wuthering Waves',
+    identity: 'an elegant woman with a long oval face, a swept fringe over long ivory hair tipped crimson, amber-red eyes with upswept lids and a phoenix-like tilt, and a phoenix feather pinned in her hair',
     figure: 'A tall graceful frame with a long neck',
     palette: ['ivory', 'crimson', 'gold'],
     fabric: 'silk',
@@ -383,7 +408,8 @@ export const IDENTITY = {
   },
   'the-shorekeeper': {
     en: 'The Shorekeeper',
-    identity: 'a serene woman with a still oval face, long pale ice-blue hair floating a little away from her shoulders, aquamarine eyes, and blue butterflies circling her shoulders',
+    work: 'Wuthering Waves',
+    identity: 'a serene woman with a still oval face, a centre-parted fringe over long pale ice-blue hair floating a little away from her shoulders, aquamarine eyes with a still lid, and blue butterflies circling her shoulders',
     figure: 'A tall weightless frame with straight shoulders',
     palette: ['ice blue', 'bone white', 'aquamarine'],
     fabric: 'silk',
@@ -393,7 +419,8 @@ export const IDENTITY = {
   },
   chisha: {
     en: 'Chisha',
-    identity: 'a bold woman with a broad, square face, a broad brow and firm jaw, long dark hair tied high with gold ornaments, gold eyes with a hard tilt, and red cords wrapped around both wrists',
+    work: 'Wuthering Waves',
+    identity: 'a bold woman with a broad, square face, a broad brow and firm jaw, a straight fringe over long dark hair tied high with gold ornaments, gold eyes with a hard upper lid, and red cords wrapped around both wrists',
     figure: 'A tall strong frame with square shoulders',
     palette: ['black', 'gold', 'crimson'],
     fabric: 'brocade',
@@ -404,7 +431,8 @@ export const IDENTITY = {
   // ── 체인소 맨 · 스파이 패밀리 ──────────────────────────────────────────────
   makima: {
     en: 'Makima',
-    identity: 'a composed woman with a narrow oval face, long strawberry-red hair in a low braid over one shoulder, pale gold ringed eyes with a level lid, and a thin black choker at her throat',
+    work: 'Chainsaw Man',
+    identity: 'a composed woman with a narrow oval face, a straight fringe over long strawberry-red hair in a low braid over one shoulder, pale gold ringed eyes with a level lid, and a thin black choker at her throat',
     figure: 'A slim frame with a narrow waist',
     palette: ['strawberry red', 'black', 'cream'],
     fabric: 'wool',
@@ -414,7 +442,8 @@ export const IDENTITY = {
   },
   himeno: {
     en: 'Himeno',
-    identity: 'an adult woman with a long tired face, short messy black hair cut at her neck, one eye behind a black eyepatch, a faint scar beneath it, and a cigarette between two fingers',
+    work: 'Chainsaw Man',
+    identity: 'an adult woman with a long tired face, a ragged fringe over short messy black hair cut at her neck, one warm brown eye with a tired lid beside a black eyepatch and a faint scar beneath it, and a cigarette between two fingers',
     figure: 'A lean frame with narrow shoulders',
     palette: ['black', 'olive', 'grey'],
     fabric: 'wool',
@@ -424,70 +453,77 @@ export const IDENTITY = {
   },
   'yor-forger': {
     en: 'Yor Forger',
-    identity: 'an elegant woman with a soft oval face, long straight black hair with a parted fringe, red eyes with gentle lids, and a gold hairband over her crown',
+    work: 'Spy x Family',
+    identity: 'an elegant woman with a soft oval face, a parted fringe over long straight black hair, red eyes with a gentle upper lid, and a gold hairband over her crown',
     figure: 'A tall slim frame with a narrow waist',
     palette: ['black', 'deep red', 'cream'],
     fabric: 'wool',
     signature: 'the gold hairband over her crown',
-    lock: 'a soft oval face, red eyes and a gold hairband',
+    lock: 'a soft oval face, red eyes and a gold hairband over long black hair',
     style: 'modern'
   },
   // ── Fate/Grand Order ───────────────────────────────────────────────────────
   'jeanne-d-arc': {
     en: "Jeanne d'Arc Alter",
-    identity: 'a stern woman with a narrow sharp face, short silver-white hair cut at the jaw, golden-amber eyes with hard lids, and a black headpiece across her brow',
+    work: 'Fate/Grand Order',
+    identity: 'a stern woman with a narrow sharp face, a blunt fringe over short silver-white hair cut at the jaw, golden-amber eyes with hard lids, and a black headpiece across her brow',
     figure: 'A tall lean frame with square shoulders',
     palette: ['silver', 'black', 'amber'],
     fabric: 'steel',
     signature: 'the black headpiece across her brow',
-    lock: 'a narrow sharp face, golden-amber eyes and a black headpiece',
+    lock: 'a narrow sharp face, golden-amber eyes and a black headpiece over short silver hair',
     style: 'fantasy'
   },
   ishtar: {
     en: 'Ishtar',
-    identity: 'a proud woman with an oval face, long twin-tailed black hair tied high, crimson eyes with an imperious tilt, and a golden crown headpiece with jeweled arm bands',
+    work: 'Fate/Grand Order',
+    identity: 'a proud woman with an oval face, a straight fringe over long twin-tailed black hair tied high, crimson eyes with an imperious tilt and a sharp upper lid, and a golden crown headpiece with jeweled arm bands',
     figure: 'A tall hourglass frame with a narrow waist',
     palette: ['black', 'gold', 'crimson'],
     fabric: 'silk',
     signature: 'the golden crown headpiece in her hair',
-    lock: 'an oval face, crimson eyes and long black twin tails',
+    lock: 'an oval face, crimson eyes and long black twin tails under a golden crown',
     style: 'fantasy'
   },
   scathach: {
     en: 'Scathach',
-    identity: 'a warrior woman with a long narrow face, long wine-red hair tied back with a stray strand at her cheek, crimson eyes with a cold lid, and a silver chain across her shoulder guard',
+    work: 'Fate/Grand Order',
+    identity: 'a warrior woman with a long narrow face, a straight fringe over long wine-red hair tied back with a stray strand at her cheek, crimson eyes with a cold lid, and a silver chain across her shoulder guard',
     figure: 'A tall strong frame with long limbs',
     palette: ['wine red', 'silver', 'black'],
     fabric: 'leather',
     signature: 'the silver chain across her shoulder guard',
-    lock: 'a long narrow face, crimson eyes and long wine-red hair',
+    lock: 'a long narrow face, crimson eyes and long wine-red hair tied back',
     style: 'fantasy'
   },
   // ── 에반게리온 · 아카메가 벌한다 ───────────────────────────────────────────
   'katsuragi-misato': {
     en: 'Katsuragi Misato',
-    identity: 'an adult woman with a long oval face, long purple hair falling past her shoulders, brown eyes with a tired warm lid, and a silver cross pendant at her throat',
+    work: 'Neon Genesis Evangelion',
+    identity: 'an adult woman with a long oval face, a soft side-parted fringe over long purple hair falling past her shoulders, brown eyes with a tired warm lid, and a silver cross pendant at her throat',
     figure: 'A mature slim frame with a narrow waist',
     palette: ['purple', 'deep red', 'khaki'],
     fabric: 'cotton',
     signature: 'the silver cross pendant at her throat',
-    lock: 'a long oval face, brown eyes and long purple hair',
+    lock: 'a long oval face, brown eyes and long purple hair with a side-parted fringe',
     style: 'modern'
   },
   esdeath: {
     en: 'Esdeath',
-    identity: 'a tall imperious woman with a long narrow face, long pale blue hair straight down her back, ice-blue eyes with a cruel lid, and silver epaulettes at her shoulders',
+    work: 'Akame ga Kill',
+    identity: 'a tall imperious woman with a long narrow face, a centre-parted fringe in long pale blue hair straight down her back, ice-blue eyes with a cruel lid, and silver epaulettes at her shoulders',
     figure: 'A tall strong frame with long limbs',
     palette: ['ice blue', 'bone white', 'navy'],
     fabric: 'wool',
     signature: 'the silver epaulettes at her shoulders',
-    lock: 'a long narrow face, ice-blue eyes and long pale blue hair',
+    lock: 'a long narrow face, ice-blue eyes and long pale blue hair from a centre part',
     style: 'military'
   },
   // ── FF7 · 니어 · 코노스바 · 공각기동대 · 카우보이 비밥 ─────────────────────
   'tifa-lockhart': {
     en: 'Tifa Lockhart',
-    identity: 'a strong woman with a soft oval face, long straight black hair with a parted fringe, crimson eyes with warm lids, and a white ribbon tied in her hair',
+    work: 'Final Fantasy VII',
+    identity: 'a strong woman with a soft oval face, a parted fringe over long straight black hair, crimson eyes with warm lids, and a white ribbon tied in her hair',
     figure: 'An athletic hourglass frame with a narrow waist',
     palette: ['black', 'bone white', 'crimson'],
     fabric: 'cotton',
@@ -497,7 +533,8 @@ export const IDENTITY = {
   },
   aerith: {
     en: 'Aerith Gainsborough',
-    identity: 'a warm woman with a round face, long chestnut-brown hair in a braid down her back with a fringe over her brow, emerald eyes, and a pink ribbon at the crown of her braid',
+    work: 'Final Fantasy VII',
+    identity: 'a warm woman with a round face, a fringe over her brow on long chestnut-brown hair in a braid down her back, emerald eyes with a warm lid, and a pink ribbon at the crown of her braid',
     figure: 'A slim frame with soft shoulders',
     palette: ['pink', 'chestnut', 'deep green'],
     fabric: 'cotton',
@@ -507,17 +544,19 @@ export const IDENTITY = {
   },
   '2b': {
     en: '2B',
-    identity: 'a pale android woman with a smooth oval face, short silver hair cut at the jaw with a short fringe, a black blindfold covering her eyes, and white feather trim at her collar',
+    work: 'Nier: Automata',
+    identity: 'a pale android woman with a smooth oval face, a short fringe over short silver hair cut at the jaw, her eyes always hidden behind a black blindfold, and white feather trim at her collar',
     figure: 'A tall lean frame with long limbs',
     palette: ['black', 'bone white', 'silver'],
     fabric: 'leather',
     signature: 'the black blindfold across her eyes',
-    lock: 'a smooth oval face, a black blindfold and a short silver cut',
+    lock: 'a smooth oval face, a black blindfold and a short silver cut with a short fringe',
     style: 'gothic'
   },
   wiz: {
     en: 'Wiz',
-    identity: 'a gentle woman with an oval face, long wavy brown hair falling over one eye, dark brown eyes with soft lids, and a silver brooch at her collar',
+    work: 'Kono Subarashii Sekai ni Shukufuku wo!',
+    identity: 'a gentle woman with an oval face, a soft fringe over long wavy brown hair falling over one eye, dark brown eyes with soft lids, and a silver brooch at her collar',
     figure: 'A soft tall frame with a narrow waist',
     palette: ['chestnut', 'bone white', 'blue'],
     fabric: 'wool',
@@ -527,28 +566,31 @@ export const IDENTITY = {
   },
   'kusanagi-motoko': {
     en: 'Kusanagi Motoko',
-    identity: 'a cool woman with a narrow face and flat cheekbones, short dark indigo hair cut in a blunt bob, crimson-violet eyes with a still lid, and a cable port at the back of her neck',
+    work: 'Ghost in the Shell',
+    identity: 'a cool woman with a narrow face and flat cheekbones, a straight fringe over short dark indigo hair cut in a blunt bob, crimson-violet eyes with a still lid, and a cable port at the back of her neck',
     figure: 'A lean athletic frame with square shoulders',
     palette: ['indigo', 'black', 'violet'],
     fabric: 'leather',
     signature: 'the cable port at the back of her neck',
-    lock: 'a narrow face, crimson-violet eyes and a blunt indigo bob',
+    lock: 'a narrow face, crimson-violet eyes and a blunt indigo bob with a straight fringe',
     style: 'tech'
   },
   'faye-valentine': {
     en: 'Faye Valentine',
-    identity: 'a sly woman with a heart-shaped face, short dark violet hair curling at her jaw, green eyes with a sly lid, and a yellow headband across her brow',
+    work: 'Cowboy Bebop',
+    identity: 'a sly woman with a heart-shaped face, a side-swept fringe over short dark violet hair curling at her jaw, green eyes with a sly lid, and a yellow headband across her brow',
     figure: 'A tall hourglass frame with a narrow waist',
     palette: ['violet', 'yellow', 'crimson'],
     fabric: 'silk',
     signature: 'the yellow headband across her brow',
-    lock: 'a heart-shaped face, green eyes and a yellow headband',
+    lock: 'a heart-shaped face, green eyes and a yellow headband over short violet hair',
     style: 'modern'
   },
   // ── 명일방주 · 장송의 프리렌 ───────────────────────────────────────────────
   surtr: {
     en: 'Surtr',
-    identity: 'a calm woman with a still oval face, long crimson hair with a straight fringe, violet eyes that stay level, small dark curved horns above her hair, and embers drifting from one fingertip',
+    work: 'Arknights',
+    identity: 'a calm woman with a still oval face, a straight fringe over long crimson hair, violet eyes that stay level under a calm lid, small dark curved horns above her hair, and embers drifting from one fingertip',
     figure: 'A tall slim frame with narrow hips',
     palette: ['crimson', 'violet', 'black'],
     fabric: 'wool',
@@ -558,7 +600,8 @@ export const IDENTITY = {
   },
   texas: {
     en: 'Texas',
-    identity: 'a quiet woman with a narrow face, long straight black hair with a soft fringe, golden-amber eyes with a flat lid, wolf ears on top of her head, and a wolf tail behind her',
+    work: 'Arknights',
+    identity: 'a quiet woman with a narrow face, a soft fringe over long straight black hair, golden-amber eyes with a flat lid, grey wolf ears on top of her head, and a wolf tail behind her',
     figure: 'A slim upright frame with narrow shoulders',
     palette: ['black', 'grey', 'amber'],
     fabric: 'wool',
@@ -568,7 +611,8 @@ export const IDENTITY = {
   },
   ubel: {
     en: 'Übel',
-    identity: 'a confident woman with a soft oval face, dark green hair gathered into a low side ponytail over her left shoulder with long side-swept bangs, green eyes that sit half lidded, and a faint green shimmer along one hand',
+    work: 'Sousou no Frieren',
+    identity: 'a confident woman with a soft oval face, long side-swept bangs over dark green hair gathered into a low side ponytail over her left shoulder, half-lidded green eyes, and a green ribbon that ties her ponytail',
     figure: 'A slim frame with a soft waist',
     palette: ['deep green', 'bone white', 'charcoal'],
     fabric: 'wool',
@@ -579,49 +623,54 @@ export const IDENTITY = {
   // ── 니케 ──────────────────────────────────────────────────────────────────
   rapi: {
     en: 'Rapi',
-    identity: 'a steady woman with a narrow serious face, short dark red hair cut at the jaw with a short fringe, grey eyes with a level lid, and a black tactical harness across her chest',
+    work: 'Nikke',
+    identity: 'a steady woman with a narrow serious face, a short fringe over short dark red hair cut at the jaw, grey eyes with a level lid, and a black tactical harness across her chest',
     figure: 'A lean athletic frame with square shoulders',
     palette: ['dark red', 'black', 'grey'],
     fabric: 'leather',
     signature: 'the black tactical harness across her chest',
-    lock: 'a narrow serious face, grey eyes and a short dark red cut',
+    lock: 'a narrow serious face, grey eyes and a short dark red cut with a short fringe',
     style: 'tech'
   },
   modernia: {
     en: 'Modernia',
-    identity: 'a gentle woman with a soft oval face, long white hair with a straight fringe, red eyes with a distant lid, a faint red glow at her collar, and white plates along her shoulders',
+    work: 'Nikke',
+    identity: 'a gentle woman with a soft oval face, a straight fringe over long white hair, red eyes with a distant lid, a faint red glow at her collar, and white armoured plates along her shoulders',
     figure: 'A slim frame with soft shoulders',
     palette: ['bone white', 'black', 'crimson'],
     fabric: 'silk',
     signature: 'the faint red glow at her collar',
-    lock: 'a soft oval face, red eyes and long white hair',
+    lock: 'a soft oval face, red eyes and long white hair with a straight fringe',
     style: 'tech'
   },
 
   // ── 미성년·학생 명단 (성인 컷 0, 일상 패션만) ──────────────────────────────
   'shinobu-kocho': {
     en: 'Shinobu Kocho',
-    identity: 'a small composed young woman with a round face and pointed chin, black hair fading to purple at the tips gathered at her nape, violet eyes that curve up at the corners, and a butterfly hair ornament at the back of her head',
+    work: 'Kimetsu no Yaiba',
+    identity: 'a small composed young woman with a round face and pointed chin, a soft fringe over black hair fading to purple at the tips and gathered at her nape, violet eyes with curved lids that smile at the corners, and a butterfly hair ornament at the back of her head',
     figure: 'A small light frame with narrow shoulders',
     palette: ['violet', 'black', 'butterfly purple'],
     fabric: 'silk',
     signature: 'the butterfly hair ornament at the back of her head',
-    lock: 'a round face, violet eyes and black hair fading to purple',
+    lock: 'a round face, violet eyes and black hair fading to purple at the tips',
     style: 'fantasy'
   },
   'kochou-shinobu': {
     en: 'Kochou Shinobu',
-    identity: 'a small composed young woman with a round face, black hair fading to purple at the tips with a soft fringe, violet eyes with a polite curve, and a butterfly hair ornament at the back of her head',
+    work: 'Kimetsu no Yaiba',
+    identity: 'a small composed young woman with a round face and pointed chin, a soft fringe over black hair fading to purple at the tips and gathered at her nape, violet eyes with curved lids that smile at the corners, and a butterfly hair ornament at the back of her head',
     figure: 'A small light frame with narrow shoulders',
     palette: ['violet', 'black', 'butterfly purple'],
     fabric: 'silk',
     signature: 'the butterfly hair ornament at the back of her head',
-    lock: 'a round face, violet eyes and black hair fading to purple',
+    lock: 'a round face, violet eyes and black hair fading to purple at the tips',
     style: 'fantasy'
   },
   'kanroji-mitsuri': {
     en: 'Kanroji Mitsuri',
-    identity: 'a cheerful young woman with a soft round face, braided pink hair tipped green hanging over both shoulders, bright green eyes with an open curve, and a small mole under one eye',
+    work: 'Kimetsu no Yaiba',
+    identity: 'a cheerful young woman with a soft round face, a soft fringe over braided pink hair tipped green hanging over both shoulders, bright green eyes with a cheerful upper lid and a small mole under one eye, and the green-tipped braid falling over one shoulder',
     figure: 'A light frame with soft shoulders',
     palette: ['pink', 'catmint green', 'black'],
     fabric: 'cotton',
@@ -631,7 +680,8 @@ export const IDENTITY = {
   },
   yunyun: {
     en: 'Yunyun',
-    identity: 'a young woman with a round face, brown hair in soft twintails tied with pink ribbons, red eyes with a proud tilt, and a pink ribbon above each ear',
+    work: 'Kono Subarashii Sekai ni Shukufuku wo!',
+    identity: 'a young woman with a round face, a straight fringe over brown hair in soft twintails tied with pink ribbons, red eyes with a proud upper lid, and a pink ribbon above each ear',
     figure: 'A light compact frame',
     palette: ['pink', 'chestnut brown', 'black'],
     fabric: 'wool',
@@ -641,17 +691,19 @@ export const IDENTITY = {
   },
   aqua: {
     en: 'Aqua',
-    identity: 'a young woman with a round face, long blue hair in a half updo with a loop of hair standing at her crown, blue eyes with a bright open look, and a white loop hair ornament on top of her head',
+    work: 'Kono Subarashii Sekai ni Shukufuku wo!',
+    identity: 'a young woman with a round face, a straight fringe over long blue hair in a half updo with a loop of hair standing at her crown, blue eyes with a bright upper lid, and a white loop hair ornament on top of her head',
     figure: 'A light slim frame with narrow shoulders',
     palette: ['blue', 'bone white', 'gold'],
     fabric: 'cotton',
     signature: 'the white loop hair ornament at her crown',
-    lock: 'a round face, blue eyes and long blue hair in a half updo',
+    lock: 'a round face, blue eyes and long blue hair in a half updo with a loop',
     style: 'fantasy'
   },
   darkness: {
     en: 'Darkness',
-    identity: 'a tall young woman with an oval face, long blonde hair pulled into a high ponytail, blue eyes with a level lid, and a black hair ribbon at her crown',
+    work: 'Kono Subarashii Sekai ni Shukufuku wo!',
+    identity: 'a tall young woman with an oval face, a side-swept fringe over long blonde hair pulled into a high ponytail, blue eyes with a level lid, and a black hair ribbon at her crown',
     figure: 'A tall straight frame with broad shoulders',
     palette: ['golden blonde', 'black', 'blue'],
     fabric: 'linen',
@@ -661,37 +713,41 @@ export const IDENTITY = {
   },
   'ayanami-rei': {
     en: 'Rei Ayanami',
-    identity: 'a quiet young woman with a narrow oval face, short pale blue hair cut at the jaw, red eyes with a flat calm lid, and pale skin with almost no colour in her cheeks',
+    work: 'Neon Genesis Evangelion',
+    identity: 'a quiet young woman with a narrow oval face, a blunt fringe over short pale blue hair cut at the jaw, red eyes with a flat calm lid, white interface headset clips at her temples, and pale porcelain cheeks',
     figure: 'A small light frame with narrow shoulders',
     palette: ['pale blue', 'white', 'black'],
     fabric: 'cotton',
     signature: 'the white interface headset clips at her temples',
-    lock: 'a narrow oval face, red eyes and a short pale blue cut',
+    lock: 'a narrow oval face, red eyes and a short pale blue cut with a blunt fringe',
     style: 'casual'
   },
   'souryuu-asuka-langley': {
     en: 'Asuka Langley Soryu',
-    identity: 'a proud young woman with a pointed face and a pointed chin, long orange-red hair with a side part, blue eyes with a sharp proud tilt, and red interface headset clips at her temples',
+    work: 'Neon Genesis Evangelion',
+    identity: 'a proud young woman with a pointed face and a pointed chin, a swept fringe over long orange-red hair with a side part, blue eyes with a sharp proud upper lid, and red interface headset clips at her temples',
     figure: 'A compact light frame with straight shoulders',
     palette: ['orange red', 'red', 'white'],
     fabric: 'cotton',
     signature: 'the red interface headset clips at her temples',
-    lock: 'a pointed chin, sharp blue eyes and long orange-red hair',
+    lock: 'a pointed chin, sharp blue eyes and long orange-red hair with a side part',
     style: 'casual'
   },
   'violet-evergarden': {
     en: 'Violet Evergarden',
-    identity: 'a quiet young woman with an oval face, braided blonde hair wound at the back of her head with a red ribbon, blue eyes with a still lid, and a red ribbon tied at the end of her braid',
+    work: 'Violet Evergarden',
+    identity: 'a quiet young woman with an oval face, a centre-parted fringe over braided blonde hair wound at the back of her head with a red ribbon, blue eyes with a still lid, and the red ribbon tied at the end of her braid',
     figure: 'A small slim frame with a long neck',
     palette: ['blonde', 'white', 'red'],
     fabric: 'wool',
     signature: 'the red ribbon tied at the end of her braid',
-    lock: 'an oval face, blue eyes and a blonde braid wound at the back',
+    lock: 'an oval face, blue eyes and a blonde braid wound at the back with a red ribbon',
     style: 'vintage'
   },
   'kurokawa-akane': {
     en: 'Kurokawa Akane',
-    identity: 'a poised young woman with a slim oval face, shoulder-length navy blue hair with a soft fringe, blue eyes with star-shaped pupils and a calm lid',
+    work: 'Oshi no Ko',
+    identity: 'a poised young woman with a slim oval face, a soft fringe over shoulder-length navy blue hair, blue eyes with star-shaped pupils and a calm lid, and a single thin hairpin at one temple',
     figure: 'A slim light frame with narrow shoulders',
     palette: ['navy', 'white', 'amber'],
     fabric: 'cotton',
@@ -701,7 +757,8 @@ export const IDENTITY = {
   },
   'hoshino-ai': {
     en: 'Hoshino Ai',
-    identity: 'a radiant young woman with a round face, long dark purple hair with a fringe framing her face, magenta-violet eyes with star-shaped pupils, and a thin white hairband',
+    work: 'Oshi no Ko',
+    identity: 'a radiant young woman with a round face, a fringe framing her face over long dark purple hair, magenta-violet eyes with star-shaped pupils and bright lids, and a thin white hairband',
     figure: 'A light slim frame with narrow shoulders',
     palette: ['violet', 'white', 'rose'],
     fabric: 'cotton',
@@ -711,7 +768,8 @@ export const IDENTITY = {
   },
   'mikasa-ackerman': {
     en: 'Mikasa Ackerman',
-    identity: 'a composed young woman with a narrow oval face, short black hair cut at the jaw with a soft fringe, dark grey eyes with a still lid, and a red scarf wound at her neck',
+    work: 'Shingeki no Kyojin',
+    identity: 'a composed young woman with a narrow oval face, a soft fringe over short black hair cut at the jaw, dark grey eyes with a still lid, and a red scarf wound at her neck',
     figure: 'A compact athletic frame with straight shoulders',
     palette: ['charcoal', 'red', 'white'],
     fabric: 'wool',
@@ -721,9 +779,10 @@ export const IDENTITY = {
   },
   hoshino: {
     en: 'Hoshino',
+    work: 'Blue Archive',
     // v92(2026-12-10 성민 님 지시): `a small girl`를 지우고 6.5등신 비율을 못 박는다.
     // 내려다보는 하이앵글에서 머리가 커 보이던 컷은 카메라를 눈높이·턱높이로 내렸다.
-    identity: 'a petite teenage girl with balanced 6.5-head anime proportions and a round face, long wavy pink hair with a straight fringe, one orange eye and one blue eye, and a pink halo floating above her head',
+    identity: 'a petite teenage girl with balanced 6.5-head anime proportions and a round face, a straight fringe over long wavy pink hair, one orange eye and one blue eye with a bright lid, and a pink halo floating above her head',
     figure: 'A petite light frame with balanced six-and-a-half-head proportions',
     palette: ['pink', 'white', 'navy'],
     fabric: 'cotton',
@@ -733,7 +792,8 @@ export const IDENTITY = {
   },
   aris: {
     en: 'Aris',
-    identity: 'a bright girl with a round face, long straight navy-blue hair with a blunt fringe, wide blue eyes with a curious shine, and a white headband over her crown',
+    work: 'Blue Archive',
+    identity: 'a bright girl with a round face, a blunt fringe over long straight navy-blue hair, wide blue eyes with a curious shine and a round upper lid, and a white headband over her crown',
     figure: 'A light slim frame with narrow shoulders',
     palette: ['white', 'navy', 'sky blue'],
     fabric: 'cotton',
@@ -743,7 +803,8 @@ export const IDENTITY = {
   },
   'asuma-toki': {
     en: 'Asuma Toki',
-    identity: 'a quiet girl with a narrow oval face, pale ash-blonde hair in a long straight cut with a blunt fringe, icy blue eyes with a flat lid, and a cyan geometric halo above her head',
+    work: 'Blue Archive',
+    identity: 'a quiet girl with a narrow oval face, a blunt fringe over pale ash-blonde hair in a long straight cut, icy blue eyes with a flat lid, and a cyan geometric halo above her head',
     figure: 'A small slim frame with narrow shoulders',
     palette: ['ash blonde', 'navy', 'cyan'],
     fabric: 'cotton',
@@ -753,7 +814,8 @@ export const IDENTITY = {
   },
   'misono-mika': {
     en: 'Misono Mika',
-    identity: 'a bright girl with a round face, long pastel pink hair in loose waves with a fringe, golden eyes with a wide open look, a pastel halo above her head, and small white wings at her back',
+    work: 'Blue Archive',
+    identity: 'a bright girl with a round face, a fringe over long pastel pink hair in loose waves, golden eyes with a wide open look and a bright upper lid, a pastel halo above her head, and small white wings at her back',
     figure: 'A small light frame',
     palette: ['pastel pink', 'white', 'gold'],
     fabric: 'cotton',
@@ -763,7 +825,8 @@ export const IDENTITY = {
   },
   'hayase-yuuka': {
     en: 'Hayase Yuuka',
-    identity: 'a studious girl with a slim oval face, dark indigo hair in low twintails with a blunt fringe, blue-violet eyes behind a serious look, and a blue geometric halo above her head',
+    work: 'Blue Archive',
+    identity: 'a studious girl with a slim oval face, a blunt fringe over dark indigo hair in low twintails, blue-violet eyes behind a serious upper lid, and a blue geometric halo above her head',
     figure: 'A small slim frame with narrow shoulders',
     palette: ['indigo', 'white', 'blue'],
     fabric: 'cotton',
@@ -773,7 +836,8 @@ export const IDENTITY = {
   },
   shiroko: {
     en: 'Shiroko',
-    identity: 'a quiet girl with a narrow oval face, long silver-white hair with soft wolf-ear tufts on top of her head, bright blue eyes with a level lid, and a pale blue halo above her head',
+    work: 'Blue Archive',
+    identity: 'a quiet girl with a narrow oval face, a straight fringe over long silver-white hair with soft wolf-ear tufts on top of her head, bright blue eyes with a level lid, and a pale blue halo above her head',
     figure: 'A small light frame',
     palette: ['silver white', 'blue', 'navy'],
     fabric: 'cotton',
@@ -783,7 +847,8 @@ export const IDENTITY = {
   },
   'tsukatsuki-rio': {
     en: 'Tsukatsuki Rio',
-    identity: 'a calm girl with an oval face, long straight black hair falling past her shoulders with a soft fringe, red eyes with a still lid, and a red geometric halo above her head',
+    work: 'Blue Archive',
+    identity: 'a calm girl with an oval face, a soft fringe over long straight black hair falling past her shoulders, red eyes with a still lid, and a red geometric halo above her head',
     figure: 'A slim light frame with narrow shoulders',
     palette: ['black white', 'red', 'navy'],
     fabric: 'cotton',
@@ -793,7 +858,8 @@ export const IDENTITY = {
   },
   asuna: {
     en: 'Asuna',
-    identity: 'a cheerful young woman with a round face, long sandy blonde hair with a soft fringe, bright blue eyes with an open curve, and a short summer scarf looped at her neck',
+    work: 'Blue Archive',
+    identity: 'a cheerful young woman with a round face, a soft fringe over long sandy blonde hair, bright blue eyes with an open curve and a bright upper lid, and a short summer scarf looped at her neck',
     figure: 'A light slim frame with narrow shoulders',
     palette: ['sandy blonde', 'white', 'sky blue'],
     fabric: 'linen',
@@ -803,7 +869,8 @@ export const IDENTITY = {
   },
   'gotoh-hitori': {
     en: 'Gotoh Hitori',
-    identity: 'a shy girl with a round face that hides behind her hair, long pastel pink hair with a heavy fringe, aqua eyes that slide away from the lens, and a blue-and-yellow cube hair ornament at one side of her head',
+    work: 'Bocchi the Rock!',
+    identity: 'a shy girl with a round face that hides behind her hair, a heavy fringe over long pastel pink hair, aqua eyes that slide away from the lens under a nervous lid, and a blue-and-yellow cube hair ornament at one side of her head',
     figure: 'A small light frame with rounded shoulders',
     palette: ['pastel pink', 'white', 'navy'],
     fabric: 'cotton',
@@ -813,7 +880,8 @@ export const IDENTITY = {
   },
   'nishikigi-chisato': {
     en: 'Nishikigi Chisato',
-    identity: 'a bright girl with a round face, short blonde hair cut at the jaw, vivid red eyes with an open smile, and a red ribbon hairclip above one ear',
+    work: 'Lycoris Recoil',
+    identity: 'a bright girl with a round face, a straight fringe over short blonde hair cut at the jaw, vivid red eyes with an open curve and a bright upper lid, and a red ribbon hairclip above one ear',
     figure: 'A small light frame with quick shoulders',
     palette: ['blonde', 'red', 'white'],
     fabric: 'cotton',
@@ -823,7 +891,8 @@ export const IDENTITY = {
   },
   maomao: {
     en: 'Maomao',
-    identity: 'a sharp young woman with a narrow oval face, dark green hair in half-up twin buns with a straight fringe, jade blue eyes that stay narrow, and a scatter of light freckles across her nose',
+    work: 'Kusuriya no Hitorigoto',
+    identity: 'a sharp young woman with a narrow oval face, a straight fringe over dark green hair in half-up twin buns, jade blue eyes that stay narrow under a flat lid, and a scatter of light freckles across her nose',
     figure: 'A small slim frame',
     palette: ['dark green', 'jade', 'bone white'],
     fabric: 'linen',
@@ -833,7 +902,8 @@ export const IDENTITY = {
   },
   'zen-in-maki': {
     en: "Zen'in Maki",
-    identity: 'a fierce young woman with a long narrow face, dark green hair tied back in a ponytail, sharp eyes behind thin glasses, and a small scar at one brow',
+    work: 'Jujutsu Kaisen',
+    identity: 'a fierce young woman with a long narrow face, a straight fringe over dark green hair tied back in a ponytail, sharp dark green eyes with a flat lid behind thin glasses, and a small scar at one brow',
     figure: 'A compact athletic frame with straight shoulders',
     palette: ['dark green', 'black', 'bone white'],
     fabric: 'cotton',
@@ -843,17 +913,19 @@ export const IDENTITY = {
   },
   'kugisaki-nobara': {
     en: 'Kugisaki Nobara',
-    identity: 'a confident young woman with a round face and pointed chin, short ginger-brown hair cut at the jaw with a side sweep, amber eyes with a bold tilt, and a small nail charm at one wrist',
+    work: 'Jujutsu Kaisen',
+    identity: 'a confident young woman with a round face and pointed chin, a side-swept fringe over short ginger-brown hair cut at the jaw, amber eyes with a bold upper lid, and a small nail charm at one wrist',
     figure: 'A small light frame with confident shoulders',
     palette: ['ginger brown', 'black', 'amber'],
     fabric: 'cotton',
     signature: 'the small nail charm at her wrist',
-    lock: 'a round face, amber eyes and short ginger-brown hair',
+    lock: 'a round face, amber eyes and short ginger-brown hair with a side sweep',
     style: 'casual'
   },
   'niijima-makoto': {
     en: 'Niijima Makoto',
-    identity: 'a serious young woman with an oval face, short dark brown hair held by a braided headband across her crown, crimson eyes with a level lid, and a silver earring in one ear',
+    work: 'Persona 5',
+    identity: 'a serious young woman with an oval face, a straight fringe over short dark brown hair held by a braided headband across her crown, crimson eyes with a level lid, and a silver earring in one ear',
     figure: 'A slim upright frame with narrow shoulders',
     palette: ['dark brown', 'black', 'crimson'],
     fabric: 'cotton',
@@ -863,7 +935,8 @@ export const IDENTITY = {
   },
   fern: {
     en: 'Fern',
-    identity: 'a quiet young woman with a round face, long purple hair falling straight past her waist with a straight fringe, purple eyes that stay level, and a short cape at her shoulders',
+    work: 'Sousou no Frieren',
+    identity: 'a quiet young woman with a round face, a straight fringe over long purple hair falling straight past her waist, purple eyes that stay level under a calm lid, and a short cape at her shoulders',
     figure: 'A small slim frame with narrow shoulders',
     palette: ['purple', 'bone white', 'black'],
     fabric: 'wool',
@@ -873,7 +946,8 @@ export const IDENTITY = {
   },
   frieren: {
     en: 'Frieren',
-    identity: 'an elf with a narrow oval face, long white hair in twin tails with a straight fringe, pointed ears, green eyes that stay half closed, and a white capelet over her shoulders',
+    work: 'Sousou no Frieren',
+    identity: 'an elf with a narrow oval face, a straight fringe over long white hair in twin tails, pointed ears, green eyes that stay half closed, and a white capelet over her shoulders',
     figure: 'A small light frame',
     palette: ['white', 'gold', 'deep green'],
     fabric: 'wool',
@@ -883,7 +957,8 @@ export const IDENTITY = {
   },
   'artoria-pendragon': {
     en: 'Artoria Pendragon',
-    identity: 'a small young woman with a round face, blonde hair in a braided bun with a short strand standing at her crown, emerald green eyes with a clear lid, and a blue ribbon at her collar',
+    work: 'Fate/Grand Order',
+    identity: 'a small young woman with a round face, a straight fringe over blonde hair in a braided bun with a short strand standing at her crown, emerald green eyes with a clear lid, and a blue ribbon at her collar',
     figure: 'A small compact frame with straight shoulders',
     palette: ['blonde', 'navy', 'white'],
     fabric: 'wool',
@@ -893,7 +968,8 @@ export const IDENTITY = {
   },
   'kitagawa-marin': {
     en: 'Kitagawa Marin',
-    identity: 'a cheerful girl with a round face, long blonde hair with pink gradient tips and a soft fringe, pink-red eyes with a bright curve, and a thin black choker at her throat',
+    work: 'Sono Bisque Doll wa Koi wo Suru',
+    identity: 'a cheerful girl with a round face, a soft fringe over long blonde hair with pink gradient tips, pink-red eyes with a bright curve and a warm upper lid, and a thin black choker at her throat',
     figure: 'A light slim frame with narrow shoulders',
     palette: ['blonde', 'pink', 'black'],
     fabric: 'cotton',
@@ -903,7 +979,8 @@ export const IDENTITY = {
   },
   'hu-tao': {
     en: 'Hu Tao',
-    identity: 'a playful young woman with a round face, long dark brown hair in twintails with a blunt fringe, red eyes with flower-shaped pupils, and a dark hat with plum blossoms pinned on it',
+    work: 'Genshin Impact',
+    identity: 'a playful young woman with a round face, a blunt fringe over long dark brown hair in twintails, red eyes with flower-shaped pupils, and a dark hat with plum blossoms pinned on it',
     figure: 'A small light frame',
     palette: ['dark brown', 'crimson', 'black'],
     fabric: 'cotton',
@@ -913,7 +990,8 @@ export const IDENTITY = {
   },
   power: {
     en: 'Power',
-    identity: 'a wild young woman with a round face, strawberry blonde hair in a messy cut to her shoulders, yellow cross-shaped eyes with a challenge in them, small red horns above her brow, and a sharp tooth showing at one corner of her mouth',
+    work: 'Chainsaw Man',
+    identity: 'a wild young woman with a round face, a ragged fringe over strawberry blonde hair in a messy cut to her shoulders, yellow cross-shaped eyes with a challenge in them, small red horns above her brow, and a sharp tooth showing at one corner of her mouth',
     figure: 'A light lanky frame',
     palette: ['strawberry blonde', 'red', 'black'],
     fabric: 'cotton',
@@ -923,7 +1001,8 @@ export const IDENTITY = {
   },
   reze: {
     en: 'Reze',
-    identity: 'a sly young woman with a round face, chin-length dark purple hair with a soft fringe curving at her jaw, pale green eyes with a teasing lid, and a thin black choker with a small pull-pin ring at her throat',
+    work: 'Chainsaw Man',
+    identity: 'a sly young woman with a round face, a soft fringe curving at her jaw over chin-length dark purple hair, pale green eyes with a teasing lid, and a thin black choker with a small pull-pin ring at her throat',
     figure: 'A light slim frame with narrow shoulders',
     palette: ['dark purple', 'butter yellow', 'black'],
     fabric: 'cotton',
@@ -933,7 +1012,8 @@ export const IDENTITY = {
   },
   'ellen-joe': {
     en: 'Ellen Joe',
-    identity: 'a cool girl with a narrow face, short black hair with red inner streaks cut at the jaw, red eyes with a flat lid, a sharp tooth at one corner of her smile, and a grey shark tail behind her',
+    work: 'Zenless Zone Zero',
+    identity: 'a cool girl with a narrow face, a blunt fringe over short black hair with red inner streaks cut at the jaw, red eyes with a flat lid, a sharp tooth at one corner of her smile, and a grey shark tail behind her',
     figure: 'A small slim frame',
     palette: ['black', 'red', 'white'],
     fabric: 'cotton',
@@ -943,7 +1023,8 @@ export const IDENTITY = {
   },
   'zero-two': {
     en: 'Zero Two',
-    identity: 'a confident young woman with a round face, long pink hair with a straight fringe, teal-green eyes with a bold lid, small red horns above her brow, and a white headband across her crown',
+    work: 'Darling in the Franxx',
+    identity: 'a confident young woman with a round face, a straight fringe over long pink hair, teal-green eyes with a bold lid, small red horns above her brow, and a white headband across her crown',
     figure: 'A light slim frame with straight shoulders',
     palette: ['pink', 'white', 'red'],
     fabric: 'cotton',
@@ -955,7 +1036,8 @@ export const IDENTITY = {
   // 원작 설정을 그대로 옮긴 정본 묘사다. 카드마다 같은 문장으로 고정한다.
   yelan: {
     en: 'Yelan',
-    identity: 'a tall composed woman with a narrow oval face, dark blue hair in a short asymmetric bob with lighter tips, light emerald eyes with slit pupils, a teardrop earring at one ear, and a white fur collar draped over her shoulders',
+    work: 'Genshin Impact',
+    identity: 'a tall composed woman with a narrow oval face, a swept fringe over dark blue hair in a short asymmetric bob with lighter tips, light emerald eyes with slit pupils, a teardrop earring at one ear, and a white fur collar draped over her shoulders',
     figure: 'A tall slim frame with a narrow waist',
     palette: ['dark blue', 'silver', 'emerald'],
     fabric: 'silk',
@@ -965,7 +1047,8 @@ export const IDENTITY = {
   },
   xianyun: {
     en: 'Xianyun',
-    identity: 'a tall elegant woman with a narrow face and a composed jaw, black hair with blue inner streaks gathered into a high bun pinned with a white crane feather, crimson eyes behind thin gold-rimmed glasses, and a pale blue sash at her waist',
+    work: 'Genshin Impact',
+    identity: 'a tall elegant woman with a narrow face and a composed jaw, a centre-parted fringe over black hair with blue inner streaks gathered into a high bun pinned with a white crane feather, crimson eyes with a calm lid behind thin gold-rimmed glasses, and a pale blue sash at her waist',
     figure: 'A tall slender frame with level shoulders',
     palette: ['pale blue', 'black', 'ivory'],
     fabric: 'silk',
@@ -975,7 +1058,8 @@ export const IDENTITY = {
   },
   'ruan-mei': {
     en: 'Ruan Mei',
-    identity: 'a serene woman with a soft oval face, long chestnut-brown hair half pinned with a plum blossom ornament, mint-green eyes with a calm lid, and a pale green shawl over her shoulders',
+    work: 'Honkai: Star Rail',
+    identity: 'a serene woman with a soft oval face, a straight fringe over long chestnut-brown hair half pinned with a plum blossom ornament, mint-green eyes with a calm lid, and a pale green shawl over her shoulders',
     figure: 'A slim frame with a gentle slope to the shoulders',
     palette: ['chestnut brown', 'mint green', 'ivory'],
     fabric: 'silk',
@@ -985,27 +1069,30 @@ export const IDENTITY = {
   },
   jingliu: {
     en: 'Jingliu',
-    identity: 'a cold woman with a narrow sharp face, long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp',
+    work: 'Honkai: Star Rail',
+    identity: 'a cold woman with a narrow sharp face, a centre-parted fringe in long white hair falling past her waist, crimson eyes with a frost-pale lid, a thin scar across her left brow, and a dark blue sash with a silver moon clasp',
     figure: 'A tall lean frame with square shoulders',
     palette: ['white', 'ice blue', 'crimson'],
     fabric: 'silk',
     signature: 'the silver moon clasp on her dark blue sash',
-    lock: 'a narrow sharp face, crimson eyes and long white hair',
+    lock: 'a narrow sharp face, crimson eyes and long white hair from a centre part',
     style: 'fantasy'
   },
   'tsukishiro-yanagi': {
     en: 'Tsukishiro Yanagi',
-    identity: 'a composed woman with an oval face, long pink hair falling straight past her shoulders, pink eyes behind black-framed glasses, and a black ribbon tied at her collar',
+    work: 'Zenless Zone Zero',
+    identity: 'a composed woman with an oval face, a straight fringe over long pink hair falling straight past her shoulders, pink eyes with a calm lid behind black-framed glasses, and a black ribbon tied at her collar',
     figure: 'A tall full-breasted frame with a narrow waist',
     palette: ['black', 'white', 'pink'],
     fabric: 'wool',
     signature: 'the black-framed glasses on her nose',
-    lock: 'an oval face, pink eyes behind black-framed glasses and long pink hair',
+    lock: 'an oval face, pink eyes with a calm lid behind black-framed glasses and long pink hair',
     style: 'tech'
   },
   zani: {
     en: 'Zani',
-    identity: 'a tall woman with pale skin and an oval face, white hair with a heavy fringe, dark red eyes with slitted pupils, a beauty mark under her right eye, black ram-like horns above her brow, and a black leather harness across her chest',
+    work: 'Wuthering Waves',
+    identity: 'a tall woman with pale skin and an oval face, a heavy fringe over long white hair, dark red eyes with slitted pupils, a beauty mark under her right eye, black ram-like horns above her brow, and a black leather harness across her chest',
     figure: 'A tall strong frame with long limbs',
     palette: ['white', 'black', 'crimson'],
     fabric: 'leather',
@@ -1016,16 +1103,16 @@ export const IDENTITY = {
   // 소드 아트 온라인의 아스나 — 블루 아카이브 아스나(`asuna`)와 얼굴·복장을 따로 고정한다(v93 분리).
   'asuna-sao': {
     en: 'Asuna',
-    identity: 'a graceful young woman with a soft oval face, long chestnut-brown hair with a thin braid over one shoulder, hazel eyes with a warm lid, and a white and crimson knight coat belted at her waist',
+    work: 'Sword Art Online',
+    identity: 'a graceful young woman with a soft oval face, a centre-parted fringe over long chestnut-brown hair with a thin braid over one shoulder, hazel eyes with a warm lid, and a white and crimson knight coat belted at her waist',
     figure: 'A slim frame with a narrow waist',
     palette: ['chestnut brown', 'white', 'crimson'],
     fabric: 'wool',
-    signature: 'the belted white and crimson knight coat',
+    signature: 'the thin braid over her shoulder and the belted white and crimson knight coat',
     lock: 'a soft oval face, hazel eyes and long chestnut hair with one thin braid',
     style: 'fantasy'
   }
 };
-
 /** 미성년·학생 명단 — 성인 컷 0 · 일상 패션만 · 체형은 성적 묘사 없이 적는다. */
 export const MINOR_KEYS = new Set([
   'shinobu-kocho', 'kochou-shinobu', 'kanroji-mitsuri', 'yunyun', 'aqua', 'darkness',
@@ -1035,6 +1122,44 @@ export const MINOR_KEYS = new Set([
   'kugisaki-nobara', 'niijima-makoto', 'fern', 'frieren', 'artoria-pendragon', 'kitagawa-marin',
   'hu-tao', 'power', 'reze', 'ellen-joe', 'zero-two'
 ]);
+
+/**
+ * 카드 태그(`1girl, solo, <태그>, <작품>,`의 첫 필드) → 정본 key.
+ * v91 이후 태그 표기가 사람마다 달라(예: `jeanne d'arc (alter)`, `ubel`, `zen'in maki`)
+ * 손으로 맞춘 별칭표다. v98은 같은 이름이 두 캐릭터에 있는 아스나만 작품으로 가른다.
+ */
+export const TAG_ALIASES = {
+  'raiden shogun': 'raiden-shogun', 'hoshimi miyabi': 'hoshimi-miyabi', 'jane doe': 'jane-doe',
+  'burnice white': 'burnice-white', 'evelyn chevalier': 'evelyn-chevalier', 'astra yao': 'astra-yao',
+  'the shorekeeper': 'the-shorekeeper', 'yor forger': 'yor-forger', "jeanne d'arc (alter)": 'jeanne-d-arc',
+  'katsuragi misato': 'katsuragi-misato', 'tifa lockhart': 'tifa-lockhart', 'aerith gainsborough': 'aerith',
+  'kusanagi motoko': 'kusanagi-motoko', 'faye valentine': 'faye-valentine', '2b': '2b', ubel: 'ubel',
+  'shinobu kocho': 'shinobu-kocho', 'kochou shinobu': 'kochou-shinobu', 'kanroji mitsuri': 'kanroji-mitsuri',
+  'ayanami rei': 'ayanami-rei', 'souryuu asuka langley': 'souryuu-asuka-langley', 'violet evergarden': 'violet-evergarden',
+  'kurokawa akane': 'kurokawa-akane', 'hoshino ai': 'hoshino-ai', 'mikasa ackerman': 'mikasa-ackerman',
+  'asuma toki': 'asuma-toki', 'misono mika': 'misono-mika', 'hayase yuuka': 'hayase-yuuka',
+  'tsukatsuki rio': 'tsukatsuki-rio', 'gotoh hitori': 'gotoh-hitori', 'nishikigi chisato': 'nishikigi-chisato',
+  "zen'in maki": 'zen-in-maki', 'kugisaki nobara': 'kugisaki-nobara', 'niijima makoto': 'niijima-makoto',
+  'artoria pendragon': 'artoria-pendragon', 'kitagawa marin': 'kitagawa-marin', 'hu tao': 'hu-tao',
+  'ellen joe': 'ellen-joe', 'zero two': 'zero-two'
+};
+
+/** 영문 이름·태그를 slug로. 발음 구별 부호(Ü 등)는 벗겨 `ubel`이 되게 한다. */
+export function slugName(text) {
+  return String(text ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+    .replace(/\\/g, '').replace(/\([^)]*\)/g, ' ').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+}
+
+/** 태그(+작품) → key. 표에 없으면 이름 slug로 떨어지고, 아스나만 작품으로 가른다. */
+export function identityKeyOfTag(tag, series = '') {
+  const raw = String(tag ?? '').replace(/\\/g, '').trim().toLowerCase();
+  if (TAG_ALIASES[raw]) return TAG_ALIASES[raw];
+  const bare = raw.replace(/\s*\([^)]*\)\s*/g, ' ').trim();
+  if (TAG_ALIASES[bare]) return TAG_ALIASES[bare];
+  const slug = slugName(bare);
+  if (slug === 'asuna') return /sword art online/i.test(series) ? 'asuna-sao' : 'asuna';
+  return slug;
+}
 
 const cap = text => text.charAt(0).toUpperCase() + text.slice(1);
 
@@ -1050,6 +1175,7 @@ export function dnaSentence(entry) {
  */
 export function guardSentence(entry) {
   return `${cap(entry.figure)}. ${cap(entry.signature)} is her own signature piece on every card. ` +
+    `She is ${entry.en} from ${entry.work}. ` +
     `Her palette stays ${entry.palette[0]}, ${entry.palette[1]} and ${entry.palette[2]}. ` +
     `1.2::${entry.lock} stay exactly the same::`;
 }

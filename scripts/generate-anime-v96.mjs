@@ -456,10 +456,15 @@ for (const [id, row] of perCharacter) {
     console.error('SKIP(정본 없음)', row.workTitle, row.key, header.tag);
     continue;
   }
+  // v98: 원본 카드 헤더가 `asuna, long chestnut-orange hair,`처럼 작품 자리에 머리 묘사가
+  // 들어 있는 경우가 있었다. 그대로 쓰면 새 카드도 작품 앵커 없이 복제되므로, 정본 작품명으로
+  // 덮어쓴다(태그·작품 표기의 원천은 `anime-identity.mjs`의 work).
+  if (!header.series || /hair|eyes|bob|ponytail|braid|bangs|fringe/i.test(header.series)) {
+    header.series = IDENTITY[identityKey].work.toLowerCase();
+  }
   const numbers = row.cards
     .map(card => Number((String(card.title).match(/카라\s*(\d+)/) ?? [])[1] ?? 0))
     .filter(Boolean);
-  if (!header.series) header.series = header.name ? '' : '';
   tasks.push({
     key: identityKey, work: row.workTitle, ko, tag: header.tag, series: header.series,
     prefix: slugOf(identityKey), need: TARGET - row.general,
