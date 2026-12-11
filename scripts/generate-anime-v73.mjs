@@ -219,7 +219,9 @@ const CHARACTERS = [
 const MINOR_CHARACTERS = [
   { key: 'shinobu-kocho', prefix: 'SHINOBU', name: '시노부', en: 'Shinobu Kocho', tag: 'shinobu kocho', series: 'demon slayer', work: '귀멸의 칼날', ko: '시노부', kind: 'general',
     dna: 'a small composed young woman with black hair fading to purple at the tips, a butterfly hair ornament, and violet eyes' },
-  { key: 'kochou-shinobu', prefix: 'KOCHOU', name: '코쵸우 시노부', en: 'Kochou Shinobu', tag: 'kochou shinobu', series: 'kimetsu no yaiba', work: '귀멸의 칼날', ko: '코쵸우 시노부', kind: 'general',
+  // v100: 같은 인물이 두 태그 표기(`shinobu kocho`·`kochou shinobu`)로 갈라져 정본이 88→87이 됐다.
+  // 이 배치는 카드 ID 접두(KOCHOU)만 유지하고, 키·영문명·태그는 시노부 한 벌로 합친다.
+  { key: 'shinobu-kocho', prefix: 'KOCHOU', name: '시노부', en: 'Shinobu Kocho', tag: 'shinobu kocho', series: 'kimetsu no yaiba', work: '귀멸의 칼날', ko: '시노부', kind: 'general',
     dna: 'a small composed young woman with black hair fading to purple at the tips, a butterfly hair ornament at the back of her head, and violet eyes' },
   { key: 'kanroji-mitsuri', prefix: 'MITSURI', name: '칸로지 미츠리', en: 'Kanroji Mitsuri', tag: 'kanroji mitsuri', series: 'kimetsu no yaiba', work: '귀멸의 칼날', ko: '칸로지 미츠리', kind: 'general',
     dna: 'a cheerful young woman with braided pink hair tipped green, bright green eyes, and a small mole under one eye' },

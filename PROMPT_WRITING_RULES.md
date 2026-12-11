@@ -1117,7 +1117,7 @@ Min(@karina) 님 비서 세린 님 확정 기준으로, `src/prompts-adult.js`�
 
 ### 34-5. 도구와 검수
 
-- `scripts/data/anime-identity.mjs` — 정본 표(81명) · 의상 사전 4종 · `dnaSentence()` · `guardSentence()` · `wardrobeCandidates()`.
+- `scripts/data/anime-identity.mjs` — 정본 표(87명, v100에서 시노부 두 벌 통합) · 의상 사전 4종 · `dnaSentence()` · `guardSentence()` · `wardrobeCandidates()`.
 - `scripts/generate-anime-v73.mjs` · `scripts/generate-anime-v75.mjs` — 정본 표에서 DNA·가드를 가져오고, 일반 컷 의상을 조립한다. `keyOf`가 `,\n\n`(v84 문단) 뒤 이름을 못 읽어 부족분 계산이 틀리던 것도 함께 고쳤다(958장 수량 유지).
 - `scripts/generate-studio-reference.mjs` — 카라선화 접두를 v90 확정 톤으로 맞췄다(적용률 0 → 1).
 - `scripts/verify-kara-identity.mjs` — 1,046장 전수(정본 DNA·가드 1회 · 3색 문장 · `1.2::` 1회 · 8블록 · 목선 가드 0 · 미성년 과잉 가림 0 · 일상 어휘).
@@ -1354,15 +1354,55 @@ coming loose over one shoulder and her head tipped against the blind.
 
 - 검수: `node scripts/audit-v96-p2.mjs`(성인 60장 8블록·카메라 3층·장면 60종·금지어·8단어 겹침 0) · `node scripts/verify-v96-p2-ui.mjs`(데스크톱 1366×900·모바일 390×844에서 빈 작품 줄 0·헤더 집계·`기타` 배지·가로 넘침 0) · `npm test` 97개 · `node scripts/invariants.mjs` 위반 0.
 
-## 39. v101 — 만화 연재 무글자 생성 + 코드 말풍선 합성 (2026-12-11)
+## 39. v100 — 성인 억지 의상 교정 · 전투 태그/필터 · 시노부 키 통합 (2026-12-11)
+
+승인된 설계안 `2026-12-11_1315_[설계]_성인-억지의상-전수검수-및-원작의상-전투씬-확충설계안_v1`(Drive `19LfbIiVCv7m8Ipo4TzQwFDNcXuYjnGMz`)의 **1차 PR(1-B)**입니다. `main` `2f5b710`(v98) 위에서 작업했고 PR #76(`prompts-comic`·만화 말풍선 핫픽스)과 파일이 겹치지 않습니다. **main 머지·배포는 하지 않습니다**(하린 측 교차검수용 PR 오픈까지).
+
+### 39-1. 성인 억지 의상 교정 — 50장
+
+설계안이 확정한 56건(54장) 가운데 **이번 PR에서 고친 카드는 50장**입니다. 나머지는 다음과 같이 나눴습니다.
+
+| 구분 | 카드 | 처리 |
+| --- | --- | --- |
+| 교정 | 50장(49개 ID — `RAIDEN06`은 일반·성인 카탈로그에 같은 ID가 둘) | 유형①~④ 문장 교정 |
+| 이월 | `MITSURI06`(2장)·`SR-REZE10`(1장) | `MINOR_KEYS` 8명 62장 무변경 원칙 → P0(1-A)로 이월 |
+| 원래 결함 아님 | `AO-A27` 일반 카탈로그 사본 | 제목에 의상이 없어 제목·본문 불일치가 성립하지 않음 |
+
+- **유형①(자세·의상 물리 충돌)** — 떠 있는 카드의 기모노를 풀사이드 돌 위로 옮기고(`RAIDEN06` 일반·성인), 사다리 꼭대기 발끝 자세를 무릎 디딤으로 바꾸고 힐을 아래 칸에 걸었으며(`NAVIA-X03`), 조각 난 `stockings. One garter clasp open`을 한 문장으로 합쳤습니다(`SR-SE54`·`SR-RF49`). 로브 벨트만 남던 `SR-CL74`는 로브를 복원했습니다.
+- **유형②(장소·기후 불일치)** — 사우나 정장 재킷을 타월로, 욕조 조끼를 문고리에 걸린 소품으로, 풀사이드 모피 코트를 얇은 유카타로, 냉장고 안 실크 슈미즈를 서멀 탑으로 바꿨습니다. 온천 수영복(`KA-V96-XIANYUNX04`)은 타월+접어 둔 수영복으로, 얼음 호수 배 위 란제리(`KA-V96-JINGLIUX02`)는 코트를 여민 채 배의 선실로 옮겼습니다. 설원 맨발은 양말(`AO-X37`)·산장 마루(`RIN-X20`)·코트 여밈(`SI-X15`)으로 해소했습니다.
+- **유형③(탈의 서술 ↔ 가드 충돌)** — v95 성인·로맨스 **22장**의 가드 문장만 `nothing is removed and no skin beyond the described neckline and shoulders are shown.`로 바꿨습니다. 수위·포즈·의상은 그대로입니다. 이 22장은 `scripts/data/anime-v95-solo.mjs`의 `SOLO_CONTENT_GUARD_TITLES`·`anime-v95-romance.mjs`의 `ROMANCE_CONTENT_GUARD_TITLES`에 장면 제목으로 표시해 두었고, `generate-anime-v95.mjs`가 그 장면만 다른 가드를 씁니다(생성기를 다시 돌려도 유지).
+- **유형④(문장 접합·메타 불일치)** — 시그니처 소품이 복수일 때 동사도 복수로 맞췄습니다(`her sunglasses catch`, `her fox charms catch`, `Her gloves take` 등 12장). v95 생성기의 8가지 조명 문장 틀에도 `PLURAL_HEADS` 동사 일치를 넣어 재발을 막았습니다. 제목·본문 불일치는 `AO-A27`(비닐 브라+트렌치코트 추가)·`AO-X49`(앞치마 소품)·`SI-X52`(제목을 작업복으로)·`SR-CL154`(단추 달린 니트 원피스)를 고쳤습니다.
+
+### 39-2. 전투 태그·필터
+
+- 전투 태그 카드 **70장**(v92 7 · v93 32 · 일반 작품 22 · 성인 작품 6 · 액션만 있던 5장 포함)에 `전투` 태그와 `battleTags: ["무기", "스킬"]` 스키마를 달았습니다. 액션만 달고 있던 `BURNICE03`·`ISHTAR03`·`CHISATO02`(5장)에도 전투 태그를 넣었습니다.
+- 카탈로그 필터 알약에 `전투`·`액션`을 추가했습니다(`src/app.js` `tagPills`). 성인·X 업로드 화면에서도 전투 컷만 골라 볼 수 있습니다.
+- 작품 도감의 `kinds`를 `Object.fromEntries(WORK_SCENE_KINDS.map(...))`으로 초기화해 `romance` 키가 늘 존재하게 했습니다. **실측 정정**: 설계안은 “romance 집계가 누락된다”고 봤지만, 기존 코드가 `kinds[kind] = (kinds[kind] ?? 0) + 1`로 더해 실제 집계는 빠지지 않았습니다(값이 없는 키가 `undefined`로 남던 문제). 화면 동작이 바뀌는 부분은 아닙니다.
+- 업로드(X) 요약 줄에 `원작 n · 전투 n`을 더했고, 검색어가 `battleTags`도 훑습니다.
+
+### 39-3. 시노부 두 벌 → 한 키(정본 88→87)
+
+- `scripts/data/anime-identity.mjs`에서 `kochou-shinobu` 항목을 지우고 `shinobu-kocho` 하나로 합쳤습니다. `MINOR_KEYS`는 34개, `TAG_ALIASES`는 `kochou shinobu → shinobu-kocho`입니다.
+- 카드 22장(v73 `KA-KOCHOUG01~13` 13장 + 레거시 `SHINOBU01~05` 류 9장)의 본문 태그를 `shinobu kocho`로 통일하고, `KA-KOCHOUG*` 13장은 DNA 이름(`Shinobu Kocho`)·제목(`시노부 카라 18~30`)·카테고리·태그 라벨도 합쳤습니다.
+- **`MINOR_KEYS` 성인 카드 62장은 한 글자도 바꾸지 않았습니다** — 그중 시노부 성인 4장(`SHINOBU05`·`SHINOBU03`·`SHINOBU-X01`·`SHINOBU-X02`)은 옛 태그를 그대로 두고 `TAG_ALIASES`·`X_CHAR_ALIASES` 별칭으로 같은 키에 모읍니다.
+- 13장이 한 캐릭터로 합쳐지면서 드러난 8단어 겹침(26쌍)을 없애려고 그 13장의 의상·표정·빛 블록을 다시 썼습니다. 장면 고정표(`anime-v73-scene-lock.mjs`)의 제목·표정과 `KA-KOCHOUG11`의 배경 한 문장도 같은 값으로 갱신했습니다. 현재 시노부 34장(v73 30 + v93 4) 8단어 겹침 **0쌍**, v73 배경 문장 673개 전부 고유입니다.
+- `generate-studio-reference.mjs`를 다시 돌려 제작실 레퍼런스의 시노부 항목을 `shinobu-kocho` 하나(34장)로 정리했습니다(항목 86개 유지).
+
+### 39-4. 검수
+
+- `npm run build` 통과 · `npm test` **103개** 통과(v95 잠금 문구 검사를 두 표기 허용으로 바꾸고, v100 검사 3개 추가 — 교정 문장·전투 태그/알약·시노부 통합).
+- `node scripts/invariants.mjs` 위반 0(일반 3,231 · 성인 2,686 · 업로드 197) · `node scripts/verify-kara-identity.mjs` 위반 0(1,926장 · 정본 87/87) · `node scripts/audit-identity-v98.mjs --strict` 만점 87명.
+- `node scripts/audit-kara-v100.mjs` 자체 30지표 **100/100** · `node scripts/generate-anime-v95.mjs` 자체 검사 통과.
+
+## 40. v101 — 만화 연재 무글자 생성 + 코드 말풍선 합성 (2026-12-11)
 
 세린 부장(@karina) 전달 · 하리 님 지시. 최신 대본(16:29 KST, 지민 보관함 `episodes-1-3.md`·`episodes-4-5.md`·`manhwa-bible.md`)을 정본으로 삼아 《마법학교 악역 영애라구요?》 1~5화 45장을 다시 쓰고, 그림과 글자의 역할을 나눴습니다.
 
-### 39-1. 왜 바꾸나
+### 40-1. 왜 바꾸나
 
 v83~v100은 영어 대사를 그림에 구웠고(v99까지 34자·2줄 제한), 한글은 `compose_ko_subtitle.py`가 영어 아래 흰 여백에 얹었습니다. 이미지 모델이 그린 말풍선 위치·크기가 컷마다 달라 자막이 겹치거나 잘렸고, 표지 제목·화수까지 그림에 섞여 다시 그려야 했습니다. v101은 **그림은 그림만, 글자는 코드만** 맡깁니다.
 
-### 39-2. 프롬프트 규칙 (70장 전수)
+### 40-2. 프롬프트 규칙 (70장 전수)
 
 - 말풍선·캡션·레터링·타이포·제목·`Text:` 토큰 **0건**. 부정어도 쓰지 않는다(v99 교훈: `no speech bubble`이 오히려 말풍선을 부른다).
 - 상단 여백을 구도로 명시한다 — 카드: `the top twenty-five to thirty percent of the frame left completely clear and empty, every face, hand and prop kept in the lower seventy percent of the frame` / 칸: `the top twenty-five to thirty percent of this panel kept completely clear, the figure set low in the frame`.
@@ -1370,14 +1410,14 @@ v83~v100은 영어 대사를 그림에 구웠고(v99까지 34자·2줄 제한), 
 - 본문은 5문단(페이지 헤더 / DNA / 여백·카메라 규칙 / 패널 / 마감)이고 한글 0자다.
 - 효과음(SFX)만 짧은 영문 한 마디를 그림에 남긴다(`crack`·`knock`·`creak` 등).
 
-### 39-3. 데이터 규칙
+### 40-3. 데이터 규칙
 
 - 대사 한 줄 = `{ position, type, text(영문), ko(한글), tail?, connect? }`. `type`은 `speech`(일반)·`thought`(생각)·`burst`(외침).
 - 긴 `[일반]` 대사는 문장 경계에서 두 말풍선으로 나누고 둘 다 `connect: true`(겹친 타원 하나로 그린다).
 - 표지·예고의 제목과 화수는 카드의 `header`(`kind`·`labelKo`·`labelEn`·`titleKo`·`titleEn`·`subtitleKo`·`subtitleEn`)에만 두고, 그림 안 캡션으로 넣지 않는다.
 - 카드 1장 = 합성 JSON 1개(`comicOverlay`). `scripts/export-comic-overlay.mjs`가 70장을 내보내고, `--dialogue <새 대본.json>`으로 대사만 갈아끼운다.
 
-### 39-4. 합성 규칙 (`scripts/compose_webtoon_bubbles.py`)
+### 40-4. 합성 규칙 (`scripts/compose_webtoon_bubbles.py`)
 
 - 한글이 메인(크고, 획을 덧그려 굵게), 영어는 바로 아래 작게(짙은 회색).
 - `speech`: 진짜 타원 + 두꺼운 검정 테두리 + 뾰족 꼬리(방향 지정). 이어지는 대사는 두 타원을 겹친 합집합 윤곽.
@@ -1388,7 +1428,7 @@ v83~v100은 영어 대사를 그림에 구웠고(v99까지 34자·2줄 제한), 
 - 배치: 앵커에서 시작해 겹치면 아래로 쌓고, 칸을 넘치면 글자 크기를 5.5%씩 줄여 재배치. 말풍선이 칸 아래쪽에 내려앉으면 꼬리를 위로 뒤집는다.
 - 길이 상한은 합성기가 접으므로 v97의 34자 제한을 폐기했다(`COMIC_LIMITS.dialogueEn: 400`, 한글 180).
 
-### 39-5. 검증
+### 40-5. 검증
 
 - `node scripts/audit-comic-bubble.mjs` — 70장 전수 글자 토큰 0건·상자 125개·헤더 70개.
 - `tests/comic-bubble.test.mjs` 7개 — 무글자 프롬프트·여백 문장·overlay 완전성·말풍선 3종·연결·헤더.

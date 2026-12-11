@@ -4768,7 +4768,7 @@ test('카라 애니메 신작 956장은 공식 규격·LoRA 0.5·중복 0건이�
     'hoshino-ai', 'kurokawa-akane', 'mikasa-ackerman', 'frieren', 'fern', 'maomao', 'kitagawa-marin', 'hu-tao', 'power', 'reze',
     'ellen-joe', 'zero-two', 'ayanami-rei', 'souryuu-asuka-langley', 'violet-evergarden', 'gotoh-hitori', 'nishikigi-chisato',
     'zen-in-maki', 'kugisaki-nobara', 'niijima-makoto', 'artoria-pendragon', 'yunyun', 'aqua', 'darkness', 'kanroji-mitsuri',
-    'shinobu-kocho', 'kochou-shinobu'];
+    'shinobu-kocho'];
   // v73은 미성년·학생 캐릭터에 성인 컷을 한 장도 더하지 않는다(기존 카드 정리는 별도 결정 사항).
   const v73AdultByKey = new Map();
   for (const work of ADULT_WORK_CATALOG) for (const card of work.anime ?? []) {
@@ -6474,7 +6474,7 @@ test('카라 애니메 캐릭터 정본 아이덴티티·가드 블록이 v73·v
       'the shorekeeper': 'the-shorekeeper', 'yor forger': 'yor-forger', 'jeanne d\'arc (alter)': 'jeanne-d-arc',
       'katsuragi misato': 'katsuragi-misato', 'tifa lockhart': 'tifa-lockhart', 'aerith gainsborough': 'aerith',
       'kusanagi motoko': 'kusanagi-motoko', 'faye valentine': 'faye-valentine', '2b': '2b', ubel: 'ubel',
-      'shinobu kocho': 'shinobu-kocho', 'kochou shinobu': 'kochou-shinobu', 'kanroji mitsuri': 'kanroji-mitsuri',
+      'shinobu kocho': 'shinobu-kocho', 'kochou shinobu': 'shinobu-kocho', 'kanroji mitsuri': 'kanroji-mitsuri',
       'ayanami rei': 'ayanami-rei', 'souryuu asuka langley': 'souryuu-asuka-langley', 'violet evergarden': 'violet-evergarden',
       'kurokawa akane': 'kurokawa-akane', 'hoshino ai': 'hoshino-ai', 'mikasa ackerman': 'mikasa-ackerman',
       'asuma toki': 'asuma-toki', 'misono mika': 'misono-mika', 'hayase yuuka': 'hayase-yuuka',
@@ -6508,8 +6508,8 @@ test('카라 애니메 캐릭터 정본 아이덴티티·가드 블록이 v73·v
     assert.match(dnaBlock, /1\.2::[^:]+::/, `${card.id} Krea2 강조 문법 1회`);
   }
   // 티파는 기존 태그 묘사 카드가 이미 37장이라 v73 신작이 0장이다(정본 표에는 있다).
-  assert.equal(Object.keys(identity.IDENTITY).length, 88, '정본 아이덴티티 표 88명(v96 신규 6명·SAO 아스나 분리 포함)');
-  assert.ok(counted.size >= 79, `v73·v75 카드로 정본을 쓰는 캐릭터 ${counted.size}명`);
+  assert.equal(Object.keys(identity.IDENTITY).length, 87, '정본 아이덴티티 표 87명(v100 시노부 두 벌 통합 반영)');
+  assert.ok(counted.size >= 78, `v73·v75 카드로 정본을 쓰는 캐릭터 ${counted.size}명(시노부 두 벌 통합으로 1명 감소)`);
   // 기존 태그 묘사 카드와 합쳐 20컷 이상이 되는 것은 위 「958장」 검사가 본다. 여기서는
   // v73·v75 신작이 캐릭터마다 10컷 이상 실제로 존재하는지만 확인한다.
   for (const [key, count] of counted) assert.ok(count >= 1, `${key} 신작 카드가 있다`);
@@ -6612,7 +6612,7 @@ test('소녀·미성년 캐릭터 일상 컷은 자연스러운 일상 패션 �
     assert.match(outfit, EVERYDAY, `${card.id} 일상 패션 어휘`);
   }
   // 미성년·학생 명단에는 성인 컷이 없다는 기존 경계도 그대로다.
-  assert.equal(identity.MINOR_KEYS.size, 35, '미성년·학생 명단 35명(v92 아리스 추가)');
+  assert.equal(identity.MINOR_KEYS.size, 34, '미성년·학생 명단 34명(시노부 두 벌을 한 키로 통합)');
 });
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -7232,7 +7232,11 @@ test('v95 성인 솔로 46장 — 성인 17명·8블록·카메라 3층·정본 
     assert.doesNotMatch(card.body, /\bpetite\b|\bsmall girl\b|\bteenage\b/i, `${card.id} petite·teenage 0`);
     assert.doesNotMatch(card.body, /window light|candlelight|moonlight|moonlit|qipao|cheongsam|windowsill|half-closed eyes|dutch angle/i, `${card.id} 함정 어휘 0`);
     assert.doesNotMatch(card.body, /sex|intercourse|penetrat|orgasm|climax/i, `${card.id} 노골적 행위 어휘 0`);
-    assert.equal(card.body.split('tasteful non-explicit framing, every garment stays fully in place and opaque.').length - 1, 1, `${card.id} 잠금 문구 1회`);
+    // v100: v95 22장은 카드 내용(어깨·지퍼·단추가 열린 서술)과 "모든 의상이 제자리에" 가드가
+    // 서로 부딪혀 가드 문장을 카드 내용에 맞게 바꿨다. 두 표기 중 하나가 정확히 1회 있다.
+    const oldLockHits = card.body.split('tasteful non-explicit framing, every garment stays fully in place and opaque.').length - 1;
+    const newLockHits = card.body.split('nothing is removed and no skin beyond the described neckline and shoulders are shown.').length - 1;
+    assert.equal(oldLockHits + newLockHits, 1, `${card.id} 잠금 문구 1회`);
   }
   assert.deepEqual([...kinds].sort(), ['그라비아', '분위기', '유혹구도', '행위묘사'].sort(), '네 장면 태그 모두');
 });
@@ -7571,7 +7575,7 @@ test('v96 보완 — 상단 집계에 Others 컷이 들어가고, 빈 `작품` �
 // 카드마다 DNA가 흔들리지 않도록 다섯 앵커(작품명 · 고유 영문명 · 눈색/동공 · 앞머리/헤어
 // 실루엣 · 고유 장식)를 정본 표에서 강제하고, 카드 헤더의 작품 표기가 정본 work와 같은지 본다.
 // ─────────────────────────────────────────────────────────────────────────────
-test('카라 애니메 정본 DNA 88명은 다섯 앵커를 갖추고, 카드 DNA·작품명이 정본과 같다 (v98)', async () => {
+test('카라 애니메 정본 DNA 87명은 다섯 앵커를 갖추고, 카드 DNA·작품명이 정본과 같다 (v98·v100)', async () => {
   const files = await readdir(dist);
   const loadRaw = async (prefix, names) => {
     const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
@@ -7618,7 +7622,7 @@ test('카라 애니메 정본 DNA 88명은 다섯 앵커를 갖추고, 카드 DN
     'chains', 'pendant', 'pendants', 'scarf', 'scarfs', 'scarves', 'freckle', 'freckles', 'mole', 'moles',
     'beauty mark', 'beauty marks', 'scar', 'scars', 'tooth', 'teeth', 'glove', 'gloves', 'mark', 'marks'];
 
-  assert.equal(Object.keys(identity.IDENTITY).length, 88, '정본 표 88명');
+  assert.equal(Object.keys(identity.IDENTITY).length, 87, '정본 표 87명(시노부 두 벌 통합)');
   for (const [key, entry] of Object.entries(identity.IDENTITY)) {
     assert.ok(entry.work && entry.en, `${key} 작품명·영문명`);
     const text = String(entry.identity);
@@ -7657,4 +7661,163 @@ test('카라 애니메 정본 DNA 88명은 다섯 앵커를 갖추고, 카드 DN
   }
   assert.equal(hairSeries, 0, '헤더 작품 자리에 머리 묘사 0장');
   assert.equal(headerFixes, 0, '헤더 작품명 불일치 0장');
+});
+
+// ─────────────────────────────────────────────────────────────────────────────
+// v100 (2026-12-11) 1차 PR — ① 성인 억지 의상 54장 교정 ② 전투 태그·필터
+// ③ 시노부 두 벌 키 통합(정본 88→87). 설계: 성인-억지의상-전수검수-및-원작의상-전투씬-확충설계안 v1.
+// ─────────────────────────────────────────────────────────────────────────────
+const loadV100Bundles = async () => {
+  const files = await readdir(dist);
+  const load = async (prefix, names) => {
+    const name = files.find(file => file.startsWith(prefix) && file.endsWith('.js'));
+    assert.ok(name, `${prefix} 번들이 있어야 한다`);
+    const source = await readFile(new URL(name, dist), 'utf8');
+    return evalModule(source + `; return { ${names.join(', ')} };`, true)();
+  };
+  return {
+    v73: await load('prompts-anime-v73.', ['ANIME_V73_WORKS', 'ANIME_V73_ADULT_WORKS']),
+    prompts: await load('prompts.', ['PROMPT_CATALOG', 'WORK_CATALOG']),
+    adult: await load('prompts-adult.', ['ADULT_PROMPT_CATALOG', 'ADULT_WORK_CATALOG']),
+    v92: await load('prompts-anime-v92.', ['ANIME_V92_WORKS', 'ANIME_V92_ADULT_WORKS']),
+    v93: await load('prompts-anime-v93.', ['ANIME_V93_WORKS']),
+    v94: await load('prompts-anime-v94.', ['ANIME_V94_ADULT_WORKS']),
+    v95: await load('prompts-anime-v95.', ['ANIME_V95_ADULT_WORKS', 'ANIME_V95_ROMANCE_WORKS']),
+    v96: await load('prompts-anime-v96.', ['ANIME_V96_WORKS', 'ANIME_V96_ADULT_WORKS'])
+  };
+};
+const allCardsOf = bundles => {
+  const cards = [];
+  const pushCatalog = catalog => {
+    for (const groups of Object.values(catalog)) {
+      for (const list of Object.values(groups)) if (Array.isArray(list)) cards.push(...list);
+    }
+  };
+  pushCatalog(bundles.prompts.PROMPT_CATALOG);
+  cards.push(...bundles.prompts.WORK_CATALOG.flatMap(work => work.anime ?? []));
+  pushCatalog(bundles.adult.ADULT_PROMPT_CATALOG);
+  cards.push(...bundles.adult.ADULT_WORK_CATALOG.flatMap(work => work.anime ?? []));
+  for (const key of ['v73', 'v92', 'v93', 'v94', 'v95', 'v96']) {
+    for (const works of Object.values(bundles[key])) {
+      if (Array.isArray(works)) cards.push(...works.flatMap(work => work.anime ?? []));
+    }
+  }
+  return cards;
+};
+
+test('v100 — 성인 억지 의상 교정: 결함 문장 0건이고 교정 문장이 실물 카드에 있다', async () => {
+  const bundles = await loadV100Bundles();
+  const cards = allCardsOf(bundles);
+  const byId = new Map();
+  for (const card of cards) {
+    if (!byId.has(card.id)) byId.set(card.id, []);
+    byId.get(card.id).push(card);
+  }
+  const body = id => byId.get(id).map(card => card.body).join('\n');
+  // 유형①~④에서 확인된 결함 문장이 남아 있지 않다.
+  const DEFECTS = [
+    'stockings. One garter clasp open',
+    'a blazer with nothing under it',
+    'a waistcoat over bare skin',
+    'a fur coat open to the waist',
+    'a robe belt trailing on the floor',
+    'she stands on tiptoe near the top of a rolling brass ladder',
+    'kimono-style cover-up spread open around her on the water',
+    'an opaque lavender kimono-style cover-up tied closed and spreading',
+    'Her bare feet press into the snow',
+    'a long knitted dress unbuttoned from the hem',
+    'a black one-piece swimsuit with a low open back'
+  ];
+  const TARGETS = new Set(['RAIDEN06', 'NAVIA-X03', 'SR-SE54', 'SR-RF49', 'SR-CL74', 'SR-CL73', 'SR-SE72',
+    'SR-RAIDEN10', 'SERA-X61', 'KA-V96-XIANYUNX04', 'KA-V96-JINGLIUX02', 'AO-X37', 'RIN-X20', 'SI-X15',
+    'KA-V95-MAKIMA-X02', 'KA-V95-MAKIMA-X03', 'KA-V95-HIMENO-X01', 'KA-V95-TIFA-X02', 'KA-V95-N2B-X02',
+    'KA-V95-RAIDEN-X03', 'KA-V95-YAEMIKO-X03', 'KA-V95-KAFKA-X01', 'KA-V95-KAFKA-X02', 'KA-V95-KAFKA-X03',
+    'KA-V95-JANEDOE-X01', 'KA-V95-MISATO-X02', 'KA-V95-MOTOKO-X01', 'KA-V95-SCATHACH-X02', 'KA-V95-MAKIMA-R01',
+    'KA-V95-TIFA-R02', 'KA-V95-N2B-R02', 'KA-V95-RAIDEN-R02', 'KA-V95-KAFKA-R01', 'KA-V95-KAFKA-R02',
+    'KA-V95-BLACKSWAN-R02', 'KA-V95-JANEDOE-R02', 'KA-V93-KAFKAG01', 'KA-V93-YAEG01', 'KA-V93-DEHYAG01',
+    'KA-V93-ACHERONG01', 'KA-V93-YINLING01', 'KA-V93-CHISHAG01', 'KA-V94-YAEMIKO-S01', 'KA-V94-KAFKA-S01',
+    'KA-V94-ESDEATH-S01', 'AO-A27', 'AO-X49', 'SR-CL154']);
+  for (const defect of DEFECTS) {
+    const hit = cards.filter(card => TARGETS.has(card.id) && card.body.includes(defect)).map(card => card.id);
+    assert.deepEqual(hit, [], `결함 문장 제거: ${defect} (${hit.join(', ')})`);
+  }
+  // 시그니처 소품(복수) + 단수 동사 조합이 교정 대상에서 사라졌다.
+  const agreement = cards.filter(card => TARGETS.has(card.id) && (
+    /\b(?:sunglasses|charms|cords|bands|rings|epaulettes) (?:catches|picks|takes)\b/.test(card.body) ||
+    /\bgloves takes\b/.test(card.body)));
+  assert.deepEqual(agreement.map(card => card.id), [], '단·복수 동사 일치 위반 0장');
+  // 교정 문장이 실제로 들어갔다(대표 카드).
+  assert.match(body('RAIDEN06'), /cover-up (?:pooled on the poolside stone|tied closed and left folded on the poolside stone)/);
+  assert.match(body('NAVIA-X03'), /one knee braced on the top rung of a rolling brass ladder/);
+  assert.match(body('SR-SE54'), /sheer stockings with one garter clasp open/);
+  assert.match(body('SR-CL73'), /a thick cotton sauna towel wrapped under her arms/);
+  assert.match(body('SR-RAIDEN10'), /a thin yukata open at the waist/);
+  assert.match(body('AO-A27'), /a black vinyl bra under a long open camel trench coat/);
+  // 유형③ v95 22장은 카드 내용과 충돌하던 가드 문장을 내용에 맞는 문장으로 바꿨다.
+  const V95_GUARD = 'nothing is removed and no skin beyond the described neckline and shoulders are shown.';
+  const v95Cards = bundles.v95.ANIME_V95_ADULT_WORKS.flatMap(work => work.anime)
+    .concat(bundles.v95.ANIME_V95_ROMANCE_WORKS.flatMap(work => work.anime));
+  const fixed = v95Cards.filter(card => card.body.includes(V95_GUARD));
+  assert.equal(fixed.length, 22, 'v95 가드 문장 교체 22장');
+  for (const card of fixed) {
+    assert.ok(!card.body.includes('every garment stays fully in place and opaque.'), `${card.id} 옛 가드 없음`);
+  }
+});
+
+test('v100 — 전투 70장은 전투 태그·battleTags 스키마를 갖고, 카탈로그 알약으로 전투 컷만 골라진다', async t => {
+  const bundles = await loadV100Bundles();
+  const cards = allCardsOf(bundles);
+  const battle = cards.filter(card => (card.tags ?? []).includes('전투') || (card.tags ?? []).includes('액션'));
+  assert.equal(battle.length, 70, '전투·액션 카드 70장(설계안 실측)');
+  const battleIds = new Set();
+  for (const card of battle) {
+    battleIds.add(card.id);
+    assert.ok(card.tags.includes('전투'), `${card.id} 전투 태그`);
+    assert.deepEqual(card.battleTags, ['무기', '스킬'], `${card.id} battleTags 스키마`);
+  }
+  // 액션만 달고 있던 5장도 전투 태그를 갖는다.
+  for (const id of ['BURNICE03', 'ISHTAR03', 'CHISATO02']) {
+    for (const card of cards.filter(item => item.id === id)) {
+      assert.ok(card.tags.includes('전투'), `${id} 전투 태그 부여`);
+    }
+  }
+
+  const context = await openContext(t);
+  const page = await context.newPage();
+  await page.goto(url);
+  await selectSection(page, 'anime', '체인소 맨');
+  const pill = page.locator('#filter-pills').getByRole('button', { name: /^전투 \(/ });
+  assert.equal(await pill.count(), 1, '전투 알약이 선다');
+  const count = Number((await pill.innerText()).match(/\((\d+)\)/)[1]);
+  assert.ok(count > 0, `전투 알약 건수 ${count}`);
+  await pill.click();
+  const ids = await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts();
+  assert.equal(ids.length, count, '알약 건수와 표시 컷 수가 같다');
+  assert.deepEqual(ids.filter(id => !battleIds.has(id)), [], '전투 태그가 없는 카드는 걸러진다');
+});
+
+test('v100 — 시노부 두 벌이 한 키(정본 88→87)로 통합되고 카드 34장이 한 정본을 쓴다', async () => {
+  const identity = await import('../scripts/data/anime-identity.mjs');
+  assert.equal(Object.keys(identity.IDENTITY).length, 87, '정본 87명');
+  assert.equal(identity.IDENTITY['kochou-shinobu'], undefined, '별도 키 제거');
+  assert.ok(identity.IDENTITY['shinobu-kocho'], '정본 키 유지');
+  assert.equal(identity.MINOR_KEYS.has('kochou-shinobu'), false, '미성년 명단에서 별도 키 제거');
+  assert.equal(identity.identityKeyOfTag('kochou shinobu', 'kimetsu no yaiba'), 'shinobu-kocho', '옛 태그도 한 키로');
+  assert.equal(identity.identityKeyOfTag('shinobu kocho', 'kimetsu no yaiba'), 'shinobu-kocho');
+
+  const bundles = await loadV100Bundles();
+  const kara = ['v73', 'v92', 'v93', 'v94', 'v95', 'v96']
+    .flatMap(key => Object.values(bundles[key]).flatMap(works => works.flatMap(work => work.anime ?? [])))
+    .filter(card => /^KA-|^CL-/.test(card.id));
+  const shinobu = kara.filter(card => card.body.includes('An anime illustration of Shinobu Kocho,'));
+  assert.equal(shinobu.length, 34, '시노부 카라 애니메 34장(21 + 13)');
+  assert.ok(shinobu.every(card => /1girl, solo, shinobu kocho,/.test(card.body)), '카드 태그 통일');
+  assert.ok(shinobu.every(card => card.body.includes('An anime illustration of Shinobu Kocho,')), 'DNA 이름 통일');
+  assert.equal(kara.filter(card => card.body.includes('kochou shinobu')).length, 0, '옛 태그 표기 0장');
+
+  const reference = await import('../src/studio-reference.js').then(module => module.default ?? module);
+  const entries = reference.STUDIO_CHARACTER_DNA.filter(entry => /shinobu/.test(entry.key));
+  assert.equal(entries.length, 1, '제작실 레퍼런스 시노부 한 항목');
+  assert.equal(entries[0].key, 'shinobu-kocho');
+  assert.equal(entries[0].cards, 34, '제작실 카드 수 34');
 });
