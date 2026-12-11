@@ -2713,7 +2713,8 @@ function renderComicBoard() {
       <div class="mt-2 flex flex-wrap items-center gap-1.5">
         <span class="rounded-lg border border-sky-400/25 bg-sky-500/10 px-1.5 py-0.5 text-[10px] font-semibold text-sky-200">${escapeHtml(series.genre)}</span>
         <span class="rounded-lg border border-white/10 bg-surface-950/60 px-1.5 py-0.5 text-[10px] text-slate-300">${escapeHtml(series.tone)}</span>
-        <span class="rounded-lg border border-emerald-400/25 bg-emerald-500/10 px-1.5 py-0.5 text-[10px] text-emerald-200">영문 레터링 + 한글 자막 · 컷당 1개</span>
+        <span class="rounded-lg border border-emerald-400/25 bg-emerald-500/10 px-1.5 py-0.5 text-[10px] text-emerald-200">무글자 그림 + 코드 말풍선(한/영)</span>
+        <span class="rounded-lg border border-sky-400/25 bg-sky-500/10 px-1.5 py-0.5 text-[10px] text-sky-200">상단 헤더 · 그림 밖 화수</span>
       </div>
       <div class="mt-2 flex flex-wrap gap-1.5">${castHtml}</div>
       <div class="mt-1.5 flex flex-wrap gap-1.5">${anchorHtml}</div>
@@ -2748,13 +2749,18 @@ function renderComicBoard() {
   board.innerHTML = info + episodeHtml;
 }
 
+const COMIC_TYPE_LABELS = { speech: "대사", thought: "생각", burst: "외침" };
+
 function comicPanelPreview(card) {
   const panels = card.panels;
   const blocks = panels.map(panel => {
     const bubbles = comicPanelBubbles(panel);
-    const mark = bubbles.length > 1 ? ` ·대사×${bubbles.length}` : bubbles.length ? " ·대사" : panel.ui ? " ·UI" : "";
+    // v101: 말풍선은 종류(대사·생각·외침)와 연결 여부까지 한눈에 보이게 적는다.
+    const label = bubbles.length ? (COMIC_TYPE_LABELS[comicBubbleType(bubbles[0])] ?? "대사") : "";
+    const mark = bubbles.length > 1 ? ` ·${label}×${bubbles.length}` : bubbles.length ? ` ·${label}` : panel.ui ? " ·UI" : "";
+    const chained = bubbles.some(bubble => bubble.connect) ? " ·연결" : "";
     return `
-    <div class="flex flex-1 items-center justify-center border border-dashed border-slate-500/40 bg-slate-500/10 text-[10px] font-bold text-slate-400" style="min-height:${Math.max(14, Math.round(64 / panels.length))}px">${panel.no}${mark}</div>`;
+    <div class="flex flex-1 items-center justify-center border border-dashed border-slate-500/40 bg-slate-500/10 text-[10px] font-bold text-slate-400" style="min-height:${Math.max(14, Math.round(64 / panels.length))}px">${panel.no}${mark}${chained}</div>`;
   }).join("");
   return `<div class="flex w-[76px] shrink-0 flex-col gap-1 rounded-lg border border-white/10 bg-surface-950/70 p-1" aria-hidden="true">${blocks}</div>`;
 }
@@ -2764,11 +2770,15 @@ function renderComicCard(card) {
   const stats = card.stats ?? comicCardStats(card);
   const role = COMIC_ROLE_LABELS[card.pageRole] ?? card.pageRole;
   const pairs = comicDialoguePairs(card);
-  // v99: 무대사 컷은 프롬프트에 말풍선을 넣지 않는다(v97까지의 `no speech bubble in this panel`이
-  // 오히려 가짜 말풍선을 불렀다). 그래도 말풍선이 나오면 모델 네거티브로 빼도록 카드에서 안내한다.
-  const silentHint = stats.bubbles
-    ? stats.silent ? `무대사 ${stats.silent}칸 · 대사가 없는 칸은 프롬프트가 말풍선을 언급하지 않습니다.` : ""
-    : "말풍선 없는 카드 · 이 카드의 프롬프트는 말풍선을 언급하지 않습니다.";
+  // v101: 그림에는 글자가 없다. 이 카드의 프롬프트는 말풍선·캡션·화수를 한 줄도 언급하지 않고,
+  // 글자는 합성 JSON으로 `scripts/compose_webtoon_bubbles.py`가 그린다.
+  const header = comicHeader(card);
+  const headerLabel = header
+    ? `${header.labelKo}${header.labelEn ? ` · ${header.labelEn}` : ""}${header.titleKo && header.kind !== "episode" ? ` · ${header.titleKo}` : ""}`
+    : "";
+  const silentHint = stats.silent
+    ? `무대사 ${stats.silent}칸 · 그림에 글자가 없으므로 무대사 칸도 프롬프트가 말풍선을 언급하지 않습니다.`
+    : `그림에 글자 0자 · 대사 ${stats.bubbles}개는 코드가 그립니다.`;
   const lineHtml = pairs.map(pair => {
     // v97: 2줄 말풍선은 줄 단위 길이로 배지·경고를 본다(굽는 글자 1줄 기준).
     const lines = pair.en.split("\n");
@@ -2777,7 +2787,7 @@ function renderComicCard(card) {
       : pair.kind === "UI" ? length > COMIC_LIMITS.uiEn
       : pair.kind === "캡션" ? length > COMIC_LIMITS.captionEn : length > COMIC_LIMITS.sfxEn;
     const lineTag = lines.length > 1 ? ` · ${lines.length}줄` : "";
-    return `<li class="flex items-start justify-between gap-2 border-b border-white/5 py-1 last:border-0"><span class="min-w-0 break-words text-slate-200">${escapeHtml(pair.en)}<span class="mt-0.5 block text-[10.5px] leading-snug text-slate-400">${escapeHtml(pair.ko)}</span></span><span class="shrink-0 text-[10px] ${over ? "text-rose-300" : "text-slate-500"}">${pair.kind} ${length}자${lineTag}</span></li>`;
+    return `<li class="flex items-start justify-between gap-2 border-b border-white/5 py-1 last:border-0"><span class="min-w-0 break-words text-slate-200">${escapeHtml(pair.en)}<span class="mt-0.5 block text-[10.5px] leading-snug text-slate-400">${escapeHtml(pair.ko)}</span></span><span class="shrink-0 text-[10px] ${over ? "text-rose-300" : "text-slate-500"}">${pair.kind}${pair.type && pair.type !== "speech" && pair.kind === "대사" ? `·${COMIC_TYPE_LABELS[pair.type]}` : ""} ${length}자${lineTag}</span></li>`;
   }).join("");
   return `
     <article data-comic-card="${escapeHtml(card.id)}" class="flex flex-col gap-2.5 rounded-2xl border border-white/10 bg-surface-900/70 p-3.5">
@@ -2789,10 +2799,14 @@ function renderComicCard(card) {
             <span class="rounded-md border border-indigo-400/30 bg-indigo-500/10 px-1.5 py-0.5 text-[10px] font-semibold text-indigo-200">${escapeHtml(role)}</span>
             ${card.fullBleed ? `<span class="rounded-md border border-rose-400/40 bg-rose-500/15 px-1.5 py-0.5 text-[10px] font-bold text-rose-200">풀블리드 1칸</span>` : ""}
             ${card.isKeyBeat ? `<span class="rounded-md border border-rose-400/25 bg-rose-500/10 px-1.5 py-0.5 text-[10px] font-semibold text-rose-200">중요 비트 · 1칸 고정</span>` : ""}
-            <span class="rounded-md border border-emerald-400/30 bg-emerald-500/10 px-1.5 py-0.5 text-[10px] font-semibold text-emerald-200">영문 레터링 + 한글 자막</span>
+            <span class="rounded-md border border-emerald-400/30 bg-emerald-500/10 px-1.5 py-0.5 text-[10px] font-semibold text-emerald-200">무글자 그림 + 말풍선 합성</span>
+            ${card.stats.thought ? `<span class="rounded-md border border-violet-400/30 bg-violet-500/10 px-1.5 py-0.5 text-[10px] font-semibold text-violet-200">생각 ${card.stats.thought}</span>` : ""}
+            ${card.stats.burst ? `<span class="rounded-md border border-orange-400/30 bg-orange-500/10 px-1.5 py-0.5 text-[10px] font-semibold text-orange-200">외침 ${card.stats.burst}</span>` : ""}
+            ${card.stats.chains ? `<span class="rounded-md border border-sky-400/30 bg-sky-500/10 px-1.5 py-0.5 text-[10px] font-semibold text-sky-200">연결 말풍선 ${card.stats.chains}</span>` : ""}
           </div>
           <h4 class="mt-1.5 text-[13px] font-bold leading-snug text-white">${escapeHtml(card.title)}</h4>
           <p class="mt-0.5 text-[10.5px] text-slate-500">${escapeHtml(card.id)} · ${escapeHtml(card.ratio)}</p>
+          ${headerLabel ? `<p class="mt-0.5 text-[10px] text-sky-200/80">상단 헤더 · ${escapeHtml(headerLabel)}</p>` : ""}
         </div>
         ${comicPanelPreview(card)}
       </div>
@@ -2803,17 +2817,27 @@ function renderComicCard(card) {
         <button type="button" onclick="copyComicText('${escapeHtml(card.id)}')" class="rounded-xl border border-white/10 bg-surface-900 px-2.5 py-1.5 text-[11px] font-semibold text-slate-300 transition hover:bg-surface-800 hover:text-white">Text만 복사</button>
         <button type="button" onclick="copyComicPairs('${escapeHtml(card.id)}')" class="rounded-xl border border-emerald-400/25 bg-emerald-500/10 px-2.5 py-1.5 text-[11px] font-semibold text-emerald-100 transition hover:bg-emerald-500/20">대사 쌍 복사</button>
         <button type="button" onclick="copyComicConti('${escapeHtml(card.id)}')" class="rounded-xl border border-white/10 bg-surface-900 px-2.5 py-1.5 text-[11px] font-semibold text-slate-300 transition hover:bg-surface-800 hover:text-white">콘티 복사</button>
-        <span class="ml-auto text-[10px] text-slate-500">${stats.lines}/${stats.maxLines}줄 · 말풍선 ${stats.bubbles} · 무대사 ${stats.silent}칸</span>
+        <button type="button" onclick="copyComicOverlay('${escapeHtml(card.id)}')" class="rounded-xl border border-violet-400/25 bg-violet-500/10 px-2.5 py-1.5 text-[11px] font-semibold text-violet-100 transition hover:bg-violet-500/20">합성 JSON 복사</button>
+        <span class="ml-auto text-[10px] text-slate-500">${stats.lines}/${stats.maxLines}줄 · 말풍선 ${stats.bubbles}(대사 ${stats.speech}·생각 ${stats.thought}·외침 ${stats.burst}) · 캡션 ${stats.captions} · UI ${stats.interface} · 무대사 ${stats.silent}칸</span>
       </div>
       <p class="rounded-lg border border-white/5 bg-surface-950/40 px-2 py-1 text-[10px] leading-relaxed text-slate-400">검수 · ${escapeHtml(card.review ?? "")}</p>
-      ${silentHint ? `<p class="rounded-lg border border-sky-400/15 bg-sky-500/5 px-2 py-1 text-[10px] leading-relaxed text-sky-200/80">${silentHint} 그래도 말풍선이 나오면 네거티브 프롬프트(또는 <code>--no</code>)에 <code>speech bubble, text bubble</code>을 넣어 주세요.</p>` : ""}
+      ${silentHint ? `<p class="rounded-lg border border-sky-400/15 bg-sky-500/5 px-2 py-1 text-[10px] leading-relaxed text-sky-200/80">${escapeHtml(silentHint)} 합성: <code>python3 scripts/compose_webtoon_bubbles.py art.png -o out.png --overlay ${escapeHtml(card.id)}.json</code></p>` : ""}
     </article>`;
 }
 
 function copyComicPrompt(cardId) {
   const card = comicCardById(cardId);
   if (!card) return;
-  copyText(card.body, `[${card.id}] 만화 프롬프트를 복사했습니다.`);
+  // v101: 이 프롬프트에는 글자가 없다(무글자 그림). 대사는 `합성 JSON 복사`로 넘긴다.
+  copyText(card.body, `[${card.id}] 무글자 그림 프롬프트를 복사했습니다(글자 0자).`);
+}
+
+// v101: 말풍선 합성 입력 JSON. 이 파일 하나만 갈아끼우면 그림을 다시 그리지 않고 글자만 바뀐다.
+function copyComicOverlay(cardId) {
+  const card = comicCardById(cardId);
+  if (!card) return;
+  copyText(JSON.stringify(comicOverlay(card), null, 2),
+    `[${card.id}] 합성 JSON을 복사했습니다(${card.stats.boxes}개 상자 · 화수 헤더 ${comicHeader(card)?.labelKo ?? ""}).`);
 }
 
 function copyComicText(cardId) {
@@ -2833,18 +2857,23 @@ function copyComicPairs(cardId) {
 function copyComicConti(cardId) {
   const card = comicCardById(cardId);
   if (!card) return;
-  const head = `${card.id} · ${card.title} · ${card.template} ${card.panels.length}칸 · ${COMIC_ROLE_LABELS[card.pageRole] ?? card.pageRole}`;
+  const header = comicHeader(card);
+  const head = `${card.id} · ${card.title} · ${card.template} ${card.panels.length}칸 · ${COMIC_ROLE_LABELS[card.pageRole] ?? card.pageRole}`
+    + (header ? ` · 상단 헤더 ${header.labelKo}${header.titleKo ? ` / ${header.titleKo}` : ""}` : "");
   // 2줄 대사는 한 줄 안에서 ` / `로 접어 어디까지가 영문·한글인지 보이게 한다(P3-4).
   const flat = value => String(value ?? "").replace(/\n/g, " / ");
   const pairs = comicDialoguePairs(card).map(pair => `${flat(pair.en)} / ${flat(pair.ko)}`).join("\n");
   const panels = card.panels.map(panel => {
     const bits = [`${panel.no}. ${panel.shot}/${panel.angle}`, panel.action, panel.expression];
     // v97: 2말풍선 컷은 말풍선마다 한 줄씩 남긴다(`02-07`·`04-02`·`05-03`).
+    // v101: 종류(대사·생각·외침)와 연결 여부를 함께 적어 합성기가 그대로 읽게 한다.
     for (const bubble of comicPanelBubbles(panel)) {
       // 2줄 대사는 콘티 한 줄 안에서 ` / `로 이어 적는다(줄바꿈이 콘티 줄을 끊지 않게).
       const en = String(bubble.text ?? "").replace(/\n/g, " / ");
       const ko = String(bubble.ko ?? "").replace(/\n/g, " / ");
-      bits.push(`말풍선 ${bubble.position}${en ? ` · "${en}" (${ko})` : ""}`);
+      const kind = COMIC_TYPE_LABELS[comicBubbleType(bubble)] ?? "대사";
+      const linked = bubble.connect ? " 연결" : "";
+      bits.push(`말풍선 ${kind}${linked} ${bubble.position}${en ? ` · "${en}" (${ko})` : ""}`);
     }
     if (panel.ui) bits.push(`UI ${panel.ui.position} · ${panel.ui.lines.join(" / ")} (${(panel.ui.ko ?? []).join(" / ")})`);
     if (panel.caption) bits.push(`캡션 ${panel.caption.position} · ${panel.caption.lines.join(" / ")} (${(panel.caption.ko ?? []).join(" / ")})`);
