@@ -30,7 +30,7 @@ npm run preview
 - **구성** — 6명 × 24장 = **144장**, 전원 A형(원작·스킨 16 + 전투 8 = 전투 48장). 작품 6개에 하나씩 붙습니다. 전투 태그 총계 155 → **203장**.
 - **사전 확장** — `scripts/data/original-outfits.mjs`의 `batch` 필드에 3을 더했습니다. 생성기 `generate-anime-v102/v103/v104`가 각자 batch만 읽어 이전 산출물이 바뀌지 않습니다(재생성 MD5 동일 확인).
 - **문장 규칙** — 카드 1장 = 8블록, 정본 DNA·가드·일반 잠금·화풍 규격은 v102·v103과 동일. **의상 선두 4단어 캐릭터별 24종**, 같은 캐릭터 8단어 겹침 0쌍·기존 카탈로그 0장. 표정·소품 위치·여백 어휘는 v103과 겹치지 않게 v104 전용으로 새로 적었습니다.
-- **검증** — `npm run build` · `npm test` **127개** · `invariants` 위반 0(일반 **3,663** · 성인 2,686 · 업로드 197) · `verify-kara-identity` **2,358장**·정본 87/87 위반 0 · `audit-identity-v98.mjs --strict` 만점 87명 · `audit-v104.mjs` 자체 40지표 **100/100**. 규칙은 [프롬프트 작성 규칙 §44](PROMPT_WRITING_RULES.md)입니다.
+- **검증** — `npm run build` · `npm test` **127개** · `invariants` 위반 0(일반 **3,663** · 성인 2,686 · 업로드 197) · `verify-kara-identity` **2,358장**·정본 87/87 위반 0 · `audit-identity-v98.mjs --strict` 만점 87명 · `audit-v104.mjs` 자체 42지표 **100/100**. 규칙은 [프롬프트 작성 규칙 §44](PROMPT_WRITING_RULES.md)입니다.
 
 ## 원작 의상·공식 스킨·전투씬 2배치 — 신규 6명 (v103, 2026-12-12)
 
