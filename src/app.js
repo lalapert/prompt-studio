@@ -222,6 +222,12 @@ mergeAnimeWorks(WORK_CATALOG, ANIME_V106_WORKS);
 // 만든다. 일반 작품 목록에만 붙는다.
 mergeAnimeWorks(WORK_CATALOG, ANIME_V108_WORKS);
 
+// v109(2026-12-13 세린 부장 전달): 설계안 3차 로드맵(잔여 57명 / 1,368장) 2배치 — 성인 A형 6명
+// (데히야·무알라니·치샤·파수인·모더니아·수르트) = 144장. 같은 원작 복장 사전
+// (`scripts/data/original-outfits.mjs`)의 batch 7 항목을 쓰고, A형 6명(원작·스킨 16 + 전투 8)을
+// 만든다. 일반 작품 목록에만 붙는다.
+mergeAnimeWorks(WORK_CATALOG, ANIME_V109_WORKS);
+
 // ── 성인 OC(v76) 확장 카드 병합 ─────────────────────────────────────────────
 // 하리 님 지시(2026-12-09): 성인 OC 컷 대량 추가. 루나(@kimhwasu7)가 맡는 12명(세라·린·세나·아오·시온·
 // 민티·베라·노아·이브·노엘·다인·하윤)과 겹치지 않도록 `src/prompts-oc-v76.js`에 신규 OC 7명 + 키라 12컷을

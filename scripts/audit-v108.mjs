@@ -160,7 +160,10 @@ add('금지', '전투 카드 신체 상해 어휘 0건(파손 표현 절제)', c
 // 사전 단계에서 잡는다(카드 본문 3블록 = 의상·자세). v108은 6명의 시그니처를 모두 검사한다.
 const SIGNATURE_PIECES = {
   '감우': ['gold tassel'], '클로린드': ['silver chain'], '히메코': ['gold chain'],
-  '반디': ['black hairband'], '이블린': ['red ribbon'], '라피': ['chest strap']
+  '반디': ['black hairband'], '이블린': ['red ribbon'], '라피': ['chest strap'],
+  // v109(3차 2배치) 6명 선등록 — v108 카드에 없는 라벨이라 이 감사 수치는 그대로다.
+  '데히야': ['gold bands'], '무알라니': ['flower hair ornament'], '치샤': ['red cords'],
+  '파수인': ['blue butterflies'], '모더니아': ['faint red glow'], '수르트': ['dark curved horns']
 };
 // PR #88 교차검수 P2-1(2026-12-12): 시그니처 검사가 `black hairband` 전체 문구만 찾아
 // `the hairband gone under the seal`(형용사 `black` 없음)을 통과시켰다. 보고서 §1-2 권고대로
@@ -191,6 +194,8 @@ add('금지', '정본 시그니처 소품 탈착·소실 서술 0건', signature
 // PR #86 교차검수 P3-1(2026-12-12): 7블록의 '빛이 닿는 소품'은 그 카드에 반드시 있는 것이어야 한다.
 // 정본 DNA가 모든 카드에 보장하는 시그니처에서만 소품 어휘를 만들고(`the gold buttons`·`the silver edge of it`
 // 처럼 단추·무기를 가리키는 어휘는 금지), 그 시그니처 명사가 3블록 DNA에 실제로 있는지도 함께 본다.
+// v109(3차 2배치) 6명의 시그니처도 여기에 선등록한다 — v108 카드에는 해당 라벨이 없어 이 감사의
+// 지표 수치를 바꾸지 않고, 같은 검사를 두 감사가 같은 표로 유지한다.
 const ACCENT_ANCHORS = {
   '감우': { dna: ['gold tassel'], allow: /\b(?:tassels?|cord|knot|sash)\b/ },
   '클로린드': { dna: ['silver chain'], allow: /\b(?:chain|links|clasp|collar)\b/ },
@@ -199,7 +204,13 @@ const ACCENT_ANCHORS = {
   '이블린': { dna: ['red ribbon'], allow: /\b(?:ribbon|bow|knot|collar)\b/ },
   // 라피의 정본 시그니처는 'tactical harness'지만 작성 4블록의 harness 금지 검사에 걸리므로
   // 빛이 닿는 소품은 같은 하네스의 스트랩·버클로 적는다(정본 DNA가 부품 구성을 보장).
-  '라피': { dna: ['tactical harness'], allow: /\b(?:straps?|buckle|clasp|webbing|plate)\b/ }
+  '라피': { dna: ['tactical harness'], allow: /\b(?:straps?|buckle|clasp|webbing|plate)\b/ },
+  '데히야': { dna: ['gold bands around both wrists'], allow: /\b(?:bands?|wrists?|earring)\b/ },
+  '무알라니': { dna: ['flower hair ornament above one ear'], allow: /\b(?:flower|ornament|ear)\b/ },
+  '치샤': { dna: ['red cords wrapped around both wrists'], allow: /\b(?:cords?|wrists?|knot)\b/ },
+  '파수인': { dna: ['blue butterflies circling her shoulders'], allow: /\b(?:butterfl(?:y|ies)|wing|shoulders?|collarbone)\b/ },
+  '모더니아': { dna: ['faint red glow at her collar'], allow: /\b(?:glow|collar|plates?|seam)\b/ },
+  '수르트': { dna: ['small dark curved horns above her hair'], allow: /\b(?:horns?|hairline|brow|temple)\b/ }
 };
 const LIGHT_VERB = /(?:The light catches|The brightest edge falls on|The highlight rests on|The glow settles on|A bright line runs along|The rim of it finds|The shine gathers at|The light pools on) (.+?)\./i;
 const accentDefects = [];
