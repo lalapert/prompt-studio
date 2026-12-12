@@ -172,6 +172,30 @@ for (const card of cards) {
 }
 add('금지', '정본 시그니처 소품 탈착·소실 서술 0건', signatureHits.length ? signatureHits.join(', ') : '0건', signatureHits.length === 0);
 
+// PR #86 교차검수 P3-1(2026-12-12): 7블록의 '빛이 닿는 소품'은 그 카드에 반드시 있는 것이어야 한다.
+// 정본 DNA가 모든 카드에 보장하는 시그니처에서만 소품 어휘를 만들고(`the gold buttons`·`the silver edge of it`
+// 처럼 단추·무기를 가리키는 어휘는 금지), 그 시그니처 명사가 3블록 DNA에 실제로 있는지도 함께 본다.
+const ACCENT_ANCHORS = {
+  '모토코': { dna: ['cable port'], allow: /\bport\b/ },
+  '카멜리아': { dna: ['red camellia'], allow: /\b(?:camellia|petal|bloom|flower)s?\b/ },
+  '이슈타르': { dna: ['golden crown'], allow: /\b(?:crown|arm bands?|jewels?)\b|\bgold at her brow\b/ },
+  '잔느 얼터': { dna: ['black headpiece'], allow: /\bheadpiece\b|\bband across her brow\b|\bmetal at her brow\b|\bsilver at her temple\b/ },
+  '나비아': { dna: ['feathered hat'], allow: /\b(?:hat|brim|feather)s?\b/ },
+  '미야비': { dna: ['white fur collar'], allow: /\bfur\b|\bfox ears?\b|\bear tips?\b|\bears above\b/ }
+};
+const LIGHT_VERB = /(?:The light catches|The brightest edge falls on|The highlight rests on|The glow settles on|A bright line runs along|The rim of it finds|The shine gathers at|The light pools on) (.+?)\./i;
+const accentDefects = [];
+for (const card of cards) {
+  const label = card.tags?.[2];
+  const anchor = ACCENT_ANCHORS[label];
+  const accent = (card.body.split('\n\n')[6] ?? '').match(LIGHT_VERB)?.[1] ?? '';
+  if (!anchor) accentDefects.push(`${card.id}:미등록 캐릭터 ${label}`);
+  else if (!accent) accentDefects.push(`${card.id}:빛 소품 문장 없음`);
+  else if (!anchor.allow.test(accent)) accentDefects.push(`${card.id}:${accent}`);
+  else if (!anchor.dna.every(noun => (card.body.split('\n\n')[2] ?? '').includes(noun))) accentDefects.push(`${card.id}:DNA 블록에 ${anchor.dna.join('/')} 없음`);
+}
+add('정합', '빛이 닿는 소품 = 정본 DNA 시그니처만(카드 외 소품 0건)', accentDefects.length ? accentDefects.join(', ') : `0건(${cards.length}장)`, accentDefects.length === 0);
+
 // PR #84 P3-4(2026-12-12): 눈을 가리는 정본 시그니처(안대·블라인드)를 가진 캐릭터는 5블록에서
 // 눈 상태를 노출 형용사(open·wide·narrow·lidded·shut)로 적을 수 없다. v106 6명은 해당 없음이지만
 // 검사는 남긴다(다음 배치가 같은 실수를 반복하지 않도록).

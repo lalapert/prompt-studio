@@ -329,9 +329,13 @@ const ACCENTS = {
     'the crimson bloom at her ear', 'the flower above her ear', 'the petal at her temple'],
   ishtar: ['the golden crown', 'the crown', 'the gold arm band',
     'the jewels at her arm', 'the gold at her brow', 'the arm bands'],
-  'jeanne-d-arc': ['the black headpiece', 'the headpiece', 'the silver edge of it',
+  // PR #86 교차검수 P3-1(2026-12-12): 소품 6종은 정본 DNA가 모든 카드에 보장하는 것만 쓴다.
+  // `the silver edge of it`(선행사 없는 `it`)·`the gold buttons`(단추 없는 복장)는 카드에 없는 소품을
+  // 가리켜 카드 내부 모순이 됐으므로, 정본 DNA 문장(`a black headpiece across her brow`·
+  // `a wide feathered hat on her head`)이 보장하는 머리장식·챙으로 바꿨다.
+  'jeanne-d-arc': ['the black headpiece', 'the headpiece', 'the headpiece across her brow',
     'the metal at her brow', 'the dark band across her brow', 'the silver at her temple'],
-  navia: ['the feathered hat', 'the hat brim', 'the gold buttons',
+  navia: ['the feathered hat', 'the hat brim', 'the brim above her brow',
     'the feather in her hat', 'the wide brim', 'the crown of the hat'],
   'hoshimi-miyabi': ['the white fur collar', 'the fur collar', 'the tall fox ears',
     'the ears above her hair', 'the white fur at her throat', 'the fox ear tips']
