@@ -1999,7 +1999,10 @@ PR #87(`v107` 칩 작은따옴표 핫픽스)이 `bdd7b88`로 머지된 뒤, PR #
 - 표정(입 48·고개 32·시선 48·한 눈 48)·소품 위치(12)·여백(28) 어휘는 v110용 풀로 새로 적었습니다. **같은 캐릭터 기준 8단어 겹침은 0쌍·0장**입니다. 여백·소품 위치 어구는 배치 간에 일부 공유하지만(같은 서술 장치), 검사 기준은 §47-5와 같이 같은 캐릭터입니다.
 - 빛을 받는 소품(accent)은 그 캐릭터의 **정본 DNA가 모든 카드에 보장하는 것만** 6종씩 씁니다(제이드 옥 반지·에어리스 핑크 리본·에스데스 은 견장·스파클 여우 가면·푸리나 작은 탑햇·아스트라 야오 깃털 장식). **빛 동사 8종 × 소품 6종 = 48짝**을 카드마다 하나씩만 쓰도록 생성기가 짝 중복을 막습니다.
 - 시그니처 소품 탈착·소실 서술은 의상 블록에서 금지합니다(`gone`·`lost`·`removed`·`taken off` 등). 검사는 머리 명사 기준 + 앞뒤 60자 창입니다.
-- 두 손을 이미 쓴 자세(`both hands`·`both palms`·`both fists`)에는 소품 위치 `at her free hand`를 붙이지 않습니다(생성기가 `at her feet`로 돌리거나 장면이 `placement`를 직접 지정).
+- 두 손을 이미 쓴 자세(`both hands`·`both palms`·`both fists`)에는 소품 위치 `at her free hand`를 붙이지 않습니다(생성기가 `at her side`로 돌리거나 장면이 `placement`를 직접 지정). `at her feet`로 돌리면 카운터·책상 위 소품이 발밑에 놓인 것으로 읽혀 소품 면과 어긋납니다(교차검수 P3-3).
+- 3블록은 `의상. 포즈.` 두 문장입니다. **생성기가 의상 문장 끝 마침표를 보장**합니다(batch 1~7은 사전에 마침표가 있었지만 batch 8은 0/144였습니다 — 교차검수 P2-1).
+- 소품 위치 어구는 높이를 말하지 않는 것만 씁니다(`along her shoulder line`은 바닥·책상 위 소품에 붙어 어긋나 `in the near foreground`로 교체 — 교차검수 P3-4).
+- 장면이 `accent`를 주면 그 장면의 빛은 그 소품만 비춥니다(비군복 장면에서 정본 은 견장을 비추던 관상 제거 — 교차검수 P3-5). 장면 `accent`는 그 의상 문장에 실제로 있는 소품이어야 하고, 감사가 이를 검사합니다.
 
 ### 49-4. 금지·정합과 교차검수 P3 5건 반영
 
@@ -2012,7 +2015,7 @@ PR #87(`v107` 칩 작은따옴표 핫픽스)이 `bdd7b88`로 머지된 뒤, PR #
 | 시각 부정어 → 긍정문 | 장면·빛·반사 문장에서 `no`·`without`·`never`·`nothing` 미사용 | 시각 부정어 0건 |
 | 표정 템플릿 사물·장소 지시 금지 | 입·고개·시선 어휘에서 `sky`·`floor`·`glass`·`room` 제거 | 표정 블록 사물 지시 0건 |
 | 전투 파손 표현 절제 | 파손은 `torn`·`cracked`·`scorched`·`grey with dust`까지만 쓰고 신체 상해 어휘는 쓰지 않음 | 전투 카드 신체 상해 0건 |
-| 팔레트 정합 | 의상 색을 정본 팔레트(제이드 emerald/gold/black · 에스데스 ice blue/bone white/navy · 스파클 crimson/black/gold · 푸리나 pale blue/bone white/silver · 아스트라 야오 violet/black/silver) 안에서만 씀 | 팔레트 이탈 0건 |
+| 팔레트 정합 | 의상 색을 정본 팔레트(`anime-identity.mjs` — 제이드 emerald/gold/black · 에어리스 pink/chestnut/deep green · 에스데스 ice blue/bone white/navy · 스파클 crimson/black/gold · 푸리나 pale blue/bone white/silver · 아스트라 야오 violet/black/silver) + 중성색(흰·크림·회색·은·흑·금·갈색) 안에서만 씀. **측정 기준은 의상 블록(3블록)**이고 `audit-v110`이 색 단어를 세어 검사합니다(교차검수 P3-7①: 이전에는 표에만 있고 측정하는 스크립트가 없었습니다). 장면 전체(조명·배경)까지 세면 중성색·원작 고증색이 19장에 나오지만, 그중 비중성 이탈은 에스데스 원작 흑색 코트 3장뿐입니다 | 의상 블록 팔레트 이탈 0건 |
 
 PR #89(하리 측 30지표 교차검수 98.0 PASS) P3 5건을 이 PR에서 함께 정리했습니다.
 
@@ -2033,11 +2036,35 @@ PR #89(하리 측 30지표 교차검수 98.0 PASS) P3 5건을 이 PR에서 함�
 
 ### 49-6. 검수
 
-- `node scripts/generate-anime-v110.mjs` — 144장 생성(8단어 겹침·짝 중복·조합 흔적 검사 포함, 실패 시 데이터를 고치라는 오류로 멈춤). 두 번 돌려 MD5 동일(`e0168230bf67b7e830f5372ae3fa7f1d`, 재생성 멱등).
-- `node scripts/audit-v110.mjs --md` — 자체 **51지표 100/100**(수량·배치·규격·태그·경계·문장·사전·금지·정합·문서). `audit-v108`·`audit-v109`에 v110 6명의 `SIGNATURE_PIECES`·`ACCENT_ANCHORS`를 선등록해 세 감사가 같은 표를 씁니다.
-- `npm test` **143개**(로컬 Chromium 폰트 부재로 웹툰 오버레이 4개만 환경 실패, GitHub CI에서 통과 확인) — v110 검사 3개(144장 규격·사전 batch 8·화면 전투 필터) + 전투 총계 431장 + 자산 목록·작품 집계(2,991컷)·전체 작품 그리드(2,978장) 갱신.
+- `node scripts/generate-anime-v110.mjs` — 144장 생성(8단어 겹침·짝 중복·조합 흔적 검사 포함, 실패 시 데이터를 고치라는 오류로 멈춤). 세 번 돌려 MD5 동일(`3e8b420d4493bb51ca3bd1a4f038f2f4`, 재생성 멱등 — 교차검수 보완 전 `e0168230…`).
+- `node scripts/audit-v110.mjs --md` — 자체 **55지표 100/100**(수량·배치·규격·태그·경계·문장·사전·금지·정합·문서). 교차검수 P2-1·P3 재발 방지로 **3블록 문장 경계·포즈↔detail 소품 중복·지면 소품 위치·의상 블록 팔레트** 검사 4종을 더했습니다(51 → 55). `audit-v108`·`audit-v109`에 v110 6명의 `SIGNATURE_PIECES`·`ACCENT_ANCHORS`를 선등록해 세 감사가 같은 표를 씁니다.
+- `npm test` **143개**(로컬 Chromium 폰트 부재로 웹툰 오버레이 4개만 환경 실패 — CI에서는 Pillow가 없어 그 4개가 `skip`으로 **실행되지 않습니다**. "CI에서 통과"가 아니라 "CI에서 검증되지 않음"입니다 — 교차검수 P3-7④) — v110 검사 3개(144장 규격·사전 batch 8·화면 전투 필터) + 전투 총계 431장 + 자산 목록·작품 집계(2,991컷)·전체 작품 그리드(2,978장) 갱신.
 - `node scripts/invariants.mjs` 위반 0(일반 **4,383** · 성인 2,686 · 업로드 197) · `node scripts/verify-kara-identity.mjs` **3,078장**·정본 87/87 위반 0 · `audit-v102`~`audit-v106` 각 100/100 · `audit-v108` 49지표 100/100 · `audit-v109` 50지표 100/100 유지.
 
 ### 49-7. 3차 로드맵 진행
 
 - 1배치 v108 · 2배치 v109 · 3배치 v110으로 **18명/432장**을 마쳤고, 3차 잔여는 **39명/1,080장**입니다. 다음은 §47-6의 4배치(페이·텍사스·위즈·다크니스·아쿠아·융융, A4+B2)입니다.
+
+### 49-8. PR #90 교차검수(30지표 93.0 FAIL) 보완 — v110 재생성
+
+하리 측 30지표 교차검수(2026-12-13 06:30, `1X0l4AYcLqpmufifoVkh93q9D0U5LIhd6`)가 **93.0 FAIL**(P0·P1 0, P2 2건, P3 7건, 회귀 0)로 머지 전 수정 2건과 P3 7건을 권고했습니다. 이 PR 브랜치에 수정 커밋만 얹고 **머지하지 않았습니다**(OPEN 유지).
+
+| 구분 | 지적 | 처리 | 바뀐 카드 |
+|---|---|---|---:|
+| P2-1 | 144장 전부 3블록이 `…with a black sash **She** takes a bow…`처럼 의상·포즈 문장이 마침표 없이 붙음 (batch 8 `outfit` 144개가 마침표 0/144) | 생성기 3블록을 `${capFirst(outfit.replace(/\.$/, ''))}. ${capFirst(pose)}`로 고쳐 **마침표를 생성기가 보장**(다음 배치 데이터 실수까지 차단) → v110 재생성 | **144장**(3블록) |
+| P2-2 | `KA-V110-SPARKLEO03` 3블록 `the fox mask lifted in one hand` + 7블록 `the white mask pushed up in her hair` — 시그니처 가면이 손과 머리에 동시에 | 장면 `pose`를 `She spins on the cobbles with the fox mask tipped up above her brow.`로 고침(착용 위치) | 1장(3·5·6블록) |
+| P3-1 | `KA-V110-SPARKLEO13` 어린 체형 + 실크 가운 + 바닥 눕기 | `pose`를 `She sits on a floor cushion with the robe drawn close at her knees.`로 교체(노출·유혹 어휘는 원래 0) | 1장 |
+| P3-2 | `KA-V110-SPARKLEO20` `the mask in her lap` + 7블록 `the fox mask above her brow` + 5블록 `a fox mask resting on an open crate` — 가면 위치 모호 | `pose` `with a spare mask turned in her hands` + `detail` `a painted fan resting on an open crate`로 분리 | 1장 |
+| P3-3 | `KA-V110-AERITHO01` `A ribbon spool left on the counter, **at her feet**` — 가드 대체 위치가 소품 면과 불일치 | 생성기 가드 대체 위치를 `at her feet` → **`at her side`** | 3장(가드 적용 카드) |
+| P3-4 | 소품 위치 `along her shoulder line`이 지면·책상 위 소품에 붙음 10장 | 위치 풀에서 그 어구를 빼고 `in the near foreground`로 교체 | 70장(6블록) |
+| P3-5 | 에스데스 비군복 7장이 정본 은 견장·소매장식을 비춤 | 장면별 `accent` 지원을 생성기에 구현하고 **10장**에 그 옷의 실제 소품을 지정(기모노 `the dark obi at her waist` · 무도회 가운 `the silver embroidery at her waist` · 휴가 원피스 `the thin silver belt at her waist` · 훈련 셔츠 `the rolled sleeve at her wrist` · 얼음 정원 드레스 `the blue sash at her waist` · 대검 강타 `the torn sleeve at her elbow` · 검무 `the torn hem of her skirt` · 남방 원정 코트 `the ice blue lining at her collar` · 회의용 정장 `the black shirt at her collar` · 마차 여행복 `the silver clasp at her throat`) | 10장(7블록) |
+| P3-6 | 포즈 소품과 5블록 `detail` 소품이 겹쳐 같은 물건이 두 번 그려질 수 있는 카드 47장(32.6%) | 사전 `detail` **52줄**을 포즈와 다른 소품으로 교체(예: `dispatch` → `brass seal` · `tasting plate` → `small fork` · `programme` → `opera glass`) | 52장(6블록) |
+| P3-7① | §49-4 `팔레트 이탈 0건`의 측정 근거 없음 | `audit-v110`에 **의상 블록 팔레트 검사** 추가 + 표에 측정 기준 명시 | 지표 추가 |
+| P3-7② | `generate-anime-v109.mjs` 주석이 쉼표 보완을 `P3-3`으로 표기(§49-4 표는 P3-4) | 주석을 `P3-4`로 정정 | 0장 |
+| P3-7③ | `audit-v110` 지표 이름 `전투 카드 battleTags 48/48`(이번 배치는 36장) | `36/36`으로 정정 | 0장 |
+| P3-7④ | 문서·README의 `GitHub CI에서 통과 확인`(실제로는 4건 `skip`) | `CI에서는 검증되지 않음(스킵)`으로 정정 | 0장 |
+
+- **재생성 대조**: v110 카드 파일 MD5 `e0168230…` → `3e8b420d…`. 카드 144장의 ID·제목·태그·`battleTags`·`shot`·`ratio`·`lora`는 **전부 불변**(144/144 동일)이고 본문만 바뀌었습니다 — 3블록 144장, 6블록 70장, 7블록 14장(장면 accent 10 + 재시도 경로 4), 2블록·5블록 각 8장(시도 경로가 바뀌며 카메라·표정 문장이 달라짐). **v102~v109 카드 파일은 바이트 동일**입니다(생성기는 batch 8만 읽습니다).
+- **발견 즉시 조치한 부수 결함**: 장면별 `accent`(배열 길이 1)를 쓰면 빛 짝 키가 `동사|인덱스`라 모든 장면이 같은 짝으로 세어져 조립이 막혔습니다. 짝 키에 소품 문자열을 넣어 `${verb}|${accent}`로 고쳤습니다(기존 6종 소품 카드의 출력은 불변).
+- **재발 방지**: `audit-v110` 지표 4종 추가(3블록 문장 경계 · 포즈↔detail 소품 중복 · 지면 소품 위치 · 의상 블록 팔레트) — 51 → **55지표 100/100**.
+

@@ -82,6 +82,20 @@ add('배치', 'A형 3명 16+8 · B형 3명 20+4', PLAN.map(([label]) => { const 
 add('배치', '전투 카드 36장(36/144)', cards.filter(card => card.tags.includes('전투')).length, cards.filter(card => card.tags.includes('전투')).length === 36);
 add('배치', '전투 총계 395 → 431장', 395 + 36, 395 + 36 === 431);
 
+// 카드 → 사전 장면(같은 캐릭터·같은 전투 구분의 순서). 문장 경계·소품 중복·팔레트·accent 검사에 쓴다.
+const LOOK_ORDER = new Map();
+for (const card of cards) {
+  const label = card.tags?.[2];
+  const outfit = Object.values(OUTFITS).find(item => item.ko === label);
+  if (!outfit) continue;
+  if (!LOOK_ORDER.has(label)) LOOK_ORDER.set(label, { O: 0, B: 0 });
+  const cursor = LOOK_ORDER.get(label);
+  const battle = card.tags.includes('전투');
+  const index = battle ? cursor.B++ : cursor.O++;
+  const looks = battle ? outfit.looks.filter(item => item.battle) : outfit.looks.filter(item => !item.battle);
+  if (looks[index]) card.scene = looks[index];
+}
+
 // ── 카드 규격 ────────────────────────────────────────────────────────────────
 add('규격', '8블록 144/144', cards.filter(card => card.body.split('\n\n').length === 8).length, cards.every(card => card.body.split('\n\n').length === 8));
 add('규격', '화풍 규격 헤더 144/144', cards.filter(card => card.body.startsWith('masterpiece, best quality, very aesthetic, 1girl, solo, ') && card.body.split('\n\n')[0].endsWith(SPEC)).length, cards.every(card => card.body.split('\n\n')[0].endsWith(SPEC)));
@@ -95,7 +109,7 @@ add('규격', '8블록 순서(의상·포즈 → 표정 → 배경 → 빛)', ca
 // ── 태그 ─────────────────────────────────────────────────────────────────────
 add('태그', '원작 태그(원작 재현·원작 배경) 144/144', cards.filter(card => ['원작 재현', '원작 배경'].includes(card.tags[3])).length, cards.every(card => ['원작 재현', '원작 배경'].includes(card.tags[3])));
 add('태그', '일반·카라 애니메 태그 144/144', cards.filter(card => card.tags.includes('일반') && card.tags.includes('카라 애니메')).length, cards.every(card => card.tags.includes('일반') && card.tags.includes('카라 애니메')));
-add('태그', '전투 카드 battleTags 48/48', cards.filter(card => card.tags.includes('전투') && JSON.stringify(card.battleTags) === '["무기","스킬"]').length, cards.filter(card => card.tags.includes('전투')).every(card => JSON.stringify(card.battleTags) === '["무기","스킬"]'));
+add('태그', '전투 카드 battleTags 36/36', cards.filter(card => card.tags.includes('전투') && JSON.stringify(card.battleTags) === '["무기","스킬"]').length, cards.filter(card => card.tags.includes('전투')).every(card => JSON.stringify(card.battleTags) === '["무기","스킬"]'));
 add('태그', '비전투 카드 battleTags 없음 108/108', cards.filter(card => !card.tags.includes('전투') && card.battleTags === undefined).length, cards.filter(card => !card.tags.includes('전투')).every(card => card.battleTags === undefined));
 add('태그', '일반 카드 L4+ 레벨 태그 0', cards.filter(card => card.tags.some(tag => /^L[4-6]$/.test(tag))).length, cards.every(card => !card.tags.some(tag => /^L[4-6]$/.test(tag))));
 add('경계', '미성년·학생 캐릭터 0명', Object.keys(OUTFITS).filter(key => MINOR_KEYS.has(key)).length, Object.keys(OUTFITS).every(key => !MINOR_KEYS.has(key)));
@@ -198,6 +212,14 @@ const ACCENT_ANCHORS = {
   '아스트라 야오': { dna: ['feathered ornaments pinned through her hair'], allow: /\b(?:feather(?:s|ed)?|ornaments?|pin|hair|ear|waves?)\b/ }
 };
 const LIGHT_VERB = /(?:The light catches|The brightest edge falls on|The highlight rests on|The glow settles on|A bright line runs along|The rim of it finds|The shine gathers at|The light pools on) (.+?)\./i;
+// 장면이 `accent`를 직접 주면(비군복 장면에서 정본 견장을 비추던 관상을 없애려고 쓴다) 그 소품이
+// 그 장면 의상 문장에 실제로 있는지로 검사한다. 없으면 정본 시그니처 검사 그대로.
+const ACCENT_HEAD = accent => {
+  const words = String(accent).toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(Boolean)
+    .filter(word => word !== 'a' && word !== 'an' && word !== 'the');
+  const cut = words.findIndex((word, index) => index > 0 && /^(on|at|in|across|near|against|beside|under|over|from|past|by|through|above)$/.test(word));
+  return (cut > 0 ? words[cut - 1] : words[words.length - 1]).replace(/s$/, '');
+};
 const accentDefects = [];
 for (const card of cards) {
   const label = card.tags?.[2];
@@ -205,16 +227,81 @@ for (const card of cards) {
   const accent = (card.body.split('\n\n')[6] ?? '').match(LIGHT_VERB)?.[1] ?? '';
   if (!anchor) accentDefects.push(`${card.id}:미등록 캐릭터 ${label}`);
   else if (!accent) accentDefects.push(`${card.id}:빛 소품 문장 없음`);
+  else if (card.scene?.accent) {
+    const head = ACCENT_HEAD(accent);
+    const outfitText = (card.body.split('\n\n')[3] ?? '').toLowerCase();
+    if (!head || !outfitText.includes(head)) accentDefects.push(`${card.id}:장면 accent가 의상 블록에 없음(${accent})`);
+  }
   else if (!anchor.allow.test(accent)) accentDefects.push(`${card.id}:${accent}`);
   else if (!anchor.dna.every(noun => (card.body.split('\n\n')[2] ?? '').includes(noun))) accentDefects.push(`${card.id}:DNA 블록에 ${anchor.dna.join('/')} 없음`);
 }
-add('정합', '빛이 닿는 소품 = 정본 DNA 시그니처만(카드 외 소품 0건)', accentDefects.length ? accentDefects.join(', ') : `0건(${cards.length}장)`, accentDefects.length === 0);
+add('정합', '빛이 닿는 소품 = 정본 DNA 시그니처 또는 장면 의상 실재 소품(카드 외 소품 0건)', accentDefects.length ? accentDefects.join(', ') : `0건(${cards.length}장)`, accentDefects.length === 0);
 
 // 눈을 가리는 정본 시그니처(안대·블라인드)를 가진 캐릭터는 5블록에서 눈 상태를 노출 형용사로 적을 수 없다.
 const BLIND = /blindfold|eyepatch/i;
 const blindLabels = new Set(Object.entries(OUTFITS).filter(([key]) => BLIND.test(IDENTITY[key]?.identity ?? '')).map(([, outfit]) => outfit.ko));
 const blindHits = cards.filter(card => blindLabels.has(card.tags?.[2]) && (/\beyes?\b[^.]{0,30}\b(open|wide|narrow|lidded|shut)\b|\b(open|wide|narrow|lidded|shut)\s+eyes?\b/i.test(card.body.split('\n\n')[4] ?? '')));
 add('금지', '블라인드·안대 눈 노출 서술 0건', blindHits.length ? blindHits.map(card => card.id).join(', ') : `0건(대상 ${blindLabels.size}명)`, blindHits.length === 0);
+
+// ── 문장 경계·소품 중복·위치·팔레트 (PR #90 교차검수 P2-1·P3 반영) ────────────
+// P2-1: 의상 문장이 마침표 없이 포즈 문장과 붙던 결함. 3블록은 `의상. 포즈.` 두 문장이어야 한다.
+const boundaryHits = cards.filter(card => !/^[^.?!]+\.\s+[A-Z][^.]*\.$/.test(card.body.split('\n\n')[3] ?? ''));
+add('문장', '3블록 의상·포즈 문장 경계(마침표) 144/144', boundaryHits.length ? boundaryHits.map(card => card.id).join(', ') : `0건(${cards.length}장)`, boundaryHits.length === 0);
+
+// P3-6: 포즈가 다루는 소품이 5블록 detail에도 다시 놓여 같은 물건이 두 번 그려지던 결함.
+// detail이 가리키는 사물(머리 명사)이 포즈 문장에 다시 나오면 중복으로 센다.
+const ADJ_WORDS = new Set(`folded open raised fallen snow covered small single paper low little red white
+spare empty torn cracked broken frozen wooden silver gold wet dried painted sealed stacked loose stray cold
+hot half fresh cut long short narrow wide deep bright dark pale soft hard iron brass tin canvas velvet
+marble glass burned flipped`.split(/\s+/));
+const PLACE_WORDS = new Set(`table wall floor bench rail stair stairs step steps desk counter crate crates
+stage boards cobbles post rim platform path soil road verge aisle kerb balcony fountain bridge chair shelf
+hook ground sand air mark wing door doorway window ledge carpet mat rug tile tiles frame floorboards brick
+stone stones ice snow water corner nook veranda stall fence well bed grass shingle deck earth`.split(/\s+/));
+const ANCHOR_WORDS = new Set(`left set lying laid standing sitting resting hung hanging dropped fallen spread
+stuck leaning cooling caught snapped swept turned`.split(/\s+/));
+const PREP_WORDS = new Set('on at in across near against beside under over from past by through'.split(/\s+/));
+const detailHead = detail => {
+  const words = String(detail).toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(Boolean)
+    .filter(word => word !== 'a' && word !== 'an' && word !== 'the');
+  let end = words.length;
+  for (let index = 1; index < words.length; index += 1) {
+    if (ANCHOR_WORDS.has(words[index]) || PREP_WORDS.has(words[index])) { end = index; break; }
+  }
+  for (let index = end - 1; index >= 0; index -= 1) if (!ADJ_WORDS.has(words[index])) return words[index];
+  return '';
+};
+const propDupHits = [];
+for (const card of cards) {
+  if (!card.scene) continue;
+  const head = detailHead(card.scene.detail);
+  if (!head || PLACE_WORDS.has(head)) continue;
+  const poseWords = String(card.scene.pose).toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(Boolean);
+  if (poseWords.includes(head) || poseWords.includes(`${head}s`) || poseWords.includes(head.replace(/s$/, ''))) propDupHits.push(card.id);
+}
+add('정합', '포즈 소품과 배경 detail 소품 중복 0장', propDupHits.length ? propDupHits.join(', ') : `0건(${cards.length}장)`, propDupHits.length === 0);
+
+// P3-4: 어깨 높이를 함의하는 위치구가 바닥·책상 위 소품에 붙던 결함.
+const GROUND_WORDS = /\b(floor|boards?|sand|ground|snow|cobbles?|paving|path|grass|mat|carpet|aisle|step|earth|shingle|deck|banks?|moss|soil|stones?|flagstones?|tiles?|crack)\b/i;
+const HEIGHT_WORDS = /along her shoulder line|at her shoulder height|above her shoulder/i;
+const heightHits = cards.filter(card => card.scene && HEIGHT_WORDS.test(card.body.split('\n\n')[5] ?? '') && GROUND_WORDS.test(card.scene.detail));
+add('정합', '지면 소품에 어깨선 위치 0건', heightHits.length ? heightHits.map(card => card.id).join(', ') : '0건', heightHits.length === 0);
+
+// P3-7①: §49-4의 '팔레트 이탈 0건'에 측정 근거를 붙인다 — 의상 블록(3블록) 색 단어를 정본 팔레트
+// (anime-identity.mjs) + 중성색(흰·크림·회색·은·흑·금·갈색) 안에서만 센다.
+const PALETTE_OF = { '제이드': ['emerald', 'green', 'gold', 'black'], '에어리스': ['pink', 'rose', 'chestnut', 'green', 'moss', 'forest'],
+  '에스데스': ['ice', 'blue', 'navy', 'white', 'bone'], '스파클': ['crimson', 'red', 'black', 'gold'],
+  '푸리나': ['blue', 'white', 'bone', 'silver', 'grey'], '아스트라 야오': ['violet', 'purple', 'black', 'silver'] };
+const NEUTRAL_COLORS = new Set(['white', 'ivory', 'cream', 'grey', 'gray', 'silver', 'black', 'gold', 'golden', 'pale', 'bone', 'brown', 'chestnut', 'copper']);
+const SATURATED = /\b(red|crimson|scarlet|green|emerald|blue|navy|azure|teal|cyan|violet|purple|pink|rose|magenta|amber|yellow|orange|rust|olive)\b/gi;
+const paletteHits = [];
+for (const card of cards) {
+  const allow = new Set(PALETTE_OF[card.tags?.[2]] ?? []);
+  const used = [...new Set((card.body.split('\n\n')[3].match(SATURATED) ?? []).map(word => word.toLowerCase()))];
+  const off = used.filter(word => !allow.has(word) && !NEUTRAL_COLORS.has(word));
+  if (off.length) paletteHits.push(`${card.id}:${off.join('/')}`);
+}
+add('정합', '의상 블록 색 = 정본 팔레트+중성색(이탈 0건)', paletteHits.length ? paletteHits.join(', ') : `0건(${cards.length}장)`, paletteHits.length === 0);
 
 // ── 문서 ─────────────────────────────────────────────────────────────────────
 const rules = read('PROMPT_WRITING_RULES.md');

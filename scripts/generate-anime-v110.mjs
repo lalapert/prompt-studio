@@ -114,7 +114,9 @@ const GAZES_ONE_V110 = [
 ];
 const PLACEMENTS_V110 = [
   'at her leading edge', 'past her near arm', 'within an arm reach', 'behind her stance',
-  'along her shoulder line', 'at the frame edge beside her', 'a pace to her right', 'between her and the glow',
+  // 'along her shoulder line'은 어깨 높이를 함의해 바닥·책상 위 소품에 붙으면 어긋났다
+  // (v110 교차검수 P3-4: 지면 소품 10장). 높이를 말하지 않는 어구로 바꾼다.
+  'in the near foreground', 'at the frame edge beside her', 'a pace to her right', 'between her and the glow',
   'just past her knee', 'by her forward foot', 'beyond the frame corner', 'at her free hand'
 ];
 const SPACES_V110 = [
@@ -300,7 +302,9 @@ function settingSentence(task, index, attempt) {
   // 장면이 placement를 지정하지 않은 경우에도 생성기가 마지막으로 피한다. 손이 둘 다 찬 표현은
   // `both hands`만이 아니라 `both palms`·`both fists`도 있으므로 세 가지를 모두 본다
   // (v110 교차검수 P3-2: SHOREKEEPERB05 의상 블록 `both palms turned out` + 5블록 `at her free hand`).
-  if (/\bboth (?:hands|palms|fists)\b/i.test(`${scene.outfit} ${scene.pose}`) && /\bfree hand\b/i.test(placement)) placement = 'at her feet';
+  // 대체 위치는 `at her side`를 쓴다. `at her feet`로 돌리면 카운터·책상 위 소품이 발밑에 있는 것으로
+  // 읽혀 소품이 놓인 면과 어긋난다(v110 교차검수 P3-3: `A ribbon spool left on the counter, at her feet`).
+  if (/\bboth (?:hands|palms|fists)\b/i.test(`${scene.outfit} ${scene.pose}`) && /\bfree hand\b/i.test(placement)) placement = 'at her side';
   const space = take(SPACES_V110, salt >>> 7);
   const variants = [
     `${capFirst(scene.setting)}. ${capFirst(scene.detail)}, ${placement}. ${capFirst(space)}.`,
@@ -327,11 +331,15 @@ const ACCENT_VERBS = [
 
 function lightingSentence(task, index, attempt) {
   const scene = task.outfit.looks[index];
-  const accents = ACCENTS[task.identityKey];
+  // 장면이 `accent`를 주면 그 소품만 쓴다(사전 머리말의 약속을 실제로 구현). 비군복 장면에서
+  // 정본 은 견장을 비추던 관상을 없애려고 쓴다(v110 교차검수 P3-5).
+  const accents = scene.accent ? [scene.accent] : ACCENTS[task.identityKey];
   const salt = hashOf(`lit|${task.outfit.prefix}|${index}|${attempt}`);
   const verbIndex = (hashOf(`verb|${task.outfit.prefix}|${index}`) + attempt * 5) % ACCENT_VERBS.length;
   const accentIndex = (hashOf(`acc|${task.outfit.prefix}|${index}`) + attempt) % accents.length;
-  const pair = `${verbIndex}|${accentIndex}`;
+  // 짝 키는 소품 '문자열'까지 넣는다. 장면별 accent(배열 길이 1)를 쓰면 인덱스가 전부 0이라
+  // 서로 다른 소품인데도 같은 짝으로 세어 조립이 막힌다.
+  const pair = `${verbIndex}|${accents[accentIndex]}`;
   if (task.usedLightPairs.has(pair)) return null;
   const accentText = ACCENT_VERBS[verbIndex](accents[accentIndex]);
   const variants = [
@@ -381,7 +389,10 @@ function compose(task, index, attempt) {
     `masterpiece, best quality, very aesthetic, 1girl, solo, ${task.outfit.tag}, ${task.outfit.series}, ${SPEC}`,
     camera.text,
     `${dnaSentence(task.look)} ${guardSentence(task.look)}`,
-    `${capFirst(scene.outfit)} ${capFirst(scene.pose)}`,
+    // 의상 문장이 마침표로 끝나지 않으면 포즈 문장과 붙어 버린다. batch 1~7은 144/144 마침표가
+    // 있었지만 batch 8 데이터는 0/144라 144장 전부 `…sash She takes a bow…`가 됐다
+    // (PR #90 교차검수 P2-1). 데이터가 아니라 생성기에서 마침표를 보장해 다음 배치 실수까지 막는다.
+    `${capFirst(scene.outfit.replace(/\.$/, ''))}. ${capFirst(scene.pose)}`,
     expression.text,
     settingSentence(task, index, attempt),
     lighting.text,

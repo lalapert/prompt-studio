@@ -298,7 +298,7 @@ function settingSentence(task, index, attempt) {
   const variants = [
     `${capFirst(scene.setting)}. ${capFirst(scene.detail)}, ${placement}. ${capFirst(space)}.`,
     // 전치사 없이 시작하는 위치구(`a pace to her right`)는 쉼표 없이 붙으면 앞 명사구에 걸린다
-    // (v109 교차검수 P3-3: `set down in the sand a pace to her right` 4장).
+    // (v109 교차검수 P3-4: `set down in the sand a pace to her right` 4장 — §49-4 표의 번호).
     `${capFirst(scene.setting)}, ${scene.detail}${/^a pace\b/.test(placement) ? ',' : ''} ${placement}. ${capFirst(space)}.`,
     `${capFirst(scene.setting)}. ${capFirst(scene.detail)}, ${placement}; ${space}.`
   ];
