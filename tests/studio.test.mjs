@@ -7020,7 +7020,59 @@ test('작품 도감 — 작품별 그룹·캐릭터/장면 필터·LoRA 배지�
   assert.deepEqual(errors, []);
 });
 
-// v94 (2026-12-10 성민 님 지시 #49930 「그럼 니가 해봐」 → 세린 부장 전달)
+// v107 핫픽스(2026-12-12): 캐릭터 키에 작은따옴표(`'`)가 든 칩도 눌러서 걸러져야 한다.
+// 원인은 `onclick="selectWorkChar('${escapeHtml(key)}')"` — escapeHtml이 `'`를 `&#39;`로 넣어도 브라우저가
+// 속성값을 먼저 풀어 `selectWorkChar('zen'in maki')`로 컴파일하다 SyntaxError(missing ) after argument list)를 냈다.
+// 지금은 인라인 onclick 없이 data-char-chip/data-kind-chip 위임으로 받는다.
+test('캐릭터 칩 — 작은따옴표 키(젠인 마키·잔느 얼터)도 SyntaxError 없이 클릭 필터된다 (v107)', async t => {
+  const context = await openContext(t);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+
+  await page.locator('#style-picker').getByRole('button', { name: /카라 애니메/ }).click();
+
+  // 주술회전 — `zen'in maki`(젠인 마키)
+  await page.locator('[data-work-card="work:주술회전"]').click();
+  const maki = page.locator('[data-char-chip="zen\'in maki"]');
+  assert.equal(await maki.count(), 1, '작은따옴표 키 캐릭터 칩');
+  assert.equal(await maki.getAttribute('onclick'), null, '인라인 onclick을 쓰지 않는다');
+  const makiTotal = await page.locator('#prompt-grid article').count();
+  await maki.click();
+  const makiFiltered = await page.locator('#prompt-grid article').count();
+  assert.equal(await maki.getAttribute('aria-pressed'), 'true', '칩이 눌린 상태로 바뀐다');
+  assert.ok(makiFiltered > 0 && makiFiltered < makiTotal, `젠인 마키 ${makiFiltered}/${makiTotal}컷`);
+  assert.deepEqual([...new Set(await page.locator('[data-character-badge]').allInnerTexts())], ['젠인 마키']);
+  await maki.click();
+  assert.equal(await page.locator('#prompt-grid article').count(), makiTotal, '한 번 더 누르면 전체로 돌아온다');
+
+  // Fate/Grand Order — `jeanne d'arc`(잔느 얼터), 일반·성인 두 카탈로그 모두
+  await page.locator('[data-work-card="work:fate/grand order"]').click();
+  const jeanne = page.locator('[data-char-chip="jeanne d\'arc"]');
+  assert.equal(await jeanne.count(), 1, '잔느 얼터 칩');
+  const jeanneTotal = await page.locator('#prompt-grid article').count();
+  await jeanne.click();
+  const jeanneFiltered = await page.locator('#prompt-grid article').count();
+  assert.equal(await jeanne.getAttribute('aria-pressed'), 'true');
+  assert.ok(jeanneFiltered > 0 && jeanneFiltered < jeanneTotal, `잔느 얼터 ${jeanneFiltered}/${jeanneTotal}컷`);
+  assert.deepEqual([...new Set(await page.locator('[data-character-badge]').allInnerTexts())], ['잔느 얼터']);
+  await jeanne.click();
+
+  await page.locator('#adult-toggle').click();
+  await page.locator('[data-work-card="work:fate/grand order"]').click();
+  const adultJeanne = page.locator('[data-char-chip="jeanne d\'arc"]');
+  assert.equal(await adultJeanne.count(), 1, '성인 카탈로그에도 잔느 얼터 칩');
+  const adultTotal = await page.locator('#prompt-grid article').count();
+  await adultJeanne.click();
+  const adultFiltered = await page.locator('#prompt-grid article').count();
+  assert.equal(await adultJeanne.getAttribute('aria-pressed'), 'true');
+  assert.ok(adultFiltered > 0 && adultFiltered < adultTotal, `성인 잔느 얼터 ${adultFiltered}/${adultTotal}컷`);
+  assert.deepEqual([...new Set(await page.locator('[data-character-badge]').allInnerTexts())], ['잔느 얼터']);
+
+  assert.deepEqual(errors, [], '칩 클릭 중 페이지 오류 없음');
+});
+
 //   유형 A 원작 의상·원작 배경 성인 솔로 유혹·분위기 컷 + 유형 B 실제 2인(1boy, 1girl)
 //   성행위 직전·중·직후 묘사. v92처럼 태그만 `행위묘사` 달고 본문이 솔로인 카드는 금지.
 // ─────────────────────────────────────────────────────────────────────────────
