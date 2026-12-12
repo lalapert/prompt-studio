@@ -162,18 +162,28 @@ const SIGNATURE_PIECES = {
   '감우': ['gold tassel'], '클로린드': ['silver chain'], '히메코': ['gold chain'],
   '반디': ['black hairband'], '이블린': ['red ribbon'], '라피': ['chest strap']
 };
+// PR #88 교차검수 P2-1(2026-12-12): 시그니처 검사가 `black hairband` 전체 문구만 찾아
+// `the hairband gone under the seal`(형용사 `black` 없음)을 통과시켰다. 보고서 §1-2 권고대로
+// 소품의 **머리 명사**(hairband·tassel·chain·ribbon·strap) 기준으로 넓히고, 탈착·소실 어휘를
+// 소품 앞뒤 60자 창에서 본다. 6명 144장 전수 재검수에서 0건을 확인한다.
+const SIGNATURE_HEAD = piece => piece.split(/\s+/).pop();
+// 강한 소실 어휘는 소품 앞뒤 60자 창에서, 약한 `off`는 소품 바로 뒤나 부정어 뒤에서만 본다.
+// (`with the jacket off and the strap crossed`처럼 다른 옷의 `off`를 시그니처로 오인하지 않도록)
+const SIGNATURE_LOSS = 'gone|lost|removed|missing|taken off|pulled off|slipped off|undone|hidden';
 const signatureHits = [];
 for (const card of cards) {
   const pieces = SIGNATURE_PIECES[card.tags?.[2]] ?? [];
   const block = card.body.split('\n\n')[3] ?? '';
   for (const piece of pieces) {
-    const noun = `${piece}s?`;
-    // 탈착·소실 4어휘는 소품 앞뒤 60자 창으로 넓게 보고, P3-3에서 더한 어휘(missing·taken off·pulled off·
-    // hanging at·set on·in one hand·wrung out)는 소품명 바로 뒤 1~2단어에 붙을 때만 본다.
-    const wide = 'gone|off|lost|removed';
-    const near = 'missing|taken off|pulled off|hanging at|set on|in one hand|wrung out';
-    const hit = new RegExp(`\\b${noun}\\b[^.]{0,60}\\b(?:${wide})\\b|\\b(?:${wide})\\b[^.]{0,60}\\b${noun}\\b|\\b${noun}\\b(?:\\s+(?!and\\b)[a-z-]+){0,2}\\s+(?:${near})\\b`, 'i');
-    if (hit.test(block)) signatureHits.push(`${card.id}:${piece}`);
+    const noun = `${SIGNATURE_HEAD(piece)}s?`;
+    const patterns = [
+      `\\b${noun}\\b\\s+(?:is\\s+|was\\s+|stays\\s+)?(?:${SIGNATURE_LOSS}|off)\\b`,
+      `\\b(?:no|without|never|not)\\s+(?:\\w+\\s+){0,3}${noun}\\b`,
+      `\\b(?:taken|took|pulled|slipped|stripped)\\s+off\\s+(?:\\w+\\s+){0,3}${noun}\\b`,
+      `\\b${noun}\\b[^.]{0,60}\\b(?:${SIGNATURE_LOSS})\\b`,
+      `\\b(?:${SIGNATURE_LOSS})\\b[^.]{0,60}\\b${noun}\\b`
+    ];
+    if (patterns.some(pattern => new RegExp(pattern, 'i').test(block))) signatureHits.push(`${card.id}:${piece}`);
   }
 }
 add('금지', '정본 시그니처 소품 탈착·소실 서술 0건', signatureHits.length ? signatureHits.join(', ') : '0건', signatureHits.length === 0);

@@ -286,7 +286,12 @@ function expressionSentence(task, index, attempt) {
 function settingSentence(task, index, attempt) {
   const scene = task.outfit.looks[index];
   const salt = hashOf(`set|${task.outfit.prefix}|${index}|${attempt}`);
-  const placement = take(PLACEMENTS_V108, salt);
+  // 장면이 자세와 맞지 않는 소품 위치 어휘를 물리치도록 `placement`를 직접 줄 수 있다
+  // (PR #88 교차검수 P3-1: 두 손을 든 자세에 'at her free hand'가 붙은 감우 냉기 연꽃 컷).
+  let placement = scene.placement ?? take(PLACEMENTS_V108, salt);
+  // 두 손을 이미 쓴 자세에 'at her free hand'를 붙이면 카드가 자기모순이 된다(PR #88 교차검수 P3-1).
+  // 장면이 placement를 지정하지 않은 경우에도 생성기가 마지막으로 피한다.
+  if (/\bboth hands\b/i.test(scene.pose) && /\bfree hand\b/i.test(placement)) placement = 'at her feet';
   const space = take(SPACES_V108, salt >>> 7);
   const variants = [
     `${capFirst(scene.setting)}. ${capFirst(scene.detail)}, ${placement}. ${capFirst(space)}.`,
@@ -323,7 +328,10 @@ function lightingSentence(task, index, attempt) {
     `${capFirst(scene.light)}. ${capFirst(scene.reflect)}. ${accentText} ${LOCK}`,
     `${capFirst(scene.light)}, while ${scene.reflect}. ${accentText} ${LOCK}`,
     `${capFirst(scene.light)}. ${capFirst(scene.reflect)}, and ${accentText.charAt(0).toLowerCase()}${accentText.slice(1)} ${LOCK}`,
-    `${capFirst(scene.light)}, with ${scene.reflect}; ${accentText.charAt(0).toLowerCase()}${accentText.slice(1)} ${LOCK}`
+    // 다섯 번째 변형은 예전에 `with ${reflect}`였는데, v108의 reflect가 전부 절(주어+정동사)이라
+    // `with the deck keeps …` 같은 비문이 26장 나왔다(PR #88 교차검수 P3-2). 절을 그대로 이어 붙이는
+    // 세미콜론형으로 바꿔 144장 전부 문법이 맞게 한다.
+    `${capFirst(scene.light)}; ${scene.reflect}. ${accentText} ${LOCK}`
   ];
   return { text: take(variants, salt >>> 5), pair };
 }
