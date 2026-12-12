@@ -2058,7 +2058,7 @@ PR #89(하리 측 30지표 교차검수 98.0 PASS) P3 5건을 이 PR에서 함�
 | P3-3 | `KA-V110-AERITHO01` `A ribbon spool left on the counter, **at her feet**` — 가드 대체 위치가 소품 면과 불일치 | 생성기 가드 대체 위치를 `at her feet` → **`at her side`** | 3장(가드 적용 카드) |
 | P3-4 | 소품 위치 `along her shoulder line`이 지면·책상 위 소품에 붙음 10장 | 위치 풀에서 그 어구를 빼고 `in the near foreground`로 교체 | 70장(6블록) |
 | P3-5 | 에스데스 비군복 7장이 정본 은 견장·소매장식을 비춤 | 장면별 `accent` 지원을 생성기에 구현하고 **10장**에 그 옷의 실제 소품을 지정(기모노 `the dark obi at her waist` · 무도회 가운 `the silver embroidery at her waist` · 휴가 원피스 `the thin silver belt at her waist` · 훈련 셔츠 `the rolled sleeve at her wrist` · 얼음 정원 드레스 `the blue sash at her waist` · 대검 강타 `the torn sleeve at her elbow` · 검무 `the torn hem of her skirt` · 남방 원정 코트 `the ice blue lining at her collar` · 회의용 정장 `the black shirt at her collar` · 마차 여행복 `the silver clasp at her throat`) | 10장(7블록) |
-| P3-6 | 포즈 소품과 5블록 `detail` 소품이 겹쳐 같은 물건이 두 번 그려질 수 있는 카드 47장(32.6%) | 사전 `detail` **52줄**을 포즈와 다른 소품으로 교체(예: `dispatch` → `brass seal` · `tasting plate` → `small fork` · `programme` → `opera glass`) | 52장(6블록) |
+| P3-6 | 포즈 소품과 5블록 `detail` 소품이 겹쳐 같은 물건이 두 번 그려질 수 있는 카드 47장(32.6%) | 사전 `detail` **56줄**을 포즈와 다른 소품으로 교체(예: `dispatch` → `brass seal` · `tasting plate` → `small fork` · `programme` → `opera glass`) | 52장(6블록) |
 | P3-7① | §49-4 `팔레트 이탈 0건`의 측정 근거 없음 | `audit-v110`에 **의상 블록 팔레트 검사** 추가 + 표에 측정 기준 명시 | 지표 추가 |
 | P3-7② | `generate-anime-v109.mjs` 주석이 쉼표 보완을 `P3-3`으로 표기(§49-4 표는 P3-4) | 주석을 `P3-4`로 정정 | 0장 |
 | P3-7③ | `audit-v110` 지표 이름 `전투 카드 battleTags 48/48`(이번 배치는 36장) | `36/36`으로 정정 | 0장 |
