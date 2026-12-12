@@ -161,7 +161,10 @@ for (const [key, outfit] of Object.entries(ORIGINAL_OUTFITS)) {
 add('설계안 §5', '자세-의상 금지 조합 0', poseOutfitHits.length ? poseOutfitHits.join(', ') : '0건', poseOutfitHits.length === 0);
 
 // A형 전투 배열 — 설계안 §4.5는 A형 8장을 "무기 3 + 필살 3 + 피격·전후 2"로 정한다.
-const hitLooks = Object.values(ORIGINAL_OUTFITS).flatMap(outfit => outfit.looks.filter(look => look.hit).map(look => `${outfit.ko}/${look.ko}`));
+// 이 지표는 v102 1배치(A형 6명)의 피격 컷 상한만 본다. v108에서 원작 의상 사전에 batch 6이 더해져
+// 전체 사전을 훑으면 다른 배치의 피격 컷까지 세게 되므로 batch 1로 범위를 못 박는다.
+const hitLooks = Object.entries(ORIGINAL_OUTFITS).filter(([, outfit]) => (outfit.batch ?? 1) === 1)
+  .flatMap(([, outfit]) => outfit.looks.filter(look => look.hit).map(look => `${outfit.ko}/${look.ko}`));
 add('설계안 §5', 'A형 전투 피격 컷 1~2장', `${hitLooks.length}장 (${hitLooks.join(' · ')})`, hitLooks.length >= 1 && hitLooks.length <= 2);
 
 // ── 문서 ─────────────────────────────────────────────────────────────────────

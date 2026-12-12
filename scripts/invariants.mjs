@@ -243,6 +243,8 @@ if (process.argv[1] && import.meta.url === new URL(`file://${process.argv[1]}`).
   const animeV105 = await load('prompts-anime-v105.js', ['ANIME_V105_WORKS']);
   // v106(2026-12-12): 원작 의상·스킨·전투씬 5배치 144장 — 같은 사전 검수에 포함한다.
   const animeV106 = await load('prompts-anime-v106.js', ['ANIME_V106_WORKS']);
+  // v108(2026-12-12): 3차 1배치 원작 의상·스킨·전투씬 144장 — 같은 사전 검수에 포함한다.
+  const animeV108 = await load('prompts-anime-v108.js', ['ANIME_V108_WORKS']);
   const ocV76 = await load('prompts-oc-v76.js', ['OC_V76_ADULT']);
 
   const general = [...groups(prompts.PROMPT_CATALOG), ...works(prompts.WORK_CATALOG), ...groups(wallpaper.WALLPAPER_CATALOG),
@@ -254,7 +256,8 @@ if (process.argv[1] && import.meta.url === new URL(`file://${process.argv[1]}`).
     ...animeV103.ANIME_V103_WORKS.flatMap(work => work.anime),
     ...animeV104.ANIME_V104_WORKS.flatMap(work => work.anime),
     ...animeV105.ANIME_V105_WORKS.flatMap(work => work.anime),
-    ...animeV106.ANIME_V106_WORKS.flatMap(work => work.anime)];
+    ...animeV106.ANIME_V106_WORKS.flatMap(work => work.anime),
+    ...animeV108.ANIME_V108_WORKS.flatMap(work => work.anime)];
   const adultCards = [...groups(adult.ADULT_PROMPT_CATALOG), ...works(adult.ADULT_WORK_CATALOG), ...groups(wallpaper.WALLPAPER_ADULT_CATALOG),
     ...animeExtra.ANIME_V73_ADULT_WORKS.flatMap(work => work.anime), ...animeV75.ANIME_V75_ADULT_WORKS.flatMap(work => work.anime),
     ...animeV92.ANIME_V92_ADULT_WORKS.flatMap(work => work.anime), ...works(animeV94.ANIME_V94_ADULT_WORKS),
