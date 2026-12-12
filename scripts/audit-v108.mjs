@@ -262,4 +262,7 @@ if (process.argv.includes('--md')) {
 } else {
   console.log(JSON.stringify({ metrics, passed, total: metrics.length, score }, null, 2));
 }
-if (score < 97) process.exitCode = 1;
+// 종료 코드 기준(2026-12-13, PR #90 교차검수 §8-3 이월): 점수 임계(97)가 아니라 **전 지표 통과**
+// (passed === total)다. 지표 1개만 틀려도(예: 55지표 중 1개 = 98.2) exit 1로 끝나 검수가 놓치지 않는다.
+if (passed !== metrics.length) process.exitCode = 1;
+
