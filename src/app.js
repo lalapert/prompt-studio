@@ -1127,9 +1127,12 @@ function renderWorkBrowser() {
     charRow.classList.toggle("flex", !charRow.hidden);
     charRow.innerHTML = charRow.hidden ? "" : [
       `<span class="shrink-0 text-[10.5px] font-semibold text-slate-500">캐릭터</span>`,
-      `<button type="button" data-char-chip="all" aria-pressed="${state.workChar === 'all'}" onclick="selectWorkChar('all')"
+      // v107: 인라인 onclick을 쓰지 않는다 — `onclick="selectWorkChar('${escapeHtml(key)}')"`는 escapeHtml이 `'`를
+      // `&#39;`로 바꿔 넣어도 HTML 파서가 속성값을 먼저 풀어 버려 `zen'in maki`·`jeanne d'arc` 칩에서
+      // SyntaxError가 났다. 클릭은 아래 `#work-browser` 위임이 data-char-chip / data-kind-chip으로 받는다.
+      `<button type="button" data-char-chip="all" aria-pressed="${state.workChar === 'all'}"
         class="rounded-lg border px-2 py-0.5 text-[11px] font-semibold transition ${state.workChar === 'all' ? 'border-indigo-400/70 bg-indigo-600/30 text-white' : 'border-white/10 bg-surface-950 text-slate-300 hover:bg-surface-800 hover:text-white'}">전체 캐릭터 (${list.length})</button>`,
-      ...characters.map(character => `<button type="button" data-char-chip="${escapeHtml(character.key)}" aria-pressed="${state.workChar === character.key}" onclick="selectWorkChar('${escapeHtml(character.key)}')"
+      ...characters.map(character => `<button type="button" data-char-chip="${escapeHtml(character.key)}" aria-pressed="${state.workChar === character.key}"
         class="rounded-lg border px-2 py-0.5 text-[11px] font-semibold transition ${state.workChar === character.key ? 'border-indigo-400/70 bg-indigo-600/30 text-white' : 'border-white/10 bg-surface-950 text-slate-300 hover:bg-surface-800 hover:text-white'}">${escapeHtml(character.label)} (${character.count})</button>`)
     ].join("");
   }
@@ -1143,11 +1146,11 @@ function renderWorkBrowser() {
       .map(kind => {
         const active = state.workKind === kind.id;
         const count = kind.id === "all" ? basis.length : kindCounts.get(kind.id);
-        return `<button type="button" data-kind-chip="${kind.id}" aria-pressed="${active}" onclick="selectWorkKind('${kind.id}')"
+        return `<button type="button" data-kind-chip="${kind.id}" aria-pressed="${active}"
           class="rounded-lg border px-2 py-0.5 text-[11px] font-semibold transition ${active ? 'border-amber-400/70 bg-amber-500/25 text-white' : 'border-white/10 bg-surface-950 text-slate-300 hover:bg-surface-800 hover:text-white'}">${escapeHtml(kind.label)} (${count})</button>`;
       });
     if (adultCount) {
-      chips.push(`<button type="button" data-kind-chip="adult" aria-pressed="${state.workKind === 'adult'}" onclick="selectWorkKind('adult')"
+      chips.push(`<button type="button" data-kind-chip="adult" aria-pressed="${state.workKind === 'adult'}"
         class="rounded-lg border px-2 py-0.5 text-[11px] font-semibold transition ${state.workKind === 'adult' ? 'border-rose-400/70 bg-rose-600/30 text-white' : 'border-white/10 bg-surface-950 text-slate-300 hover:bg-surface-800 hover:text-white'}">🔞 성인 (${adultCount})</button>`);
     }
     kindRow.hidden = basis.length === 0;
@@ -3758,6 +3761,16 @@ function renderAll() {
 
 loadState();
 renderAll();
+
+// v107 핫픽스(2026-12-12): 작품 도감의 캐릭터 칩·장면 칩 클릭을 인라인 onclick 대신 여기서 위임받는다.
+// 칩은 renderWorkBrowser가 innerHTML로 다시 그리지만 이 위임은 #work-browser에 걸려 있어 그대로 산다.
+// data-* 값은 따옴표가 있어도 dataset으로 그대로 오므로 키에 `'`가 들어가도 안전하다.
+document.getElementById("work-browser")?.addEventListener("click", event => {
+  const chip = event.target.closest?.("[data-char-chip], [data-kind-chip]");
+  if (!chip) return;
+  if (chip.hasAttribute("data-char-chip")) selectWorkChar(chip.dataset.charChip);
+  else selectWorkKind(chip.dataset.kindChip);
+});
 
 window.addEventListener("storage", event => {
   if (event.key === STORAGE_KEYS.checked) {
