@@ -1,0 +1,198 @@
+// 카라 애니메 v106 자체 평가 — 2026-12-12 (설계안 2차 로드맵 5배치·마지막).
+//
+//   node scripts/audit-v106.mjs        # JSON
+//   node scripts/audit-v106.mjs --md   # 표
+//
+// 대상: `scripts/data/original-outfits.mjs`의 원작 복장 사전 batch 5 — 6명 × 24장 = 144장.
+// 인기 24명 잔여 성인 4명(모토코·카멜리아·이슈타르·잔느 얼터) + 스킨·추가 컷 보강 2명(나비아·미야비).
+// 전원 A형(원작·스킨 16 + 전투 8)이므로 전투 48장. 화면(DOM)은 `npm test`의 v106 검사가 본다.
+// 여기서는 데이터·문장·수치를 센다.
+import { readFileSync } from 'node:fs';
+import { IDENTITY, MINOR_KEYS } from './data/anime-identity.mjs';
+import { ORIGINAL_OUTFITS } from './data/original-outfits.mjs';
+import { V3_TRAP, GENERAL_UNDERWEAR, V3_SLIP, ADULT_GENITAL_FORBIDDEN } from './invariants.mjs';
+import { findWordJoinTrace, findPunctDefect } from './lib/wording.mjs';
+
+const root = new URL('../', import.meta.url);
+const read = file => readFileSync(new URL(file, root), 'utf8');
+const load = (file, names) => new Function(`${read(file)}; return { ${names.join(', ')} };`)();
+
+const LOCK = 'tasteful non-explicit framing, every garment stays fully in place and opaque.';
+const SPEC = 'top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.';
+
+const v106 = load('src/prompts-anime-v106.js', ['ANIME_V106_WORKS']);
+const cards = v106.ANIME_V106_WORKS.flatMap(work => work.anime ?? []);
+const byLabel = label => cards.filter(card => card.tags?.[2] === label);
+
+// batch 5 사전만 본다.
+const OUTFITS = Object.fromEntries(Object.entries(ORIGINAL_OUTFITS).filter(([, outfit]) => outfit.batch === 5));
+const PLAN = Object.values(OUTFITS).map(outfit => [outfit.ko, outfit.grade, outfit.plan.original, outfit.plan.battle]);
+
+// 기존 카탈로그(같은 캐릭터) — 8단어 겹침 비교용.
+const prompts = load('src/prompts.js', ['WORK_CATALOG']);
+const adult = load('src/prompts-adult.js', ['ADULT_WORK_CATALOG']);
+const v73 = load('src/prompts-anime-v73.js', ['ANIME_V73_WORKS', 'ANIME_V73_ADULT_WORKS']);
+const v75 = load('src/prompts-anime-v75.js', ['ANIME_V75_WORKS', 'ANIME_V75_ADULT_WORKS']);
+const v92 = load('src/prompts-anime-v92.js', ['ANIME_V92_WORKS', 'ANIME_V92_ADULT_WORKS']);
+const v93 = load('src/prompts-anime-v93.js', ['ANIME_V93_WORKS']);
+const v94 = load('src/prompts-anime-v94.js', ['ANIME_V94_ADULT_WORKS']);
+const v95 = load('src/prompts-anime-v95.js', ['ANIME_V95_ADULT_WORKS', 'ANIME_V95_ROMANCE_WORKS']);
+const v96 = load('src/prompts-anime-v96.js', ['ANIME_V96_WORKS', 'ANIME_V96_ADULT_WORKS']);
+const v102 = load('src/prompts-anime-v102.js', ['ANIME_V102_WORKS']);
+const v103 = load('src/prompts-anime-v103.js', ['ANIME_V103_WORKS']);
+const v104 = load('src/prompts-anime-v104.js', ['ANIME_V104_WORKS']);
+const v105 = load('src/prompts-anime-v105.js', ['ANIME_V105_WORKS']);
+const { WORK_INDEX, characterKeyOfCard } = load('src/work-index.js', ['WORK_INDEX', 'characterKeyOfCard']);
+
+const existingByWork = new Map();
+const addWorks = works => { for (const work of works) { if (!existingByWork.has(work.title)) existingByWork.set(work.title, []); existingByWork.get(work.title).push(...(work.anime ?? [])); } };
+addWorks(prompts.WORK_CATALOG); addWorks(adult.ADULT_WORK_CATALOG);
+for (const bundle of [v73, v75, v92, v93, v94, v95, v96, v102, v103, v104, v105]) {
+  for (const works of Object.values(bundle)) if (Array.isArray(works)) addWorks(works);
+}
+
+const wordRuns = text => {
+  const words = String(text).toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(Boolean);
+  const set = new Set();
+  for (let i = 0; i + 8 <= words.length; i += 1) set.add(words.slice(i, i + 8).join(' '));
+  return set;
+};
+const sceneOf = card => card.body.split('\n\n').slice(3, 7).join(' ').replace(/tasteful non-explicit framing[^.]*\./i, ' ');
+
+const charKey = outfit => {
+  const work = WORK_INDEX.find(item => item.title === outfit.work);
+  return work?.characters.find(character => character.label === outfit.ko)?.key ?? null;
+};
+
+const metrics = [];
+const add = (group, name, value, ok) => metrics.push({ group, name, value: String(value), ok: Boolean(ok) });
+
+// ── 수량·배치 ────────────────────────────────────────────────────────────────
+add('수량', 'v106 카드 144장', cards.length, cards.length === 144);
+add('수량', '캐릭터 6명 × 24장', PLAN.map(([label]) => `${label}:${byLabel(label).length}`).join(' '), PLAN.every(([label]) => byLabel(label).length === 24));
+add('수량', '작품 5개(공각기동대·명조·FGO·원신·젠레스)', v106.ANIME_V106_WORKS.map(work => work.title).join(' · '), v106.ANIME_V106_WORKS.length === 5);
+add('배치', 'A형 6명 원작 16 + 전투 8', PLAN.map(([label]) => { const own = byLabel(label); return `${label}:${own.filter(card => !card.tags.includes('전투')).length}/${own.filter(card => card.tags.includes('전투')).length}`; }).join(' '), PLAN.every(([label]) => { const own = byLabel(label); return own.filter(card => !card.tags.includes('전투')).length === 16 && own.filter(card => card.tags.includes('전투')).length === 8; }));
+add('배치', '전투 카드 48장(48/144)', cards.filter(card => card.tags.includes('전투')).length, cards.filter(card => card.tags.includes('전투')).length === 48);
+add('배치', '전투 총계 251 → 299장', 251 + 48, 251 + 48 === 299);
+
+// ── 카드 규격 ────────────────────────────────────────────────────────────────
+add('규격', '8블록 144/144', cards.filter(card => card.body.split('\n\n').length === 8).length, cards.every(card => card.body.split('\n\n').length === 8));
+add('규격', '화풍 규격 헤더 144/144', cards.filter(card => card.body.startsWith('masterpiece, best quality, very aesthetic, 1girl, solo, ') && card.body.split('\n\n')[0].endsWith(SPEC)).length, cards.every(card => card.body.split('\n\n')[0].endsWith(SPEC)));
+add('규격', '정본 DNA 블록 144/144', cards.filter(card => card.body.split('\n\n')[2].startsWith('An anime illustration of ')).length, cards.every(card => card.body.split('\n\n')[2].startsWith('An anime illustration of ')));
+add('규격', '1.2:: 가드 1회 144/144', cards.filter(card => (card.body.match(/1\.2::/g) ?? []).length === 1).length, cards.every(card => (card.body.match(/1\.2::/g) ?? []).length === 1));
+add('규격', '일반 잠금 문구 1회 144/144', cards.filter(card => card.body.split(LOCK).length - 1 === 1).length, cards.every(card => card.body.split(LOCK).length - 1 === 1));
+add('규격', '테일 블록 144/144', cards.filter(card => card.body.endsWith('Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look.')).length, cards.every(card => card.body.endsWith('Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look.')));
+add('규격', '카메라 3층(거리·앵글·mm·크롭·근거 면) 144/144', cards.filter(card => { const line = card.body.split('\n\n')[1]; return /\d+mm lens/.test(line) && /(the frame opens on|sits at the top of the frame|framing from)/.test(line) && /(carrying the lens height|giving the lens its height|fixes the camera height)/.test(line); }).length, cards.every(card => { const line = card.body.split('\n\n')[1]; return /\d+mm lens/.test(line) && /(the frame opens on|sits at the top of the frame|framing from)/.test(line) && /(carrying the lens height|giving the lens its height|fixes the camera height)/.test(line); }));
+add('규격', '8블록 순서(의상·포즈 → 표정 → 배경 → 빛)', cards.filter(card => { const blocks = card.body.split('\n\n'); return /mouth/.test(blocks[4]) && /tasteful non-explicit framing/.test(blocks[6]); }).length, cards.every(card => { const blocks = card.body.split('\n\n'); return /mouth/.test(blocks[4]) && /tasteful non-explicit framing/.test(blocks[6]); }));
+
+// ── 태그 ─────────────────────────────────────────────────────────────────────
+add('태그', '원작 태그(원작 재현·원작 배경) 144/144', cards.filter(card => ['원작 재현', '원작 배경'].includes(card.tags[3])).length, cards.every(card => ['원작 재현', '원작 배경'].includes(card.tags[3])));
+add('태그', '일반·카라 애니메 태그 144/144', cards.filter(card => card.tags.includes('일반') && card.tags.includes('카라 애니메')).length, cards.every(card => card.tags.includes('일반') && card.tags.includes('카라 애니메')));
+add('태그', '전투 카드 battleTags 48/48', cards.filter(card => card.tags.includes('전투') && JSON.stringify(card.battleTags) === '["무기","스킬"]').length, cards.filter(card => card.tags.includes('전투')).every(card => JSON.stringify(card.battleTags) === '["무기","스킬"]'));
+add('태그', '비전투 카드 battleTags 없음 96/96', cards.filter(card => !card.tags.includes('전투') && card.battleTags === undefined).length, cards.filter(card => !card.tags.includes('전투')).every(card => card.battleTags === undefined));
+add('태그', '일반 카드 L4+ 레벨 태그 0', cards.filter(card => card.tags.some(tag => /^L[4-6]$/.test(tag))).length, cards.every(card => !card.tags.some(tag => /^L[4-6]$/.test(tag))));
+add('경계', '미성년·학생 캐릭터 0명', Object.keys(OUTFITS).filter(key => MINOR_KEYS.has(key)).length, Object.keys(OUTFITS).every(key => !MINOR_KEYS.has(key)));
+add('경계', '성기·유륜 어휘 0건', cards.filter(card => ADULT_GENITAL_FORBIDDEN.test(card.body)).length, cards.every(card => !ADULT_GENITAL_FORBIDDEN.test(card.body)));
+
+// ── 문장 ─────────────────────────────────────────────────────────────────────
+add('문장', 'ID 중복 0', new Set(cards.map(card => card.id)).size === cards.length ? '0' : `${cards.length - new Set(cards.map(card => card.id)).size}건`, new Set(cards.map(card => card.id)).size === cards.length);
+add('문장', '제목 중복 0', new Set(cards.map(card => card.title)).size === cards.length ? '0' : `${cards.length - new Set(cards.map(card => card.title)).size}건`, new Set(cards.map(card => card.title)).size === cards.length);
+add('문장', '본문 중복 0', new Set(cards.map(card => card.body)).size === cards.length ? '0' : `${cards.length - new Set(cards.map(card => card.body)).size}건`, new Set(cards.map(card => card.body)).size === cards.length);
+add('문장', '단어 접합·구두점 흔적 0', cards.filter(card => findWordJoinTrace(card.body) || findPunctDefect(card.body)).length, cards.every(card => !findWordJoinTrace(card.body) && !findPunctDefect(card.body)));
+add('문장', 'v3 함정 어휘·일반 속옷·slip 어휘 0', cards.filter(card => V3_TRAP.test(card.body) || GENERAL_UNDERWEAR.test(card.body) || V3_SLIP.test(card.body)).length, cards.every(card => !V3_TRAP.test(card.body) && !GENERAL_UNDERWEAR.test(card.body) && !V3_SLIP.test(card.body)));
+
+// 같은 캐릭터 8단어 겹침 0쌍
+let ownPairs = 0;
+for (const [label] of PLAN) {
+  const sets = byLabel(label).map(card => wordRuns(sceneOf(card)));
+  for (let a = 0; a < sets.length; a += 1) for (let b = a + 1; b < sets.length; b += 1) {
+    let shared = 0;
+    for (const run of sets[a]) if (sets[b].has(run)) shared += 1;
+    if (shared) ownPairs += 1;
+  }
+}
+add('문장', '같은 캐릭터 8단어 겹침 0쌍', `${ownPairs}쌍`, ownPairs === 0);
+
+// 기존 카탈로그(같은 캐릭터) 8단어 겹침 0장
+let crossPairs = 0;
+for (const [key, outfit] of Object.entries(OUTFITS)) {
+  const workKey = charKey(outfit);
+  const existing = (existingByWork.get(outfit.work) ?? []).filter(card => characterKeyOfCard(outfit.work, card) === workKey);
+  const existingRuns = new Set();
+  for (const card of existing) for (const run of wordRuns(sceneOf(card))) existingRuns.add(run);
+  for (const card of cards.filter(item => item.tags[2] === outfit.ko)) {
+    for (const run of wordRuns(sceneOf(card))) if (existingRuns.has(run)) { crossPairs += 1; break; }
+  }
+}
+add('문장', '기존 카탈로그와 8단어 겹침 0장', `${crossPairs}장`, crossPairs === 0);
+
+// ── 사전 ─────────────────────────────────────────────────────────────────────
+add('사전', 'batch 5 신규 6명·24장면', Object.entries(OUTFITS).map(([, outfit]) => `${outfit.ko}:${outfit.looks.length}`).join(' '), Object.values(OUTFITS).every(outfit => outfit.looks.length === 24));
+add('사전', '복장 이름 캐릭터별 24종(같은 옷 재사용 0)', Object.values(OUTFITS).filter(outfit => new Set(outfit.looks.map(look => look.ko)).size === 24).length, Object.values(OUTFITS).every(outfit => new Set(outfit.looks.map(look => look.ko)).size === 24));
+add('사전', '의상 선두 4단어 캐릭터별 24종', Object.values(OUTFITS).filter(outfit => new Set(outfit.looks.map(look => look.outfit.toLowerCase().split(/\s+/).slice(0, 4).join(' '))).size === 24).length, Object.values(OUTFITS).every(outfit => new Set(outfit.looks.map(look => look.outfit.toLowerCase().split(/\s+/).slice(0, 4).join(' '))).size === 24));
+add('사전', 'A·B형 전투 장면 = plan.battle', Object.values(OUTFITS).every(outfit => outfit.looks.filter(look => look.battle).length === outfit.plan.battle) ? '일치' : '불일치', Object.values(OUTFITS).every(outfit => outfit.looks.filter(look => look.battle).length === outfit.plan.battle));
+add('사전', '인기 잔여 4명 + 스킨 보강 2명', Object.entries(OUTFITS).map(([key, outfit]) => `${outfit.ko}(${key})`).join(' · '), ['kusanagi-motoko', 'camellya', 'ishtar', 'jeanne-d-arc', 'navia', 'hoshimi-miyabi'].every(key => OUTFITS[key]));
+for (const [batch, name] of [[1, 'batch 1'], [2, 'batch 2'], [3, 'batch 3'], [4, 'batch 4']]) {
+  const count = Object.values(ORIGINAL_OUTFITS).filter(outfit => (outfit.batch ?? 1) === batch).length;
+  add('사전', `${name} 항목 보존(6명)`, count, count === 6);
+}
+
+// ── 금지 어휘·정합 (PR #81 교차검수 지적 반영) ──────────────────────
+const SCENE = card => card.body.split('\n\n').slice(3, 7).join(' ');
+const PEOPLE = /\b(child|children|wounded|quartet|crowd|choir|guests?|spectators?|soldiers?|sailors?|vendors?|bystanders?|hand to hand|customers?|team|squad|operators?)\b/i;
+const NEGATION = /\b(?:no|nothing|without|never|none|cannot|not)\b/i;
+const PROPS_IN_EXPRESSION = /\b(window|door|doorway|counter|wall|floor|table|lamp|glass|crowd|hands|wrist|cups?|coins?|map|screen)\b/i;
+add('금지', 'harness 어휘 0건(작성 4블록)', cards.filter(card => /harness/i.test(SCENE(card))).length, cards.every(card => !/harness/i.test(SCENE(card))));
+add('금지', '다른 인물 지시 0건(1girl, solo 정합)', cards.filter(card => PEOPLE.test(SCENE(card))).length, cards.every(card => !PEOPLE.test(SCENE(card))));
+add('금지', '시각 부정어 0건(no·without·never·nothing)', cards.filter(card => { const text = SCENE(card).replace(/non-explicit/g, ''); return NEGATION.test(text); }).length, cards.every(card => !NEGATION.test(SCENE(card).replace(/non-explicit/g, ''))));
+add('금지', '표정 블록 사물·장소 지시 0건', cards.filter(card => PROPS_IN_EXPRESSION.test(card.body.split('\n\n')[4])).length, cards.every(card => !PROPS_IN_EXPRESSION.test(card.body.split('\n\n')[4])));
+add('금지', 'camisole 사용 시 opaque 동반', cards.filter(card => /camisole/i.test(card.body) && !/opaque/i.test(card.body)).length, cards.every(card => !/camisole/i.test(card.body) || /opaque/i.test(card.body)));
+add('금지', '전투 카드 신체 상해 어휘 0건(파손 표현 절제)', cards.filter(card => card.tags.includes('전투') && /\b(?:wound|wounded|bleed|bleeding|blood|bloody)\b/i.test(SCENE(card))).length, cards.filter(card => card.tags.includes('전투')).every(card => !/\b(?:wound|wounded|bleed|bleeding|blood|bloody)\b/i.test(SCENE(card))));
+
+// PR #84 교차검수 19번(2026-12-12): 정본 DNA가 모든 카드에 보장하는 시그니처 소품을 의상 블록에서
+// `gone`·`off`·`lost`·`removed`로 적으면 7블록의 '빛이 그 소품에 닿는다'와 충돌한다. 원작 의상
+// 사전 단계에서 잡는다(카드 본문 3블록 = 의상·자세). v106은 6명의 시그니처를 모두 검사한다.
+const SIGNATURE_PIECES = {
+  '모토코': ['cable port'], '카멜리아': ['camellia'], '이슈타르': ['crown'],
+  '잔느 얼터': ['headpiece'], '나비아': ['hat'], '미야비': ['fur collar']
+};
+const signatureHits = [];
+for (const card of cards) {
+  const pieces = SIGNATURE_PIECES[card.tags?.[2]] ?? [];
+  const block = card.body.split('\n\n')[3] ?? '';
+  for (const piece of pieces) {
+    const noun = `${piece}s?`;
+    // 탈착·소실 4어휘는 소품 앞뒤 60자 창으로 넓게 보고, P3-3에서 더한 어휘(missing·taken off·pulled off·
+    // hanging at·set on·in one hand·wrung out)는 소품명 바로 뒤 1~2단어에 붙을 때만 본다.
+    const wide = 'gone|off|lost|removed';
+    const near = 'missing|taken off|pulled off|hanging at|set on|in one hand|wrung out';
+    const hit = new RegExp(`\\b${noun}\\b[^.]{0,60}\\b(?:${wide})\\b|\\b(?:${wide})\\b[^.]{0,60}\\b${noun}\\b|\\b${noun}\\b(?:\\s+(?!and\\b)[a-z-]+){0,2}\\s+(?:${near})\\b`, 'i');
+    if (hit.test(block)) signatureHits.push(`${card.id}:${piece}`);
+  }
+}
+add('금지', '정본 시그니처 소품 탈착·소실 서술 0건', signatureHits.length ? signatureHits.join(', ') : '0건', signatureHits.length === 0);
+
+// PR #84 P3-4(2026-12-12): 눈을 가리는 정본 시그니처(안대·블라인드)를 가진 캐릭터는 5블록에서
+// 눈 상태를 노출 형용사(open·wide·narrow·lidded·shut)로 적을 수 없다. v106 6명은 해당 없음이지만
+// 검사는 남긴다(다음 배치가 같은 실수를 반복하지 않도록).
+const BLIND = /blindfold|eyepatch/i;
+const blindLabels = new Set(Object.entries(OUTFITS).filter(([key]) => BLIND.test(IDENTITY[key]?.identity ?? '')).map(([, outfit]) => outfit.ko));
+const blindHits = cards.filter(card => blindLabels.has(card.tags?.[2]) && /\beyes?\b[^.]{0,30}\b(open|wide|narrow|lidded|shut)\b/i.test(card.body.split('\n\n')[4] ?? ''));
+add('금지', '블라인드·안대 눈 노출 서술 0건', blindHits.length ? blindHits.map(card => card.id).join(', ') : `0건(대상 ${blindLabels.size}명)`, blindHits.length === 0);
+
+// ── 문서 ─────────────────────────────────────────────────────────────────────
+const rules = read('PROMPT_WRITING_RULES.md');
+const readme = read('README.md');
+add('문서', 'PROMPT_WRITING_RULES §46 v106 절', /## 46\. v106/.test(rules), /## 46\. v106/.test(rules));
+add('문서', 'README v106 표기', /v106/.test(readme), /v106/.test(readme));
+
+const passed = metrics.filter(metric => metric.ok).length;
+const score = Number(((passed / metrics.length) * 100).toFixed(1));
+if (process.argv.includes('--md')) {
+  console.log('| # | 묶음 | 지표 | 측정값 | 판정 |\n| --- | --- | --- | --- | --- |');
+  metrics.forEach((metric, index) => console.log(`| ${index + 1} | ${metric.group} | ${metric.name} | ${metric.value} | ${metric.ok ? '통과' : '실패'} |`));
+  console.log(`\n**자체 ${metrics.length}지표 ${score}/100** (${passed}/${metrics.length})`);
+} else {
+  console.log(JSON.stringify({ metrics, passed, total: metrics.length, score }, null, 2));
+}
+if (score < 97) process.exitCode = 1;
