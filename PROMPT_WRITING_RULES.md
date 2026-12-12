@@ -1603,7 +1603,7 @@ PR #81 교차검수(93.0/100 FAIL)에서 지적된 항목을 이번 배치에 �
 - 표정(입 48·고개 30·시선 30)·소품 위치(8)·아지랑이 여백(16) 어휘는 **v103 어휘를 재사용하지 않고 v104 전용으로 새로 적었습니다**. 배치 사이 같은 문장이 되풀이되지 않게 하려는 것입니다.
 - 빛을 받는 소품(accent)은 그 캐릭터의 **정본 DNA가 모든 카드에 보장하는 것만** 씁니다(티파 리본·2B 안대·제인 도 장갑/꼬리·아케론 붉은 끈·야에 미코 금 여우 장식·음림 은반지). 코트를 벗은 카드에서 코트가 빛을 받는 모순을 만들지 않기 위해서입니다.
 - 의상 블록이 소품 **일부만** 잃었다고 적는 장면은 `looks[].accent`로 빛이 남은 소품을 특정합니다(야에 미코 'the remaining charm', 음림 'the rings at her wrist'). 라벨 없이 'the charm'·'the ring'으로 두면 잃은 소품과 빛이 다시 부딪힙니다.
-- 정본이 눈을 가리는 캐릭터(2B)는 5블록 눈 서술을 **블라인드와 모순되지 않게** 적습니다. 정본 DNA가 `her eyes always hidden behind a black blindfold`를 고정하므로 `eyes stay open and wide` 같은 서술은 카드 안에서 곧바로 모순이 됩니다. 생성기는 이 캐릭터에 한해 'the blindfold holds her gaze back' 계열 문장을 씁니다.
+- 정본이 눈을 가리는 캐릭터(2B)는 5블록 눈 서술을 **블라인드와 모순되지 않게** 적습니다. 정본 DNA가 `her eyes always hidden behind a black blindfold`를 고정하므로 `eyes stay open and wide` 같은 서술은 카드 안에서 곧바로 모순이 됩니다. 생성기는 이 캐릭터에 한해 'the blindfold holds her gaze back' 계열 전용 시선 어휘 10종을 씁니다.
 - 표정 어휘의 고개·시선 선택은 캐릭터 접두사로 솔트해, 서로 다른 캐릭터 카드가 같은 표정 문장을 갖지 않게 했습니다.
 
 ### 44-4. 금지·정합 (PR #81·#83 교차검수 지적 선반영)
@@ -1612,7 +1612,7 @@ PR #81 교차검수(93.0/100 FAIL)에서 지적된 항목을 이번 배치에 �
 |---|---|---|
 | `1girl, solo`와 다른 사람 지시 충돌 | 배경·자세에서 아이들·군중·손님·병사·상인 등 제3자 지시를 전부 제거. '객실(guest room)' 같은 장소명도 '다다미방'·'세들어 사는 방'으로 바꿔 `guests` 오탐까지 없앰 | 다른 인물 지시 0건 |
 | `harness` 어휘 금지 → `straps` | 이번 6명 복장에는 `harness`를 쓰지 않음(작성 4블록 0건) | harness 어휘 0건 |
-| 카드 내부 모순 금지 | 신발을 신었다고 적고 '벗었다'고 쓰는 카드, 코트를 벗었다고 적고 코트가 빛을 받는 카드를 사전 단계에서 제거(accent를 DNA 보장 소품으로 한정). v2에서 검사로 굳힘 — accent 소품이 의상 블록에서 `gone|off|lost|removed`로 적히면 실패, 블라인드 캐릭터의 5블록 눈 서술이 블라인드를 벗어나면 실패 | 사전 검사 · accent 소품 탈의·소실 0건 · 블라인드 캐릭터 5블록 눈 서술 정합 |
+| 카드 내부 모순 금지 | 신발을 신었다고 적고 '벗었다'고 쓰는 카드, 코트를 벗었다고 적고 코트가 빛을 받는 카드를 사전 단계에서 제거(accent를 DNA 보장 소품으로 한정). v2에서 검사로 굳힘 — accent 소품이 의상 블록에서 `gone\|off\|lost\|removed`로 적히면 실패, 블라인드 캐릭터의 5블록 눈 서술이 블라인드를 벗어나면 실패. v3에서 PR #84 2차 검수 P3-3·P3-4 반영 — 소실 어휘에 `missing`·`taken off`·`pulled off`·`hanging at`·`set on`·`in one hand`·`wrung out`을 더하고, 블라인드 캐릭터가 눈을 `open\|wide\|narrow\|lidded\|shut`으로 드러내는 서술도 실패로 봄 | 사전 검사 · accent 소품 탈의·소실 0건 · 블라인드 캐릭터 5블록 눈 서술 정합 |
 | 시각 속성 부정어 → 긍정문 | `no reflection`·`without a ripple`·`never still` 같은 서술을 긍정 서술로만 작성 | 시각 부정어 0건 |
 | `camisole`에 `opaque` | 이번 배치에는 `camisole`을 쓰지 않음(사용 시 `opaque` 동반을 검사) | camisole·opaque 0건 |
 | 표정 템플릿 사물 지시 금지 | 입·고개·시선 어휘에서 창·문·카운터·손·군중 같은 사물·장소 지시를 제거 | 표정 블록 사물 지시 0건 |
@@ -1629,7 +1629,7 @@ PR #81 교차검수(93.0/100 FAIL)에서 지적된 항목을 이번 배치에 �
 - `node scripts/generate-anime-v102.mjs`·`generate-anime-v103.mjs` — 재생성해도 각 산출물 MD5 동일(v102 `eb7b3a8e…`, v103 `987e5ee0…`).
 - `node scripts/audit-v104.mjs --md` — 자체 **42지표 100/100**(수량·배치·규격·태그·경계·문장·사전·금지·문서). v2에서 `accent 소품 탈의·소실 서술 0건`·`블라인드 캐릭터 5블록 눈 서술 정합` 두 지표를 더했습니다.
 - `npm test` **127개** — v104 검사 3개(144장 규격·사전 batch 3·화면 전투 필터) + 전투 총계 203장 + 자산 목록·작품 집계(2,271컷) 갱신.
-- `node scripts/invariants.mjs` 위반 0(일반 **3,663** · 성인 2,686 · 업로드 197) · `node scripts/verify-kara-identity.mjs` **2,358장**·정본 87/87 위반 0 · `node scripts/audit-identity-v98.mjs --strict` 만점 87명 exit 0.
+- `node scripts/invariants.mjs` 위반 0(일반 **3,663** · 성인 2,686 · 업로드 197) · `node scripts/verify-kara-identity.mjs` **2,358장**·정본 87/87 위반 0 · `node scripts/audit-identity-v98.mjs --strict` 만점 87명 exit 0(이 스크립트는 v73~v96만 읽어 v102~v105 카드를 포함하지 않음 — 포함 정본 검사는 `verify-kara-identity`의 2,358장·87/87).
 
 ### 44-7. 교차검수 보완 — v1 FAIL 96.0 → v2 (2026-12-12)
 
@@ -1641,8 +1641,84 @@ PR #84 1차분(`ab4ebe6`)이 세린 부장 30지표 교차검수에서 **FAIL 96
 | 2B 안대 '사라짐' + 빛이 안대를 비춤 (`N2BO07`) | `the blindfold gone and the silver hair loose` → `the blindfold in place and the silver hair loose` |
 | 2B 안대 '사라짐' + 빛이 안대를 비춤 (`N2BB03`) | `The dress burned away at the hem and one sleeve, the blindfold gone and the silver hair pale with ash.` → `The dress scorched at the hem and one sleeve, the blindfold grey with ash and the silver hair pale.` |
 | 제인 도 장갑을 '벗었다'고 적고 빛이 장갑을 비춤 (`JANEO11`) | `the tail held still and the gloves off` → `the tail held still and the gloves tight` |
-| 같은 유형 추가 발견 (`N2BO08`) | `the blindfold hanging at her throat` → `the blindfold in place with her hair tied back` (정본은 안대가 두 눈을 가린 채 고정) |
+| 같은 유형 추가 발견 (`N2BO08`) | `the blindfold hanging at her throat` → `the blindfold in place` + 머리 표현 (정본은 안대가 두 눈을 가린 채 고정). PR #84 2차 검수 P3-2로 `her hair tied back` → `the short silver hair pushed back from it` (정본 DNA는 턱 길이 단발) |
 | 소품 일부 소실 + 빛이 그 소품 (`YAEB07`·`YINLINB07`) | accent를 `the remaining charm`·`the rings at her wrist`로 특정 |
 | 반지가 창턱에 놓인 장면 + 빛이 반지 (`YINLINO14`) | `the rings set on the sill` → `the rings still on her wrists` |
 | 전투 의상 파손 표현 | `burned away`(2B·야에 미코) → `scorched`, `half open at the back`(2B) → `dust-grey at the back`, `one glove missing`(제인 도) → `the gloves grey with dust`, `cut away at one hip`(티파) → `torn at one hip`, `right sleeve missing`(2B) → `the repair at the right sleeve`, `torn at one strap`(제인 도) → `torn at the hem`, `caught at one shoulder`(제인 도) → `torn at one shoulder` — 잠금 문구 `every garment stays fully in place and opaque`와 어긋나지 않게 `scorched`·`dust-grey`·`torn at …` 계열로 제한 |
 | 5블록 눈 서술 | 2B 24장 전부 블라인드 너머 시선으로 교체(정본 DNA 모순 제거) |
+
+### 44-8. PR #84 2차 교차검수 P3 반영 (v105 PR에서 정리, 2026-12-12)
+
+하린(하리 님 비서) 2차 교차검수 30지표 **100.0 PASS** 보고서(공용함 `1PkDNcLvmQ-XgNw6JHk5llZAGq9OyCznG`)의 P3 7건 중, v105 PR에서 정리한 내역입니다. P0~P2가 0건이었고 P3는 감점이 없는 권고라 v104 머지는 그대로 두고 이 PR에서 카드 3장과 감사 지표만 손댔습니다.
+
+| P3 | 지적 | 처리 |
+|---|---|---|
+| P3-1 | 잔여 전투 파손 표현 2장 (`ACHERONB05` `The coat burned away at the hem…`, `ACHERONB07` `…one glove missing`) | `scorched at the hem`·`the gloves grey with dust`로 교체 — 보완 커밋이 선언한 `scorched`·`dust-grey`·`torn` 계열에 맞춤. `scripts/data/original-outfits.mjs` 수정 후 `generate-anime-v104.mjs` 재생성 |
+| P3-2 | `N2BO08` `her hair tied back`이 2B 정본 DNA(턱 길이 단발)와 어긋남 | `the short silver hair pushed back from it`로 교체 — 안대를 벗기지 않고 머리만 밀어낸 서술 |
+| P3-3 | 신설 감사 39번 어휘가 `gone\|off\|lost\|removed` 4개뿐이라 `hanging at`·`set on`을 놓침 | `missing`·`taken off`·`pulled off`·`hanging at`·`set on`·`in one hand`·`wrung out` 추가. 옛 head(`ab4ebe6`)에 강화판을 얹어 검출 4장 → **6장**(`N2BO08`·`YINLINO14` 포함) 확인, 현재 카드는 0건 유지 |
+| P3-4 | 신설 감사 40번이 `blindfold` 단어 존재만 봄 | 5블록에 안대가 있고 눈을 `open\|wide\|narrow\|lidded\|shut`으로 드러내는 서술도 실패로 추가 |
+| P3-5 | 2B 전용 시선 어휘 10종으로 24장을 돌려 표현이 반복되고, 문서에 10종 표기가 없음 | 문서에 "전용 시선 어휘 10종" 한 줄 명기. **어휘 20종 확대는 보류** — v104 2B 24장 표정 문장을 다시 쓰는 일이라 v105 배치 범위(신규 6명)를 넘습니다. 차기 배치에서 처리 |
+| P3-6 | 재생성 범위 표기가 "카드 33장"만 적음 | 재생성 시 5블록 외 2·6·7블록(카메라·배경·빛)도 함께 재배정됨을 위 §44-7 표 아래에 명기 |
+| P3-7 | `audit-identity-v98.mjs --strict` "만점 87명"이 v73~v96만 읽음 | §44-6·§45-6 검수 항목에 "v102~v105 미포함" 병기 |
+
+- **P3-6 보충**: 2차 검수 보고서 기준, 보완 커밋의 2B 재생성 17장은 2블록(카메라), 16장은 6블록(배경), 14장은 7블록(빛)까지 조합이 다시 뽑혔습니다. 카드 수(33장)만 적던 표기를 이렇게 밝혀 둡니다.
+- 재생성 결과: v104 `src/prompts-anime-v104.js` MD5 `20d5e2c7…` → **`c80f431a…`**(변경은 카드 3장 본문뿐, 나머지 141장 동일 · 2회 재생성 멱등) · v102 `eb7b3a8e…`·v103 `987e5ee0…`·v105 `e0feba47…` 불변.
+
+
+## 45. v105 — 원작 의상·공식 스킨·전투씬 4배치, 인기 6명 (2026-12-12)
+
+설계안 2차 로드맵(신규 6명 + 인기 24명 = 30명/720장, 6명/PR)의 **4번째 배치**입니다. PR #81(v102 1배치, 마키마·카프카·요르 포저·라이덴 쇼군·로빈·미사토)·PR #83(v103 2배치, 야란·한운·완매·경류·츠키시로 야나기·젠니)·PR #84(v104 3배치, 티파·2B·제인 도·아케론·야에 미코·음림)가 끝난 뒤 인기 목록에 남은 성인 6명을 채웁니다. PR #84 교차검수 대기 중에 준비한 배치라 `ab4ebe6`(PR #84 머지 전 v104 커밋)을 base로 새 브랜치 `feat/v105-original-outfits-batch4`에서 작업했고, v102~v104 카드 파일은 건드리지 않고 `src/prompts-anime-v105.js`로 분리했습니다(재생성 시에도 v102~v104 산출물 MD5 동일).
+
+### 45-1. 이번 배치 6명
+
+| 캐릭터 | 작품 | 등급 | 원작·스킨 | 전투 | 원작 복장 축 | 전투 무기·능력 |
+|---|---|---:|---:|---:|---|---|
+| 블랙 스완 | 붕괴: 스타레일 | A | 16 | 8 | 보라 타로 가운·금실 베일·넓은 소매·은사 문양 | 운명의 카드·기억의 실·타란튤라·검은 파도 |
+| 아를레키노 | 원신 | A | 16 | 8 | 검은 테일러드 코트·진홍 안감·높은 깃·한쪽 붉은 장갑 | 붉은 낫·붉은 실·혈염·그림자 |
+| 히메노 | 체인소 맨 | A | 16 | 8 | 공안 정장·느슨한 넥타이·회색 코트·검은 안대 | 고스트 악마의 팔·권총·불씨 |
+| 버니스 | 젠레스 존 제로 | A | 16 | 8 | 주황 숏 재킷·검은 크롭 탑·쇼츠·허벅지 부츠 | 화염방사기·불꽃 병·연료 폭발 |
+| 장리 | 명조: 워더링 웨이브 | A | 16 | 8 | 진홍·흑 공작 문양 가운·금 허리띠·봉우리 장식 | 직검·염무·불새 |
+| 스카사하 | Fate/Grand Order | A | 16 | 8 | 보라 보디슈트·어깨 갑주·은사슬·긴 창 | 게이 볼그·룬 마법·그림자 창 |
+
+6명 전원 A 전투 주력형이라 **24장 = 원작·스킨 16 + 전투 8**, 총 **144장**(전투 48장). 전투 태그 카드는 203 → **251**장이 됩니다. 작품 6개(붕괴: 스타레일·원신·체인소 맨·젠레스 존 제로·명조: 워더링 웨이브·Fate/Grand Order)에 하나씩 붙어 작품 쏠림이 없습니다. 설계안 「인기 24명」 중 미작업 성인은 이번 배치로 10명 → **4명**(모토코·카멜리아·이슈타르·잔느 얼터)이 남습니다.
+
+### 45-2. 사전 확장 방식
+
+- `scripts/data/original-outfits.mjs`의 `batch` 필드에 **4**를 더했습니다(1 = v102, 2 = v103, 3 = v104, 4 = v105). `scripts/generate-anime-v105.mjs`는 batch 4만 읽으므로 같은 사전을 늘려도 이전 배치 산출물이 바뀌지 않습니다.
+- 공식 스킨 상품명은 확인되지 않은 것을 쓰지 않고, **원작 화면의 차림과 착용 상태 변화**(코트 벗음·장갑 착탈·재킷 허리 묶음·베일 위치·갑주 위 cloak)로 복장 24종을 구성했습니다. v102~v104와 같은 방침입니다.
+- 전투 장면의 `hit` 플래그는 이번 배치에도 쓰지 않았습니다(`audit-v102`의 A형 피격 컷 상한을 이미 v102 카드 2장이 채우고 있다). '전투 종료'·'재정비' 두 장으로 피격·전후를 대신합니다.
+
+### 45-3. 문장 규칙 — v105 전용 어휘
+
+- 정본 DNA·가드 문장은 `… stay exactly the same::`로 끝나고 곧바로 의상 블록이 붙습니다. 그래서 **의상 문장의 첫 4단어가 캐릭터 안에서 겹치면** 8단어 창이 그대로 겹칩니다. v105도 캐릭터별 **의상 선두 4단어 24종**을 지킵니다.
+- 표정(입 48·고개 30·시선 30)·소품 위치(8)·여백(16) 어휘는 **v104 어휘를 재사용하지 않고 v105 전용으로 새로 적었습니다**. 배치 사이 같은 문장이 되풀이되지 않게 하려는 것입니다.
+- 입 어휘의 선택은 캐릭터 접두사로 솔트해, 서로 다른 캐릭터 카드가 같은 표정 문장으로 시작하지 않게 했습니다(v104는 배치 첫 카드가 모두 같은 입 문장이었음).
+- 빛을 받는 소품(accent)은 그 캐릭터의 **정본 DNA가 모든 카드에 보장하는 것만** 씁니다(블랙 스완 금실 베일·아를레키노 한쪽 붉은 장갑·히메노 안대·버니스 초커·장리 봉우리 핀·스카사하 은사슬). 코트를 벗은 카드에서 코트가 빛을 받는 모순을 만들지 않기 위해서입니다.
+
+### 45-4. 금지·정합 (PR #81·#83·#84 교차검수 지적 선반영)
+
+| 항목 | 처리 | 지표 |
+|---|---|---|
+| `1girl, solo`와 다른 사람 지시 충돌 | 배경·자세에서 군중·손님·병사·상인 등 제3자 지시를 전부 제거. `squad car`·`guest room` 같은 장소·소품명도 `cruiser`·`다다미방`으로 바꿔 `squad`·`guests` 오탐까지 없앰 | 다른 인물 지시 0건 |
+| `harness` 어휘 금지 → `straps` | 이번 6명 복장에는 `harness`를 쓰지 않음(작성 4블록 0건) | harness 어휘 0건 |
+| 카드 내부 모순 금지 | 신발을 신었다고 적고 '벗었다'고 쓰는 카드, 코트를 벗었다고 적고 코트가 빛을 받는 카드를 사전 단계에서 제거(accent를 DNA 보장 소품으로 한정) | 사전 검사 |
+| 시각 속성 부정어 → 긍정문 | `no reflection`·`without a ripple`·`never still` 같은 서술을 긍정 서술로만 작성 | 시각 부정어 0건 |
+| `camisole`에 `opaque` | 이번 배치에는 `camisole`을 쓰지 않음(사용 시 `opaque` 동반을 검사) | camisole·opaque 0건 |
+| 표정 템플릿 사물 지시 금지 | 입·고개·시선 어휘에서 창·문·카운터·손·군중 같은 사물·장소 지시를 제거 | 표정 블록 사물 지시 0건 |
+| 바닥길이·트레인 + 무릎/엎드림, 힐 + 모래 | 긴 드레스·코트 차림은 서서 찍고, 모래·해변 카드는 샌들·맨발로 접지면을 적음 | 자세-의상 금지 조합 0건(`audit-v102` 사전 전체) |
+| 같은 캐릭터 여러 카드가 한 문장을 공유 | 의상 선두 4단어 24종 + 장면 8단어 창 0쌍(생성기가 사전 단계에서 검사·재시도) | 8단어 겹침 0쌍 |
+| 정본 시그니처 소품 탈착·소실 서술 | 안대·장갑·초커·베일·깃털·사슬처럼 DNA가 모든 카드에 보장하는 소품을 의상 블록에서 `gone`·`off`·`lost`·`removed`로 적지 않음(v3에서 PR #84 2차 검수 P3-3 반영 — `missing`·`taken off`·`pulled off`·`hanging at`·`set on`·`in one hand`·`wrung out` 추가, 넓은 창 오탐을 피해 이 7어휘는 소품명 뒤 1~2단어에 붙을 때만 봄). 지워진 다른 소품은 문장을 끊어 서술 | 시그니처 소품 탈착·소실 0건 |
+| 한쪽 눈을 가리는 시그니처 + 5블록 시선 | 안대가 있는 히메노는 `her one visible eye …`로 시선을 적어 양눈 서술과 충돌하지 않게 함(전용 시선 어휘 48종, 캐릭터 안 중복 0) | 시선-소품 충돌 0건 |
+
+### 45-5. 경계
+
+- 6명 전원 성인이며 `MINOR_KEYS`에 없습니다(블루 아카이브 호시노·시로코·아리스는 잔여 목록에 있으나 계속 제외).
+- 일반 카드이므로 `L4~L6` 태그 0, 성기·유륜 어휘 0, 일반 잠금 문구 1회는 그대로입니다.
+
+### 45-6. 검수
+
+- `node scripts/generate-anime-v105.mjs` — 144장 생성(8단어 겹침·조합 흔적 검사 포함, 실패 시 데이터를 고치라는 오류로 멈춤). 두 번 돌려 MD5 동일(`e0feba47…`, 재생성 멱등).
+- `node scripts/generate-anime-v102.mjs`·`generate-anime-v103.mjs`·`generate-anime-v104.mjs` — 재생성해도 각 산출물 MD5 동일(v102 `eb7b3a8e…`, v103 `987e5ee0…`, v104 `c80f431a…`).
+- `node scripts/audit-v105.mjs --md` — 자체 **43지표 100/100**(수량·배치·규격·태그·경계·문장·사전·금지·문서).
+- `npm test` **130개** — v105 검사 3개(144장 규격·사전 batch 4·화면 전투 필터) + 전투 총계 251장 + 자산 목록·작품 집계(2,415컷)·작품별 컷 수 갱신.
+- `node scripts/invariants.mjs` 위반 0(일반 **3,807** · 성인 2,686 · 업로드 197) · `node scripts/verify-kara-identity.mjs` **2,502장**·정본 87/87 위반 0 · `node scripts/audit-identity-v98.mjs --strict` 만점 87명 exit 0(이 스크립트는 v73~v96만 읽어 v102~v105 카드를 포함하지 않음 — 포함 정본 검사는 `verify-kara-identity`의 2,358장·87/87).

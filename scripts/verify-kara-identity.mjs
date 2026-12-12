@@ -34,7 +34,9 @@ const CARD_FILES = [
   // v103(2026-12-12): 2배치 신규 6명 144장도 같다.
   ['prompts-anime-v103.js', ['ANIME_V103_WORKS']],
   // v104(2026-12-12): 3배치 인기 6명 144장도 같다.
-  ['prompts-anime-v104.js', ['ANIME_V104_WORKS']]
+  ['prompts-anime-v104.js', ['ANIME_V104_WORKS']],
+  // v105(2026-12-12): 4배치 인기 6명 144장도 같다.
+  ['prompts-anime-v105.js', ['ANIME_V105_WORKS']]
 ];
 
 const cards = [];
