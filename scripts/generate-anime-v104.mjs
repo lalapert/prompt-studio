@@ -1,0 +1,427 @@
+// 카라 애니메(v104) 원작 의상·공식 스킨·전투씬 확장 생성기 — 2026-12-12 세린 부장 전달.
+//
+// 설계안 `2026-12-11_1315_[설계]_성인-억지의상-전수검수-및-원작의상-전투씬-확충설계안_v1`
+// 2차 로드맵 잔여 18명 중 3번째 배치(인기 6명). 캐릭터 6명 × 24장 = 144장(A 6명 16+8).
+//
+// 원칙
+//  - 의상 블록은 `scripts/data/original-outfits.mjs`의 원작 복장 사전에서만 가져온다.
+//    이번 배치는 `batch: 3` 항목만 쓴다(v102 1배치·v103 2배치는 그대로 둔다).
+//  - 카드 1장 = 8블록. 정본 DNA·가드·일반 잠금 문구·화풍 규격은 v102와 같다.
+//  - 같은 캐릭터의 기존 카드(v96 일반·성인)와 8단어가 겹치지 않는다.
+//  - 전투 카드는 A·B형 캐릭터에만 만든다(이번 6명은 전원 A형).
+//
+// 실행: node scripts/generate-anime-v104.mjs
+import { readFileSync, writeFileSync } from 'node:fs';
+import {
+  DISTANCES, ANGLES, LENSES, CROP_TOP, CROP_UPPER, CROP_FULL
+} from './data/anime-v73-scenes.mjs';
+import { IDENTITY, dnaSentence, guardSentence } from './data/anime-identity.mjs';
+import { findWordJoinTrace, findPunctDefect } from './lib/wording.mjs';
+import { ORIGINAL_OUTFITS } from './data/original-outfits.mjs';
+
+const root = new URL('../', import.meta.url);
+const read = file => readFileSync(new URL(file, root), 'utf8');
+const load = (file, names) => new Function(`${read(file)}; return { ${names.join(', ')} };`)();
+
+const { WORK_CATALOG } = load('src/prompts.js', ['WORK_CATALOG']);
+const { ADULT_WORK_CATALOG } = load('src/prompts-adult.js', ['ADULT_WORK_CATALOG']);
+const { ANIME_V73_WORKS, ANIME_V73_ADULT_WORKS } = load('src/prompts-anime-v73.js', ['ANIME_V73_WORKS', 'ANIME_V73_ADULT_WORKS']);
+const { ANIME_V75_WORKS, ANIME_V75_ADULT_WORKS } = load('src/prompts-anime-v75.js', ['ANIME_V75_WORKS', 'ANIME_V75_ADULT_WORKS']);
+const { ANIME_V92_WORKS, ANIME_V92_ADULT_WORKS } = load('src/prompts-anime-v92.js', ['ANIME_V92_WORKS', 'ANIME_V92_ADULT_WORKS']);
+const { ANIME_V93_WORKS } = load('src/prompts-anime-v93.js', ['ANIME_V93_WORKS']);
+const { ANIME_V94_ADULT_WORKS } = load('src/prompts-anime-v94.js', ['ANIME_V94_ADULT_WORKS']);
+const { ANIME_V95_ADULT_WORKS, ANIME_V95_ROMANCE_WORKS } = load('src/prompts-anime-v95.js', ['ANIME_V95_ADULT_WORKS', 'ANIME_V95_ROMANCE_WORKS']);
+const { ANIME_V96_WORKS, ANIME_V96_ADULT_WORKS } = load('src/prompts-anime-v96.js', ['ANIME_V96_WORKS', 'ANIME_V96_ADULT_WORKS']);
+const { ANIME_V102_WORKS } = load('src/prompts-anime-v102.js', ['ANIME_V102_WORKS']);
+const { WORK_INDEX, characterKeyOfCard } = load('src/work-index.js', ['WORK_INDEX', 'characterKeyOfCard']);
+
+// v104 전용 표정·소품 위치·여백 어휘. v103 어휘를 재사용하지 않고 새로 적었다(배치 간 문장 중복 방지).
+const MOUTHS_V104 = [
+  'holds a quiet self-assurance', 'settles into a faint curve', 'stays closed and composed',
+  'opens around a short breath', 'presses into a line', 'lifts at the very corner',
+  'loosens after a moment', 'holds a dry half smile', 'draws tight across the teeth',
+  'stays soft and parted', 'turns down at one edge', 'sets with quiet resolve',
+  'eases into a small smile', 'stays flat and level', 'shapes a word she keeps back',
+  'closes slowly', 'keeps a thoughtful stillness', 'warms into a grin',
+  'puckers slightly', 'holds a patient line', 'flickers with amusement',
+  'stays gently closed', 'opens on a held note', 'narrows with suspicion',
+  'relaxes at the corners', 'stays firm and closed', 'rises into a challenge',
+  'falls open in surprise', 'holds a steady calm', 'curves with private irony',
+  'presses thin and releases', 'stays closed under the breath', 'turns up in spite of itself',
+  'settles into a smirk', 'holds its shape through the pause', 'opens for a quiet answer',
+  'stays set and certain', 'draws back from laughing', 'lifts into a smile',
+  'holds a small tired curve', 'closes against the cold', 'stays pursed in thought',
+  'eases into a yes', 'tightens briefly', 'holds a wry set',
+  'softens as she exhales', 'stays parted and still', 'curves at the memory'
+];
+const CHINS_V104 = [
+  'dips toward her collar', 'lifts a fraction', 'turns to the side',
+  'stays level with the horizon', 'tilts a little back', 'settles a shade lower',
+  'draws in toward her throat', 'is held high and easy', 'leans toward the light',
+  'keeps its line', 'drops as she breathes out', 'rests low and calm',
+  'swings to the other side', 'is carried with ease', 'rises with the inhale',
+  'stays tucked against her neck', 'squares to the front', 'angles away',
+  'tips toward her shoulder', 'comes up level', 'holds a stubborn angle',
+  'turns half away', 'is drawn back', 'presses down',
+  'lifts with quiet pride', 'eases to centre', 'stays perfectly still',
+  'is held with care', 'tips out of line', 'settles into place'
+];
+const GAZES_V104 = [
+  'hold the middle distance', 'rest on the lens', 'drift to one side',
+  'stay level and cool', 'narrow slightly', 'settle low and steady',
+  'move slowly across the frame', 'stay open and wide', 'fix a point beyond',
+  'lower under the lashes', 'turn away and back', 'come back to the viewer',
+  'rest quietly ahead', 'stay calm and unreadable', 'lift a little',
+  'follow a slow arc', 'hold steady and clear', 'drift downward',
+  'settle on the near edge', 'stay still and dark', 'flick to the side',
+  'hold a level line', 'rest where the shade falls', 'stay fixed and quiet',
+  'soften at the corners', 'travel slowly aside', 'hold their own counsel',
+  'rest on the foreground', 'stay wide and watchful', 'settle into the silence'
+];
+// 정본 DNA가 눈을 블라인드로 가리는 캐릭터용 5블록 눈 서술.
+// 정본이 "eyes always hidden behind a black blindfold"를 고정하므로, 눈을 드러내 보이는
+// 서술(예: eyes stay open and wide)은 카드 안에서 모순이 된다(PR #84 교차검수 지적).
+const VEILED_EYES_V104 = [
+  'the blindfold gives back only the light',
+  'her eyes stay unreadable behind the blindfold',
+  'the blindfold holds her gaze back',
+  'the blindfold keeps her thoughts to herself',
+  'her hidden eyes rest behind the blindfold',
+  'the blindfold holds her gaze level',
+  'her eyes rest quiet behind the blindfold',
+  'the blindfold keeps its own counsel',
+  'her eyes stay unseen behind the blindfold',
+  'the blindfold holds her attention forward'
+];
+const PLACEMENTS_V104 = [
+  'at her far hip', 'behind her shoulder', 'just within her reach', 'by her rear heel',
+  'along her shoulder line', 'at the near frame edge', 'a pace to her left', 'between her and the wall'
+];
+const SPACES_V104 = [
+  'the upper third stays clear', 'open air fills the top of the frame', 'the backdrop reads flat and soft',
+  'a clean margin sits above', 'the far depth falls away', 'the top of the frame breathes',
+  'the backdrop keeps its distance', 'headroom stays generous', 'the upper band reads empty',
+  'the air clears above her', 'the frame leaves space overhead', 'the distance stays pale and open',
+  'the edges stay quiet', 'depth thins behind her', 'the top of the picture stays plain',
+  'the background rests undisturbed'
+];
+
+const SPEC = 'top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.';
+const TAIL = 'Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look.';
+const LOCK = 'tasteful non-explicit framing, every garment stays fully in place and opaque.';
+const LORA = 'LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)';
+
+const capFirst = text => text.charAt(0).toUpperCase() + text.slice(1);
+const wordRuns = text => {
+  const words = String(text).toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(Boolean);
+  const set = new Set();
+  for (let i = 0; i + 8 <= words.length; i += 1) set.add(words.slice(i, i + 8).join(' '));
+  return set;
+};
+const hashOf = value => {
+  let h = 2166136261;
+  for (const char of value) h = Math.imul(h ^ char.charCodeAt(0), 16777619);
+  h ^= h >>> 15; h = Math.imul(h, 2246822507);
+  h ^= h >>> 13; h = Math.imul(h, 3266489909);
+  h ^= h >>> 16;
+  return h >>> 0;
+};
+
+// ── 기존 카탈로그 병합 (src/app.js의 mergeAnimeWorks와 같은 순서) ─────────────
+const generalWorks = new Map(WORK_CATALOG.map(work => [work.title, [...(work.anime ?? [])]]));
+const adultWorks = new Map(ADULT_WORK_CATALOG.map(work => [work.title, [...(work.anime ?? [])]]));
+const merge = (target, extras) => {
+  for (const extra of extras) {
+    if (!target.has(extra.title)) target.set(extra.title, []);
+    target.get(extra.title).push(...extra.anime);
+  }
+};
+merge(generalWorks, ANIME_V73_WORKS); merge(adultWorks, ANIME_V73_ADULT_WORKS);
+merge(generalWorks, ANIME_V75_WORKS); merge(adultWorks, ANIME_V75_ADULT_WORKS);
+merge(generalWorks, ANIME_V92_WORKS); merge(adultWorks, ANIME_V92_ADULT_WORKS);
+merge(generalWorks, ANIME_V93_WORKS);
+merge(adultWorks, ANIME_V94_ADULT_WORKS);
+merge(adultWorks, ANIME_V95_ADULT_WORKS); merge(adultWorks, ANIME_V95_ROMANCE_WORKS);
+merge(generalWorks, ANIME_V96_WORKS); merge(adultWorks, ANIME_V96_ADULT_WORKS);
+merge(generalWorks, ANIME_V102_WORKS);
+
+const existingBodies = new Set();
+const existingTitles = new Set();
+for (const cards of [...generalWorks.values(), ...adultWorks.values()]) {
+  for (const card of cards) {
+    existingBodies.add(card.body);
+    existingTitles.add(card.title);
+  }
+}
+
+// 카드 본문의 장면부(의상·표정·배경·빛) 8단어 묶음. v102 생성기와 같은 정의.
+const LOCK_RE = /tasteful non-explicit framing[^.]*\./i;
+function sceneRunsOf(body) {
+  const blocks = String(body).split('\n\n');
+  const scene = (blocks.length >= 7 ? blocks.slice(3, 7).join(' ') : String(body)).replace(LOCK_RE, ' ');
+  return [...wordRuns(scene)];
+}
+
+// 작품 색인에서 캐릭터 표기(한글 라벨)를 가져온다.
+const labelIndex = new Map();
+for (const work of WORK_INDEX) {
+  for (const character of work.characters) labelIndex.set(`${work.title}|${character.key}`, character.label);
+}
+
+const report = [];
+const tasks = [];
+
+for (const [identityKey, outfit] of Object.entries(ORIGINAL_OUTFITS)) {
+  if ((outfit.batch ?? 1) !== 3) continue;
+  const look = IDENTITY[identityKey];
+  if (!look) throw new Error(`정본 아이덴티티 없음: ${identityKey}`);
+  const workTitle = outfit.work;
+  const workEntry = WORK_INDEX.find(work => work.title === workTitle);
+  if (!workEntry) throw new Error(`작품 색인 없음: ${workTitle}`);
+  const cards = [...(generalWorks.get(workTitle) ?? []), ...(adultWorks.get(workTitle) ?? [])];
+  const own = cards.filter(card => characterKeyOfCard(workTitle, card) === workEntry.characters.find(character => character.label === outfit.ko)?.key);
+  if (!own.length) throw new Error(`기존 카드 없음: ${workTitle} ${outfit.ko}`);
+
+  const runs = new Set();
+  for (const card of own) for (const run of sceneRunsOf(card.body)) runs.add(run);
+
+  const originalNumbers = own
+    .map(card => Number((String(card.title).match(new RegExp(`${outfit.ko}\\s*원작\\s*(\\d+)`)) ?? [])[1] ?? 0))
+    .filter(Boolean);
+  const battleNumbers = own
+    .map(card => Number((String(card.title).match(new RegExp(`${outfit.ko}\\s*전투\\s*(\\d+)`)) ?? [])[1] ?? 0))
+    .filter(Boolean);
+
+  tasks.push({
+    identityKey, outfit, look,
+    workTitle,
+    ko: outfit.ko,
+    existing: own.length,
+    runs,
+    startOriginal: (originalNumbers.length ? Math.max(...originalNumbers) : 0) + 1,
+    startBattle: (battleNumbers.length ? Math.max(...battleNumbers) : 0) + 1
+  });
+}
+
+// ── 조립기 ───────────────────────────────────────────────────────────────────
+const take = (pool, index) => pool[((index % pool.length) + pool.length) % pool.length];
+
+function cameraSentence(task, index, attempt) {
+  const salt = hashOf(`${task.outfit.prefix}|${index}|${attempt}|cam`);
+  const shot = task.outfit.looks[index].shot === 'full' ? 'full' : 'upper';
+  const plane = take(task.outfit.looks[index].planes, salt);
+  const distance = take(DISTANCES, salt >>> 3);
+  const anglePool = ANGLES.filter(item => !item.phrase.endsWith(' on'));
+  const angle = take(anglePool, salt >>> 7);
+  const lens = take(LENSES, salt >>> 11);
+  const lensText = `${lens === 85 ? 'an' : 'a'} ${lens}mm lens`;
+  const top = take(CROP_TOP, salt >>> 13);
+  const wearsBoots = /\bboots?\b/i.test(task.outfit.looks[index].outfit);
+  const fullCrops = CROP_FULL.filter(entry => (wearsBoots ? /boots/.test(entry) : /shoes/.test(entry)));
+  const bottom = shot === 'full'
+    ? take(fullCrops, salt >>> 17).replace('{ground}', task.outfit.looks[index].ground)
+    : take(CROP_UPPER, salt >>> 19);
+  const variants = shot === 'full' ? [
+    `${distance}, ${angle.phrase}, ${lensText}; the frame opens on ${top} and closes at ${bottom}, ${plane} carrying the lens height.`,
+    `${distance}, ${angle.phrase}, ${lensText}; ${top} sits at the top of the frame and ${bottom} at the bottom, with ${plane} giving the lens its height.`,
+    `${distance}, ${angle.phrase}, ${lensText}, framing from ${top} to ${bottom}; ${plane} fixes the camera height.`
+  ] : [
+    `${distance}, ${angle.phrase}, ${lensText}; the frame opens on ${top} and closes at ${bottom}, ${plane} carrying the lens height.`,
+    `${distance}, ${angle.phrase}, ${lensText}; ${top} sits at the top of the frame and ${bottom} at the bottom, with ${plane} giving the lens its height.`,
+    `${distance}, ${angle.phrase}, ${lensText}, framing from ${top} to ${bottom}; ${plane} fixes the camera height.`
+  ];
+  return { text: take(variants, salt >>> 23), shot };
+}
+
+function expressionSentence(task, index, attempt) {
+  const salt = hashOf(`expr|${task.outfit.prefix}|${index}|${attempt}`);
+  const mouthIndex = (index * 7 + attempt) % MOUTHS_V104.length;
+  if (task.usedMouths.has(mouthIndex)) return null;
+  const mouth = MOUTHS_V104[mouthIndex];
+  const chin = take(CHINS_V104, salt + index * 5 + Math.floor(attempt / 30) * 7);
+  const gaze = take(GAZES_V104, (salt >>> 7) + index * 7 + Math.floor(attempt / 900) * 11);
+  // 정본이 눈을 블라인드로 가리는 캐릭터는 눈을 드러내는 대신 블라인드 너머의 시선으로 적는다.
+  // 블라인드가 없는 캐릭터는 v104 첫 생성 문면을 그대로 쓴다(불필요한 재생성 0).
+  const eyes = task.veiled
+    ? take(VEILED_EYES_V104, (salt >>> 7) + index * 3 + Math.floor(attempt / 37) * 5)
+    : `her eyes ${gaze}`;
+  const variants = task.veiled ? [
+    `Her mouth ${mouth}, her chin ${chin}, and ${eyes}.`,
+    `Her mouth ${mouth}; her chin ${chin}; ${eyes}.`,
+    `Her mouth ${mouth} while her chin ${chin} and ${eyes}.`,
+    `Her mouth ${mouth}, chin ${chin}, ${eyes}.`,
+    `Her mouth ${mouth} and her chin ${chin}; ${eyes}.`
+  ] : [
+    `Her mouth ${mouth}, her chin ${chin}, and her eyes ${gaze}.`,
+    `Her mouth ${mouth}; her chin ${chin}; her eyes ${gaze}.`,
+    `Her mouth ${mouth} while her chin ${chin} and her eyes ${gaze}.`,
+    `Her mouth ${mouth}, chin ${chin}, eyes ${gaze}.`,
+    `Her mouth ${mouth} and her chin ${chin}; her eyes ${gaze}.`
+  ];
+  return { text: take(variants, salt >>> 13), mouthIndex };
+}
+
+function settingSentence(task, index, attempt) {
+  const scene = task.outfit.looks[index];
+  const salt = hashOf(`set|${task.outfit.prefix}|${index}|${attempt}`);
+  const placement = take(PLACEMENTS_V104, salt);
+  const space = take(SPACES_V104, salt >>> 7);
+  const variants = [
+    `${capFirst(scene.setting)}. ${capFirst(scene.detail)}, ${placement}. ${capFirst(space)}.`,
+    `${capFirst(scene.setting)}, ${scene.detail} ${placement}. ${capFirst(space)}.`,
+    `${capFirst(scene.setting)}. ${capFirst(scene.detail)}, ${placement}; ${space}.`
+  ];
+  return take(variants, salt >>> 13);
+}
+
+function lightingSentence(task, index, attempt) {
+  const scene = task.outfit.looks[index];
+  const accent = task.accentFor(index);
+  const salt = hashOf(`lit|${task.outfit.prefix}|${index}|${attempt}`);
+  const variants = [
+    `${capFirst(scene.light)}, and ${scene.reflect}. The light catches ${accent}. ${LOCK}`,
+    `${capFirst(scene.light)}. ${capFirst(scene.reflect)}. The brightest edge falls on ${accent}. ${LOCK}`,
+    `${capFirst(scene.light)}, while ${scene.reflect}. The highlight rests on ${accent}. ${LOCK}`
+  ];
+  return take(variants, salt >>> 5);
+}
+
+// 카드마다 빛을 받는 소품 하나 — 그 캐릭터가 어떤 복장에서도 늘 지니는 시그니처.
+// 정본 DNA가 모든 카드에 보장하는 것만 쓴다(복장·소품 위치 모순 방지).
+const ACCENTS = {
+  'tifa-lockhart': ['the ribbon', 'her ribbon'],
+  '2b': ['the blindfold', 'her blindfold'],
+  'jane-doe': ['the glove', 'her glove', 'her tail'],
+  acheron: ['the cord', 'her cord'],
+  'yae-miko': ['the charm', 'her charm'],
+  yinlin: ['the ring', 'her ring']
+};
+for (const task of tasks) {
+  // 장면별 accent가 있으면 그 소품을 비춘다(PR #84 교차검수 선택 반영 — 'the remaining charm' 등).
+  task.accentFor = index => task.outfit.looks[index].accent ?? take(ACCENTS[task.identityKey], index);
+  // 정본 시그니처가 블라인드면 5블록 눈 서술을 블라인드와 모순되지 않게 적는다.
+  task.veiled = /blindfold/i.test(task.look.signature ?? '');
+}
+
+function compose(task, index, attempt) {
+  const scene = task.outfit.looks[index];
+  const battle = Boolean(scene.battle);
+  const number = battle ? task.startBattle + task.battleSeen : task.startOriginal + task.originalSeen;
+  const camera = cameraSentence(task, index, attempt);
+  const expression = expressionSentence(task, index, attempt);
+  if (!expression) return { collision: ['mouth already used'] };
+  const blocks = [
+    `masterpiece, best quality, very aesthetic, 1girl, solo, ${task.outfit.tag}, ${task.outfit.series}, ${SPEC}`,
+    camera.text,
+    `${dnaSentence(task.look)} ${guardSentence(task.look)}`,
+    `${capFirst(scene.outfit)} ${capFirst(scene.pose)}`,
+    expression.text,
+    settingSentence(task, index, attempt),
+    lightingSentence(task, index, attempt),
+    TAIL
+  ];
+  const body = blocks.join('\n\n');
+  const sceneText = blocks.slice(3, 7).join(' ').replace(LOCK_RE, ' ');
+  const runs = wordRuns(sceneText);
+  const hits = [...runs].filter(run => task.runs.has(run));
+  if (hits.length) return { collision: hits };
+  if (existingBodies.has(body)) return { collision: ['identical body'] };
+  if (findWordJoinTrace(body) || findPunctDefect(body)) return { collision: ['word trace'] };
+
+  const label = battle ? '전투' : '원작';
+  const title = `${task.ko} ${label} ${String(number).padStart(2, '0')} · ${scene.ko} · LoRA 0.5`;
+  if (existingTitles.has(title)) return { collision: [`title ${title}`] };
+  const id = `KA-V104-${task.outfit.prefix}${battle ? 'B' : 'O'}${String(number).padStart(2, '0')}`;
+
+  return {
+    card: {
+      id,
+      title,
+      category: task.ko,
+      shot: camera.shot,
+      ratio: '2:3 (832×1248)',
+      lora: LORA,
+      tags: battle
+        ? ['일반', '카라 애니메', task.ko, '원작 재현', '전투', '액션']
+        : ['일반', '카라 애니메', task.ko, task.outfit.grade === 'C' && index >= 16 ? '원작 배경' : '원작 재현'],
+      body,
+      ...(battle ? { battleTags: ['무기', '스킬'] } : {})
+    },
+    runs: [...runs],
+    camera: camera.text,
+    mouthIndex: expression.mouthIndex
+  };
+}
+
+// ── 생성 ─────────────────────────────────────────────────────────────────────
+const failures = [];
+for (const task of tasks) {
+  task.originalSeen = 0;
+  task.battleSeen = 0;
+  task.usedMouths = new Set();
+  task.cards = [];
+  const cameras = new Set();
+  for (let index = 0; index < task.outfit.looks.length; index += 1) {
+    const scene = task.outfit.looks[index];
+    let made = null;
+    let lastHits = [];
+    const tally = new Map();
+    for (let attempt = 0; attempt < 600 && !made; attempt += 1) {
+      const result = compose(task, index, attempt);
+      if (result.collision) {
+        lastHits = result.collision;
+        for (const hit of result.collision) tally.set(hit, (tally.get(hit) ?? 0) + 1);
+        continue;
+      }
+      if (cameras.has(result.camera)) { lastHits = ['camera repeat']; tally.set('camera repeat', (tally.get('camera repeat') ?? 0) + 1); continue; }
+      made = result;
+    }
+    if (!made) {
+      failures.push({ character: task.ko, no: index + 1, look: scene.ko, hits: lastHits.slice(0, 6), tally: [...tally.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8) });
+      continue;
+    }
+    for (const run of made.runs) task.runs.add(run);
+    cameras.add(made.camera);
+    existingBodies.add(made.card.body);
+    existingTitles.add(made.card.title);
+    task.usedMouths.add(made.mouthIndex);
+    if (scene.battle) task.battleSeen += 1; else task.originalSeen += 1;
+    task.cards.push(made.card);
+  }
+  report.push({
+    character: task.ko, work: task.workTitle, grade: task.outfit.grade,
+    added: task.cards.length, original: task.originalSeen, battle: task.battleSeen,
+    existingBefore: task.existing
+  });
+}
+
+if (failures.length) {
+  console.log(JSON.stringify({ failures }, null, 2));
+  throw new Error(`v104 장면 조립 실패 ${failures.length}건 — 데이터 문장을 고쳐야 한다`);
+}
+
+// ── 파일 쓰기 ────────────────────────────────────────────────────────────────
+const byWork = new Map();
+for (const task of tasks) {
+  if (!byWork.has(task.workTitle)) byWork.set(task.workTitle, []);
+  byWork.get(task.workTitle).push(...task.cards);
+}
+const order = WORK_CATALOG.map(work => work.title);
+const ordered = [...byWork.entries()].sort((a, b) => order.indexOf(a[0]) - order.indexOf(b[0]));
+
+const toLiteral = value => JSON.stringify(value, null, 2).replace(/"([A-Za-z_][A-Za-z0-9_]*|battleTags|tags|shot|ratio|lora|title|category|id|body|publicBody)":/g, '$1:');
+const blocksOf = list => list.map(([title, anime]) => `  {\n    title: ${JSON.stringify(title)},\n    anime: ${toLiteral(anime)}\n  }`).join(',\n');
+
+const total = tasks.reduce((sum, task) => sum + task.cards.length, 0);
+const file = `// 카라 애니메(v104) 원작 의상·공식 스킨·전투씬 카탈로그 — scripts/generate-anime-v104.mjs 가 생성한다. 직접 고치지 말 것.
+// 세린 부장 전달(2026-12-12): 설계안 2차 로드맵 3배치(인기 6명) — 캐릭터 6명 × 24장 = ${total}장.
+// A 전투 주력형 6명(원작·스킨 16 + 전투 8). 의상은 scripts/data/original-outfits.mjs의 원작 복장 사전 중 batch 3에서만 뽑는다.
+// 카드 본문은 빈 줄(\\n\\n) 8블록이다.
+
+const ANIME_V104_WORKS = [
+${blocksOf(ordered)}
+];
+`;
+writeFileSync(new URL('src/prompts-anime-v104.js', root), file);
+
+console.log(JSON.stringify({ cards: total, works: ordered.length, report }, null, 2));
