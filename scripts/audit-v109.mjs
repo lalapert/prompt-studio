@@ -106,7 +106,11 @@ add('경계', '성기·유륜 어휘 0건', cards.filter(card => ADULT_GENITAL_F
 add('문장', 'ID 중복 0', new Set(cards.map(card => card.id)).size === cards.length ? '0' : `${cards.length - new Set(cards.map(card => card.id)).size}건`, new Set(cards.map(card => card.id)).size === cards.length);
 add('문장', '제목 중복 0', new Set(cards.map(card => card.title)).size === cards.length ? '0' : `${cards.length - new Set(cards.map(card => card.title)).size}건`, new Set(cards.map(card => card.title)).size === cards.length);
 add('문장', '본문 중복 0', new Set(cards.map(card => card.body)).size === cards.length ? '0' : `${cards.length - new Set(cards.map(card => card.body)).size}건`, new Set(cards.map(card => card.body)).size === cards.length);
-add('문장', '단어 접합·구두점 흔적 0', cards.filter(card => findWordJoinTrace(card.body) || findPunctDefect(card.body)).length, cards.every(card => !findWordJoinTrace(card.body) && !findPunctDefect(card.body)));
+// PR #88 2차 교차검수(하리 측, 2026-12-13) 권고: `tumbling past past her near shoulder` 같은
+// **인접 중복 단어**를 기존 구두점 지표에 함께 넣어, 사전 `detail`과 `placement`가 같은 단어로
+// 이어 붙는 결함이 다시 나오면 이 감사에서 바로 잡히게 한다(지표 수는 그대로).
+const ADJACENT_DUP = /\b([a-z]+)\s+\1\b/i;
+add('문장', '단어 접합·구두점·인접 중복 흔적 0', cards.filter(card => findWordJoinTrace(card.body) || findPunctDefect(card.body) || ADJACENT_DUP.test(card.body)).length, cards.every(card => !findWordJoinTrace(card.body) && !findPunctDefect(card.body) && !ADJACENT_DUP.test(card.body)));
 add('문장', 'v3 함정 어휘·일반 속옷·slip 어휘 0', cards.filter(card => V3_TRAP.test(card.body) || GENERAL_UNDERWEAR.test(card.body) || V3_SLIP.test(card.body)).length, cards.every(card => !V3_TRAP.test(card.body) && !GENERAL_UNDERWEAR.test(card.body) && !V3_SLIP.test(card.body)));
 
 // 같은 캐릭터 8단어 겹침 0쌍

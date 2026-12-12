@@ -1968,5 +1968,5 @@ PR #87(`v107` 칩 작은따옴표 핫픽스)이 `bdd7b88`로 머지된 뒤, PR #
 
 | 구분 | 지적 | 처리 |
 |---|---|---|
-| P3-1 | `KA-V108-HIMEKOB07` 6블록 `tumbling past past her near shoulder` — 장면 `detail`이 `past`로 끝나 소품 위치 `past her near shoulder`와 겹친 이중 어절 | 원작 의상 사전의 그 장면 `detail`을 `a torn heat shield turning end over end`로 고쳐 재생성. **v108 카드 1장의 6블록만** 바뀌고 나머지 143장·v102~v106 산출물은 바이트 동일(재생성 diff 2줄) |
+| P3-1 | `KA-V108-HIMEKOB07` 6블록 `tumbling past past her near shoulder` — 장면 `detail`이 `past`로 끝나 소품 위치 `past her near shoulder`와 겹친 이중 어절 | 원작 의상 사전의 그 장면 `detail`을 `a torn heat shield turning end over end`로 고쳐 재생성. **v108 카드 1장의 6블록만** 바뀌고 나머지 143장·v102~v106 산출물은 바이트 동일(재생성 diff 2줄). 재발 방지로 `audit-v108`·`audit-v109`의 기존 구두점 지표에 **인접 중복 단어 검사**를 합쳤다(지표 수 불변) |
 | P3-2 | §47-7·README의 `npm test 136개`(실측 137개) | 두 문서 모두 **137개**로 정정(이번 PR에서 v109 검사 3개가 붙어 현재 총계는 §48-6의 140개) |
