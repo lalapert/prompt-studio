@@ -133,7 +133,7 @@ add('사전', 'batch 1 항목 보존(6명)', Object.values(ORIGINAL_OUTFITS).fil
 const SCENE = card => card.body.split('\n\n').slice(3, 7).join(' ');
 const PEOPLE = /\b(child|children|wounded|quartet|crowd|choir|guests?|spectators?|soldiers?|sailors?|vendors?|bystanders?|hand to hand|customers?|team|squad|operators?)\b/i;
 const NEGATION = /\b(?:no|nothing|without|never|none|cannot|not)\b/i;
-const PROPS_IN_EXPRESSION = /\b(window|door|doorway|counter|wall|floor|table|lamp|glass|crowd|hands|wrist|cups?|coins?|map|screen)\b/i;
+const PROPS_IN_EXPRESSION = /\b(window|door|doorway|counter|wall|floor|table|lamp|glass|crowd|hands|wrist|cups?|coins?|map|screen|room|ceiling|sky|street)\b/i;
 add('금지', 'harness 어휘 0건(작성 4블록)', cards.filter(card => /harness/i.test(SCENE(card))).length, cards.every(card => !/harness/i.test(SCENE(card))));
 add('금지', '다른 인물 지시 0건(1girl, solo 정합)', cards.filter(card => PEOPLE.test(SCENE(card))).length, cards.every(card => !PEOPLE.test(SCENE(card))));
 add('금지', '시각 부정어 0건(no·without·never·nothing)', cards.filter(card => { const text = SCENE(card).replace(/non-explicit/g, ''); return NEGATION.test(text); }).length, cards.every(card => !NEGATION.test(SCENE(card).replace(/non-explicit/g, ''))));
@@ -168,7 +168,8 @@ add('금지', 'accent 소품 탈의·소실 서술 0건', ACCENT_CONFLICTS.lengt
 const VEILED_LABELS = new Set(Object.entries(OUTFITS)
   .filter(([key]) => /blindfold/i.test(IDENTITY[key]?.signature ?? ''))
   .map(([, outfit]) => outfit.ko));
-const EYES_SHOWN = /\beyes?\b[^.]*\b(open|wide|narrow|lidded|shut)\b/i;
+// PR #85 P3-6(2026-12-12): `eyes` 뒤 형용사만 보던 것을 형용사가 앞에 오는 어순(`her lidded eyes`)까지 본다.
+const EYES_SHOWN = /\beyes?\b[^.]*\b(open|wide|narrow|lidded|shut)\b|\b(open|wide|narrow|lidded|shut)\s+eyes?\b/i;
 const VEILED_EYE_CONFLICTS = cards.filter(card => {
   if (!VEILED_LABELS.has(card.tags[2])) return false;
   const face = card.body.split('\n\n')[4] ?? '';

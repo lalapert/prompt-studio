@@ -58,7 +58,7 @@ const MOUTHS_V105 = [
 ];
 const CHINS_V105 = [
   'lifts a touch', 'drops toward her collar', 'turns to one side',
-  'stays level with the room', 'tilts back a little', 'settles a shade lower',
+  'stays level with the frame', 'tilts back a little', 'settles a shade lower',
   'draws toward her throat', 'is carried high', 'leans into the light',
   'keeps a straight line', 'falls as she breathes out', 'rests low and easy',
   'swings to the left', 'sits with ease', 'rises on the inhale',
@@ -304,7 +304,7 @@ const ACCENTS = {
   himeno: ['the eyepatch', 'her eyepatch'],
   'burnice-white': ['the choker', 'her choker', 'the ash smudge'],
   changli: ['the feather', 'her feather', 'the pin'],
-  scathach: ['the chain', 'her chain', 'the guard']
+  scathach: ['the chain', 'her chain', 'the shoulder guard']
 };
 for (const task of tasks) {
   task.accentFor = index => take(ACCENTS[task.identityKey], index);
