@@ -40,7 +40,11 @@ const CARD_FILES = [
   // v106(2026-12-12): 5배치 인기 잔여 4명 + 스킨 보강 2명 144장도 같다.
   ['prompts-anime-v106.js', ['ANIME_V106_WORKS']],
   // v108(2026-12-12): 3차 1배치 인기·수요 상위 성인 6명 144장도 같다.
-  ['prompts-anime-v108.js', ['ANIME_V108_WORKS']]
+  ['prompts-anime-v108.js', ['ANIME_V108_WORKS']],
+  // v109(2026-12-13): 3차 2배치 성인 6명 144장도 같다(교차검수 P3 등록 누락 보완).
+  ['prompts-anime-v109.js', ['ANIME_V109_WORKS']],
+  // v110(2026-12-13): 3차 3배치 A3+B3 6명 144장도 같다.
+  ['prompts-anime-v110.js', ['ANIME_V110_WORKS']]
 ];
 
 const cards = [];

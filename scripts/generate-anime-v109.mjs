@@ -290,12 +290,16 @@ function settingSentence(task, index, attempt) {
   // (PR #88 교차검수 P3-1: 두 손을 든 자세에 'at her free hand'가 붙은 카드).
   let placement = scene.placement ?? take(PLACEMENTS_V109, salt);
   // 두 손을 이미 쓴 자세에 'at her free hand'를 붙이면 카드가 자기모순이 된다(PR #88 교차검수 P3-1).
-  // 장면이 placement를 지정하지 않은 경우에도 생성기가 마지막으로 피한다.
-  if (/\bboth hands\b/i.test(scene.pose) && /\bfree hand\b/i.test(placement)) placement = 'at her feet';
+  // 장면이 placement를 지정하지 않은 경우에도 생성기가 마지막으로 피한다. 손이 둘 다 찬 표현은
+  // `both hands`만이 아니라 `both palms`·`both fists`도 있으므로 세 가지를 모두 본다
+  // (v109 교차검수 P3-2: SHOREKEEPERB05 의상 블록 `both palms turned out` + 5블록 `at her free hand`).
+  if (/\bboth (?:hands|palms|fists)\b/i.test(`${scene.outfit} ${scene.pose}`) && /\bfree hand\b/i.test(placement)) placement = 'at her feet';
   const space = take(SPACES_V109, salt >>> 7);
   const variants = [
     `${capFirst(scene.setting)}. ${capFirst(scene.detail)}, ${placement}. ${capFirst(space)}.`,
-    `${capFirst(scene.setting)}, ${scene.detail} ${placement}. ${capFirst(space)}.`,
+    // 전치사 없이 시작하는 위치구(`a pace to her right`)는 쉼표 없이 붙으면 앞 명사구에 걸린다
+    // (v109 교차검수 P3-4: `set down in the sand a pace to her right` 4장 — §49-4 표의 번호).
+    `${capFirst(scene.setting)}, ${scene.detail}${/^a pace\b/.test(placement) ? ',' : ''} ${placement}. ${capFirst(space)}.`,
     `${capFirst(scene.setting)}. ${capFirst(scene.detail)}, ${placement}; ${space}.`
   ];
   return take(variants, salt >>> 13);

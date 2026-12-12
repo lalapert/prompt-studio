@@ -167,7 +167,10 @@ const SIGNATURE_PIECES = {
   '반디': ['black hairband'], '이블린': ['red ribbon'], '라피': ['chest strap'],
   // v109(3차 2배치) 6명 선등록 — v108 카드에 없는 라벨이라 이 감사 수치는 그대로다.
   '데히야': ['gold bands'], '무알라니': ['flower hair ornament'], '치샤': ['red cords'],
-  '파수인': ['blue butterflies'], '모더니아': ['faint red glow'], '수르트': ['dark curved horns']
+  '파수인': ['blue butterflies'], '모더니아': ['faint red glow'], '수르트': ['dark curved horns'],
+  // 3차 3배치(v110) 6명 선등록 — 두 감사가 같은 표를 쓴다.
+  '제이드': ['jade ring'], '에어리스': ['pink ribbon'], '에스데스': ['silver epaulettes'],
+  '스파클': ['white fox mask'], '푸리나': ['small top hat'], '아스트라 야오': ['feathered ornaments']
 };
 // PR #88 교차검수 P2-1(2026-12-12): 시그니처 검사가 `black hairband` 전체 문구만 찾아
 // `the hairband gone under the seal`(형용사 `black` 없음)을 통과시켰다. 보고서 §1-2 권고대로
@@ -214,7 +217,14 @@ const ACCENT_ANCHORS = {
   '치샤': { dna: ['red cords wrapped around both wrists'], allow: /\b(?:cords?|wrists?|knot)\b/ },
   '파수인': { dna: ['blue butterflies circling her shoulders'], allow: /\b(?:butterfl(?:y|ies)|wing|shoulders?|collarbone)\b/ },
   '모더니아': { dna: ['faint red glow at her collar'], allow: /\b(?:glow|collar|plates?|seam)\b/ },
-  '수르트': { dna: ['small dark curved horns above her hair'], allow: /\b(?:horns?|hairline|brow|temple)\b/ }
+  '수르트': { dna: ['small dark curved horns above her hair'], allow: /\b(?:horns?|hairline|brow|temple)\b/ },
+  // 3차 3배치(v110) 6명 선등록.
+  '제이드': { dna: ['jade ring on one finger'], allow: /\b(?:jade|ring|stone|gem|finger|knuckle)\b/ },
+  '에어리스': { dna: ['pink ribbon at the crown of her braid'], allow: /\b(?:ribbon|bow|braid|crown|brow|ear|hair)\b/ },
+  '에스데스': { dna: ['silver epaulettes at her shoulders'], allow: /\b(?:epaulettes?|shoulders?|braid|cuff|arm)\b/ },
+  '스파클': { dna: ['white fox mask pushed up on her head'], allow: /\b(?:mask|fox|head|brow|fringe|crown|hair)\b/ },
+  '푸리나': { dna: ['small top hat tilted on her head'], allow: /\b(?:hat|brim|crown|band|head|brow|fringe)\b/ },
+  '아스트라 야오': { dna: ['feathered ornaments pinned through her hair'], allow: /\b(?:feather(?:s|ed)?|ornaments?|pin|hair|ear|waves?)\b/ }
 };
 const LIGHT_VERB = /(?:The light catches|The brightest edge falls on|The highlight rests on|The glow settles on|A bright line runs along|The rim of it finds|The shine gathers at|The light pools on) (.+?)\./i;
 const accentDefects = [];
