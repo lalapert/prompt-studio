@@ -4,8 +4,10 @@
 // 이 감사는 v92 시점(기준 커밋 1d5d8f2)의 기대값에 묶여 있어, 그 뒤 배치가 카탈로그를
 // 키울 때마다 「v73 장면 고정표 0/673」·「카탈로그 총량」·「기존 카드 본문 변경」·「검수 자동화」
 // 지표가 구조적으로 실패합니다(PR #95 교차검수 P3-5: 25/30 이월, 기준값 노후).
-// v92 이후 규격은 audit-v102~audit-v116과 audit-kara-v100·audit-identity-v98이 맡으므로
+// v92 이후 규격은 audit-v102~audit-v117(각 배치 100/100)과 audit-identity-v98(정본 87/87)이 맡으므로
 // 이 파일은 **archive 표시**하고 기본 실행에서는 결과를 내지 않습니다(exit 0).
+// PR #97 교차검수 P3-2: supersededBy에 실제로 통과하지 않는 감사(audit-kara-v100 27/30 exit 1)를
+// 넣지 않습니다. 노후 감사(audit-kara-v91·v93·v95·v100·audit-v96-p2)는 별도 정비 대상입니다.
 // 과거 기준으로 다시 돌려볼 때만 `--force`(필요하면 `--base <commit>`)를 붙입니다.
 //
 //   node scripts/audit-kara-v92.mjs            # 30지표 JSON
@@ -33,8 +35,11 @@ if (!force) {
     audit: 'audit-kara-v92',
     archivedAt: '2026-12-14',
     reason: 'v92 시점 기준값(커밋 1d5d8f2)이 노후 — v73 장면 고정표·카탈로그 총량·기존 카드 본문 지표가 구조적으로 실패',
-    supersededBy: ['audit-kara-v100', 'audit-identity-v98', 'audit-v102~audit-v116'],
-    run: 'ARCHIVED — 결과를 보려면 --force (예: node scripts/audit-kara-v92.mjs --force --base eecab26)'
+    supersededBy: ['audit-identity-v98', 'audit-v102', 'audit-v103', 'audit-v104', 'audit-v105', 'audit-v106',
+      'audit-v108', 'audit-v109', 'audit-v110', 'audit-v111', 'audit-v112', 'audit-v113', 'audit-v114', 'audit-v115',
+      'audit-v116', 'audit-v117'],
+    staleAudits: ['audit-kara-v91 (22/30)', 'audit-kara-v93 (25/30)', 'audit-kara-v95 (26/30)', 'audit-kara-v100 (27/30)', 'audit-v96-p2 (exit 1)'],
+    run: 'ARCHIVED — 결과를 보려면 --force (예: node scripts/audit-kara-v92.mjs --force --base 1811ec5)'
   }, null, 2));
   process.exit(0);
 }

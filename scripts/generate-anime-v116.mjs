@@ -71,7 +71,7 @@ const MOUTHS_V116 = [
   'opens and closes once', 'widens a fraction', 'stays level and small',
   'curves at the near corner', 'presses out a slow sigh', 'hardens for a heartbeat',
   'loosens by a degree', 'turns down and holds', 'catches on a word',
-  'keeps a flat calm', 'tightens with a wince', 'spreads into a open smile',
+  'keeps a flat calm', 'tightens with a wince', 'spreads into an open smile',
   'gathers into a pout', 'stays closed and steady', 'lifts into a question',
   'curves at the centre', 'holds a nervous line', 'settles into a smirk',
   'opens on a held note', 'trembles and firms', 'drops at one edge',
@@ -552,10 +552,11 @@ const toLiteral = value => JSON.stringify(value, null, 2).replace(/"([A-Za-z_][A
 const blocksOf = list => list.map(([title, anime]) => `  {\n    title: ${JSON.stringify(title)},\n    anime: ${toLiteral(anime)}\n  }`).join(',\n');
 
 const total = tasks.reduce((sum, task) => sum + task.cards.length, 0);
-const file = `// 카라 애니메(v115) 원작 의상·공식 스킨·전투씬 카탈로그 — scripts/generate-anime-v116.mjs 가 생성한다. 직접 고치지 말 것.
-// 세린 부장 전달(2026-12-13): 설계안 3차 로드맵(잔여 57명) 8배치 — 캐릭터 6명 × 24장 = ${total}장.
-// 블루 아카이브 A형 6명(호시노·시로코·아리스·미카·아스나(블루 아카이브)·토키).
-// 전원 A 16+8(전투 48장). 의상은 scripts/data/original-outfits.mjs의 원작 복장 사전 중 batch 13에서만 뽑는다.
+const file = `// 카라 애니메(v116) 원작 의상·공식 스킨·전투씬 카탈로그 — scripts/generate-anime-v116.mjs 가 생성한다. 직접 고치지 말 것.
+// 세린 부장 전달(2026-12-13): 설계안 3차 로드맵(잔여 57명) 9배치 — 캐릭터 6명 × 24장 = ${total}장.
+// 리오(블루 아카이브, A 16+8) · 유우카(블루 아카이브)·바이올렛(바이올렛 에버가든)·고토 히토리(봇치 더 록!)·
+// 마오마오(약사의 혼잣말)·아카네(최애의 아이) C형 24장씩. 전투 8장.
+// 의상은 scripts/data/original-outfits.mjs의 원작 복장 사전 중 batch 14에서만 뽑는다.
 // 카드 본문은 빈 줄(\\n\\n) 8블록이다.
 
 const ANIME_V116_WORKS = [
