@@ -38,7 +38,9 @@ if (!force) {
     supersededBy: ['audit-identity-v98', 'audit-v102', 'audit-v103', 'audit-v104', 'audit-v105', 'audit-v106',
       'audit-v108', 'audit-v109', 'audit-v110', 'audit-v111', 'audit-v112', 'audit-v113', 'audit-v114', 'audit-v115',
       'audit-v116', 'audit-v117'],
-    staleAudits: ['audit-kara-v91 (22/30)', 'audit-kara-v93 (25/30)', 'audit-kara-v95 (26/30)', 'audit-kara-v100 (27/30)', 'audit-v96-p2 (exit 1)'],
+    // PR #98 교차검수 P3-1: `audit-kara-v100`은 클린 트리에서 30/30 exit 0로 통과한다.
+    // 27/30은 `src/prompts-anime-v93.js`가 생성기 산출물 상태(드리프트)일 때만 재현되는 값이라 노후 감사 목록에서 뺀다.
+    staleAudits: ['audit-kara-v91 (22/30)', 'audit-kara-v93 (25/30)', 'audit-kara-v95 (26/30)', 'audit-v96-p2 (exit 1)'],
     run: 'ARCHIVED — 결과를 보려면 --force (예: node scripts/audit-kara-v92.mjs --force --base 1811ec5)'
   }, null, 2));
   process.exit(0);

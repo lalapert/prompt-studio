@@ -18,6 +18,7 @@ import {
 } from './data/anime-v73-scenes.mjs';
 import { IDENTITY, dnaSentence, guardSentence } from './data/anime-identity.mjs';
 import { findWordJoinTrace, findPunctDefect } from './lib/wording.mjs';
+import { planeClassOf, angleClassOf, ALLOWED_PLANES, ANGLES_FOR_PLANE } from './lib/camera-pair.mjs';
 import { ORIGINAL_OUTFITS } from './data/original-outfits.mjs';
 
 const root = new URL('../', import.meta.url);
@@ -206,7 +207,15 @@ function cameraSentence(task, index, attempt) {
   const plane = take(task.outfit.looks[index].planes, salt);
   const distance = take(DISTANCES, salt >>> 3);
   const anglePool = ANGLES.filter(item => !item.phrase.endsWith(' on'));
-  const angle = take(anglePool, salt >>> 7);
+  let angle = take(anglePool, salt >>> 7);
+  // PR #98 교차검수 P3-5: 앵글 높이와 근거 면 높이가 어긋나면 한 문장이 카메라 높이를 두 번 다르게 말한다.
+  // v115~v117과 같은 짝 규칙(`scripts/lib/camera-pair.mjs`)으로 근거 면 등급에 맞는 앵글만 남긴다.
+  // 어긋나지 않는 카드는 문장이 바뀌지 않는다(재생성 시 무변경).
+  const planeLevel = planeClassOf(plane);
+  if (!ALLOWED_PLANES[angleClassOf(angle.phrase)].includes(planeLevel)) {
+    const fitPool = anglePool.filter(item => ANGLES_FOR_PLANE[planeLevel].includes(angleClassOf(item.phrase)));
+    if (fitPool.length) angle = take(fitPool, salt >>> 17);
+  }
   const lens = take(LENSES, salt >>> 11);
   const lensText = `${lens === 85 ? 'an' : 'a'} ${lens}mm lens`;
   const top = take(CROP_TOP, salt >>> 13);
