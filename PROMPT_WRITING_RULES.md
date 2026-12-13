@@ -2610,7 +2610,7 @@ PR #98(v117) 교차검수 **99.0/100 PASS**가 남긴 P3 6건을 한 PR로 닫�
 
 ### 57-2. P3-2 — 여백 문장 미완결 `The top of the frame keeps.`
 
-- 두 풀 항목(`the top of the frame keeps` · `the open band keeps`)이 동사 목적어 없이 끝나 문장이 미완결이었습니다. **v116 13장 · v117 5장**을 완결형으로 바꿨습니다(`The top edge stays clear.` · `The open band stays clear.`).
+- 두 풀 항목(`the top of the frame keeps` · `the open band keeps`)이 동사 목적어 없이 끝나 문장이 미완결이었습니다. **v116 13장 · v117 7장**(문장 20곳, `KA-V117-MITSURIO24`는 의상과 함께)을 완결형으로 바꿨습니다(`The top edge stays clear.` · `The open band stays clear.`).
 - **풀이 아니라 출력 단계에서 고칩니다** — 두 문장은 중복 회피 검사의 입력이라, 풀을 직접 고치면 뒤 카드의 회피 결과까지 흔들려 v116 **9장이 통째로 재조립**됐습니다(실측). 생성·검사가 끝난 뒤 동사만 치환하므로 나머지 카드는 바이트 동일입니다.
 - 대체 문구를 `the top of the frame stays open`(8단어)로 두면 같은 캐릭터 카드끼리 **8단어 겹침**이 생겨(실측 3~10쌍) 감사가 실패합니다. 뒤 문장과 겹치지 않도록 5단어 문구로 닫았습니다.
 
