@@ -1109,7 +1109,7 @@ export const MINOR_KEYS = new Set([
   'mikasa-ackerman', 'hoshino', 'asuma-toki', 'misono-mika', 'hayase-yuuka', 'shiroko', 'aris',
   'tsukatsuki-rio', 'asuna', 'gotoh-hitori', 'nishikigi-chisato', 'maomao', 'zen-in-maki',
   'kugisaki-nobara', 'niijima-makoto', 'fern', 'frieren', 'artoria-pendragon', 'kitagawa-marin',
-  'hu-tao', 'power', 'reze', 'ellen-joe', 'zero-two'
+  'hu-tao', 'power', 'reze', 'ellen-joe', 'zero-two', 'asuna-sao'
 ]);
 
 /**
