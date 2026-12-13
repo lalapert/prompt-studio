@@ -36,6 +36,7 @@ const assets = [
   ['prompts-anime-v110.js', readFileSync(new URL('src/prompts-anime-v110.js', root))],
   ['prompts-anime-v111.js', readFileSync(new URL('src/prompts-anime-v111.js', root))],
   ['prompts-anime-v112.js', readFileSync(new URL('src/prompts-anime-v112.js', root))],
+  ['prompts-anime-v113.js', readFileSync(new URL('src/prompts-anime-v113.js', root))],
   ['prompts-oc-v76.js', readFileSync(new URL('src/prompts-oc-v76.js', root))],
   ['prompts-comic.js', readFileSync(new URL('src/prompts-comic.js', root))],
   ['prompts-format.js', readFileSync(new URL('src/prompts-format.js', root))],
