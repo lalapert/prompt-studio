@@ -1158,12 +1158,32 @@ export function dnaSentence(entry) {
 }
 
 /**
+ * 시그니처 소품 이름의 수(단수·복수) — 가드 문장의 주어-동사 일치에 쓴다.
+ * PR #91 교차검수 P3-1: `${signature} is her own signature piece` 템플릿이 복수 소품
+ * (`the wolf ears on top of her head`)을 받으면 `is`가 어긋나 비문이 됐다(12명 288장).
+ * 서두의 `with`·전치사 앞 명사를 주어로 보고, `and`로 두 물건을 이으면 복수로 본다.
+ */
+const SIGNATURE_BOUNDARIES = ['with', 'on', 'at', 'in', 'across', 'near', 'against', 'beside', 'under', 'over',
+  'from', 'past', 'by', 'through', 'above', 'around', 'behind', 'of'];
+export function signatureIsPlural(signature) {
+  const phrase = String(signature).replace(/^(the|a|an)\s+/i, '').toLowerCase();
+  if (/ and /.test(phrase)) return true;
+  const words = phrase.replace(/[^a-z' -]/g, ' ').split(/\s+/).filter(Boolean);
+  const cut = words.findIndex((word, index) => index > 0 && SIGNATURE_BOUNDARIES.includes(word));
+  const head = cut > 0 ? words[cut - 1] : words[words.length - 1];
+  return /[^s]s$/.test(head);
+}
+
+/**
  * 아이덴티티 가드 블록 — 카드마다 같은 문장으로 붙는다.
  *   ① 체형 ② 시그니처 소품 ③ 시그니처 3색 ④ 1.2:: 핵심 식별 3요소:: 가드
  * 넷 다 긍정 묘사다. 부정어(`no …`)는 쓰지 않는다(Krea2는 네거티브를 그린다).
  */
 export function guardSentence(entry) {
-  return `${cap(entry.figure)}. ${cap(entry.signature)} is her own signature piece on every card. ` +
+  const piece = signatureIsPlural(entry.signature)
+    ? `${cap(entry.signature)} are her own signature pieces on every card. ` 
+    : `${cap(entry.signature)} is her own signature piece on every card. `;
+  return `${cap(entry.figure)}. ${piece}` +
     `She is ${entry.en} from ${entry.work}. ` +
     `Her palette stays ${entry.palette[0]}, ${entry.palette[1]} and ${entry.palette[2]}. ` +
     `1.2::${entry.lock} stay exactly the same::`;

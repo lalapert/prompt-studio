@@ -38,7 +38,13 @@ circle ring head board trolley stand bar rack sill threshold asphalt plank plank
 fireplace hearth windowsill ceiling stairs
 table tables crate crates chair chairs window windows counter counters door doors desk desks altar altars`.split(/\s+/);
 
-export const DETAIL_PROP_STOP = new Set([...FUNCTION_WORDS, ...ADJ_VERB_WORDS, ...PLACE_WORDS]);
+// 색·재질 — 같은 옷과 소품을 말해도 소품 중복은 아니다(교차검수 P3-4/5의 의상↔detail 검사용).
+const COLOUR_MATERIAL_WORDS = `white ivory cream grey gray silver black gold golden pale bone brown chestnut copper
+blonde red crimson scarlet green emerald blue navy azure teal cyan violet purple pink rose magenta amber yellow
+orange rust olive wool cotton linen leather silk satin velvet denim knit knitted lace fur metal brass iron steel
+wood wooden glass dark deep light bright`.split(/\s+/);
+
+export const DETAIL_PROP_STOP = new Set([...FUNCTION_WORDS, ...ADJ_VERB_WORDS, ...PLACE_WORDS, ...COLOUR_MATERIAL_WORDS]);
 
 const contentNouns = text => [...new Set(words(text).filter(word => !DETAIL_PROP_STOP.has(word)))];
 
@@ -56,3 +62,19 @@ export function detailPropOverlap(look) {
 }
 
 export { contentNouns as detailPropNouns };
+
+/**
+ * `outfit`(3블록 의상 문장)의 내용 명사 중 `detail`(배경 소품)과 겹치는 것을 돌려준다.
+ * PR #91 교차검수 P3-4/5: `a wide brimmed hat in her hand` + 배경 `a straw hat set down on a post`,
+ * `a black pack` + `a travel pack set down against the rock`처럼 **같은 물건이 두 번** 그려지는 결함.
+ * v111의 prop-words는 포즈↔detail만 대조해 이 형태가 범위 밖이었다.
+ * @param {{outfit?: string, detail?: string}} look 사전 장면
+ * @returns {string[]} 의상↔detail 중복 소품 명사
+ */
+export function outfitPropOverlap(look) {
+  const detailWords = new Set(contentNouns(look?.detail ?? ''));
+  return contentNouns(look?.outfit ?? '').filter(word =>
+    detailWords.has(word) || detailWords.has(`${word}s`) || detailWords.has(word.replace(/s$/, '')) ||
+    detailWords.has(`${word}es`) || detailWords.has(word.replace(/es$/, ''))
+  );
+}

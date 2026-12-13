@@ -282,18 +282,25 @@ function expressionSentence(task, index, attempt) {
   return { text: take(variants, salt >>> 13), mouthIndex };
 }
 
-function settingSentence(task, index, attempt) {
+function settingSentence(task, index, attempt, shot) {
   const scene = task.outfit.looks[index];
   const salt = hashOf(`set|${task.outfit.prefix}|${index}|${attempt}`);
   // 장면이 자세와 맞지 않는 소품 위치 어휘를 물리치도록 `placement`를 직접 줄 수 있다
   // (PR #88 교차검수 P3-1: 두 손을 든 자세에 'at her free hand'가 붙은 카드).
   let placement = scene.placement ?? take(PLACEMENTS_V111, salt);
+  // 상반신 크롭에서 소품을 발·무릎 높이에 두면 그 부위가 화면 밖이라 지시가 어긋난다
+  // (PR #91 교차검수 P3-2: `by her rear foot` 2장). 생성기가 크롭에서 발·무릎 위치구를 뺀다.
+  const LOWER_BODY = /\b(?:foot|feet|knee|knees|boots?|shoes?|toes|heels|ankles?)\b/i;
   // 두 손을 이미 쓴 자세에 'at her free hand'를 붙이면 카드가 자기모순이 된다(PR #88 교차검수 P3-1).
   // 장면이 placement를 지정하지 않은 경우에도 생성기가 마지막으로 피한다. 손이 둘 다 찬 표현은
   // `both hands`만이 아니라 `both palms`·`both fists`도 있으므로 세 가지를 모두 본다
   // (v110 교차검수 P3-2: SHOREKEEPERB05 의상 블록 `both palms turned out` + 5블록 `at her free hand`).
   // 대체 위치는 `at her side`를 쓴다. `at her feet`로 돌리면 카운터·책상 위 소품이 발밑에 있는 것으로
   // 읽혀 소품이 놓인 면과 어긋난다(v110 교차검수 P3-3: `A ribbon spool left on the counter, at her feet`).
+  if (shot === 'upper' && LOWER_BODY.test(placement)) {
+    const upperPool = PLACEMENTS_V111.filter(item => !LOWER_BODY.test(item));
+    placement = scene.placement && !LOWER_BODY.test(scene.placement) ? scene.placement : take(upperPool, salt);
+  }
   if (/\bboth (?:hands|palms|fists)\b/i.test(`${scene.outfit} ${scene.pose}`) && /\bfree hand\b/i.test(placement)) placement = 'at her side';
   const space = take(SPACES_V111, salt >>> 7);
   const variants = [
@@ -355,7 +362,7 @@ const ACCENTS = {
   texas: ['the grey wolf ears on her head', 'the wolf ear above her fringe', 'the grey ears at her crown',
     'the soft ear at the top of her head', 'the grey wolf ear above her brow', 'the pointed ear in her black hair'],
   wiz: ['the silver brooch at her collar', 'the brooch above her collar line', 'the silver pin at her throat',
-    'the small brooch at her collar edge', 'the silver clasp above her breast', 'the brooch at her neckline'],
+    'the small brooch at her collar edge', 'the silver clasp at her collar edge', 'the brooch at her neckline'],
   darkness: ['the black hair ribbon at her crown', 'the ribbon above her brow', 'the black ribbon in her ponytail',
     'the ribbon band at the crown of her head', 'the black tie above her ear', 'the ribbon at her high ponytail'],
   aqua: ['the white loop ornament at her crown', 'the loop above her fringe', 'the white ring in her blue hair',
@@ -385,7 +392,7 @@ function compose(task, index, attempt) {
     // (PR #90 교차검수 P2-1). 데이터가 아니라 생성기에서 마침표를 보장해 다음 배치 실수까지 막는다.
     `${capFirst(scene.outfit.replace(/\.$/, ''))}. ${capFirst(scene.pose)}`,
     expression.text,
-    settingSentence(task, index, attempt),
+    settingSentence(task, index, attempt, camera.shot),
     lighting.text,
     TAIL
   ];
