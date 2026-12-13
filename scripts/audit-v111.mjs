@@ -279,6 +279,22 @@ const upperGroundHits = cards.filter(card => {
 });
 add('정합', '상반신 크롭 카메라 높이 근거 ≠ 지면·발밑', upperGroundHits.length ? upperGroundHits.map(card => card.id).join(', ') : `0건(${cards.filter(card => card.shot === 'upper').length}장)`, upperGroundHits.length === 0);
 
+// P3-7(PR #92 교차검수 P2-1): 머리를 가린 복장(모자·후드 up)인데 빛이 머리 소품에 맺히면
+// 같은 카드 안에서 서로 어긋난다(`TEXASO04` 모자 + `the pointed ear in her black hair`,
+// `AQUAO13` 후드 up + `the white ring in her blue hair`). 두 장면은 사전에서 장면별
+// `accent`로 닫았고, 감사는 머리 가림 카드 전부를 다시 본다(후드 내린 차림은 대상 아님).
+// 모자·후드는 '쓴' 경우만 센다 — `hat in her hand`(FAYEO10)·`helmet collar`(FAYEO04)는 머리를 가리지 않는다.
+const HEAD_COVER = /\b(?:cap|hat|helmet|veil)\b(?!\s+collar)|\bhood up\b/i;
+const HEAD_COVER_HELD = /\b(?:cap|hat|helmet|veil)\b[^.]*\bin (?:her|one|the) hand\b/i;
+const HEAD_PART = /\b(?:ears?|hair|brow|fringe|crown|head|twintails?|ponytail|pigtail|ribbons?|headband|loop|ornament|ring)\b/i;
+const coversHead = card => {
+  const outfit = card.body.split('\n\n')[3] ?? '';
+  return HEAD_COVER.test(outfit) && !HEAD_COVER_HELD.test(outfit);
+};
+const coveredCards = cards.filter(coversHead);
+const headAccentHits = coveredCards.filter(card => HEAD_PART.test((card.body.split('\n\n')[6] ?? '').match(LIGHT_VERB)?.[1] ?? ''));
+add('정합', '머리 가림 복장 ↔ 머리 소품 조명 0건 (P3-7)', headAccentHits.length ? headAccentHits.map(card => card.id).join(', ') : `0건(머리 가림 ${coveredCards.length}장)`, headAccentHits.length === 0);
+
 // 팔레트: 의상 블록(3블록) 색 단어를 정본 팔레트(anime-identity.mjs) + 중성색 안에서만 센다.
 const NEUTRAL_COLORS = new Set(['white', 'ivory', 'cream', 'grey', 'gray', 'silver', 'black', 'gold', 'golden', 'pale', 'bone', 'brown', 'chestnut', 'copper', 'blonde']);
 const SATURATED = /\b(red|crimson|scarlet|green|emerald|blue|navy|azure|teal|cyan|violet|purple|pink|rose|magenta|amber|yellow|orange|rust|olive)\b/gi;
