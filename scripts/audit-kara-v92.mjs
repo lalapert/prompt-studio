@@ -1,5 +1,13 @@
 // 카라 애니메 v92 자체 평가 30지표 — 2026-12-10.
 //
+// ── ARCHIVED (2026-12-14, 핫픽스 PR) ──────────────────────────────────────────
+// 이 감사는 v92 시점(기준 커밋 1d5d8f2)의 기대값에 묶여 있어, 그 뒤 배치가 카탈로그를
+// 키울 때마다 「v73 장면 고정표 0/673」·「카탈로그 총량」·「기존 카드 본문 변경」·「검수 자동화」
+// 지표가 구조적으로 실패합니다(PR #95 교차검수 P3-5: 25/30 이월, 기준값 노후).
+// v92 이후 규격은 audit-v102~audit-v116과 audit-kara-v100·audit-identity-v98이 맡으므로
+// 이 파일은 **archive 표시**하고 기본 실행에서는 결과를 내지 않습니다(exit 0).
+// 과거 기준으로 다시 돌려볼 때만 `--force`(필요하면 `--base <commit>`)를 붙입니다.
+//
 //   node scripts/audit-kara-v92.mjs            # 30지표 JSON
 //   node scripts/audit-kara-v92.mjs --md       # 마크다운 표
 //   node scripts/audit-kara-v92.mjs --skip-run # 검수 자동화(30번) 실행 생략
@@ -18,6 +26,18 @@ const root = new URL('../', import.meta.url);
 const read = file => readFileSync(new URL(file, root), 'utf8');
 const load = (source, names) => new Function(`${source}; return { ${names.join(', ')} };`)();
 const args = process.argv.slice(2);
+const force = args.includes('--force');
+if (!force) {
+  console.log(JSON.stringify({
+    archived: true,
+    audit: 'audit-kara-v92',
+    archivedAt: '2026-12-14',
+    reason: 'v92 시점 기준값(커밋 1d5d8f2)이 노후 — v73 장면 고정표·카탈로그 총량·기존 카드 본문 지표가 구조적으로 실패',
+    supersededBy: ['audit-kara-v100', 'audit-identity-v98', 'audit-v102~audit-v116'],
+    run: 'ARCHIVED — 결과를 보려면 --force (예: node scripts/audit-kara-v92.mjs --force --base eecab26)'
+  }, null, 2));
+  process.exit(0);
+}
 const baseIndex = args.indexOf('--base');
 const BASE = baseIndex >= 0 ? args[baseIndex + 1] : (process.env.AUDIT_BASE || '1d5d8f2');
 const skipRun = args.includes('--skip-run');
