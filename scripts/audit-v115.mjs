@@ -17,6 +17,7 @@ import { ORIGINAL_OUTFITS } from './data/original-outfits.mjs';
 import { V3_TRAP, GENERAL_UNDERWEAR, V3_SLIP, ADULT_GENITAL_FORBIDDEN } from './invariants.mjs';
 import { findWordJoinTrace, findPunctDefect } from './lib/wording.mjs';
 import { detailPropOverlap, outfitPropOverlap } from './lib/prop-words.mjs';
+import { cameraPairDefect } from './lib/camera-pair.mjs';
 
 const root = new URL('../', import.meta.url);
 const read = file => readFileSync(new URL(file, root), 'utf8');
@@ -65,11 +66,12 @@ const v110 = load('src/prompts-anime-v110.js', ['ANIME_V110_WORKS']);
 const v111 = load('src/prompts-anime-v111.js', ['ANIME_V111_WORKS']);
 const v112 = load('src/prompts-anime-v112.js', ['ANIME_V112_WORKS']);
 const v113 = load('src/prompts-anime-v113.js', ['ANIME_V113_WORKS']);
+const v114 = load('src/prompts-anime-v114.js', ['ANIME_V114_WORKS']);
 const { WORK_INDEX, characterKeyOfCard } = load('src/work-index.js', ['WORK_INDEX', 'characterKeyOfCard']);
 
 const existingByWork = new Map();
 const addWorks = works => { for (const work of works) { if (!existingByWork.has(work.title)) existingByWork.set(work.title, []); existingByWork.get(work.title).push(...(work.anime ?? [])); } };
-addWorks(prompts.WORK_CATALOG); addWorks(adult.ADULT_WORK_CATALOG);
+addWorks(prompts.WORK_CATALOG); addWorks(adult.ADULT_WORK_CATALOG); addWorks(v114.ANIME_V114_WORKS);
 for (const bundle of [v73, v75, v92, v93, v94, v95, v96, v102, v103, v104, v105, v106, v108, v109, v110, v111, v112, v113]) {
   for (const works of Object.values(bundle)) if (Array.isArray(works)) addWorks(works);
 }
@@ -96,7 +98,13 @@ add('수량', '캐릭터 6명 × 24장', PLAN.map(([label]) => `${label}:${byLab
 add('수량', '작품 1개(블루 아카이브)', v115.ANIME_V115_WORKS.map(work => work.title).join(' · '), v115.ANIME_V115_WORKS.length === 1 && v115.ANIME_V115_WORKS[0].title === '블루 아카이브');
 add('배치', 'A형 6명 16+8', PLAN.map(([label]) => { const own = byLabel(label); return `${label}:${own.filter(card => !card.tags.includes('전투')).length}/${own.filter(card => card.tags.includes('전투')).length}`; }).join(' '), PLAN.every(([label, , original, battle]) => { const own = byLabel(label); return own.filter(card => !card.tags.includes('전투')).length === original && own.filter(card => card.tags.includes('전투')).length === battle; }));
 add('배치', '전투 카드 48장(48/144)', cards.filter(card => card.tags.includes('전투')).length, cards.filter(card => card.tags.includes('전투')).length === 48);
-add('배치', '전투 총계 607 → 655장', 607 + 48, 607 + 48 === 655);
+// PR #95 교차검수 P3-2: 총계를 산수 상수(`607 + 48`)로 통과시키지 않고 카탈로그에서 센다.
+// 이전 배치 카탈로그(v115 제외: 기본·성인·v73~v114)의 전투 태그를 직접 세고, v115 48장을 더한다.
+const isBattleCard = card => (card.tags ?? []).includes('전투');
+const priorBattle = [...existingByWork.values()].reduce((sum, list) => sum + list.filter(isBattleCard).length, 0);
+const batchBattle = cards.filter(isBattleCard).length;
+const catalogBattle = [...existingByWork.values()].reduce((sum, list) => sum + list.filter(isBattleCard).length, 0) + batchBattle;
+add('배치', '전투 총계 = 이전 카탈로그 실측 + v115 48장', `${priorBattle} + ${batchBattle} = ${catalogBattle}`, priorBattle === 607 && batchBattle === 48 && catalogBattle === 655);
 
 // 카드 → 사전 장면(같은 캐릭터·같은 전투 구분의 순서). 문장 경계·소품 중복·팔레트·accent 검사에 쓴다.
 const LOOK_ORDER = new Map();
@@ -333,6 +341,11 @@ add('정합', '상반신 크롭 소품 위치 ≠ 발·무릎 높이 (P3-2)', up
 // v102~v114에 이 규칙이 없어 73장(v114 11장)이 근거 면과 앵글 높이를 다르게 말했다.
 const upperAngleHits = cards.filter(card => card.shot === 'upper' && /\bfrom the floor\b|\bfrom knee height\b/i.test(card.body.split('\n\n')[1] ?? ''));
 add('정합', '상반신 크롭 앵글 ≠ 지면·무릎 높이 (P3-7-1)', upperAngleHits.length ? upperAngleHits.map(card => card.id).join(', ') : `0건(${cards.filter(card => card.shot === 'upper').length}장)`, upperAngleHits.length === 0);
+// PR #95 교차검수 P3-1: 상반신만 보던 앵글↔근거 면 지표를 **전신까지** 넓힌다.
+// 앵글이 지면·무릎·허리라고 했는데 근거 면이 어깨·가슴(또는 그 위)이면 한 문장이 카메라 높이를
+// 두 번 다르게 말한다. `scripts/lib/camera-pair.mjs`의 같은 함수를 생성기·감사가 함께 쓴다.
+const pairHits = cards.map(card => [card.id, cameraPairDefect(card.body.split('\n\n')[1] ?? '')]).filter(([, defect]) => defect);
+add('정합', '앵글 높이 ↔ 근거 면 높이 짝 위반 0건(전신 포함, P3-1)', pairHits.length ? pairHits.slice(0, 8).map(([id, defect]) => `${id}:${defect}`).join(', ') : `0건(${cards.length}장)`, pairHits.length === 0);
 
 // 팔레트: 의상 블록(3블록) 색 단어를 정본 팔레트(anime-identity.mjs) + 중성색 안에서만 센다.
 const NEUTRAL_COLORS = new Set(['white', 'ivory', 'cream', 'grey', 'gray', 'silver', 'black', 'gold', 'golden', 'pale', 'bone', 'brown', 'chestnut', 'copper', 'blonde']);

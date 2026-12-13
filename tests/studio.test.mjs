@@ -182,7 +182,7 @@ test('Pages 하위 경로에서 스타일과 전 캐릭터 목록을 불러온�
     nodes => nodes.map(node => node.getAttribute('src') ?? node.getAttribute('href'))
   );
   assert.deepEqual(assets.map(name => name.replace(/\.[a-f0-9]{12}(?=\.)/, '.hash')), [
-    './styles.hash.css', './prompts.hash.js', './prompts-adult.hash.js', './prompts-wallpaper.hash.js', './prompts-upload.hash.js', './prompts-anime-v73.hash.js', './prompts-anime-v75.hash.js', './prompts-anime-v92.hash.js', './prompts-anime-v93.hash.js', './prompts-anime-v94.hash.js', './prompts-anime-v95.hash.js', './prompts-anime-v96.hash.js', './prompts-anime-v102.hash.js', './prompts-anime-v103.hash.js', './prompts-anime-v104.hash.js', './prompts-anime-v105.hash.js', './prompts-anime-v106.hash.js', './prompts-anime-v108.hash.js', './prompts-anime-v109.hash.js', './prompts-anime-v110.hash.js', './prompts-anime-v111.hash.js', './prompts-anime-v112.hash.js', './prompts-anime-v113.hash.js', './prompts-anime-v114.hash.js', './prompts-anime-v115.hash.js', './prompts-oc-v76.hash.js', './prompts-comic.hash.js', './prompts-format.hash.js', './work-index.hash.js', './studio-reference.hash.js', './app.hash.js'
+    './styles.hash.css', './prompts.hash.js', './prompts-adult.hash.js', './prompts-wallpaper.hash.js', './prompts-upload.hash.js', './prompts-anime-v73.hash.js', './prompts-anime-v75.hash.js', './prompts-anime-v92.hash.js', './prompts-anime-v93.hash.js', './prompts-anime-v94.hash.js', './prompts-anime-v95.hash.js', './prompts-anime-v96.hash.js', './prompts-anime-v102.hash.js', './prompts-anime-v103.hash.js', './prompts-anime-v104.hash.js', './prompts-anime-v105.hash.js', './prompts-anime-v106.hash.js', './prompts-anime-v108.hash.js', './prompts-anime-v109.hash.js', './prompts-anime-v110.hash.js', './prompts-anime-v111.hash.js', './prompts-anime-v112.hash.js', './prompts-anime-v113.hash.js', './prompts-anime-v114.hash.js', './prompts-anime-v115.hash.js', './prompts-anime-v116.hash.js', './prompts-oc-v76.hash.js', './prompts-comic.hash.js', './prompts-format.hash.js', './work-index.hash.js', './studio-reference.hash.js', './app.hash.js'
   ]);
   assert.equal(await page.locator('#prompt-grid').evaluate(el => getComputedStyle(el).display), 'grid');
   assert.equal(await page.locator('#add-prompt-modal').isVisible(), false);
@@ -6866,8 +6866,9 @@ test('v92 원작 재현 — 카라 애니메 화면에서 호시노 원작 카�
   const pill = page.locator('#filter-pills').getByRole('button', { name: /^원작 재현/ });
   assert.equal(await pill.count(), 1, '원작 재현 필터 알약');
   await pill.click();
-  // v115(2026-12-13): 블루 아카이브 6명 144장(전투 48장 포함)이 모두 `원작 재현` 태그라 38 → 182컷.
-  assert.equal(await page.locator('#prompt-grid article').count(), 182, '원작 재현 182컷(v92 28 + v93 10 + v115 144)');
+  // v116(2026-12-14): 블루 아카이브 안에서는 v115 144장 + 리오 원작 16장이 더해 182 → 198컷이지만,
+  // v93 아스나(블루 아카이브) 20장도 원작 재현 태그라 화면 합계는 222컷이다.
+  assert.equal(await page.locator('#prompt-grid article').count(), 222, '원작 재현 222컷(블루 아카이브 v92 28 + v93 30 + v115 144 + v116 리오 16 + 기타 4)');
 
   const original = card(page, 'KA-V92-HOSHINOG01');
   assert.equal(await original.count(), 1);
@@ -6981,13 +6982,13 @@ test('작품 도감 — 작품별 그룹·캐릭터/장면 필터·LoRA 배지�
   assert.equal(await page.locator('#work-browser').isVisible(), true, '작품 도감 패널');
   assert.equal(await page.locator('[data-work-card]').count(), 31, '작품 카드 31개(Others 포함)');
   // v96 보완(P2-5): 헤더 집계가 도감의 `Others` 13컷을 빼고 1,826으로 세고 있었다.
-  assert.match(await page.locator('#work-browser-stat').innerText(), /30작품 · 87캐릭터 · 3711컷 \(Others 13컷 포함\)/);
+  assert.match(await page.locator('#work-browser-stat').innerText(), /30작품 · 87캐릭터 · 3855컷 \(Others 13컷 포함\)/);
 
   await page.locator('[data-work-card="work:블루 아카이브"]').click();
   assert.equal(await page.locator('#active-section-title').innerText(), '블루 아카이브');
   const chips = await page.locator('[data-char-chip]').allInnerTexts();
   // v115(2026-12-13): 블루 아카이브 6명이 각 24장을 더해 전체 191 → 335컷, 캐릭터 칩도 24씩 늘었다.
-  assert.deepEqual(chips, ['전체 캐릭터 (335)', '시로코 (59)', '호시노 (54)', '미카 (50)', '토키 (44)', '아스나 (블루 아카이브) (44)', '아리스 (44)', '유우카 (20)', '리오 (20)']);
+  assert.deepEqual(chips, ['전체 캐릭터 (383)', '시로코 (59)', '호시노 (54)', '미카 (50)', '토키 (44)', '아스나 (블루 아카이브) (44)', '유우카 (44)', '리오 (44)', '아리스 (44)']);
   await page.locator('[data-char-chip="asuna"]').click();
   assert.equal(await page.locator('#prompt-grid article').count(), 44, '아스나 (블루 아카이브) 44컷(v93 20 + v115 24)');
   assert.deepEqual([...new Set(await page.locator('[data-character-badge]').allInnerTexts())], ['아스나 (블루 아카이브)']);
@@ -7010,7 +7011,7 @@ test('작품 도감 — 작품별 그룹·캐릭터/장면 필터·LoRA 배지�
   await page.locator('#work-all-btn').click();
   assert.equal(await page.locator('#active-section-title').innerText(), '전체 작품 모아 보기');
   assert.equal(await page.locator('[data-work-header]').count(), 30, '작품 헤더 30개');
-  assert.equal(await page.locator('#prompt-grid article').count(), 3698, '전체 작품 1,826 + v102 144 + v103 144 + v104 144 + v105 144 + v106 144 + v108 144 + v109 144 + v110 144 + v111 144 + v112 144 + v113 144 + v114 144 + v115 144컷');
+  assert.equal(await page.locator('#prompt-grid article').count(), 3842, '전체 작품 1,826 + v102~v116 144×15 = 3,842컷');
   await page.locator('#work-all-btn').click();
   assert.equal(await page.locator('#active-section-title').innerText(), '체인소 맨', '작품 하나로 돌아온다');
 
@@ -7340,7 +7341,7 @@ test('v95 카드는 성인 스위치 ON에서 작품 도감·로맨스 필터·L
   await page.reload();
 
   await page.locator('#style-picker').getByRole('button', { name: /카라 애니메/ }).click();
-  assert.match(await page.locator('#work-browser-stat').innerText(), /30작품 · 87캐릭터 · 3711컷 \(Others 13컷 포함\)/, '일반 화면(30작품 · 87캐릭터 + Others 13컷)');
+  assert.match(await page.locator('#work-browser-stat').innerText(), /30작품 · 87캐릭터 · 3855컷 \(Others 13컷 포함\)/, '일반 화면(30작품 · 87캐릭터 + Others 13컷)');
 
   await page.locator('[data-main-menu="adult"]').click();
   await page.waitForTimeout(300);
@@ -7545,7 +7546,7 @@ test('v96 — 작품 도감은 화풍 → 작품 → 인물 → 장면 한 줄�
   assert.equal(await page.locator('#nav-actor-row').isHidden(), true, '상단 작품 줄 없음');
   assert.equal(await page.locator('#actor-picker button').count(), 0, '상단에 작품 버튼 없음');
   assert.equal(await page.locator('#work-browser').isVisible(), true, '작품 도감 한 곳에 계층');
-  assert.equal(await page.locator('#work-browser-stat').innerText(), '30작품 · 87캐릭터 · 3711컷 (Others 13컷 포함)', '실물 집계(작품 1,826 + v102 144 + v103 144 + v104 144 + v105 144 + v106 144 + v108 144 + v109 144 + v110 144 + v111 144 + v112 144 + v113 144 + v114 144 + Others 13)');
+  assert.equal(await page.locator('#work-browser-stat').innerText(), '30작품 · 87캐릭터 · 3855컷 (Others 13컷 포함)', '실물 집계(작품 1,826 + v102~v116 144×15 + Others 13)');
 
   // 작품 → 인물 → 장면 순서로만 좁힌다.
   await page.locator('[data-work-card="work:원신"]').click();
@@ -7636,7 +7637,7 @@ test('v96 보완 — 상단 집계에 Others 컷이 들어가고, 빈 `작품` �
   assert.equal(await page.locator('[data-work-card="others"]').innerText().then(text => text.includes('기타')), true, 'Others 배지 = 기타');
   assert.equal(await page.locator('[data-work-card="work:원신"]').innerText().then(text => text.includes('기타')), false, '작품 칸 배지는 기타가 아님');
   const stat = await page.locator('#work-browser-stat').innerText();
-  assert.match(stat, /30작품 · 87캐릭터 · 3711컷 \(Others 13컷 포함\)/, `헤더 집계 ${stat}`);
+  assert.match(stat, /30작품 · 87캐릭터 · 3855컷 \(Others 13컷 포함\)/, `헤더 집계 ${stat}`);
 
   // X 업로드(카라 애니메)에서는 작품 줄이 다시 서고, 그때는 빈 줄이 아니라 버튼이 있다.
   await page.locator('[data-main-menu="x"]').click();
@@ -7773,7 +7774,8 @@ const loadV100Bundles = async () => {
     v112: await load('prompts-anime-v112.', ['ANIME_V112_WORKS']),
     v113: await load('prompts-anime-v113.', ['ANIME_V113_WORKS']),
     v114: await load('prompts-anime-v114.', ['ANIME_V114_WORKS']),
-    v115: await load('prompts-anime-v115.', ['ANIME_V115_WORKS'])
+    v115: await load('prompts-anime-v115.', ['ANIME_V115_WORKS']),
+    v116: await load('prompts-anime-v116.', ['ANIME_V116_WORKS'])
   };
 };
 const allCardsOf = bundles => {
@@ -7787,7 +7789,7 @@ const allCardsOf = bundles => {
   cards.push(...bundles.prompts.WORK_CATALOG.flatMap(work => work.anime ?? []));
   pushCatalog(bundles.adult.ADULT_PROMPT_CATALOG);
   cards.push(...bundles.adult.ADULT_WORK_CATALOG.flatMap(work => work.anime ?? []));
-  for (const key of ['v73', 'v92', 'v93', 'v94', 'v95', 'v96', 'v102', 'v103', 'v104', 'v105', 'v106', 'v108', 'v109', 'v110', 'v111', 'v112', 'v113', 'v114', 'v115']) {
+  for (const key of ['v73', 'v92', 'v93', 'v94', 'v95', 'v96', 'v102', 'v103', 'v104', 'v105', 'v106', 'v108', 'v109', 'v110', 'v111', 'v112', 'v113', 'v114', 'v115', 'v116']) {
     for (const works of Object.values(bundles[key])) {
       if (Array.isArray(works)) cards.push(...works.flatMap(work => work.anime ?? []));
     }
@@ -7854,7 +7856,7 @@ test('v100 — 성인 억지 의상 교정: 결함 문장 0건이고 교정 문�
   }
 });
 
-test('v100 — 전투 카드 전수(70 + ELLEN07 + v102 36 + v103 48 + v104 48 + v105 48 + v106 48 + v108 48 + v109 48 + v110 36 + v111 40 + v112 48 + v113 48 + v114 40 + v115 48 = 655)는 전투 태그·battleTags 스키마를 갖고, 알약으로 골라진다', async t => {
+test('v100 — 전투 카드 전수(70 + ELLEN07 + v102 36 + v103 48 + v104 48 + v105 48 + v106 48 + v108 48 + v109 48 + v110 36 + v111 40 + v112 48 + v113 48 + v114 40 + v115 48 + v116 8 = 663)는 전투 태그·battleTags 스키마를 갖고, 알약으로 골라진다', async t => {
   const bundles = await loadV100Bundles();
   const cards = allCardsOf(bundles);
   const battle = cards.filter(card => (card.tags ?? []).includes('전투') || (card.tags ?? []).includes('액션'));
@@ -7870,8 +7872,8 @@ test('v100 — 전투 카드 전수(70 + ELLEN07 + v102 36 + v103 48 + v104 48 +
   // v112(2026-12-13): 3차 5배치 A6가 전투 48장(8×6)을 더해 519장.
   // v113(2026-12-13): 3차 6배치 A6가 전투 48장(8×6)을 더해 567장.
   // v114(2026-12-13): 3차 7배치 A5가 전투 40장(8×5, C형 마린 0장)을 더해 607장.
-  // v115(2026-12-13): 3차 8배치 A6(블루 아카이브)가 전투 48장(8×6)을 더해 655장.
-  assert.equal(battle.length, 655, '전투·액션 카드 655장');
+  // v116(2026-12-14): 3차 9배치 리오(A형)가 전투 8장을 더해 663장.
+  assert.equal(battle.length, 663, '전투·액션 카드 663장');
   const battleIds = new Set();
   for (const card of battle) {
     battleIds.add(card.id);
@@ -9616,5 +9618,161 @@ test('v115 — 카라 애니메 화면에서 작품 도감 집계와 전투 필�
   await page.locator('#search-input').fill('호시노 원작');
   const titles = await page.locator('#prompt-grid article').allInnerTexts();
   assert.ok(titles.some(text => text.includes('호시노 원작')), 'v115 원작 카드 검색');
+  assert.deepEqual(errors, [], '콘솔 오류 0');
+});
+
+// v116 (2026-12-14 세린 부장 전달) — 설계안 3차 로드맵(잔여 9명 중 6명) 9배치:
+// 리오(블루 아카이브) A형 + 유우카(블루 아카이브)·바이올렛(바이올렛 에버가든)·고토 히토리(봇치 더 록!)·
+// 마오마오(약사의 혼잣말)·아카네(최애의 아이) C형 × 24장 = 144장(전투는 리오 8장).
+// **6명 전원이 미성년·학생 정본 명단**이라 작중 의장·일상·전투만 쓴다.
+// PR #95 교차검수 P3 반영: 앵글 높이 ↔ 근거 면 높이 짝 규칙을 전신까지 넓힌다.
+// ─────────────────────────────────────────────────────────────────────────────
+const loadV116 = async () => {
+  const files = await readdir(dist);
+  const name = files.find(file => file.startsWith('prompts-anime-v116.') && file.endsWith('.js'));
+  assert.ok(name, 'v116 번들이 있어야 한다');
+  const source = await readFile(new URL(name, dist), 'utf8');
+  return evalModule(source + '; return { ANIME_V116_WORKS };', true)();
+};
+
+test('v116 — 원작 의상·스킨·전투씬 144장이 8블록·정본 DNA·원작 태그·전투 스키마를 지킨다', async () => {
+  const { ANIME_V116_WORKS } = await loadV116();
+  const identity = await import('../scripts/data/anime-identity.mjs');
+  const { ORIGINAL_OUTFITS } = await import('../scripts/data/original-outfits.mjs');
+  const { cameraPairDefect } = await import('../scripts/lib/camera-pair.mjs');
+  const cards = ANIME_V116_WORKS.flatMap(work => work.anime);
+  assert.equal(ANIME_V116_WORKS.length, 5, '작품 5개');
+  assert.deepEqual(ANIME_V116_WORKS.map(work => work.title).sort(),
+    ['봇치 더 록!', '바이올렛 에버가든', '블루 아카이브', '약사의 혼잣말', '최애의 아이'].sort(), '작품 구성');
+  assert.equal(cards.length, 144, 'v116 144장');
+
+  const PLAN = [
+    ['리오', 'A', 16, 8], ['유우카', 'C', 24, 0], ['바이올렛', 'C', 24, 0],
+    ['고토 히토리', 'C', 24, 0], ['마오마오', 'C', 24, 0], ['아카네', 'C', 24, 0]
+  ];
+  for (const [label, grade, original, battle] of PLAN) {
+    const own = cards.filter(card => card.tags[2] === label);
+    assert.equal(own.length, 24, `${label} 24장`);
+    assert.equal(own.filter(card => card.tags.includes('전투')).length, battle, `${label} 전투 ${battle}장`);
+    assert.equal(own.filter(card => !card.tags.includes('전투')).length, original, `${label} 원작·스킨 ${original}장`);
+    const key = Object.keys(ORIGINAL_OUTFITS).find(item => ORIGINAL_OUTFITS[item].ko === label && ORIGINAL_OUTFITS[item].batch === 14);
+    assert.ok(key && identity.IDENTITY[key], `${label} 정본 표에 있는 캐릭터`);
+    assert.ok(own[0].body.includes(`An anime illustration of ${identity.IDENTITY[key].en}, `), `${label} DNA 이름`);
+    assert.equal(ORIGINAL_OUTFITS[key].grade, grade, `${label} 등급 ${grade}`);
+    assert.equal(ORIGINAL_OUTFITS[key].batch, 14, `${label} batch 14`);
+    assert.ok(identity.MINOR_KEYS.has(key), `${label} 정본 미성년 명단`);
+    assert.equal(ORIGINAL_OUTFITS[key].forbidden.length, 3, `${label} 금지 태그`);
+    assert.ok(own.every(card => !/\b(?:bikini|swimsuit|swimwear|lingerie|nightgown|nude|naked|topless|cleavage|panties)\b/i.test(card.body)), `${label} 노출 연출 0`);
+    assert.ok(own.every(card => !/\b(?:dress lifting|lifting at the hem|hem lifting|cloak lifting)\b/i.test(card.body)), `${label} 옷자락 들림 어휘 0`);
+    const plural = identity.signatureIsPlural(identity.IDENTITY[key].signature);
+    const guard = plural ? 'are her own signature pieces on every card.' : 'is her own signature piece on every card.';
+    assert.ok(own.every(card => card.body.split('\n\n')[2].includes(guard)), `${label} 시그니처 수 일치`);
+    if (grade === 'C') {
+      // C형은 뒤 8장이 `원작 배경` 태그다(전투 0장).
+      const background = own.filter(card => card.tags[3] === '원작 배경');
+      assert.equal(background.length, 8, `${label} C형 원작 배경 8장`);
+    }
+  }
+
+  const SPEC = /top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration\./;
+  const TAIL = /Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look\.$/;
+  const LOCK = 'tasteful non-explicit framing, every garment stays fully in place and opaque.';
+  assert.equal(new Set(cards.map(card => card.id)).size, 144, 'ID 중복 0');
+  assert.equal(new Set(cards.map(card => card.title)).size, 144, '제목 중복 0');
+  assert.equal(new Set(cards.map(card => card.body)).size, 144, '본문 중복 0');
+  for (const card of cards) {
+    const blocks = card.body.split('\n\n');
+    assert.equal(blocks.length, 8, `${card.id} 8블록`);
+    assert.match(blocks[0], SPEC, `${card.id} 화풍 규격`);
+    assert.match(blocks[2], /^An anime illustration of /, `${card.id} 정본 DNA`);
+    assert.equal(card.body.split(LOCK).length - 1, 1, `${card.id} 잠금 문구 1회`);
+    assert.equal((card.body.match(/1\.2::/g) ?? []).length, 1, `${card.id} 1.2:: 1회`);
+    assert.match(card.body, TAIL, `${card.id} 테일`);
+    assert.equal(card.tags.filter(tag => /^L[4-6]$/.test(tag)).length, 0, `${card.id} 일반 카드 레벨 태그 없음`);
+    assert.match(card.id, /^KA-V116-/, `${card.id} v116 접두`);
+    assert.ok(['원작 재현', '원작 배경'].includes(card.tags[3]), `${card.id} 원작 태그`);
+    if (card.tags.includes('전투')) {
+      assert.ok(card.tags.includes('액션'), `${card.id} 액션 태그`);
+      assert.deepEqual(card.battleTags, ['무기', '스킬'], `${card.id} battleTags 스키마`);
+    } else {
+      assert.equal(card.battleTags, undefined, `${card.id} 비전투 카드 battleTags 없음`);
+    }
+    // PR #95 교차검수 P3-1: 앵글 높이와 근거 면 높이가 어긋나지 않는다(전신 포함).
+    assert.equal(cameraPairDefect(blocks[1]), null, `${card.id} 앵글↔근거 면 짝 ${blocks[1]}`);
+    if (card.shot === 'upper') {
+      const line = blocks[1];
+      assert.ok(!/\bfrom the floor\b|\bfrom knee height\b/i.test(line), `${card.id} 상반신 크롭 앵글 높이 ${line}`);
+      assert.ok(!/\b(?:foot|feet|knee|knees|boots?|shoes?|toes|heels|ankles?)\b/i.test(blocks[5]), `${card.id} 상반신 크롭 소품 위치 ${blocks[5]}`);
+    }
+  }
+  const flatCard = card => ({ ...card, body: flat(card.body), title: flat(card.title) });
+  assert.deepEqual(auditGeneralCards(cards.map(flatCard)), [], 'v116 v3 위반 0');
+  assert.deepEqual(findDuplicates(cards), [], 'v116 중복 0');
+
+  const runs = text => {
+    const words = text.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(Boolean);
+    const set = new Set();
+    for (let i = 0; i + 8 <= words.length; i += 1) set.add(words.slice(i, i + 8).join(' '));
+    return set;
+  };
+  const sceneOf = card => card.body.split('\n\n').slice(3, 7).join(' ').replace(/tasteful non-explicit framing[^.]*\./i, ' ');
+  for (const label of PLAN.map(item => item[0])) {
+    const own = cards.filter(card => card.tags[2] === label).map(card => ({ id: card.id, set: runs(sceneOf(card)) }));
+    for (let a = 0; a < own.length; a += 1) {
+      for (let b = a + 1; b < own.length; b += 1) {
+        let shared = 0;
+        for (const run of own[a].set) if (own[b].set.has(run)) shared += 1;
+        assert.equal(shared, 0, `${own[a].id} · ${own[b].id} 8단어 겹침 ${shared}`);
+      }
+    }
+  }
+});
+
+test('v116 — 원작 의상 사전 batch 14가 3차 9배치 6명 24장면·전투 8을 들고, 기존 batch를 보존한다', async () => {
+  const { ORIGINAL_OUTFITS } = await import('../scripts/data/original-outfits.mjs');
+  const { MINOR_KEYS } = await import('../scripts/data/anime-identity.mjs');
+  const { detailPropOverlap, outfitPropOverlap } = await import('../scripts/lib/prop-words.mjs');
+  const entries = Object.entries(ORIGINAL_OUTFITS).filter(([, outfit]) => outfit.batch === 14);
+  assert.equal(entries.length, 6, 'batch 14 캐릭터 6명');
+  const KEYS = ['tsukatsuki-rio', 'hayase-yuuka', 'violet-evergarden', 'gotoh-hitori', 'maomao', 'kurokawa-akane'];
+  assert.deepEqual(entries.map(([key]) => key).sort(), [...KEYS].sort(), 'batch 14 6명 구성');
+  for (const [key, outfit] of entries) {
+    assert.equal(outfit.looks.length, 24, `${outfit.ko} 24장면`);
+    assert.equal(outfit.looks.filter(look => look.battle).length, outfit.plan.battle, `${outfit.ko} 전투 ${outfit.plan.battle}장`);
+    assert.equal(new Set(outfit.looks.map(look => look.ko)).size, 24, `${outfit.ko} 복장 이름 24종`);
+    assert.equal(new Set(outfit.looks.map(look => look.outfit.toLowerCase().split(/\s+/).slice(0, 4).join(' '))).size, 24, `${outfit.ko} 의상 선두 4단어 24종`);
+    assert.equal(outfit.forbidden.length, 3, `${outfit.ko} 미성년·학생 금지 태그 3종`);
+    assert.ok(MINOR_KEYS.has(key), `${outfit.ko} 정본 미성년 명단 등록`);
+    const dup = outfit.looks.filter(look => detailPropOverlap(look).length).map(look => `${look.ko}:${detailPropOverlap(look).join('/')}`);
+    assert.deepEqual(dup, [], `${outfit.ko} 포즈↔detail 소품 중복 0`);
+    const outfitDup = outfit.looks.filter(look => outfitPropOverlap(look).length).map(look => `${look.ko}:${outfitPropOverlap(look).join('/')}`);
+    assert.deepEqual(outfitDup, [], `${outfit.ko} 의상↔detail 소품 중복 0`);
+  }
+  for (const batch of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]) {
+    const count = Object.values(ORIGINAL_OUTFITS).filter(outfit => (outfit.batch ?? 1) === batch).length;
+    assert.equal(count, 6, `batch ${batch} 6명 유지`);
+  }
+  assert.equal(MINOR_KEYS.size, 35, '미성년·학생 명단 35명 유지');
+  for (const key of KEYS) assert.ok(MINOR_KEYS.has(key), `${key} 정본 명단`);
+});
+
+test('v116 — 카라 애니메 화면에서 작품 도감 집계와 검색이 v116 카드를 함께 센다', async t => {
+  const context = await openContext(t);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto(url);
+  await selectSection(page, 'anime', '최애의 아이');
+  const chips = await page.locator('[data-char-chip]').allInnerTexts();
+  assert.ok(chips.some(text => text.includes('아카네 (44)')), chips.join(' / '));
+  await page.locator('#search-input').fill('아카네 원작');
+  const titles = await page.locator('#prompt-grid article').allInnerTexts();
+  assert.ok(titles.some(text => text.includes('아카네 원작')), 'v116 아카네 원작 카드 검색');
+  await page.locator('#search-input').fill('');
+  await selectSection(page, 'anime', '블루 아카이브');
+  const pill = page.locator('#filter-pills').getByRole('button', { name: /^전투 \(/ });
+  await pill.click();
+  const ids = await page.locator('#prompt-grid article .font-mono.font-bold').allInnerTexts();
+  assert.ok(ids.includes('KA-V116-RIOB01'), `v116 리오 전투 카드가 필터에 선다 (${ids.length}장)`);
   assert.deepEqual(errors, [], '콘솔 오류 0');
 });

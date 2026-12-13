@@ -30,6 +30,7 @@ import {
 import { IDENTITY, MINOR_KEYS, dnaSentence, guardSentence } from './data/anime-identity.mjs';
 import { findWordJoinTrace, findPunctDefect } from './lib/wording.mjs';
 import { detailPropOverlap, outfitPropOverlap } from './lib/prop-words.mjs';
+import { planeClassOf, angleClassOf, ALLOWED_PLANES, ANGLES_FOR_PLANE } from './lib/camera-pair.mjs';
 import { ORIGINAL_OUTFITS } from './data/original-outfits.mjs';
 
 const root = new URL('../', import.meta.url);
@@ -273,7 +274,15 @@ function cameraSentence(task, index, attempt) {
   // 한 문장이 카메라 높이를 두 번 다르게 말한다(v102~v114 누적 73장, v114 11장).
   const LOWER_ANGLE = /\bfrom the floor\b|\bfrom knee height\b/i;
   const anglePool = ANGLES.filter(item => !item.phrase.endsWith(' on') && !(shot === 'upper' && LOWER_ANGLE.test(item.phrase)));
-  const angle = take(anglePool, salt >>> 7);
+  let angle = take(anglePool, salt >>> 7);
+  // PR #95 교차검수 P3-1: 앵글 높이와 근거 면 높이가 어긋나면(예: `from knee height, angled up` +
+  // `the door frame at her shoulder`) 한 문장이 카메라 높이를 두 번 다르게 말한다. 근거 면의
+  // 높이 등급에 맞는 앵글만 다시 고른다. 어긋나지 않는 카드는 문장이 바뀌지 않는다(소급 수정 최소화).
+  const planeLevel = planeClassOf(plane);
+  if (!ALLOWED_PLANES[angleClassOf(angle.phrase)].includes(planeLevel)) {
+    const fitPool = anglePool.filter(item => ANGLES_FOR_PLANE[planeLevel].includes(angleClassOf(item.phrase)));
+    if (fitPool.length) angle = take(fitPool, salt >>> 17);
+  }
   const lens = take(LENSES, salt >>> 11);
   const lensText = `${lens === 85 ? 'an' : 'a'} ${lens}mm lens`;
   const top = take(CROP_TOP, salt >>> 13);
