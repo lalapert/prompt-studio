@@ -46,7 +46,9 @@ const CARD_FILES = [
   // v110(2026-12-13): 3차 3배치 A3+B3 6명 144장도 같다.
   ['prompts-anime-v110.js', ['ANIME_V110_WORKS']],
   // v111(2026-12-13): 3차 4배치 A4+B2 6명 144장(미성년·학생 3명은 작중 의장·전투만)도 같다.
-  ['prompts-anime-v111.js', ['ANIME_V111_WORKS']]
+  ['prompts-anime-v111.js', ['ANIME_V111_WORKS']],
+  // v112(2026-12-13): 3차 5배치 A6 6명 144장(미성년·학생 5명은 작중 의장·전투만)도 같다.
+  ['prompts-anime-v112.js', ['ANIME_V112_WORKS']]
 ];
 
 const cards = [];

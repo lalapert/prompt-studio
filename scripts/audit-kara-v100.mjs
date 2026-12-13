@@ -140,8 +140,8 @@ add('유형④', '복수 소품 + 단수 동사 0건', `${all.filter(card => /\b
 add('유형④', '제목·본문 의상 불일치 대상 문장 0건', `${countIn(TARGET_BODIES, TYPE4B)}/0`, countIn(TARGET_BODIES, TYPE4B) === 0);
 add('보존', 'MINOR_KEYS 성인 카드 본문 무변경', `${minorBase.length - minorChanged.length}/${minorBase.length}`, minorChanged.length === 0);
 add('보존', '기준 커밋 대비 카드 삭제 0장', `${deletedIds}장`, deletedIds === 0);
-add('전투', '전투 태그 카드', `${all.filter(card => (card.tags ?? []).includes('전투')).length}장`, all.filter(card => (card.tags ?? []).includes('전투')).length === 70);
-add('전투', 'battleTags 스키마 70/70', `${all.filter(card => (card.tags ?? []).includes('전투') && Array.isArray(card.battleTags) && card.battleTags.join(',') === '무기,스킬').length}/70`, all.filter(card => (card.tags ?? []).includes('전투')).every(card => Array.isArray(card.battleTags) && card.battleTags.join(',') === '무기,스킬'));
+add('전투', '전투 태그 카드', `${all.filter(card => (card.tags ?? []).includes('전투')).length}장`, all.filter(card => (card.tags ?? []).includes('전투')).length === 71);
+add('전투', 'battleTags 스키마 71/71', `${all.filter(card => (card.tags ?? []).includes('전투') && Array.isArray(card.battleTags) && card.battleTags.join(',') === '무기,스킬').length}/71`, all.filter(card => (card.tags ?? []).includes('전투')).every(card => Array.isArray(card.battleTags) && card.battleTags.join(',') === '무기,스킬'));
 add('전투', '액션만이던 5장에 전투 태그 부여', `${['BURNICE03', 'ISHTAR03', 'CHISATO02'].flatMap(id => byId.get(id) ?? []).filter(card => card.tags.includes('전투')).length}/5`, ['BURNICE03', 'ISHTAR03', 'CHISATO02'].flatMap(id => byId.get(id) ?? []).filter(card => card.tags.includes('전투')).length === 5);
 const app = read('src/app.js');
 add('전투', '카탈로그 필터 알약에 전투·액션', /tagPills = \[[^\]]*"원작 재현"[^\]]*"전투"/.test(app), /tagPills = \[[^\]]*"전투"/.test(app));
@@ -213,4 +213,6 @@ if (args.includes('--md')) {
 } else {
   console.log(JSON.stringify(report, null, 2));
 }
-if (score < 97) process.exitCode = 1;
+// 종료 코드 기준은 점수 임계(97)가 아니라 **전 지표 통과**(PR #91 교차검수 P3-8 ②).
+// 지표 하나만 틀려도(예: 30지표 중 1개 = 96.7, 31지표 중 1개 = 96.8) exit 1로 끝나게 통일했다.
+if (passed !== metrics.length) process.exitCode = 1;
