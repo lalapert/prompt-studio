@@ -539,6 +539,20 @@ if (failures.length) {
 }
 
 // ── 파일 쓰기 ────────────────────────────────────────────────────────────────
+// PR #99 교차검수 P2-2: 여백 문장이 목적어 없이 끝나(`The top of the frame holds.`·`The open band holds.`)
+// 문장이 미완결이었다. v116·v117과 같은 방식으로, 중복 검사·회피가 끝난 뒤 출력 단계에서 동사만
+// 완결형으로 바꾼다 — 풀(`SPACES_V115`)을 직접 고치면 뒤 카드의 중복 회피 결과까지 흔들리므로
+// 문장 한 줄만 손본다. 대문자 시작 문장은 첫 글자를 그대로 두고 동사만 바꾼다.
+const BLANK_REPAIRS = [
+  [/the top of the frame holds/gi, m => `${m[0] === 'T' ? 'The' : 'the'} top edge stays clear`],
+  [/the open band holds/gi, m => `${m[0] === 'T' ? 'The' : 'the'} open band stays clear`]
+];
+for (const task of tasks) {
+  for (const card of task.cards) {
+    for (const [pattern, fixed] of BLANK_REPAIRS) card.body = card.body.replace(pattern, fixed);
+  }
+}
+
 const byWork = new Map();
 for (const task of tasks) {
   if (!byWork.has(task.workTitle)) byWork.set(task.workTitle, []);

@@ -27,6 +27,11 @@ const GROUND_WORDS = /\b(?:floor|floorboards|sand|gravel|ground|cobbles?|paving|
 const HIP_CUE = /\b(?:at|behind|beside|near|by) her (?:hip|waist|elbow)\b|\bat the (?:sill|counter lip|table lip|bench edge|ledge)\b/i;
 const BODY_CUE = /\b(?:at|across|along|behind|near|by) her (?:shoulders?|chest|collar|chin|neck|ribs)\b|\bat (?:her|the) (?:shoulder|chest|collar|chin) (?:height|line)\b/i;
 const OVER_CUE = /\b(?:overhead|above her head|above her hair|above her|ceiling|rafters?|eaves?|awning|sign band|lamp arm|pipe run|pipe joint|wire line|wire span|light string|curtain rod|transom|tower face|stair rail|roof beam|truss|lintel|hood edge|far span|sky band|sky gap|open sky|dust sky|gallery|arch stone|arch base)\b/i;
+// PR #99 교차검수 P2-1: `the board above`·`the route board above` 같은 **머리 위 안내판** 문구가
+// GROUND_WORDS의 `boards?`에 먼저 걸려 지면(ground)으로 오분류됐다. 그래서 짝 규칙이 정상 문장을
+// 결함으로 보고 앵글을 지면 등급으로 바꿔 `KA-V103-YANAGIO03`이 `from the floor` +
+// `with the board above`라는 자기모순 문장이 됐다. `board(s) … above`는 머리 위(over) 등급이다.
+const BOARD_ABOVE = /\bboards?\b(?:\s+\w+){0,3}\s+above\b/i;
 
 const ANGLE_CLASS = [
   ['from the floor', 'floor'],
@@ -46,7 +51,7 @@ export function planeClassOf(plane) {
   const text = String(plane ?? '');
   if (BODY_CUE.test(text)) return 'body';
   if (HIP_CUE.test(text)) return 'hip';
-  if (OVER_CUE.test(text)) return 'over';
+  if (OVER_CUE.test(text) || BOARD_ABOVE.test(text)) return 'over';
   if (GROUND_WORDS.test(text)) return 'ground';
   return 'body';
 }

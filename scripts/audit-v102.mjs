@@ -167,6 +167,11 @@ const hitLooks = Object.entries(ORIGINAL_OUTFITS).filter(([, outfit]) => (outfit
   .flatMap(([, outfit]) => outfit.looks.filter(look => look.hit).map(look => `${outfit.ko}/${look.ko}`));
 add('설계안 §5', 'A형 전투 피격 컷 1~2장', `${hitLooks.length}장 (${hitLooks.join(' · ')})`, hitLooks.length >= 1 && hitLooks.length <= 2);
 
+// PR #99 교차검수 P2-3: 상반신 크롭 카드의 **앵글 문구**가 지면·무릎 높이면 화면이 크롭 밖을
+// 가리킨다. v115~v117의 P3-7-1을 v102~v114 생성기에 소급했으므로 감사도 같은 규칙을 본다.
+const upperAngleHits = cards.filter(card => card.shot === 'upper' && /\bfrom the floor\b|\bfrom knee height\b/i.test(card.body.split('\n\n')[1] ?? ''));
+add('정합', '상반신 크롭 앵글 ≠ 지면·무릎 높이 (P3-7-1)', upperAngleHits.length ? upperAngleHits.map(card => card.id).join(', ') : `0건(${cards.filter(card => card.shot === 'upper').length}장)`, upperAngleHits.length === 0);
+
 // ── 문서 ─────────────────────────────────────────────────────────────────────
 const rules = read('PROMPT_WRITING_RULES.md');
 const readme = read('README.md');

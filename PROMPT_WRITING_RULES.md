@@ -571,7 +571,7 @@ X 업로드용 · 크랙 업로드용 · 포스타입 업로드용 카드를 한
 
 - **이름**: UI·태그·제목·카테고리의 `애니메` 표기를 전부 `카라 애니메`로 바꿨다. `애니메그림` 태그와 `카라2-애니메` 모델명은 그대로다(호세키 Anima와 구분하기 위한 이름 변경).
 - **데이터**: `src/prompts-anime-v73.js`(생성기 `scripts/generate-anime-v73.mjs`). 일반 **695장** + 성인 **263장** = **958장**이며 앱이 시작할 때 `WORK_CATALOG`·`ADULT_WORK_CATALOG`에 합친다. 성인 카드 19+ 263장은 모두 `L4`~`L6` 한 개와 이너웨어(브라·비키니·보디슈트 등)를 갖춰 `scripts/invariants.mjs` 가림 규칙을 통과한다.
-- **캐릭터 81명**: 성인 47명(라이덴 쇼군·아를레키노·푸리나·감우·나비아·야에 미코·무알라니·데히야·클로린드·카프카·아케론·블랙 스완·반디·로빈·스파클·히메코·제이드·호시미 미야비·제인 도·버니스·에블린 슈발리에·아스트라 야오·카멜리아·음림·장리·파수인·치샤·마키마·히메노·요르 포저·잔느 얼터·이슈타르·스카사하·미사토·에스데스·티파·에어리스·2B·위즈·쿠사나기 모토코·페이 발렌타인·수르트·텍사스·위벨·라피·모더니아)와 미성년·학생 34명(블루 아카이브·최애의 아이·진격의 거인·귀멸·프리렌·페른·마린 등)이다. 미성년 명단에는 **성인 컷을 한 장도 만들지 않는다**. 신규 10명은 데히야·클로린드·제이드·아스트라 야오·치샤·스카사하·에어리스·에스데스·라피·모더니아다.
+- **캐릭터 82명**(v73 배치 기준): 성인 47명(라이덴 쇼군·아를레키노·푸리나·감우·나비아·야에 미코·무알라니·데히야·클로린드·카프카·아케론·블랙 스완·반디·로빈·스파클·히메코·제이드·호시미 미야비·제인 도·버니스·에블린 슈발리에·아스트라 야오·카멜리아·음림·장리·파수인·치샤·마키마·히메노·요르 포저·잔느 얼터·이슈타르·스카사하·미사토·에스데스·티파·에어리스·2B·위즈·쿠사나기 모토코·페이 발렌타인·수르트·텍사스·위벨·라피·모더니아)와 미성년·학생 35명(블루 아카이브·최애의 아이·진격의 거인·귀멸·프리렌·페른·마린 등)이다. 정본 표는 이후 v102~v117 배치로 **87명(성인 52 · 미성년·학생 35)** 이 됐다. 미성년 명단에는 **성인 컷을 한 장도 만들지 않는다**. 신규 10명은 데히야·클로린드·제이드·아스트라 야오·치샤·스카사하·에어리스·에스데스·라피·모더니아다.
 - **규격**: 모든 카드가 `masterpiece, best quality, very aesthetic, 1girl, solo, <캐릭터>, <작품>, top-tier 2D anime illustration, crisp delicate thin lineart, refined soft cel and airbrush shading, subtle film grain, slight chromatic aberration.` + 자연어 장면 + `Dazzling rim lighting, crisp cool ambient shadows, floating light motes, no 3D look.`를 쓴다. 일반 카드에는 잠금 문구가 붙고, 성인 카드에는 붙이지 않는다(목선 가드는 v77에 폐지, §19).
 - **LoRA 표기**: 카라 애니메는 **마스터피스 0.5 + 멜랑콜리 0.3**(선명한 컷은 마스터피스 0.5 단독)이다. 신작 카드 제목 끝에 `· LoRA 0.5`, 메타에 `lora: 'LoRA 0.5 (마스터피스 0.5 + 멜랑콜리 0.3)'`를 넣었고, 화면 카드에는 `카라 애니메 · LoRA 0.5` 배지가 붙는다. **1.3/1.0은 반실사 전용**이며 카라 애니메 레시피·카드에 쓰지 않는다.
 - **하리 님 지정 5명**: 레제·마키마·키타가와 마린·아스카·엘렌 조를 v73 산출물에 실제 카드로 수록했다. 레제 20컷(전연령, 미성년이라 성인 컷 0) · 마키마 20컷(일반 10 + 성인 10) · 마린 14 · 아스카 15 · 엘렌 조 9컷을 새로 만들었고, 기존 카드와 합쳐 다섯 명 모두 카라 애니메에서 20컷 이상 보인다.
@@ -1064,7 +1064,7 @@ Min(@karina) 님 비서 세린 님 확정 기준으로, `src/prompts-adult.js`�
 
 ### 34-1. 정본 아이덴티티 표 — `scripts/data/anime-identity.mjs`
 
-캐릭터 81명(성인 47 · 미성년·학생 34)을 한 표에 두고, 8블록의 ③ DNA 블록을 이 표에서만 가져온다.
+캐릭터 82명(성인 47 · 미성년·학생 35)을 한 표에 두고, 8블록의 ③ DNA 블록을 이 표에서만 가져온다.
 
 | 필드 | 내용 | 예 (위벨) |
 | --- | --- | --- |
@@ -1110,7 +1110,7 @@ Min(@karina) 님 비서 세린 님 확정 기준으로, `src/prompts-adult.js`�
 
 ### 34-4. 소녀·미성년 일상 패션 선
 
-- 미성년·학생 34명은 의상 사전 `casual`(또는 세계관 `fantasy`)만 쓰고, 조각에 **민소매·오프숄더·크롭·탱크톱·초커·반바지·스니커즈** 같은 일상 어휘가 들어간다.
+- 미성년·학생 35명은 의상 사전 `casual`(또는 세계관 `fantasy`)만 쓰고, 조각에 **민소매·오프숄더·크롭·탱크톱·초커·반바지·스니커즈** 같은 일상 어휘가 들어간다.
 - 체형은 `a small light frame`·`a light slim frame with narrow shoulders`처럼 성적 묘사 없이 적는다. `voluptuous`·`large bust`·`cleavage`·`lingerie`는 미성년 카드에서 0건이다.
 - 레제·아스나·스파클의 기존 카드도 같은 기준으로 손봤다 — `buttoned to the collar` → `with the collar open`, `the top two buttons undone showing only her collarbone, buttoned below the chest over a fitted opaque camisole` → `the top two buttons open over a fitted camisole`.
 - `MINOR_CHARACTERS`(성인 컷 0) 경계는 그대로다.
@@ -2634,11 +2634,25 @@ PR #98(v117) 교차검수 **99.0/100 PASS**가 남긴 P3 6건을 한 PR로 닫�
 - `scripts/generate-anime-v93.mjs`·`src/prompts-anime-v93.js` 재생성·수정 **0건**(기존 드리프트 유지).
 - 뮤즈 전용 공간·성민 님 전용 제작실 관련 파일·코드·프롬프트 **열람·수정·검수 0건**.
 
-### 57-7. 검증
+### 57-7. 교차검수 P2 3건 추가 보완 (97.0/100 PASS 뒤 후속 지시)
 
-- `audit-v102`~`audit-v117` **35·40·42·43·48·49·50·55·60·66·68·69·73·74·80지표 각 100/100**, 전부 exit 0. `audit-kara-v100` 30/30 exit 0 · `audit-identity-v98` exit 0.
+PR #99 교차검수(97.0/100, P0·P1 0건)가 남긴 P2 3건을 같은 브랜치에서 닫았습니다. 신규 카드는 없고 문장·앵글만 손봤습니다.
+
+- **P2-1 — `with the board above` 지면 오분류**: `planeClassOf`의 `GROUND_WORDS`가 `boards?`를 먼저 봐서 머리 위 안내판(`the board above`·`the route board above`·`the number board above`·`the board frame above`·`the board edge above`)이 지면으로 분류됐습니다. 그래서 짝 규칙이 정상 문장을 결함으로 보고 앵글을 지면 등급으로 바꿔 `KA-V103-YANAGIO03`이 `from the floor` + `with the board above`라는 자기모순 문장이 됐습니다. `board(s) … above`를 머리 위(over) 등급으로 먼저 보는 `BOARD_ABOVE` 규칙을 넣었습니다 — 8장이 over로 재분류되고 그중 3장(`YORO01`·`YANAGIO09`·`NOBARAO15`)의 앵글만 다시 골랐습니다.
+- **P2-3 — 상반신 예외(P3-7-1) 소급 누락**: v115~v117이 쓰는 상반신 지면·무릎 앵글 금지를 v102~v114 12개 생성기에 소급했습니다. **최종 앵글이** 지면·무릎일 때만 근거 면에 맞는 다른 앵글로 다시 고르므로 그 밖의 카드는 바이트 동일입니다.
+  - 결과: 상반신 지면·무릎 앵글 **7장 → 0장**. 새로 생겼던 2장(`YANAGIO03`·`JADEO14`)과 남아 있던 5장(`YINLINO18`·`NAVIAO15`·`DEHYAO17`·`ASTRAO12`·`AERITHO02`)입니다.
+  - `audit-v102`~`audit-v114`에 **`상반신 크롭 앵글 ≠ 지면·무릎 높이 (P3-7-1)` 지표**를 넣어(v115~v117과 같은 규칙) CI에서 다시 잡히게 했습니다.
+- **P2-2 — `holds.` 미완결**: `BLANK_REPAIRS`가 `keeps` 두 어형만 치환해 `holds` 어형이 남았습니다. v115 **10장**(검수 보고서는 6장으로 적었지만 전수 실측은 10장 — `HOSHINOO20`·`HOSHINOO21`·`HOSHINOB02`·`SHIROKOO18`·`SHIROKOB06`·`ARISO21`·`ARISB08`·`ASUNAO04`·`TOKIO02`·`TOKIO13`)을 v116·v117과 같은 출력 단계 치환으로 완결했습니다(`the open band stays clear` · `the top edge stays clear`).
+  - `KA-V103-YANAGIB07`의 `She sets the shaft across the doorway and holds.`도 같은 계열이라 출력 단계에서 목적어를 붙여 `and holds it there.`로 완결했습니다(사전 포즈를 직접 고치면 뒤 카드의 중복 회피가 흔들리므로).
+  - v102~v117 2,088장 전수 재스캔에서 목적어 없는 동사 종결 **0건**(남은 `the leaves.`·`tall stands.`·`the goal stands.`는 명사·자동사).
+- **문서 `34명` 4곳**: `PROMPT_WRITING_RULES` §16·§34-4, README 로드맵·소녀 선의 `미성년·학생 34명`을 **35명**으로 정정하고, 같은 문장의 `캐릭터 81명`→**82명**(47+35)으로 합을 맞췄습니다. §16에는 정본 표가 이후 배치로 **87명(성인 52 · 미성년·학생 35)** 이 됐다는 한 줄을 덧붙였습니다.
+
+### 57-8. 검증
+
+- `audit-v102`~`audit-v117` **36·41·43·44·49·50·51·56·61·67·69·70·73·74·80지표 각 100/100**, 전부 exit 0. `audit-kara-v100` 30/30 exit 0 · `audit-identity-v98` exit 0.
 - `node scripts/invariants.mjs` 위반 0(일반 **5,319** · 성인 2,686 · 업로드 197) · `node scripts/verify-kara-identity.mjs` **4,014장**·정본 87/87·guardHits 0·overWrappedMinorOutfits 0.
-- `npm run build` dist **34파일** · `prompts-anime-v116.5b409b4958f4.js` · `prompts-anime-v117.21317b088f28.js`.
+- `npm run build` dist **34파일** · `prompts-anime-v102.660f548d37fe.js` · `prompts-anime-v115.d9544e09b9f8.js` · `app.7c61b2588aac.js`(v116·v117 번들은 해시 그대로).
 - `node --test --test-concurrency=1` **164개 · 160 통과 · 4 실패**(컨테이너 한글 폰트 부재 — base와 동일한 4건).
-- 생성 멱등 — v102·v103·v104·v105·v106·v108·v109·v110·v111·v112·v113·v114·v115·v116·v117 **15종 재생성 2회 MD5 동일 · 15/15 바이트 동일**.
-- 화면 집계는 그대로입니다 — 30작품 · 87캐릭터 · 3,927컷 · 그리드 3,914장(문장·앵글만 바뀌고 장수는 같음).
+- 생성 멱등 — v102·v103·v104·v105·v106·v108·v109·v110·v111·v112·v113·v114·v115·v116·v117 **15종 재생성 2회 MD5 동일 · 15/15**.
+- 카드 단위 대조 — 이번 보완으로 바뀐 카드는 **22장**뿐입니다(앵글 11 · 여백 문장 10 · 포즈 문장 1). 앵글 11장 밖의 카드는 바이트 동일합니다.
+- 화면 집계는 그대로입니다 — 30작품 · 87캐릭터 · 3,927컷 · 그리드 3,914장.
