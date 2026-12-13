@@ -64,7 +64,10 @@ export const ALLOWED_PLANES = {
   knee: ['ground'],
   hip: ['ground', 'hip'],
   mid: ['ground', 'hip', 'body', 'over'],
-  above: ['ground', 'hip', 'body', 'over']
+  // PR #96 교차검수 P3-4: 주석 ②(머리 위 앵글 + 지면 면 = 결함)를 코드로도 잡는다.
+  // 생성기는 ANGLES_FOR_PLANE[ground]에 `above`가 없어 이 조합을 만들지 않지만,
+  // 손으로 고친 카드·다른 배치가 만들면 감사가 놓치던 구멍이었다.
+  above: ['hip', 'body', 'over']
 };
 
 /** 근거 면 등급에 함께 쓸 수 있는 앵글 등급(생성기가 고를 후보). */
