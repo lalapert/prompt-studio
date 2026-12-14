@@ -540,6 +540,20 @@ if (failures.length) {
 }
 
 // ── 파일 쓰기 ────────────────────────────────────────────────────────────────
+// PR #98 교차검수 P3-2: 여백 문장 두 항목이 목적어 없이 끝나(`The top of the frame keeps.`) 문장이 미완결이었다.
+// 중복 검사·회피가 끝난 뒤 출력 단계에서 동사만 완결형으로 바꾼다 — 풀을 직접 고치면 뒤 카드의
+// 중복 회피 결과까지 흔들려 이미 라이브인 카드가 통째로 재조립되므로(실측 v116 9장), 문장만 손본다.
+// 대문자 시작 문장(`The top of the frame keeps.`)의 첫 글자는 그대로 두고 동사만 바꾼다.
+const BLANK_REPAIRS = [
+  [/the top of the frame keeps/gi, m => `${m[0] === 'T' ? 'The' : 'the'} top edge stays clear`],
+  [/the open band keeps/gi, m => `${m[0] === 'T' ? 'The' : 'the'} open band stays clear`]
+];
+for (const task of tasks) {
+  for (const card of task.cards) {
+    for (const [pattern, fixed] of BLANK_REPAIRS) card.body = card.body.replace(pattern, fixed);
+  }
+}
+
 const byWork = new Map();
 for (const task of tasks) {
   if (!byWork.has(task.workTitle)) byWork.set(task.workTitle, []);

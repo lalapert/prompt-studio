@@ -345,17 +345,48 @@ add('정합', '앵글 높이 ↔ 근거 면 높이 짝 위반 0건(전신 포함
 
 // 팔레트: 의상 블록(3블록) 색 단어를 정본 팔레트(anime-identity.mjs) + 중성색 안에서만 센다.
 const NEUTRAL_COLORS = new Set(['white', 'ivory', 'cream', 'grey', 'gray', 'silver', 'black', 'gold', 'golden', 'pale', 'bone', 'brown', 'chestnut', 'copper', 'blonde']);
-const SATURATED = /\b(red|crimson|scarlet|green|emerald|blue|navy|azure|teal|cyan|violet|purple|pink|rose|magenta|amber|yellow|orange|rust|olive)\b/gi;
+// PR #98 교차검수 P3-3: `plum`(21장)·`lime`(7장)·`maroon`(1장)이 색 목록 밖이라
+// 지표가 "이탈 0건"이라 적어도 이 색들은 사실상 미검사였다. 목록에 넣어 실제로 검사한다.
+const SATURATED = /\b(red|crimson|scarlet|green|emerald|blue|navy|azure|teal|cyan|violet|purple|pink|rose|magenta|amber|yellow|orange|rust|olive|plum|maroon|lime|catmint)\b/gi;
+// 팔레트에 없는 이름이지만 원작 의상 색으로 쓰는 파생색은 정본 팔레트의 **같은 계열**이 있을 때만 허용한다.
+// (plum=자주빛 분홍 · maroon=적갈 · lime=연두 · catmint=박하빛 연두)
+const COLOR_FAMILY = {
+  plum: ['pink', 'rose', 'violet', 'purple', 'magenta'],
+  maroon: ['red', 'crimson', 'scarlet', 'rose', 'pink'],
+  lime: ['green', 'emerald'],
+  catmint: ['green', 'emerald', 'mint']
+};
 const paletteOf = key => new Set((IDENTITY[key]?.palette ?? []).flatMap(item => String(item).toLowerCase().split(/\s+/)));
 const paletteHits = [];
 for (const card of cards) {
   const key = Object.keys(OUTFITS).find(item => OUTFITS[item].ko === card.tags?.[2]);
   const allow = new Set([...paletteOf(key ?? ''), ...NEUTRAL_COLORS]);
   const used = [...new Set((card.body.split('\n\n')[3].match(SATURATED) ?? []).map(word => word.toLowerCase()))];
-  const off = used.filter(word => !allow.has(word));
+  // 파생색(plum·lime·maroon·catmint)은 정본 팔레트의 같은 계열 색이 있으면 통과(아래 지표에서 따로 계측).
+  const off = used.filter(word => !allow.has(word) && !(COLOR_FAMILY[word] ?? []).some(base => allow.has(base)));
   if (off.length) paletteHits.push(`${card.id}:${off.join('/')}`);
 }
 add('정합', '의상 블록 색 = 정본 팔레트+중성색(이탈 0건)', paletteHits.length ? paletteHits.slice(0, 8).join(', ') : `0건(${cards.length}장)`, paletteHits.length === 0);
+// PR #98 교차검수 P3-3: 파생색(plum·lime·maroon·catmint)도 같은 계열이 팔레트에 있어야 통과한다.
+// 목록에 넣기만 하고 검사 지표를 따로 두지 않으면 어떤 색이 몇 장에서 걸렸는지 셀 수 없다.
+const DERIVED = ['plum', 'lime', 'maroon', 'catmint'];
+const derivedUse = {};
+const derivedOff = [];
+for (const card of cards) {
+  const key = Object.keys(OUTFITS).find(item => OUTFITS[item].ko === card.tags?.[2]);
+  const allow = new Set([...paletteOf(key ?? ''), ...NEUTRAL_COLORS]);
+  const used = [...new Set((card.body.split('\n\n')[3].match(SATURATED) ?? []).map(word => word.toLowerCase()))]
+    .filter(word => DERIVED.includes(word));
+  if (!used.length) continue;
+  for (const word of used) {
+    derivedUse[word] = (derivedUse[word] ?? 0) + 1;
+    const family = COLOR_FAMILY[word] ?? [];
+    if (!allow.has(word) && !family.some(base => allow.has(base))) derivedOff.push(`${card.id}:${word}`);
+  }
+}
+const derivedSummary = DERIVED.filter(word => derivedUse[word]).map(word => `${word} ${derivedUse[word]}장`).join(' · ') || '0장';
+add('정합', '파생색(plum/lime/maroon/catmint) 팔레트 계열 검사(이탈 0건, P3-3)',
+  derivedOff.length ? derivedOff.slice(0, 8).join(', ') : `0건(${derivedSummary})`, derivedOff.length === 0);
 
 // ── 문서 ─────────────────────────────────────────────────────────────────────
 const rules = read('PROMPT_WRITING_RULES.md');

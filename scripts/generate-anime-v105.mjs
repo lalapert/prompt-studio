@@ -17,6 +17,7 @@ import {
 } from './data/anime-v73-scenes.mjs';
 import { IDENTITY, dnaSentence, guardSentence } from './data/anime-identity.mjs';
 import { findWordJoinTrace, findPunctDefect } from './lib/wording.mjs';
+import { planeClassOf, angleClassOf, ALLOWED_PLANES, ANGLES_FOR_PLANE } from './lib/camera-pair.mjs';
 import { ORIGINAL_OUTFITS } from './data/original-outfits.mjs';
 
 const root = new URL('../', import.meta.url);
@@ -221,7 +222,24 @@ function cameraSentence(task, index, attempt) {
   const plane = take(task.outfit.looks[index].planes, salt);
   const distance = take(DISTANCES, salt >>> 3);
   const anglePool = ANGLES.filter(item => !item.phrase.endsWith(' on'));
-  const angle = take(anglePool, salt >>> 7);
+  // 상반신 크롭에서는 지면·무릎 높이 앵글을 쓰지 않는다(PR #94 교차검수 P3-7-1, PR #99 P2-3 소급).
+  const LOWER_ANGLE = /\bfrom the floor\b|\bfrom knee height\b/i;
+  let angle = take(anglePool, salt >>> 7);
+  // PR #98 교차검수 P3-5: 앵글 높이와 근거 면 높이가 어긋나면 한 문장이 카메라 높이를 두 번 다르게 말한다.
+  // v115~v117과 같은 짝 규칙(`scripts/lib/camera-pair.mjs`)으로 근거 면 등급에 맞는 앵글만 남긴다.
+  // 어긋나지 않는 카드는 문장이 바뀌지 않는다(재생성 시 무변경).
+  const planeLevel = planeClassOf(plane);
+  if (!ALLOWED_PLANES[angleClassOf(angle.phrase)].includes(planeLevel)) {
+    const fitPool = anglePool.filter(item => ANGLES_FOR_PLANE[planeLevel].includes(angleClassOf(item.phrase)));
+    if (fitPool.length) angle = take(fitPool, salt >>> 17);
+  }
+  // PR #99 교차검수 P2-3: v115~v117의 상반신 예외(P3-7-1)를 v102~v114에 소급 적용한다. 상반신 크롭에서
+  // 앵글이 지면·무릎 높이면 근거 면이 맞더라도 화면이 크롭 밖을 가리킨다. **최종 앵글이** 지면·무릎일
+  // 때만 근거 면에 맞는 다른 앵글로 다시 고르므로, 그 밖의 카드는 문장이 한 글자도 바뀌지 않는다.
+  if (shot === 'upper' && LOWER_ANGLE.test(angle.phrase)) {
+    const upperPool = anglePool.filter(item => !LOWER_ANGLE.test(item.phrase) && ANGLES_FOR_PLANE[planeLevel].includes(angleClassOf(item.phrase)));
+    if (upperPool.length) angle = take(upperPool, salt >>> 17);
+  }
   const lens = take(LENSES, salt >>> 11);
   const lensText = `${lens === 85 ? 'an' : 'a'} ${lens}mm lens`;
   const top = take(CROP_TOP, salt >>> 13);
